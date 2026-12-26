@@ -484,5 +484,107 @@
         "Category III FHR tracing (Absent variability + Late/Variable decel ซ้ำ หรือ Bradycardia), ปวดท้องรุนแรงฉับพลัน/เลือดออก/ส่วนนำลอยขึ้น (สงสัย **Uterine Rupture**) -> หยุดยากระตุ้นทั้งหมดและเตรียม Emergency C-section ทันที!"
       ]
     }
+  },
+  {
+    "id": "ob-post-nl",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • 4th Stage & Postpartum Care",
+    "title": "Postpartum Care after Normal Labor (Post-NL)",
+    "subtitle": "4th Stage V/S q15m, Fundus/Lochia, Void <=4 hr, Perineal Care & Contraception",
+    "evidence_basis": "Williams Obstetrics 26e, ACOG / WHO Postnatal Care CPG & MDCU OB-GYN",
+    "source_note": "Y4/OB GYN/Lecture/OB/-หลังคลอด.pdf, -Normal labor 2568 & Williams Obstetrics 26e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**2 ชม.แรกหลังคลอด (4th Stage of Labor)**: วัด **BP & PR ทุก 15 นาที** (ชม.แรก แล้ว q30min ใน ชม.ที่ 2), คลำ **Uterine fundus** ว่าหดรัดตัวแข็งกลมดี (ถ้าอ่อนให้คลึงมดลูกทันที!), ตรวจปริมาณ **Vaginal bleeding / Lochia** และตรวจแผลฝีเย็บ",
+      "**Bladder Function (Void within 4 hr!)**: มารดาต้องปัสสาวะเองได้ภายใน **4 ชม.** หลังคลอด — หากยังปัสสาวะไม่ได้ร่วมกับปวดตึง ให้ **ตรวจหา Perineal/Genital-tract Hematoma** ก่อนแล้วสวนปัสสาวะ (หาก PVR >200 mL หรือปัสสาวะไม่ออกซ้ำหลัง 4 ชม. -> คา Foley >=24 ชม. ตามแนวทาง `-หลังคลอด.pdf`!)",
+      "ตรวจเช็กเกณฑ์ก่อนจำหน่าย (~48 ชม.): **Rh-negative mother + Rh-positive baby** (ฉีด **Anti-D 300 mcg IM <=72 ชม.**), ภูมิคุ้มกัน **Rubella/Varicella**, การให้นมบุตร (**Breastfeeding**) และการคุมกำเนิดหลังคลอด (**Contraception**)"
+    ],
+    "key_labs": [
+      "Uncomplicated NL (EBL <500 mL, ไม่มีอาการซีด): ไม่จำเป็นต้องเจาะ CBC ทุกราย; เจาะ **CBC / Hct** หาก EBL >=500 mL, ซีดเดิม, หรือมีอาการหน้ามืดใจสั่น",
+      "ตรวจ **Blood group & Rh ของทารก** (กรณีมารดา Rh negative) + ทบทวนผล ANC (HBsAg, HIV, Syphilis, Rubella IgG)"
+    ],
+    "pediatric_dose_caution": [
+      "ความปลอดภัยต่อการให้นมบุตร (Breastfeeding): ยาแก้ปวดที่ปลอดภัยคือ **Paracetamol 500–1,000 mg PO q6h** และ **Ibuprofen 400 mg PO q6–8h** (หลีกเลี่ยง Codeine/Tramadol และหลีกเลี่ยง NSAIDs หากมี Preeclampsia BP สูง/AKI/Gastric ulcer!)",
+      "การคุมกำเนิดในมารดาให้นมบุตร: เลือก **Progestin-only** (Minipill, DMPA, Implant, IUD) — **หลีกเลี่ยง Estrogen-Progestin (COC)** ในช่วงแรกหลังคลอดเพราะลดปริมาณน้ำนมและเพิ่มความเสี่ยง VTE/DVT!"
+    ],
+    "review_highlights": [
+      "ยืนยันสูตร **Postpartum Oxytocin** (10 units IM vs IV drip ใน 1–2 ชม.แรก), ชนิดวิตามินเสริมธาตุเหล็ก (Triferdine vs Ferrous+Folic) และเกณฑ์ให้ **Prophylactic Antibiotic** (ไม่ต้องให้ใน NL ทั่วไป ยกเว้น **3rd–4th degree perineal tear** ให้ Single-dose IV Cefoxitin/Cefazolin + Metronidazole ตามแนวทาง รพ.)"
+    ],
+    "categories": {
+      "monitoring": [
+        "4th Stage: Record **BP, PR, Uterine fundus & Vaginal bleeding q15min x 1 hr -> q30min x 1 hr** จากนั้น V/S + Fundus + Lochia + Perineal wound q4–8h",
+        "**Record Voiding within 4 hr** หลังคลอด (หากไม่ออก/ปวดตึง -> ตรวจหา Hematoma & สวนปัสสาวะเช็ก PVR; คา Foley 24 ชม. หาก PVR >200 mL) และคัดกรอง Postpartum blues (วัน 2–10)"
+      ],
+      "investigations": [
+        "CBC / Hct เฉพาะกรณีเสียเลือดมาก (EBL >=500 mL) หรือมีอาการซีด; ตรวจ Baby Rh group (หากแม่ Rh negative) และทบทวนผล ANC"
+      ],
+      "fluids_diet": [
+        "Regular diet + ดื่มน้ำเพียงพอทันทีหลังคลอด; กระตุ้น **Early ambulation** (ลดเสี่ยง DVT & Urinary retention) และ **Skin-to-skin / Early Breastfeeding**",
+        "**Perineal Care**: ล้างจากหน้าไปหลัง (Anterior to posterior), **ประคบเย็น (Cool pack) ใน 24 ชม.แรก** ลดบวมปวด -> เปลี่ยนเป็น **Warm sitz bath หลัง 24 ชม.**; หากคัดตึงเต้านม: ใส่บราประคอง + ประคบเย็น + ยาแก้ปวด"
+      ],
+      "medications": [
+        "Postpartum Uterotonic (หลังคลอดรก): **Oxytocin 10 units IM** หรือ IV infusion ตามสูตรห้องคลอด รพ. (ไม่ให้ Methylergonovine หากมี HTN/Preeclampsia!)",
+        "Analgesia (ปลอดภัยในให้นมบุตร): **Paracetamol 500 mg 1–2 tab PO q6h prn** +/- **Ibuprofen 400 mg PO tid pc** (เช็กแพ้ NSAIDs/ไต/BP!)",
+        "Supplements: **Ferrous fumarate / Triferdine / Obimin** 1 tab PO OD + **Stool softener** (เช่น MOM/Senna หากมีแผลฝีเย็บฉีกขาดระดับ 3–4)",
+        "Immunization / Prophylaxis ตามข้อบ่งชี้: **Anti-D (Rhogam) 300 mcg IM <=72 ชม.** (แม่ Rh- / ลูก Rh+), **MMR / Varicella** (หาก Non-immune — คุมกำเนิดอย่างน้อย 1 เดือน), **Tdap** (หากยังไม่ได้ตอนตั้งครรภ์); ไม่ต้องให้ Routine ATB ใน NL ทั่วไป (ให้เฉพาะ 3rd–4th degree tear ตามสูตร รพ.)"
+      ],
+      "red_flags": [
+        "**ปวดแผลฝีเย็บ/ช่องคลอด/ทวารหนักรุนแรงใน Day 1** -> ตรวจ PV/PR สงสัย **Vulvar/Vaginal Hematoma!** | ปวดบวมแดงมีหนอง **Day 3–4** -> สงสัย **Wound Infection / Episiotomy Dehiscence!**",
+        "มดลูกนิ่ม/เลือดออกชุ่มผ้าอนามัย (>500 mL) -> Activate **PPH 4Ts** ทันที; ไข้ >=38°C หลัง 24 ชม. หรือ Spiking fever >=39°C + กดเจ็บมดลูก/น้ำคาวปลาเหม็น -> สงสัย **Postpartum Endometritis**!"
+      ]
+    }
+  },
+  {
+    "id": "ob-post-cs",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Post-Op / ERAC Protocol",
+    "title": "Post-Cesarean Section Care (Post-C/S — ERAC)",
+    "subtitle": "V/S & Bleeding Watch, Strict I/O, Early Diet/Ambulation & Multimodal Analgesia",
+    "evidence_basis": "Williams Obstetrics 26e, ERAS Society Cesarean Delivery CPG & MDCU OB-GYN",
+    "source_note": "Y4/OB GYN/Lecture/OB/-หลังคลอด.pdf & Y4/OB GYN/Material/Williams Obstetrics 26e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินทันทีหลังย้ายจาก OR: **V/S, Uterine fundus, Vaginal bleeding, Surgical dressing (ดูเลือดซึม/Hematoma)** q15min x 1 hr -> q30min x 1 hr -> q1h x 2 hr -> q4h + ตรวจ **Motor block (ขาขยับได้)** หลัง Spinal block",
+      "**Strict I/O (Foley catheter)**: เป้าหมาย **Urine output >=30 mL/hr** (>=0.5 mL/kg/hr) และตรวจดูสีปัสสาวะ (Hematuria สงสัย Bladder injury!) — วางแผน **Off Foley ภายใน 12–24 ชม.** เมื่อหมดฤทธิ์ชาและเดินได้ แล้วเช็กปัสสาวะเองภายใน 4 ชม.!",
+      "**ประเมินความเสี่ยง VTE / DVT & PE** (สูงกว่าคลอดปกติมากหลัง C/S!): กระตุ้น **Early ambulation** ทันทีเมื่อขาขยับดี และประเมินข้อบ่งชี้ **IPC / LMWH prophylaxis** ในกลุ่มเสี่ยงสูง (BMI สูง, อายุ >35, Emergency C/S, Preeclampsia, ประวัติ VTE)"
+    ],
+    "key_labs": [
+      "**CBC / Hct หลังผ่าตัด (6–24 ชม.)** — หรือเจาะ Stat ทันทีหาก EBL >=1,000 mL, BP ตก, HR >110, หรือหน้าท้องอืดตึง!",
+      "ตรวจ **Baby Blood group & Rh** (กรณีมารดา Rh negative เพื่อฉีด Anti-D 300 mcg <=72 ชม.); หากมีไข้หลัง 24 ชม. ตรวจหาแหล่งติดเชื้อ (**5Ws**: Wind, Water, Wound, Womb/Endometritis, Walk/DVT)"
+    ],
+    "pediatric_dose_caution": [
+      "**Post-Spinal Intrathecal Morphine (MO) Caution**: เฝ้าระวัง **Delayed Respiratory Depression ตลอด 24 ชม.แรก!** (บันทึก RR & Sedation score q1–2h และห้ามสั่ง Systemic Opioid ซ้ำซ้อนโดยไม่เช็กประวัติยาบล็อกหลัง!)",
+      "**Multimodal Analgesia ที่ปลอดภัยต่อการให้นมบุตร**: ใช้ **Scheduled Paracetamol + NSAIDs (Ibuprofen/Diclofenac)** เป็นแกนหลักเพื่อลด Opioid (ห้ามให้ NSAIDs หากมี Severe Preeclampsia ที่ BP ยังคุมไม่ได้, AKI/Cr สูง หรือ Coagulopathy!) และสอนให้นมท่า **Football hold / Side-lying** เพื่อไม่ให้กดแผลหน้าท้อง"
+    ],
+    "review_highlights": [
+      "ยืนยันสูตร **Oxytocin IV drip หลัง C/S** (เช่น 10–20 units ใน 5%D/NSS หรือ RLS 1,000 mL อัตรา 80–120 mL/hr ตามห้องคลอด รพ.), สูตร **Scheduled NSAIDs/Paracetamol** และนโยบาย **เปิดแผล/ถอด Foley (12 vs 24 ชม.)** ของแผนกสูติฯ รพ.",
+      "Prophylactic IV Antibiotic (Cefazolin 2 g IV +/- Azithromycin ใน Emergency C/S หลังน้ำเดิน) ปกติให้จบก่อนลงมีดผ่าตัดแล้ว — **ไม่ต้องให้ IV ATB ต่อใน Uncomplicated C/S** เว้นแต่มี Chorioamnionitis หรือ Endometritis"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record **V/S, SpO2, Uterine fundus, Vaginal bleeding & Abdominal dressing** q15min x 1h -> q30min x 1h -> q1h x 2h -> q4h",
+        "**Strict I/O** (Foley catheter: keep UO >=30 mL/hr, ตรวจดู Hematuria) + **RR & Sedation score q1–2h x 24h** (หากได้ Intrathecal Morphine!) + ฟัง Bowel sound / ถามเรื่องผายลม / ตรวจแผลทุกวัน"
+      ],
+      "investigations": [
+        "CBC / Hct ที่ 6–24 ชม.หลังผ่าตัด (หรือ Stat หากสงสัยตกเลือด), Baby Rh group (หากแม่ Rh negative), และ Workup 5Ws หากมีไข้ >=38°C หลัง 24 ชม."
+      ],
+      "fluids_diet": [
+        "**IV Fluid + Oxytocin**: 5%D/NSS หรือ RLS 1,000 mL + Oxytocin 10–20 units IV drip ช้าๆ ใน 8–24 ชม.แรก (ปรับลด/Off IV เมื่อดื่มน้ำและทานอาหารได้ดี)",
+        "**Early Oral Intake (ERAC)**: จิบน้ำได้ใน 2–4 ชม.หลังผ่าตัดเมื่อตื่นดีไม่มีคลื่นไส้อาเจียน -> เริ่ม Soft diet / Regular diet ภายใน 6–24 ชม. (ไม่ต้องรอผายลมใน Uncomplicated C/S!)",
+        "**Early Ambulation & Foley Removal**: ลุกนั่ง-เดินภายใน 12–24 ชม. ลดเสี่ยง DVT/Ileus, **Off Foley ภายใน 12–24 ชม.** (เช็กปัสสาวะเองภายใน 4 ชม.!) และปิดแผลกันน้ำ 24–48 ชม. (Discharge ปกติ ~48–96 ชม. + Contraception counseling)"
+      ],
+      "medications": [
+        "Scheduled Multimodal Analgesia (ลด Opioid): **Paracetamol 500–1,000 mg PO q6h** + **NSAID** (เช่น Ibuprofen 400 mg PO tid pc หรือ Diclofenac/Parecoxib ตามสูตร รพ. — หลีกเลี่ยงใน AKI/Preeclampsia uncontrolled HTN!)",
+        "Breakthrough Pain / Post-Spinal Symptoms: **Ondansetron 4 mg IV prn** คลื่นไส้อาเจียน | **Chlorpheniramine / Nalbuphine** prn คันจาก Intrathecal MO ตามสูตร รพ. (เช็ก Intrathecal MO ก่อนสั่ง Opioid เพิ่มเสมอ!)",
+        "Supplements & Prophylaxis: **Iron + Folic acid (Triferdine/Ferrous)** OD, **Simethicone** prn ท้องอืด, **Anti-D 300 mcg IM <=72 ชม.** (แม่ Rh- / ลูก Rh+), และพิจารณา **VTE Prophylaxis (IPC / Enoxaparin)** ในกลุ่มเสี่ยงสูง (ไม่ต้องให้ Routine post-op ATB ใน Uncomplicated C/S!)"
+      ],
+      "red_flags": [
+        "**BP ตก, HR >110, หน้าท้องอืดตึง/ปวดมากผิดปกติ, Hct ตกเร็ว, หรือ UO <30 mL/hr / Hematuria** -> สงสัย **Intra-abdominal Bleeding / Uterine Atony / Bladder Injury** แจ้งสูติแพทย์เวรทันที!",
+        "**RR <10–12/min หรือซึมปลุกไม่ตื่น** (หลัง Intrathecal Morphine) -> ให้ O2 + เตรียม **Naloxone IV** และแจ้งวิสัญญี/แพทย์เวรทันที!",
+        "**ไข้ >=38–39°C + กดเจ็บมดลูก/น้ำคาวปลาเหม็น (Endometritis -> IV Clindamycin + Gentamicin!)**, แผลบวมแดงมีหนอง/แยก (**Wound Dehiscence**), หรือขาบวมข้างเดียว/หอบเจ็บอก (**DVT/PE**) -> ประเมินและเริ่มรักษาด่วนทันที!"
+      ]
+    }
   }
 ]

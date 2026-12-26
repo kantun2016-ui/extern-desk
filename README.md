@@ -19,7 +19,7 @@ Local-first PWA web application designed for medical externs / interns (`localSt
   - **Ward (8 protocols)**: CAP, Complicated UTI, ADHF, Asthma/COPD (GOLD 2026), DKA, Acute UGIB, Alcohol Withdrawal / Delirium Tremens, Acute Delirium.
   - Inline Allergy Conflict blocking + Auto CrCl alerts when sending to a case.
 - **Shift Roster**: Monthly duty schedule, fatigue/post-call warnings, hour stats, Copy & `.ics` export.
-- **Procedures Checklist**: 23 high-yield clinical procedures (including Normal Labor, PV/Bishop Score, full OB-GYN CTA 1–9 procedures, Endotracheal Intubation, Mechanical Ventilator Setup/DOPE, Needle/Tube Thoracostomy ICD, Paracentesis, Ophthalmic Exam/Lid Eversion/FB Removal, Anterior/Posterior Nasal Packing for Epistaxis, Fracture Splinting & Open Fracture, Hemoculture, Foley, NG Tube, Suturing, LP) with 5 department filters, search, checklists, red flags, and yellow review highlights.
+- **Procedures Checklist**: 21 high-yield clinical procedures (including Normal Labor, PV/Bishop Score, full OB-GYN CTA 1–9 procedures, Endotracheal Intubation, Mechanical Ventilator Setup/DOPE, Needle/Tube Thoracostomy ICD, Paracentesis, Ophthalmic Exam/Lid Eversion/FB Removal, Anterior/Posterior Nasal Packing for Epistaxis, Fracture Splinting & Open Fracture, Foley, NG Tube, LP) with 5 department filters, search, checklists, red flags, and yellow review highlights.
 
 ## Run Locally
 ```bash

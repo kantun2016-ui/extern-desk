@@ -330,29 +330,6 @@
     ]
   },
   {
-    "id": "hemoculture",
-    "dept": "MED_PED",
-    "title": "Hemoculture (Blood Culture Sampling)",
-    "category": "Microbiology / Venipuncture",
-    "duration": "10–15 นาที",
-    "source_note": "Standard Ward Checklist",
-    "equipment": [
-      "ขวด Hemoculture (Aerobic +/- Anaerobic) ตรวจวันหมดอายุ",
-      "2% Chlorhexidine in 70% Alcohol + 70% Alcohol swabs เช็ดจุกยางขวด",
-      "Syringe 10–20 mL + เข็มเจาะเลือด + ถุงมือ + Tourniquet + ฉลากระบุ Site & เวลา"
-    ],
-    "steps": [
-      "ยืนยันตัวตนผู้ป่วย 2 ตัวบ่งชี้ อธิบายหัตถการ และล้างมือ 5 moments",
-      "เช็ดจุกยางขวด Hemoculture ด้วย 70% Alcohol และปล่อยแห้งสนิท",
-      "รัด Tourniquet เลือกหลอดเลือดดำใหญ่ที่ไม่ใช่ข้างที่ให้ IV fluid อยู่",
-      "เช็ดผิวหนังด้วย 2% Chlorhexidine in 70% Alcohol วนออกด้านนอกรอแห้ง >=30 วิ ห้ามคลำซ้ำ",
-      "เจาะเลือดปริมาณมาตรฐาน (~8–10 mL/ขวดในผู้ใหญ่) ฉีดลงขวด พลิกเบาๆ ติดฉลากระบุ Site/เวลา ส่งห้องปฏิบัติการทันที"
-    ],
-    "contraindications_red_flags": [
-      "ห้ามเจาะจากแขนที่มี AV fistula, Post-mastectomy หรือแขนที่ให้ IV fluid อยู่ และห้ามทำให้การให้ Empiric ATB ใน Septic shock ล่าช้า"
-    ]
-  },
-  {
     "id": "foley",
     "dept": "MED_PED",
     "title": "Foley Catheterization (MDCU)",
@@ -400,29 +377,6 @@
     "contraindications_red_flags": [
       "ห้ามใส่ทางจมูกในผู้ป่วยสงสัย Base of skull fracture หรือ Severe midface trauma",
       "หากผู้ป่วยไอรุนแรง หายใจลำบาก เสียงหาย หรือ SpO2 ตกขณะใส่ -> ดึงสายออกทันที!"
-    ]
-  },
-  {
-    "id": "suturing",
-    "dept": "ER_TRAUMA",
-    "title": "Simple Interrupted Suturing",
-    "category": "Minor Surgery / Wound Care",
-    "duration": "15–30 นาที",
-    "source_note": "Standard ER / Surgery Checklist",
-    "equipment": [
-      "Sterile suture set (Needle holder, Toothed forceps, Iris scissors, ผ้าเจาะกลาง)",
-      "ไหมเย็บแผล (ใบหน้า 5-0/6-0 Nylon, ลำตัว/แขนขา 3-0/4-0 Nylon), 1–2% Lidocaine +/- Adrenaline",
-      "NSS ล้างแผล, Antiseptic เช็ดรอบแผล, Sterile gloves, ก๊อซ และพลาสเตอร์"
-    ],
-    "steps": [
-      "ประเมินแผล, **ตรวจและบันทึก Distal neurovascular & tendon function ก่อนฉีดยาชาทุกครั้ง!** และเช็กวัคซีนบาดทะยัก",
-      "ฉีดยาชาเฉพาะที่ รอจนชาสนิทแล้วทดสอบความรู้สึก ล้างแผลด้วย NSS ปริมาณมากและปูผ้าเจาะกลาง",
-      "จับเข็มที่ 2/3 แทงตั้งฉาก 90° ห่างขอบแผลเท่ากันทั้งสองด้าน หมุนข้อมือตามความโค้งเข็มให้ขอบแผล Evert",
-      "ผูกปม Instrument tie (Surgeon's knot: พัน 2 รอบ + 1-1-1) วางปมด้านข้างรอยแผล ตัดหางไหมยาว ~0.5–1 ซม. และนัดตัดไหมตามตำแหน่ง"
-    ],
-    "contraindications_red_flags": [
-      "หลีกเลี่ยง Primary closure ในแผลสกปรกมาก แผลติดเชื้อ แผลสัตว์กัดที่มือ/เท้า/แผลเจาะ หรือแผลบาดเจ็บเอ็น/เส้นประสาท",
-      "ห้ามลืมตรวจ Distal neurovascular ก่อนฉีดยาชา และเช็กขนาดสูงสุดของ Lidocaine ตามน้ำหนักตัว"
     ]
   },
   {

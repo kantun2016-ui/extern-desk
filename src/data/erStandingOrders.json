@@ -1207,5 +1207,51 @@
         "Hyperreflexia/Clonus + ไข้ + สับสน (Serotonin syndrome) หรือ Active suicidal plan/attempt -> ห้ามปล่อยผู้ป่วยอยู่ลำพัง (1:1 Constant observation) และปรึกษาจิตเวชด่วน!"
       ]
     }
+  },
+  {
+    "id": "er-drowning",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Hypoxia-First: A-B-C!)",
+    "title": "Drowning & Submersion Injury (AHA/AAP)",
+    "subtitle": "Rescue Breaths Mandatory (NO Hands-Only CPR!), O2/PEEP & ARDS Watch",
+    "evidence_basis": "AHA/AAP Focused Update on Drowning (ILCOR) & Rosen’s 10e",
+    "source_note": "Y5/ER/-Drowning.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**กลไกหลักคือ Severe Hypoxemia -> Respiratory Arrest -> Cardiac Arrest!** ดังนั้นการกู้ชีพต้องให้ **Rescue Breaths + 100% Oxygen ทันที!** (**Hands-Only CPR ไม่เหมาะสมในผู้ป่วยจมน้ำ!** — ผู้กู้ชีพที่ฝึกมาแล้วเริ่ม **A-B-C** หรือ C-A-B ร่วมกับการเป่าปาก/ช่วยหายใจเสมอ)",
+      "เช็ดหน้าอกให้แห้งก่อนติดแผ่น **AED** (แม้ Shockable rhythm พบน้อยกว่าในจมน้ำ แต่ช่วยชีวิตได้ทันทีถ้ามี!) และ **ไม่ต้องใส่ C-spine collar เป็นประจำทุกราย** ยกเว้นมีประวัติกระโดดน้ำ/อุบัติเหตุ/เมาสุรา หรือตรวจพบความผิดปกติทางระบบประสาท",
+      "ไม่ต้องแยกการรักษาฉุกเฉินระหว่างน้ำจืด vs น้ำเค็ม (แนวทางรักษาเหมือนกันคือแก้ **Hypoxia + Pulmonary edema/ARDS**!) และ **ผู้ป่วยจมน้ำทุกรายที่ต้องกู้ชีพหรือมีอาการหายใจ/SpO2 ผิดปกติ ต้องส่งมารพ.และ Observe เสมอ**"
+    ],
+    "key_labs": [
+      "Continuous SpO2 + Core Temperature (คัดกรอง Hypothermia!) + Stat DTX",
+      "ในรายมีอาการ/Hypoxia/Resuscitated: CXR (ประเมิน Non-cardiogenic pulmonary edema / Aspiration), ABG/VBG + Lactate, 12-lead EKG, CBC, Electrolytes, BUN, Cr +/- CT Brain/C-spine (เฉพาะกรณีสงสัย Trauma/Diving)"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กเป็นกลุ่มเสี่ยงจมน้ำสูงที่สุด! การกู้ชีพเด็กจมน้ำต้องเน้น **Ventilation + Oxygenation เร็วที่สุด** (PALS 15:2 สำหรับ 2 ผู้ช่วยเหลือ) และเจาะ **Stat DTX** ทันทีเพราะเด็กเกิด Hypoglycemia + Hypothermia ร่วมได้ง่ายมาก!",
+      "เด็กที่จมน้ำแล้วมีอาการไอ หอบ เสียงปอดผิดปกติ หรือ SpO2 <94% ต้อง Admit สังเกตอาการอย่างน้อย 6–24 ชม. (เด็กที่ตื่นดี ไม่มีอาการเลย SpO2 ปกติ ฟังปอดปกติ ให้ Observe ใน ER >=4–6 ชม. ก่อนพิจารณาจำหน่ายพร้อมคำแนะนำ Red flags!)"
+    ],
+    "review_highlights": [
+      "ไม่แนะนำให้กดท้องเพื่อไล่น้ำออก (Heimlich maneuver) เพราะเพิ่มความเสี่ยงอาเจียนสำลักและทำให้ช่วยหายใจล่าช้า — ยืนยันเกณฑ์ระยะเวลา Observe ใน ER (4–8 ชม. ในรายอาการน้อย) และโปรโตคอล Lung-protective ventilation / PEEP ของ ER/ICU รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2 (keep >=94%), RR, Work of breathing, Core temp และ GCS ทุก 15–30 นาที (รายอาการน้อยที่ตื่นดีต้อง Observe >=4–6 ชม. เฝ้าระวัง Delayed pulmonary edema!)"
+      ],
+      "investigations": [
+        "Stat DTX, CXR, ABG/VBG + Lactate, 12-lead EKG, CBC, Electrolytes, BUN, Cr (ส่ง CT C-spine/Brain เฉพาะกรณีมีประวัติ Trauma/กระโดดน้ำ)"
+      ],
+      "fluids_diet": [
+        "NPO หากซึม/หอบ/อาเจียน; ถอดเสื้อผ้าเปียกและห่มผ้าอุ่น (Active rewarming หาก Hypothermia <35°C); เปิด IV Isotonic fluid ตาม Hemodynamic (ระวัง Fluid overload ใน Pulmonary edema!)"
+      ],
+      "medications": [
+        "100% Oxygen (Non-rebreather mask -> พิจารณา **NIV/CPAP** หากตื่นดีแต่ยัง Hypoxemia หรือ **Intubation + PEEP** ด้วย Lung-protective ventilation หาก GCS <=8 / Refractory hypoxemia / ARDS)",
+        "Nebulized Salbutamol หากมี Bronchospasm/Wheezing จากการสำลักน้ำ",
+        "ไม่ให้ Prophylactic Antibiotic หรือ Systemic Steroid เป็นประจำในจมน้ำทั่วไป (พิจารณา ATB เฉพาะกรณีจมน้ำเน่าเสียรุนแรง/สิ่งปฏิกูล หรือมีหลักฐาน Pneumonia ภายหลัง)"
+      ],
+      "red_flags": [
+        "SpO2 <92% แม้ได้ O2, หอบเหนื่อยมากขึ้น/Pink frothy sputum (ARDS), ซึมลง/ชัก, หรือ Core temp <32°C + Arrhythmia -> เตรียม Intubation + PEEP + Active rewarming & ICU ทันที!"
+      ]
+    }
   }
 ]

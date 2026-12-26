@@ -515,5 +515,68 @@
     "review_highlights": [
       "ยืนยันสูตร Early IV Antibiotic สำหรับ Open Fracture ของ รพ. (เช่น Gustilo I–II: Cefazolin 2 g IV | Gustilo III / ปนเปื้อนดิน-น้ำ: เพิ่ม Gentamicin หรือ Ceftriaxone +/- Metronidazole/Penicillin G ในแผลปนเปื้อนฟาร์ม)"
     ]
+  },
+  {
+    "id": "mdcu-ent-nasal-packing",
+    "dept": "EYE_ENT",
+    "title": "Anterior & Posterior Nasal Packing for Epistaxis (MDCU ENT)",
+    "category": "ENT & ER • Epistaxis Control",
+    "duration": "10–20 นาที",
+    "source_note": "MDCU Y5 ENT (Epistaxis-Packing 2026 • AAO-HNS 2020 & Thai Epistaxis CPG)",
+    "equipment": [
+      "PPE ครบชุด (Face shield/Goggles, Mask, Gown, Gloves) + Headlight (ไฟฉายคาดศีรษะ)",
+      "Nasal speculum + Bayonet forceps + Tongue depressor + Suction",
+      "Topical Decongestant + Anesthetic: 0.05% Oxymetazoline + 10% Lidocaine spray (หรือ 2% Lidocaine + Adrenaline 1:1,000 อัตราส่วน 9:1 mL)",
+      "Anterior packing: Roll gauze ¼\" x 6 ft ชุบ Antibiotic ointment หรือ PVA sponge (Merocel 8/10 cm) หรือ Finger cot + Roll gauze",
+      "Posterior packing (กรณีเลือดไม่หยุด): Foley catheter No. 12–14 Fr (ตัดปลายท่อออก + ทดสอบ Balloon!) หรือ Low-pressure Double Nasal Balloon + Syringe 10–30 mL + Clamp + Gauze รองกันกดปีกจมูก"
+    ],
+    "steps": [
+      "ประเมิน **ABC + V/S** และประวัติเสี่ยง (เลือดออก >30 นาที, ไหลลงคอ/ออกทั้งจมูก-ปาก, ยาละลายลิ่มเลือด, HTN, โรคตับ/เลือด) — ให้ผู้ป่วยนั่งโน้มตัวไปข้างหน้า บีบปีกจมูกส่วนอ่อนแน่นๆ 10–15 นาทีก่อนเสมอ!",
+      "ดูดลิ่มเลือดออกและพ่น/วางสำลีชุบ **Decongestant + Topical Anesthetic** (เช่น 0.05% Oxymetazoline + 10% Lidocaine) 5–10 นาที เพื่อหดหลอดเลือดและลดปวด",
+      "ตรวจ **Anterior Rhinoscopy** หาจุดเลือดออก (Anterior >90% ที่ **Kiesselbach plexus / Little area** -> พิจารณาจี้ด้วย Silver nitrate หากเห็นจุดชัด; หลีกเลี่ยงการจี้สองข้างพร้อมกันเสี่ยง Septal perforation!)",
+      "**Anterior Packing — Roll Gauze**: ใช้ Bayonet forceps คีบ Roll gauze ชุบ ATB ointment เรียงพับเป็นชั้นแบบ Accordion จาก **พื้นจมูก (Nasal floor) ขึ้นบน** ลึกประมาณ 5 cm จนถึง Posterior choana โดยใช้ขาด้านล่างของ Nasal speculum กดทับชั้นก่อนหน้าไว้",
+      "**Anterior Packing — Commercial PVA (Merocel 8–10 cm)**: สอดขนานไปตาม **Nasal floor** ชิด Nasal septum (ห้ามแทงเฉียงขึ้นบน!) แล้วหยอด Topical decongestant/NSS ให้ฟองน้ำพองตัวเต็มที่",
+      "**ตรวจ Oropharynx ด้วยไม้กดลิ้นทุกครั้งหลัง Pack!** เพื่อให้แน่ใจว่าไม่มีเลือดสดไหลลงคอ (Posterior epistaxis) จากนั้นแปะปลาย gauze/สายดึงไว้ข้างแก้ม",
+      "**หากเลือดยังไหลลงคอ (Posterior Packing)**: พ่น 10% Lidocaine ในลำคอ -> สอด Foley No. 12–14 Fr (ตัดปลายท่อ & ทดสอบ Balloon แล้ว) ตาม Nasal floor เข้า Nasopharynx -> เติม NSS/อากาศ 5–8 mL ดึงถอยจนตึงแล้วทำ Anterior packing + **รอง Gauze กัน Clamp กด Alar cartilage!** -> **Admit ทุกราย** (ยกหัว 30–45°, O2 40%, นอน รพ. 3–5 วัน)"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามใส่ Nasal packing ในผู้ป่วยสงสัย Base of Skull Fracture (CSF rhinorrhea, Raccoon eyes, Battle sign)!** เสี่ยงสายทะลุเข้าสมอง",
+      "Posterior Nasal Packing เสี่ยง **Hypoxia / Hypoventilation (Nasopulmonary reflex)** และ **Alar necrosis** -> ต้อง **Admit + ติด SpO2 + ให้ O2 + รองกันกดปีกจมูก** ทุกราย!",
+      "เฝ้าระวัง **Toxic Shock Syndrome (TSS)** (ไข้สูง ผื่นแดง BP ตก) -> สั่ง **Oral Anti-Staphylococcal Antibiotic** ตลอดช่วงใส่ Non-absorbable packing และนัดเอาออกใน 48–72 ชม. (Anterior) หรือ 3–5 วัน (Posterior)"
+    ],
+    "review_highlights": [
+      "AAO-HNS 2020 แนะนำพิจารณา Absorbable packing ในผู้ป่วยที่มี Bleeding disorder/กิน Anticoagulant และเน้นให้ชั่งน้ำหนักความเสี่ยงเรื่อง Prophylactic ATB — ยืนยันสูตรยาปฏิชีวนะกัน TSS (เช่น Amox-Clav / Cephalexin) และระยะเวลาเอา Pack ออก (48 ชม. vs 72 ชม.) ของแผนก ENT รพ."
+    ]
+  },
+  {
+    "id": "mdcu-cta2-fractional-curettage",
+    "dept": "OBGYN",
+    "title": "Fractional Curettage & Uterine Curettage (MDCU CTA 2)",
+    "category": "OB-GYN • Diagnostic & Therapeutic Curettage",
+    "duration": "15–25 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 2 Fractional Curettage รุ่น 1/2568)",
+    "equipment": [
+      "ชุดขูดมดลูก: Anterior & Posterior vaginal retractors, Tenaculum, Uterine sound, Hegar dilators (หลายขนาด), Endocervical & Endometrial curettes (หลายขนาด), Uterine packing forceps, Sponge holding forceps",
+      "ชุด Paracervical Block (กรณีไม่มีวิสัญญีแพทย์): Syringe 10 mL, เข็ม 18G (ดูดยา), Spinal needle 20G, ยาชา 1% Xylocaine",
+      "น้ำยาฆ่าเชื้อ, สำลี, Gauze (สำหรับรองเก็บชิ้นเนื้อแยก Endocervix และ Endometrium), กระปุก Formalin 2 ใบติดป้ายชัดเจน",
+      "Sterile gown, Cap, Mask, Sterile gloves"
+    ],
+    "steps": [
+      "ตรวจสอบข้อบ่งชี้ (AUB เพื่อวินิจฉัย, Incomplete/Missed abortion, Retained placenta, ยุติการตั้งครรภ์ <=14 wks), ข้อห้าม, ยินยอมหัตถการ และเตรียมผู้ป่วย (NPO >=6 ชม. หากดมยา, ปัสสาวะให้ว่าง, จัดท่า Lithotomy)",
+      "ล้างมือ สวมชุดปราศจากเชื้อ ทำความสะอาดอวัยวะสืบพันธุ์ภายนอก-ในช่องคลอด ปูผ้าปราศจากเชื้อ และ **ตรวจ PV ประเมินขนาดและทิศทางมดลูก (Anteverted vs Retroverted)** ก่อนใส่เครื่องมือเสมอ!",
+      "ใส่ Anterior/Posterior retractors และทำความสะอาดปากมดลูกด้วยน้ำยาฆ่าเชื้อ -> จับ Anterior lip ของปากมดลูกด้วย Tenaculum",
+      "**Paracervical Block** (กรณีไม่ดมยา): โยกปากมดลูกไปด้านข้าง ฉีด **1% Xylocaine ตำแหน่ง 3 และ 9 นาฬิกา ข้างละ 5 mL** (ดูดทดสอบก่อนฉีดทุกครั้งว่าไม่เข้าเส้นเลือด!)",
+      "**ขั้นตอนสำคัญของ Fractional Curettage**: ทำ **Endocervical Curettage (ECC) ก่อนวัดความลึกโพรงมดลูกเสมอ!** — วาง Gauze เหนือ Posterior retractor -> ใช้ Curette เล็กขูดใน Cervical canal -> **แยกเก็บชิ้นเนื้อ ECC ใส่ขวดที่ 1 ต่างหาก**",
+      "**วัดความลึกโพรงมดลูก (Uterine Sounding)**: จับด้าม Uterine sound เบาๆ ระหว่างนิ้วหัวแม่มือกับ 4 นิ้ว (ห้ามกำแน่น!) สอดโค้งตามแนวมดลูก (AVF/RVF) เพื่อวัดความลึกเป็นเซนติเมตร",
+      "ขยายปากมดลูกด้วย Hegar dilator ตามลำดับหากจำเป็น -> ใช้ Curette ขูดโพรงมดลูกให้ครบทุกผนังตามเข็มนาฬิกาจนได้ความรู้สึก **Uterine cry (สากมือ)** -> แยกเก็บชิ้นเนื้อ Endometrium ใส่ขวดที่ 2 -> ตรวจจุดเลือดออกที่รอยจับ Tenaculum และนำเครื่องมือออก"
+    ],
+    "contraindications_red_flags": [
+      "**Absolute Contraindications**: สัญญาณชีพไม่คงที่ (Unstable V/S) หรือมีการติดเชื้อในอุ้งเชิงกรานที่ยังควบคุมไม่ได้ (Uncontrolled PID/Endometritis)",
+      "**Uterine Perforation (มดลูกทะลุ)**: หากสอด Sound/Dilator/Curette ลึกเกินความยาวมดลูกหรือสูญเสียแรงต้าน -> **หยุดหัตถการทันที!** ประเมิน V/S, เลือดออก, อาการบาดเจ็บลำไส้ และแจ้งสูติแพทย์อาวุโสทันที!",
+      "ภาวะแทรกซ้อนระยะสั้น-ยาว: ตกเลือดมาก, ติดเชื้อ, ขูดออกไม่หมด, Asherman syndrome, Cervical incompetence และ Placenta accreta spectrum ในครรภ์ถัดไป"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางการให้ Prophylactic Antibiotic (เช่น Doxycycline ในกรณีทำแท้ง/ขูดมดลูกทางสูติกรรม) และการเลือกทำ Endometrial sampling (Endocell/Pipelle) แทน Fractional curettage ในผู้ป่วย OPD AUB ตามแนวทาง รพ."
+    ]
   }
 ]

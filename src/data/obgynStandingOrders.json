@@ -436,5 +436,53 @@
     "review_highlights": [
       "ตรวจสอบสูตร Gentamicin (Once-daily 5 mg/kg vs q8h) และระยะเวลาให้ยาปฏิชีวนะหลังคลอด (ปกติหยุดหลังคลอดปกติ หรือให้ต่อ 1 dose หลัง C-section ตามแนวทาง รพ.)"
     ]
+  },
+  {
+    "id": "ob-induction-of-labor",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Bishop Score & Uterine Scar Check!",
+    "title": "Induction of Labor & Cervical Ripening (RTCOG / ACOG 2025)",
+    "subtitle": "Bishop Score, Foley Balloon vs Low-Dose Misoprostol & Tachysystole Rescue",
+    "evidence_basis": "ACOG Cervical Ripening CPG (July 2025), RTCOG Induction CPG & Williams 26e",
+    "source_note": "Y4/OB GYN/Material/RTCOG induction.pdf & ACOG Cervical Ripening July 2025",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยัน **ข้อบ่งชี้การชักนำคลอด**, อายุครรภ์ (GA), ท่าทารก (Vertex), ตำแหน่งรก และคัดกรอง **ข้อห้ามเด็ดขาด** (Placenta previa/Vasa previa, Transverse lie, Cord prolapse, Prior classical C-section / Transmural uterine surgery, Active genital herpes!)",
+      "ประเมิน **Bishop Score** (Dilation, Effacement, Station, Consistency, Position) และติด **NST / Reactive EFM** ก่อนเริ่มยาทุกครั้ง! (Unfavorable cervix -> ทำ **Cervical Ripening** ก่อนเริ่ม Oxytocin)",
+      "**กฎเหล็กความปลอดภัยในแผลผ่าตัดมดลูก (Prior C-section / TOLAC)**: **ห้ามใช้ Misoprostol (PGE1) เด็ดขาด!** เพราะเพิ่มความเสี่ยงมดลูกแตก (Uterine rupture) — เลือกใช้ **Mechanical Foley Balloon Catheter** แทน!"
+    ],
+    "key_labs": [
+      "Pre-induction NST / Continuous EFM (ยืนยันทารกปกติก่อนให้ยา), Obstetric US (ยืนยันท่าทารก, AFI, ตำแหน่งรก, EFW)",
+      "CBC, Blood group & Type/Screen (เตรียมพร้อมห้องคลอด), ตรวจ GBS status & ผล Lab ANC ครบถ้วน"
+    ],
+    "pediatric_dose_caution": [
+      "ความปลอดภัยมารดาและทารก: เฝ้าระวัง **Uterine Tachysystole** (>5 contractions ใน 10 นาที เฉลี่ยใน 30 นาที) ซึ่งลดเลือดไปรกและทำให้เกิด **Fetal Hypoxia / Category II–III FHR**!",
+      "หลังใช้ Misoprostol (PGE1) ก่อนเริ่ม Oxytocin ต้องเว้นระยะอย่างน้อย **4–6 ชั่วโมง** (RTCOG แนะนำระวังการซ้อนฤทธิ์ยา และเตรียมพร้อมผ่าคลอดฉุกเฉินได้ตลอดเวลา)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดและช่องทางให้ **Low-dose Misoprostol** ของห้องคลอด รพ. (ACOG 2025 / RTCOG: 25 mcg PV q3–6h หรือ 25–50 mcg PO q2–4h), ระยะเวลารอก่อนเริ่ม Oxytocin (4–6 ชม.) และสูตรผสม Oxytocin IV drip (เช่น 10 units ใน 1,000 mL เริ่ม 1–2 mU/min) ตามโปรโตคอลสูติฯ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EFM (FHR + Tocometer) อย่างน้อย 30–60 นาทีหลังใส่ Prostaglandin และต่อเนื่องตลอดช่วงให้ Oxytocin IV drip",
+        "Record V/S มารดา, ความถี่-ความแรงการหดรัดตัวมดลูก และตรวจ PV ประเมิน Bishop score / Progress of labor ตามรอบ (หลีกเลี่ยง PV ถี่เกินจำเป็น)"
+      ],
+      "investigations": [
+        "Pre-induction NST, Obstetric US (ท่าทารก/รก/น้ำคร่ำ), CBC, Type & Screen, ทบทวนผล ANC/GBS"
+      ],
+      "fluids_diet": [
+        "เปิด IV access พร้อมใช้งาน; ทานอาหารอ่อน/จิบน้ำใสได้ในระยะ Latency (NPO หากเริ่ม Active labor ความเสี่ยงสูงหรืออาจต้องผ่าคลอด)"
+      ],
+      "medications": [
+        "1) Mechanical Ripening (ปลอดภัยที่สุดเรื่อง Tachysystole & ใช้ได้ใน TOLAC): **Single-balloon Foley catheter** สอดผ่าน Internal os เติม NSS 30–60 mL (ใช้ร่วมกับ Oxytocin หรือ Misoprostol ช่วยย่นเวลาคลอดตาม RTCOG/ACOG 2025)",
+        "2) Pharmacologic Ripening (เฉพาะมดลูกไม่มีแผลผ่าตัด!): **Low-dose Misoprostol (PGE1)** 25 mcg PV หรือ 25–50 mcg PO ตามสูตร รพ. หรือ **Dinoprostone (PGE2)** 0.5 mg gel / 10 mg vaginal insert",
+        "3) Favorable Cervix: **Oxytocin IV infusion** ผ่าน Infusion pump เท่านั้น ปรับเพิ่มช้าๆ ทุก 30–40 นาที จนได้ Adequate contractions (200–250 MVU หรือทุก 2–3 นาที นาน 40–60 วิ)",
+        "4) **Tachysystole Rescue** (หดรัดตัว >5 ครั้ง/10 นาที ร่วมกับ FHR ผิดปกติ): หยุด Oxytocin ทันที / ดึง Dinoprostone insert ออก -> นอนตะแคงซ้าย -> IV Crystalloid bolus -> O2 -> พิจารณา **Terbutaline 0.25 mg SC** ตามคำสั่งสูติแพทย์!"
+      ],
+      "red_flags": [
+        "Category III FHR tracing (Absent variability + Late/Variable decel ซ้ำ หรือ Bradycardia), ปวดท้องรุนแรงฉับพลัน/เลือดออก/ส่วนนำลอยขึ้น (สงสัย **Uterine Rupture**) -> หยุดยากระตุ้นทั้งหมดและเตรียม Emergency C-section ทันที!"
+      ]
+    }
   }
 ]

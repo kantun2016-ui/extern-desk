@@ -54,8 +54,8 @@
     "id": "er-dog-bite",
     "setting": "ER",
     "triage_hint": "ESI 3–4 (PEP & Wound Care)",
-    "title": "Dog / Animal Bite Wound (Rabies PEP, RIG & ATB)",
-    "subtitle": "ล้างแผล, Rabies Vaccine, RIG, Tetanus และ Antibiotic",
+    "title": "Dog / Animal Bite Wound (Rabies PEP, RIG, Tetanus/TIG & ATB)",
+    "subtitle": "ล้างแผล, ตารางนัด Rabies ตาม WHO Cat/ภูมิคุ้มกัน, dT + TIG ตามแผล Clean/Dirty และ ATB",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -69,43 +69,45 @@
       "CBC, Hemoculture เฉพาะกรณีติดเชื้อลุกลาม/มีไข้/ตัดม้าม/ตับแข็ง"
     ],
     "quick_reference": [
-      "WHO Cat I (เลียผิวปกติไม่มีแผล): ล้างน้ำสบู่ ไม่ต้องฉีดวัคซีนหรือ RIG",
-      "WHO Cat II (ถลอกไม่มีเลือด): ล้างแผล + Rabies Vaccine (สูตร TRC-ID 2-2-2-0-2-0 หรือ ESSEN IM 1-1-1-1-1-0)",
-      "WHO Cat III (เลือดออก/ทะลุผิวหนัง/โดนเยื่อเมือก/ค้างคาว): ล้างแผล + Rabies Vaccine + RIG (ERIG หรือ HRIG หาก Skin test ERIG บวก!)"
+      "WHO Cat I (เลียผิวปกติไม่มีแผล): ล้างน้ำสบู่ >=15 นาที — ไม่ต้องฉีดวัคซีนหรือ RIG",
+      "WHO Cat II (ถลอกไม่มีเลือด): ล้างแผล + Rabies Vaccine (ไม่เคยฉีด/<3 เข็ม: TRC-ID Day 0,3,7,28 [2 จุด] หรือ ESSEN IM Day 0,3,7,14,28 | เคยครบ >=3 เข็ม: <=6 เดือน ฉีด Day 0 [1 Visit], >6 เดือน ฉีด Day 0, 3 [2 Visits] — ไม่ต้อง RIG ยกเว้นภูมิบกพร่อง!)",
+      "WHO Cat III (เลือดออก/ทะลุผิว/โดนเยื่อเมือก/ค้างคาว): ล้างแผล + Rabies Vaccine + RIG วันแรก (<= Day 7): ERIG 40 IU/kg หรือ HRIG 20 IU/kg (ไม่ฉีด RIG หากเคยฉีดครบ >=3 เข็มและภูมิปกติ!)",
+      "Tetanus — <3 เข็ม/ไม่ทราบ: Clean wound -> dT 0.5 mL IM ครบ 3 เข็ม (นัด Day 0, 1–2 เดือน, 6–12 เดือน) | Dirty/Bite wound -> dT ครบ 3 เข็ม + TIG ทันที (250 IU IM; เด็ก <7 ปีใช้ 4 IU/kg IM ฉีดคนละข้างกับ dT!)",
+      "Tetanus — เคยครบ >=3 เข็ม: Clean wound -> Booster dT เมื่อเข็มสุดท้าย >10 ปี | Dirty/Bite wound -> Booster dT เมื่อเข็มสุดท้าย >5 ปี (ไม่ต้อง TIG ยกเว้น HIV/ภูมิคุ้มกันบกพร่อง ให้พิจารณา TIG ร่วมเสมอ!)"
     ],
     "pediatric_dose_caution": [
-      "Rabies Vaccine ในเด็กใช้ขนาดเท่าผู้ใหญ่ (ห้ามลดขนาดตามน้ำหนัก!); ฉีด IM ที่ Anterolateral thigh ในเด็กเล็ก <2 ปี (ห้ามฉีดสะโพก!)",
-      "RIG คำนวณตามน้ำหนักตัวเด็กอย่างเคร่งครัด: ERIG 40 IU/kg หรือ HRIG 20 IU/kg (เจือจาง NSS ได้หากแผลหลายจุด แต่ห้ามเกินขนาด max ตามน้ำหนัก!)",
-      "Antibiotic ในเด็ก: Amox-Clav 25–45 mg/kg/day (amoxicillin component) แบ่ง q12h — หลีกเลี่ยง Doxycycline ในเด็ก <8 ปี เว้นแต่ไม่มีทางเลือก"
+      "Rabies Vaccine ในเด็กใช้ขนาดเท่าผู้ใหญ่ (ห้ามลดขนาดตามน้ำหนัก!); ฉีด IM ที่ Anterolateral thigh ในเด็ก <2 ปี (ห้ามฉีดสะโพก!) | RIG คำนวณตามน้ำหนักอย่างเคร่งครัด: ERIG 40 IU/kg หรือ HRIG 20 IU/kg (เจือจาง NSS 2–3 เท่าได้หากไม่พอฉีดทุกแผล แต่ห้ามเกิน Max dose!)",
+      "Tetanus ในเด็ก <7 ปี: ใช้ **DTP / DTaP / DT** แทน dT และขนาด **TIG = 4 IU/kg IM** (อายุ >=7 ปีใช้ 250 IU IM, ทำจากเลือดคนไม่ต้องทำ Skin test แต่ต้องฉีดคนละข้างกับวัคซีน!)",
+      "Antibiotic ในเด็ก: Amox-Clav 25–45 mg/kg/day (amoxicillin component) แบ่ง q12h — หลีกเลี่ยง Doxycycline ในเด็ก <8 ปี"
     ],
     "categories": {
       "monitoring": [
         "สังเกตอาการแพ้รุนแรงหลังฉีด RIG/วัคซีนอย่างน้อย 30 นาที และนัดดูแผลซ้ำใน 24–48 ชม.",
-        "บันทึก Distal neurovascular และ tendon function"
+        "บันทึก Distal neurovascular, tendon function และออกใบนัดฉีดวัคซีน Rabies & dT ให้ครบคอร์ส (พร้อมแจ้งเกณฑ์มาผิดนัด)"
       ],
       "investigations": [
-        "พิจารณา X-ray หากแผลลึกที่มือ/เท้า/ข้อต่อ; CBC/H/C เฉพาะกรณีมีไข้หรือติดเชื้อลุกลาม"
+        "แผลทั่วไปไม่ต้องเจาะ Lab ทุกราย; พิจารณา X-ray หากแผลลึกที่มือ/เท้า/ข้อต่อ; CBC/H/C เฉพาะกรณีมีไข้หรือติดเชื้อลุกลาม"
       ],
       "fluids_diet": [
         "ล้างแผลด้วยน้ำสะอาดและสบู่นาน >=15 นาที + NSS + Povidone-iodine",
         "หลีกเลี่ยง Primary Closure ในแผลเจาะ/มือ/เท้า (ยกเว้นแผลใบหน้า ให้ฉีด RIG รอบแผลก่อนเย็บหลวมๆ)"
       ],
       "medications": [
-        "Rabies Vaccine (ID/IM ตามแนวทางสถานเสาวภา/รพ. เช่น TRC-ID 2-2-2-0-2)",
-        "RIG (WHO Cat III): ERIG 40 IU/kg หรือ HRIG 20 IU/kg ฉีดแทรกรอบแผลให้มากที่สุด ที่เหลือฉีด IM คนละตำแหน่ง/syringe กับวัคซีน",
-        "Tetanus (dT/Td +/- TIG) ตามประวัติวัคซีนและลักษณะแผล",
-        "Prophylactic Antibiotic: Amoxicillin-Clavulanate PO 3–5 วัน (เช็กประวัติแพ้ Penicillin!)",
-        "ข้อห้ามสำคัญ (MDCU 2026): หลีกเลี่ยง Corticosteroids ในผู้สัมผัสโรคพิษสุนัขบ้า เพราะลดการสร้างภูมิคุ้มกัน; หากปริมาณ RIG ไม่พอฉีดทุกแผล ให้เจือจางด้วย NSS ตามอัตราส่วน รพ."
+        "Rabies Vaccine (ไม่เคยฉีด/<3 เข็ม): นัด **TRC-ID 2 จุด (Day 0, 3, 7, 28)** หรือ **ESSEN IM (Day 0, 3, 7, 14, 28)** | เคยฉีดครบ >=3 เข็ม: **<=6 เดือน ฉีด Day 0 (1 Visit)** / **>6 เดือน ฉีด Day 0, 3 (2 Visits)** หรือ ID 4 จุดวันเดียว",
+        "RIG (WHO Cat III ที่ไม่เคยฉีดครบ, หรือ Cat II/III ในผู้ป่วยภูมิบกพร่อง — ให้วันแรก ห้ามเกิน Day 7): **ERIG 40 IU/kg** หรือ **HRIG 20 IU/kg** ฉีดแทรกรอบแผลให้มากที่สุด ที่เหลือฉีด IM คนละข้าง/คนละ Syringe กับวัคซีน",
+        "Tetanus Vaccine (**dT 0.5 mL IM**; เด็ก <7 ปีใช้ DTP/DT): **<3 เข็ม/ไม่ทราบ -> นัด 3 เข็ม (Day 0, 1–2 เดือน, 6–12 เดือน)** | **>=3 เข็ม -> Booster 1 เข็ม** หาก Dirty/Bite wound >5 ปี หรือ Clean wound >10 ปี",
+        "Tetanus Immunoglobulin (**TIG** — ไม่ต้อง Skin test, ฉีดคนละข้างกับ dT): ให้ทันทีใน **Dirty/Bite wound ที่ได้วัคซีน <3 เข็ม/ไม่ทราบ** หรือ **ผู้ป่วย HIV/ภูมิบกพร่องที่มีแผลเสี่ยงบาดทะยัก** -> อายุ >=7 ปี **250 IU IM** | เด็ก <7 ปี **4 IU/kg IM**",
+        "Prophylactic Antibiotic: **Amoxicillin-Clavulanate PO 3–5 วัน** (เช็กแพ้ Penicillin!) + หลีกเลี่ยง Corticosteroids ในผู้สัมผัสโรคพิษสุนัขบ้า!"
       ],
       "red_flags": [
-        "Anaphylaxis หลังฉีด ERIG/วัคซีน -> ฉีด Adrenaline IM ทันที!",
+        "Anaphylaxis หลังฉีด ERIG/วัคซีน -> ฉีด Adrenaline IM ทันที! | Arthus reaction (แขนบวมมากหลัง dT) -> เลื่อน dT ครั้งต่อไปเป็น 10 ปี",
         "แผลทะลุข้อ/เอ็น/เส้นประสาท หรือผู้ป่วยตัดม้าม/ตับแข็งมีไข้ -> Admit & IV ATB + ปรึกษาศัลย์"
       ]
     },
     "source_note": "Y5/ER: -Rabies ant tetanus 2026.pdf & Y4/PED/Material/Rabies book",
     "review_highlights": [
-      "ตรวจสอบอัตราส่วนการเจือจาง RIG (สไลด์ระบุเจือจาง NSS หากไม่พอฉีดทุกแผล) และนโยบาย Skin Test ของ ERIG ของโรงพยาบาลก่อนฉีด",
-      "ตรวจสอบสูตรยาปฏิชีวนะทางเลือกกรณีแพ้ Penicillin และเกณฑ์ Booster ในผู้ที่เคยฉีดวัคซีนครบมาก่อน (<6 เดือน vs >=6 เดือน)"
+      "เกณฑ์มาผิดนัด dT (MDCU 2026): มาก่อนนัด <=4 วันฉีดได้ปกติ | มาก่อนนัด >=5 วัน (เข็ม 2 นับเป็นเข็ม 1 ใหม่, เข็ม 3 นัดเพิ่มอีก 6 เดือน) | มาช้ากว่านัด: ฉีดต่อได้เลยไม่ต้องนับใหม่ แล้วเลื่อนเข็ม 3 ห่างเข็ม 2 อย่างน้อย 6 เดือน",
+      "ตรวจสอบนโยบาย Skin Test ของ ERIG, อัตราการเจือจาง RIG (NSS 2–3 เท่าหากไม่พอฉีดทุกแผล) และสูตรยาปฏิชีวนะทางเลือกกรณีแพ้ Penicillin ของ รพ."
     ],
     "evidence_basis": "WHO Rabies PEP & Thai QSMI/DDC Rabies-Tetanus CPG 2026"
   },

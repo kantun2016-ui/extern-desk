@@ -5,6 +5,7 @@ import erOrdersData from '../data/erStandingOrders.json';
 import pedOrdersData from '../data/pedStandingOrders.json';
 import obgynOrdersData from '../data/obgynStandingOrders.json';
 import ErQuickWorkupBanner from './ErQuickWorkupBanner';
+import RabiesTetanusHelper from './RabiesTetanusHelper';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
 import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
@@ -75,25 +76,21 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     const first = ALL_PROTOCOLS.find((p) => next === 'ALL' || p.setting === next);
     if (first) setSelectedId(first.id);
   };
-
   const toggleItem = (catKey, idx) => {
     setCheckedKeys((prev) => ({ ...prev, [`${protocol.id}:${catKey}:${idx}`]: !prev[`${protocol.id}:${catKey}:${idx}`] }));
     setPendingAllergyConfirm(null);
   };
-
   const selectAllCurrent = (checked) => {
     const next = { ...checkedKeys };
     CATEGORY_META.forEach(({ key }) => (protocol.categories[key] || []).forEach((_, idx) => { next[`${protocol.id}:${key}:${idx}`] = checked; }));
     setCheckedKeys(next);
     setPendingAllergyConfirm(null);
   };
-
   const handleCopyDraft = async () => {
     if (flatSelectedItems.length === 0) return showToast('กรุณาติ๊กเลือกรายการอย่างน้อย 1 รายการก่อนคัดลอก', 'error');
     await copyToClipboard(formatStandingOrderDraft(protocol, selectedItemsByCategory));
     showToast(`คัดลอก Draft Orders (${flatSelectedItems.length} รายการ) แล้ว`);
   };
-
   const handleSend = (forceOverride = false) => {
     if (flatSelectedItems.length === 0) return showToast('กรุณาติ๊กเลือกรายการที่ต้องการส่งเข้าเคสก่อน', 'error');
     if (!effectiveTargetCaseId) return showToast('ยังไม่มีเคสใน Ward Board กรุณาสร้างเคสก่อนส่งงาน', 'error');
@@ -112,7 +109,6 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
           <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • กุมาร • สูติฯ • Ward)</h1>
           <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Pediatric/Fetal Caution, แจ้งเตือนแพ้ยา และค่า CrCl ประจำเคส</p>
         </div>
-
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
           {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
             <button key={id} type="button" id={`orders-filter-${id.toLowerCase()}`} onClick={() => handleSwitchSetting(id)} className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold ${settingFilter === id ? activeCls : 'text-slate-600 hover:text-slate-900'}`}>
@@ -127,7 +123,6 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
           <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Croup, Asthma, Preeclampsia, PPH, Dog bite, Hyperkalemia..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
-
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
@@ -139,6 +134,9 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       </div>
 
       <ErQuickWorkupBanner protocol={protocol} />
+      {protocol.id === 'er-dog-bite' && (
+        <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />
+      )}
 
       <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
@@ -148,7 +146,6 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
             <button type="button" onClick={() => selectAllCurrent(true)} className="text-xs font-semibold text-teal-700 hover:underline ml-1">เลือกทั้งหมด</button>
             <button type="button" onClick={() => selectAllCurrent(false)} className="text-xs font-medium text-slate-500 hover:underline">ล้างที่เลือก</button>
           </div>
-
           <div className="flex flex-wrap items-center gap-2">
             <button type="button" id="btn-copy-standing-draft" onClick={handleCopyDraft} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50">
               <Copy className="w-3.5 h-3.5" /> Copy Draft ({flatSelectedItems.length})
@@ -161,7 +158,6 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
             </button>
           </div>
         </div>
-
         {(targetAllergies.length > 0 || targetRenal?.shortAlert) && (
           <div className={`flex flex-wrap items-center gap-3 text-xs font-semibold ${privacyMask ? 'privacy-blur' : ''}`}>
             {targetAllergies.length > 0 && (
@@ -176,7 +172,6 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
             )}
           </div>
         )}
-
         {pendingAllergyConfirm && (
           <div className="rounded-xl bg-red-50 border border-red-300 p-3 space-y-2 text-xs text-red-900">
             <div className="font-bold flex items-center gap-1.5 text-red-800">

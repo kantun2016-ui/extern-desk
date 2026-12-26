@@ -1,32 +1,35 @@
 import { useState, useMemo } from 'react';
-import { Copy, Send, ShieldAlert, Search, Siren, Baby, HeartHandshake, BedDouble, AlertTriangle } from 'lucide-react';
+import { Copy, Send, ShieldAlert, Search, Siren, Baby, HeartHandshake, BedDouble, AlertTriangle, Eye } from 'lucide-react';
 import wardOrdersData from '../data/standingOrders.json';
 import erOrdersData from '../data/erStandingOrders.json';
 import pedOrdersData from '../data/pedStandingOrders.json';
 import obgynOrdersData from '../data/obgynStandingOrders.json';
+import specialtyOrdersData from '../data/specialtyStandingOrders.json';
 import ErQuickWorkupBanner from './ErQuickWorkupBanner';
 import RabiesTetanusHelper from './RabiesTetanusHelper';
+import OpenFractureHelper from './OpenFractureHelper';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
 import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
 
 const ALL_PROTOCOLS = [
   ...erOrdersData.map((p) => ({ ...p, setting: 'ER' })),
+  ...specialtyOrdersData.map((p) => ({ ...p, setting: 'EYE_ENT' })),
   ...pedOrdersData.map((p) => ({ ...p, setting: 'PED' })),
   ...obgynOrdersData.map((p) => ({ ...p, setting: 'OBGYN' })),
   ...wardOrdersData.map((p) => ({ ...p, setting: 'WARD' })),
 ];
-
 const SETTING_TABS = [
   { id: 'ER', label: `ER (${erOrdersData.length})`, icon: Siren, activeCls: 'bg-rose-600 text-white' },
+  { id: 'EYE_ENT', label: `Eye/ENT (${specialtyOrdersData.length})`, icon: Eye, activeCls: 'bg-violet-600 text-white' },
   { id: 'PED', label: `กุมาร (${pedOrdersData.length})`, icon: Baby, activeCls: 'bg-sky-600 text-white' },
   { id: 'OBGYN', label: `สูติฯ (${obgynOrdersData.length})`, icon: HeartHandshake, activeCls: 'bg-fuchsia-600 text-white' },
   { id: 'WARD', label: `Ward (${wardOrdersData.length})`, icon: BedDouble, activeCls: 'bg-teal-600 text-white' },
   { id: 'ALL', label: `ทั้งหมด (${ALL_PROTOCOLS.length})`, icon: null, activeCls: 'bg-slate-800 text-white' },
 ];
-
 const PILL_ACTIVE_CLS = {
   ER: 'bg-rose-600 text-white border-rose-600',
+  EYE_ENT: 'bg-violet-600 text-white border-violet-600',
   PED: 'bg-sky-600 text-white border-sky-600',
   OBGYN: 'bg-fuchsia-600 text-white border-fuchsia-600',
   WARD: 'bg-teal-600 text-white border-teal-600',
@@ -106,7 +109,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • กุมาร • สูติฯ • Ward)</h1>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
           <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Pediatric/Fetal Caution, แจ้งเตือนแพ้ยา และค่า CrCl ประจำเคส</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
@@ -121,12 +124,12 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Croup, Asthma, Preeclampsia, PPH, Dog bite, Hyperkalemia..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Gustilo, Open fracture, Glaucoma, SSNHL, Epistaxis, Croup, Preeclampsia, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
-              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting}]</span>}
+              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting}]</span>}
               {p.title}
             </button>
           ))}
@@ -134,9 +137,8 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       </div>
 
       <ErQuickWorkupBanner protocol={protocol} />
-      {protocol.id === 'er-dog-bite' && (
-        <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />
-      )}
+      {protocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
+      {protocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
 
       <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">

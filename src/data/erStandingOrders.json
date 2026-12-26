@@ -1302,5 +1302,69 @@
         "Motor/Sensory level ไต่สูงขึ้น (Ascending neurological deficit) หรือ Complete/Incomplete cord compression -> ปรึกษา Ortho Spine / Neurosurg เพื่อ Emergent MRI & Surgical Decompression ทันที!"
       ]
     }
+  },
+  {
+    "id": "er-open-fracture",
+    "title": "Open Fracture Management (Gustilo-Anderson Type I–III)",
+    "subtitle": "Ortho Emergency — Door-to-Antibiotic < 1 ชม. ตาม Gustilo • Tetanus/TIG • Sterile Moist Dressing + Splint • Formal I&D",
+    "triage_hint": "Ortho Emergency — Door-to-ATB < 1 ชม. สำคัญที่สุด!",
+    "evidence_basis": "EAST / OTA Open Fracture Guidelines, ATLS 11th Ed, Gustilo & Anderson (1984), Rockwood & Green's / Campbell's 14e, ตำรา Orthopaedic Trauma (ศรว./BAH)",
+    "source_note": "GoodNotes/MDCU/Y5/ORTHO BAH/-Open Fx.pdf, อ่านเพิ่ม/NLE Ortho Trauma.pdf & Approach in multiple trauma and orthopaedic emergency.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "Primary Survey (ATLS ABCDE) และคุม Active hemorrhage ก่อนเสมอ (Direct pressure → Tourniquet หากเลือดออกรุนแรงคุกคามชีวิต)",
+      "จำแนกความรุนแรงตาม Gustilo-Anderson (ขนาดแผล + พลังงาน + Soft tissue damage + การปนเปื้อน + หลอดเลือด) — จำไว้ว่า Auto Type III ทันทีถ้าเป็น Farmyard/ดิน/น้ำ, High-energy segmental, GSW ความเร็วสูง, Traumatic amputation หรือล่าช้า > 6–8 ชม.!",
+      "ตรวจ Neurovascular status (Pulse, Cap refill, Motor/Sensory, 5 Ps ของ Compartment syndrome, ABI ถ้าชีพจรเบา) ทั้งก่อนและหลัง Splint + ถ่ายรูปแผล 1 ครั้งก่อนปิดผ้าเพื่อลดการเปิดแผลซ้ำ!"
+    ],
+    "key_labs": [
+      "Plain X-ray 2 มุมตั้งฉาก (AP + Lateral) ครอบคลุมข้อเหนือและใต้ต่อจุดหัก (Joint above & joint below)",
+      "CT Angiography (CTA) หากสงสัย Vascular injury (Type IIIC / ABI < 0.9 / ชีพจรหาย — ห้ามล่าช้าถ้า Hard signs ชัดเจนให้เข้า OR ทันที!)",
+      "Pre-op labs: CBC, BUN/Cr (เช็ก CrCl ก่อนให้ Gentamicin!), Electrolytes, Coagulogram, Blood Group / Type & Screen (Crossmatch ใน Type III/polytrauma)"
+    ],
+    "pediatric_dose_caution": [
+      "Cefazolin ในเด็ก: 25–30 mg/kg/dose IV q8h (max 2 g/dose); Gentamicin (Type III): 5–7.5 mg/kg/day IV (เช็ก CrCl); Clindamycin (แพ้ Beta-lactam): 10 mg/kg/dose IV q8h (max 900 mg)",
+      "Tetanus ในเด็ก < 7 ปี: ใช้ DTP/DTaP/DT แทน dT และ TIG 4 IU/kg IM (ใน Dirty wound ที่ได้รับ < 3 เข็มหรือไม่ทราบประวัติ)",
+      "เด็กเล็กอาจบอกอาการปวด compartment syndrome ไม่ได้ — ให้เฝ้าระวัง 3 As (Anxiety, Agitation, increasing Analgesic requirement) และประเมิน Growth plate (Salter-Harris)"
+    ],
+    "quick_reference": [
+      "Gustilo Type I (<1 cm, สะอาด) & Type II (1–10 cm, ปานกลาง): Cefazolin 2 g IV q8h (1 g ถ้าน้ำหนัก <80 kg ตามแนวทาง รพ.) นาน 24 ชม. หลัง I&D | น้ำล้างใน OR: Type I = 3 L, Type II = 6 L",
+      "Gustilo Type IIIA (>10 cm, คลุมกระดูกได้), IIIB (กระดูกโผล่/ต้องทำ Flap), IIIC (เส้นเลือดแดงขาดต้องซ่อม): Cefazolin 2 g IV q8h + Gentamicin 3–5 mg/kg/day IV (หรือ Ceftriaxone 2 g IV q24h / Pip-Tazo ตามแนวทาง รพ.) นาน 48–72 ชม. | น้ำล้างใน OR: 9 L",
+      "ปนเปื้อนดิน/ฟาร์ม/อุจจาระ (Clostridium risk): เพิ่ม Penicillin G Sodium 4 MU IV q4h (หรือ Metronidazole 500 mg IV q8h); จมน้ำจืด/น้ำทะเล (Aeromonas/Vibrio): เพิ่ม Ceftazidime / Ciprofloxacin (+ Doxycycline ในผู้ใหญ่)",
+      "Time-to-Antibiotic (< 1 ชม.) ลดการติดเชื้อได้ดีกว่า Time-to-OR — ห้ามรอผล X-ray หรือรอ Consult ก่อนให้ ATB เข็มแรก!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง ATB ของ รพ. สำหรับ Gustilo Type III (หลาย รพ. เลือก Ceftriaxone 2 g IV q24h หรือ Piperacillin-Tazobactam แทน Cefazolin + Gentamicin เพื่อลดความเสี่ยง Nephrotoxicity โดยเฉพาะในผู้ป่วย CrCl ต่ำ/สูงอายุ)",
+      "ตรวจสอบเกณฑ์ขนาด Cefazolin (1 g vs 2 g IV ตามน้ำหนัก <80 kg หรือ ≥80 kg) และเกณฑ์เวลาเข้าห้องผ่าตัด (EAST/OTA: Type I–II ≤ 24 ชม., Type III ปนเปื้อนมาก/IIIC เร่งด่วนทันที)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, Urine output และ Serial Neurovascular check (Pulse, Cap refill, Motor/Sensory) + อาการ Compartment syndrome (Pain out of proportion, Pain on passive stretch) ทุก 1–2 ชม.",
+        "จัดระดับรยางค์ที่ระดับหัวใจหากสงสัย Compartment syndrome (ห้ามยกสูงเกินระดับหัวใจ!)"
+      ],
+      "investigations": [
+        "ถ่ายภาพแผล (Wound photography) 1 ครั้งก่อนปิดผ้าพันแผล เพื่อส่งต่อทีม Ortho ลดการเปิดแผลซ้ำ (ลดการปนเปื้อนเชื้อใน รพ.)",
+        "Plain X-ray AP + Lateral ครอบคลุม Joint above และ Joint below (± CT หากสงสัย Intra-articular / CTA หากสงสัย Type IIIC)",
+        "Pre-op labs: CBC, BUN/Cr (เช็ก CrCl), Electrolytes, Coag, Type & Screen / Crossmatch, CXR/ECG ตามเกณฑ์ดมยา",
+        "Consult Orthopedics STAT (เพิ่ม Plastic Surgery ใน Type IIIB และ Vascular Surgery STAT ใน Type IIIC)"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมเข้าห้องผ่าตัด Formal Irrigation & Debridement (I&D)",
+        "เปิด IV access 2 เส้น + Balanced Crystalloid (0.9% NSS / LRS) resuscitation ตามการเสียเลือด"
+      ],
+      "medications": [
+        "IV Antibiotics เข็มแรกภายใน 1 ชั่วโมงหลังบาดเจ็บ! (ห้ามรอ X-ray/Consult): Type I–II: Cefazolin 2 g IV q8h (หรือ 1 g หาก <80 kg ตาม รพ.; แพ้ Beta-lactam: Clindamycin 600–900 mg IV q8h หรือ Vancomycin)",
+        "Type IIIA / IIIB / IIIC: Cefazolin 2 g IV q8h + Gentamicin 3–5 mg/kg/day IV (เช็ก CrCl!) — หรือ Ceftriaxone 2 g IV q24h / Pip-Tazo ตามแนวทาง รพ.",
+        "ปนเปื้อนดิน/ฟาร์ม/อุจจาระ/เนื้อตายมาก (Clostridium): เพิ่ม Penicillin G Sodium 4 MU IV q4h (หรือ Metronidazole 500 mg IV q8h)",
+        "Tetanus Prophylaxis (Dirty wound): <3 เข็ม/ไม่ทราบ → dT 0.5 mL IM + TIG 250 IU IM (เด็ก <7 ปี: DTP + TIG 4 IU/kg) ฉีดคนละข้าง; ≥3 เข็ม → กระตุ้น dT หากเข็มล่าสุด >5 ปี",
+        "IV Analgesia (Morphine / Fentanyl / Paracetamol IV — ให้พอคุมปวดแต่ไม่บดบังอาการ Compartment syndrome)",
+        "Wound care ที่ ER: ล้างสิ่งสกปรกชิ้นใหญ่ด้วย Sterile NSS เบาๆ → ปิดด้วย Sterile saline-soaked gauze + Realignment & Splint (ห้ามดันปลายกระดูกกลับเข้าแผล และห้ามเย็บปิดแผลที่ ER!)"
+      ],
+      "red_flags": [
+        "Hard signs ของ Vascular injury (Pulsatile bleeding, Expanding hematoma, Absent distal pulse, Cold/pale limb, ABI < 0.9) → Type IIIC! Consult Vascular + Ortho เข้า OR ทันที (< 6 ชม. warm ischemia)",
+        "Pain out of proportion หรือ Pain on passive stretch → Acute Compartment Syndrome! คลายผ้าพัน/ตัดเฝือกทันที และเตรียม Emergency Fasciotomy (อย่ารอให้ชีพจรหาย!)",
+        "ห้ามดันปลายกระดูกที่โผล่กลับเข้าแผลที่ ER และห้ามล้างแผลซ้ำๆ หลายรอบจนทำให้ Formal I&D ล่าช้า"
+      ]
+    }
   }
 ]

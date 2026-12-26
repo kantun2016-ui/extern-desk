@@ -1,0 +1,425 @@
+[
+  {
+    "id": "eye-aacg",
+    "title": "[Eye] Acute Angle-Closure Glaucoma (AACG — ต้อหินเฉียบพลัน)",
+    "subtitle": "True Ocular Emergency — ลด IOP ทันที (Diamox + Hyperosmotic + Topical) & Break Pupillary Block → LPI ทั้ง 2 ตา",
+    "triage_hint": "Eye Emergency — ลด IOP ทันทีป้องกันตาบอดถาวร",
+    "evidence_basis": "AAO Primary Angle Closure PPP, Wills Eye Manual, Lecture Glaucoma (พล.อ.ต.นพ.ทวีวงศ์ หาญดำรงค์)",
+    "source_note": "GoodNotes/MDCU/Y5/EYE/-Glaucoma for med.student(Ambu.care).pdf & Red Eye.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Classic Triad + Signs: ปวดตา/ปวดศีรษะรุนแรง, ตามัวเห็นแสงสีรุ้ง (halos), คลื่นไส้อาเจียน/หัวใจเต้นช้า, ตาแดง ciliary injection, กระจกตาขุ่นบวม (corneal edema), A/C ตื้น, ม่านตา mid-dilated fixed (ไม่หดต่อแสง)",
+      "วัด VA ทั้ง 2 ตา และวัด IOP (มัก > 40 mmHg) — ห้ามขยายม่านตา! และคัดกรองข้อห้ามยาก่อนให้ (Asthma/COPD/AV block สำหรับ Timolol; แพ้ Sulfa/ไตวายสำหรับ Acetazolamide; DM สำหรับ Oral Glycerine; CHF/CKD สำหรับ IV Mannitol)",
+      "ประเมินตาอีกข้างเสมอ (often narrow occludable angle) — ต้องวางแผนทำ Prophylactic LPI ทั้ง 2 ตา (BE) หลังลดความดันตาได้"
+    ],
+    "key_labs": [
+      "IOP (Goldmann / Tonopen / iCare / Schiotz) ซ้ำทุก 30–60 นาทีหลังให้ยา",
+      "Slit-lamp exam & Gonioscopy (เมื่อกระจกตาใสขึ้น เพื่อยืนยัน closed angle +/- PAS)",
+      "BUN / Cr / Electrolytes (ก่อนให้ IV Mannitol หรือ Acetazolamide ในผู้สูงอายุ/CKD), DTX (ถ้าจะให้ 50% Oral Glycerine)",
+      "ECG (หากมี bradycardia จาก oculocardiac reflex หรือก่อนให้ Beta-blocker eye drop)"
+    ],
+    "pediatric_dose_caution": [
+      "พบ acute angle closure ในเด็กได้จาก secondary causes (ROP, lens subluxation/Marfan, nanophthalmos, uveitis)",
+      "ห้ามใช้ Brimonidine (Alpha-2 agonist) ในเด็ก < 2 ปี (เสี่ยง CNS depression, hypotension, apnea!)",
+      "Acetazolamide ในเด็ก: 5–10 mg/kg/dose PO/IV q6–8h; เมื่อหยอด 0.5% Timolol ให้กดหัวตา (nasolacrimal punctal occlusion) 2 นาทีเพื่อลด systemic absorption"
+    ],
+    "quick_reference": [
+      "One-day STAT (บรรยาย รพ.ไทย): Acetazolamide (Diamox 250 mg) 2 tabs (500 mg) PO stat + 20% Mannitol 250–300 mL (1–2 g/kg) IV drip 30–45 min (หรือ 50% Oral Glycerine 50 mL + น้ำผลไม้ 1:1 PO q6h) + 0.5% Timolol 1 drop stat",
+      "Break pupillary block: หยอด 2% Pilocarpine (มักเริ่มหยอดเมื่อ IOP ลดลงพอที่ iris sphincter ไม่ขาดเลือด เพื่อให้รูม่านตาหดตัวได้; ห้ามใช้ใน lens-induced / uveitic / aqueous misdirection)",
+      "Continue: Diamox 250 mg 1 tab PO q6h + 0.5% Timolol BID + 2% Pilocarpine BE QID + Topical steroid (1% Prednisolone acetate) ลดอักเสบ → Refer จักษุแพทย์ทำ LPI BE"
+    ],
+    "review_highlights": [
+      "ตรวจสอบโปรโตคอลขนาดยาของ รพ. ระหว่าง Oral Acetazolamide 500 mg กับ IV Acetazolamide (กรณีอาเจียนมาก) และเกณฑ์เริ่มหยอด 2% Pilocarpine (ทันที vs รอ 30–60 นาทีหลัง IOP ลด)",
+      "ตรวจเช็กข้อห้าม 50% Oral Glycerine ในผู้ป่วยเบาหวาน (เสี่ยง hyperglycemia/DKA) และ 20% Mannitol ใน CHF/pulmonary edema/anuria"
+    ],
+    "categories": {
+      "monitoring": [
+        "จัดท่านอนหงาย (Supine position — ช่วยให้เลนส์ตาถอยไปด้านหลังเล็กน้อย) ในห้องที่มีแสงสว่างพอเหมาะ",
+        "Record V/S, VA และวัด IOP ซ้ำทุก 30–60 นาที จนกว่า IOP < 25–30 mmHg และอาการปวด/กระจกตาบวมลดลง",
+        "Monitor I/O, volume status และอาการ pulmonary edema ระหว่างให้ IV Mannitol"
+      ],
+      "investigations": [
+        "Visual Acuity (VA) ทั้ง 2 ตา + Penlight exam (A/C depth, pupil size/reaction, corneal clarity)",
+        "Tonometry วัด IOP ทั้ง 2 ตา (baseline และ serial follow-up)",
+        "BUN, Cr, Electrolytes, DTX (ก่อนให้ Mannitol / Acetazolamide / Oral Glycerine) และ ECG หากมี bradycardia",
+        "Consult จักษุแพทย์ด่วนเพื่อ Slit-lamp, Gonioscopy และวางแผน Laser Peripheral Iridotomy (LPI) ทั้ง 2 ตา"
+      ],
+      "fluids_diet": [
+        "เปิด IV access (หากต้องให้ IV Mannitol, IV antiemetic หรือเตรียม LPI/ผ่าตัด); NPO ไว้ก่อนหากอาเจียนมากหรือมีแผนผ่าตัดเร่งด่วน",
+        "จำกัดสารน้ำเกินจำเป็นหากให้ Hyperosmotic agent ในผู้ป่วยสูงอายุหรือโรคหัวใจ"
+      ],
+      "medications": [
+        "Acetazolamide (Diamox 250 mg) 2 tabs (500 mg) PO stat (หรือ 500 mg IV หากอาเจียน) จากนั้น 250 mg PO q6h (ระวังแพ้ Sulfa / CrCl ต่ำ / Hypokalemia)",
+        "20% Mannitol 1–2 g/kg (ทั่วไป 250–300 mL) IV drip over 30–45 min (หลีกเลี่ยงใน CHF/CKD/ICH) — หรือทางเลือก 50% Oral Glycerine 1–1.5 g/kg (~50 mL ผสมน้ำผลไม้ 1:1) PO q6h (ห้ามใน DM)",
+        "0.5% Timolol maleate eye drop 1 drop stat จากนั้น BID (ห้ามใช้ใน Asthma, COPD, Sinus bradycardia, 2nd–3rd degree AV block, Decompensated HF)",
+        "± 0.15%–0.2% Brimonidine eye drop 1 drop stat (ลดการสร้าง aqueous เพิ่มเติม — ห้ามในเด็ก < 2 ปี)",
+        "2% Pilocarpine eye drop 1 drop (เริ่มเมื่อ IOP ลดลง/ม่านตาไม่ขาดเลือด เพื่อ break pupillary block) จากนั้นหยอดทั้ง 2 ตา (BE) QID (ห้ามใช้ใน secondary phacomorphic/uveitic angle closure)",
+        "Topical steroid (1% Prednisolone acetate eye drop 1 drop q1–4h) ลด anterior segment inflammation (ตามคำสั่งจักษุแพทย์)",
+        "Antiemetic (Ondansetron 4 mg IV prn) และ Analgesic (Paracetamol / IV opioid prn) ลดปวดและอาเจียน"
+      ],
+      "red_flags": [
+        "IOP ไม่ลดลงภายใน 1–2 ชม. หรือกระจกตายังขุ่นมาก/VA แย่ลง → Urgent Ophthalmologist สำหรับ Laser Iridoplasty (LIP), Emergency LPI หรือ Filtering surgery",
+        "ห้ามหยอดยาขยายม่านตา (Tropicamide / Phenylephrine / Atropine) ในตาที่สงสัย Angle-closure glaucoma เด็ดขาด",
+        "อาการปวดศีรษะ + อาเจียนในผู้สูงอายุ อาจถูกวินิจฉัยผิดเป็น Migraine หรือ Acute abdomen — ตรวจตาและรูม่านตาเสมอ"
+      ]
+    }
+  },
+  {
+    "id": "eye-chemical-injury",
+    "title": "[Eye] Chemical Eye Injury (สารเคมีเข้าตา — Alkali / Acid Burn)",
+    "subtitle": "TRUE OCULAR EMERGENCY — ล้างตาทันทีก่อนซักประวัติ/ก่อนวัด VA ต่อเนื่อง ≥ 15–30 นาที จน pH 7.0–7.4",
+    "triage_hint": "ESI 1 / True Eye Emergency — ล้างตาทันทีในวินาทีแรก!",
+    "evidence_basis": "AAO / Wills Eye Manual, Duane's Ophthalmology, Ocular Trauma Lecture (นพ.ทวีกิจ นิ่มวรพันธุ์)",
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Acute eye trauma.pdf (Appendix A: Chemical Injury)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เริ่มล้างตา (Immediate Copious Irrigation) ทันทีที่ถึง ER ก่อนซักประวัติละเอียดและก่อนวัด VA — ทุกวินาทีที่ล่าช้าทำให้สารเคมีกัดลึกขึ้น!",
+      "แยก Alkali (ปูนขาว, โซดาไฟ, แอมโมเนีย — เกิด liquefactive necrosis ทะลุลึกและอันตรายกว่ามาก) vs Acid (coagulation necrosis) และขอขวดสารเคมี/MSDS มาดู",
+      "หลังล้างตาเสร็จ ต้องพลิกหนังตาบน-ล่าง (Double eversion) กวาด Conjunctival fornix เอาเศษปูนขาว/อนุภาคสารเคมีออกให้หมด แล้วเช็ก pH ที่ fornix หลังหยุดล้าง 5 นาที (เป้าหมาย pH 7.0–7.4)"
+    ],
+    "key_labs": [
+      "Conjunctival fornix pH (Litmus / pH strip) วัด 5 นาทีหลังหยุดล้างตา — ถ้า pH ยังไม่ 7.0–7.4 ให้ล้างต่อทันที!",
+      "Post-irrigation: Visual Acuity (VA), Fluorescein staining (หา epithelial defect), ตรวจ Limbal ischemia (blanching), Corneal clarity และ IOP",
+      "ประเมินว่ามี Open globe ร่วมด้วยหรือไม่ (กรณีสารเคมีระเบิดใส่ตา)"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กเล็กมักไม่ให้ความร่วมมือและบีบตาแน่น — หยอดยาชา 0.5% Proparacaine/Tetracaine + ใช้ pediatric lid speculum หรือช่วยจับอย่างนุ่มนวลและล้างทันทีด้วย NSS/LR อุ่นเล็กน้อย",
+      "หลีกเลี่ยงการใช้ Atropine เข้มข้นสูงซ้ำๆ ในทารก/เด็กเล็ก (เสี่ยง anticholinergic toxicity); เลือก 0.5%–1% Cyclopentolate ตามจักษุแพทย์ และกดหัวตาหลังหยอด"
+    ],
+    "quick_reference": [
+      "ลำดับที่ 1: หยอดยาชา (Proparacaine/Tetracaine) → ล้างด้วย NSS หรือ Ringer's Lactate ≥ 1–2 ลิตร ต่อเนื่อง 15–30 นาที (ผ่าน IV tubing / Morgan lens)",
+      "ลำดับที่ 2: Evert หนังตาบน-ล่าง + ใช้ cotton swab ชุบ NSS กวาดเศษปูนขาว/ผงเคมีใน fornix ออกให้หมด",
+      "ลำดับที่ 3: รอ 5 นาทีหลังหยุดล้าง → แตะกระดาษวัด pH ที่ lower fornix → ต้องได้ pH 7.0–7.4 (Alkali มักต้องล้างหลายลิตร/หลายชั่วโมง)",
+      "ห้ามใช้สารกรดมาล้างด่าง หรือใช้ด่างมาล้างกรด (เกิดความร้อน exothermic reaction ทำลายตามากขึ้น!)"
+    ],
+    "review_highlights": [
+      "ตรวจเช็กแนวทางจักษุแพทย์ รพ. สำหรับการเริ่ม Topical steroid (ช่วง 7–10 วันแรกเพื่อลดอักเสบ แต่ระวัง corneal melting หลังวันที่ 10), Vitamin C (Ascorbate) และ Doxycycline ในแผลรุนแรง (Roper-Hall / Dua Grade III–IV)"
+    ],
+    "categories": {
+      "monitoring": [
+        "วัด pH ที่ Conjunctival fornix ซ้ำหลังหยุดล้าง 5 นาที และประเมินซ้ำที่ 15–30 นาที (ป้องกัน pH rebound จากเศษด่างที่ซ่อนอยู่)",
+        "ประเมินความรุนแรงหลังล้าง: Corneal haze, Limbal ischemia (blanching เป็นกี่ clock hours), VA และ IOP"
+      ],
+      "investigations": [
+        "pH paper test ที่ conjunctival fornix ทั้ง 2 ตา (เทียบตาข้างดี)",
+        "หลังล้างจน pH ปกติ: วัด VA, Fluorescein staining หา corneal/conjunctival epithelial defect, Slit-lamp หา limbal blanching & anterior chamber reaction"
+      ],
+      "fluids_diet": [
+        "Immediate Continuous Ocular Irrigation ด้วย Sterile NSS หรือ Lactated Ringer's อย่างน้อย 1–2 ลิตร (15–30 นาทีขึ้นไป) จน pH 7.0–7.4",
+        "กรณีรุนแรง/ต้องเข้า OR หรือ Admit ให้ NPO ไว้ก่อนตามคำสั่งจักษุแพทย์"
+      ],
+      "medications": [
+        "Topical anesthetic สำหรับล้างตาที่ ER เท่านั้น: 0.5% Proparacaine หรือ 0.5% Tetracaine 1–2 drops ก่อนล้าง (ห้ามจ่ายกลับบ้าน!)",
+        "Broad-spectrum topical antibiotic: Levofloxacin / Ofloxacin / Moxifloxacin eye drop QID หรือ Erythromycin/Chloramphenicol eye ointment (ป้องกัน secondary infection)",
+        "Cycloplegic: 1% Cyclopentolate หรือ 1% Atropine eye drop (ลดปวดจาก ciliary spasm และป้องกัน posterior synechiae — ห้ามใช้ Phenylephrine เพราะทำให้ vasoconstriction เพิ่ม limbal ischemia!)",
+        "Preservative-free artificial tears หยอดบ่อยๆ (q1–2h) + ยาแก้ปวดชนิดรับประทาน (Paracetamol / NSAIDs)",
+        "Consult จักษุแพทย์พิจารณา Topical steroid (1% Prednisolone acetate ระยะสั้นใน 7–10 วันแรก), Oral Vitamin C / Doxycycline (anti-collagenase) และยาลด IOP หาก IOP สูง"
+      ],
+      "red_flags": [
+        "Alkali burn (ปูนขาว/โซดาไฟ/แอมโมเนีย), Corneal opacity จนมองไม่เห็นม่านตา, หรือ Limbal ischemia (ขอบกระจกตาซีดขาว) → Refer จักษุแพทย์ด่วนที่สุด (Admit)",
+        "ห้ามซักประวัติ/ตรวจตาอย่างละเอียดก่อนล้างตา และห้ามใช้สารเคมีมา neutralize กรด-ด่างในตา",
+        "ห้ามจ่ายยาชาหยอดตากลับบ้าน (พิษต่อกระจกตาและทำให้แผลทะลุ)"
+      ]
+    }
+  },
+  {
+    "id": "eye-open-globe",
+    "title": "[Eye] Ruptured Globe & Penetrating Ocular Injury (ลูกตาแตก/ทะลุ)",
+    "subtitle": "Eye Emergency — Golden Rules: Rigid Shield • ห้ามกด/ห้ามวัด IOP/ห้ามหยอดยา • NPO • IV ATB • Antiemetic • OR ≤ 24 ชม.",
+    "triage_hint": "Eye Emergency — ห้ามกดตาเด็ดขาด / OR ≤ 24 ชม.",
+    "evidence_basis": "Wills Eye Manual, Duane's Ophthalmology, Ocular Trauma Lecture (นพ.ทวีกิจ นิ่มวรพันธุ์)",
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Acute eye trauma.pdf (Section 6: Ruptured Globe & Penetrating Ocular Injury)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "Golden Rules เมื่อสงสัย Open Globe: ห้ามกดตา, ห้ามวัด IOP แบบสัมผัส, ห้ามพลิกหนังตา (evert lid), ห้ามล้างตา, ห้ามหยอด/ป้ายยา Topical ใดๆ และห้ามปิด Pressure patch — หยุดตรวจทันทีที่สงสัยแล้วครอบ Rigid Eye Shield!",
+      "Signs สำคัญ: แผลทะลุกระจกตา/ตาขาว, Uveal/iris prolapse, รูม่านตาเบี้ยว/ทรงหยดน้ำ (teardrop/peaked pupil), 360° hemorrhagic chemosis, A/C ตื้นมากหรือลึกผิดปกติ (posterior scleral rupture), Seidel positive",
+      "ถามเวลาอาหารมื้อสุดท้าย (NPO เตรียม GA), ประวัติโลหะกระเด็น/ค้อนตอก (IOFB → ห้าม MRI!), ประวัติแพ้ยา และประวัติวัคซีนบาดทะยัก"
+    ],
+    "key_labs": [
+      "Thin-cut Non-contrast CT Orbit + Brain (axial & coronal) เพื่อหา rupture site, IOFB, intraocular air และ orbital fracture (ห้ามทำ MRI หากสงสัยโลหะ! ห้ามทำ B-scan กดตา!)",
+      "Pre-op labs: CBC, BUN/Cr, Electrolytes, Coagulogram, Blood group/Type & Screen (ตามเกณฑ์ดมยา)"
+    ],
+    "pediatric_dose_caution": [
+      "IV Antibiotic ในเด็ก (ตามเอกสาร Y5/EYE): Cefazolin 25–50 mg/kg/day แบ่งให้ q8h + Gentamicin 2 mg/kg IV q8h (หรือ Vancomycin + Ceftazidime ตามแนวทาง รพ. และเช็ก CrCl)",
+      "เด็กเล็กมักร้องไห้/เบ่ง ทำให้ intraocular contents ทะลักออก — ให้ IV analgesic/antiemetic อย่างเหมาะสมและลดสิ่งกระตุ้น; ประเมิน Non-accidental trauma (NAT) หากประวัติไม่สอดคล้อง"
+    ],
+    "quick_reference": [
+      "Pre-referral 5 ข้อห้ามพลาด: (1) ครอบ Rigid Eye Shield (2) NPO + ยกหัวสูง 30° (3) IV Broad-spectrum ATB (4) IV Antiemetic + Analgesic (5) Tetanus prophylaxis",
+      "Adult IV ATB (บรรยาย Y5/EYE): Cefazolin 1 g IV q8h + Gentamicin 1.75 mg/kg IV load → 1 mg/kg q8h (ทางเลือกตามแนวทางปัจจุบัน: IV Vancomycin + Ceftazidime หรือ IV Levofloxacin/Moxifloxacin)",
+      "แจ้งทีมวิสัญญีเสมอว่าเป็น Open globe (หลีกเลี่ยง Succinylcholine ที่เพิ่ม IOP) และผ่าตัดซ่อมภายใน ≤ 24 ชม. เพื่อลดความเสี่ยง Endophthalmitis"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร IV Antibiotic ป้องกัน Endophthalmitis ประจำ รพ. (Cefazolin + Gentamicin ตามบรรยาย vs Vancomycin + Ceftazidime หรือ IV Fluoroquinolone ตามแนวทางจักษุปัจจุบัน)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Bed rest ยกหัวสูง 30°–45°, ห้ามไอ/เบ่ง/อาเจียน/ขยี้ตา (ป้องกัน Valsalva ดัน intraocular contents ทะลัก)",
+        "Monitor V/S, Pain score, Nausea/vomiting และแจ้งเตือนทีมดูแลทุกคนว่าห้ามกดตาหรือเปิด shield โดยไม่จำเป็น"
+      ],
+      "investigations": [
+        "บันทึก VA เบื้องต้น (Snellen / CF / HM / PL / NPL) และ Penlight exam เบาที่สุดเท่าที่จำเป็น — หยุดตรวจทันทีเมื่อสงสัย Open globe",
+        "Thin-cut CT Orbit + Brain (non-contrast) คัดกรอง IOFB และ associated head/orbital trauma (ห้าม MRI! ห้าม B-scan!)",
+        "Pre-op labs: CBC, BUN/Cr, Electrolytes, Coag (ตามเกณฑ์ GA)"
+      ],
+      "fluids_diet": [
+        "NPO immediately (บันทึกเวลาอาหารและน้ำมื้อสุดท้าย เตรียม OR repair ภายใน ≤ 24 ชม.)",
+        "Maintenance IV fluid (0.9% NSS / Acetar ตามสถานะสารน้ำ)"
+      ],
+      "medications": [
+        "ครอบ Rigid Eye Shield (ห้ามปิด Pressure patch และห้ามหยอดยา/ป้ายขี้ผึ้งตาใดๆ!)",
+        "Systemic IV Antibiotics STAT (ผู้ใหญ่ตามบรรยาย): Cefazolin 1 g IV q8h + Gentamicin 1.75 mg/kg IV load แล้ว 1 mg/kg IV q8h (หรือทางเลือก IV Vancomycin + Ceftazidime / IV Fluoroquinolone ตามแนวทาง รพ.)",
+        "Antiemetic STAT/PRN: Ondansetron 4 mg IV q8h prn (หรือ Prochlorperazine 10 mg IM q8h ตามบรรยาย) เพื่อป้องกันอาเจียน",
+        "Analgesic / Sedation prn (เช่น Morphine / Fentanyl IV titrate เบาๆ ลดปวดและลดอาการกระสับกระส่าย)",
+        "Tetanus prophylaxis (Dirty wound: dT 0.5 mL IM ± TIG 250 IU IM [เด็ก <7 ปี: DTP + TIG 4 IU/kg] ตามประวัติวัคซีน)"
+      ],
+      "red_flags": [
+        "Proptosis + ตาตึงแข็ง + IOP สูง + RAPD (Retrobulbar hemorrhage / Orbital compartment syndrome) → Emergency Lateral Canthotomy & Cantholysis ทันที (แยกจาก Globe rupture ที่มักมี IOP ต่ำ!)",
+        "ประวัติน่าสงสัย IOFB โลหะแต่ตาดูแดงเล็กน้อย/ไม่ปวด → ส่ง CT Orbit เสมอ ห้ามสั่ง MRI",
+        "Consult จักษุแพทย์ STAT ผ่าตัดซ่อมภายใน ≤ 24 ชม. และเฝ้าระวัง Endophthalmitis / Sympathetic ophthalmia"
+      ]
+    }
+  },
+  {
+    "id": "eye-crao",
+    "title": "[Eye] Central Retinal Artery Occlusion (CRAO — จอตาขาดเลือดเฉียบพลัน)",
+    "subtitle": "Stroke Equivalent Ocular Emergency — Sudden Painless Vision Loss + RAPD + Cherry-Red Spot • R/O GCA & Stroke",
+    "triage_hint": "Stroke Equivalent / Eye Emergency — ประเมินเหมือน Acute Ischemic Stroke",
+    "evidence_basis": "AHA Scientific Statement on CRAO, AAO Retinal Vascular PPP, Common Retinal Disease Lecture 2025",
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Common Retinal Disease lecture 2025.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "CRAO ถือเป็น Acute Ischemic Stroke Equivalent (เสี่ยง Stroke ซ้ำสูงมากในช่วงวัน-สัปดาห์แรก!): ถามเวลา Onset แม่นยำ (Last Known Well) เพื่อประเมิน Stroke window (≤ 4.5 ชม.)",
+      "คัดกรอง Giant Cell Arteritis (GCA / Arteritic CRAO) ในผู้ป่วยอายุ ≥ 50 ปีทุกราย: ปวดขมับ, ปวดกรามเวลาเคี้ยว (jaw claudication), กดเจ็บ temporal artery, ไข้ต่ำ/น้ำหนักลด/ปวดไหล่สะโพก (PMR)",
+      "ตรวจตา: VA มักลดรุนแรง (CF/HM/PL), Swinging flashlight พบ RAPD (Marcus-Gunn pupil) positive, Fundus พบจอตาซีดบวม + Cherry-red spot ที่ fovea"
+    ],
+    "key_labs": [
+      "Non-contrast CT Brain STAT (R/O intracranial hemorrhage / concurrent stroke — เปิด Acute Stroke Protocol ร่วมกับ Neurologist)",
+      "ESR + CRP + CBC (Platelet) STAT ในผู้ป่วยอายุ ≥ 50 ปี เพื่อคัดกรอง Giant Cell Arteritis (GCA)",
+      "12-lead ECG, Blood glucose, Lipid profile, HbA1c, Coagulogram และวางแผน Carotid Doppler U/S + Echocardiogram + Holter (หาแหล่ง Emboli)"
+    ],
+    "pediatric_dose_caution": [
+      "CRAO ในเด็ก/วัยรุ่นพบน้อยมาก — หากพบให้คิดถึง Hypercoagulable state, Vasculitis (SLE/APS), Cardiac emboli, Sickle cell disease, Trauma หรือ Migraine",
+      "ขนาดยา Acetazolamide ในเด็ก (หากจักษุแพทย์สั่ง): 5–10 mg/kg/dose PO/IV; การให้ Thrombolysis ในเด็กต้องตัดสินใจร่วมกันระหว่าง Pediatric Neurologist และ Ophthalmologist เท่านั้น"
+    ],
+    "quick_reference": [
+      "Step 1 (Stroke Protocol): Non-contrast CT Brain STAT + Consult Neurologist & Ophthalmologist (ถ้า onset ≤ 4.5 ชม. และไม่มีข้อห้าม พิจารณา IV Thrombolysis ตามแนวทางสถาบัน)",
+      "Step 2 (R/O GCA ในอายุ ≥ 50 ปี): เจาะ ESR/CRP STAT → ถ้าสงสัย GCA ชัดเจน ให้ IV Methylprednisolone 500–1,000 mg/day ทันทีโดยไม่รอ Biopsy เพื่อป้องกันตาอีกข้างบอด!",
+      "Step 3 (Adjunctive Ocular Lowering — ตามคำสั่งจักษุแพทย์/บรรยาย): Digital ocular massage, Acetazolamide 500 mg PO/IV, 0.5% Timolol eye drop ± Anterior chamber paracentesis (หลักฐานจำกัด ห้ามทำให้ Stroke workup ล่าช้า)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง Stroke Team + จักษุแพทย์ของ รพ. เกี่ยวกับเกณฑ์การให้ IV Thrombolysis (rt-PA / Tenecteplase) ใน Non-arteritic CRAO ภายใน 4.5 ชม.",
+      "มาตรการลด IOP แบบเดิม (Ocular massage, Acetazolamide, Paracentesis, Carbogen) มีหลักฐานฟื้นการมองเห็นจำกัด — ใช้เสริมตามดุลพินิจจักษุแพทย์โดยไม่ชะลอ Stroke/GCA evaluation"
+    ],
+    "categories": {
+      "monitoring": [
+        "เปิด Stroke-equivalent monitoring: V/S, Neuro signs (NIHSS), ECG monitoring (หา Atrial fibrillation), VA & Pupil (RAPD)",
+        "คุม BP ตามแนวทาง Acute Ischemic Stroke (หลีกเลี่ยงการลด BP เร็วเกินไปเพราะลด ocular perfusion pressure!)"
+      ],
+      "investigations": [
+        "Non-contrast CT Brain STAT (และพิจารณา CTA Head & Neck เพื่อดู Carotid stenosis/dissection)",
+        "ESR, CRP, CBC STAT (อายุ ≥ 50 ปี เพื่อ R/O GCA)",
+        "ECG 12-lead, DTX, BUN/Cr, Electrolytes, Coagulogram, Lipid profile, HbA1c",
+        "Consult Ophthalmology + Neurology STAT และวางแผน Carotid Doppler + Echocardiogram"
+      ],
+      "fluids_diet": [
+        "NPO ไว้ก่อนจนกว่าจะประเมินการกลืนและแนวทาง Stroke/Thrombolysis เสร็จ",
+        "0.9% NSS IV maintenance (หลีกเลี่ยง Hypotension/Dehydration)"
+      ],
+      "medications": [
+        "หากสงสัย Giant Cell Arteritis (GCA): Methylprednisolone 500–1,000 mg IV OD × 3 วัน STAT เพื่อป้องกันตาอีกข้างบอด (ไม่ต้องรอผล Temporal artery biopsy!)",
+        "Non-arteritic CRAO onset ≤ 4.5 ชม.: ประสาน Neurologist + จักษุแพทย์ พิจารณา IV Thrombolysis ตามโปรโตคอล รพ.",
+        "Secondary Stroke Prevention (หลัง CT Brain ไม่มีเลือดออก และไม่ได้ให้ Thrombolysis): Antiplatelet (เช่น Aspirin) + High-intensity Statin ตาม Neurologist",
+        "Ocular-lowering adjuncts (ตามคำสั่งจักษุแพทย์/บรรยาย หากมาเร็ว): Acetazolamide 500 mg PO/IV + 0.5% Timolol 1 drop + Digital ocular massage ± Anterior chamber paracentesis โดยจักษุแพทย์"
+      ],
+      "red_flags": [
+        "อายุ ≥ 50 ปี มีปวดขมับ/jaw claudication/ESR-CRP สูง → พลาด GCA ทำให้ตาอีกข้างบอดภายในไม่กี่วัน!",
+        "มีอาการทางระบบประสาทร่วม (อ่อนแรง, พูดไม่ชัด, เดินเซ) → Acute Stroke Code ทันที",
+        "ห้ามลดความดันโลหิตลงอย่างรวดเร็วในผู้ป่วย CRAO เพราะจะทำให้ retinal perfusion แย่ลง"
+      ]
+    }
+  },
+  {
+    "id": "ent-ssnhl",
+    "title": "[ENT] Sudden Sensorineural Hearing Loss (SSNHL — ประสาทหูเสื่อมเฉียบพลัน)",
+    "subtitle": "Otologic Emergency — SNHL ≥ 30 dB ≥ 3 ความถี่ภายใน ≤ 72 ชม. • แยก CHL/Stroke • Systemic/IT Steroid ภายใน 2 สัปดาห์",
+    "triage_hint": "Otologic Emergency — เริ่ม Steroid ยิ่งเร็วยิ่งได้ผล (ภายใน 2 สัปดาห์)",
+    "evidence_basis": "AAO-HNS Clinical Practice Guideline: Sudden Hearing Loss, Bailey's 5e, Scott-Brown's 8e, ตำราหู คอ จมูก 2560",
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/inner ear for med students -.pdf (Sqn.Ldr.Pakaporn, Apr 2026)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยก Conductive Hearing Loss (CHL) ออกก่อนเสมอ: ตรวจ Otoscopy (หาขี้หูอุดตัน, น้ำในหูชั้นกลาง, แก้วหูทะลุ) + Tuning fork 512 Hz (SSNHL: Weber lateralize ไปข้างที่ปกติ, Rinne positive [AC > BC])",
+      "คัดกรอง Central / Brainstem Stroke (AICA infarction): ตรวจ Neuro exam, CN, Cerebellar signs และ HINTS exam (หากมี vertigo ร่วม + focal neuro deficit / skew deviation / bidirectional nystagmus → Stroke Code!)",
+      "ประเมินข้อห้ามและโรคประจำตัวก่อนให้ High-dose Systemic Steroid (เช่น Uncontrolled DM, Severe HT, Active peptic ulcer/GI bleed, Active infection/TB)"
+    ],
+    "key_labs": [
+      "Urgent Pure Tone Audiometry (PTA) เร็วที่สุด (เกณฑ์วินิจฉัย: ลดลง ≥ 30 dB อย่างน้อย 3 ความถี่ติดกัน เกิดภายใน ≤ 72 ชม.)",
+      "MRI Internal Auditory Canal (IAC) with Gadolinium (หรือ ABR) เพื่อ R/O Retrocochlear pathology (Vestibular schwannoma)",
+      "ห้ามส่ง Routine Head CT หรือ Routine broad blood labs (ตาม AAO-HNS CPG) — ส่งเฉพาะเมื่อมีข้อบ่งชี้ เช่น DTX/FBS (ก่อนให้ Steroid), VDRL/FTA-ABS (ถ้าสงสัย Otosyphilis), Autoimmune panel (ถ้าเป็น 2 ข้าง/เป็นซ้ำ)"
+    ],
+    "pediatric_dose_caution": [
+      "SSNHL ในเด็กพบน้อย — ต้องคัดกรอง Congenital/Genetic (Enlarged vestibular aqueduct), Viral labyrinthitis (Mumps/CMV), Post-meningitis, Head trauma และ Ototoxic drugs",
+      "ขนาด Oral Prednisolone ในเด็ก: 1 mg/kg/day (max 60 mg/day) เป็นเวลา 7–14 วันแล้ว taper ภายใต้การดูแลของแพทย์ ENT เด็ก"
+    ],
+    "quick_reference": [
+      "Initial Therapy (< 2 สัปดาห์): Oral Prednisolone 1 mg/kg/day (max 60 mg/day) OD × 7–14 วัน แล้ว taper — หรือ Intratympanic (IT) Steroid หากมีข้อห้ามต่อ Systemic steroid (เช่น Uncontrolled DM)",
+      "Salvage Therapy (2–6 สัปดาห์ หากการได้ยินฟื้นไม่สมบูรณ์หลังตรวจ PTA ซ้ำ): Intratympanic (IT) Steroid (Dexamethasone / Methylprednisolone) ± Hyperbaric Oxygen Therapy (HBOT)",
+      "ไม่แนะนำ (AAO-HNS CPG): ห้ามจ่าย Routine Antivirals, Thrombolytics หรือ Vasodilators ใน Idiopathic SSNHL"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรการลดขนาด (tapering schedule) ของ Oral Prednisolone และเกณฑ์ส่งทำ Intratympanic (IT) Steroid หรือ HBOT ตามแนวทางแผนกโสต ศอ นาสิก ของ รพ.",
+      "ตรวจเช็กว่าผู้ป่วยมี Bilateral sudden HL หรือ Fluctuating HL + Vertigo (คิดถึง Autoimmune inner ear disease / Meniere / Otosyphilis / Stroke)"
+    ],
+    "categories": {
+      "monitoring": [
+        "ติดตามการได้ยินซ้ำด้วย Pure Tone Audiometry (PTA) หลังจบคอร์ส Steroid (หรือที่ 1–2 สัปดาห์ เพื่อพิจารณา Salvage IT Steroid) และที่ 6 เดือน",
+        "Monitor DTX/FBS, Blood pressure และอาการปวดท้อง/GI bleed ระหว่างรับ High-dose Steroid"
+      ],
+      "investigations": [
+        "Otoscopy + 512 Hz Tuning Fork (Weber & Rinne) + Focused Neuro/Cerebellar/HINTS exam (R/O AICA stroke)",
+        "Urgent Pure Tone Audiometry (PTA) + Speech Discrimination Score (SDS) เร็วที่สุด (ภายใน 14 วัน)",
+        "MRI IAC with Gadolinium (หรือ ABR) เพื่อคัดกรอง Vestibular schwannoma / Retrocochlear lesion",
+        "Targeted labs เฉพาะที่มีข้อบ่งชี้: DTX/FBS (baseline ก่อน steroid), VDRL/FTA-ABS (สงสัย Otosyphilis), CBC/ESR/ANA (ถ้า bilateral/fluctuating) — ไม่ส่ง Routine CT brain!"
+      ],
+      "fluids_diet": [
+        "รับประทานอาหารปกติ (แนะนำลดเค็มหากสงสัยร่วมกับ Endolymphatic hydrops/Meniere และคุมอาหารหวานในผู้ป่วย DM ที่ได้ Steroid)"
+      ],
+      "medications": [
+        "Initial Systemic Steroid (< 2 สัปดาห์): Oral Prednisolone 1 mg/kg/day (max 60 mg/day) PO OD หลังอาหารเช้า × 7–14 วัน แล้วค่อยๆ taper (ปรับตามแนวทาง ENT รพ.)",
+        "GI Prophylaxis ระหว่างได้ High-dose Steroid: Omeprazole 20 mg PO OD ac (โดยเฉพาะผู้สูงอายุ/มีประวัติโรคกระเพาะ/ใช้ NSAIDs)",
+        "ทางเลือก / Salvage (กรณีห้ามใช้ Systemic steroid หรือไม่ดีขึ้นใน 2–6 สัปดาห์): Consult ENT ทำ Intratympanic (IT) Dexamethasone / Methylprednisolone injection ± HBOT",
+        "หากสงสัย Otosyphilis (FTA-ABS positive): Penicillin G ตามแนวทาง Neurosyphilis ร่วมกับ Steroid",
+        "หลีกเลี่ยงการสั่ง Routine Antivirals, Vasodilators, Thrombolytics (ไม่พบประโยชน์ตาม AAO-HNS CPG)"
+      ],
+      "red_flags": [
+        "Sudden HL ร่วมกับ Vertigo + Focal neurologic deficits / Ataxia / Diplopia / Skew deviation (HINTS central) → สงสัย AICA / Brainstem Stroke ส่ง Acute Stroke Protocol ทันที!",
+        "Sudden HL ที่เป็นพร้อมกัน 2 ข้าง (Bilateral), เกิดซ้ำๆ, หรือมีประวัติ Trauma/Barotrauma (Perilymph fistula) → Urgent ENT consult",
+        "มาพบแพทย์ล่าช้าเกิน 2 สัปดาห์ → รีบส่ง ENT ประเมิน Salvage IT Steroid ภายใน 6 สัปดาห์"
+      ]
+    }
+  },
+  {
+    "id": "ent-epistaxis",
+    "title": "[ENT] Acute Epistaxis (เลือดกำเดาไหลเฉียบพลัน — Anterior / Posterior)",
+    "subtitle": "ENT Emergency — Direct Pressure 10–15 นาที + Vasoconstrictor → Cautery / Anterior Pack → Posterior Pack (Admit + O2 + ATB)",
+    "triage_hint": "ENT Emergency — คุมเลือด + Airway + Hemodynamics",
+    "evidence_basis": "AAO-HNS Epistaxis CPG 2020, Thai Epistaxis Guideline, Cummings Otolaryngology",
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/Epistaxis-Packing -.pdf (Dr. Siriwimol Nusri, Apr 2026)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน ABCs & Severe Epistaxis criteria (AAO 2020): เลือดออก > 30 นาทีใน 24 ชม., ออกมากทั้งจมูกและปาก, มี signs ของ hypovolemia/syncope/orthostatic, ใช้ยาละลายลิ่มเลือด (Warfarin/DOAC/Antiplatelet), HT/โรคตับ/ไต/เลือดออกง่าย",
+      "แยก Anterior epistaxis (>90%, Kiesselbach plexus/Little area) vs Posterior epistaxis (Woodruff plexus — เลือดไหลลงคอมาก, เป็นทั้ง 2 ข้าง, ไม่หยุดหลัง Anterior packing)",
+      "สวม PPE ครบ (หน้ากาก, แว่นตา/face shield, ถุงมือ) ก่อนตรวจ Anterior rhinoscopy และห้ามให้ผู้ป่วยเงยหน้า (ให้ก้มหน้าเพื่อป้องกันเลือดไหลลงคอ/สำลัก)"
+    ],
+    "key_labs": [
+      "CBC (Hb/Hct, Platelet) — กรณีเลือดออกมาก ซีด หรือมี signs ของ hypovolemia",
+      "PT/INR, aPTT (เฉพาะผู้ป่วยที่ใช้ Warfarin/Anticoagulant, โรคตับ หรือสงสัย Coagulopathy — ไม่ต้องส่งทุกรายในเคสเล็กน้อย)",
+      "Type & Screen / Crossmatch (กรณี Severe/Posterior epistaxis หรือ Hemodynamic instability)"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กพบบ่อยที่สุดจาก Anterior Kiesselbach plexus (แคะจมูก/Allergic rhinitis/URI) — มักหยุดได้ด้วยการก้มหน้าบีบปีกจมูก 10–15 นาที + Vaseline/ATB ointment; ถ้าเป็นข้างเดียวมีน้ำมูกเหม็นให้นึกถึง Foreign body!",
+      "ระวังการพ่น Oxymetazoline/Lidocaine เกินขนาดในเด็กเล็ก (เสี่ยง systemic vasoconstriction/bradycardia/lidocaine toxicity); หากเด็กชายวัยรุ่นมีเลือดกำเดาออกมากเป็นซ้ำ + คัดจมูกข้างเดียว → นึกถึง JNA (Juvenile Nasopharyngeal Angiofibroma — ห้าม Biopsy!)"
+    ],
+    "quick_reference": [
+      "First-line: ก้มหน้า + บีบปีกจมูกส่วนอ่อน (nasal alae) แน่นต่อเนื่อง 10–15 นาที + ประคบเย็นสันจมูก + สั่งเป่าลิ่มเลือดเบาๆ แล้วพ่น 0.05% Oxymetazoline (หรือวางสำลีชุบ 2% Lidocaine + Adrenaline 1:1,000 [9:1])",
+      "เห็นจุดเลือดออกชัด: Chemical cautery (Silver nitrate — ห้ามจี้ทั้ง 2 ข้างของผนังกั้นจมูกพร้อมกัน เสี่ยง Septal perforation!)",
+      "ไม่หยุด → Anterior Nasal Packing (Roll gauze 1/4 นิ้ว ชุบ ATB ointment เรียงจากล่างขึ้นบน / Finger cot / PVA Merocel 8–10 cm) — เช็กคอหลัง pack ว่าไม่มีเลือดไหลลงคอ!",
+      "Posterior Packing (Foley cath No.12–14 ตัดปลาย ใส่ balloon 5–8 mL หรือ Double nasal balloon 10–30 mL): Admit ทุกราย + Head elevate 30–45° + O2 mask 40% + ATB คลุม S. aureus (ป้องกัน TSS)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางการสั่ง Prophylactic Antibiotic ใน Anterior packing ของ รพ. (บรรยาย ENT แนะนำ ATB คลุม S. aureus เพื่อป้องกัน Toxic Shock Syndrome โดยเฉพาะหากคา packing > 48 ชม. หรือ Posterior packing)",
+      "ในผู้ป่วยใช้ Anticoagulant/Antiplatelet: AAO 2020 แนะนำให้ใช้ First-line local control (รวมถึง Resorbable packing) ก่อนพิจารณาหยุดยาหรือให้ Reversal agent (ยกเว้น life-threatening bleeding / supratherapeutic INR)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, BP, SpO2 (ต่อเนื่องในผู้ป่วย Posterior packing เพื่อเฝ้าระวัง hypoxia จาก nasopulmonary reflex)",
+        "ตรวจ Oropharynx หลังทำ Nasal packing เสมอเพื่อยืนยันว่าไม่มีเลือดไหลลงคอ (posterior trickling) และตรวจปลายจมูกไม่ให้สาย Foley กดทับ alar cartilage (ป้องกัน alar necrosis)"
+      ],
+      "investigations": [
+        "Anterior Rhinoscopy (ด้วย headlight, nasal speculum, suction) หาตำแหน่งจุดเลือดออก (Kiesselbach vs posterior)",
+        "CBC, PT/INR, aPTT, BUN/Cr/LFT (ใน Severe epistaxis, ใช้ยาละลายลิ่มเลือด หรือสงสัย bleeding disorder)",
+        "Consult ENT เพื่อ Nasal endoscopy หากเลือดออกซ้ำ หาจุดเลือดออกไม่พบ หรือทำ Posterior packing"
+      ],
+      "fluids_diet": [
+        "IV access + Crystalloid resuscitation (0.9% NSS / LRS) หากมี orthostatic hypotension / tachycardia; เตรียม PRC ถ้า Hb ต่ำ/unstable",
+        "Posterior packing: Admit ทุกราย, นอนยกหัวสูง 30–45° อย่างน้อย 24 ชม., ให้ออกซิเจน (เช่น 40% O2 mask / cannula) เพื่อป้องกัน hypoxia"
+      ],
+      "medications": [
+        "Topical vasoconstrictor / anesthetic: 0.05% Oxymetazoline nasal spray 2 puffs หรือสำลีชุบ 2% Lidocaine + Adrenaline 1:1,000 (สัดส่วน 9:1) อุด 5–10 นาที (ระวัง BP สูง/โรคหัวใจ)",
+        "Topical Tranexamic acid (TXA 500 mg/5 mL) ชุบสำลีวางในโพรงจมูก (ทางเลือกเสริมในเคสใช้ antiplatelet/anticoagulant ตามแนวทาง รพ.)",
+        "Antibiotic ointment เคลือบ packing และทาในจมูกหลังถอด pack เพื่อความชุ่มชื้น",
+        "Prophylactic Oral/IV Antibiotic คลุม S. aureus (กรณีคา Non-absorbable packing นาน / Posterior packing ป้องกัน Toxic Shock Syndrome): เช่น Amox-Clav 875/125 mg PO q12h หรือ Cephalexin 500 mg PO q6h (แพ้ Pen: Clindamycin) ระหว่างคา pack / 7–10 วันตามแนวทาง ENT",
+        "คุม BP อย่างค่อยเป็นค่อยไปหลังคุมอาการปวด/กังวลแล้ว (หลีกเลี่ยงการลด BP เร็วเกินไป); พิจารณา Reversal agent (เช่น Vit K / PCC) เฉพาะกรณี bleeding รุนแรงหรือ INR เกินเกณฑ์มาก"
+      ],
+      "red_flags": [
+        "เลือดยังไหลลงคอมากหลัง Anterior packing → Posterior epistaxis ต้องทำ Posterior packing + Admit + Consult ENT (อาจต้องทำ Sphenopalatine artery ligation หรือ Embolization)",
+        "ห้ามจี้ Silver nitrate ทั้ง 2 ด้านของ Nasal septum ในตำแหน่งตรงข้ามกัน (เสี่ยง Septal necrosis/perforation)",
+        "เด็กชายวัยรุ่นมีเลือดกำเดาออกมากเป็นซ้ำ + คัดจมูกข้างเดียว → สงสัย Juvenile Nasopharyngeal Angiofibroma (JNA) ห้าม Biopsy ในห้องตรวจ!"
+      ]
+    }
+  },
+  {
+    "id": "ent-pta-uao",
+    "title": "[ENT] Peritonsillar Abscess (Quinsy) & Acute Upper Airway Obstruction",
+    "subtitle": "ENT Airway Emergency — Airway First • IV Broad-Spectrum ATB + IV Dexamethasone + Hydration → ENT Aspiration/I&D",
+    "triage_hint": "ENT / Airway Emergency — เฝ้าระวัง Impending UAO & Deep Neck Spread",
+    "evidence_basis": "Cummings Otolaryngology, Bailey's Head & Neck Surgery 5e, MDCU/BAH ENT Lectures (T-A & UAO)",
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/T-A -.pdf & UAO update (3).pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Airway เป็นอันดับแรก! อาการเตือน Impending UAO: Inspiratory/biphasic stridor, Tripod position, น้ำลายไหล (drooling), หายใจใช้กล้ามเนื้อช่วย, ซึม/กระสับกระส่าย, SpO2 ตก → ห้ามบังคับนอนราบและห้ามใช้ไม้กดลิ้นกระตุ้นแรงในเคสสงสัย Epiglottitis!",
+      "Classic Peritonsillar Abscess (PTA): เจ็บคอรุนแรงข้างเดียว, ไข้สูง, เสียงอู้อี้เหมือนอมของร้อน ('hot potato' muffled voice), อ้าปากลำบาก (trismus), กลืนลำบาก/ปวดร้าวไปหู, ตรวจพบต่อมทอนซิลโป่งลงล่างและเข้ากลาง + ลิ้นไก่เอียงไปด้านตรงข้าม",
+      "แยก Deep Neck Infection ลุกลาม (Parapharyngeal / Retropharyngeal abscess, Ludwig angina — บวมแข็งใต้คาง ลิ้นถูกดันยกขึ้น, ปวดคอ/คอแข็ง)"
+    ],
+    "key_labs": [
+      "CBC, BUN/Cr, Electrolytes, Blood culture (กรณีไข้สูง/sepsis/ต้อง admit)",
+      "Film Lateral Neck Soft Tissue (ประเมิน Patency ของ airway, Thumb sign ใน epiglottitis, Prevertebral soft tissue thickening > 7 mm ที่ C2 / > 22 mm ที่ C6 ในผู้ใหญ่)",
+      "CT Neck with IV Contrast (เฉพาะเมื่อ Airway ปลอดภัยแล้ว และสงสัยลุกลามเข้า Parapharyngeal/Retropharyngeal space, Trismus รุนแรงตรวจไม่ได้ หรือไม่ตอบสนองต่อการรักษา)"
+    ],
+    "pediatric_dose_caution": [
+      "ในเด็กเล็กที่มีไข้สูง + Drooling + Stridor + Tripod position ต้องนึกถึง Acute Epiglottitis / Retropharyngeal abscess เสมอ — ห้ามรบกวนเด็ก (ให้พ่อแม่อุ้มในท่านั่ง) ห้ามใช้ไม้กดลิ้นดูคอ และเตรียม Secure Airway ในห้องผ่าตัดร่วมกับ ENT & วิสัญญี!",
+      "Pediatric IV ATB: Ampicillin-Sulbactam 50 mg/kg/dose (ampicillin component) IV q6h (max 3 g/dose) หรือ Ceftriaxone 50–75 mg/kg/day IV + Clindamycin 10 mg/kg/dose IV q8h; Dexamethasone 0.15–0.6 mg/kg IV (max 10 mg)"
+    ],
+    "quick_reference": [
+      "Impending UAO: Upright position + Humidified O2 + เตรียม Difficult Airway / Video laryngoscope / Awake fiberoptic intubation / Emergency Cricothyrotomy หรือ Tracheostomy + ตาม ENT & วิสัญญี STAT",
+      "PTA Definitive Drainage (โดย ENT): Needle aspiration (แยก cellulitis vs abscess) → Intraoral I&D หากได้หนอง (หรือ Quinsy tonsillectomy ในรายไม่ร่วมมือ/เป็นซ้ำ)",
+      "Empiric IV ATB (คลุม GABHS + S. aureus + Oral anaerobes): Ampicillin-Sulbactam 3 g IV q6h หรือ Ceftriaxone 2 g IV q24h + Clindamycin 600–900 mg IV q8h (หรือ Metronidazole 500 mg IV q8h) + Dexamethasone 10 mg IV stat"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางเลือก IV Antibiotic ของ รพ. (Ampicillin-Sulbactam vs Ceftriaxone + Clindamycin/Metronidazole และพิจารณาเพิ่ม Vancomycin หากสงสัย MRSA หรือ Deep neck abscess รุนแรง)",
+      "หากส่งตรวจพบ Infectious Mononucleosis (EBV) ร่วมด้วย ห้ามสั่ง Ampicillin/Amoxicillin เพราะเสี่ยงผื่น morbilliform rash > 90%"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous Pulse Oximetry, V/S, RR, Work of breathing, Stridor และความสามารถในการกลืนน้ำลาย ทุก 15–30 นาทีในช่วงแรก",
+        "จัดท่านั่งศีรษะสูง (Upright / High Fowler's) และวาง Difficult Airway / Tracheostomy set ไว้ใกล้เตียงหากมีอาการ UAO"
+      ],
+      "investigations": [
+        "CBC, BUN/Cr, Electrolytes, DTX, Hemoculture × 2 (ในเคส severe/admit/sepsis)",
+        "ส่งหนองจากการเจาะดูด/I&D ย้อม Gram stain + Aerobic/Anaerobic culture",
+        "Film Lateral Neck (ถ้าปลอดภัย) หรือ CT Neck with Contrast เมื่อ Airway มั่นคงและสงสัย Deep Neck Infection (Parapharyngeal/Retropharyngeal/Ludwig angina)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมหัตถการ Aspiration / I&D หรือ Airway intervention",
+        "IV Fluid Hydration (0.9% NSS / Acetar 100–125 mL/hr ปรับตามภาวะขาดน้ำ เนื่องจากผู้ป่วยมักกลืนน้ำไม่ได้หลายวัน)"
+      ],
+      "medications": [
+        "Empiric IV Antibiotic (คลุม GABHS + S. aureus + Anaerobes): Ampicillin-Sulbactam 3 g IV q6h — หรือ Ceftriaxone 2 g IV q24h + Clindamycin 600–900 mg IV q8h (หรือ Metronidazole 500 mg IV q8h)",
+        "Corticosteroid ลดบวมทางเดินหายใจและลดปวด: Dexamethasone 10 mg IV single dose (หรือ 4–8 mg IV q8h ระยะสั้นในรายบวมมาก/UAO)",
+        "กรณี Stridor/UAO ไม่สมบูรณ์ (Incomplete obstruction): พิจารณา Nebulized Adrenaline (L-epinephrine 1:1,000) + Humidified O2 ระหว่างรอ ENT ประเมิน airway",
+        "IV Analgesia (เช่น Paracetamol IV / Ketorolac / Morphine titrate ระวังกดการหายใจใน UAO!)"
+      ],
+      "red_flags": [
+        "Stridor รุนแรงขึ้น, Drooling, พูดไม่ได้, Cyanosis, ซึม/กระสับกระส่าย → Impending Complete UAO! ห้ามส่งไปทำ CT Scan เด็ดขาด — Secure Airway ทันที (ENT + วิสัญญี)",
+        "บวมแข็งใต้คาง 2 ข้าง + ลิ้นถูกดันยก (Ludwig angina) หรือ ปวดคอ/คอแข็ง/เจ็บหน้าอก (Descending mediastinitis) → Urgent CT (เมื่อ airway ปลอดภัย) + IV Broad-spectrum ATB + Surgical drainage",
+        "หากให้ยาแก้ปวดกลุ่ม Opioid ในผู้ป่วย UAO ต้องระวังภาวะกดการหายใจอย่างยิ่ง"
+      ]
+    }
+  }
+]

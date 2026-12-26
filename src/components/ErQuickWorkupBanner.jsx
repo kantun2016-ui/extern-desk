@@ -25,6 +25,14 @@ const THEME = {
     title: 'OB-GYN Rapid Workup — สิ่งที่ต้องดู, Lab สำคัญ & Maternal-Fetal Caution',
     cautionTitle: 'Maternal-Fetal & Neonatal Caution (ความปลอดภัยมารดาและทารก)',
   },
+  EYE_ENT: {
+    border: 'border-violet-200',
+    headerBg: 'bg-violet-50 border-violet-200 text-violet-900',
+    badgeBg: 'bg-violet-600 text-white',
+    icon: Eye,
+    title: 'Eye / ENT Emergency & Rapid Workup — สิ่งที่ต้องดู, Workup สำคัญ & Pediatric Caution',
+    cautionTitle: 'Pediatric & Specialty Caution (ข้อควรระวังในเด็กและหัตถการเฉพาะทาง)',
+  },
   WARD: {
     border: 'border-teal-200',
     headerBg: 'bg-teal-50 border-teal-200 text-teal-900',

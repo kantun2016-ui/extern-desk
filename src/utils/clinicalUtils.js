@@ -1,4 +1,4 @@
-// Clinical helpers: CKD-EPI 2021 eGFR, Allergy Cross-Check, Task Time Parsing
+// Clinical helpers: Auto Cockcroft-Gault CrCl & Renal Alerts, Allergy Cross-Check, Task Time Parsing
 
 export function parseAgeSex(ageSexStr) {
   if (!ageSexStr) return { age: null, sex: null };
@@ -10,22 +10,48 @@ export function parseAgeSex(ageSexStr) {
   };
 }
 
-// CKD-EPI 2021 race-free creatinine equation (reference estimation only)
-export function estimateEgfrFromCr(creatinine, ageSexStr) {
-  const scr = Number(creatinine);
-  const { age, sex } = parseAgeSex(ageSexStr);
-  if (!Number.isFinite(scr) || scr <= 0 || !age || age < 18 || !sex) {
+// Automatic Cockcroft-Gault CrCl (mL/min) for every case
+export function calculateCaseCrCl(caseItem) {
+  if (!caseItem) return null;
+  const scr = Number(caseItem.creatinine);
+  const wt = Number(caseItem.weightKg);
+  const { age, sex } = parseAgeSex(caseItem.ageSex);
+  if (!Number.isFinite(scr) || scr <= 0 || !Number.isFinite(wt) || wt <= 0 || !age || age < 15) {
     return null;
   }
-  const isFemale = sex === 'F';
-  const kappa = isFemale ? 0.7 : 0.9;
-  const alpha = isFemale ? -0.241 : -0.302;
-  const ratio = scr / kappa;
-  const minPart = Math.pow(Math.min(ratio, 1), alpha);
-  const maxPart = Math.pow(Math.max(ratio, 1), -1.2);
-  const sexFactor = isFemale ? 1.012 : 1.0;
-  const egfr = 142 * minPart * maxPart * Math.pow(0.9938, age) * sexFactor;
-  return Math.round(egfr);
+  const base = ((140 - age) * wt) / (72 * scr);
+  const factor = sex === 'F' ? 0.85 : 1.0;
+  return Number((base * factor).toFixed(1));
+}
+
+export function evaluateCaseRenalAlert(crcl) {
+  if (crcl === null || crcl === undefined || !Number.isFinite(crcl)) return null;
+  if (crcl < 15) {
+    return {
+      severity: 'critical',
+      badge: `CrCl ${crcl} mL/min (รุนแรง <15)`,
+      shortAlert: 'หลีกเลี่ยง Enoxaparin, NSAIDs, Metformin, KCl (หากปัสสาวะน้อย); ปรับขนาดยาปฏิชีวนะและปรึกษาเภสัชกรทุกตัว',
+    };
+  }
+  if (crcl < 30) {
+    return {
+      severity: 'high',
+      badge: `CrCl ${crcl} mL/min (ปรับยา <30)`,
+      shortAlert: 'ปรับยาไต: Enoxaparin ลดเป็น OD, ปรับ Pip-Tazo/Amox-Clav/Meropenem, หลีกเลี่ยง NSAIDs/Metformin, ระวัง KCl & Insulin Hypoglycemia',
+    };
+  }
+  if (crcl < 60) {
+    return {
+      severity: 'caution',
+      badge: `CrCl ${crcl} mL/min (เฝ้าระวัง <60)`,
+      shortAlert: 'เช็กเกณฑ์ปรับยาไต (Pip-Tazo หาก <40, ลด Insulin หาก <=45, หลีกเลี่ยงยา Nephrotoxic เช่น NSAIDs/Aminoglycosides)',
+    };
+  }
+  return {
+    severity: 'normal',
+    badge: `CrCl ${crcl} mL/min`,
+    shortAlert: null,
+  };
 }
 
 const ALLERGY_GROUPS = [
@@ -63,7 +89,7 @@ const ALLERGY_GROUPS = [
     triggers: ['furosemide', 'sulfa', 'sulfonamide', 'lasix'],
     directMatches: ['furosemide', 'lasix', 'sulfamethoxazole', 'bactrim'],
     cautionMatches: ['loop diuretic'],
-    note: 'ประวัติแพ้ Furosemide / Sulfa (ตรวจสอบ cross-reactivity)',
+    note: 'ประวัติแพ้ Furosemide / Sulfa',
   },
   {
     triggers: ['heparin', 'enoxaparin', 'lmwh', 'hit'],
@@ -101,47 +127,28 @@ export function checkAllergyConflict(allergiesInput, targetText) {
   for (const allergy of allergies) {
     const aLower = allergy.toLowerCase();
     if (aLower.length >= 3 && haystack.includes(aLower)) {
-      return {
-        severity: 'high',
-        allergy,
-        reason: `ตรงกับประวัติแพ้ "${allergy}" โดยตรง`,
-      };
+      return { severity: 'high', allergy, reason: `ตรงกับประวัติแพ้ "${allergy}" โดยตรง` };
     }
-
     for (const group of ALLERGY_GROUPS) {
       const matchesTrigger = group.triggers.some((t) => aLower.includes(t) || t.includes(aLower));
       if (!matchesTrigger) continue;
-
       if (group.directMatches.some((m) => haystack.includes(m))) {
-        return {
-          severity: 'high',
-          allergy,
-          reason: `${group.note} (${allergy}) — ห้ามใช้หากแพ้รุนแรง`,
-        };
+        return { severity: 'high', allergy, reason: `${group.note} (${allergy}) — ห้ามใช้หากแพ้รุนแรง` };
       }
       if (group.cautionMatches.some((m) => haystack.includes(m))) {
-        return {
-          severity: 'caution',
-          allergy,
-          reason: `ระวัง Cross-reactivity จากประวัติแพ้ "${allergy}" — ตรวจสอบลักษณะผื่น/ความรุนแรงก่อนให้`,
-        };
+        return { severity: 'caution', allergy, reason: `ระวัง Cross-reactivity จากประวัติแพ้ "${allergy}" — ตรวจสอบก่อนให้` };
       }
     }
   }
-
   return null;
 }
 
 export function parseTaskWithTime(rawText, explicitDueTime = '') {
   const trimmed = String(rawText || '').trim();
-  if (explicitDueTime) {
-    return { text: trimmed, dueTime: explicitDueTime };
-  }
+  if (explicitDueTime) return { text: trimmed, dueTime: explicitDueTime };
   const timeMatch = trimmed.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
   if (timeMatch) {
-    const hh = timeMatch[1].padStart(2, '0');
-    const mm = timeMatch[2];
-    return { text: trimmed, dueTime: `${hh}:${mm}` };
+    return { text: trimmed, dueTime: `${timeMatch[1].padStart(2, '0')}:${timeMatch[2]}` };
   }
   return { text: trimmed, dueTime: '' };
 }
@@ -151,14 +158,7 @@ export function sortAllWardTasks(cases) {
   cases.forEach((c) => {
     (c.tasks || []).forEach((t) => {
       if (!t.done) {
-        flat.push({
-          ...t,
-          caseId: c.id,
-          caseCode: c.code,
-          ward: c.ward,
-          bed: c.bed,
-          priority: c.priority,
-        });
+        flat.push({ ...t, caseId: c.id, caseCode: c.code, ward: c.ward, bed: c.bed, priority: c.priority });
       }
     });
   });
@@ -177,4 +177,25 @@ export function sortAllWardTasks(cases) {
   });
 }
 
-export const HIGH_ALERT_DRUG_IDS = new Set(['enoxaparin', 'kcl', 'regular-insulin']);
+export function getAllSoapDays(caseItem) {
+  const todayDate = (caseItem.updatedAt || new Date().toISOString()).slice(0, 10);
+  const current = caseItem.soap || { s: '', o: '', a: '', p: '' };
+  const history = Array.isArray(caseItem.soapHistory)
+    ? caseItem.soapHistory
+    : caseItem.previousSoap
+      ? [{ date: caseItem.previousSoapDate || 'วันก่อนหน้า', ...caseItem.previousSoap }]
+      : [];
+
+  return [
+    { date: todayDate, label: `วันนี้ (${todayDate})`, isToday: true, ...current },
+    ...history.map((h, idx) => ({
+      date: h.date || `Day -${idx + 1}`,
+      label: h.date || `วันก่อนหน้า #${idx + 1}`,
+      isToday: false,
+      s: h.s || '',
+      o: h.o || '',
+      a: h.a || '',
+      p: h.p || '',
+    })),
+  ];
+}

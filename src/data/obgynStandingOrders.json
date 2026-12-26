@@ -1,0 +1,390 @@
+[
+  {
+    "id": "ob-preeclampsia",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • High-Alert (MgSO4)",
+    "title": "Preeclampsia with Severe Features / Eclampsia",
+    "subtitle": "MgSO4 Seizure Prophylaxis, Acute BP Control & Delivery Plan",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Severe Features: BP >=160/110 (ซ้ำห่าง 15 นาที), Plt <100,000, Cr >1.1 (หรือเพิ่ม 2 เท่า), AST/ALT >=2x, ปวดใต้ลิ้นปี่/RUQ, ปวดหัวรุนแรงไม่หาย, ตาพร่า, Pulmonary edema",
+      "ประเมินสุขภาพทารกในครรภ์ทันที (FHR / NST / Ultrasound) และอายุครรภ์ (GA) เพื่อวางแผนคลอด +/- Antenatal Steroid"
+    ],
+    "key_labs": [
+      "CBC (เน้น Platelet & Hct), BUN, Cr, Electrolytes, LFT (AST, ALT), LDH, Uric acid, Coagulogram (หากสงสัย HELLP/DIC)",
+      "Urine Protein / Creatinine ratio (UPCR) หรือ Urine dipstick"
+    ],
+    "pediatric_dose_caution": [
+      "ความปลอดภัยทารก (Fetal/Neonatal Caution): ห้ามลด BP มารดาเร็วเกินไป (Target 140–150 / 90–100 mmHg เพื่อไม่ให้เลือดไปรกตกจนเกิด Fetal distress!)",
+      "ห้ามใช้ ACEi/ARB ในหญิงตั้งครรภ์เด็ดขาด (Teratogenic!); หากมารดาได้รับ MgSO4 ก่อนคลอด ให้แจ้งกุมารแพทย์เฝ้าระวัง Neonatal hypotonia/respiratory depression หลังคลอด และให้ Antenatal Steroid หาก GA <34 wks"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S q15–30min (ระหว่างคุม BP) + Continuous FHR monitoring (EFM)",
+        "MgSO4 Toxicity Monitoring q1–2h: **DTR (Patellar reflex ต้องมี!), RR >=14–16/min, Urine output >=30 mL/hr** — เตรียม 10% Calcium Gluconate 1 g IV ไว้ข้างเตียงเสมอ!"
+      ],
+      "investigations": [
+        "CBC (Plt), BUN, Cr, LFT (AST/ALT), LDH, Coagulogram, UPCR และ NST/Fetal US"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมคลอด/ผ่าตัดคลอด; จำกัดสารน้ำรวม (~80 mL/hr) ป้องกัน Pulmonary edema!"
+      ],
+      "medications": [
+        "MgSO4 ป้องกัน/รักษาชัก (ตามสูตร รพ.): Loading 4–6 g IV drip ใน 20–30 นาที ตามด้วย Maintenance 1–2 g/hr IV infusion (ลด/ระวังใน Cr สูง!)",
+        "Acute Severe HTN (BP >=160/110): IV Labetalol, IV Hydralazine หรือ PO Immediate-release Nifedipine ตามแนวทาง ACOG/รพ. (เป้าหมาย 140–150/90–100)",
+        "หาก GA 24–34 wks และอาการคงที่พอรอได้: Antenatal Dexamethasone 6 mg IM q12h x 4 doses (หรือ Betamethasone)"
+      ],
+      "red_flags": [
+        "DTR หาย, RR <12–14/min, UO <30 mL/hr -> สงสัย **MgSO4 Toxicity** หยุด MgSO4 ทันทีและให้ 10% Calcium Gluconate 10 mL IV ช้าๆ!",
+        "ชัก (Eclampsia), BP คุมไม่ได้, Pulmonary edema, Abruption, หรือ Fetal distress -> Activate Emergency Delivery ทันที"
+      ]
+    }
+  },
+  {
+    "id": "ob-pph",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • ESI 1 (4Ts Emergency)",
+    "title": "Postpartum Hemorrhage (PPH — 4Ts)",
+    "subtitle": "Uterine Massage, Oxytocin, TXA <=3 hr & Second-Line Uterotonics",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินเลือดออก >=500 mL (คลอดปกติ) / >=1,000 mL (ผ่าคลอด) หรือมีอาการช็อก + กดนวดมดลูก (Bimanual massage) และใส่ Foley สวนปัสสาวะทันที!",
+      "ไล่เช็ก **4Ts**: **Tone** (มดลูกไม่หดรัดตัว — พบบ่อยสุด!), **Tissue** (รกค้าง), **Trauma** (ฉีกขาดช่องคลอด/ปากมดลูก/มดลูกแตก), **Thrombin** (Coagulopathy)"
+    ],
+    "key_labs": [
+      "Type & Crossmatch (จอง PRC/FFP/Cryo หรือ Activate MTP ทันที!)",
+      "CBC (Hct/Hb/Plt), Coagulogram (PT/INR, aPTT, **Fibrinogen** — ควร >200 mg/dL ในหญิงตั้งครรภ์!), VBG/Lactate"
+    ],
+    "pediatric_dose_caution": [
+      "ข้อควรระวังยาในมารดาให้นมบุตร/โรคร่วม: **ห้ามให้ Methylergonovine (Methergin) ในผู้ป่วย Preeclampsia/HTN** (BP พุ่งเสี่ยง Stroke!) และ **ห้ามให้ Carboprost (PGF2a) ในผู้ป่วย Asthma** (Bronchospasm รุนแรง!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q5–15min, ตวงปริมาณเลือดออกจริง (Quantitative blood loss), คลำความแข็งมดลูก และ Strict I/O (Foley)"
+      ],
+      "investigations": [
+        "Type & Crossmatch, CBC, Coagulogram + Fibrinogen, VBG/Lactate"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมหัตถการ/OR, เปิด Large-bore IV 2 เส้น (No. 16–18G), Warmed crystalloid + Blood transfusion"
+      ],
+      "medications": [
+        "1st-line Uterotonic: Oxytocin IV infusion (เช่น 20–40 units ใน 1,000 mL isotonic ตามสูตร รพ. — ห้าม IV push เร็วเสี่ยง BP ตก!)",
+        "Tranexamic Acid (TXA) 1 g IV ช้าๆ ใน 10 นาที (ให้เร็วที่สุดภายใน 3 ชม.หลังคลอด! ซ้ำได้ 1 ครั้งใน 30 นาทีหากยังไหล)",
+        "2nd-line Uterotonics (ตรวจข้อห้ามก่อน!): Methylergonovine 0.2 mg IM (ห้ามใน HTN!), Misoprostol 800–1,000 mcg PR/SL, หรือ Carboprost 250 mcg IM (ห้ามใน Asthma!)"
+      ],
+      "red_flags": [
+        "เลือดออกไม่หยุดหลัง Uterotonics -> เตรียม Intrauterine Balloon Tamponade (Bakri), B-Lynch suture / OR Hysterectomy และ Massive Transfusion ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "ob-preterm-labor",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • GA 24–36+6 wks",
+    "title": "Preterm Labor (เจ็บครรภ์คลอดก่อนกำหนด)",
+    "subtitle": "Antenatal Steroid, 48h Tocolysis & MgSO4 Neuroprotection",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยัน GA แม่นยำ, Regular uterine contractions + Cervical change และคัดกรองข้อห้าม Tocolysis (Chorioamnionitis, Abruption, Severe preeclampsia, Fetal distress, GA >=34 wks)",
+      "ประเมิน FHR/NST และแยกภาวะน้ำเดิน (PPROM)"
+    ],
+    "key_labs": [
+      "UA + Urine C/S (UTI เป็นสาเหตุกระตุ้นที่พบบ่อย!), CBC, Vaginal swab (GBS culture ตามแนวทาง รพ.)",
+      "Obstetric Ultrasound (ประเมิน EFW, ท่าทารก, น้ำคร่ำ, ตำแหน่งรก, Cervical length)"
+    ],
+    "pediatric_dose_caution": [
+      "เป้าหมายหลักเพื่อทารก: 1) **Antenatal Corticosteroid** (GA 24–34 wks) ลด RDS/IVH ในทารก, 2) **MgSO4 Neuroprotection** (GA <32 wks) ลด Cerebral palsy, 3) ห้ามให้ Indomethacin ที่ GA >=32 wks (เสี่ยง Premature closure of PDA & Oligohydramnios!)",
+      "แจ้งทีมกุมารแพทย์/NICU ล่วงหน้าหากมีโอกาสคลอดก่อนกำหนด"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EFM (FHR + Tocometer), V/S มารดา q1–4h (เฝ้าระวัง Tachycardia/Pulmonary edema จาก Beta-agonist หรือ BP ตกจาก Nifedipine)"
+      ],
+      "investigations": [
+        "UA + Urine C/S, CBC, GBS swab, Obstetric Ultrasound"
+      ],
+      "fluids_diet": [
+        "Bed rest/ลดกิจกรรม, Hydration พอเหมาะ (หลีกเลี่ยงการโหลดสารน้ำมากเกินไปเมื่อให้ Tocolytic เสี่ยง Pulmonary edema)"
+      ],
+      "medications": [
+        "Antenatal Steroid (GA 24–34 wks): Dexamethasone 6 mg IM q12h x 4 doses (หรือ Betamethasone 12 mg IM q24h x 2 doses)",
+        "Tocolysis 48 ชม. (เพื่อให้ Steroid ออกฤทธิ์): เช่น Nifedipine PO loading/maintenance หรือ Terbutaline ตามสูตร รพ. (ห้ามใช้ร่วมกันหลายตัวที่เสี่ยง Pulmonary edema!)",
+        "MgSO4 for Fetal Neuroprotection (หาก GA <32 wks และคาดว่าจะคลอดภายใน 24 ชม.) + GBS IV Prophylaxis (Penicillin G / Ampicillin) เมื่อเข้าสู่ Active labor"
+      ],
+      "red_flags": [
+        "ไข้/กดเจ็บมดลูก/Fetal tachycardia (Chorioamnionitis), เลือดออกมาก, หรือ Fetal distress -> หยุด Tocolytic ทันทีและให้คลอด!"
+      ]
+    }
+  },
+  {
+    "id": "ob-pprom",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Sterile Speculum ONLY",
+    "title": "PPROM / PROM (ถุงน้ำคร่ำแตกก่อนเจ็บครรภ์)",
+    "subtitle": "Avoid Digital PV, Latency ATB & Antenatal Steroid",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ห้ามตรวจภายในด้วยนิ้ว (Digital PV)!** ใช้ Sterile Speculum Exam เท่านั้น (ดู Pooling, Nitrazine paper สีน้ำเงิน, Fern test, ประเมินปากมดลูกด้วยตา)",
+      "ยืนยัน GA, ท่าทารก, Cord prolapse (เช็ก FHR ทันที!) และคัดกรอง Chorioamnionitis"
+    ],
+    "key_labs": [
+      "Pooling / Nitrazine / Fern test, GBS swab, CBC (ติดตาม WBC), UA",
+      "Obstetric Ultrasound (ดู AFI/DVP, EFW, ท่าทารก)"
+    ],
+    "pediatric_dose_caution": [
+      "Latency Antibiotic ใน PPROM <34 wks ช่วยยืดอายุครรภ์และลด Neonatal sepsis — **ห้ามใช้ Amoxicillin-Clavulanate** ใน PPROM (เพิ่มความเสี่ยง **Necrotizing Enterocolitis (NEC)** ในทารกแรกเกิด!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + BT q4h (เฝ้าระวังไข้/Chorioamnionitis), NST/FHR วันละ 1–2 ครั้ง และสังเกตกลิ่น/สีน้ำคร่ำ"
+      ],
+      "investigations": [
+        "Sterile speculum (Pooling/Fern/Nitrazine), GBS swab, CBC, UA, Obstetric US"
+      ],
+      "fluids_diet": [
+        "Admit สังเกตอาการใน รพ. (หาก GA <34 wks และไม่มีข้อบ่งชี้คลอดด่วน)"
+      ],
+      "medications": [
+        "Latency Antibiotics (PPROM <34 wks): IV Ampicillin 2 g q6h x 48h ตามด้วย PO Amoxicillin + Erythromycin/Azithromycin รวม 7 วันตามสูตร รพ. (ห้าม Amox-Clav!)",
+        "Antenatal Corticosteroid (GA 24–34 wks) + พิจารณา MgSO4 Neuroprotection หาก GA <32 wks และกำลังจะคลอด",
+        "PROM >=37 wks: พิจารณา Induction of labor (Oxytocin) + GBS prophylaxis หากมีข้อบ่งชี้"
+      ],
+      "red_flags": [
+        "Cord prolapse (FHR drop ทันทีหลังน้ำเดิน!), Chorioamnionitis, Abruption -> Emergency Delivery ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "ob-ectopic",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN / ER • ESI 1–2",
+    "title": "Ruptured Ectopic Pregnancy",
+    "subtitle": "Stat UPT, Resuscitation, FAST/TVUS & Emergency OR",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "หญิงวัยเจริญพันธุ์ปวดท้องน้อย/ขาดประจำเดือน/เลือดออก/หน้ามืด -> เจาะ UPT ทันทีและประเมิน Hemorrhagic shock!",
+      "ทำ Bedside FAST / Transvaginal Ultrasound (ดู Free fluid ใน Cul-de-sac / Morison pouch และไม่พบถุงการตั้งครรภ์ในโพรงมดลูก)"
+    ],
+    "key_labs": [
+      "Stat UPT + Quantitative Serum Beta-hCG",
+      "CBC (Hct/Hb), Type & Crossmatch (จอง PRC ทันที), Coagulogram, Blood group & Rh (ให้ Anti-D หาก Rh negative!)"
+    ],
+    "pediatric_dose_caution": [
+      "ในผู้ป่วยวัยรุ่นตั้งครรภ์นอกมดลูก: ดูแลความลับ/ผู้ปกครองตามกฎหมายและนโยบาย รพ., คำนวณสารน้ำ/เลือดตามน้ำหนักตัว และอย่าลืม Anti-D immunoglobulin หากมารดา Rh negative"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, BP q5–15min, ประเมินอาการปวดไหล่/หน้าท้องตึง และ Strict I/O"
+      ],
+      "investigations": [
+        "Stat UPT, Quantitative Beta-hCG, CBC, Type & Crossmatch, Coag, Rh group, Bedside FAST / TVUS"
+      ],
+      "fluids_diet": [
+        "NPO เด็ดขาด, เปิด Large-bore IV 2 เส้น, โหลด Crystalloid / ให้ PRC ตามภาวะช็อก"
+      ],
+      "medications": [
+        "Ruptured / Unstable: เตรียม Emergency Laparoscopy / Laparotomy (Salpingectomy) ทันที!",
+        "Anti-D (Rhogam) หากผู้ป่วยเป็น Rh negative",
+        "(เฉพาะ Unruptured ขนาดเล็ก/Beta-hCG ต่ำ/คงที่เท่านั้น: พิจารณา Methotrexate IM ตามเกณฑ์สูติแพทย์)"
+      ],
+      "red_flags": [
+        "BP ตก / HR >110 / Free fluid เต็มท้อง -> รีบเข้าห้องผ่าตัดด่วน ห้ามรอผล Beta-hCG!"
+      ]
+    }
+  },
+  {
+    "id": "ob-aph",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • NO Digital PV!",
+    "title": "Antepartum Hemorrhage (Previa / Abruption)",
+    "subtitle": "US Before PV, FHR Monitor & Coagulopathy Watch",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ห้ามตรวจภายใน (Digital PV) เด็ดขาด** จนกว่า Ultrasound จะยืนยันว่าไม่ใช่ Placenta Previa!",
+      "แยกอาการ: Placenta Previa (เลือดออกสดไม่ปวดท้อง, มดลูกนุ่ม) vs Abruptio Placentae (ปวดท้องรุนแรง, มดลูกแข็งเป็นไม้กระดาน, เสี่ยง DIC & Fetal distress!)"
+    ],
+    "key_labs": [
+      "Obstetric Ultrasound (เช็กตำแหน่งรกก่อน PV เสมอ!), CBC, Type & Crossmatch (จอง PRC/FFP)",
+      "Coagulogram (PT, aPTT, **Fibrinogen** สำคัญมากใน Abruption!), BUN, Cr, Rh group"
+    ],
+    "pediatric_dose_caution": [
+      "Abruptio placentae เสี่ยง Fetal hypoxia/death สูงมาก — ติด Continuous EFM ทันทีและแจ้ง Neonatology เตรียมรับทารกคลอดฉุกเฉิน; ให้ Antenatal Steroid หาก GA <34 wks และคงที่พอรอได้"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EFM (FHR + Contractions), V/S q15–30min, ตวงเลือดออก และ Strict I/O"
+      ],
+      "investigations": [
+        "Obstetric US (ตำแหน่งรก), CBC, Type & Crossmatch, Coagulogram + Fibrinogen, Rh group"
+      ],
+      "fluids_diet": [
+        "NPO เตรียม Emergency C-section, เปิด Large-bore IV 2 เส้น, Crystalloid + Blood product"
+      ],
+      "medications": [
+        "Resuscitation ด้วยเลือด/สารน้ำ + แก้ DIC (FFP/Cryoprecipitate หาก Fibrinogen <200)",
+        "Anti-D (Rhogam) หากมารดา Rh negative; Antenatal Steroid หาก GA 24–34 wks และอาการคงที่"
+      ],
+      "red_flags": [
+        "Fetal distress, เลือดออกไม่หยุด, มดลูกแข็งเกร็ง (Couvelaire uterus), หรือ DIC -> Emergency C-section ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "ob-hyperemesis",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Thiamine Before Dextrose!",
+    "title": "Hyperemesis Gravidarum",
+    "subtitle": "IV Hydration, Thiamine First & Pregnancy-Safe Antiemetics",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินภาวะขาดน้ำ, น้ำหนักลด >5% จากก่อนตั้งครรภ์, Ketonuria และตัดสาเหตุอื่น (Molar pregnancy, Multiple gestation, Hyperthyroidism, UTI, Hepatitis, Appendicitis)"
+    ],
+    "key_labs": [
+      "UA (ดู Urine ketone & ตัด UTI), Electrolytes (ระวัง Hypokalemia/Hypochloremic metabolic alkalosis), BUN, Cr, LFT, TFT (TSH/FT4), CBC",
+      "Obstetric Ultrasound (คัดกรอง Molar pregnancy / ครรภ์แฝด)"
+    ],
+    "pediatric_dose_caution": [
+      "ความปลอดภัยมารดาและทารก: **ต้องให้ Thiamine (Vitamin B1) 100 mg IV ก่อนหรือพร้อมสารน้ำที่มี Dextrose เสมอ** เพื่อป้องกัน Wernicke Encephalopathy!",
+      "เลือก Antiemetic ที่ปลอดภัยในไตรมาสแรก (Pyridoxine/Vit B6, Doxylamine, Dimenhydrinate, Metoclopramide — ปรึกษาสูติแพทย์ก่อนใช้ Ondansetron ในช่วง <10 wks)"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S, ชั่งน้ำหนักทุกวัน, Strict I/O และตรวจ Urine ketone ซ้ำหลังให้น้ำเกลือ"
+      ],
+      "investigations": [
+        "UA (Ketone), Electrolytes, BUN, Cr, LFT, TFT, CBC, Obstetric US"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราว 24 ชม. หากอาเจียนไม่หยุด -> ค่อยๆ จิบน้ำ/อาหารแห้งแบ่งมื้อเล็กๆ; IV 0.9% NaCl / RLS + KCl ตามผล Electrolyte"
+      ],
+      "medications": [
+        "Thiamine (Vitamin B1) 100 mg IV/IM OD x 3 วัน (ให้ก่อน Dextrose เสมอ!)",
+        "Antiemetic step-up: Vitamin B6 +/- Antihistamine (Dimenhydrinate/Doxylamine) -> Metoclopramide IV -> Ondansetron IV ตามสูตร รพ."
+      ],
+      "red_flags": [
+        "สับสน ตากระตุก เดินเซ (Wernicke encephalopathy!), เลือดออกทางช่องคลอด/มดลูกโตกว่าอายุครรภ์ (Molar), หรือ Hypokalemia รุนแรง -> แก้ไขด่วน!"
+      ]
+    }
+  },
+  {
+    "id": "ob-pid",
+    "setting": "OBGYN",
+    "triage_hint": "GYN • Rule out Ectopic First",
+    "title": "Pelvic Inflammatory Disease (PID) / TOA",
+    "subtitle": "UPT First, Broad-Spectrum ATB & TOA Assessment",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**เจาะ UPT ทุกรายก่อนเสมอ!** เพื่อแยก Ectopic pregnancy และเลือกยาที่ปลอดภัยหากตั้งครรภ์",
+      "ตรวจเกณฑ์ PID: Cervical motion tenderness / Uterine or Adnexal tenderness + ประเมินข้อบ่งชี้ Admit (ตั้งครรภ์, ไข้สูง/คลื่นไส้กินไม่ได้, สงสัย Tubo-Ovarian Abscess, ไม่ดีขึ้นใน 72 ชม.)"
+    ],
+    "key_labs": [
+      "Stat UPT, CBC, UA, Vaginal/Cervical discharge Gram stain & wet mount, HIV/Syphilis/STI screening",
+      "Pelvic Ultrasound หากคลำก้อนได้, ปวดมาก, หรือสงสัย TOA"
+    ],
+    "pediatric_dose_caution": [
+      "หากผู้ป่วย **ตั้งครรภ์**: ต้อง Admit ให้ IV Antibiotic ที่ปลอดภัยในครรภ์ และ **ห้ามใช้ Doxycycline หรือ Fluoroquinolones** เด็ดขาด! (ใช้สูตร Beta-lactam + Azithromycin/Clindamycin ตามแนวทางสูติฯ รพ.)"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S + BT q4h และประเมินอาการปวดท้อง/ไข้ซ้ำใน 48–72 ชม."
+      ],
+      "investigations": [
+        "Stat UPT, CBC, UA, Wet mount/Gram stain, STI panel, Pelvic US (หากสงสัย TOA)"
+      ],
+      "fluids_diet": [
+        "Soft diet หรือ NPO หากสงสัย Ruptured TOA/ต้องผ่าตัด; IV fluid หากขาดน้ำ/กินไม่ได้"
+      ],
+      "medications": [
+        "OPD (ไม่ตั้งครรภ์): Ceftriaxone 500 mg IM single dose + Doxycycline 100 mg PO bid x 14 วัน + Metronidazole 500 mg PO bid x 14 วัน (ตาม CDC/รพ.)",
+        "IPD / TOA: IV Cefoxitin/Cefotetan + Doxycycline หรือ IV Clindamycin + Gentamicin (ปรับสูตรหากตั้งครรภ์!) + นัดตรวจรักษาคู่นอน"
+      ],
+      "red_flags": [
+        "สงสัย Ruptured TOA (ปวดท้องรุนแรง Guarding/Shock/Sepsis) -> ปรึกษาสูติ-นรีเวชเพื่อผ่าตัดระบายหนองด่วน!"
+      ]
+    }
+  },
+  {
+    "id": "ob-gdm",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Glycemic Target",
+    "title": "Gestational Diabetes (GDM — Ward / Intrapartum)",
+    "subtitle": "Strict Maternal DTX Target & Neonatal Hypoglycemia Watch",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินเป้าหมายน้ำตาลหญิงตั้งครรภ์ (เข้มกว่าคนทั่วไป!): Fasting <95 mg/dL, 1-hr postprandial <140, 2-hr <120; ระหว่างเจ็บครรภ์คลอด (Intrapartum) คุม 70–110 mg/dL",
+      "ประเมิน EFW (Macrosomia >=4,000 g เสี่ยง Shoulder dystocia!), Polyhydramnios และสุขภาพทารก (NST)"
+    ],
+    "key_labs": [
+      "DTX (4-point: Fasting & 1–2 hr post-meal; หรือ q1–2h ระหว่างเจ็บครรภ์คลอด), HbA1c, UA (Ketone/Protein)"
+    ],
+    "pediatric_dose_caution": [
+      "ทารกที่เกิดจากมารดา GDM (Infant of Diabetic Mother — IDM) เสี่ยง **Neonatal Hypoglycemia รุนแรง** หลังตัดสายสะดือ! ต้องแจ้งกุมารแพทย์เจาะ DTX ทารกภายใน 30–60 นาทีแรกและให้กินนมเร็วที่สุด"
+    ],
+    "categories": {
+      "monitoring": [
+        "DTX 4-point (หรือ q1–2h ในห้องคลอด), Fetal movement count & NST ตามอายุครรภ์"
+      ],
+      "investigations": [
+        "Serial DTX, HbA1c, UA (Ketone/Protein), Obstetric US ประเมิน EFW & AFI"
+      ],
+      "fluids_diet": [
+        "DM pregnancy diet แบ่งมื้ออาหารตามโภชนากร (ไม่ให้เกิด Starvation ketosis); ระหว่างคลอดใช้ 5%D/N/2 หรือ NSS คู่กับ Insulin protocol รพ."
+      ],
+      "medications": [
+        "First-line หากคุมอาหารไม่พอ: Insulin (NPH/RI หรือ Analog ที่ปลอดภัยในครรภ์) ปรับตาม DTX",
+        "Intrapartum: Regular Insulin IV infusion หาก DTX >110–120 mg/dL ตามสูตรห้องคลอด รพ. (ลด/หยุด Insulin ทันทีหลังรกคลอด!)"
+      ],
+      "red_flags": [
+        "DKA ในหญิงตั้งครรภ์ (เกิดได้ที่ DTX ไม่สูงมาก ~200!), Maternal hypoglycemia (<60), หรือ Macrosomia เสี่ยง Shoulder dystocia -> แจ้งสูติแพทย์อาวุโส!"
+      ]
+    }
+  },
+  {
+    "id": "ob-chorioamnionitis",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN • Maternal + Neonatal Sepsis",
+    "title": "Chorioamnionitis (Intraamniotic Infection)",
+    "subtitle": "IV Ampicillin + Gentamicin, Prompt Delivery & Alert NICU",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "วินิจฉัย: ไข้ >=39°C หรือ 38.0–38.9°C ซ้ำ ร่วมกับอย่างน้อย 1 ข้อ: **Fetal tachycardia (>160/min)**, WBC >15,000, หรือ Purulent cervical discharge",
+      "เริ่ม IV Antibiotic ทันที (ห้ามรอหลังคลอด!) และวางแผนให้คลอด — ไม่ใช่ข้อบ่งชี้ผ่าคลอดทันทีเว้นแต่มีข้อบ่งชี้ทางสูติกรรม"
+    ],
+    "key_labs": [
+      "CBC (WBC), Hemoculture (หากไข้สูง/สงสัย Sepsis), UA, Lactate (หากมีภาวะ Sepsis)"
+    ],
+    "pediatric_dose_caution": [
+      "**ต้องแจ้งทีมกุมารแพทย์/NICU ทันทีก่อนคลอด!** ทารกที่คลอดจากมารดา Chorioamnionitis มีความเสี่ยง Early-Onset Neonatal Sepsis สูงมาก ต้องประเมิน CBC/H/C และพิจารณา Empiric IV Ampicillin + Gentamicin ในทารกตามเกณฑ์ EOS calculator/รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EFM (FHR >160 / late decel), V/S + BT มารดา q1–2h และเฝ้าระวัง PPH หลังคลอด (มดลูกมักหดรัดตัวไม่ดี!)"
+      ],
+      "investigations": [
+        "CBC, Hemoculture (กรณีไข้สูง/Sepsis), UA"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมคลอด/เผื่อ C-section และให้ IV Hydration เพียงพอ"
+      ],
+      "medications": [
+        "Empiric IV ATB ทันที: Ampicillin 2 g IV q6h + Gentamicin 5 mg/kg IV q24h (หรือ 1.5 mg/kg q8h) ตามสูตร รพ. (เช็กแพ้ Penicillin & ค่าไต!)",
+        "หากต้องผ่าตัดคลอด (C-section): เพิ่ม Anaerobic coverage (Clindamycin 900 mg IV หรือ Metronidazole 500 mg IV) หลังหนีบสายสะดือ",
+        "Paracetamol ลดไข้มารดา (ช่วยลด Fetal tachycardia และลดเสี่ยง Neonatal encephalopathy)"
+      ],
+      "red_flags": [
+        "Maternal septic shock, Fetal distress, หรือ Severe PPH หลังคลอด -> Activate Sepsis / PPH protocol & แจ้งทีมอาวุโสทันที"
+      ]
+    }
+  }
+]

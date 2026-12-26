@@ -1,25 +1,20 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Plus, Search, FileDown, Copy, Sunrise, LayoutGrid, Clock } from 'lucide-react';
 import WardCaseCard from './WardCaseCard';
 import WardCaseModal from './WardCaseModal';
 import WardTasksTimeline from './WardTasksTimeline';
 import WardDischargeModal from './WardDischargeModal';
 import WardNewDayModal from './WardNewDayModal';
+import WardMediaModal from './WardMediaModal';
 import {
   sortCasesByPriority,
   formatWardCasesMarkdown,
   copyToClipboard,
   downloadFile,
 } from '../utils/formatters';
+import { countMediaByCase, deleteAllMediaForCase } from '../utils/mediaStorage';
 
-export default function WardBoardTab({
-  cases,
-  setCases,
-  privacyMask,
-  showToast,
-  onOpenDrugsForCase,
-  onDischargeToLogbook,
-}) {
+export default function WardBoardTab({ cases, setCases, privacyMask, showToast, onDischargeToLogbook }) {
   const [viewMode, setViewMode] = useState('cases');
   const [wardFilter, setWardFilter] = useState('ALL');
   const [priorityFilter, setPriorityFilter] = useState('ALL');
@@ -27,17 +22,18 @@ export default function WardBoardTab({
   const [modalOpen, setModalOpen] = useState(false);
   const [editingCase, setEditingCase] = useState(null);
   const [dischargingCase, setDischargingCase] = useState(null);
+  const [mediaCase, setMediaCase] = useState(null);
   const [newDayOpen, setNewDayOpen] = useState(false);
+  const [mediaCounts, setMediaCounts] = useState({});
 
-  const wards = useMemo(
-    () => Array.from(new Set(cases.map((c) => c.ward).filter(Boolean))).sort(),
-    [cases]
-  );
+  const refreshMediaCounts = useCallback(() => {
+    countMediaByCase().then(setMediaCounts).catch(() => {});
+  }, []);
 
-  const totalPendingTasks = useMemo(
-    () => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0),
-    [cases]
-  );
+  useEffect(() => { refreshMediaCounts(); }, [refreshMediaCounts, cases.length]);
+
+  const wards = useMemo(() => Array.from(new Set(cases.map((c) => c.ward).filter(Boolean))).sort(), [cases]);
+  const totalPendingTasks = useMemo(() => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0), [cases]);
 
   const filteredCases = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -45,44 +41,46 @@ export default function WardBoardTab({
       if (wardFilter !== 'ALL' && c.ward !== wardFilter) return false;
       if (priorityFilter !== 'ALL' && c.priority !== priorityFilter) return false;
       if (!q) return true;
-      const hay = [c.code, c.ward, c.bed, c.dx, c.contingency, ...(c.allergies || []), ...(c.tasks || []).map((t) => t.text)]
-        .join(' ')
-        .toLowerCase();
+      const hay = [c.code, c.ward, c.bed, c.dx, c.contingency, ...(c.allergies || []), ...(c.tasks || []).map((t) => t.text)].join(' ').toLowerCase();
       return hay.includes(q);
     });
     return sortCasesByPriority(list);
   }, [cases, wardFilter, priorityFilter, query]);
 
   const handleSaveCase = (saved) => {
-    setCases((prev) =>
-      prev.some((c) => c.id === saved.id)
-        ? prev.map((c) => (c.id === saved.id ? saved : c))
-        : [saved, ...prev]
-    );
+    setCases((prev) => (prev.some((c) => c.id === saved.id) ? prev.map((c) => (c.id === saved.id ? saved : c)) : [saved, ...prev]));
     showToast(editingCase ? `อัปเดตเคส ${saved.code} แล้ว` : `เพิ่มเคส ${saved.code} แล้ว`);
     setEditingCase(null);
   };
 
-  const handleDeleteCase = (id) => {
+  const handleDeleteCase = async (id) => {
     setCases((prev) => prev.filter((c) => c.id !== id));
-    showToast('ลบเคสเรียบร้อย', 'info');
+    await deleteAllMediaForCase(id).catch(() => {});
+    refreshMediaCounts();
+    showToast('ลบเคสและไฟล์แนบเรียบร้อย', 'info');
   };
 
   const updateTasks = (caseId, updater) =>
     setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, tasks: updater(c.tasks || []) } : c)));
 
   const handleStartNewDay = () => {
-    const todayLabel = new Date().toISOString().slice(0, 10);
+    const archiveDate = new Date().toISOString().slice(0, 10);
     setCases((prev) =>
-      prev.map((c) => ({
-        ...c,
-        previousSoap: { ...(c.soap || {}) },
-        previousSoapDate: todayLabel,
-        tasks: (c.tasks || []).filter((t) => !t.done),
-        updatedAt: new Date().toISOString(),
-      }))
+      prev.map((c) => {
+        const cur = c.soap || { s: '', o: '', a: '', p: '' };
+        const hasSoap = cur.s || cur.o || cur.a || cur.p;
+        const oldHist = Array.isArray(c.soapHistory) ? c.soapHistory : [];
+        const nextHistory = hasSoap ? [{ date: archiveDate, ...cur }, ...oldHist] : oldHist;
+        return {
+          ...c,
+          soapHistory: nextHistory,
+          soap: { s: '', o: '', a: '', p: cur.p || '' },
+          tasks: (c.tasks || []).filter((t) => !t.done),
+          updatedAt: new Date().toISOString(),
+        };
+      })
     );
-    showToast('เริ่มวันใหม่แล้ว: เก็บ SOAP เมื่อวานไว้เทียบ และล้างงานที่เสร็จแล้ว');
+    showToast('เริ่มวันใหม่แล้ว: เก็บ SOAP วันเดิมเข้าประวัติเทียบทุกวัน และล้างงานที่เสร็จแล้ว');
   };
 
   const handleCopyMarkdown = async () => {
@@ -101,7 +99,7 @@ export default function WardBoardTab({
         <div>
           <h1 className="text-xl font-bold text-slate-900">Ward Round & Case Tracker</h1>
           <p className="text-xs text-slate-500">
-            ติดตามเคสด้วยรหัสแทนตัว • {filteredCases.length} จาก {cases.length} เคส • งานค้าง {totalPendingTasks} รายการ
+            Auto CrCl + Multi-day SOAP + แนะนำประจำวัน + แนบรูป/วิดีโอ • {filteredCases.length}/{cases.length} เคส
           </p>
         </div>
 
@@ -121,7 +119,6 @@ export default function WardBoardTab({
         </div>
       </div>
 
-      {/* View Switcher + Filters */}
       <div className="bg-white p-3 rounded-2xl border border-slate-200 flex flex-col lg:flex-row gap-2.5">
         <div className="inline-flex rounded-xl bg-slate-100 p-1 self-start shrink-0">
           <button type="button" id="view-ward-cases" onClick={() => setViewMode('cases')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold ${viewMode === 'cases' ? 'bg-white text-teal-800 shadow-xs' : 'text-slate-600'}`}>
@@ -152,11 +149,7 @@ export default function WardBoardTab({
       </div>
 
       {viewMode === 'tasks' ? (
-        <WardTasksTimeline
-          cases={filteredCases}
-          privacyMask={privacyMask}
-          onToggleTask={(id, tid) => updateTasks(id, (ts) => ts.map((t) => (t.id === tid ? { ...t, done: !t.done } : t)))}
-        />
+        <WardTasksTimeline cases={filteredCases} privacyMask={privacyMask} onToggleTask={(id, tid) => updateTasks(id, (ts) => ts.map((t) => (t.id === tid ? { ...t, done: !t.done } : t)))} />
       ) : filteredCases.length === 0 ? (
         <div className="bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center space-y-2">
           <p className="text-sm font-semibold text-slate-700">ไม่พบเคสที่ตรงกับเงื่อนไข</p>
@@ -168,11 +161,12 @@ export default function WardBoardTab({
             <WardCaseCard
               key={item.id}
               item={item}
+              mediaCount={mediaCounts[item.id] || 0}
               privacyMask={privacyMask}
               onEdit={(c) => { setEditingCase(c); setModalOpen(true); }}
               onDelete={handleDeleteCase}
               onDischarge={setDischargingCase}
-              onOpenDrugs={onOpenDrugsForCase}
+              onOpenMedia={setMediaCase}
               onAddTask={(id, text, dueTime) => updateTasks(id, (ts) => [...ts, { id: `t-${Date.now()}`, text, dueTime: dueTime || '', done: false }])}
               onToggleTask={(id, tid) => updateTasks(id, (ts) => ts.map((t) => (t.id === tid ? { ...t, done: !t.done } : t)))}
               onDeleteTask={(id, tid) => updateTasks(id, (ts) => ts.filter((t) => t.id !== tid))}
@@ -182,8 +176,9 @@ export default function WardBoardTab({
       )}
 
       <WardCaseModal isOpen={modalOpen} editingCase={editingCase} onClose={() => { setModalOpen(false); setEditingCase(null); }} onSave={handleSaveCase} />
-      <WardDischargeModal caseItem={dischargingCase} onClose={() => setDischargingCase(null)} onConfirm={onDischargeToLogbook} />
+      <WardDischargeModal caseItem={dischargingCase} onClose={() => setDischargingCase(null)} onConfirm={(payload) => { deleteAllMediaForCase(payload.caseId).catch(() => {}); onDischargeToLogbook(payload); }} />
       <WardNewDayModal isOpen={newDayOpen} cases={cases} onClose={() => setNewDayOpen(false)} onConfirm={handleStartNewDay} />
+      <WardMediaModal caseItem={mediaCase} privacyMask={privacyMask} onClose={() => setMediaCase(null)} onMediaChanged={refreshMediaCounts} showToast={showToast} />
     </section>
   );
 }

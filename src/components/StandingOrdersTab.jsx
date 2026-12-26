@@ -1,16 +1,35 @@
 import { useState, useMemo } from 'react';
-import { Copy, Send, ShieldAlert, Search, Siren, BedDouble } from 'lucide-react';
+import { Copy, Send, ShieldAlert, Search, Siren, Baby, HeartHandshake, BedDouble, AlertTriangle } from 'lucide-react';
 import wardOrdersData from '../data/standingOrders.json';
 import erOrdersData from '../data/erStandingOrders.json';
+import pedOrdersData from '../data/pedStandingOrders.json';
+import obgynOrdersData from '../data/obgynStandingOrders.json';
 import ErQuickWorkupBanner from './ErQuickWorkupBanner';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
-import { checkAllergyConflict, normalizeAllergies } from '../utils/clinicalUtils';
+import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
 
 const ALL_PROTOCOLS = [
-  ...wardOrdersData.map((p) => ({ ...p, setting: 'WARD' })),
   ...erOrdersData.map((p) => ({ ...p, setting: 'ER' })),
+  ...pedOrdersData.map((p) => ({ ...p, setting: 'PED' })),
+  ...obgynOrdersData.map((p) => ({ ...p, setting: 'OBGYN' })),
+  ...wardOrdersData.map((p) => ({ ...p, setting: 'WARD' })),
 ];
+
+const SETTING_TABS = [
+  { id: 'ER', label: `ER (${erOrdersData.length})`, icon: Siren, activeCls: 'bg-rose-600 text-white' },
+  { id: 'PED', label: `กุมาร (${pedOrdersData.length})`, icon: Baby, activeCls: 'bg-sky-600 text-white' },
+  { id: 'OBGYN', label: `สูติฯ (${obgynOrdersData.length})`, icon: HeartHandshake, activeCls: 'bg-fuchsia-600 text-white' },
+  { id: 'WARD', label: `Ward (${wardOrdersData.length})`, icon: BedDouble, activeCls: 'bg-teal-600 text-white' },
+  { id: 'ALL', label: `ทั้งหมด (${ALL_PROTOCOLS.length})`, icon: null, activeCls: 'bg-slate-800 text-white' },
+];
+
+const PILL_ACTIVE_CLS = {
+  ER: 'bg-rose-600 text-white border-rose-600',
+  PED: 'bg-sky-600 text-white border-sky-600',
+  OBGYN: 'bg-fuchsia-600 text-white border-fuchsia-600',
+  WARD: 'bg-teal-600 text-white border-teal-600',
+};
 
 export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, showToast }) {
   const [settingFilter, setSettingFilter] = useState('ER');
@@ -25,7 +44,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     return ALL_PROTOCOLS.filter((p) => {
       if (settingFilter !== 'ALL' && p.setting !== settingFilter) return false;
       if (!q) return true;
-      return `${p.title} ${p.subtitle} ${(p.key_labs || []).join(' ')}`.toLowerCase().includes(q);
+      return `${p.title} ${p.subtitle} ${(p.key_labs || []).join(' ')} ${(p.pediatric_dose_caution || []).join(' ')}`.toLowerCase().includes(q);
     });
   }, [settingFilter, query]);
 
@@ -34,19 +53,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   const targetCase = useMemo(() => cases.find((c) => c.id === effectiveTargetCaseId) || null, [cases, effectiveTargetCaseId]);
 
   const selectedItemsByCategory = useMemo(() => {
-    const result = {};
-    CATEGORY_META.forEach(({ key }) => {
-      result[key] = (protocol.categories[key] || []).filter((_, idx) => checkedKeys[`${protocol.id}:${key}:${idx}`]);
-    });
-    return result;
+    const res = {};
+    CATEGORY_META.forEach(({ key }) => { res[key] = (protocol.categories[key] || []).filter((_, i) => checkedKeys[`${protocol.id}:${key}:${i}`]); });
+    return res;
   }, [protocol, checkedKeys]);
 
   const flatSelectedItems = useMemo(
-    () => Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((text) => `[${protocol.setting === 'ER' ? 'ER-' : ''}${cat.toUpperCase()}] ${text}`)),
+    () => Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((text) => `[${protocol.setting}-${cat.toUpperCase()}] ${text}`)),
     [protocol.setting, selectedItemsByCategory]
   );
 
   const targetAllergies = targetCase ? normalizeAllergies(targetCase.allergies) : [];
+  const targetRenal = targetCase ? evaluateCaseRenalAlert(calculateCaseCrCl(targetCase)) : null;
   const allergyConflicts = useMemo(
     () => (targetAllergies.length === 0 ? [] : flatSelectedItems.map((item) => ({ item, match: checkAllergyConflict(targetAllergies, item) })).filter((x) => x.match)),
     [targetAllergies, flatSelectedItems]
@@ -90,42 +108,34 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
 
   return (
     <section className="space-y-4">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER & Ward)</h1>
-          <p className="text-xs text-slate-500">แนวทางประเมินเบื้องต้น, Lab สำคัญ และรายการสั่งการรักษาฉบับร่างทั้งห้องฉุกเฉิน (ER) และหอผู้ป่วยใน (Ward)</p>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • กุมาร • สูติฯ • Ward)</h1>
+          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Pediatric/Fetal Caution, แจ้งเตือนแพ้ยา และค่า CrCl ประจำเคส</p>
         </div>
 
-        <div className="inline-flex rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs">
-          <button type="button" id="orders-filter-er" onClick={() => handleSwitchSetting('ER')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold ${settingFilter === 'ER' ? 'bg-rose-600 text-white' : 'text-slate-600 hover:text-slate-900'}`}>
-            <Siren className="w-3.5 h-3.5" /> ER ({erOrdersData.length})
-          </button>
-          <button type="button" id="orders-filter-ward" onClick={() => handleSwitchSetting('WARD')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold ${settingFilter === 'WARD' ? 'bg-teal-600 text-white' : 'text-slate-600 hover:text-slate-900'}`}>
-            <BedDouble className="w-3.5 h-3.5" /> Ward ({wardOrdersData.length})
-          </button>
-          <button type="button" id="orders-filter-all" onClick={() => handleSwitchSetting('ALL')} className={`px-3 py-1.5 rounded-lg text-xs font-semibold ${settingFilter === 'ALL' ? 'bg-slate-800 text-white' : 'text-slate-600 hover:text-slate-900'}`}>
-            ทั้งหมด ({ALL_PROTOCOLS.length})
-          </button>
+        <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
+          {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
+            <button key={id} type="button" id={`orders-filter-${id.toLowerCase()}`} onClick={() => handleSwitchSetting(id)} className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold ${settingFilter === id ? activeCls : 'text-slate-600 hover:text-slate-900'}`}>
+              {Icon && <Icon className="w-3.5 h-3.5" />} {label}
+            </button>
+          ))}
         </div>
       </div>
 
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหาเคส ER/Ward เช่น Hypertensive, Dog bite, RIG, Stroke, DKA..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Croup, Asthma, Preeclampsia, PPH, Dog bite, Hyperkalemia..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          {visibleProtocols.map((p) => {
-            const active = p.id === protocol.id;
-            const activeCls = p.setting === 'ER' ? 'bg-rose-600 text-white border-rose-600' : 'bg-teal-600 text-white border-teal-600';
-            return (
-              <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); }} className={`px-3 py-2 rounded-xl text-xs font-semibold border transition-colors ${active ? `${activeCls} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
-                {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting}]</span>}
-                {p.title}
-              </button>
-            );
-          })}
+        <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
+          {visibleProtocols.map((p) => (
+            <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
+              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting}]</span>}
+              {p.title}
+            </button>
+          ))}
         </div>
       </div>
 
@@ -153,10 +163,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
           </div>
         </div>
 
-        {targetAllergies.length > 0 && (
-          <div className={`flex items-center gap-1.5 text-xs text-red-700 font-semibold ${privacyMask ? 'privacy-blur' : ''}`}>
-            <ShieldAlert className="w-3.5 h-3.5 shrink-0" />
-            <span>เคสปลายทาง ({targetCase?.code}) มีประวัติแพ้ยา: {targetAllergies.join(', ')}</span>
+        {(targetAllergies.length > 0 || targetRenal?.shortAlert) && (
+          <div className={`flex flex-wrap items-center gap-3 text-xs font-semibold ${privacyMask ? 'privacy-blur' : ''}`}>
+            {targetAllergies.length > 0 && (
+              <span className="inline-flex items-center gap-1 text-red-700">
+                <ShieldAlert className="w-3.5 h-3.5 shrink-0" /> เคส {targetCase?.code} แพ้ยา: {targetAllergies.join(', ')}
+              </span>
+            )}
+            {targetRenal?.shortAlert && (
+              <span className="inline-flex items-center gap-1 text-amber-800">
+                <AlertTriangle className="w-3.5 h-3.5 shrink-0" /> {targetRenal.badge} — ตรวจสอบขนาดยาปรับไตก่อนสั่ง
+              </span>
+            )}
           </div>
         )}
 

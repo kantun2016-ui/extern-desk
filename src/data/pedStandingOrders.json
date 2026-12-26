@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ped-croup",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Airway / Stridor",
+    "title": "Croup (Laryngotracheobronchitis)",
+    "subtitle": "Barking cough, Inspiratory stridor, Dexamethasone & Neb Adrenaline",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินความรุนแรงด้วย Westley Croup Score (Mild: stridor เฉพาะตอนร้อง | Moderate: stridor ขณะพัก + retractions | Severe: stridor พัก + retractions มาก + ซึม/เขียว)",
+      "ทำให้เด็กสงบอยู่กับผู้ปกครอง (หลีกเลี่ยงการบังคับเปิดคอด้วยไม้กดลิ้นหรือเจาะเลือดโดยไม่จำเป็น เพราะการร้องทำให้ทางเดินหายใจตีบหนักขึ้น!)",
+      "แยก Differential อันตราย: Epiglottitis (น้ำลายไหล นั่งโน้มตัว ไข้สูง), Foreign body aspiration, Bacterial tracheitis"
+    ],
+    "key_labs": [
+      "วินิจฉัยทางคลินิกเป็นหลัก — ไม่จำเป็นต้องส่ง Lab หรือ X-ray คอทุกราย (ห้ามส่งเด็กที่มี Severe stridor ไปห้อง X-ray โดยไม่มีแพทย์ดูแล!)"
+    ],
+    "pediatric_dose_caution": [
+      "Dexamethasone 0.15–0.6 mg/kg/dose (max 10–16 mg) PO/IM/IV single dose (แนะนำทุกระดับความรุนแรง!)",
+      "Nebulized L-Adrenaline (1:1,000): 0.5 mL/kg (max 5 mL) พ่นเฉพาะ Moderate–Severe ที่มี Stridor ขณะพัก — ต้อง Observe ต่ออย่างน้อย 3–4 ชม. หลังพ่นเพื่อเฝ้าระวัง Rebound stridor!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2, Stridor at rest, Retractions และ Westley score q1–4h",
+        "หากได้ Nebulized Adrenaline ต้อง Observe >=3–4 ชม. ก่อนจำหน่าย"
+      ],
+      "investigations": [
+        "Clinical diagnosis เป็นหลัก; พิจารณา Film neck/CXR เฉพาะกรณีอาการไม่ตรงไปตรงมาและเด็กอาการคงที่แล้ว"
+      ],
+      "fluids_diet": [
+        "ให้เด็กอยู่ในท่าที่สบายกับผู้ปกครอง, จิบน้ำได้หากหายใจไม่เหนื่อยมาก (NPO หาก Severe respiratory distress)"
+      ],
+      "medications": [
+        "Dexamethasone 0.15–0.6 mg/kg/dose PO/IM/IV single dose (max 10–16 mg ตามสูตร รพ.)",
+        "Moderate–Severe Croup: Nebulized Adrenaline 1:1,000 0.5 mL/kg (max 5 mL) พ่นผ่าน O2",
+        "O2 therapy หาก SpO2 <92–94% หรือมี Severe distress"
+      ],
+      "red_flags": [
+        "น้ำลายไหลตลอด นั่งโน้มตัวไปข้างหน้า (Tripod) ไข้สูงมาก -> สงสัย Epiglottitis ห้ามเปิดคอ ปรึกษา ENT/Anesthesia ทันที!",
+        "Stridor รุนแรงไม่ดีขึ้นหลังพ่น Adrenaline, ซึม, เขียว, Silent chest -> เตรียม Difficult airway Intubation (ใช้ท่อขนาดเล็กกว่าปกติ 0.5–1 เบอร์)"
+      ]
+    }
+  },
+  {
+    "id": "ped-asthma",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Bronchospasm",
+    "title": "Acute Pediatric Asthma Exacerbation",
+    "subtitle": "SABA +/- Ipratropium, Systemic Steroid & IV MgSO4",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินความรุนแรง (พูดเป็นคำๆ, RR ตามอายุ, Accessory muscle use, Wheezing/Silent chest, SpO2 <92%, HR, PRAM/Pulmonary score)",
+      "ซักประวัติเคยนอน ICU/ใส่ท่อช่วยหายใจ, การใช้ยาพ่นประจำ (ICS) และปัจจัยกระตุ้น (การติดเชื้อไวรัส)"
+    ],
+    "key_labs": [
+      "Mild–Moderate: ไม่ต้องส่ง Lab/CXR ทุกราย",
+      "Severe / ไม่ตอบสนอง / มีไข้สูง / เสียงปอดไม่เท่ากัน: CXR (คัดกรอง Pneumonia/Pneumothorax), VBG/Electrolytes (ระวัง Hypokalemia จากพ่น SABA ถี่)"
+    ],
+    "pediatric_dose_caution": [
+      "Salbutamol Nebulizer: 0.15 mg/kg/dose (min 2.5 mg, max 5 mg) หรือ MDI + Spacer 4–8 puffs พ่น q20min x 3 doses ใน ชม.แรก",
+      "Ipratropium bromide (Moderate–Severe): 250 mcg (<20 kg) หรือ 500 mcg (>=20 kg) พ่นร่วมกับ SABA x 3 doses",
+      "Prednisolone PO 1–2 mg/kg/day (max 40–60 mg/day) นาน 3–5 วัน (หรือ IV Hydrocortisone 4–5 mg/kg q6h / Methylprednisolone 1–2 mg/kg หากกินไม่ได้/อาเจียน)"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S, SpO2 (keep >=94%), Work of breathing และฟังเสียงปอดก่อน-หลังพ่นยาทุกครั้ง"
+      ],
+      "investigations": [
+        "CXR เฉพาะกรณีสงสัย Pneumonia, Pneumothorax, ไข้สูง หรือไม่ตอบสนองต่อการรักษา; VBG/K+ ใน Severe asthma"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวหากเหนื่อยมาก; IV maintenance fluid (ระวัง SIADH / Fluid overload ใน Severe asthma)"
+      ],
+      "medications": [
+        "Salbutamol Nebulizer (0.15 mg/kg, 2.5–5 mg) หรือ MDI+Spacer q20min x 3 doses ใน ชม.แรก",
+        "เพิ่ม Ipratropium bromide พ่นร่วมกันใน Moderate–Severe exacerbation",
+        "Systemic Steroid เร็วที่สุด (ภายใน 1 ชม.): Prednisolone 1–2 mg/kg PO หรือ IV Hydrocortisone/Methylprednisolone",
+        "Severe Refractory Asthma: พิจารณา IV Magnesium Sulfate 25–50 mg/kg (max 2 g) IV drip ใน 20–30 นาที (monitor BP!)"
+      ],
+      "red_flags": [
+        "Silent chest, ซึม/สับสน, หมดแรงหายใจ, SpO2 <90% แม้ได้ O2 และพ่นยา -> เตรียม PICU / HFNC / Intubation ทันที"
+      ]
+    }
+  },
+  {
+    "id": "ped-febrile-seizure",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • 6 mo – 5 yr",
+    "title": "Febrile Seizure (ชักจากไข้)",
+    "subtitle": "Simple vs Complex, Stop Seizure & CNS Infection Rule-out",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยก Simple (ชักเกร็งกระตุกทั่วตัว <15 นาที, เป็นครั้งเดียวใน 24 ชม., อายุ 6 เดือน–5 ปี) vs Complex (เฉพาะที่/นาน >=15 นาที/ชักซ้ำใน 24 ชม.)",
+      "ประเมินหาสาเหตุไข้ และตรวจคัดกรอง Meningitis (ซึมไม่ฟื้น, คอแข็ง, กระหม่อมโป่ง, ผื่น Petechiae, อายุ <12 เดือนที่วัคซีน Hib/PCV ไม่ครบ!)"
+    ],
+    "key_labs": [
+      "Simple Febrile Seizure ที่ตื่นรู้ตัวดีและหาต้นเหตุไข้ได้: ไม่ต้องเจาะ Lab/CT/EEG ทุกราย",
+      "DTX stat (หากยังซึม/ชักอยู่); พิจารณา LP ในเด็ก <12 เดือนที่วัคซีนไม่ครบ, ได้รับ ATB มาก่อน, หรือมีอาการสงสัย Meningitis"
+    ],
+    "pediatric_dose_caution": [
+      "Paracetamol 10–15 mg/kg/dose PO q4–6h prn (max 75 mg/kg/day) หรือ Ibuprofen 5–10 mg/kg (อายุ >=6 เดือน — ห้ามใช้หากสงสัย Dengue!)",
+      "หากยังชัก >5 นาที: Diazepam IV 0.2–0.3 mg/kg (max 10 mg) หรือ Rectal Diazepam 0.5 mg/kg — ไม่ให้ยากันชักต่อเนื่องระยะยาวใน Simple Febrile Seizure"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, BT, Neuro signs (GCS/การตื่นรู้ตัว) และเฝ้าระวังชักซ้ำใน 24 ชม."
+      ],
+      "investigations": [
+        "Stat DTX หากยังซึม; ตรวจหาแหล่งติดเชื้อ (เช่น UA หากไข้ไม่ทราบแหล่ง); พิจารณา LP ตามข้อบ่งชี้ทางคลินิก"
+      ],
+      "fluids_diet": [
+        "เช็ดตัวลดไข้ด้วยน้ำอุณหภูมิห้อง (Tepid sponge); NPO ขณะซึม เริ่มจิบน้ำเมื่อตื่นรู้ตัวดี"
+      ],
+      "medications": [
+        "หากชัก >5 นาที: Diazepam IV 0.2–0.3 mg/kg หรือ Rectal 0.5 mg/kg / Midazolam buccal 0.2 mg/kg",
+        "Paracetamol 10–15 mg/kg/dose ลดไข้ + ให้คำแนะนำผู้ปกครองเรื่องการปฐมพยาบาลเมื่อชัก (ห้ามเอาช้อน/นิ้วงัดปาก!)"
+      ],
+      "red_flags": [
+        "ไม่ฟื้นสติหลังชักหยุด, กระหม่อมโป่ง, คอแข็ง, Petechiae, หรือชักซ้ำหลายครั้ง -> สงสัย Meningitis/Encephalitis ให้ Empiric IV ATB & ประเมิน LP/CT!"
+      ]
+    }
+  },
+  {
+    "id": "ped-age",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Hydration (WHO)",
+    "title": "Acute Gastroenteritis (AGE) with Dehydration",
+    "subtitle": "WHO Plan A/B/C, ORS, IV Bolus & Zinc",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินระดับ Dehydration (No / Some / Severe): ความรู้สึกตัว, ตาโหล, น้ำตา, กระหายน้ำ, Skin turgor, Capillary refill, น้ำหนักตัวเทียบเดิม",
+      "คัดกรองสาเหตุฉุกเฉิน: ถ่ายเป็นมูกเลือด/ปวดท้องเป็นพักๆ (Intussusception/Dysentery), อาเจียนสีเขียว (Obstruction), HUS"
+    ],
+    "key_labs": [
+      "Mild–Moderate: ไม่จำเป็นต้องเจาะ Lab ทุกราย",
+      "Severe dehydration / ได้ IV fluid / ซึมชัก: Stat DTX, BUN, Cr, Electrolytes (ระวัง Hyper/Hyponatremia & Hypokalemia), VBG; Stool exam/C/S เฉพาะกรณีถ่ายมูกเลือด/ไข้สูง"
+    ],
+    "pediatric_dose_caution": [
+      "Some Dehydration (Plan B): Low-osmolarity ORS 75 mL/kg ใน 4 ชม. (จิบทีละน้อย 5 mL ทุก 2–5 นาที)",
+      "Severe Dehydration / Shock (Plan C): 0.9% NaCl หรือ RLS 20 mL/kg IV bolus ซ้ำได้จนพ้นช็อก แล้วต่อ Maintenance (Holliday-Segar) + Deficit",
+      "Zinc sulfate/acetate 10–14 วัน: อายุ <6 เดือน = 10 mg/day | >=6 เดือน = 20 mg/day; ห้ามให้ Loperamide ในเด็ก!"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S, ชั่งน้ำหนักแรกรับและทุกวัน, Strict I/O (นับผ้าอ้อม/จำนวนครั้งถ่าย-อาเจียน) และประเมิน Dehydration ซ้ำทุก 2–4 ชม."
+      ],
+      "investigations": [
+        "Stat DTX (ถ้าซึม/กินไม่ได้), Electrolytes/BUN/Cr/VBG ใน Severe dehydration; Stool exam เฉพาะถ่ายมูกเลือด"
+      ],
+      "fluids_diet": [
+        "Plan B: ORS 75 mL/kg ใน 4 ชม. | Plan C: IV isotonic 20 mL/kg bolus แล้วแก้ Deficit ตามน้ำหนัก",
+        "ให้นมแม่/อาหารอ่อนตามวัยต่อทันทีเมื่อพ้นช็อก (ไม่ต้องงดนมหรือเปลี่ยนเป็นนมถั่วเหลืองทุกราย)"
+      ],
+      "medications": [
+        "Low-osmolarity ORS + Zinc (10 mg หาก <6 เดือน / 20 mg หาก >=6 เดือน) OD x 10–14 วัน",
+        "Ondansetron PO/IV single dose (0.15 mg/kg, max 4–8 mg) พิจารณาหากอาเจียนมากจนกิน ORS ไม่ได้",
+        "ไม่ให้ Antibiotic ทุกราย (พิจารณาเฉพาะ Invasive bacterial diarrhea / Sepsis / ทารก <3 เดือน)"
+      ],
+      "red_flags": [
+        "ซึม ปลุกไม่ตื่น, Capillary refill >3 วิ, ปัสสาวะไม่ออก >6–8 ชม., อาเจียนสีเขียว, ถ่ายมูกเลือดคล้ายเยลลี่ -> แจ้งแพทย์ด่วน!"
+      ]
+    }
+  },
+  {
+    "id": "ped-dengue",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Critical Phase Watch",
+    "title": "Dengue Fever / DHF (Warning Signs & Shock)",
+    "subtitle": "Serial Hct/Plt, Careful Isotonic Fluid & Zero NSAIDs",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ระบุ Day of illness (วันไข้ที่ 3–6 ช่วงไข้ลงคือ **Critical Phase** เสี่ยง Plasma leakage/Shock ที่สุด!)",
+      "ตรวจ Warning signs: ปวดท้องรุนแรง, อาเจียนต่อเนื่อง, บวม/Pleural effusion, เลือดออกเยื่อบุ, ซึม/กระสับกระส่าย, ตับโต >2 ซม., Hct เพิ่มขึ้นพร้อม Plt ลดเร็ว (<100,000)"
+    ],
+    "key_labs": [
+      "CBC (เน้น Hct & Platelet serial q6–24h ตามระยะโรค), Dengue NS1 Ag (วัน 1–5) / IgM-IgG",
+      "Warning signs / Shock: BUN, Cr, Electrolytes, LFT (AST/ALT), DTX, VBG/Lactate, Coag, Type & Crossmatch"
+    ],
+    "pediatric_dose_caution": [
+      "คำนวณสารน้ำในเด็กอ้วนใช้ **Ideal Body Weight (IBW)** เสมอเพื่อป้องกัน Fluid overload!",
+      "DHF มี Warning signs (Non-shock): เริ่ม Isotonic fluid (0.9% NaCl / RLS) 5–7 mL/kg/hr x 1–2 ชม. -> ลดเป็น 3–5 -> 2–3 mL/kg/hr ตาม Hct & UO (target 0.5–1 mL/kg/hr); ห้ามให้ NSAIDs/Aspirin และห้ามฉีดยา IM!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Pulse pressure (แคบ <=20 mmHg = สัญญาณช็อก!), Capillary refill q1–4h และ Strict I/O (UO 0.5–1 mL/kg/hr)"
+      ],
+      "investigations": [
+        "Serial Hct & CBC (q4–6h ใน Critical phase), NS1 Ag, DTX, LFT, Electrolytes, Type & Crossmatch หากมี Shock/Bleeding"
+      ],
+      "fluids_diet": [
+        "หลีกเลี่ยงอาหาร/เครื่องดื่มสีแดง-ดำ-น้ำตาล (ป้องกันสับสนกับเลือดออก GI); ปรับ IV fluid แบบ Stepwise ตามแนวทางกรมการแพทย์/WHO"
+      ],
+      "medications": [
+        "Paracetamol 10–15 mg/kg/dose q6h prn (เช็กตับ! ห้าม NSAIDs / Ibuprofen / Aspirin / Steroids เด็ดขาด!)",
+        "Compensated DSS: 0.9% NaCl/RLS 5–10 mL/kg/hr x 1 ชม. | Decompensated DSS: 10–20 mL/kg ใน 15–30 นาที และปรับตาม Hct ซ้ำ (หาก Hct ตกแต่ยังช็อก -> สงสัย Occult bleeding ให้ PRC!)"
+      ],
+      "red_flags": [
+        "Pulse pressure <=20 mmHg, ปลายมือเย็น, ปัสสาวะออกน้อย, เลือดออกมาก, หรือหอบเหนื่อยจาก Fluid overload -> แจ้งกุมารแพทย์อาวุโสทันที!"
+      ]
+    }
+  },
+  {
+    "id": "ped-bronchiolitis",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Infant <2 yr",
+    "title": "Acute Bronchiolitis (RSV / Infant Wheezing)",
+    "subtitle": "Supportive Care, Nasal Suction, O2 / HFNC & Apnea Watch",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินปัจจัยเสี่ยงรุนแรง: อายุน้อย (<3 เดือน), คลอดก่อนกำหนด, โรคหัวใจพิการแต่กำเนิด, BPD, ภูมิคุ้มกันบกพร่อง",
+      "ประเมิน Apnea (โดยเฉพาะทารกเล็ก!), RR, Subcostal retractions, Nasal flaring, SpO2 และการดูดนม"
+    ],
+    "key_labs": [
+      "วินิจฉัยทางคลินิก — ไม่ต้องส่ง CXR หรือ Lab ทุกรายในรายไม่รุนแรง (ส่ง RSV/Viral rapid test เพื่อแยก Cohort ตามนโยบาย รพ.)",
+      "CXR / VBG เฉพาะกรณีอาการรุนแรง สงสัยปอดอักเสบแทรกซ้อน หรือเสี่ยงหายใจล้มเหลว"
+    ],
+    "pediatric_dose_caution": [
+      "การรักษาหลักคือ **Supportive Care** (Nasal saline + gentle suction ก่อนดูดนม, O2, Hydration) — ไม่แนะนำให้ Bronchodilator, Systemic Steroid หรือ Antibiotic เป็นประจำใน Bronchiolitis ทั่วไป!",
+      "สารน้ำ IV หากดูดนมไม่ได้: ใช้ Isotonic fluid (5%D/NSS) ปริมาณ ~80% maintenance เพื่อลดเสี่ยง Hyponatremia จาก SIADH"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S, SpO2 (ให้ O2 เมื่อ SpO2 <90–92%), Apnea monitor (ทารกเล็ก) และประเมินปริมาณการดูดนม/I/O"
+      ],
+      "investigations": [
+        "RSV / Influenza rapid test (ตาม Cohort policy); CXR/VBG เฉพาะราย Severe"
+      ],
+      "fluids_diet": [
+        "ดูดนมทีละน้อยแต่บ่อยครั้ง (Small frequent feeds); NPO + NG feed หรือ IV fluid หาก RR >60–70/min หรือเสี่ยงสำลัก"
+      ],
+      "medications": [
+        "0.9% NSS หยอดจมูกและดูดเสมหะเบาๆ (Suctioning) ก่อนมื้อนมและเมื่อคัดจมูก",
+        "O2 cannula / พิจารณา HFNC (High-Flow Nasal Cannula 1–2 L/kg/min) หาก Moderate–Severe distress ตาม protocol รพ."
+      ],
+      "red_flags": [
+        "Apnea (หยุดหายใจ), ซึม, เขียว, RR >70/min ร่วมกับ Head bobbing/Grunting -> เตรียม HFNC/CPAP/Intubation ทันที"
+      ]
+    }
+  },
+  {
+    "id": "ped-cap",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Lower Respiratory",
+    "title": "Pediatric Community-Acquired Pneumonia (CAP)",
+    "subtitle": "Age-Based Tachypnea, Weight-Based ATB & O2 Support",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เทียบอัตราหายใจเร็ว (WHO Tachypnea): <2 เดือน >=60 | 2–11 เดือน >=50 | 1–5 ปี >=40 /min",
+      "ประเมิน Chest indrawing, SpO2 <92–94%, การกินนม/อาหาร และประวัติวัคซีน (PCV, Hib)"
+    ],
+    "key_labs": [
+      "IPD / Severe CAP: CXR, CBC, Hemoculture (กรณี Moderate–Severe), Viral panel (RSV/Influenza) ตามฤดูกาล",
+      "Electrolytes/BUN/Cr หากต้องให้ IV fluid หรือสงสัย SIADH"
+    ],
+    "pediatric_dose_caution": [
+      "OPD (วัคซีนครบ, ไม่รุนแรง): High-dose Amoxicillin 80–90 mg/kg/day PO แบ่ง q12h (max 4 g/day)",
+      "IPD (วัคซีนครบ): Ampicillin 150–200 mg/kg/day IV แบ่ง q6h | วัคซีนไม่ครบ/Severe: Ceftriaxone 50–100 mg/kg/day IV (ห้ามในทารก <28 วัน!); เพิ่ม Azithromycin 10 mg/kg Day 1 แล้ว 5 mg/kg x 4 วัน หากสงสัย Atypical (>5 ปี)"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S + SpO2 q2–4h (keep SpO2 >=94%), Work of breathing และ I/O"
+      ],
+      "investigations": [
+        "CXR, CBC, Hemoculture (IPD), Viral swab ตามข้อบ่งชี้"
+      ],
+      "fluids_diet": [
+        "Encourage oral intake หากไม่เหนื่อยมาก; IV isotonic fluid (80% maintenance) หากกินไม่ได้/หอบมาก"
+      ],
+      "medications": [
+        "Empiric ATB ตามอายุและวัคซีน: Ampicillin หรือ Ceftriaxone IV (IPD) / High-dose Amoxicillin PO (OPD) +/- Macrolide หากสงสัย Atypical",
+        "Paracetamol 10–15 mg/kg/dose prn for fever"
+      ],
+      "red_flags": [
+        "SpO2 <90% แม้ได้ O2, Grunting, ซึม, กินไม่ได้เลย, หรือสงสัย Pleural effusion/Empyema -> แจ้งกุมารแพทย์ด่วน"
+      ]
+    }
+  },
+  {
+    "id": "ped-uti",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • Febrile UTI",
+    "title": "Pediatric UTI / Acute Pyelonephritis",
+    "subtitle": "Sterile Urine Collection, Weight-Based ATB & Renal US",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เด็กไข้สูงไม่มีแหล่งติดเชื้อ (โดยเฉพาะอายุ <2 ปี) ต้องนึกถึง UTI เสมอ!",
+      "เก็บปัสสาวะส่ง C/S ด้วยวิธีปลอดเชื้อ (Catheterization / Suprapubic aspiration ในเด็กเล็ก หรือ Clean-catch midstream ในเด็กโต — **ห้ามใช้ Urine bag ส่ง Culture!**)"
+    ],
+    "key_labs": [
+      "UA + Urine Culture (sterile collection) ก่อนเริ่ม ATB",
+      "IPD / เด็ก <3 เดือน / อาการรุนแรง: CBC, Hemoculture, BUN, Cr, Electrolytes + Ultrasound KUB (ทุกรายที่เป็น Febrile UTI ครั้งแรกในเด็ก <2 ปี)"
+    ],
+    "pediatric_dose_caution": [
+      "IV Empiric (เด็ก <3 เดือน / กินไม่ได้ / Toxic): Ceftriaxone 50–75 mg/kg/day IV OD (อายุ >28 วัน) หรือ Cefotaxime 150 mg/kg/day + Ampicillin (ทารก <=28 วัน)",
+      "PO Empiric (เด็กโต กินได้ดี ไม่ Toxic): Cefixime 8 mg/kg/day หรือ Amox-Clav ตาม Antibiogram รพ.; หลีกเลี่ยง Nitrofurantoin ใน Febrile UTI / Pyelonephritis!"
+    ],
+    "categories": {
+      "monitoring": [
+        "V/S q4h (ติดตามไข้ลงภายใน 48 ชม.), Strict I/O และอาการอาเจียน"
+      ],
+      "investigations": [
+        "UA + Sterile Urine C/S ก่อน ATB, CBC/H/C/BUN/Cr (ใน IPD), Ultrasound KUB"
+      ],
+      "fluids_diet": [
+        "Oral hydration หรือ IV fluid ตามภาวะขาดน้ำ"
+      ],
+      "medications": [
+        "Empiric IV Ceftriaxone/Cefotaxime (หรือ PO Cefixime/Amox-Clav ในรายไม่รุนแรง) ปรับตามผล C/S",
+        "Paracetamol 10–15 mg/kg/dose prn for fever"
+      ],
+      "red_flags": [
+        "ไข้ไม่ลงใน 48 ชม. หลังได้ ATB, ซึม/Urosepsis, หรือทารก <2 เดือนมีไข้ -> ทำ Full sepsis workup & ปรึกษากุมารแพทย์ทันที"
+      ]
+    }
+  },
+  {
+    "id": "ped-neonatal-jaundice",
+    "setting": "PED",
+    "triage_hint": "Neonatology • Bilirubin Watch",
+    "title": "Neonatal Jaundice (Hyperbilirubinemia)",
+    "subtitle": "Hour-Specific Nomogram, Phototherapy & Kernicterus Prevention",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ระบุ **อายุครรภ์ (GA)** และ **อายุหลังคลอดเป็นชั่วโมง (Hours of life)** อย่างแม่นยำเพื่อเทียบกราฟ AAP/รพ.",
+      "คัดกรอง Red flags: ตัวเหลืองภายใน 24 ชม.แรก (Hemolysis!), Direct hyperbilirubinemia (อุจจาระสีซีด), ซึม/ดูดนมไม่ดี/หลังแอ่น (ABE)"
+    ],
+    "key_labs": [
+      "Total & Direct Bilirubin (MB/TB/DB), CBC (Hct, Reticulocyte, PBS)",
+      "Mother & Baby Blood Group (ABO/Rh), Direct Antiglobulin Test (DAT/Coombs), G6PD screening"
+    ],
+    "pediatric_dose_caution": [
+      "เกณฑ์เริ่ม Phototherapy และ Exchange transfusion ขึ้นกับ GA + ชั่วโมงอายุ + Neurotoxicity risk factors (ABO/Rh, G6PD, Sepsis, Albumin <3, Acidosis) — เปิดกราฟ AAP/รพ. เทียบทุกครั้ง!",
+      "ระหว่างส่องไฟต้องปิดตาทารก ป้องกันภาวะขาดน้ำ (ประเมินน้ำหนัก/ปัสสาวะ/การดูดนมแม่) และหลีกเลี่ยงยา/สารกระตุ้นเม็ดเลือดแดงแตกหากเป็น G6PD!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, BT (ระวัง Hyper/Hypothermia ใต้ไฟ), จำนวนครั้งปัสสาวะ/อุจจาระ, ชั่งน้ำหนักทุกวัน และตรวจ Neuro signs (ดูดนม/Tone)"
+      ],
+      "investigations": [
+        "Serial Total/Direct Bilirubin (q4–12h ตามระดับความรุนแรง), CBC/Retics/PBS, Blood group แม่-ลูก, DAT, G6PD"
+      ],
+      "fluids_diet": [
+        "กระตุ้นให้นมแม่ทุก 2–3 ชม. (8–12 ครั้ง/วัน) เพื่อช่วยขับ Bilirubin ทางอุจจาระ; เสริม IV fluid เฉพาะกรณีขาดน้ำ/ใกล้เกณฑ์ Exchange"
+      ],
+      "medications": [
+        "Intensive Phototherapy (ความยาวคลื่น 460–490 nm, ปิดตาและถอดเสื้อผ้าให้พื้นที่สัมผัสแสงมากที่สุด)",
+        "เตรียม IVIG / Exchange Transfusion protocol หาก Bilirubin ถึงเกณฑ์หรือมีอาการ Acute Bilirubin Encephalopathy"
+      ],
+      "red_flags": [
+        "ตัวเหลือง <24 ชม., ซึม ไม่ดูดนม ร้องเสียงแหลม หลังแอ่น (Opisthotonus), หรือ Bilirubin ใกล้เกณฑ์เปลี่ยนถ่ายเลือด -> ปรึกษา Neonatology ด่วนทันที!"
+      ]
+    }
+  },
+  {
+    "id": "ped-dka",
+    "setting": "PED",
+    "triage_hint": "Pediatrics • High-Alert (Cerebral Edema Risk)",
+    "title": "Pediatric DKA",
+    "subtitle": "Gentle Fluid, NO Insulin Bolus & Strict Cerebral Edema Watch",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยันเกณฑ์ DKA: Glucose >200 mg/dL, Venous pH <7.3 หรือ HCO3 <15, Ketonemia/Ketonuria",
+      "ประเมินความเสี่ยง **Cerebral Edema** (ภาวะแทรกซ้อนที่อันตรายที่สุดในเด็ก! พบบ่อยในเด็กอายุน้อย/New-onset/Acidosis รุนแรง)"
+    ],
+    "key_labs": [
+      "Stat DTX (q1h), VBG, Electrolytes (Na, K, Cl, HCO3 + Anion gap + Corrected Na q2–4h), BUN, Cr, CBC, Blood/Urine ketone, HbA1c"
+    ],
+    "pediatric_dose_caution": [
+      "**ห้ามให้ Insulin IV Bolus ในเด็ก!** และเริ่ม Regular Insulin IV infusion (0.05–0.1 unit/kg/hr) **หลังให้สารน้ำชั่วโมงแรกไปแล้ว 1–2 ชม.** (และหลังเช็ก K+ >=3.3–3.5)",
+      "สารน้ำเริ่มต้น: 0.9% NaCl **10 mL/kg ใน 30–60 นาที** (หลีกเลี่ยงการโหลดสารน้ำมากเกินไป!) และแก้ Deficit ช้าๆ ใน 36–48 ชม.; ห้ามให้ Sodium Bicarbonate เว้นแต่ Life-threatening hyperkalemia!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Neuro signs (GCS, ปวดหัว, อาเจียน, HR ช้าลง, BP สูงขึ้น, Pupils) ทุก 30–60 นาที!",
+        "DTX q1h, Strict I/O q1h, Continuous EKG (ดูคลื่น K+)"
+      ],
+      "investigations": [
+        "DTX q1h, VBG & Electrolytes q2–4h, Blood ketone, BUN, Cr, CBC, หาสาเหตุกระตุ้น"
+      ],
+      "fluids_diet": [
+        "NPO; 0.9% NaCl 10 mL/kg ใน 30–60 นาที จากนั้นคำนวณ Maintenance + Deficit ใน 36–48 ชม.; เติม Dextrose เมื่อ DTX <=250–300 mg/dL"
+      ],
+      "medications": [
+        "เริ่ม Regular Insulin IV infusion 0.05–0.1 unit/kg/hr หลังให้สารน้ำ 1–2 ชม. (NO bolus!)",
+        "เสริม KCl ในสารน้ำ (20–40 mEq/L) เมื่อยืนยันว่ามีปัสสาวะออกและ K+ ไม่สูง",
+        "เตรียม 3% NaCl (3–5 mL/kg IV) หรือ Mannitol ไว้ข้างเตียงสำหรับภาวะ Cerebral Edema!"
+      ],
+      "red_flags": [
+        "ปวดศีรษะรุนแรง, ซึม/กระสับกระส่าย, อาเจียนซ้ำ, HR ช้าลงไม่สัมพันธ์กับภาวะขาดน้ำ -> สงสัย **Cerebral Edema** ยกหัวสูง ลดสารน้ำ ให้ 3% NaCl/Mannitol และแจ้ง PICU ทันที!"
+      ]
+    }
+  }
+]

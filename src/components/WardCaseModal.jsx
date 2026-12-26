@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { X, ShieldAlert } from 'lucide-react';
-import { estimateEgfrFromCr, normalizeAllergies } from '../utils/clinicalUtils';
+import { calculateCaseCrCl, evaluateCaseRenalAlert, normalizeAllergies } from '../utils/clinicalUtils';
 
 const EMPTY_FORM = {
   code: '',
@@ -57,7 +57,8 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
   if (!isOpen) return null;
 
   const updateField = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
-  const estEgfr = estimateEgfrFromCr(form.creatinine, form.ageSex);
+  const liveCrCl = calculateCaseCrCl(form);
+  const liveRenal = evaluateCaseRenalAlert(liveCrCl);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -76,6 +77,7 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
       creatinine: form.creatinine.trim(),
       crDate: form.creatinine.trim() ? form.crDate : '',
       soap: { s: form.s.trim(), o: form.o.trim(), a: form.a.trim(), p: form.p.trim() },
+      soapHistory: editingCase?.soapHistory || [],
       tasks: editingCase?.tasks || [],
       contingency: form.contingency.trim(),
       updatedAt: new Date().toISOString(),
@@ -125,7 +127,6 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
             </label>
           </div>
 
-          {/* Safety: Allergies, Weight, Cr & Lab Date */}
           <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
             <label className="block text-xs font-semibold text-red-700">
               ประวัติแพ้ยา (คั่นด้วยจุลภาค เช่น Penicillin, NSAIDs — เว้นว่างหาก NKDA)
@@ -137,7 +138,7 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
                 <input type="number" step="0.5" min="1" value={form.weightKg} onChange={(e) => updateField('weightKg', e.target.value)} placeholder="60" className="mt-1 w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-mono" />
               </label>
               <label className="block text-xs font-medium text-slate-700">
-                Cr (mg/dL) {estEgfr !== null && <span className="text-teal-700 font-mono">(eGFR~{estEgfr})</span>}
+                Cr (mg/dL)
                 <input type="number" step="0.01" min="0.1" value={form.creatinine} onChange={(e) => updateField('creatinine', e.target.value)} placeholder="1.2" className="mt-1 w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-mono" />
               </label>
               <label className="block text-xs font-medium text-slate-700">
@@ -145,12 +146,18 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
                 <input type="date" value={form.crDate} onChange={(e) => updateField('crDate', e.target.value)} className="mt-1 w-full px-2 py-1.5 rounded-lg border border-slate-200 bg-white text-xs" />
               </label>
             </div>
+            {liveRenal && (
+              <div className={`text-[11px] px-2.5 py-1.5 rounded-lg border font-medium ${liveRenal.severity === 'normal' ? 'bg-teal-50 text-teal-800 border-teal-200' : 'bg-red-50 text-red-900 border-red-200'}`}>
+                <strong>Auto CrCl (Cockcroft-Gault):</strong> {liveRenal.badge}
+                {liveRenal.shortAlert ? ` — ${liveRenal.shortAlert}` : ''}
+              </div>
+            )}
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {SOAP_FIELDS.map(([key, label, ph]) => (
               <label key={key} className="block text-xs font-medium text-slate-700">
-                {label}
+                {label} (วันนี้)
                 <textarea rows={2} value={form[key]} onChange={(e) => updateField(key, e.target.value)} placeholder={ph} className="mt-1 w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs focus:outline-none focus:border-teal-500" />
               </label>
             ))}

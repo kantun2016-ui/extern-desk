@@ -27,7 +27,7 @@ export default function WardNewDayModal({ isOpen, cases, onClose, onConfirm }) {
           </p>
           <div className="p-3 rounded-xl bg-blue-50 border border-blue-200 flex items-start gap-2.5 text-blue-900">
             <History className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-            <span>เก็บ SOAP ปัจจุบันของทุกเคสเป็น <strong>"SOAP เมื่อวาน"</strong> เพื่อให้เปิดเทียบกับอาการวันนี้ได้</span>
+            <span>บันทึก SOAP ปัจจุบันเข้า <strong>ประวัติ SOAP รายวัน</strong> เพื่อเปิดเทียบกันได้ครบทุกวัน (คง Plan เดิมไว้เป็นจุดตั้งต้นวันนี้)</span>
           </div>
           <div className="p-3 rounded-xl bg-teal-50 border border-teal-200 flex items-start gap-2.5 text-teal-900">
             <CheckCircle2 className="w-4 h-4 text-teal-600 shrink-0 mt-0.5" />

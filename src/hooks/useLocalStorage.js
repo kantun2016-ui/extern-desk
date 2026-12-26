@@ -4,7 +4,6 @@ export const STORAGE_PREFIX = 'extern_desk_';
 
 export const STORAGE_KEYS = {
   CASES: `${STORAGE_PREFIX}cases`,
-  DRUGS: `${STORAGE_PREFIX}drugs`,
   LOGS: `${STORAGE_PREFIX}logs`,
   REFLECTION: `${STORAGE_PREFIX}reflection`,
   PRIVACY_MASK: `${STORAGE_PREFIX}privacy_mask`,

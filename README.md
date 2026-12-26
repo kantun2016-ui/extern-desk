@@ -1,27 +1,27 @@
-# Extern Desk — Point-of-Care & Ward Assistant
+# Extern Desk — Point-of-Care & Ward/ER Assistant (PWA)
 
-Local-first PWA web application designed for medical externs / interns (`localStorage` only, zero backend, de-identified case tracking with default-ON Privacy Mask).
+Local-first PWA web application designed for medical externs / interns (`localStorage` + `IndexedDB` for local media only, zero backend, de-identified case tracking with default-ON Privacy Mask).
 
-## Features
-- **Ward Round & Case Tracker**: De-identified cases (`code`, `ward`, `bed`, `age/sex`, `priority`), drug allergies, weight, Cr + lab date (auto-estimated CKD-EPI eGFR), collapsible S/O/A/P with Yesterday comparison, timed pending tasks + all-ward task timeline, Start New Day reset, and Discharge/Transfer (diagnosis-only) to Logbook.
-- **Handover & Sign-out Builder**: Auto-synced from Ward Board with Hospital PDPA warning and Strict De-ID mode for LINE/chat.
-- **Drug-Dose Handbook & CPG**: Real-time weight dosing, eGFR renal alerts, active-case allergy cross-checking, >180-day CPG staleness check, High-Alert verification workflow ("บันทึกการตรวจทาน"), and JSON Import/Export.
-- **Standing Orders (ER & Ward)**: 8 common Thai ER protocols (including Hypertensive Emergency, Dog Bite Wound with WHO Cat I–III / RIG / Vaccine / Tetanus / ATB, ACS, Acute Stroke, Sepsis, Anaphylaxis, Acute Abdomen, Snakebite) + 6 Ward protocols, with inline allergy conflict blocking.
-- **Clinical Diagnostic Scores**: Wells' PE, Wells' DVT, CURB-65, CHA2DS2-VASc, Cockcroft-Gault CrCl, and Anion Gap / Corrected Na.
-- **Shift Roster**: Monthly duty schedule, fatigue/post-call alerts, monthly hour stats, Copy & `.ics` calendar export.
-- **OSCE & Rotation Logbook**: 5 core procedures with equipment checklists, red flags, OSCE flashcards, and rotation logbook + reflection draft.
-- **Offline PWA**: Installable on mobile home screen with offline Service Worker caching + full JSON Backup/Restore.
+## Features (5 Focused Modules)
+- **Ward Round & Case Tracker**:
+  - De-identified cases (`code`, `ward`, `bed`, `age/sex`, `priority`), drug allergies, weight, Cr + lab date.
+  - **Automatic Cockcroft-Gault CrCl & Renal Dose Alerts** calculated automatically for every case (`<15`, `<30`, `<60` mL/min warnings).
+  - **Multi-Day SOAP Comparison**: Compare S/O/A/P side-by-side across all hospital days (Start New Day archives daily SOAP and clears completed tasks).
+  - **Smart Daily Suggestions**: Analyzes case overview + multi-day SOAP trends to recommend follow-up actions with 1-click `+ Task`.
+  - **Per-Case Photo & Video Uploads (IndexedDB)**: Attach de-identified wound, lab, EKG, or imaging photos/videos per case (blurred when Privacy Mask is ON).
+  - **All-Ward Task Timeline** sorted by due time + **Discharge/Transfer** sending diagnosis-only to Logbook.
+- **Handover & Sign-out Builder**: Auto-synced from Ward Board with Auto CrCl badges, Hospital PDPA banner, and default-ON Strict De-ID mode for LINE/chat.
+- **Standing Orders (42 Protocols — ER, กุมาร, สูติฯ, Ward)**:
+  - **ER (16 protocols)**: Hypertensive Emergency, Dog/Animal Bite (WHO Cat I–III, Rabies PEP, RIG, Tetanus, ATB), ACS, Acute Stroke, Sepsis, Anaphylaxis, Acute Abdomen, Snakebite, Status Epilepticus, Hyperkalemia, Hypoglycemia, Tachyarrhythmia, Bradycardia, Poisoning (Paracetamol/Organophosphate), Major Trauma (ATLS), Acute Pulmonary Edema (SCAPE) — **every ER protocol includes Pediatric Dose & Caution**.
+  - **Pediatrics (10 protocols)**: Croup, Pediatric Asthma, Febrile Seizure, AGE/Dehydration, Dengue/DHF, Bronchiolitis, Pediatric CAP, Pediatric UTI, Neonatal Jaundice, Pediatric DKA.
+  - **OB-GYN (10 protocols)**: Preeclampsia/Eclampsia (MgSO4), PPH (4Ts), Preterm Labor, PPROM/PROM, Ruptured Ectopic, Antepartum Hemorrhage (Previa/Abruption), Hyperemesis Gravidarum, PID/TOA, GDM, Chorioamnionitis.
+  - **Ward (6 protocols)**: CAP, Complicated UTI, ADHF, Asthma/COPD, DKA, Acute UGIB.
+  - Inline Allergy Conflict blocking + Auto CrCl alerts when sending to a case.
+- **Shift Roster**: Monthly duty schedule, fatigue/post-call warnings, hour stats, Copy & `.ics` export.
+- **OSCE & Rotation Logbook**: 5 core procedures with checklists, red flags, OSCE flashcards, and rotation logbook + reflection draft.
 
-## Development
+## Run Locally
 ```bash
 npm install
 npm run dev
 ```
-
-## Production Build & Run
-```bash
-npm run build
-npm start
-```
-
-> **Clinical Disclaimer**: For educational and clinical workflow assistance only. Never store real patient names or HN. Always verify drug doses, renal adjustments, and standing orders with hospital formularies and supervising physicians.

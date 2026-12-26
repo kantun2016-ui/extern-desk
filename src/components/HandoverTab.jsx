@@ -1,21 +1,7 @@
 import { useState, useMemo } from 'react';
-import {
-  Copy,
-  AlertTriangle,
-  Square,
-  CheckCircle2,
-  FileText,
-  ChevronDown,
-  ChevronUp,
-  ShieldAlert,
-  Clock,
-} from 'lucide-react';
-import {
-  PRIORITY_META,
-  sortCasesByPriority,
-  formatHandoverSummary,
-  copyToClipboard,
-} from '../utils/formatters';
+import { Copy, AlertTriangle, Square, CheckCircle2, FileText, ChevronDown, ChevronUp, ShieldAlert, Clock } from 'lucide-react';
+import { PRIORITY_META, sortCasesByPriority, formatHandoverSummary, copyToClipboard } from '../utils/formatters';
+import { calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
 
 export default function HandoverTab({ cases, onToggleTask, privacyMask, showToast }) {
   const [scope, setScope] = useState('urgent_watch');
@@ -23,10 +9,7 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
   const [strictLineMode, setStrictLineMode] = useState(true);
   const [showPreview, setShowPreview] = useState(false);
 
-  const wards = useMemo(
-    () => Array.from(new Set(cases.map((c) => c.ward).filter(Boolean))).sort(),
-    [cases]
-  );
+  const wards = useMemo(() => Array.from(new Set(cases.map((c) => c.ward).filter(Boolean))).sort(), [cases]);
 
   const handoverCases = useMemo(() => {
     const filtered = cases.filter((c) => {
@@ -37,51 +20,33 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
     return sortCasesByPriority(filtered);
   }, [cases, scope, wardFilter]);
 
-  const summaryText = useMemo(
-    () => formatHandoverSummary(handoverCases, { strictLineMode }),
-    [handoverCases, strictLineMode]
-  );
-
-  const totalPending = useMemo(
-    () => handoverCases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0),
-    [handoverCases]
-  );
+  const summaryText = useMemo(() => formatHandoverSummary(handoverCases, { strictLineMode }), [handoverCases, strictLineMode]);
+  const totalPending = useMemo(() => handoverCases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0), [handoverCases]);
 
   const handleCopy = async () => {
     await copyToClipboard(summaryText);
-    showToast(
-      strictLineMode
-        ? `คัดลอก Handover แบบ Strict De-ID (${handoverCases.length} เคส) แล้ว — ตรวจสอบนโยบาย รพ. ก่อนส่ง LINE`
-        : `คัดลอก Handover แบบครบถ้วน (${handoverCases.length} เคส) แล้ว — ใช้เฉพาะช่องทางปิดของ รพ.`
-    );
+    showToast(strictLineMode ? `คัดลอก Handover แบบ Strict De-ID (${handoverCases.length} เคส) แล้ว` : `คัดลอก Handover (${handoverCases.length} เคส) แล้ว`);
   };
 
   const maskCls = privacyMask ? 'privacy-blur' : 'privacy-clear';
 
   return (
     <section className="space-y-4">
-      {/* Hospital Privacy Policy / PDPA Warning Banner */}
       <div className="rounded-2xl bg-amber-50 border border-amber-200 px-4 py-3 flex items-start gap-3">
         <ShieldAlert className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
         <div className="text-xs text-amber-950 leading-relaxed space-y-1">
           <div className="font-bold">ตรวจสอบนโยบายโรงพยาบาล / PDPA ก่อนคัดลอกส่งเวรใน LINE</div>
-          <p>
-            แม้ไม่มีชื่อหรือ HN แต่ <strong>เตียง + วอร์ด + อายุ + โรค</strong> รวมกันอาจระบุตัวตนผู้ป่วยได้
-            แนะนำให้เปิด <strong>Strict De-ID Mode</strong> (ซ่อนเลขเตียงและอายุ/เพศอัตโนมัติ) และส่งผ่านช่องทางที่โรงพยาบาลอนุญาตเท่านั้น
-          </p>
+          <p>แม้ไม่มีชื่อหรือ HN แต่ <strong>เตียง + วอร์ด + อายุ + โรค</strong> รวมกันอาจระบุตัวตนผู้ป่วยได้ แนะนำให้เปิด <strong>Strict De-ID Mode</strong> เสมอ</p>
         </div>
       </div>
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h1 className="text-xl font-bold text-slate-900">Handover & Sign-out Builder</h1>
-          <p className="text-xs text-slate-500">
-            ดึงเคสจาก Ward Board อัตโนมัติ • {handoverCases.length} เคส • งานค้างทั้งหมด {totalPending} รายการ
-          </p>
+          <p className="text-xs text-slate-500">ดึงเคสจาก Ward Board อัตโนมัติ • {handoverCases.length} เคส • งานค้างทั้งหมด {totalPending} รายการ</p>
         </div>
         <button type="button" id="btn-copy-handover" disabled={handoverCases.length === 0} onClick={handleCopy} className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 disabled:opacity-50 shadow-xs">
-          <Copy className="w-4 h-4" />
-          Copy Handover Summary
+          <Copy className="w-4 h-4" /> Copy Handover Summary
         </button>
       </div>
 
@@ -130,18 +95,22 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
           {handoverCases.map((c) => {
             const pMeta = PRIORITY_META[c.priority] || PRIORITY_META.stable;
             const pendingTasks = (c.tasks || []).filter((t) => !t.done);
+            const renal = evaluateCaseRenalAlert(calculateCaseCrCl(c));
             return (
               <article key={c.id} className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2.5 shadow-xs">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className={`px-2 py-0.5 rounded-full text-xs font-semibold border ${pMeta.badgeClass}`}>{pMeta.label}</span>
                     <span className={`font-mono text-sm font-bold text-slate-900 ${maskCls}`}>{c.code}</span>
-                    <span className={`text-xs text-slate-500 ${maskCls}`}>
-                      {strictLineMode ? c.ward : `${c.ward} • Bed ${c.bed} • ${c.ageSex}`}
-                    </span>
+                    <span className={`text-xs text-slate-500 ${maskCls}`}>{strictLineMode ? c.ward : `${c.ward} • Bed ${c.bed} • ${c.ageSex}`}</span>
                     {c.allergies?.length > 0 && (
                       <span className={`px-2 py-0.5 rounded bg-red-50 text-red-700 border border-red-200 text-[11px] font-semibold ${maskCls}`}>
                         แพ้ยา: {c.allergies.join(', ')}
+                      </span>
+                    )}
+                    {renal && (
+                      <span className={`px-2 py-0.5 rounded border font-mono text-[11px] font-semibold ${maskCls} ${renal.severity === 'normal' ? 'bg-teal-50 text-teal-800 border-teal-200' : 'bg-red-50 text-red-800 border-red-200'}`}>
+                        {renal.badge}
                       </span>
                     )}
                   </div>

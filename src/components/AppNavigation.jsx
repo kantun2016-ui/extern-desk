@@ -1,13 +1,10 @@
-import { useRef, useState } from 'react';
+import { useRef } from 'react';
 import {
   ClipboardList,
   ArrowRightLeft,
-  Pill,
   FileCheck2,
-  Stethoscope,
-  Calculator,
   CalendarDays,
-  MoreHorizontal,
+  Stethoscope,
   Eye,
   EyeOff,
   Download,
@@ -18,15 +15,10 @@ import {
 export const NAV_TABS = [
   { id: 'ward', label: 'Ward Board', shortLabel: 'Ward', icon: ClipboardList },
   { id: 'handover', label: 'Handover', shortLabel: 'Handover', icon: ArrowRightLeft },
-  { id: 'drugs', label: 'Drug & CPG', shortLabel: 'Drugs', icon: Pill },
-  { id: 'scores', label: 'Dx Scores', shortLabel: 'Scores', icon: Calculator },
   { id: 'orders', label: 'Standing Orders', shortLabel: 'Orders', icon: FileCheck2 },
   { id: 'shifts', label: 'Shift Roster', shortLabel: 'Roster', icon: CalendarDays },
   { id: 'procedures', label: 'OSCE & Logbook', shortLabel: 'OSCE', icon: Stethoscope },
 ];
-
-const MOBILE_PRIMARY = ['ward', 'handover', 'drugs', 'scores'];
-const MOBILE_MORE = ['orders', 'shifts', 'procedures'];
 
 export default function AppNavigation({
   activeTab,
@@ -38,17 +30,11 @@ export default function AppNavigation({
   urgentCount,
 }) {
   const fileInputRef = useRef(null);
-  const [moreOpen, setMoreOpen] = useState(false);
 
   const handleFileChange = (e) => {
     const file = e.target.files?.[0];
     if (file) onRestoreAll(file);
     e.target.value = '';
-  };
-
-  const selectAndClose = (id) => {
-    onSelectTab(id);
-    setMoreOpen(false);
   };
 
   return (
@@ -62,7 +48,7 @@ export default function AppNavigation({
           </div>
           <div>
             <div className="text-base font-bold tracking-tight text-slate-900">Extern Desk</div>
-            <div className="text-[11px] text-slate-500 font-medium">Local-First Ward Assistant</div>
+            <div className="text-[11px] text-slate-500 font-medium">Local-First Ward & ER Assistant</div>
           </div>
         </div>
 
@@ -74,7 +60,7 @@ export default function AppNavigation({
                 key={id}
                 type="button"
                 id={`nav-desktop-${id}`}
-                onClick={() => selectAndClose(id)}
+                onClick={() => onSelectTab(id)}
                 className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-medium transition-colors border ${
                   isActive ? 'bg-teal-50 text-teal-800 border-teal-200/80' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-transparent'
                 }`}
@@ -144,28 +130,14 @@ export default function AppNavigation({
         </div>
       </header>
 
-      {moreOpen && (
-        <div className="md:hidden fixed bottom-16 right-3 z-40 bg-white rounded-2xl border border-slate-200 shadow-xl p-2 w-52 space-y-1">
-          {NAV_TABS.filter((t) => MOBILE_MORE.includes(t.id)).map(({ id, label, icon: Icon }) => (
-            <button key={id} type="button" onClick={() => selectAndClose(id)} className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold ${activeTab === id ? 'bg-teal-50 text-teal-800' : 'text-slate-700 hover:bg-slate-50'}`}>
-              <Icon className="w-4 h-4" /> {label}
-            </button>
-          ))}
-        </div>
-      )}
-
       <nav aria-label="Mobile Navigation" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 grid grid-cols-5 px-1 py-1.5 shadow-[0_-2px_10px_rgba(15,23,42,0.05)]">
-        {NAV_TABS.filter((t) => MOBILE_PRIMARY.includes(t.id)).map(({ id, shortLabel, icon: Icon }) => (
-          <button key={id} type="button" id={`nav-mobile-${id}`} onClick={() => selectAndClose(id)} className={`relative flex flex-col items-center justify-center py-1 rounded-lg text-[10px] font-medium ${activeTab === id ? 'text-teal-700 bg-teal-50/70' : 'text-slate-500'}`}>
+        {NAV_TABS.map(({ id, shortLabel, icon: Icon }) => (
+          <button key={id} type="button" id={`nav-mobile-${id}`} onClick={() => onSelectTab(id)} className={`relative flex flex-col items-center justify-center py-1 rounded-lg text-[10px] font-medium ${activeTab === id ? 'text-teal-700 bg-teal-50/70' : 'text-slate-500'}`}>
             <Icon className="w-4 h-4 mb-0.5" />
-            <span>{shortLabel}</span>
+            <span className="truncate max-w-full">{shortLabel}</span>
             {id === 'handover' && urgentCount > 0 && <span className="absolute top-0.5 right-2 w-2 h-2 rounded-full bg-red-500" />}
           </button>
         ))}
-        <button type="button" id="nav-mobile-more" onClick={() => setMoreOpen((v) => !v)} className={`flex flex-col items-center justify-center py-1 rounded-lg text-[10px] font-medium ${MOBILE_MORE.includes(activeTab) || moreOpen ? 'text-teal-700 bg-teal-50/70' : 'text-slate-500'}`}>
-          <MoreHorizontal className="w-4 h-4 mb-0.5" />
-          <span>อื่นๆ</span>
-        </button>
       </nav>
     </>
   );

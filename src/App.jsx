@@ -5,12 +5,8 @@ import {
   exportAllStorageData,
   importAllStorageData,
 } from './hooks/useLocalStorage';
-import {
-  INITIAL_CASES,
-  INITIAL_LOGS,
-  INITIAL_SHIFTS,
-  DEFAULT_REFLECTION,
-} from './utils/seedDefaults';
+import { useCloudSync } from './hooks/useCloudSync';
+import { INITIAL_CASES, INITIAL_SHIFTS } from './utils/seedDefaults';
 import { downloadFile } from './utils/formatters';
 import AppNavigation from './components/AppNavigation';
 import Toast from './components/Toast';
@@ -24,9 +20,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('ward');
   const [privacyMask, setPrivacyMask] = useLocalStorage(STORAGE_KEYS.PRIVACY_MASK, true);
   const [cases, setCases] = useLocalStorage(STORAGE_KEYS.CASES, INITIAL_CASES);
-  const [logs, setLogs] = useLocalStorage(STORAGE_KEYS.LOGS, INITIAL_LOGS);
   const [shifts, setShifts] = useLocalStorage(STORAGE_KEYS.SHIFTS, INITIAL_SHIFTS);
-  const [reflection, setReflection] = useLocalStorage(STORAGE_KEYS.REFLECTION, DEFAULT_REFLECTION);
   const [toast, setToast] = useState(null);
   const toastTimerRef = useRef(null);
 
@@ -36,12 +30,26 @@ export default function App() {
     toastTimerRef.current = setTimeout(() => setToast(null), 3500);
   }, []);
 
+  const sync = useCloudSync({
+    cases,
+    setCases,
+    shifts,
+    setShifts,
+    privacyMask,
+    setPrivacyMask,
+    showToast,
+  });
+
   const handleToggleCaseTask = useCallback(
     (caseId, taskId) => {
       setCases((prev) =>
         prev.map((c) =>
           c.id === caseId
-            ? { ...c, tasks: (c.tasks || []).map((t) => (t.id === taskId ? { ...t, done: !t.done } : t)) }
+            ? {
+                ...c,
+                tasks: (c.tasks || []).map((t) => (t.id === taskId ? { ...t, done: !t.done } : t)),
+                updatedAt: new Date().toISOString(),
+              }
             : c
         )
       );
@@ -67,23 +75,18 @@ export default function App() {
     [cases, setCases, showToast]
   );
 
-  const handleDischargeToLogbook = useCallback(
-    ({ caseId, actionType, sendToLogbook, logEntry }) => {
+  const handleDischargeCase = useCallback(
+    ({ caseId, actionType }) => {
       setCases((prev) => prev.filter((c) => c.id !== caseId));
-      if (sendToLogbook && logEntry) {
-        setLogs((prev) => [logEntry, ...prev]);
-        showToast(`${actionType} เรียบร้อย และส่งเฉพาะชื่อโรคเข้า Rotation Logbook แล้ว`);
-      } else {
-        showToast(`${actionType} และนำเคสออกจากกระดานแล้ว`, 'info');
-      }
+      showToast(`${actionType} และนำเคสออกจากกระดานเรียบร้อย`, 'info');
     },
-    [setCases, setLogs, showToast]
+    [setCases, showToast]
   );
 
   const handleBackupAll = useCallback(() => {
     const payload = exportAllStorageData();
     downloadFile(JSON.stringify(payload, null, 2), `extern-desk-backup-${new Date().toISOString().slice(0, 10)}.json`);
-    showToast('Backup ข้อมูลทั้งหมด (เคส, Logbook, ตารางเวร) เป็น JSON แล้ว');
+    showToast('Backup ข้อมูลทั้งหมด (เคสและตารางเวร) เป็น JSON แล้ว');
   }, [showToast]);
 
   const handleRestoreAll = useCallback(
@@ -114,6 +117,7 @@ export default function App() {
         onBackupAll={handleBackupAll}
         onRestoreAll={handleRestoreAll}
         urgentCount={urgentCount}
+        sync={sync}
       />
 
       <main className="md:pl-64 pb-20 md:pb-8">
@@ -124,7 +128,7 @@ export default function App() {
               setCases={setCases}
               privacyMask={privacyMask}
               showToast={showToast}
-              onDischargeToLogbook={handleDischargeToLogbook}
+              onDischargeCase={handleDischargeCase}
             />
           )}
           {activeTab === 'handover' && (
@@ -136,16 +140,7 @@ export default function App() {
           {activeTab === 'shifts' && (
             <ShiftRosterTab shifts={shifts} setShifts={setShifts} showToast={showToast} />
           )}
-          {activeTab === 'procedures' && (
-            <ProceduresLogTab
-              logs={logs}
-              setLogs={setLogs}
-              reflection={reflection}
-              setReflection={setReflection}
-              privacyMask={privacyMask}
-              showToast={showToast}
-            />
-          )}
+          {activeTab === 'procedures' && <ProceduresLogTab />}
         </div>
       </main>
 

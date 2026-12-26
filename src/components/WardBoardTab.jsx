@@ -14,7 +14,7 @@ import {
 } from '../utils/formatters';
 import { countMediaByCase, deleteAllMediaForCase } from '../utils/mediaStorage';
 
-export default function WardBoardTab({ cases, setCases, privacyMask, showToast, onDischargeToLogbook }) {
+export default function WardBoardTab({ cases, setCases, privacyMask, showToast, onDischargeCase }) {
   const [viewMode, setViewMode] = useState('cases');
   const [wardFilter, setWardFilter] = useState('ALL');
   const [priorityFilter, setPriorityFilter] = useState('ALL');
@@ -176,7 +176,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
       )}
 
       <WardCaseModal isOpen={modalOpen} editingCase={editingCase} onClose={() => { setModalOpen(false); setEditingCase(null); }} onSave={handleSaveCase} />
-      <WardDischargeModal caseItem={dischargingCase} onClose={() => setDischargingCase(null)} onConfirm={(payload) => { deleteAllMediaForCase(payload.caseId).catch(() => {}); onDischargeToLogbook(payload); }} />
+      <WardDischargeModal caseItem={dischargingCase} onClose={() => setDischargingCase(null)} onConfirm={(payload) => { deleteAllMediaForCase(payload.caseId).catch(() => {}); onDischargeCase(payload); }} />
       <WardNewDayModal isOpen={newDayOpen} cases={cases} onClose={() => setNewDayOpen(false)} onConfirm={handleStartNewDay} />
       <WardMediaModal caseItem={mediaCase} privacyMask={privacyMask} onClose={() => setMediaCase(null)} onMediaChanged={refreshMediaCounts} showToast={showToast} />
     </section>

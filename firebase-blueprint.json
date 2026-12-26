@@ -1,0 +1,171 @@
+{
+  "entities": {
+    "WardCase": {
+      "title": "WardCase",
+      "description": "De-identified inpatient ward case card synced across the signed-in user's devices (no patient name or HN).",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owning user (immutable).",
+          "maxLength": 128
+        },
+        "caseId": {
+          "type": "string",
+          "description": "Client-side stable case identifier.",
+          "maxLength": 80,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "code": {
+          "type": "string",
+          "description": "De-identified case code (e.g., M4-01).",
+          "maxLength": 40
+        },
+        "ward": {
+          "type": "string",
+          "description": "Ward label.",
+          "maxLength": 60
+        },
+        "bed": {
+          "type": "string",
+          "description": "Bed label.",
+          "maxLength": 20
+        },
+        "ageSex": {
+          "type": "string",
+          "description": "Age and sex shorthand (e.g., 68M).",
+          "maxLength": 20
+        },
+        "dx": {
+          "type": "string",
+          "description": "Working diagnosis or active problem.",
+          "maxLength": 500
+        },
+        "priority": {
+          "type": "string",
+          "description": "Clinical triage priority.",
+          "enum": ["urgent", "watch", "stable"]
+        },
+        "allergies": {
+          "type": "array",
+          "description": "Drug allergy list (max 30 items).",
+          "maxItems": 30
+        },
+        "weightKg": {
+          "type": "string",
+          "description": "Patient weight in kg for CrCl calculation.",
+          "maxLength": 16
+        },
+        "creatinine": {
+          "type": "string",
+          "description": "Serum creatinine in mg/dL.",
+          "maxLength": 16
+        },
+        "crDate": {
+          "type": "string",
+          "description": "Date of creatinine measurement (YYYY-MM-DD).",
+          "maxLength": 20
+        },
+        "soap": {
+          "type": "object",
+          "description": "Current day SOAP note (s, o, a, p strings <= 2000 chars each).",
+          "required": ["s", "o", "a", "p"]
+        },
+        "soapHistory": {
+          "type": "array",
+          "description": "Previous daily archived SOAP notes (max 60 days).",
+          "maxItems": 60
+        },
+        "tasks": {
+          "type": "array",
+          "description": "Pending and completed ward tasks checklist (max 100 items).",
+          "maxItems": 100
+        },
+        "contingency": {
+          "type": "string",
+          "description": "If-Then contingency plan for handover.",
+          "maxLength": 1000
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Server/client Firestore timestamp when created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Firestore timestamp when last updated."
+        }
+      },
+      "required": [
+        "ownerId",
+        "caseId",
+        "code",
+        "ward",
+        "bed",
+        "ageSex",
+        "dx",
+        "priority",
+        "allergies",
+        "weightKg",
+        "creatinine",
+        "crDate",
+        "soap",
+        "soapHistory",
+        "tasks",
+        "contingency",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserWorkspace": {
+      "title": "UserWorkspace",
+      "description": "Per-user synced shift roster and privacy mask preference.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owning user (immutable).",
+          "maxLength": 128
+        },
+        "shifts": {
+          "type": "object",
+          "description": "Map of YYYY-MM-DD date keys to shift objects (max 400 dates)."
+        },
+        "privacyMask": {
+          "type": "boolean",
+          "description": "Default Privacy Mask toggle state."
+        },
+        "lastDevice": {
+          "type": "string",
+          "description": "Last device label that synced changes.",
+          "maxLength": 60
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Firestore timestamp when workspace was initialized."
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Firestore timestamp when last synced."
+        }
+      },
+      "required": [
+        "ownerId",
+        "shifts",
+        "privacyMask",
+        "lastDevice",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/wardCases/{docId}": {
+      "schema": "WardCase",
+      "description": "Per-case documents keyed by {uid}_{caseId} for conflict-free real-time sync between desktop and mobile."
+    },
+    "/userWorkspaces/{userId}": {
+      "schema": "UserWorkspace",
+      "description": "Per-user shift roster and workspace sync metadata keyed by Firebase Auth UID."
+    }
+  }
+}

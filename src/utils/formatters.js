@@ -150,31 +150,6 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory) {
   return lines.join('\n').trim();
 }
 
-export function formatLogbookMarkdown(logs, reflection) {
-  const lines = [
-    '# Extern Rotation Logbook & Reflection',
-    `Exported: ${new Date().toLocaleDateString('th-TH')}`,
-    '',
-    '## Summary',
-    `- Total entries: ${logs.length}`,
-    `- Perform: ${logs.filter((l) => l.role === 'Perform').length}`,
-    `- Assist: ${logs.filter((l) => l.role === 'Assist').length}`,
-    `- Observe: ${logs.filter((l) => l.role === 'Observe').length}`,
-    '',
-    '## Case / Procedure Log',
-  ];
-
-  logs.forEach((log) => {
-    lines.push(`- **${log.date}** | ${log.department} | [${log.role}] ${log.title}${log.note ? ` — ${log.note}` : ''}`);
-  });
-
-  if (reflection && reflection.trim()) {
-    lines.push('', '## Reflection Draft', reflection.trim());
-  }
-
-  return lines.join('\n').trim();
-}
-
 export async function copyToClipboard(text) {
   if (navigator.clipboard && window.isSecureContext) {
     await navigator.clipboard.writeText(text);

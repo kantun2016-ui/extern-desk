@@ -19,3 +19,6 @@ coverage/
 /README.md
 /GEMINI.md
 /vite.config.js
+/firestore.rules
+/firebase-blueprint.json
+/firebase-applet-config.json

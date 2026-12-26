@@ -1,0 +1,137 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// 1. Collection wardCases (ID: "{uid}_{caseId}") -> fields:
+//    ownerId: string (required, immutable, <= 128),
+//    caseId: string (required, immutable, 1..80, ^[a-zA-Z0-9_-]+$),
+//    code: string (required, 1..40), ward: string (required, <= 60),
+//    bed: string (required, <= 20), ageSex: string (required, <= 20),
+//    dx: string (required, <= 500), priority: string (required, urgent|watch|stable),
+//    allergies: list (required, <= 30), weightKg: string (required, <= 16),
+//    creatinine: string (required, <= 16), crDate: string (required, <= 20),
+//    soap: map {s,o,a,p <= 2000} (required), soapHistory: list (required, <= 60),
+//    tasks: list (required, <= 100), contingency: string (required, <= 1000),
+//    createdAt: timestamp (required, immutable), updatedAt: timestamp (required)
+// 2. Collection userWorkspaces (ID: "{uid}") -> fields:
+//    ownerId: string (required, immutable, == userId, <= 128),
+//    shifts: map (required, <= 400 keys), privacyMask: bool (required),
+//    lastDevice: string (required, <= 60),
+//    createdAt: timestamp (required, immutable), updatedAt: timestamp (required)
+//
+// Access Matrix:
+// - wardCases -> get/list: owner (resource.data.ownerId == request.auth.uid);
+//   create: owner (request.resource.data.ownerId == request.auth.uid && docId == uid + '_' + caseId);
+//   update: owner (ownerId, caseId, createdAt immutable);
+//   delete: owner.
+// - userWorkspaces -> get/delete: owner (userId == request.auth.uid); list: denied;
+//   create: owner (ownerId == userId);
+//   update: owner (ownerId, createdAt immutable).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidSoap(soap) {
+      return soap is map
+        && soap.keys().hasAll(['s', 'o', 'a', 'p'])
+        && soap.keys().hasOnly(['s', 'o', 'a', 'p'])
+        && soap.s is string && soap.s.size() <= 2000
+        && soap.o is string && soap.o.size() <= 2000
+        && soap.a is string && soap.a.size() <= 2000
+        && soap.p is string && soap.p.size() <= 2000;
+    }
+
+    function isValidWardCase(data) {
+      return hasRequiredFields([
+          'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
+          'priority', 'allergies', 'weightKg', 'creatinine', 'crDate',
+          'soap', 'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
+        ])
+        && hasOnlyAllowedFields([
+          'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
+          'priority', 'allergies', 'weightKg', 'creatinine', 'crDate',
+          'soap', 'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.caseId is string && data.caseId.size() >= 1 && data.caseId.size() <= 80
+        && data.caseId.matches('^[a-zA-Z0-9_-]+$')
+        && data.code is string && data.code.size() >= 1 && data.code.size() <= 40
+        && data.ward is string && data.ward.size() <= 60
+        && data.bed is string && data.bed.size() <= 20
+        && data.ageSex is string && data.ageSex.size() <= 20
+        && data.dx is string && data.dx.size() <= 500
+        && data.priority in ['urgent', 'watch', 'stable']
+        && data.allergies is list && data.allergies.size() <= 30
+        && data.weightKg is string && data.weightKg.size() <= 16
+        && data.creatinine is string && data.creatinine.size() <= 16
+        && data.crDate is string && data.crDate.size() <= 20
+        && isValidSoap(data.soap)
+        && data.soapHistory is list && data.soapHistory.size() <= 60
+        && data.tasks is list && data.tasks.size() <= 100
+        && data.contingency is string && data.contingency.size() <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserWorkspace(data) {
+      return hasRequiredFields([
+          'ownerId', 'shifts', 'privacyMask', 'lastDevice', 'createdAt', 'updatedAt'
+        ])
+        && hasOnlyAllowedFields([
+          'ownerId', 'shifts', 'privacyMask', 'lastDevice', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.shifts is map && data.shifts.keys().size() <= 400
+        && data.privacyMask is bool
+        && data.lastDevice is string && data.lastDevice.size() <= 60
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /wardCases/{docId} {
+      allow get, list: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && docId == request.auth.uid + '_' + request.resource.data.caseId
+        && isValidWardCase(request.resource.data);
+      allow update: if isAuthenticated()
+        && resource.data.ownerId == request.auth.uid
+        && areImmutableFieldsUnchanged(['ownerId', 'caseId', 'createdAt'])
+        && isValidWardCase(request.resource.data);
+      allow delete: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    match /userWorkspaces/{userId} {
+      allow get, delete: if isOwner(userId);
+      allow list: if false;
+      allow create: if isOwner(userId)
+        && request.resource.data.ownerId == userId
+        && isValidUserWorkspace(request.resource.data);
+      allow update: if isOwner(userId)
+        && areImmutableFieldsUnchanged(['ownerId', 'createdAt'])
+        && isValidUserWorkspace(request.resource.data);
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

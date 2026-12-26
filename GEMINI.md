@@ -5,8 +5,8 @@
 - แยก business logic, calculation และ formatting ไปไว้ใน `src/utils/` และ state persistence ใน `src/hooks/`
 - ใช้เฉพาะ React + Tailwind CSS + `lucide-react` ห้ามติดตั้ง UI library หนักๆ เพิ่ม
 
-## Privacy & Local-First Policy
-- ระบบทำงานแบบ Local-first ใช้ `localStorage` เท่านั้น ไม่มี Backend หรือการส่งข้อมูลผู้ป่วยออกภายนอก
+## Privacy & Local-First + Cloud Sync Policy
+- ระบบทำงานแบบ Local-first (`localStorage` + `IndexedDB`) และรองรับ Real-time Multi-Device Sync ผ่าน Firebase Auth + Firestore เฉพาะข้อมูลที่ไม่มี PII (ภาพ/วิดีโอแนบเก็บไว้เฉพาะในเครื่องเท่านั้น)
 - ห้ามเก็บข้อมูลระบุตัวตนผู้ป่วย (PII) เช่น ชื่อ-นามสกุลจริง, HN, เลขบัตรประชาชน หรือเบอร์โทร ให้ใช้รหัสแทนตัวเท่านั้น
 - ตั้งค่า Privacy Mask เป็น `ON` โดยเริ่มต้นเสมอ และต้องเบลอข้อมูลเคสทั้งหมดได้ใน 1 คลิก
 

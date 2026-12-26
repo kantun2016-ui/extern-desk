@@ -109,40 +109,9 @@ export const INITIAL_CASES = [
   },
 ];
 
-export const INITIAL_LOGS = [
-  {
-    id: 'log-demo-1',
-    date: '2026-12-24',
-    department: 'Med',
-    title: 'Hemoculture x 2 sites (CAP with sepsis)',
-    role: 'Perform',
-    note: 'ใช้ 2% Chlorhexidine รอแห้งครบ 30 วินาทีก่อนเจาะ 2 ตำแหน่งแยกกัน',
-  },
-  {
-    id: 'log-demo-2',
-    date: '2026-12-25',
-    department: 'ER',
-    title: 'Simple Interrupted Suturing (Forearm laceration 3 cm)',
-    role: 'Assist',
-    note: 'ตรวจ distal neurovascular ก่อนฉีดยาชาและฝึกผูก Surgeon knot',
-  },
-];
-
 export const INITIAL_SHIFTS = {
   '2026-12-25': { type: 'day', ward: 'Med 4', note: 'Ward round เช้า' },
   '2026-12-26': { type: 'call24', ward: 'Med 4 / ER', note: 'เวร 24 ชม. เสาร์' },
   '2026-12-27': { type: 'postcall', ward: 'Med 4', note: 'Round เสร็จพัก Post-call' },
   '2026-12-29': { type: 'evening', ward: 'Med 4', note: 'เวรบ่าย 16:00–24:00' },
 };
-
-export const DEFAULT_REFLECTION = `### 1. เหตุการณ์ / เคสที่ได้เรียนรู้ (What happened)
-- 
-
-### 2. สิ่งที่ทำได้ดี (What went well)
-- 
-
-### 3. จุดที่ต้องปรับปรุง & ความรู้ที่ต้องทบทวน (Areas to improve)
-- 
-
-### 4. แผนพัฒนาครั้งต่อไป (Action plan)
-- `;

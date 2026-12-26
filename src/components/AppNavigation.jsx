@@ -11,13 +11,14 @@ import {
   Upload,
   ShieldCheck,
 } from 'lucide-react';
+import SyncControlCard from './SyncControlCard';
 
 export const NAV_TABS = [
   { id: 'ward', label: 'Ward Board', shortLabel: 'Ward', icon: ClipboardList },
   { id: 'handover', label: 'Handover', shortLabel: 'Handover', icon: ArrowRightLeft },
   { id: 'orders', label: 'Standing Orders', shortLabel: 'Orders', icon: FileCheck2 },
   { id: 'shifts', label: 'Shift Roster', shortLabel: 'Roster', icon: CalendarDays },
-  { id: 'procedures', label: 'Procedures & Logbook', shortLabel: 'หัตถการ', icon: Stethoscope },
+  { id: 'procedures', label: 'Procedures', shortLabel: 'หัตถการ', icon: Stethoscope },
 ];
 
 export default function AppNavigation({
@@ -28,6 +29,7 @@ export default function AppNavigation({
   onBackupAll,
   onRestoreAll,
   urgentCount,
+  sync,
 }) {
   const fileInputRef = useRef(null);
 
@@ -42,17 +44,17 @@ export default function AppNavigation({
       <input ref={fileInputRef} type="file" accept="application/json,.json" onChange={handleFileChange} className="hidden" aria-label="Restore backup JSON" />
 
       <aside className="hidden md:flex md:flex-col md:w-64 md:fixed md:inset-y-0 bg-white border-r border-slate-200 z-30">
-        <div className="px-5 py-5 border-b border-slate-100 flex items-center gap-2.5">
+        <div className="px-5 py-4 border-b border-slate-100 flex items-center gap-2.5">
           <div className="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center shadow-sm">
             <Stethoscope className="w-5 h-5" />
           </div>
           <div>
             <div className="text-base font-bold tracking-tight text-slate-900">Extern Desk</div>
-            <div className="text-[11px] text-slate-500 font-medium">Local-First Ward & ER Assistant</div>
+            <div className="text-[11px] text-slate-500 font-medium">Ward & ER Assistant (Sync)</div>
           </div>
         </div>
 
-        <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto" aria-label="Main Navigation">
+        <nav className="flex-1 px-3 py-3 space-y-1 overflow-y-auto" aria-label="Main Navigation">
           {NAV_TABS.map(({ id, label, icon: Icon }) => {
             const isActive = activeTab === id;
             return (
@@ -78,6 +80,8 @@ export default function AppNavigation({
         </nav>
 
         <div className="p-3 border-t border-slate-200 bg-slate-50/70 space-y-2">
+          <SyncControlCard sync={sync} />
+
           <button
             type="button"
             id="btn-privacy-desktop"
@@ -102,9 +106,9 @@ export default function AppNavigation({
             </button>
           </div>
 
-          <div className="flex items-center gap-1.5 px-1 pt-0.5 text-[11px] text-slate-500">
+          <div className="flex items-center gap-1.5 px-1 pt-0.5 text-[10px] text-slate-500">
             <ShieldCheck className="w-3.5 h-3.5 text-teal-600 shrink-0" />
-            <span>No Backend • ห้ามเก็บชื่อจริง/HN</span>
+            <span>ห้ามเก็บชื่อจริง/HN • ภาพเก็บในเครื่องเท่านั้น</span>
           </div>
         </div>
       </aside>
@@ -117,9 +121,10 @@ export default function AppNavigation({
           <span className="text-sm font-bold text-slate-900 truncate">Extern Desk</span>
         </div>
         <div className="flex items-center gap-1.5">
-          <button type="button" id="btn-privacy-mobile" onClick={onTogglePrivacy} className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold border ${privacyMask ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-slate-50 text-slate-700 border-slate-200'}`}>
+          <SyncControlCard sync={sync} compact />
+          <button type="button" id="btn-privacy-mobile" onClick={onTogglePrivacy} className={`flex items-center gap-1 px-2 py-1.5 rounded-lg text-xs font-semibold border ${privacyMask ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-slate-50 text-slate-700 border-slate-200'}`}>
             {privacyMask ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-            <span>{privacyMask ? 'Mask ON' : 'OFF'}</span>
+            <span>{privacyMask ? 'Mask' : 'OFF'}</span>
           </button>
           <button type="button" aria-label="Backup JSON" onClick={onBackupAll} className="p-1.5 rounded-lg border border-slate-200 bg-white text-slate-700">
             <Download className="w-4 h-4" />

@@ -430,5 +430,124 @@
         "ตรวจพบ Hydronephrosis / ปัสสาวะคั่งมาก → ใส่ Foley catheter (หรือ Consult Urology ทำ PCN/DJ stent) และเฝ้าระวัง Post-obstructive diuresis!"
       ]
     }
+  },
+  {
+    "id": "acute-pancreatitis",
+    "title": "Acute Pancreatitis (ACG / Revised Atlanta & WATERFALL LRS)",
+    "subtitle": "Ward Surgery/Med — เกณฑ์ 2/3 • Moderate LRS 1.5 mL/kg/hr • Early Feeding <24–48h • ห้ามให้ Prophylactic ATB",
+    "triage_hint": "Ward / HDU — ประเมิน BISAP, Organ Failure & Goal-Directed LRS",
+    "evidence_basis": "ACG 2024 Acute Pancreatitis Guideline, WATERFALL Trial (NEJM 2022), Revised Atlanta Classification, Schwartz's Surgery 11e",
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Gen Sx/Topic review acute cholang-chole-pan.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยันเกณฑ์วินิจฉัย 2 ใน 3 ข้อ (Revised Atlanta): (1) ปวดลิ้นปี่ทะลุหลัง (2) Serum Lipase (หรือ Amylase) > 3 เท่าของ ULN (3) ผลภาพรังสี (CT/MRI/U/S) เข้าได้กับตับอ่อนอักเสบ",
+      "ประเมินความรุนแรงแรกรับ (BISAP score, SIRS, Persistent organ failure > 48 ชม. — Marshall score: ปอด/ไต/BP) และหาสาเหตุหลัก (นิ่วถุงน้ำดี, แอลกอฮอล์, Triglyceride > 1,000 mg/dL, Hypercalcemia, ยา, Post-ERCP)",
+      "ประเมิน Volume status อย่างใกล้ชิด: ปัจจุบันใช้ Moderate LRS Resuscitation (WATERFALL trial) — หลีกเลี่ยง Aggressive fluid bolus เกินขนาดเพราะเพิ่ม Fluid overload และ Pulmonary edema!"
+    ],
+    "key_labs": [
+      "Serum Lipase (ไวและจำเพาะกว่า Amylase), CBC (ดู Hct hemoconcentration > 44%), BUN/Cr (BUN เพิ่มขึ้นใน 24 ชม. ทำนายความรุนแรง!), Electrolytes, Serum Calcium, LFT (ALT > 150 U/L ชี้บ่ง Gallstone pancreatitis!), Fasting Triglyceride",
+      "RUQ Ultrasound ทุกรายแรกรับเพื่อคัดกรองนิ่วในถุงน้ำดี/ท่อน้ำดี (Gallstones / CBD dilatation)",
+      "Contrast-enhanced CT Abdomen: ไม่ต้องส่งแรกรับหากวินิจฉัยชัดเจนแล้ว! ส่งเมื่ออาการรุนแรงไม่ดีขึ้นหลัง 72–96 ชม. (ประเมิน Pancreatic necrosis — ถ้าทำเร็วเกินไป < 72 ชม. อาจประเมิน necrosis ต่ำกว่าจริง) หรือ Mild AP ไม่ดีขึ้นใน 7 วัน"
+    ],
+    "pediatric_dose_caution": [
+      "ตับอ่อนอักเสบในเด็ก (NASPGHAN): ให้ Lactated Ringer's 1.5–2 เท่าของ Maintenance (พร้อม bolus 10–20 mL/kg เฉพาะเมื่อขาดน้ำ), เริ่มอาหารทางปากเร็วภายใน 24–48 ชม. และหาสาเหตุเฉพาะในเด็ก (Trauma, Viral, Drugs เช่น Valproate/L-asparaginase, Biliary anomalies, Genetic)"
+    ],
+    "quick_reference": [
+      "Goal-Directed Moderate Fluid Resuscitation (WATERFALL / ACG 2024): ใช้ Lactated Ringer's (ดีกว่า 0.9% NSS ลด SIRS/Hyperchloremic acidosis) — Bolus 10 mL/kg เฉพาะเมื่อ Hypovolemic ตามด้วย 1.5 mL/kg/hr แล้วประเมินซ้ำทุก 12–24 ชม. (เป้า UO > 0.5 mL/kg/hr, BUN/Hct ลดลง, ไม่บวมน้ำ)",
+      "Nutrition: เริ่ม Early oral low-fat solid diet หรือ Enteral nutrition ภายใน 24–48 ชม. เมื่อปวดลด/ไม่มีคลื่นไส้ (ไม่ต้องรอ Lipase ลงปกติ! ลดการติดเชื้อในตับอ่อนได้ดีกว่า NPO ยาว/TPN)",
+      "Antibiotics: ห้ามให้ Prophylactic antibiotics ใน Sterile pancreatitis! ให้เฉพาะเมื่อสงสัย/ยืนยัน Infected pancreatic necrosis (เช่น ก๊าซใน CT, ไข้/sepsis ไม่ดีขึ้นหลัง 7–10 วัน) หรือมี Acute Cholangitis ร่วม",
+      "Gallstone Pancreatitis: ถ้ามี Acute Cholangitis ร่วม → Urgent ERCP ภายใน 24 ชม.; หากเป็น Mild gallstone AP → วางแผน Same-admission Laparoscopic Cholecystectomy!"
+    ],
+    "review_highlights": [
+      "อัปเดตหลักฐานตาม WATERFALL Trial (NEJM 2022) & ACG 2024: เปลี่ยนจาก Aggressive fluid (20 mL/kg + 3 mL/kg/hr) เป็น Moderate LRS (10 mL/kg หากขาดน้ำ + 1.5 mL/kg/hr) เพื่อลดความเสี่ยง Fluid overload — ตรวจสอบแนวทางแผนกศัลยกรรม/อายุรกรรม รพ.",
+      "หากพบ Serum Triglyceride > 1,000 mg/dL → ปรึกษาอายุรแพทย์ต่อมไร้ท่อ/ICU พิจารณา IV Regular Insulin infusion (เป้าหมาย TG < 500 mg/dL)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, SpO2, Pain score, Strict I/O (เป้า UO ≥ 0.5 mL/kg/hr), อาการหอบเหนื่อย/Fluid overload และ Abdominal exam ทุก 4–6 ชม.",
+        "ใน Severe AP / ICU / Multi-organ failure: เฝ้าระวัง Intra-abdominal Hypertension (IAH) / Abdominal Compartment Syndrome (วัด IAP ผ่านสาย Foley หากท้องอืดตึง/ปัสสาวะออกน้อย/ความดันเครื่องช่วยหายใจสูง)"
+      ],
+      "investigations": [
+        "CBC (Hct), BUN, Cr, Electrolytes, Serum Calcium, LFT, Lipase, Triglyceride, Lactate/ABG (หากซึม/หอบ/SIRS)",
+        "Follow-up Hct, BUN, Cr, Electrolytes ทุก 12–24 ชม. ใน 48 ชม.แรกเพื่อประเมินการตอบสนองต่อสารน้ำ",
+        "RUQ Ultrasound แรกรับทุกราย (หา Gallstone / CBD dilatation); เลื่อน Contrast CT Abdomen ไปทำที่วันที่ 3–4 หากเป็น Severe AP หรือไม่ดีขึ้น"
+      ],
+      "fluids_diet": [
+        "Lactated Ringer's Solution (LRS) Moderate Resuscitation: Bolus 10 mL/kg เฉพาะเมื่อ Hypovolemic → 1.5 mL/kg/hr (ลดอัตราเร็วทันทีเมื่อเริ่มกินได้หรือมีสัญญาณน้ำเกิน)",
+        "NPO ช่วงแรกเฉพาะขณะปวดรุนแรง/อาเจียน → เริ่ม Early oral soft/low-fat diet ภายใน 24–48 ชม. ทันทีที่อาการปวดดีขึ้นและอยากอาหาร (หรือวางสาย NG/NJ feeding หากกินไม่ได้ใน 48–72 ชม.)"
+      ],
+      "medications": [
+        "Multimodal IV Analgesia: Paracetamol IV + IV Opioid titrate (เช่น Fentanyl หรือ Morphine — ปัจจุบันไม่ห้าม Morphine ในตับอ่อนอักเสบแล้ว) ระวัง NSAIDs หากมี AKI/Hypovolemia",
+        "Antiemetic: Ondansetron 4 mg IV q8h prn คลื่นไส้อาเจียน",
+        "ห้ามให้ Prophylactic Antibiotics ในตับอ่อนอักเสบที่ไม่มีการติดเชื้อ! (ให้ Carbapenem / Cefepime+Metronidazole เฉพาะเมื่อมี Infected necrosis หรือ Extrapancreatic infection/Cholangitis)",
+        "DVT prophylaxis (Mechanical IPC / LMWH เมื่อไม่มีเลือดออก) และแก้ Electrolyte (Ca, K, Mg) ตามผลเลือด"
+      ],
+      "red_flags": [
+        "Persistent Organ Failure > 48 ชม. (SpO2 ตก/ARDS, AKI Cr ขึ้น, Shock/Hypotension) → Severe Acute Pancreatitis ย้ายเข้า ICU ทันที!",
+        "สงสัย Concurrent Acute Cholangitis (ไข้สูง หนาวสั่น ดีซ่าน ท่อน้ำดีโต) → ให้ IV ATB ทันที + Urgent ERCP ภายใน 24 ชม.",
+        "สงสัย Infected Pancreatic Necrosis (ไข้/WBC พุ่งหลังสัปดาห์ที่ 1–2, ก๊าซในเนื้อตายบน CT) → IV Broad-spectrum ATB + ปรึกษาศัลย์/GI ทำ Step-up approach (PCD/Endoscopic drainage)"
+      ]
+    }
+  },
+  {
+    "id": "acute-biliary-tg18",
+    "title": "Acute Cholecystitis & Acute Cholangitis (Tokyo Guidelines TG18)",
+    "subtitle": "Ward Surgery/Med — TG18 Grading I–III • Empiric IV ATB • ERCP 1st-Line Drainage • Early Lap Chole ≤72h–7d",
+    "triage_hint": "Surgery Urgent — Grade III Cholangitis ต้อง Urgent ERCP/Drainage!",
+    "evidence_basis": "Tokyo Guidelines 2018 (TG18), WSES Guidelines, Schwartz's Principles of Surgery 11e",
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Gen Sx/Topic review acute cholang-chole-pan.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยก Acute Cholecystitis (RUQ pain, Murphy's sign+, ไข้/WBC สูง, U/S พบ GB wall thickening/pericholecystic fluid/sonographic Murphy) vs Acute Cholangitis (Charcot triad: ไข้+ดีซ่าน+ปวด RUQ / Reynolds pentad: +Shock + ซึม; Lab Cholestasis + Biliary dilatation)",
+      "ประเมินความรุนแรงตาม TG18: Grade III (Severe) = มี Organ dysfunction อย่างน้อย 1 ระบบ (Shock ต้องใช้ Vasopressor, ซึม, P/F <300, Cr >2.0, INR >1.5, Plt <100,000); Grade II (Moderate) = WBC >18,000 (Chole) หรือ >12,000/<4,000, ไข้ ≥39°C, อายุ ≥75, TB ≥5, Alb <0.7x LLN (Cholangitis) หรืออาการ >72 ชม.; Grade I = Mild",
+      "เตรียมเกณฑ์ความปลอดภัยก่อนทำ ERCP (จากเอกสาร Y4/SURGERY): Hemodynamics คงที่, K+ 3.0–5.0 mEq/L, Platelet > 50,000/mm³, INR < 1.5!"
+    ],
+    "key_labs": [
+      "CBC, LFT (TB/DB, ALP, GGT, AST, ALT), BUN/Cr, Electrolytes, Coagulogram (PT/INR, aPTT), Serum Lipase/Amylase (ตัด Gallstone pancreatitis ร่วม)",
+      "Hemoculture × 2 ขวด (ก่อนให้ IV ATB โดยเฉพาะใน Acute Cholangitis และ Grade II–III!)",
+      "RUQ Ultrasound เป็น First-line imaging (ดูนิ่ว, GB wall >4 mm, pericholecystic fluid, CBD diameter >6–8 mm) ± CT Abdomen / MRCP หากผล U/S ไม่ชัดเจน"
+    ],
+    "pediatric_dose_caution": [
+      "Acute Cholecystitis / Cholangitis ในเด็กพบน้อย — ให้คิดถึง Hemolytic anemia (Thalassemia/Spherocytosis), Choledochal cyst, หรือ Acalculous cholecystitis ในเด็กป่วยหนัก; ปรับขนาด Ceftriaxone 50–75 mg/kg/day IV + Metronidazole 7.5 mg/kg IV q8h ตามน้ำหนักตัว"
+    ],
+    "quick_reference": [
+      "TG18 Empiric IV ATB (Community Grade I–II): Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h หรือ Ampicillin-Sulbactam 3 g IV q6h (ระวังดื้อยา E. coli ในบาง รพ.!) / Cefoperazone-Sulbactam",
+      "TG18 Empiric IV ATB (Grade III Severe หรือ Healthcare-associated / เคยใส่ Biliary stent): Piperacillin-Tazobactam 4.5 g IV q6–8h หรือ Meropenem 1 g IV q8h (หรือ Cefepime + Metronidazole) ± Vancomycin หากเสี่ยง Enterococcus/MRSA",
+      "Acute Cholangitis Biliary Drainage: ERCP เป็น First-line (Grade III = Urgent ทันทีหลัง Resuscitation; Grade II = Early ≤24–48 ชม.) | พิจารณา PTBD หาก ERCP ล้มเหลว, เคยผ่าตัดปรับทางเดินอาหาร (altered anatomy), หรือ Unstable เกินทำ ERCP",
+      "ระยะเวลา ATB (TG18): Acute Cholecystitis Grade I–II → หยุด ATB ภายใน 24 ชม. หลังผ่าตัดถุงน้ำดี (ต่อ 4–7 วันหากทะลุ/เน่า/emphysematous) | Acute Cholangitis / Grade III → ให้ต่อ 4–7 วันหลัง Source control (ถ้าติดเชื้อแบคทีเรียในเลือด Gram-positive cocci ให้ ≥ 2 สัปดาห์)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ Antibiogram ของเชื้อ E. coli / Klebsiella (ESBL rate) ใน รพ. เพื่อเลือก Empiric ATB ตาม TG18 (Ampicillin-Sulbactam มีอัตราการดื้อยาสูงในหลาย รพ. ไทย จึงนิยมใช้ Ceftriaxone + Metronidazole หรือ Pip-Tazo มากกว่า)",
+      "ใน Acute Cholecystitis Grade I–II แนะนำ Early Laparoscopic Cholecystectomy ภายใน 72 ชม.–1 สัปดาห์; หากผู้ป่วยเสี่ยงผ่าตัดสูง (CCI สูง/Grade III ไม่ตอบสนอง) พิจารณา PTGBD (Percutaneous Gallbladder Drainage)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, Temp, BP, SpO2, Consciousness (เฝ้าระวัง Reynolds pentad / Septic shock), Pain score และ Strict I/O ทุก 2–4 ชม.",
+        "หลังทำ ERCP: เฝ้าระวัง Post-ERCP pancreatitis (5–10%), Cholangitis, Post-EST bleeding และ Duodenal perforation"
+      ],
+      "investigations": [
+        "CBC, BUN/Cr, Electrolytes, LFT (TB/DB, ALP, GGT, AST/ALT), Coagulogram (PT/INR, aPTT), Lipase/Amylase",
+        "Hemoculture × 2 ขวดก่อนเริ่ม IV Antibiotic + Type & Screen เตรียมหัตถการ/ผ่าตัด",
+        "RUQ Ultrasound (First-line) ± CT Abdomen / MRCP เพื่อประเมินระดับการอุดตันและภาวะแทรกซ้อน (GB perforation/gangrene/liver abscess)",
+        "Consult ศัลยกรรม (Laparoscopic Cholecystectomy / PTGBD) และ GI/Endoscopy (Urgent ERCP ใน Acute Cholangitis)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียม ERCP / Laparoscopic Cholecystectomy / PTBD",
+        "IV Crystalloid Resuscitation (0.9% NSS / Acetar) แก้ไขภาวะขาดน้ำและ Electrolytes (เตรียม K+ 3.0–5.0 mEq/L ก่อน ERCP)"
+      ],
+      "medications": [
+        "TG18 Empiric IV ATB — Community Grade I–II: Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h (หรือ Cefoperazone-Sulbactam / Ertapenem ตาม Antibiogram รพ.)",
+        "TG18 Empiric IV ATB — Grade III Severe / Healthcare-associated / Biliary Stent: Piperacillin-Tazobactam 4.5 g IV q6–8h หรือ Meropenem 1 g IV q8h (ปรับตาม CrCl!)",
+        "Analgesia & Antispasmodic: IV Paracetamol ± IV Opioid (Pethidine/Morphine/Fentanyl) ± Hyoscine (Buscopan) prn ปวดบีบ; เลี่ยง NSAIDs หากมี AKI/Sepsis/Coagulopathy",
+        "แก้ Coagulopathy ก่อนหัตถการ ERCP/PTBD หาก INR ≥ 1.5 (เช่น Vitamin K 10 mg IV / FFP ตามข้อบ่งชี้) และ Platelet > 50,000"
+      ],
+      "red_flags": [
+        "Reynolds Pentad (ไข้ + ดีซ่าน + ปวด RUQ + Shock + ซึม) → Grade III Severe Cholangitis! Resuscitate + IV Broad-spectrum ATB ทันที + Urgent Biliary Drainage (ERCP/PTBD)",
+        "Emphysematous cholecystitis, Gangrenous/Perforated GB (ปวดทั่วท้อง/Peritonitis) → Emergency Surgery / PTGBD ทันที!",
+        "หลังทำ ERCP แล้วปวดท้องรุนแรงมาก ท้องแข็ง ไข้พุ่ง หรืออาเจียนเป็นเลือด → คัดกรอง Post-ERCP Pancreatitis / Perforation / Hemorrhage ทันที"
+      ]
+    }
   }
 ]

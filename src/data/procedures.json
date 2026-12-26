@@ -626,5 +626,39 @@
     "review_highlights": [
       "ตรวจสอบเกณฑ์หยุดยา Anticoagulant/Antiplatelet และเกณฑ์ INR/Platelet ของโรงพยาบาลก่อนทำหัตถการ (แนวทาง BTS/SIR ปัจจุบันอนุญาตให้ทำด้วย Ultrasound guidance ได้ในบางกรณีที่มีความเสี่ยงต่ำ)"
     ]
+  },
+  {
+    "id": "mdcu-ortho-arthrocentesis",
+    "dept": "SURG_ORTHO",
+    "title": "Knee Arthrocentesis — การเจาะดูดน้ำในข้อเข่า (Diagnostic & Therapeutic)",
+    "category": "Orthopedics & Medicine • Bedside Joint Procedure",
+    "duration": "10–15 นาที",
+    "source_note": "MDCU Y5 ORTHO BAH (อ่านเพิ่ม/NLE Ortho Trauma.pdf Section 3.4) & Campbell's 14e",
+    "equipment": [
+      "Sterile technique set: 2% Chlorhexidine in 70% alcohol (หรือ Povidone-iodine), Sterile gloves, Sterile fenestrated drape, ผ้าก๊อซปราศจากเชื้อ",
+      "1% Lidocaine (without adrenaline) + Syringe 5–10 mL + เข็มเบอร์ 25G (ฉีดยาชาผิวหนังถึง Joint capsule)",
+      "เข็มเจาะข้อเบอร์ 18G–20G (ความยาว 1.5 นิ้ว) + Syringe 20–50 mL (+ Hemostat clamp เผื่อต้องเปลี่ยน Syringe กรณีน้ำในข้อมาก)",
+      "หลอดเก็บน้ำไขข้อส่งตรวจ: EDTA tube (Cell count & differential), Sterile container + ขวด Hemoculture (Gram stain, Aerobic/Anaerobic C/S — การฉีดลงขวด H/C เพิ่มความไว!), Heparin/Plain tube (Polarized microscopy หาผลึก Gout/CPPD)",
+      "Elastic bandage / Sterile dressing สำหรับปิดแผลและพันประคองข้อเข่าหลังหัตถการ"
+    ],
+    "steps": [
+      "ตรวจสอบข้อบ่งชี้ (สงสัย Septic arthritis — **ต้องเจาะก่อนให้ IV Antibiotic เสมอ!** / แยก Gout-CPPD / ลดความดันจาก Tense hemarthrosis), ตรวจดู Plain X-ray ข้อเข่าก่อนเจาะ และคัดกรองข้อห้าม (**ห้ามเจาะผ่านผิวหนังที่มี Cellulitis และห้ามเจาะข้อเข่าเทียมเองที่ ER!**)",
+      "จัดท่าผู้ป่วย: นอนหงาย เหยียดเข่าตรงเต็มที่ (Full extension) หรือวางม้วนผ้าเล็กๆ ใต้เข่าให้งอเล็กน้อย ~10–15° เพื่อคลายกล้ามเนื้อ Quadriceps และให้ Suprapatellar pouch หย่อน",
+      "คลำหาตำแหน่ง **Lateral หรือ Medial Midpatellar / Superolateral Approach**: จุดแทงอยู่ห่างจากขอบบน-ด้านข้าง (หรือกึ่งกลางด้านข้าง) ของกระดูกสะบ้า (Patella) ประมาณ 1 ซม. — กด Patella เบาๆ เพื่อเปิดช่อง Retropatellar space ให้กว้างขึ้น",
+      "เตรียมผิวหนังด้วย 2% Chlorhexidine แบบปราศจากเชื้อและปูผ้า → ฉีดยาชา 1% Lidocaine ไล่ตั้งแต่ผิวหนังลงไปจนถึง Joint capsule (ระวังอย่าฉีด Lidocaine เข้าไปในข้อปริมาณมาก เพราะมีฤทธิ์ฆ่าเชื้ออ่อนๆ อาจรบกวนผลเพาะเชื้อ!)",
+      "แทงเข็มเบอร์ 18G–20G ต่อ Syringe 20–50 mL เข้าไป **ใต้ต่อกระดูกสะบ้า (Retropatellar space)** ในแนวขนานพื้น/เอียงเข้าหากึ่งกลางหลังสะบ้า พร้อมดูดสุญญากาศเบาๆ ตลอดเวลา → หากชนกระดูกให้ถอยเล็กน้อยแล้วปรับมุม",
+      "ดูดน้ำไขข้อออกให้มากที่สุดเท่าที่ทำได้เพื่อทั้งวินิจฉัยและลดปวด/ลดความดันในข้อ (หากต้องเปลี่ยน Syringe ให้ใช้ Hemostat จับโคนเข็มไว้นิ่งๆ) → สังเกตสีและความขุ่นทันที (**ขุ่น/หนอง = Septic**, **เลือดล้วน = Hemarthrosis/ACL tear**, **มีหยดไขมันลอยบนเลือด = Lipohemarthrosis → Occult intra-articular fracture!**)",
+      "แบ่งน้ำไขข้อส่งตรวจครบ 4 รายการ: (1) **Cell count & diff** (WBC >50,000 + PMN >75–90% ชี้บ่ง Septic arthritis) (2) **Gram stain** (3) **Aerobic/Anaerobic Culture** (ฉีดใส่ขวด Hemoculture ด้วย!) (4) **Crystal analysis**",
+      "ถอนเข็มออก กดห้ามเลือดด้วย Sterile gauze ปิดแผลและพัน Elastic bandage ประคองเบาๆ → หากสงสัย Septic arthritis ให้เริ่ม IV Antibiotic และ Consult Orthopedics ทันทีหลังเจาะ; หากพบ Lipohemarthrosis ให้พิจารณาส่ง CT Knee แม้ Plain film ปกติ!"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามเจาะผ่านผิวหนังที่มี Cellulitis, แผลติดเชื้อ หรือผื่นอักเสบ!** (เสี่ยงนำเชื้อเข้าข้อเกิด Iatrogenic septic arthritis — ต้องเลือกมุมเจาะที่ผิวหนังสะอาดหรือปรึกษา Ortho)",
+      "**ห้ามเจาะข้อเข่าเทียม (Prosthetic Joint) เองที่ ER/Ward!** → ต้อง Consult Orthopedics เพื่อทำ Sterile aspiration ในห้องผ่าตัด/ห้องปลอดเชื้อเท่านั้น",
+      "**Clinical Pearl (Lipohemarthrosis)**: พบหยดไขมันลอยปนในเลือดที่ดูดได้ = หลักฐานจำเพาะสูงของ **Intra-articular fracture** แม้ Plain X-ray จะดูปกติ → พิจารณาส่ง CT Scan!",
+      "การพบผลึก Urate (Gout) หรือ CPPD **ไม่ตัดภาวะ Septic arthritis ออก** — ต้องรอผล Gram stain/Culture และดูอาการทางคลินิกประกอบเสมอ"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง รพ. เกี่ยวกับการเจาะข้อในผู้ป่วยที่รับประทาน Anticoagulant (Warfarin/DOAC) — โดยทั่วไปแนวทางปัจจุบันถือว่า Arthrocentesis เป็น Low-bleeding-risk procedure สามารถทำได้เมื่อ INR อยู่ในช่วงรักษาโดยไม่ต้องหยุดยา ยกเว้น INR สูงเกินเกณฑ์มาก"
+    ]
   }
 ]

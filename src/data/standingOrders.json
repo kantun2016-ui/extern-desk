@@ -366,5 +366,69 @@
         "Hypoxia, Hypoglycemia, ไข้สูงคอแข็ง, Focal weakness/Pupil ไม่เท่ากัน (Stroke/ICH), หรือ QTc >500 ms -> แจ้งแพทย์เวรและแก้ไขสาเหตุฉุกเฉินทันที!"
       ]
     }
+  },
+  {
+    "id": "aki-kdigo",
+    "title": "Acute Kidney Injury (AKI — KDIGO Bundle & AEIOU RRT)",
+    "subtitle": "Ward Nephrology — KDIGO Stage 1–3 • แยก Pre-renal / Intrinsic / Post-renal • หยุดยาพิษไต • เกณฑ์ฟอกเลือดฉุกเฉิน AEIOU",
+    "triage_hint": "Ward Urgent — เช็ก K+, Acidosis, Volume Overload & Post-renal Obstruction",
+    "evidence_basis": "KDIGO AKI Clinical Practice Guideline & 2021 Consensus, Brenner & Rector's The Kidney 11e, CJASN 2022",
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Handout_AKI for Medical Student Yr4.pdf (Dr. Kavita Jintanapramote, BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยันเกณฑ์ KDIGO AKI จาก Baseline Cr / Urine Output: Stage 1 (Cr เพิ่ม ≥0.3 mg/dL ใน 48 ชม. หรือ 1.5–1.9x baseline, UO <0.5 mL/kg/h นาน 6–12 ชม.), Stage 2 (2.0–2.9x, UO <0.5 นาน ≥12 ชม.), Stage 3 (≥3.0x หรือ Cr ≥4.0 mg/dL หรือเริ่ม RRT หรือ UO <0.3 นาน ≥24 ชม. / Anuria ≥12 ชม.)",
+      "ตัด Post-renal obstruction ออกเป็นอันดับแรก (คลำกระเพาะปัสสาวะ / Bedside Bladder Scan / Renal U/S) และประเมิน Volume status (Hypovolemia vs Euvolemia vs Fluid overload)",
+      "ทบทวนรายการยาเดิมทั้งหมดทันที (Medication Reconciliation) เพื่อหยุด Nephrotoxins และปรับขนาดยาที่ขับทางไตตาม CrCl!"
+    ],
+    "key_labs": [
+      "BUN, Serum Cr (เทียบ Baseline), Electrolytes (K+, Na+, HCO3-), Venous/Arterial Blood Gas (ประเมิน Metabolic acidosis), Serum Ca/PO4/Uric acid, CBC",
+      "Urinalysis + Microscopic Urine Sediment (Hyaline = Pre-renal, Muddy brown granular casts = ATN, RBC casts/dysmorphic RBC = Glomerulonephritis, WBC casts/Eosinophils = AIN)",
+      "Urine Na, Urine Cr, Urine Urea (คำนวณ FENa [<1% Pre-renal vs >1% ATN; ระวัง false low <1% ใน Contrast/Rhabdo/Sepsis/Cirrhosis/CHF] หรือ FEUrea [<35% vs >35%] หากได้ยาขับปัสสาวะ)",
+      "12-lead ECG (หาก K+ ≥ 5.5 mEq/L หรือสงสัย Hyperkalemia), CPK (สงสัย Rhabdomyolysis), Renal U/S + Bladder Scan"
+    ],
+    "pediatric_dose_caution": [
+      "KDIGO Stage 3 ในผู้ป่วยอายุ < 18 ปี รวมเกณฑ์ eGFR ลดลง < 35 mL/min/1.73 m² ด้วย (คำนวณ Bedside Schwartz eGFR = 0.413 × Height[cm] / SCr)",
+      "หลีกเลี่ยงยาพิษไต (NSAIDs, Aminoglycosides) และคำนวณสารน้ำ Maintenance / Fluid bolus ตามน้ำหนักตัวอย่างระมัดระวังเพื่อป้องกัน pulmonary edema"
+    ],
+    "quick_reference": [
+      "KDIGO Care Bundle: (1) หยุด Nephrotoxins (NSAIDs, Aminoglycosides, ACEi/ARB, Metformin, IV contrast) (2) Optimize Volume & Perfusion pressure (MAP ≥ 65 mmHg) (3) Monitor SCr + Strict I/O (4) คุมน้ำตาลหลีกเลี่ยง Hyperglycemia (5) ปรับขนาดยาตาม CrCl (6) หลีกเลี่ยง Subclavian CVC (ป้องกัน central vein stenosis เผื่อต้องทำ AVF!)",
+      "Contrast-AKI Prevention (ความเสี่ยงสูง/eGFR ต่ำ): ใช้ Iso-/Low-osmolar contrast ปริมาณน้อยที่สุด + 0.9% NSS 1–1.5 mL/kg/hr (12 ชม.ก่อน–หลัง) หรือ Isotonic NaHCO3 3 mL/kg/hr 1 ชม.ก่อน → 1 mL/kg/hr 6 ชม.หลัง + หยุด NSAIDs/ACEi/ARB/Metformin/Diuretics",
+      "Urgent KRT / Dialysis Indications (AEIOU — CJASN 2022): A = Acidosis (pH ≤7.2 / HCO3 ≤12 refractory), E = Electrolytes (K ≥6.0 / ECG change refractory), I = Intoxication (dialyzable toxin), O = Overload (diuretic-resistant pulmonary edema / P/F ≤200), U = Uremia (pericarditis, encephalopathy, uremic bleeding)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรป้องกัน Contrast-AKI (0.9% NSS vs Isotonic NaHCO3) และเกณฑ์ปรึกษาอายุรแพทย์โรคไต (Nephrology) เพื่อเริ่ม RRT ของโรงพยาบาล",
+      "ระวังการสั่ง Loop diuretics (Furosemide): ใช้เฉพาะเมื่อมี Volume overload เท่านั้น ห้ามใช้เพื่อหวังเปลี่ยน Oliguric เป็น Non-oliguric AKI ในผู้ป่วยที่ขาดน้ำ!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Strict I/O ทุก 1–4 ชม. (บันทึก Urine output เป็น mL/kg/hr) และชั่งน้ำหนักผู้ป่วยทุกวัน (Daily body weight)",
+        "Monitor V/S, BP (เป้าหมาย MAP ≥ 65 mmHg), SpO2, อาการน้ำเกิน (Orthopnea, Lung crepitations) และ Uremic signs (Asterixis, Pericardial rub, ซึม)",
+        "Continuous ECG monitoring หาก K+ ≥ 5.5 mEq/L หรือมีความผิดปกติของกรด-ด่างรุนแรง"
+      ],
+      "investigations": [
+        "BUN, Cr, Electrolytes (Na, K, Cl, HCO3) ซ้ำทุก 12–24 ชม. (หรือทุก 4–6 ชม. หากมี Hyperkalemia/Acidosis รุนแรง)",
+        "Urinalysis + Urine microscopy (ดู Casts/RBC/WBC), Urine Na/Cr/Urea (FENa / FEUrea)",
+        "Bedside Bladder Scan (Post-void residual) และส่ง Renal Ultrasound (ตัด Hydronephrosis / ดูขนาดไตแยก AKI vs CKD)",
+        "ส่ง Lab เฉพาะทางเมื่อสงสัยสาเหตุจำเพาะ: CPK (Rhabdomyolysis), LDH/Haptoglobin/PBS (TMA/HUS/TTP), ANA/C3/C4/ANCA (RPGN), SPEP/UPEP (Myeloma)"
+      ],
+      "fluids_diet": [
+        "Pre-renal / Hypovolemia: ให้ Balanced Crystalloid (เช่น Ringer's Lactate / Acetar) หรือ 0.9% NSS bolus อย่างระมัดระวังพร้อมประเมิน Fluid responsiveness ซ้ำ (หยุดทันทีเมื่อ euvolemic!)",
+        "Volume overload / Oliguria-Anuria: จำกัดน้ำดื่ม/สารน้ำ (Fluid restriction เช่น 600–800 mL + Urine output วันก่อน) + Low-salt, Low-potassium, Low-phosphate renal diet",
+        "หลีกเลี่ยงอาหารและสารน้ำที่มี Potassium สูง (ห้ามเติม KCl ใน IV fluid!)"
+      ],
+      "medications": [
+        "HOLD / STOP Nephrotoxic & Hemodynamic Drugs ทันที: NSAIDs, COX-2 inhibitors, Aminoglycosides, Vancomycin (หรือตรวจ trough/AUC), ACEi/ARB, Metformin (เสี่ยง lactic acidosis!), SGLT2i, IV Contrast (หากไม่จำเป็น)",
+        "Review & ปรับขนาดยาทุกตัวที่ขับทางไตตามค่า CrCl ปัจจุบัน (เช่น Antibiotics, Enoxaparin, Gabapentin, Digoxin, Morphine)",
+        "Volume overload (เฉพาะรายมีน้ำเกิน): IV Furosemide (ขนาดปรับตามการตอบสนองใน AKI เช่น 40–80 mg IV หรือ Furosemide Stress Test 1–1.5 mg/kg ตามคำสั่งแพทย์โรคไต)",
+        "รักษาภาวะแทรกซ้อนฉุกเฉิน: Hyperkalemia (IV Calcium gluconate + RI/Glucose + Nebulized Salbutamol + K-binder) และ Severe Metabolic Acidosis (พิจารณา IV NaHCO3 หาก pH <7.15–7.20 ตามแนวทาง รพ.)",
+        "หลีกเลี่ยงการแทง Subclavian vein catheter (เลือก Right IJ หรือ Femoral หากต้องใส่ Dialysis catheter)"
+      ],
+      "red_flags": [
+        "เข้าเกณฑ์ AEIOU (Refractory Acidosis pH ≤7.2, Refractory Hyperkalemia K ≥6.0/ECG change, Dialyzable Intoxication, Diuretic-resistant Pulmonary Edema, Uremic Pericarditis/Encephalopathy/Bleeding) → Consult Nephrology ทำ Emergent RRT/Hemodialysis ทันที!",
+        "สงสัย RPGN (Hematuria + RBC casts + Cr ขึ้นเร็ว) หรือ TMA (Hemolysis + Thrombocytopenia + AKI) → Consult Nephrology ด่วนเพื่อ Renal Biopsy / Immunosuppression / Plasmapheresis",
+        "ตรวจพบ Hydronephrosis / ปัสสาวะคั่งมาก → ใส่ Foley catheter (หรือ Consult Urology ทำ PCN/DJ stent) และเฝ้าระวัง Post-obstructive diuresis!"
+      ]
+    }
   }
 ]

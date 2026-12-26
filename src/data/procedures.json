@@ -593,5 +593,38 @@
     "review_highlights": [
       "สไลด์ MDCU Anes ระบุช่วง Vt กว้าง 6–10 mL/kg PBW แต่แนวทาง ARDSNet/Critical Care ปัจจุบันแนะนำ **6–8 mL/kg PBW** (และ 4–6 mL/kg ใน ARDS) เพื่อลด Barotrauma/Volutrauma — ยืนยัน Mode เริ่มต้นและเกณฑ์ Weaning (SBT / RSBI <105) ของ ICU รพ."
     ]
+  },
+  {
+    "id": "mdcu-med-thoracentesis",
+    "dept": "MED_PED",
+    "title": "Thoracentesis (เจาะน้ำในช่องเยื่อหุ้มปอด & Light's Criteria)",
+    "category": "Internal Medicine • Bedside Pulmonary Procedure",
+    "duration": "15–25 นาที",
+    "source_note": "MDCU Y4 MED (-13-Thoracentesis.pdf) & NEJM Videos in Clinical Medicine",
+    "equipment": [
+      "Bedside Ultrasound machine + Sterile probe cover (มาตรฐานปัจจุบันช่วยระบุตำแหน่งน้ำ ลด Pneumothorax และบาดเจ็บตับ/ม้าม)",
+      "Sterile Thoracentesis set: 2% Chlorhexidine in 70% alcohol, Sterile drape, ถุงมือ/เสื้อกาวน์ปราศจากเชื้อ, ผ้าก๊อซ",
+      "1% หรือ 2% Lidocaine (without adrenaline) + Syringe 10 mL + เข็มเบอร์ 25G (ฉีดผิวหนัง) และ 22G/21G (ฉีดลึกถึง Parietal pleura)",
+      "เข็มเจาะน้ำช่องเยื่อหุ้มปอด (Over-the-needle IV catheter เบอร์ 16G–18G หรือ Safety thoracentesis kit) + 3-way stopcock + Syringe 50 mL + สายต่อขวดสุญญากาศ/ถุงรองรับน้ำ",
+      "หลอดเก็บสิ่งส่งตรวจ: EDTA (Cell count/diff), Plain/Heparin (Protein, LDH, Glucose, ADA), Blood gas syringe (pH — แช่น้ำแข็ง), ขวด Hemoculture + Sterile bottle (Gram stain, Aerobic/Anaerobic C/S, AFB, GeneXpert, Cytology) + เจาะเลือดคู่กันส่ง Serum Protein & Serum LDH!"
+    ],
+    "steps": [
+      "ตรวจสอบข้อบ่งชี้ (Diagnostic หาสาเหตุน้ำในช่องเยื่อหุ้มปอดขนาด >1 ซม. บน Lateral decubitus/U/S หรือ Therapeutic ระบายลดอาการเหนื่อย), ตรวจสอบยา Anticoagulant/Antiplatelet, ผล CBC/Platelet/PT/INR และขอ Informed consent",
+      "จัดท่าผู้ป่วย: นั่งขอบเตียงโน้มตัวไปข้างหน้า กอดหมอน/วางแขนบนโต๊ะข้างเตียง เพื่อให้ช่องซี่โครง (ICS) กางออกกว้างที่สุด + ติด Pulse oximeter",
+      "ระบุตำแหน่งเจาะด้วย Bedside Ultrasound (หรือเคาะหาขอบบนของความทึบแล้วลงมา 1–2 ICS): แนว **Midscapular line หรือ Posterior axillary line** — **ห้ามเจาะต่ำกว่าขอบล่างซี่โครงที่ 9 (9th rib)** และห้ามชิดกระดูกสันหลังเกินไป (เสี่ยงหลอดเลือด intercostal/ตับด้านขวา/ม้ามด้านซ้าย!)",
+      "ทำความสะอาดผิวหนังด้วย 2% Chlorhexidine ปูผ้าปราศจากเชื้อ → ฉีดยาชา 1% Lidocaine ตั้งวงตุ่มนูนที่ผิวหนังแล้วค่อยๆ ฉีดลึกเข้าไปตาม **ขอบบนของซี่โครงล่าง (Superior border of the lower rib)** เพื่อเลี่ยง Neurovascular bundle (VAN) ที่อยู่ใต้ขอบล่างของซี่โครงบน — ดูดเช็กก่อนฉีดทุกครั้งจนถึง Parietal pleura และดูดได้น้ำ (Finder needle)",
+      "แทงเข็ม Catheter (16–18G) ต่อกับ 3-way stopcock และ Syringe ตามแนวเดียวกับเข็มฉีดยาชา ชิด **ขอบบนของซี่โครง** พร้อมดูดสุญญากาศเบาๆ ตลอดเวลา → เมื่อได้น้ำให้ดันพลาสติก Catheter เข้าไปในช่องเยื่อหุ้มปอดแล้วถอยแกนเหล็กออกทันที (ปิดปลายด้วยนิ้ว/หมุน 3-way ป้องกันอากาศเข้าช่องอก!)",
+      "เก็บตัวอย่างน้ำส่งตรวจ (30–50 mL): Cell count/diff, Protein, LDH, Glucose, pH, Gram stain/C/S (ฉีดลงขวด Hemoculture เพิ่มความไว!), AFB/GeneXpert, ADA, Cytology — และอย่าลืมเจาะ **Serum Protein & Serum LDH** คู่กันเพื่อแปล **Light's Criteria** (Exudate ถ้าข้อใดข้อหนึ่ง: Pleural/Serum Protein >0.5, Pleural/Serum LDH >0.6, หรือ Pleural LDH > 2/3 ULN ของ Serum LDH)",
+      "หากเจาะเพื่อระบาย (Therapeutic): ดูดระบายช้าๆ **ไม่เกิน 1,000–1,500 mL ต่อครั้ง** — **หยุดทันที**หากผู้ป่วยไอไม่หยุด แน่น/เจ็บหน้าอก หน้ามืด หรือ BP ตก!",
+      "ถอดสาย Catheter ออกขณะผู้ป่วยหายใจออกสุดหรือกลั้นหายใจ (End-expiration / Valsalva) เพื่อป้องกันอากาศไหลเข้า → กดปิดด้วย Sterile gauze + ติดตาม V/S, SpO2 และส่ง CXR เฉพาะกรณีมีอาการผิดปกติ/สงสัย Pneumothorax/แทงหลายครั้ง"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามเจาะต่ำกว่า 9th rib!** (ด้านขวาเสี่ยงแทงโดนตับ, ด้านซ้ายเสี่ยงแทงโดนม้าม) และต้องแทงชิด **ขอบบนของซี่โครง** เสมอเพื่อเลี่ยง Intercostal neurovascular bundle",
+      "**จำกัดปริมาณน้ำที่ระบาย <= 1–1.5 ลิตรต่อครั้ง!** เพื่อป้องกัน **Re-expansion Pulmonary Edema (REPE)** — หากผู้ป่วยเริ่มแน่นหน้าอก/ไอมากผิดปกติขณะดูด ต้องหยุดหัตถการทันที!",
+      "**ข้อควรระวัง/ข้อห้ามสัมพัทธ์**: Uncorrected coagulopathy (INR >1.5–2.0 / Platelet <50,000), ติดเชื้อผิวหนังตรงตำแหน่งเจาะ (Cellulitis/Herpes zoster), Hemodynamic instability, ผู้ป่วยใส่ Mechanical ventilator (เสี่ยง Tension pneumothorax สูงขึ้น — ใช้ U/S นำทางเสมอ!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์หยุดยา Anticoagulant/Antiplatelet และเกณฑ์ INR/Platelet ของโรงพยาบาลก่อนทำหัตถการ (แนวทาง BTS/SIR ปัจจุบันอนุญาตให้ทำด้วย Ultrasound guidance ได้ในบางกรณีที่มีความเสี่ยงต่ำ)"
+    ]
   }
 ]

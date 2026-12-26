@@ -1366,5 +1366,66 @@
         "ห้ามดันปลายกระดูกที่โผล่กลับเข้าแผลที่ ER และห้ามล้างแผลซ้ำๆ หลายรอบจนทำให้ Formal I&D ล่าช้า"
       ]
     }
+  },
+  {
+    "id": "er-septic-arthritis",
+    "title": "Acute Septic Arthritis (ข้ออักเสบติดเชื้อเฉียบพลัน)",
+    "subtitle": "Ortho/ER Emergency — เจาะน้ำไขข้อ (Arthrocentesis) ก่อนให้ IV ATB • Empiric Anti-Staph ± Ceftriaxone • Urgent Surgical Drainage",
+    "triage_hint": "Ortho Emergency — ทำลายกระดูกอ่อนข้อได้ภายใน 24–48 ชม.",
+    "evidence_basis": "IDSA / BSR Septic Arthritis Guidelines, Campbell's Operative Orthopaedics 14e, Kocher/Caird Criteria",
+    "source_note": "GoodNotes/MDCU/Y5/ORTHO BAH/-Osteomyelitis, Septic artritis.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "อาการเด่น: ข้อเดี่ยวปวดบวมแดงร้อนเฉียบพลัน (Monoarthritis), ขยับข้อไม่ได้ทั้ง Active & Passive ROM (Pseudoparalysis ในเด็ก; ข้อสะโพกมักงอ กาง และหมุนออกนอก — Flexion, Abduction, External Rotation), ไข้สูง",
+      "หลักการทอง: ทำ Joint Aspiration (Arthrocentesis) และเจาะ Hemoculture × 2 ก่อนเริ่ม IV Antibiotic เสมอ! (ยกเว้นผู้ป่วยมี Septic Shock ให้เริ่ม IV ATB ภายใน 1 ชม. ทันทีโดยไม่รอ)",
+      "คัดกรองข้อเทียม (Prosthetic Joint Infection — ห้ามเจาะเองที่ ER ให้ปรึกษา Ortho เจาะในห้องปลอดเชื้อ!), ประวัติเพศสัมพันธ์เสี่ยง (N. gonorrhoeae), และความเสี่ยง MRSA / Immunocompromised"
+    ],
+    "key_labs": [
+      "Synovial Fluid Analysis (STAT): Cell count & diff (WBC > 50,000/µL และ PMN > 75–90% ชี้บ่งสูง), Gram stain, Aerobic & Anaerobic Culture (ใส่ขวด Hemoculture เพิ่ม sensitivity!), Crystal exam (การพบผลึก Gout/CPPD ไม่ตัด Septic arthritis ออก!)",
+      "Hemoculture × 2 (Positive ได้ 30–50%), CBC, ESR, CRP (CRP ไว 98% และใช้ติดตามการรักษาได้ดี), BUN/Cr, LFT, Coag",
+      "Plain X-ray ข้อที่สงสัย (Baseline/แยก fracture, osteomyelitis, joint widening) ± Ultrasound ข้อสะโพก/ข้อลึก (ดู effusion > 2 mm & นำทางเจาะ)"
+    ],
+    "pediatric_dose_caution": [
+      "ใช้ Kocher + Modified Caird Criteria ในเด็กปวดข้อสะโพก: (1) Non-weight bearing (2) Fever > 38.5°C (3) ESR > 40 mm/hr (4) WBC > 12,000 (5) CRP > 20 mg/L — เข้าเกณฑ์ 4–5 ข้อ มีโอกาสเป็น Septic hip > 93–97%!",
+      "Empiric IV ATB ในเด็กตามอายุ (เอกสาร Y5/ORTHO BAH): ทารกแรกเกิด (GBS/GNR/S. aureus) → Cloxacillin/Oxacillin + Cefotaxime; เด็ก < 2–5 ปี (S. aureus, Kingella kingae, GAS, Hib หากไม่ได้วัคซีน) → Cefazolin/Cloxacillin + Ceftriaxone/Cefotaxime; เด็ก > 5 ปี → Cloxacillin (150–200 mg/kg/day ÷ q6h) หรือ Cefazolin (100–150 mg/kg/day ÷ q8h) ± Vancomycin หากเสี่ยง MRSA"
+    ],
+    "quick_reference": [
+      "Synovial WBC > 50,000/µL (PMN > 75–90%) หรือพบเชื้อบน Gram stain → เริ่ม IV ATB ทันทีหลังเจาะ + Consult Ortho ทำ Urgent Surgical Drainage (Arthroscopic washout / Open arthrotomy)",
+      "Empiric Adult IV ATB (หลังเจาะน้ำไขข้อ & H/C): ไม่มีเสี่ยง MRSA/GNR → Cloxacillin 2 g IV q4h หรือ Cefazolin 2 g IV q8h | เสี่ยง MRSA/IVDU/ข้อเทียม → Vancomycin 15–20 mg/kg IV q8–12h | วัยรุ่น/ผู้ใหญ่เพศสัมพันธ์เสี่ยง (N. gonorrhoeae) หรือสูงอายุ/GNR → เพิ่ม Ceftriaxone 1–2 g IV q24h",
+      "ติดตาม CRP (เริ่มขึ้น 6 ชม. ลดปกติใน ~6 วัน) เพื่อประเมินการตอบสนองก่อนปรับเป็น Oral ATB (ระยะเวลารวมมัก 2–6 สัปดาห์ตามเชื้อและการมี Osteomyelitis ร่วม)"
+    ],
+    "review_highlights": [
+      "หมายเหตุ Evidence Hierarchy: สไลด์บรรยายเก่าบางหน้าใน Y5/ORTHO ระบุ Penicillin G สำหรับ S. aureus ซึ่งปัจจุบัน S. aureus ส่วนใหญ่สร้าง Beta-lactamase แล้ว — แอปนี้จึงอ้างอิงตาม IDSA/BSR/Campbell's 14e โดยใช้ Anti-staphylococcal beta-lactam (Cloxacillin / Cefazolin) หรือ Vancomycin (หากเสี่ยง MRSA) และให้ตรวจเช็ก Antibiogram ประจำ รพ.",
+      "หากเป็น Prosthetic Joint (ข้อเข่า/ข้อสะโพกเทียม) ห้ามเจาะข้อเองที่ ER — ให้ Consult Orthopedics STAT เพื่อทำ Sterile aspiration ในห้องผ่าตัด/ห้องปลอดเชื้อ"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, Temp, Sepsis signs (qSOFA/NEWS), อาการปวดและ ROM ของข้อ และ Neurovascular status ปลายรยางค์",
+        "พักข้อและดามชั่วคราว (Joint immobilization / Splint ในท่า functional position) และยกแขนขาสูงลดบวม"
+      ],
+      "investigations": [
+        "Diagnostic Arthrocentesis ก่อนให้ ATB: ส่ง Synovial WBC/Diff, Gram stain, C/S (ใส่ขวด H/C ด้วย), Crystal microscopy (± AFB/Fungal C/S หากเรื้อรัง/ภูมิคุ้มกันบกพร่อง)",
+        "Hemoculture × 2 ขวด (ก่อนให้ ATB), CBC, ESR, CRP, BUN/Cr (เช็ก CrCl), Electrolytes, LFT, Coagulogram (Pre-op)",
+        "Plain X-ray ข้อที่สงสัย 2 มุม (AP/Lat) ± Ultrasound ข้อสะโพก/ข้อไหล่ (ในเด็กหรือข้อลึก)",
+        "Consult Orthopedics STAT เพื่อประเมิน Urgent Surgical Drainage / Arthroscopic Lavage (โดยเฉพาะข้อสะโพก, ข้อไหล่ และข้อเทียม!)"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมเข้าห้องผ่าตัด Arthrotomy / Arthroscopic washout",
+        "IV Fluid Hydration (0.9% NSS / Acetar) ปรับตามภาวะไข้/Sepsis"
+      ],
+      "medications": [
+        "เริ่ม IV Antibiotics ทันทีหลังเจาะน้ำไขข้อและ Hemoculture (ห้ามรอผลเพาะเชื้อ!):",
+        "ครอบคลุม MSSA (เชื้อพบบ่อยที่สุด 40–90%): Cloxacillin 2 g IV q4h หรือ Cefazolin 2 g IV q8h (ปรับตาม CrCl)",
+        "หากมีปัจจัยเสี่ยง MRSA / Nosocomial / IVDU / ข้อเทียม / Septic shock: Vancomycin 15–20 mg/kg IV loading → ปรับตาม CrCl/Trough",
+        "หากเป็นวัยรุ่น/ผู้ใหญ่มีเพศสัมพันธ์เสี่ยง (N. gonorrhoeae), สูงอายุ, ภูมิคุ้มกันบกพร่อง หรือ Gram-negative on stain: เพิ่ม Ceftriaxone 1–2 g IV q24h (หรือ Cefepime/Pip-Tazo หากสงสัย Pseudomonas เช่น แผลตะปูตำเท้า)",
+        "Analgesia / Antipyretic: Paracetamol ± IV Opioid titrate (ระวัง NSAIDs ในผู้ป่วยไตวาย/Sepsis)"
+      ],
+      "red_flags": [
+        "Septic Hip / Shoulder ในเด็กหรือผู้ใหญ่ → ภาวะฉุกเฉินสูงสุด! ความดันในข้อสูงทำให้หัวกระดูกขาดเลือด (Avascular necrosis) และทำลายกระดูกอ่อนถาวร ต้องระบายหนองเร่งด่วน!",
+        "การพบผลึก Urate (Gout) หรือ CPPD ในน้ำไขข้อ ไม่ได้ตัด Septic arthritis ออก — หากคลินิก/WBC สูงมากหรือมีไข้ ให้รักษาแบบ Septic arthritis จนกว่าผล Culture จะยืนยัน",
+        "ผู้ป่วยมี Septic Shock / Hemodynamic instability → ให้ IV Broad-spectrum ATB ภายใน 1 ชม. ทันที ห้ามรอเจาะข้อจนล่าช้า!"
+      ]
+    }
   }
 ]

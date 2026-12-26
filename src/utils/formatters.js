@@ -122,9 +122,10 @@ export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
 }
 
 export function formatStandingOrderDraft(protocol, selectedItemsByCategory) {
+  const refLine = [protocol.evidence_basis, protocol.source_note].filter(Boolean).join(' | ');
   const lines = [
     `# DRAFT STANDING ORDERS — ${protocol.title}`,
-    `> Verification: ${protocol.verification_status} (${protocol.source_org})`,
+    `> Verification: ${protocol.verification_status} (${protocol.source_org})${refLine ? ` | Ref: ${refLine}` : ''}`,
     '> หมายเหตุ: ฉบับร่างเพื่อเสนอแพทย์ผู้ควบคุม/Resident ตรวจสอบก่อนสั่งการรักษาจริง',
     '',
   ];

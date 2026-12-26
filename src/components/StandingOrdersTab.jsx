@@ -44,10 +44,9 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     return ALL_PROTOCOLS.filter((p) => {
       if (settingFilter !== 'ALL' && p.setting !== settingFilter) return false;
       if (!q) return true;
-      return `${p.title} ${p.subtitle} ${(p.key_labs || []).join(' ')} ${(p.pediatric_dose_caution || []).join(' ')}`.toLowerCase().includes(q);
+      return `${p.title} ${p.subtitle} ${p.source_note || ''} ${p.evidence_basis || ''} ${(p.key_labs || []).join(' ')} ${(p.pediatric_dose_caution || []).join(' ')}`.toLowerCase().includes(q);
     });
   }, [settingFilter, query]);
-
   const protocol = useMemo(() => visibleProtocols.find((p) => p.id === selectedId) || visibleProtocols[0] || ALL_PROTOCOLS[0], [visibleProtocols, selectedId]);
   const effectiveTargetCaseId = useMemo(() => (cases.some((c) => c.id === targetCaseId) ? targetCaseId : cases[0]?.id || ''), [cases, targetCaseId]);
   const targetCase = useMemo(() => cases.find((c) => c.id === effectiveTargetCaseId) || null, [cases, effectiveTargetCaseId]);

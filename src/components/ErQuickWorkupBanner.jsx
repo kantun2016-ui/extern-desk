@@ -1,4 +1,4 @@
-import { Siren, Baby, HeartHandshake, Eye, FlaskConical, Info, AlertTriangle } from 'lucide-react';
+import { Siren, Baby, HeartHandshake, BedDouble, Eye, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
 
 const THEME = {
   ER: {
@@ -25,12 +25,22 @@ const THEME = {
     title: 'OB-GYN Rapid Workup — สิ่งที่ต้องดู, Lab สำคัญ & Maternal-Fetal Caution',
     cautionTitle: 'Maternal-Fetal & Neonatal Caution (ความปลอดภัยมารดาและทารก)',
   },
+  WARD: {
+    border: 'border-teal-200',
+    headerBg: 'bg-teal-50 border-teal-200 text-teal-900',
+    badgeBg: 'bg-teal-600 text-white',
+    icon: BedDouble,
+    title: 'Ward Inpatient Protocol — แนวทางอ้างอิง & จุดสำคัญที่ต้องประเมิน',
+    cautionTitle: 'Special Population / Clinical Caution',
+  },
 };
 
 export default function ErQuickWorkupBanner({ protocol }) {
   const cfg = THEME[protocol?.setting];
   if (!cfg) return null;
   const Icon = cfg.icon;
+  const hasMustCheck = Array.isArray(protocol.must_check_first) && protocol.must_check_first.length > 0;
+  const hasKeyLabs = Array.isArray(protocol.key_labs) && protocol.key_labs.length > 0;
 
   return (
     <div className={`rounded-2xl border bg-white overflow-hidden shadow-xs ${cfg.border}`}>
@@ -40,11 +50,6 @@ export default function ErQuickWorkupBanner({ protocol }) {
           <span>{cfg.title}</span>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
-          {protocol.source_note && (
-            <span className="px-2 py-0.5 rounded-full bg-white/90 text-slate-700 border border-slate-200 text-[10px] font-semibold">
-              {protocol.source_note}
-            </span>
-          )}
           {protocol.triage_hint && (
             <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.badgeBg}`}>
               {protocol.triage_hint}
@@ -53,25 +58,49 @@ export default function ErQuickWorkupBanner({ protocol }) {
         </div>
       </div>
 
-      <div className="p-4 grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
-        <div className="space-y-1.5">
-          <div className="font-bold text-slate-800 flex items-center gap-1.5">
-            <Eye className="w-3.5 h-3.5 text-amber-600" /> สิ่งที่ต้องประเมินทันที (Must Check)
-          </div>
-          <ul className="list-disc pl-4 space-y-1 text-slate-700 leading-relaxed">
-            {(protocol.must_check_first || []).map((item, i) => <li key={i}>{item}</li>)}
-          </ul>
+      {(protocol.evidence_basis || protocol.source_note) && (
+        <div className="px-4 py-2 bg-slate-50/90 border-b border-slate-100 flex flex-wrap items-center gap-2 text-[11px] text-slate-700">
+          <span className="inline-flex items-center gap-1 font-bold text-indigo-800">
+            <BookOpen className="w-3.5 h-3.5 text-indigo-600 shrink-0" /> Evidence / Reference:
+          </span>
+          {protocol.evidence_basis && (
+            <span className="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-900 font-semibold">
+              {protocol.evidence_basis}
+            </span>
+          )}
+          {protocol.source_note && (
+            <span className="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-600 font-medium">
+              Drive: {protocol.source_note}
+            </span>
+          )}
         </div>
+      )}
 
-        <div className="space-y-1.5">
-          <div className="font-bold text-slate-800 flex items-center gap-1.5">
-            <FlaskConical className="w-3.5 h-3.5 text-blue-600" /> Lab / Imaging สำคัญ (Key Workup)
-          </div>
-          <ul className="list-disc pl-4 space-y-1 text-slate-700 leading-relaxed">
-            {(protocol.key_labs || []).map((item, i) => <li key={i}>{item}</li>)}
-          </ul>
+      {(hasMustCheck || hasKeyLabs) && (
+        <div className="p-4 grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+          {hasMustCheck && (
+            <div className="space-y-1.5">
+              <div className="font-bold text-slate-800 flex items-center gap-1.5">
+                <Eye className="w-3.5 h-3.5 text-amber-600" /> สิ่งที่ต้องประเมินทันที (Must Check)
+              </div>
+              <ul className="list-disc pl-4 space-y-1 text-slate-700 leading-relaxed">
+                {protocol.must_check_first.map((item, i) => <li key={i}>{item}</li>)}
+              </ul>
+            </div>
+          )}
+
+          {hasKeyLabs && (
+            <div className="space-y-1.5">
+              <div className="font-bold text-slate-800 flex items-center gap-1.5">
+                <FlaskConical className="w-3.5 h-3.5 text-blue-600" /> Lab / Imaging สำคัญ (Key Workup)
+              </div>
+              <ul className="list-disc pl-4 space-y-1 text-slate-700 leading-relaxed">
+                {protocol.key_labs.map((item, i) => <li key={i}>{item}</li>)}
+              </ul>
+            </div>
+          )}
         </div>
-      </div>
+      )}
 
       {Array.isArray(protocol.pediatric_dose_caution) && protocol.pediatric_dose_caution.length > 0 && (
         <div className="px-4 py-3 bg-amber-50/90 border-t border-amber-200 space-y-1 text-xs">

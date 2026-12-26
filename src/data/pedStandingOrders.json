@@ -39,7 +39,12 @@
         "น้ำลายไหลตลอด นั่งโน้มตัวไปข้างหน้า (Tripod) ไข้สูงมาก -> สงสัย Epiglottitis ห้ามเปิดคอ ปรึกษา ENT/Anesthesia ทันที!",
         "Stridor รุนแรงไม่ดีขึ้นหลังพ่น Adrenaline, ซึม, เขียว, Silent chest -> เตรียม Difficult airway Intubation (ใช้ท่อขนาดเล็กกว่าปกติ 0.5–1 เบอร์)"
       ]
-    }
+    },
+    "evidence_basis": "Thai Pediatric Pulmonary GL & Nelson Essentials of Pediatrics",
+    "source_note": "Y4/PED/Material/PED Pulmonary GL.pdf & Nelson Essentials",
+    "review_highlights": [
+      "ยืนยันขนาด Dexamethasone ที่ใช้ประจำในแผนกกุมารฯ รพ. (0.15 vs 0.6 mg/kg max 10–16 mg) และเกณฑ์ Observe 3–4 ชม. หลังพ่น Adrenaline"
+    ]
   },
   {
     "id": "ped-asthma",
@@ -81,7 +86,12 @@
       "red_flags": [
         "Silent chest, ซึม/สับสน, หมดแรงหายใจ, SpO2 <90% แม้ได้ O2 และพ่นยา -> เตรียม PICU / HFNC / Intubation ทันที"
       ]
-    }
+    },
+    "evidence_basis": "Thai Pediatric Asthma CPG 2021 (AAIAT/TPRC) & GINA",
+    "source_note": "Y4/PED/Material/Final-Thai-Pediatric-Asthma-Guideline-2021 & ASTHMA CHILDREN.pdf",
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์เลือก MDI+Spacer vs Nebulizer และขนาด IV MgSO4 (25–50 mg/kg max 2 g) ตามโปรโตคอลกุมารเวชกรรม รพ."
+    ]
   },
   {
     "id": "ped-febrile-seizure",
@@ -120,7 +130,12 @@
       "red_flags": [
         "ไม่ฟื้นสติหลังชักหยุด, กระหม่อมโป่ง, คอแข็ง, Petechiae, หรือชักซ้ำหลายครั้ง -> สงสัย Meningitis/Encephalitis ให้ Empiric IV ATB & ประเมิน LP/CT!"
       ]
-    }
+    },
+    "evidence_basis": "Thai Epilepsy CPG 2564 (CPG ลมชัก 64) & AAP Guideline",
+    "source_note": "Y4/PED/Material/CPG-ลมชัก-64 2.pdf & Harriet Lane 23e",
+    "review_highlights": [
+      "ตรวจสอบข้อบ่งชี้การเจาะหลัง (LP) ในเด็กอายุ 6–12 เดือนที่วัคซีน Hib/PCV ไม่ครบ หรือได้รับยาปฏิชีวนะมาก่อน ตามแนวทางกุมารฯ รพ."
+    ]
   },
   {
     "id": "ped-age",
@@ -162,7 +177,12 @@
       "red_flags": [
         "ซึม ปลุกไม่ตื่น, Capillary refill >3 วิ, ปัสสาวะไม่ออก >6–8 ชม., อาเจียนสีเขียว, ถ่ายมูกเลือดคล้ายเยลลี่ -> แจ้งแพทย์ด่วน!"
       ]
-    }
+    },
+    "evidence_basis": "WHO Diarrhoea Treatment CPG & Harriet Lane Handbook 23e",
+    "source_note": "Y4/PED/Material/Harriet Lane Handbook 23rd Edition_2023.pdf & Nelson",
+    "review_highlights": [
+      "ตรวจสอบชนิดสารน้ำ Maintenance (5%D/NSS vs 5%D/N/2 + KCl) และเกณฑ์ใช้ Ondansetron ในเด็กอายุน้อยของ รพ."
+    ]
   },
   {
     "id": "ped-dengue",
@@ -201,7 +221,12 @@
       "red_flags": [
         "Pulse pressure <=20 mmHg, ปลายมือเย็น, ปัสสาวะออกน้อย, เลือดออกมาก, หรือหอบเหนื่อยจาก Fluid overload -> แจ้งกุมารแพทย์อาวุโสทันที!"
       ]
-    }
+    },
+    "evidence_basis": "WHO & Thai MoPH Dengue/DHF CPG (กรมการแพทย์)",
+    "source_note": "Y4/PED/Material/Nelson-essentials-of-pediatrics.pdf & Harriet Lane 23e",
+    "review_highlights": [
+      "ยืนยันการคำนวณสารน้ำด้วย Ideal Body Weight (IBW) ในเด็กอ้วน และเกณฑ์เปลี่ยนเป็น Colloid (Dextran/5% Albumin) หาก Hct ยังสูงหลัง Crystalloid ตามแนวทางกรมการแพทย์"
+    ]
   },
   {
     "id": "ped-bronchiolitis",
@@ -240,7 +265,12 @@
       "red_flags": [
         "Apnea (หยุดหายใจ), ซึม, เขียว, RR >70/min ร่วมกับ Head bobbing/Grunting -> เตรียม HFNC/CPAP/Intubation ทันที"
       ]
-    }
+    },
+    "evidence_basis": "Thai Pediatric Pulmonary GL & AAP Bronchiolitis CPG",
+    "source_note": "Y4/PED/Material/PED Pulmonary GL.pdf & Nelson Essentials",
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์เริ่ม HFNC (1–2 L/kg/min) และนโยบาย Cohort Isolation ผู้ป่วย RSV ของหอผู้ป่วยกุมารฯ รพ."
+    ]
   },
   {
     "id": "ped-cap",
@@ -279,7 +309,12 @@
       "red_flags": [
         "SpO2 <90% แม้ได้ O2, Grunting, ซึม, กินไม่ได้เลย, หรือสงสัย Pleural effusion/Empyema -> แจ้งกุมารแพทย์ด่วน"
       ]
-    }
+    },
+    "evidence_basis": "Thai Pediatric Pulmonary GL, IDSA/PIDS & Harriet Lane 23e",
+    "source_note": "Y4/PED/Material/PED Pulmonary GL.pdf & Harriet Lane 23e",
+    "review_highlights": [
+      "ยืนยัน Empiric IV ATB ตามอายุและประวัติวัคซีน (Ampicillin vs Ceftriaxone; ห้าม Ceftriaxone ในทารก <=28 วัน!) ตาม Antibiogram กุมารฯ รพ."
+    ]
   },
   {
     "id": "ped-uti",
@@ -318,7 +353,12 @@
       "red_flags": [
         "ไข้ไม่ลงใน 48 ชม. หลังได้ ATB, ซึม/Urosepsis, หรือทารก <2 เดือนมีไข้ -> ทำ Full sepsis workup & ปรึกษากุมารแพทย์ทันที"
       ]
-    }
+    },
+    "evidence_basis": "CPG UTI ในเด็ก 2565 & NephroThai 2566 Update",
+    "source_note": "Y4/PED/Material/CPG UTI ในเด็ก2565.pdf & NephroThai 2566 Update",
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ส่ง VCUG หลัง Ultrasound KUB ผิดปกติหรือ Recurrent Febrile UTI และ Antibiogram เชื้อ E. coli (ESBL) ของ รพ."
+    ]
   },
   {
     "id": "ped-neonatal-jaundice",
@@ -357,7 +397,12 @@
       "red_flags": [
         "ตัวเหลือง <24 ชม., ซึม ไม่ดูดนม ร้องเสียงแหลม หลังแอ่น (Opisthotonus), หรือ Bilirubin ใกล้เกณฑ์เปลี่ยนถ่ายเลือด -> ปรึกษา Neonatology ด่วนทันที!"
       ]
-    }
+    },
+    "evidence_basis": "AAP Hyperbilirubinemia CPG, Avery’s Newborn 11e (2024) & NB Survival Card",
+    "source_note": "Y4/PED/Material/neonatal juandice.pdf & Avery’s Diseases of the Newborn 11e 2024",
+    "review_highlights": [
+      "เทียบกราฟ AAP 2022/รพ. ตาม GA และชั่วโมงอายุเสมอ พร้อมเช็กผล G6PD และข้อบ่งชี้ IVIG / Exchange Transfusion กับทีมทารกแรกเกิด"
+    ]
   },
   {
     "id": "ped-dka",
@@ -397,6 +442,11 @@
       "red_flags": [
         "ปวดศีรษะรุนแรง, ซึม/กระสับกระส่าย, อาเจียนซ้ำ, HR ช้าลงไม่สัมพันธ์กับภาวะขาดน้ำ -> สงสัย **Cerebral Edema** ยกหัวสูง ลดสารน้ำ ให้ 3% NaCl/Mannitol และแจ้ง PICU ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "ISPAD Pediatric DKA CPG & Harriet Lane Handbook 23e",
+    "source_note": "Y4/PED/Material/Harriet Lane Handbook 23rd Edition_2023.pdf & Nelson",
+    "review_highlights": [
+      "ย้ำ: ห้าม Insulin IV Bolus ในเด็กและเริ่ม Infusion หลังให้สารน้ำ 1–2 ชม. — ยืนยันสูตร Two-Bag System และขนาด 3% NaCl ข้างเตียงกับทีม PICU รพ."
+    ]
   }
 ]

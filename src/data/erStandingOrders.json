@@ -44,10 +44,11 @@
         "เจ็บอกทะลุหลัง / ชีพจรไม่เท่ากัน -> สงสัย Acute Aortic Dissection ปรึกษา CVT ทันที"
       ]
     },
-    "source_note": "MDCU Y5 ER (Hypertensive Crisis — EMCC KCMH)",
+    "source_note": "Y5/ER: Hypertensive Crisis (EMCC KCMH) & Y5/TheHeart/CPG/HTN.pdf",
     "review_highlights": [
       "เกณฑ์ DBP ของ Hypertensive Crisis ในสไลด์ EMCC KCMH ระบุ >110 mmHg ขณะที่บางแนวทางใช้ >=120 mmHg — ยืนยันเกณฑ์และขนาด IV Nicardipine/Labetalol ของ รพ."
-    ]
+    ],
+    "evidence_basis": "AHA/ACC HTN CPG, ESC & EMCC KCMH (Rosen’s 10e)"
   },
   {
     "id": "er-dog-bite",
@@ -101,11 +102,12 @@
         "แผลทะลุข้อ/เอ็น/เส้นประสาท หรือผู้ป่วยตัดม้าม/ตับแข็งมีไข้ -> Admit & IV ATB + ปรึกษาศัลย์"
       ]
     },
-    "source_note": "MDCU Y5 ER (Rabies and Tetanus 2026)",
+    "source_note": "Y5/ER: -Rabies ant tetanus 2026.pdf & Y4/PED/Material/Rabies book",
     "review_highlights": [
       "ตรวจสอบอัตราส่วนการเจือจาง RIG (สไลด์ระบุเจือจาง NSS หากไม่พอฉีดทุกแผล) และนโยบาย Skin Test ของ ERIG ของโรงพยาบาลก่อนฉีด",
       "ตรวจสอบสูตรยาปฏิชีวนะทางเลือกกรณีแพ้ Penicillin และเกณฑ์ Booster ในผู้ที่เคยฉีดวัคซีนครบมาก่อน (<6 เดือน vs >=6 เดือน)"
-    ]
+    ],
+    "evidence_basis": "WHO Rabies PEP & Thai QSMI/DDC Rabies-Tetanus CPG 2026"
   },
   {
     "id": "er-acs",
@@ -146,7 +148,12 @@
       "red_flags": [
         "VT/VF, Complete Heart Block, หรือ Cardiogenic shock -> ACLS / ปรึกษา Cardio ด่วน"
       ]
-    }
+    },
+    "evidence_basis": "AHA/ACC 2025 ACS CPG & Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/TheHeart/CPG/ACS 2025.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "review_highlights": [
+      "ตรวจสอบสูตร P2Y12 loading (Ticagrelor vs Clopidogrel) และเกณฑ์ Door-to-Balloon vs Fibrinolysis (Streptokinase/Tenecteplase) ตามเครือข่าย STEMI Fast Track ของ รพ."
+    ]
   },
   {
     "id": "er-acute-stroke",
@@ -185,7 +192,12 @@
       "red_flags": [
         "GCS drop >=2, รูม่านตาไม่เท่ากัน, ชัก -> สงสัย Brain herniation / ICH แจ้ง Neurosurg ทันที"
       ]
-    }
+    },
+    "evidence_basis": "AHA/ASA Acute Ischemic Stroke CPG & Thai Stroke Fast Track",
+    "source_note": "Y5/Chronic Medicine/Ischemic Stroke.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "review_highlights": [
+      "ตรวจสอบกรอบเวลา IV Thrombolysis (Alteplase 0.9 mg/kg max 90 mg หรือ Tenecteplase 0.25 mg/kg) และเกณฑ์ส่งต่อ Mechanical Thrombectomy (EVT) ของ รพ."
+    ]
   },
   {
     "id": "er-sepsis",
@@ -224,7 +236,12 @@
       "red_flags": [
         "Refractory shock / Lactate สูงขึ้น / สงสัย Necrotizing fasciitis หรือ Obstructed stone -> ปรึกษา ICU/ศัลย์ด่วน"
       ]
-    }
+    },
+    "evidence_basis": "Surviving Sepsis Campaign (SSC) CPG & Rosen’s 10e",
+    "source_note": "Y5/ER/-Shock.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "review_highlights": [
+      "ตรวจสอบสูตร Empiric Broad-Spectrum IV ATB ตาม Antibiogram ของ รพ. (เช่น Ceftriaxone vs Pip-Tazo vs Meropenem) และเกณฑ์ให้ Hydrocortisone ใน Refractory shock"
+    ]
   },
   {
     "id": "er-anaphylaxis",
@@ -263,7 +280,12 @@
       "red_flags": [
         "Stridor รุนแรง / ลิ้นบวมมาก -> เตรียม Difficult airway / Early Intubation ทันที"
       ]
-    }
+    },
+    "evidence_basis": "WAO Anaphylaxis CPG & Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/ER/Textbook/Rosen’s 10e & Y5/TheHeart/CPG/ACLS AHA 2025.pdf",
+    "review_highlights": [
+      "ตรวจสอบระยะเวลา Observe หลังอาการคงที่ (4–6 ชม. ในรายทั่วไป หรือ 12–24 ชม. ในราย Severe/Biphasic risk) และแนวทางสั่งจ่าย Adrenaline pre-filled syringe กลับบ้าน"
+    ]
   },
   {
     "id": "er-acute-abdomen",
@@ -302,7 +324,12 @@
       "red_flags": [
         "UPT บวก + BP ตก -> Ruptured Ectopic ปรึกษาสูติฯ ด่วน; Guarding/Free air/Shock -> ปรึกษาศัลย์ฉุกเฉิน"
       ]
-    }
+    },
+    "evidence_basis": "Schwartz’s Principles of Surgery 11e & Rosen’s 10e",
+    "source_note": "Y5/ER/-Acute Abdomen.pdf & Y4/SURGERY/Material/Schwartz E11.pdf",
+    "review_highlights": [
+      "ตรวจสอบสูตร Empiric Intra-abdominal ATB (เช่น Ceftriaxone + Metronidazole vs Pip-Tazo) และเกณฑ์ส่ง CT Abdomen with contrast vs Bedside US ของ รพ."
+    ]
   },
   {
     "id": "er-snakebite",
@@ -313,12 +340,13 @@
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
-      "แยก Hemotoxic (บวม/เลือดออก) vs Neurotoxic (หนังตาตก Ptosis/กลืนลำบาก/หายใจอ่อนแรง)",
-      "ห้ามขันชะเนาะ ห้ามกรีดแผล ห้ามดูดพิษ! ให้นิ่งอวัยวะและวัดเส้นรอบวงบวมทุก 1 ชม."
+      "แยกกลุ่มพิษ: Hemotoxic (งูเขียวหางไหม้/กะปะ/แมวเซา — บวม เลือดออก) vs Neurotoxic (งูเห่า/จงอาง/สามเหลี่ยม/ทับสมิงคลา — 2P: Ptosis, Paralysis)",
+      "ห้ามขันชะเนาะ ห้ามกรีดแผล ห้ามดูดพิษ! ให้นิ่งอวัยวะระดับหัวใจและวัดเส้นรอบวงบวมทุก 1 ชม.",
+      "เกณฑ์ให้ Antivenom (CPG 2568): Hemotoxic = 20WBCT unclotted / VCT >20 นาที / INR >1.2 / Plt <50,000 / Systemic bleeding | Neurotoxic = Ptosis (palpebral fissure <0.5 cm) / กลืนลำบาก / หายใจอ่อนแรง"
     ],
     "key_labs": [
-      "20-minute Whole Blood Clotting Test (20WBCT) / VCT แรกรับและซ้ำ q6h x 24 ชม.",
-      "CBC (Plt <50,000), PT/INR, aPTT, BUN, Cr, Electrolytes, UA +/- CK"
+      "20-minute Whole Blood Clotting Test (20WBCT) / VCT, CBC (Platelet), INR แรกรับและซ้ำ q6h x 24 ชม. (และวันละครั้งจนครบ 72 ชม. ในงูพิษระบบเลือด!)",
+      "BUN, Cr, Electrolytes, UA +/- CK (โดยเฉพาะงูแมวเซา/งูทะเล เสี่ยง AKI & Rhabdomyolysis)"
     ],
     "pediatric_dose_caution": [
       "สำคัญมาก: ขนาด Antivenom (เซรุ่มแก้พิษงู) ในเด็กใช้ **จำนวนขวดเท่าผู้ใหญ่** (ห้ามลดขนาดตามน้ำหนัก เพราะงูฉีดพิษปริมาณเท่าเดิม!)",
@@ -326,23 +354,30 @@
     ],
     "categories": {
       "monitoring": [
-        "Observe >=24 ชม. ทุกราย; วัดรอบบวม + 5Ps ทุก 1–2 ชม. และตรวจ Ptosis/Single breath count q30–60min"
+        "Observe >=24 ชม. (และติดตาม 20WBCT/CBC/INR จนครบ 72 ชม. ใน Hemotoxic); ตรวจ 2P (Ptosis, Paralysis) และ Single breath count q30–60min ใน Neurotoxic"
       ],
       "investigations": [
-        "20WBCT/VCT q6h x 24h, CBC (Plt), PT/INR, aPTT, BUN, Cr, Electrolytes, UA +/- CK"
+        "20WBCT/VCT, CBC (Plt), INR q6h x 24h (แล้ว OD ถึง 72h), BUN, Cr, Electrolytes, UA +/- CK"
       ],
       "fluids_diet": [
-        "Immobilize limb ระดับหัวใจ (ห้ามกรีด/ดูด/ขันชะเนาะ); NPO หากมี Neurotoxic signs"
+        "Immobilize limb ระดับหัวใจ (ห้ามกรีด/ดูด/ขันชะเนาะ); NPO หากมี Neurotoxic signs หรือเตรียมให้ Antivenom; หากต้อง Refer ควรให้ Antivenom ให้หมดขวดก่อนเคลื่อนย้าย (CPG 2568)"
       ],
       "medications": [
-        "Antivenom ตามชนิดงูและข้อบ่งชี้ Systemic envenoming (เตรียม Adrenaline ข้างเตียงเสมอ!)",
-        "Tetanus prophylaxis (ระวังฉีด IM หากมี Coagulopathy); Paracetamol ลดปวด (ห้าม NSAIDs/ASA!)"
+        "Hemotoxic Antivenom (Monovalent หรือ Hemato Polyvalent): 3–5 vials IV drip (ผสมโดยไม่เขย่า!) และตรวจ 20WBCT/INR/Plt ซ้ำที่ 6 ชม.",
+        "Neurotoxic Antivenom (Monovalent หรือ Neuro Polyvalent): 10 vials IV drip (ผสมโดยไม่เขย่า!) เตรียม Intubation หากมี Bulbar/Respiratory weakness",
+        "หากเกิด Anaphylaxis จากเซรุ่ม: หยุดเซรุ่ม + Adrenaline 0.01 mg/kg IM (ผู้ใหญ่ 0.5 mg, เด็ก max 0.3 mg) — **กรณี INR >4 (CPG 2568)**: พิจารณา IV Adrenaline 100 mcg (1:1,000 0.1 mL เจือจาง) ช้าๆ 5–10 นาทีแทน IM เพื่อป้องกันเลือดออกในกล้ามเนื้อ!",
+        "Tetanus prophylaxis (หลีกเลี่ยง IM หากมี Coagulopathy); Paracetamol ลดปวด (ห้าม NSAIDs/ASA!)"
       ],
       "red_flags": [
-        "Ptosis / กลืนลำบาก / หายใจแผ่ว -> Early Intubation + Neurotoxic Antivenom ทันที!",
-        "Systemic bleeding / Compartment syndrome / Anaphylaxis จากเซรุ่ม -> แจ้งแพทย์อาวุโสทันที"
+        "Ptosis (palpebral fissure <0.5 cm) / กลืนลำบาก / หายใจแผ่ว -> Early Intubation + Neurotoxic Antivenom 10 vials ทันที!",
+        "Systemic bleeding / Compartment syndrome / AKI (งูแมวเซา) / Anaphylaxis จากเซรุ่ม -> แจ้งแพทย์อาวุโสทันที"
       ]
-    }
+    },
+    "evidence_basis": "Thai Snakebite CPG พ.ศ. 2568 (กรมการแพทย์/สถานเสาวภา)",
+    "source_note": "Y5/ER/Snake Bite CPG.pdf (พ.ศ. 2568)",
+    "review_highlights": [
+      "ตรวจสอบชนิดเซรุ่มที่มีในคลัง รพ. (Monovalent vs Hemato/Neuro Polyvalent) และอัตราการเจือจาง/เวลาหยด IV drip ตามแนวทาง CPG 2568 ของ รพ."
+    ]
   },
   {
     "id": "er-status-epilepticus",
@@ -383,7 +418,12 @@
       "red_flags": [
         "Refractory SE ชักไม่หยุดหลังได้ 2nd-line -> เตรียม Intubation + Anesthetic infusion (Midazolam/Propofol) & ICU ทันที"
       ]
-    }
+    },
+    "evidence_basis": "Thai Epilepsy CPG 2564, AES Guideline & Rosen’s 10e",
+    "source_note": "Y4/PED/Material/CPG-ลมชัก-64 2.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "review_highlights": [
+      "ตรวจสอบ 2nd-line IV AED ที่พร้อมใช้ใน ER (Phenytoin vs Levetiracetam vs Sodium Valproate) และขนาด Loading ตามน้ำหนักของ รพ."
+    ]
   },
   {
     "id": "er-hyperkalemia",
@@ -422,7 +462,12 @@
       "red_flags": [
         "Widened QRS / Sine wave / Bradycardia -> ฉีด 10% Calcium Gluconate ซ้ำและเตรียม Emergency Hemodialysis / ACLS ทันที"
       ]
-    }
+    },
+    "evidence_basis": "KDIGO / AHA ACLS 2025 & Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/TheHeart/CPG/ACLS AHA 2025.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "review_highlights": [
+      "ยืนยันสูตร Regular Insulin (5 vs 10 units ใน eGFR <30 เพื่อลดเสี่ยง Hypoglycemia) และชนิด K-binder ที่มีใน รพ. (Kalimate / Kayexalate / Lokelma)"
+    ]
   },
   {
     "id": "er-hypoglycemia",
@@ -462,7 +507,12 @@
       "red_flags": [
         "DTX กลับมาปกติแล้วแต่ยังไม่ฟื้นสติ -> ตรวจหาสาเหตุอื่นทันที (Stroke, ICH, Sepsis, Post-ictal, Overdose)"
       ]
-    }
+    },
+    "evidence_basis": "ADA Standards of Care, AAP Guideline & Rosen’s 10e",
+    "source_note": "Y4/PED/Material/Hypoglycemia Guidelines AAP.pdf & Rosen’s 10e",
+    "review_highlights": [
+      "ยืนยันเกณฑ์ Admit Observe (>=24 ชม. ใน Sulfonylurea/CKD) และขนาด Octreotide SC ของ รพ. กรณี Sulfonylurea-induced recurrent hypoglycemia"
+    ]
   },
   {
     "id": "er-tachyarrhythmia",
@@ -502,7 +552,12 @@
       "red_flags": [
         "Wide-complex tachycardia (สงสัย VT หรือ Pre-excited AF/WPW) -> ห้ามให้ AV nodal blocker (Adenosine/Verapamil/Diltiazem/Digoxin) ใน Irregular wide QRS! เตรียม Cardioversion/Amiodarone"
       ]
-    }
+    },
+    "evidence_basis": "AHA ACLS 2025, PALS 2025 & ESC/AHA AF CPG",
+    "source_note": "Y5/TheHeart/CPG/ACLS AHA 2025.pdf & 10 Brady-Tachycardia",
+    "review_highlights": [
+      "ตรวจสอบพลังงานเริ่มต้น Synchronized Cardioversion ตามชนิดเครื่อง Defibrillator (Biphasic) และยา Rate control ที่เลือกใช้ใน HFrEF ของ รพ."
+    ]
   },
   {
     "id": "er-bradycardia",
@@ -542,7 +597,12 @@
       "red_flags": [
         "3rd-degree AV block / Mobitz II / Asystole pause -> เตรียม TCP ทันทีและปรึกษา Cardio เพื่อ Temporary/Permanent pacemaker"
       ]
-    }
+    },
+    "evidence_basis": "AHA ACLS 2025 & PALS 2025 CPG",
+    "source_note": "Y5/TheHeart/CPG/ACLS AHA 2025.pdf & Y5/TheHeart/2025 PALS.pdf",
+    "review_highlights": [
+      "AHA ACLS 2025 ใช้ Atropine 1 mg IV q3–5min (max 3 mg) — ตรวจสอบสูตรผสม Epinephrine/Dopamine infusion และแนวทาง Transcutaneous Pacing (TCP) ของ ER"
+    ]
   },
   {
     "id": "er-toxicology",
@@ -581,7 +641,12 @@
       "red_flags": [
         "เสมหะท่วมปอด/หายใจล้มเหลว/ชัก (Organophosphate) -> รีบให้ Atropine & Intubation (หลีกเลี่ยง Succinylcholine!); INR สูง/ซึม (Paracetamol) -> Acute Liver Failure!"
       ]
-    }
+    },
+    "evidence_basis": "Ramathibodi Poison Center (1367) & Rosen’s Toxicology 10e",
+    "source_note": "Y5/ER/-Common poisoning in thailand.pdf & -Drugs of abuse 26",
+    "review_highlights": [
+      "ตรวจสอบสูตร IV NAC (2-bag vs 3-bag protocol) และขนาด Pralidoxime (2-PAM) ร่วมกับศูนย์พิษวิทยารามาธิบดี (โทร 1367) เสมอ"
+    ]
   },
   {
     "id": "er-major-trauma",
@@ -622,7 +687,12 @@
       "red_flags": [
         "Tension pneumothorax (เสียงปอดหาย + BP ตก) -> Needle decompression & ICD ทันทีห้ามรอ CXR!; eFAST positive + Unstable -> OR ศัลยกรรมทันที!"
       ]
-    }
+    },
+    "evidence_basis": "ATLS 11th Edition & Thai Trauma Protocol",
+    "source_note": "Y5/Trauma/Advanced Trauma Life Support (11th edition).pdf",
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ Massive Transfusion Protocol (MTP) และสูตร Antibiotic ใน Open Fracture (Gustilo I–III) ของแผนกศัลยกรรม/ออร์โธฯ รพ."
+    ]
   },
   {
     "id": "er-scape",
@@ -662,7 +732,12 @@
       "red_flags": [
         "ซึมลง หมดแรงหายใจ SpO2 <88% แม้ใส่ NIV หรือ SBP ตก <90 -> หยุด NTG และเตรียม Intubation / Vasopressor ทันที"
       ]
-    }
+    },
+    "evidence_basis": "ESC/AHA Acute Heart Failure CPG & Rosen’s 10e",
+    "source_note": "Y5/TheHeart/CPG/HF.pdf & Y5/ER/-Acute Respiratory Failure in the ER.pdf",
+    "review_highlights": [
+      "ตรวจสอบโปรโตคอล High-dose IV Nitroglycerin (bolus/high-rate titration) และเกณฑ์ตั้งค่าเริ่มต้น BiPAP/CPAP ของ ER รพ."
+    ]
   },
   {
     "id": "er-acute-pe",
@@ -670,7 +745,7 @@
     "triage_hint": "ESI 1–2 (AHA/ACC 2026 Cat A–E)",
     "title": "Acute Pulmonary Embolism (AHA/ACC 2026)",
     "subtitle": "Categories A–E (±R), RV Strain Assessment & Anticoagulation",
-    "source_note": "MDCU Y5 ER (Acute PE — AHA/ACC 2026)",
+    "source_note": "Y5/ER: -Acute Pulmonary Embolism (AHA/ACC 2026)",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -707,7 +782,8 @@
       "red_flags": [
         "SBP <90 mmHg นาน >15 นาที, Obstructive shock, Lactate สูงขึ้น, หรือ Cardiac arrest -> เตรียม Thrombolysis / PERT & ACLS ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "AHA/ACC 2026 Acute PE Guideline & Rosen’s 10e"
   },
   {
     "id": "er-pneumothorax",
@@ -715,7 +791,7 @@
     "triage_hint": "ESI 1–2 (Tension = Clinical Dx!)",
     "title": "Pneumothorax (Simple / Tension / Open)",
     "subtitle": "Bedside US (Barcode Sign), Needle Decompression & ICD",
-    "source_note": "MDCU Y5 ER (Pneumothorax — BAH)",
+    "source_note": "Y5/ER: -Pneumothorax.pdf & Y5/Trauma/Thoracic Trauma.pdf",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -752,7 +828,8 @@
       "red_flags": [
         "หลังใส่ ICD มีเลือดออกทันที >1,500 mL (หรือ >200 mL/hr x 2–4 ชม.) -> Massive Hemothorax ปรึกษาศัลยกรรมทรวงอก (CVT) เพื่อเข้า OR ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "BTS Pleural Disease CPG & ATLS 11th Edition"
   },
   {
     "id": "er-heat-stroke",
@@ -760,7 +837,7 @@
     "triage_hint": "ESI 1 (Cool First, Lab Second)",
     "title": "Heat Stroke & Heat-Related Illness",
     "subtitle": "Core Temp >=40°C + CNS Dysfunction & Rapid Cooling",
-    "source_note": "MDCU Y5 ER (Heat Illness — ER Teaching)",
+    "source_note": "Y5/ER: -Heat illness.pdf & Y5/ER/Textbook/Rosen’s 10e",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -796,7 +873,8 @@
       "red_flags": [
         "ชักไม่หยุด, DIC (เลือดออกตามรอยเข็ม), Hyperkalemia/Rhabdomyolysis, Acute Liver/Kidney Failure -> เตรียม Intubation & ICU Admission ทันที"
       ]
-    }
+    },
+    "evidence_basis": "WMS Heat Illness CPG & Rosen’s Emergency Medicine 10e"
   },
   {
     "id": "er-thyroid-storm",
@@ -804,7 +882,7 @@
     "triage_hint": "ESI 1 (Mortality 8–25%)",
     "title": "Thyroid Storm",
     "subtitle": "Burch-Wartofsky >=45 & 5-Step Blockade (ATD Before Iodine!)",
-    "source_note": "MDCU Y5 ER (Hyperthyroid / Thyroid Storm)",
+    "source_note": "Y5/ER: -Hyperthyroid.pdf & Y5/ER/Textbook/Rosen’s 10e",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -842,7 +920,8 @@
       "red_flags": [
         "ห้ามให้ Aspirin ลดไข้เด็ดขาด!; หากมี High-output Heart failure / Shock / Coma -> รับเข้า ICU และปรึกษา Endocrine ทันที"
       ]
-    }
+    },
+    "evidence_basis": "ATA Hyperthyroidism CPG, JTA Criteria & Rosen’s 10e"
   },
   {
     "id": "er-oncologic-emergency",
@@ -850,7 +929,7 @@
     "triage_hint": "ESI 1–2 (ATB <=60 min in FN!)",
     "title": "Oncologic Emergency (Febrile Neutropenia & TLS)",
     "subtitle": "ANC <500 + Fever, Antipseudomonal IV <=60m & NO PR Exam!",
-    "source_note": "MDCU Y5 ER (Oncologic Emergency — Narudom MD)",
+    "source_note": "Y5/ER: -Oncologic Emergency.pdf (Narudom MD)",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -887,7 +966,8 @@
       "red_flags": [
         "Septic shock, Severe mucositis/Perianal cellulitis, ปวดหลังร่วมกับขาอ่อนแรง/กลั้นปัสสาวะไม่ได้ (Cord compression -> IV Dexamethasone & MRI ด่วน!), หรือ SVC obstruction -> แจ้ง Onco/ICU ทันที"
       ]
-    }
+    },
+    "evidence_basis": "IDSA / NCCN Febrile Neutropenia & TLS CPG"
   },
   {
     "id": "er-acute-burn",
@@ -895,7 +975,7 @@
     "triage_hint": "ESI 1–2 (Airway & Parkland Fluid)",
     "title": "Acute Burn Management (MDCU Trauma)",
     "subtitle": "Inhalation Injury, %TBSA, Parkland Formula & Escharotomy Watch",
-    "source_note": "MDCU Y5 Trauma (Trauma11_Burn — อ.จตุพร/อ.มัลลิกา)",
+    "source_note": "Y5/Trauma/Trauma11_Burn & ATLS 11th Edition",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
@@ -932,6 +1012,149 @@
       ],
       "red_flags": [
         "เสียงแหบ Stridor เขม่าในคอ -> Early Intubation ทันที!; แผลไหม้รอบอกหายใจลำบาก หรือรอบแขนขาชีพจรหาย -> ปรึกษาศัลยกรรมทำ **Escharotomy** ด่วน!"
+      ]
+    },
+    "evidence_basis": "ATLS 11th Edition, ABA Burn CPG & MDCU Trauma"
+  },
+  {
+    "id": "er-tbi",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Thai TBI CPG)",
+    "title": "Traumatic Brain Injury (TBI — Thai CPG)",
+    "subtitle": "GCS Stratification, CT Brain Criteria & ICP/Osmotherapy",
+    "evidence_basis": "Thai TBI CPG (สถาบันประสาทวิทยา/ราชวิทยาลัยประสาทศัลยแพทย์) & ATLS 11e",
+    "source_note": "Y4/SURGERY/Material/Traumatic Brain Injury Thai CPG.pdf & Y5/Trauma/Head Trauma.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ทำ Primary Survey ABCDE + C-spine immobilization และประเมิน **GCS, Pupils, Lateralizing signs** หลังกู้ชีพ Vital signs คงที่แล้ว (ป้องกัน Secondary brain injury: Hypoxia SpO2 <90% และ Hypotension SBP <90!)",
+      "แบ่งระดับ TBI (Thai CPG): **Mild (GCS 13–15)** -> แยก Low / Moderate (Observe >=6 ชม. หรือ CT) / High risk (CT brain + ปรึกษา Neurosurg) | **Moderate (GCS 9–12)** -> CT brain + Admit | **Severe (GCS 3–8)** -> **Intubate ทันที + CT brain + ปรึกษา Neurosurg!**",
+      "High-risk Mild TBI (ต้องทำ CT Brain): GCS <15 หลังบาดเจ็บ 2 ชม., อาเจียน >=2 ครั้ง, GCS ลดลง >=2 แต้ม, สงสัย Skull/Basal skull fracture, อายุ >=65 ปี, กินยาละลายลิ่มเลือด (Warfarin/DOAC/Antiplatelet), ชักหลังบาดเจ็บ, หรือมี Focal neuro deficit"
+    ],
+    "key_labs": [
+      "Non-contrast CT Brain + CT/X-ray C-spine ตามเกณฑ์ความเสี่ยง (Moderate/Severe TBI ทุกราย!)",
+      "Stat DTX, CBC, BUN, Cr, Electrolytes (ติดตาม Na+ q2h หากให้ 3% NaCl!), Coagulogram (PT/INR, aPTT), Type & Crossmatch"
+    ],
+    "pediatric_dose_caution": [
+      "เด็ก <15 ปีใช้แผนภูมิที่ 6 (Pediatric Mild TBI / PECARN) ของ Thai TBI CPG เพื่อลดรังสี CT โดยไม่พลาด Intracranial injury (ประเมินกระหม่อมโป่ง, ร้องกวนผิดปกติ, อาเจียนซ้ำ, กลไกบาดเจ็บรุนแรง)",
+      "Osmotherapy ในเด็ก (ICP สูง/Herniation): 3% NaCl 2–5 mL/kg IV bolus ใน 10–20 นาที (เด่นกว่าเมื่อมี Hypovolemia) หรือ 20% Mannitol 0.25–1 g/kg IV และห้ามใช้สารน้ำ Hypotonic!"
+    ],
+    "review_highlights": [
+      "Thai TBI CPG ระบุ 3% Hypertonic Saline bolus 150 mL (target Na 150–160 mmol/L) และ 20% Mannitol 0.25–1 g/kg ใน 15 นาที — ยืนยันสูตร Osmotherapy และ Early Seizure Prophylaxis (Phenytoin vs Levetiracetam) ของทีมประสาทศัลยศาสตร์ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Neuro signs (GCS, Pupils, Motor power) q15–30min ในระยะแรก (รักษา SpO2 >=94%, SBP >=100–110 mmHg, ยกหัวเตียง 30° คอตรง!)",
+        "Mild TBI Moderate risk ที่ยังไม่ได้ทำ CT: Observe Neuro signs >=6 ชม. และให้ใบคำแนะนำเฝ้าระวังอาการ (Head injury warning sheet) ก่อนจำหน่าย"
+      ],
+      "investigations": [
+        "Non-contrast CT Brain + C-spine imaging ตามเกณฑ์ Thai TBI CPG",
+        "Stat DTX, CBC, Electrolytes (Na+ serial q2h หากให้ 3% NaCl), BUN, Cr, Coagulogram (ตรวจ INR เพื่อ Reversal ทันทีในผู้ป่วยกิน Warfarin!), Type & Crossmatch"
+      ],
+      "fluids_diet": [
+        "NPO (Moderate–Severe TBI); ใช้ Isotonic 0.9% NaCl เท่านั้น (หลีกเลี่ยง Hypotonic / Dextrose-containing fluid เว้นแต่ Hypoglycemia!)"
+      ],
+      "medications": [
+        "Severe TBI (GCS <=8): RSI Intubation + Normocapnia (EtCO2 35–40 mmHg — หลีกเลี่ยง Hyperventilation ยาวนาน!)",
+        "สงสัย ICP สูง/Herniation (Pupil ขยายไม่เท่ากัน, GCS ลดเร็ว, Cushing triad): 20% Mannitol 0.25–1 g/kg IV drip 15 นาที (ห้ามใน Hypovolemia/Renal failure!) หรือ 3% Hypertonic Saline 150 mL IV bolus",
+        "Early Post-Traumatic Seizure Prophylaxis (7 วัน — ข้อบ่งชี้ Thai CPG: GCS <=10, Depressed skull fx, Cortical contusion/SDH/EDH, ชักใน 24 ชม., PTA >30 นาที): Phenytoin 15–20 mg/kg IV <=50 mg/min (หรือ Levetiracetam ตามสูตร รพ.)",
+        "Anticoagulant Reversal ทันทีหากพบ ICH ในผู้ป่วยกิน Warfarin (Vit K + 4F-PCC/FFP) หรือ DOAC ตามแนวทาง รพ."
+      ],
+      "red_flags": [
+        "GCS ลดลง >=2 แต้ม, รูม่านตาขยายข้างเดียวไม่หดต่อแสง (Uncal herniation), Cushing triad (BP สูง + HR ช้า + หายใจผิดปกติ) -> ให้ Osmotherapy + ปรึกษาประสาทศัลยแพทย์เข้า OR ด่วนทันที!"
+      ]
+    }
+  },
+  {
+    "id": "er-aortic-dissection",
+    "setting": "ER",
+    "triage_hint": "ESI 1 (HR <60 -> SBP <120!)",
+    "title": "Acute Aortic Dissection (Stanford A / B)",
+    "subtitle": "Anti-Impulse Therapy (IV Beta-Blocker First!) & Stat CTA",
+    "evidence_basis": "AHA/ACC 2022 Aortic Disease CPG & Rosen’s 10e",
+    "source_note": "Y5/ER: -Aortic Dissection.pdf & Y5/ER/Textbook/Rosen’s 10e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คิดถึงทันทีเมื่อเจ็บอก/หลังฉับพลันรุนแรงแบบ **ฉีกขาดทะลุหลัง (Tearing/Ripping)**, วัด BP แขน 2 ข้างต่างกัน >20 mmHg, ชีพจรไม่เท่ากัน, เสียง Aortic regurgitation murmur ใหม่, หรือมี Neuro/Limb ischemia ร่วมกับเจ็บอก!",
+      "แยก **Stanford Type A** (โดน Ascending aorta -> **ภาวะฉุกเฉินผ่าตัด CVT ทันที!**) vs **Type B** (เฉพาะ Descending -> คุม HR/BP เข้มข้น ยกเว้นมี Complicated malperfusion/rupture)",
+      "**กฎเหล็ก Anti-Impulse**: ต้องลด **HR (60–80 หรือ <60/min) ด้วย IV Beta-blocker ก่อนลด BP (<120 mmHg)** เสมอ! ห้ามให้ Vasodilator เดี่ยวก่อนคุม HR เพราะ Reflex tachycardia เพิ่มแรงฉีกผนังเอออร์ตา!"
+    ],
+    "key_labs": [
+      "Stat CTA Chest-Abdomen-Pelvis (Aortic protocol) หาก Stable | Bedside TEE / TTE หาก Unstable เคลื่อนย้ายไม่ได้",
+      "12-lead EKG (คัดกรอง Secondary RCA/Inferior STEMI — **ห้ามให้ยาละลายลิ่มเลือด/Anticoagulant หากยังสงสัย Dissection!**), CBC, BUN, Cr, Electrolytes, Troponin, Lactate, Coagulogram, Type & Crossmatch (จองเลือดทันที!)"
+    ],
+    "pediatric_dose_caution": [
+      "Aortic dissection ในเด็ก/วัยรุ่นพบน้อยมากแต่ให้สงสัยสูงในกลุ่ม **Marfan syndrome, Loeys-Dietz, Ehlers-Danlos (vascular), Bicuspid aortic valve หรือ Coarctation of aorta**",
+      "Anti-impulse ในเด็ก: ใช้ Esmolol IV infusion (50–200 mcg/kg/min) หรือ Labetalol ตามน้ำหนักตัว ภายใต้กุมารแพทย์โรคหัวใจ/CVT ทันที"
+    ],
+    "review_highlights": [
+      "AHA/ACC 2022 ระบุเป้า HR 60–80/min (บางโปรโตคอลตั้ง <60/min) และ SBP <120 mmHg — ยืนยันยา 1st-line IV Beta-blocker (Esmolol vs Labetalol) และช่องทาง Activate ทีม CVT ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, วัด BP แขนทั้ง 2 ข้าง (ยึดแขนที่ BP สูงกว่า!) + เตรียม Arterial line และ Strict I/O"
+      ],
+      "investigations": [
+        "Stat CTA Aorta (Chest-Abdomen-Pelvis) หรือ Bedside TTE/TEE, 12-lead EKG, Type & Crossmatch (จอง PRC >=4–6 units), CBC, BUN, Cr, Coag, Lactate, Troponin"
+      ],
+      "fluids_diet": [
+        "NPO เด็ดขาด (เตรียม Emergency CVT OR!), เปิด Large-bore IV 2 เส้น (ห้ามให้ Anticoagulant / Fibrinolytic!)"
+      ],
+      "medications": [
+        "1) IV Opioid Analgesia (เช่น Fentanyl / Morphine IV titrate) เพื่อลด Sympathetic surge จากอาการปวด",
+        "2) 1st-line Anti-Impulse (คุม HR ก่อน!): IV Beta-blocker เช่น Esmolol IV infusion หรือ Labetalol IV bolus/infusion (เป้า HR 60–80 / <60 bpm) — หากมีข้อห้าม Beta-blocker พิจารณา Non-DHP CCB (Diltiazem/Verapamil) ร่วมกับทีมแพทย์",
+        "3) เพิ่ม IV Vasodilator (เช่น Nicardipine IV) **หลังคุม HR ได้แล้ว** หาก SBP ยัง >120 mmHg (เป้าหมาย SBP 100–120 mmHg ที่ยังมี Perfusion ดี)"
+      ],
+      "red_flags": [
+        "Type A Dissection, BP ตกจาก Cardiac tamponade/Aortic rupture, Severe AR, หรือ Malperfusion (Stroke/ขาเย็น/ปวดท้องขาดเลือด) -> ปรึกษาศัลยกรรมทรวงอก (CVT) เข้าห้องผ่าตัดฉุกเฉินทันที!"
+      ]
+    }
+  },
+  {
+    "id": "er-cardiac-tamponade",
+    "setting": "ER",
+    "triage_hint": "ESI 1 (Obstructive Shock — POCUS!)",
+    "title": "Cardiac Tamponade (Obstructive Shock)",
+    "subtitle": "Beck’s Triad, Bedside POCUS & Echo-Guided Pericardiocentesis",
+    "evidence_basis": "ESC Pericardial Disease CPG & Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/ER: -Tamponade.pdf & Y5/TheHeart/essential_cardiac_pocus_report.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คิดถึงในผู้ป่วย Shock ร่วมกับ **Beck’s Triad** (Hypotension, JVD/หลอดเลือดดำคอโป่ง, Muffled heart sounds) และ **Pulsus Paradoxus** (SBP ตก >10 mmHg ตอนหายใจเข้า) โดยเฉพาะผู้ป่วยมะเร็ง, TB, Uremia, หลังผ่าตัดหัวใจ หรือ Trauma อก!",
+      "ทำ **Bedside Cardiac POCUS ทันที!**: Pericardial effusion (แยกจาก Pleural effusion ด้วย Descending aorta บน PLAX), **RA systolic collapse, RV diastolic collapse**, และ Dilated IVC (<50% inspiratory collapse)",
+      "**ข้อควรระวังวิกฤต**: **หลีกเลี่ยงการใส่ท่อช่วยหายใจ/Positive-Pressure Ventilation (PPV)** ก่อนระบายน้ำในเยื่อหุ้มหัวใจหากเลี่ยงได้ เพราะ PPV ลด Venous return อย่างเฉียบพลันจนผู้ป่วย Cardiac arrest ทันที!"
+    ],
+    "key_labs": [
+      "Bedside Cardiac POCUS (วินิจฉัยทันทีที่ข้างเตียง!) + 12-lead EKG (Sinus tachycardia, Low QRS voltage, Electrical alternans)",
+      "CBC, BUN, Cr (คัดกรอง Uremia), Electrolytes, Coagulogram (PT/INR, aPTT, Plt ก่อนหัตถการ), Troponin, Type & Screen, Portable CXR (Water-bottle heart ใน Chronic effusion)"
+    ],
+    "pediatric_dose_caution": [
+      "Cardiac tamponade ในเด็กมักเกิดหลังผ่าตัดหัวใจ (Post-pericardiotomy), Purulent/Viral pericarditis หรือ Central line perforation — ต้องให้กุมารแพทย์โรคหัวใจ/ICU ทำ Echo-guided pericardiocentesis ทันที",
+      "ให้ IV Fluid bolus อย่างระมัดระวัง (10 mL/kg) เฉพาะเพื่อประคับประคอง Preload ระหว่างเตรียมระบายน้ำ และหลีกเลี่ยงยา Vasodilator/Diuretic เด็ดขาด!"
+    ],
+    "review_highlights": [
+      "หากสงสัย Traumatic Tamponade หรือ Aortic Dissection แตกเข้าเยื่อหุ้มหัวใจ (Hemopericardium): ห้ามเสียเวลาเจาะ Pericardiocentesis ซ้ำๆ — ต้องปรึกษา CVT ทำ Emergency Thoracotomy / Pericardial window ทันทีตามโปรโตคอล รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, BP q5min + เตรียม Echo-guided Pericardiocentesis kit & Defibrillator ข้างเตียงตลอดเวลา"
+      ],
+      "investigations": [
+        "Bedside POCUS (PLAX/Subxiphoid/IVC), 12-lead EKG, CBC, BUN, Cr, Coagulogram, Type & Screen; ส่ง Pericardial fluid (Cell count, Gram/C/S, AFB/PCR TB, Cytology) หลังเจาะ"
+      ],
+      "fluids_diet": [
+        "NPO เตรียม Pericardiocentesis / OR; ให้ **Cautious IV Crystalloid bolus (250–500 mL)** เฉพาะเมื่อ Hypovolemic เพื่อพยุง Preload ชั่วคราว (ห้ามให้ Diuretic หรือ Vasodilator!)"
+      ],
+      "medications": [
+        "Definitive Life-Saving Treatment: **Echo-Guided Pericardiocentesis** (โดยทีม Cardio/ER — การระบายน้ำเพียง 50–100 mL แรกก็ช่วยให้ BP ขึ้นทันที!)",
+        "หาก BP ต่ำมากระหว่างรอเจาะ: พิจารณา Inotrope/Vasopressor ชั่วคราว (เช่น Norepinephrine / Dobutamine ตามดุลยพินิจแพทย์) และหลีกเลี่ยง PPV/Intubation หากยังไม่จำเป็นสุดขีด",
+        "รักษาสาเหตุต้นตอหลังคงที่ (เช่น Anti-TB, Hemodialysis ใน Uremia, หรือ Pericardial window ใน Malignancy)"
+      ],
+      "red_flags": [
+        "Hemopericardium จาก Trauma / Aortic dissection / Free-wall rupture หลัง MI -> ปรึกษา CVT เข้า OR ทันที!",
+        "BP ตกต่อเนื่อง / Pulseless Electrical Activity (PEA) -> ทำ Emergent Bedside Pericardiocentesis ควบคู่ ACLS ทันที!"
       ]
     }
   }

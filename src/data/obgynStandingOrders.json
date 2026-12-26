@@ -39,7 +39,12 @@
         "DTR หาย, RR <12–14/min, UO <30 mL/hr -> สงสัย **MgSO4 Toxicity** หยุด MgSO4 ทันทีและให้ 10% Calcium Gluconate 10 mL IV ช้าๆ!",
         "ชัก (Eclampsia), BP คุมไม่ได้, Pulmonary edema, Abruption, หรือ Fetal distress -> Activate Emergency Delivery ทันที"
       ]
-    }
+    },
+    "evidence_basis": "ACOG Practice Bulletin, RTCOG CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf",
+    "review_highlights": [
+      "ยืนยันสูตรผสม MgSO4 (4 g vs 6 g loading; 1–2 g/hr maintenance และปรับลดใน Cr >1.1) รวมถึงลำดับยาลด BP เฉียบพลันของห้องคลอด รพ."
+    ]
   },
   {
     "id": "ob-pph",
@@ -78,7 +83,12 @@
       "red_flags": [
         "เลือดออกไม่หยุดหลัง Uterotonics -> เตรียม Intrauterine Balloon Tamponade (Bakri), B-Lynch suture / OR Hysterectomy และ Massive Transfusion ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "WHO / ACOG / RTCOG PPH CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf & OBGYN Must Know",
+    "review_highlights": [
+      "ยืนยันความเข้มข้น Oxytocin IV drip, สูตร 2nd-line Uterotonics (Methergin/Misoprostol/Carboprost) และเกณฑ์เปิด PPH Massive Transfusion ของห้องคลอด รพ."
+    ]
   },
   {
     "id": "ob-preterm-labor",
@@ -118,7 +128,12 @@
       "red_flags": [
         "ไข้/กดเจ็บมดลูก/Fetal tachycardia (Chorioamnionitis), เลือดออกมาก, หรือ Fetal distress -> หยุด Tocolytic ทันทีและให้คลอด!"
       ]
-    }
+    },
+    "evidence_basis": "ACOG / RTCOG Preterm Labor CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Preterm labor.pdf & Williams Obstetrics 26e",
+    "review_highlights": [
+      "ตรวจสอบสูตร Nifedipine Tocolysis (Loading/Maintenance) และโปรโตคอล MgSO4 Neuroprotection (<32 wks) ของแผนกสูติฯ รพ."
+    ]
   },
   {
     "id": "ob-pprom",
@@ -157,7 +172,12 @@
       "red_flags": [
         "Cord prolapse (FHR drop ทันทีหลังน้ำเดิน!), Chorioamnionitis, Abruption -> Emergency Delivery ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "ACOG / RTCOG PROM CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf & RTCOG induction.pdf",
+    "review_highlights": [
+      "ยืนยันสูตร Latency Antibiotic (Ampicillin + Azithromycin/Erythromycin — ห้าม Amox-Clav!) และเกณฑ์ Expectant vs Delivery ที่ GA 34–36+6 wks ของ รพ."
+    ]
   },
   {
     "id": "ob-ectopic",
@@ -196,7 +216,12 @@
       "red_flags": [
         "BP ตก / HR >110 / Free fluid เต็มท้อง -> รีบเข้าห้องผ่าตัดด่วน ห้ามรอผล Beta-hCG!"
       ]
-    }
+    },
+    "evidence_basis": "ACOG Ectopic Pregnancy CPG & Berek & Novak’s Gynecology 16e",
+    "source_note": "Y4/OB GYN/Material/Berek - Novak_s Gynecology 16e & นรีเวชวิทยา จุฬาฯ",
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ Methotrexate (Unruptured, Stable, Beta-hCG & ขนาดก้อนตามเกณฑ์ รพ.) และขนาด Anti-D (Rhogam) หากมารดา Rh negative"
+    ]
   },
   {
     "id": "ob-aph",
@@ -234,7 +259,12 @@
       "red_flags": [
         "Fetal distress, เลือดออกไม่หยุด, มดลูกแข็งเกร็ง (Couvelaire uterus), หรือ DIC -> Emergency C-section ทันที!"
       ]
-    }
+    },
+    "evidence_basis": "RCOG / ACOG / RTCOG APH CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf",
+    "review_highlights": [
+      "ย้ำ: ห้าม Digital PV ก่อน Ultrasound ยืนยันตำแหน่งรก — ตรวจสอบเกณฑ์จองเลือด/Fibrinogen และเกณฑ์ส่งตรวจ Kleihauer-Betke ในมารดา Rh negative"
+    ]
   },
   {
     "id": "ob-hyperemesis",
@@ -272,7 +302,12 @@
       "red_flags": [
         "สับสน ตากระตุก เดินเซ (Wernicke encephalopathy!), เลือดออกทางช่องคลอด/มดลูกโตกว่าอายุครรภ์ (Molar), หรือ Hypokalemia รุนแรง -> แก้ไขด่วน!"
       ]
-    }
+    },
+    "evidence_basis": "ACOG Nausea & Vomiting of Pregnancy CPG & Williams 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf",
+    "review_highlights": [
+      "ตรวจสอบลำดับยา Antiemetic ที่มีในบัญชียา รพ. และข้อแนะนำการใช้ Ondansetron ในอายุครรภ์ <10 สัปดาห์ร่วมกับสูติแพทย์"
+    ]
   },
   {
     "id": "ob-pid",
@@ -310,7 +345,12 @@
       "red_flags": [
         "สงสัย Ruptured TOA (ปวดท้องรุนแรง Guarding/Shock/Sepsis) -> ปรึกษาสูติ-นรีเวชเพื่อผ่าตัดระบายหนองด่วน!"
       ]
-    }
+    },
+    "evidence_basis": "CDC STI Treatment Guidelines & Berek & Novak’s Gynecology 16e",
+    "source_note": "Y4/OB GYN/Material/PID sum.pdf & Berek - Novak_s Gynecology 16e",
+    "review_highlights": [
+      "ยืนยันสูตร IPD/OPD PID ของ รพ. (เช่น Ceftriaxone 500 mg IM vs 250 mg และสูตร IV ที่ปลอดภัยหากตั้งครรภ์) + แนวทางรักษาคู่นอน"
+    ]
   },
   {
     "id": "ob-gdm",
@@ -347,7 +387,12 @@
       "red_flags": [
         "DKA ในหญิงตั้งครรภ์ (เกิดได้ที่ DTX ไม่สูงมาก ~200!), Maternal hypoglycemia (<60), หรือ Macrosomia เสี่ยง Shoulder dystocia -> แจ้งสูติแพทย์อาวุโส!"
       ]
-    }
+    },
+    "evidence_basis": "ACOG / ADA GDM CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/gestational-diabetes-mellitus & Williams 26e",
+    "review_highlights": [
+      "ตรวจสอบ Intrapartum DTX target (70–110 vs 70–120 mg/dL) และตารางปรับอัตรา Regular Insulin IV ในห้องคลอดของ รพ."
+    ]
   },
   {
     "id": "ob-chorioamnionitis",
@@ -385,6 +430,11 @@
       "red_flags": [
         "Maternal septic shock, Fetal distress, หรือ Severe PPH หลังคลอด -> Activate Sepsis / PPH protocol & แจ้งทีมอาวุโสทันที"
       ]
-    }
+    },
+    "evidence_basis": "ACOG Intraamniotic Infection CPG & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Material/Williams Obstetrics 26th Edition.pdf & WHO Labor Care Guide",
+    "review_highlights": [
+      "ตรวจสอบสูตร Gentamicin (Once-daily 5 mg/kg vs q8h) และระยะเวลาให้ยาปฏิชีวนะหลังคลอด (ปกติหยุดหลังคลอดปกติ หรือให้ต่อ 1 dose หลัง C-section ตามแนวทาง รพ.)"
+    ]
   }
 ]

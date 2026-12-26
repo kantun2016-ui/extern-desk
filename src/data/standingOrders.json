@@ -30,7 +30,21 @@
         "RR >= 30/min, SpO2 < 90% แม้ได้ O2, หรือใช้กล้ามเนื้อช่วยหายใจ -> แจ้งแพทย์เวร/Resident ทันที",
         "BP < 90/60 mmHg หรือ MAP < 65 mmHg, ซึมลง (GCS drop), Urine output < 0.5 mL/kg/hr -> ประเมิน Sepsis/Septic shock"
       ]
-    }
+    },
+    "triage_hint": "Ward • CURB-65 / PSI",
+    "evidence_basis": "ATS/IDSA CAP CPG, Thai Thoracic Society & อายุรศาสตร์จุฬาฯ",
+    "source_note": "Y4/MED/Material/อายุรศาสตร์จุฬา เล่ม 1–2",
+    "must_check_first": [
+      "ประเมินความรุนแรงด้วย **CURB-65** และคัดกรอง Severe CAP (เกณฑ์ ICU: Septic shock / ต้องใส่ท่อช่วยหายใจ)",
+      "คัดกรองปัจจัยเสี่ยงเชื้อดื้อยา (Pseudomonas/MRSA: เคยนอน รพ./ได้ IV ATB ใน 90 วัน, Structural lung disease)"
+    ],
+    "key_labs": [
+      "CXR (เทียบฟิล์มเก่า), CBC, BUN, Cr, Electrolytes, DTX, SpO2",
+      "Hemoculture x 2 sites (ใน Severe CAP / Sepsis) + Sputum Gram stain & C/S + Viral panel ตามข้อบ่งชี้"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร Empiric IV Beta-lactam + Macrolide (หรือ Respiratory Fluoroquinolone กรณีแพ้ Penicillin) ตาม Antibiogram ของ รพ."
+    ]
   },
   {
     "id": "cuti",
@@ -63,7 +77,21 @@
         "มีภาวะอุดกั้นทางเดินปัสสาวะร่วมกับการติดเชื้อ (Obstructed infected kidney) -> ภาวะฉุกเฉิน ปรึกษาศัลยกรรมทางเดินปัสสาวะทันที",
         "Urosepsis (BP drop, lactate สูง, สับสน, oliguria) -> Activate Sepsis protocol"
       ]
-    }
+    },
+    "triage_hint": "Ward • Rule Out Obstruction!",
+    "evidence_basis": "IDSA / NephroThai UTI CPG 2566 & อายุรศาสตร์จุฬาฯ",
+    "source_note": "Y4/PED/Material/NephroThai 2566 Update & Y4/MED/Material/อายุรศาสตร์จุฬา",
+    "must_check_first": [
+      "แยก Uncomplicated vs Complicated UTI / Acute Pyelonephritis และคัดกรอง **Obstructed Infected Kidney** (ภาวะฉุกเฉินทางศัลยกรรมทางเดินปัสสาวะ!)",
+      "เก็บ UA + Urine C/S (และ H/C หากไข้สูง) ก่อนเริ่มยาปฏิชีวนะเสมอ"
+    ],
+    "key_labs": [
+      "UA + Urine Culture (ก่อน ATB), Hemoculture x 2 (ถ้าไข้สูง/Urosepsis), CBC, BUN, Cr, Electrolytes, DTX",
+      "US KUB / CT KUB หากสงสัยนิ่วอุดกั้น หรือไข้ไม่ลงใน 48–72 ชม."
+    ],
+    "review_highlights": [
+      "ตรวจสอบปัจจัยเสี่ยงเชื้อ ESBL (เคยนอน รพ./ใส่สายสวน/ได้ ATB ใน 3 เดือน) เพื่อเลือก Ceftriaxone vs Carbapenem/Pip-Tazo ตาม Antibiogram รพ."
+    ]
   },
   {
     "id": "adhf",
@@ -97,7 +125,20 @@
         "Hypoperfusion / Cardiogenic shock (SBP < 90 mmHg, ปลายมือเย็น, ปัสสาวะออกน้อย, ซึม) -> แจ้งแพทย์เวรทันที",
         "Acute respiratory failure / Pink frothy sputum / SpO2 < 90% -> เตรียม NIV (CPAP/BiPAP) หรือ Intubation"
       ]
-    }
+    },
+    "triage_hint": "Ward • Warm/Cold & Wet/Dry",
+    "evidence_basis": "ESC / AHA Heart Failure CPG & MDCU The Heart HF Bootcamp 2026",
+    "source_note": "Y5/TheHeart/CPG/HF.pdf & Basic HF Pharmacology Bootcamp 2026",
+    "must_check_first": [
+      "จัดกลุ่ม Hemodynamic profile (**Warm-Wet** พบบ่อยสุด -> Diuretic/Vasodilator vs **Cold-Wet** -> ระวัง Cardiogenic shock!)",
+      "หา Precipitating factors (CHAMPS: ACS, HTN, Arrhythmia, Mechanical, PE, Infection/Non-adherence)"
+    ],
+    "key_labs": [
+      "12-lead EKG, CXR, CBC, BUN, Cr, Electrolytes (Na, K, Mg), Troponin, NT-proBNP/BNP +/- Echo"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดเริ่มต้น IV Furosemide (1–2.5 เท่าของขนาดยา PO เดิมต่อวัน) และเกณฑ์ติดตาม Spot urine Na / Urine output หลังฉีดยาตามโปรโตคอล Cardio รพ."
+    ]
   },
   {
     "id": "asthma-copd",
@@ -129,7 +170,20 @@
         "Silent chest, พูดไม่เป็นประโยค, หมดแรงหายใจ (Exhaustion), สับสน/ซึม -> ภาวะใกล้หยุดหายใจ แจ้ง Resident/Staff ทันที",
         "pH < 7.35 ร่วมกับ PaCO2 สูงขึ้น -> พิจารณา NIV (BiPAP) หรือเตรียม Intubation"
       ]
-    }
+    },
+    "triage_hint": "Ward • Target SpO2 88–92% (COPD)",
+    "evidence_basis": "GOLD Report 2026 & GINA Asthma CPG",
+    "source_note": "Y4/MED/CPG/GOLD-REPORT-2026-v1.3 & Y5/ER/-Asthma COPD.pdf",
+    "must_check_first": [
+      "ตั้งเป้า SpO2 ให้ถูกโรค: **COPD = 88–92%** (ห้ามเปิด O2 แรงเกินไปเสี่ยง CO2 retention!) | **Asthma = 93–95%**",
+      "ประเมิน Silent chest, Exhaustion, และข้อบ่งชี้ NIV (BiPAP) ใน COPD ที่มี Respiratory acidosis (pH <=7.35, PaCO2 >=45)"
+    ],
+    "key_labs": [
+      "CXR (ตัด Pneumonia/Pneumothorax), ABG/VBG (หากหอบมากหรือสงสัย CO2 retention), CBC, Electrolytes (ระวัง Hypo-K จาก SABA), EKG"
+    ],
+    "review_highlights": [
+      "GOLD 2026 แนะนำ Systemic Steroid สั้นๆ (Prednisolone 40 mg/day นาน 5 วันใน COPD Exacerbation) — ตรวจสอบเกณฑ์ให้ Antibiotic (Anthonisen criteria) และสูตรพ่นยาของ รพ."
+    ]
   },
   {
     "id": "dka",
@@ -165,7 +219,20 @@
         "ปวดศีรษะรุนแรง ซึมลง ชัก ชีพจรช้า -> สงสัย Cerebral edema แจ้งแพทย์ทันที",
         "Anion gap ไม่ลดลงหรือ DTX ลดช้ากว่าเป้าหมาย -> ตรวจสอบสาย IV, อัตรา infusion และสาเหตุแทรกซ้อน"
       ]
-    }
+    },
+    "triage_hint": "Ward • Check K+ Before Insulin!",
+    "evidence_basis": "ADA / EASD 2024 Hyperglycemic Crises CPG & อายุรศาสตร์จุฬาฯ",
+    "source_note": "Y4/MED/Material/อายุรศาสตร์จุฬา เล่ม 1–2",
+    "must_check_first": [
+      "**เช็ก Serum K+ ก่อนเริ่ม Regular Insulin IV เสมอ!** (หาก K+ <3.3–3.5 ให้ Hold Insulin และเติม KCl ก่อน!)",
+      "คำนวณ **Anion Gap** และ **Corrected Na** ทุกครั้ง และหา Precipitating cause (Infection, Missed insulin, MI, SGLT2i euglycemic DKA!)"
+    ],
+    "key_labs": [
+      "DTX q1h, VBG/ABG & Electrolytes (คำนวณ AG + Corrected Na) q2–4h, Blood/Urine ketone, BUN, Cr, CBC, 12-lead EKG"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร Regular Insulin IV (0.1 unit/kg/hr +/- bolus) และเกณฑ์ Transition เป็น SC Insulin (overlap 1–2 ชม. ก่อนปิด IV เมื่อ AG ปิดและกินได้) ตามโปรโตคอล DKA ของ รพ."
+    ]
   },
   {
     "id": "ugib",
@@ -197,6 +264,106 @@
       "red_flags": [
         "Active hematemesis ต่อเนื่อง, SBP < 90 mmHg หรือ HR > 120/min ไม่ตอบสนองต่อสารน้ำ -> แจ้งแพทย์เวร/GI ทันที",
         "ซึมลง / Airway ไม่ปลอดภัยระหว่างอาเจียนเป็นเลือด -> เตรียม Intubation เพื่อป้องกัน Aspiration"
+      ]
+    },
+    "triage_hint": "Ward • GBS & Variceal vs Non-Variceal",
+    "evidence_basis": "ACG / ESGE UGIB CPG, Baveno VII & อายุรศาสตร์จุฬาฯ",
+    "source_note": "Y4/MED/Material/อายุรศาสตร์จุฬา เล่ม 1–2",
+    "must_check_first": [
+      "ประเมิน Hemodynamic stability + **Glasgow-Blatchford Score (GBS)** และคัดกรอง Stigmata of Chronic Liver Disease (สงสัย Variceal bleeding ต้องให้ Vasoactive + Prophylactic ATB ทันที!)",
+      "Resuscitate ก่อนส่องกล้อง (EGD ภายใน 24 ชม. หรือภายใน 12 ชม. ใน Variceal bleeding)"
+    ],
+    "key_labs": [
+      "CBC (Serial Hct q4–6h), Type & Crossmatch (จอง PRC), BUN/Cr ratio, Electrolytes, LFT, Coagulogram (PT/INR, aPTT), 12-lead EKG"
+    ],
+    "review_highlights": [
+      "ยืนยันสูตร High-dose IV PPI (Bolus + Continuous infusion vs Intermittent q12h) และชนิด Vasoactive drug (Octreotide vs Terlipressin) ในผู้ป่วยตับแข็งของ รพ."
+    ]
+  },
+  {
+    "id": "alcohol-withdrawal",
+    "title": "Alcohol Withdrawal Syndrome & Delirium Tremens (AWS / DTs)",
+    "subtitle": "CIWA-Ar, Thiamine Before Glucose & Benzodiazepine Regimen",
+    "triage_hint": "Ward • High-Alert (DTs / Wernicke)",
+    "evidence_basis": "ASAM Alcohol Withdrawal CPG & MDCU Psychiatry (Alcohol Management)",
+    "source_note": "Y5/Psychiatry/-Alcohol Management.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ซักเวลาดื่มครั้งสุดท้าย (อาการถอนเริ่ม 6–24 ชม., Withdrawal seizure 12–48 ชม., **Delirium Tremens 48–96 ชม.** — อัตราตายสูงถ้าไม่รักษา!) และประวัติเคยชัก/เคยเป็น DTs มาก่อน",
+      "ประเมินความรุนแรงด้วย **CIWA-Ar / AWS Score** (เหงื่อออก มือสั่น กระวนกระวาย ประสาทหลอน HR/BP สูง) และคัดกรอง **Wernicke Encephalopathy Triad** (สับสน, ตากระตุก/Ophthalmoplegia, เดินเซ Ataxia)",
+      "**กฎเหล็ก**: ให้ **Thiamine (Vitamin B1) 100 mg IV/IM ก่อนให้สารน้ำที่มี Dextrose เสมอ!** เพื่อป้องกัน Wernicke-Korsakoff Syndrome"
+    ],
+    "key_labs": [
+      "Stat DTX (คัดกรอง Hypoglycemia), Electrolytes (**K+, Mg2+, PO4** — มักต่ำมากในผู้ดื่มสุราเรื้อรัง!), BUN, Cr, LFT (AST:ALT >2, Bilirubin, Albumin), CBC (MCV/Plt), Coagulogram",
+      "12-lead EKG (เช็ก QTc ก่อนให้ยาจิตเวช!), CT Brain หากมีอุบัติเหตุศีรษะ/ชักครั้งแรก/Focal neuro deficit"
+    ],
+    "review_highlights": [
+      "เลือกระหว่าง **Symptom-Triggered** (Diazepam ตามคะแนน CIWA-Ar >=8–10) กับ **Fixed-Dose Schedule** และเปลี่ยนเป็น **Lorazepam** ในผู้ป่วยตับแข็ง/Child-Pugh C หรือผู้สูงอายุ — ยืนยันสูตรยาและขนาด Thiamine (100 mg vs 200–500 mg IV tid หากสงสัย Wernicke) ตามโปรโตคอล รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + ประเมิน **CIWA-Ar / AWS score** q1–4h (ถี่ขึ้นหากคะแนน >=10 หรืออยู่ช่วง 48–72 ชม.หลังหยุดดื่ม)",
+        "เฝ้าระวังระดับความรู้สึกตัว, การหายใจ (Sedation จาก Benzodiazepine), ประสาทหลอน และความปลอดภัยบนเตียง (ป้องกันตกเตียง/ดึงสาย)"
+      ],
+      "investigations": [
+        "Stat DTX, Electrolytes (Na, K, **Mg, PO4**), BUN, Cr, LFT, CBC, Coagulogram, 12-lead EKG (เช็ก QTc)",
+        "พิจารณา CT Brain / Infection workup หากไข้สูง สับสนไม่ตรงตามระยะถอนสุรา หรือมีประวัติล้มศีรษะกระแทก"
+      ],
+      "fluids_diet": [
+        "ให้สารน้ำ IV + แก้ Electrolyte (K+, Mg2+, PO4) ตามผล Lab — **ต้องฉีด Thiamine ก่อนเริ่ม Dextrose เสมอ!**",
+        "จัดสิ่งแวดล้อมสงบ แสงสว่างพอเหมาะ ลดสิ่งกระตุ้น และให้ Soft/Regular diet เมื่อรู้สึกตัวดี"
+      ],
+      "medications": [
+        "1) **Thiamine (Vit B1)** 100 mg IV/IM OD x 3–5 วัน แล้วต่อ 100 mg PO tid (หากสงสัย Wernicke ให้ High-dose IV Thiamine ตามสูตร รพ.) + Folic acid 5 mg/day + Multivitamin",
+        "2) **1st-line Benzodiazepine** (ลดอาการถอนและป้องกันชัก/DTs): ตับปกติใช้ Long-acting เช่น **Diazepam** 5–10 mg PO/IV (Symptom-triggered เมื่อ CIWA-Ar >=8–10 หรือ Fixed-dose taper ตามสูตร รพ.) | ตับแข็ง/ผู้สูงอายุใช้ **Lorazepam** แทนเพื่อลดการสะสม!",
+        "3) **Adjunct เฉพาะกรณีวุ่นวาย/ประสาทหลอนรุนแรง** (ห้ามใช้แทน Benzodiazepine เด็ดขาดเพราะลด Seizure threshold!): Haloperidol 2.5–5 mg IM/IV prn (เช็ก QTc ก่อน!)"
+      ],
+      "red_flags": [
+        "สับสนเพ้อรุนแรงร่วมกับไข้สูง HR >120 BP พุ่ง (Delirium Tremens) หรือ Withdrawal seizure ต่อเนื่อง -> ยกระดับ IV Benzodiazepine / ปรึกษา ICU ทันที!",
+        "ตากระตุก กล้ามเนื้อตาอัมพาต เดินเซ สับสน (Wernicke Encephalopathy) -> ให้ High-dose IV Thiamine ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "acute-delirium",
+    "title": "Acute Delirium (Inpatient Confusion / CAM)",
+    "subtitle": "Find Underlying Cause First, Non-Pharm Care & Safe Low-Dose Meds",
+    "triage_hint": "Ward • Medical Condition, Not a Dx!",
+    "evidence_basis": "NICE / AGS Delirium CPG, DSM-5 & MDCU Psychiatry",
+    "source_note": "Y5/Psychiatry/-Delirium.pdf & -BAH - geriatric psychi.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินด้วย **CAM Criteria**: (1) **Acute onset & Fluctuating course** (มักแย่ตอนกลางคืน Sundowning) + (2) **Inattention** ร่วมกับ (3) Disorganized thinking หรือ (4) Altered consciousness — อย่าพลาด **Hypoactive Delirium** ในผู้สูงอายุ!",
+      "**Delirium คือภาวะทางอายุรกรรม ไม่ใช่โรคจิตเวชเดี่ยว** — ต้องไล่หาสาเหตุแฝง (**I WATCH DEATH**): Infection (UTI/Pneumonia), Withdrawal (Alcohol/Benzo), Acute metabolic (Na/Ca/Hypoglycemia/Uremia/Hepatic), Trauma/Pain, CNS (Stroke/ICH), Hypoxia, Deficiencies (B1/B12), Drugs (**Anticholinergics, Opioids, Steroids, Benzos**), Urinary retention & Constipation!",
+      "เน้น **Non-Pharmacologic Management เป็นอันดับ 1** เสมอ — ใช้ยาเฉพาะเมื่อผู้ป่วยเสี่ยงทำร้ายตัวเอง/ผู้อื่น หรือดึงสายสำคัญจนรักษาไม่ได้"
+    ],
+    "key_labs": [
+      "Stat DTX + SpO2 + V/S (เช็กไข้/Hypoxia/BP ตกทันที!) + Bladder scan/คลำกระเพาะปัสสาวะ (ตัด Urinary retention!)",
+      "CBC, BUN, Cr, Electrolytes (Na, K, **Ca, Mg**), LFT/Ammonia (ถ้าตับแข็ง), UA, CXR, 12-lead EKG (ตัด Silent MI & เช็ก QTc!), +/- CT Brain หากมี Focal neuro / ล้มศีรษะกระแทก"
+    ],
+    "review_highlights": [
+      "หลีกเลี่ยง Benzodiazepines ใน Delirium ทั่วไป (ทำให้สับสนหนักขึ้น!) ยกเว้นเกิดจาก Alcohol/Sedative withdrawal — และ **ห้ามใช้ Haloperidol ในผู้ป่วย Parkinson disease หรือ Lewy Body Dementia** (พิจารณา Quetiapine ขนาดต่ำร่วมกับแพทย์)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 + Neuro signs (GCS) q2–4h และประเมินความปวด (Pain), การขับถ่ายปัสสาวะ-อุจจาระ (Retention/Constipation)",
+        "เฝ้าระวัง Fall precaution และทบทวนความจำเป็นของสายต่างๆ (Foley, IV, Restraints — ถอดออกทันทีเมื่อไม่จำเป็น!)"
+      ],
+      "investigations": [
+        "Stat DTX, SpO2, CBC, Electrolytes (Na, K, Ca, Mg), BUN, Cr, LFT, UA, CXR, 12-lead EKG (เช็ก **QTc** ก่อนให้ Antipsychotic!), +/- CT Brain ตามข้อบ่งชี้"
+      ],
+      "fluids_diet": [
+        "**Non-Pharmacologic First**: ให้ญาติอยู่ข้างเตียง, สวมแว่นตา/เครื่องช่วยฟังเดิม, เปิดไฟกลางวัน-ปิดไฟกลางคืนรักษา Sleep-wake cycle, Reorient วันเวลาสถานที่, และแก้ภาวะขาดน้ำ/ท้องผูก"
+      ],
+      "medications": [
+        "1) **ทบทวนและหยุดยากระตุ้น Delirium** ทันทีเท่าที่ทำได้ (Anticholinergics, Antihistamines รุ่น 1, Benzodiazepines, Tramadol/Meperidine, Steroids)",
+        "2) **รักษาสาเหตุต้นตอ** (เช่น Antibiotic ใน UTI/Pneumonia, แก้ Hypoxia/Hyponatremia/Hypoglycemia, สวนปัสสาวะหากมี Retention)",
+        "3) **Pharmacologic เฉพาะ Severe Agitation เสี่ยงอันตราย**: Low-dose **Haloperidol** 0.5–1 mg PO/IM/IV (ผู้สูงอายุเริ่ม 0.25–0.5 mg, **เช็ก QTc <500 ms และห้ามใน Parkinson/LBD!**) หรือ Atypical antipsychotic ขนาดต่ำตามดุลยพินิจแพทย์"
+      ],
+      "red_flags": [
+        "Hypoxia, Hypoglycemia, ไข้สูงคอแข็ง, Focal weakness/Pupil ไม่เท่ากัน (Stroke/ICH), หรือ QTc >500 ms -> แจ้งแพทย์เวรและแก้ไขสาเหตุฉุกเฉินทันที!"
       ]
     }
   }

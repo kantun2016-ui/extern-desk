@@ -11,14 +11,14 @@ Local-first PWA web application designed for medical externs / interns (`localSt
   - **Per-Case Photo & Video Uploads (IndexedDB)**: Attach de-identified wound, lab, EKG, or imaging photos/videos per case (blurred when Privacy Mask is ON).
   - **All-Ward Task Timeline** sorted by due time + **Discharge/Transfer** sending diagnosis-only to Logbook.
 - **Handover & Sign-out Builder**: Auto-synced from Ward Board with Auto CrCl badges, Hospital PDPA banner, and default-ON Strict De-ID mode for LINE/chat.
-- **Standing Orders (42 Protocols — ER, กุมาร, สูติฯ, Ward)**:
-  - **ER (16 protocols)**: Hypertensive Emergency, Dog/Animal Bite (WHO Cat I–III, Rabies PEP, RIG, Tetanus, ATB), ACS, Acute Stroke, Sepsis, Anaphylaxis, Acute Abdomen, Snakebite, Status Epilepticus, Hyperkalemia, Hypoglycemia, Tachyarrhythmia, Bradycardia, Poisoning (Paracetamol/Organophosphate), Major Trauma (ATLS), Acute Pulmonary Edema (SCAPE) — **every ER protocol includes Pediatric Dose & Caution**.
+- **Standing Orders (48 Protocols — ER, กุมาร, สูติฯ, Ward)**:
+  - **ER (22 protocols)**: Hypertensive Emergency, Dog/Animal Bite (WHO Cat I–III, Rabies PEP, RIG, Tetanus, ATB), ACS, Acute Stroke, Sepsis, Anaphylaxis, Acute Abdomen, Snakebite, Status Epilepticus, Hyperkalemia, Hypoglycemia, Tachyarrhythmia, Bradycardia, Poisoning (Paracetamol/Organophosphate), Major Trauma (ATLS), Acute Pulmonary Edema (SCAPE), Acute PE, Pneumothorax, Heat Stroke, Thyroid Storm, Oncologic Emergency, Acute Burn — **every ER protocol includes Pediatric Dose & Caution** + yellow `review_highlights` for hospital-specific checks.
   - **Pediatrics (10 protocols)**: Croup, Pediatric Asthma, Febrile Seizure, AGE/Dehydration, Dengue/DHF, Bronchiolitis, Pediatric CAP, Pediatric UTI, Neonatal Jaundice, Pediatric DKA.
   - **OB-GYN (10 protocols)**: Preeclampsia/Eclampsia (MgSO4), PPH (4Ts), Preterm Labor, PPROM/PROM, Ruptured Ectopic, Antepartum Hemorrhage (Previa/Abruption), Hyperemesis Gravidarum, PID/TOA, GDM, Chorioamnionitis.
   - **Ward (6 protocols)**: CAP, Complicated UTI, ADHF, Asthma/COPD, DKA, Acute UGIB.
   - Inline Allergy Conflict blocking + Auto CrCl alerts when sending to a case.
 - **Shift Roster**: Monthly duty schedule, fatigue/post-call warnings, hour stats, Copy & `.ics` export.
-- **OSCE & Rotation Logbook**: 5 core procedures with checklists, red flags, OSCE flashcards, and rotation logbook + reflection draft.
+- **Procedures & Rotation Logbook**: 17 high-yield clinical procedures (including Normal Labor, PV/Bishop Score, OB-GYN CTA procedures, Endotracheal Intubation, Needle/Tube Thoracostomy ICD, Paracentesis, Hemoculture, Foley, NG Tube, Suturing, LP) with department filters, search, checklists, red flags, yellow review highlights, and rotation logbook + reflection draft.
 
 ## Run Locally
 ```bash

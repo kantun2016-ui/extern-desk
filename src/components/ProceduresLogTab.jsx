@@ -18,10 +18,10 @@ export default function ProceduresLogTab({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
           <h1 className="text-xl font-bold text-slate-900">
-            Procedures / OSCE Deck & Rotation Logbook
+            Procedures Checklist & Rotation Logbook
           </h1>
           <p className="text-xs text-slate-500">
-            ทบทวนหัตถการสำคัญ, ฝึกถาม-ตอบ OSCE และบันทึกสถิติเคสตลอด Rotation
+            ขั้นตอนหัตถการ MDCU (สูติฯ / ER / Trauma / Med / Ped) และบันทึกสถิติเคสตลอด Rotation
           </p>
         </div>
 
@@ -37,7 +37,7 @@ export default function ProceduresLogTab({
             }`}
           >
             <Stethoscope className="w-3.5 h-3.5" />
-            Procedures & OSCE
+            Procedures Checklist
           </button>
           <button
             type="button"

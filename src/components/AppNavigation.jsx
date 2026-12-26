@@ -17,7 +17,7 @@ export const NAV_TABS = [
   { id: 'handover', label: 'Handover', shortLabel: 'Handover', icon: ArrowRightLeft },
   { id: 'orders', label: 'Standing Orders', shortLabel: 'Orders', icon: FileCheck2 },
   { id: 'shifts', label: 'Shift Roster', shortLabel: 'Roster', icon: CalendarDays },
-  { id: 'procedures', label: 'OSCE & Logbook', shortLabel: 'OSCE', icon: Stethoscope },
+  { id: 'procedures', label: 'Procedures & Logbook', shortLabel: 'หัตถการ', icon: Stethoscope },
 ];
 
 export default function AppNavigation({

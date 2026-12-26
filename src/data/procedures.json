@@ -1,151 +1,309 @@
 [
   {
-    "id": "hemoculture",
-    "title": "Hemoculture (Blood Culture Sampling)",
-    "category": "Microbiology / Venipuncture",
-    "duration": "10–15 นาที",
-    "source_note": "Standard Ward OSCE",
+    "id": "mdcu-normal-labor",
+    "dept": "OBGYN",
+    "title": "Normal Labor — การทำคลอดปกติ (NL) & Episiotomy",
+    "category": "OB-GYN Delivery",
+    "duration": "30–60 นาที",
+    "source_note": "MDCU Y4 OB-GYN (0_PV, ANC, NL.pdf & Attend Labor)",
     "equipment": [
-      "ขวด Hemoculture (Aerobic +/- Anaerobic) ตรวจสอบวันหมดอายุและสภาพน้ำยา",
-      "2% Chlorhexidine in 70% Alcohol + 70% Alcohol swabs สำหรับเช็ดจุกยางขวด",
-      "Syringe 10–20 mL + เข็มเจาะเลือด + ถุงมือ Sterile/Clean ตามนโยบาย รพ.",
-      "Tourniquet, ผ้าก๊อซสะอาด, พลาสเตอร์ และฉลากติดขวด (ระบุ Site & เวลา)"
+      "ชุดทำคลอดปราศจากเชื้อ (ผ้าปูหน้าท้อง/ก้น/ขา 2 ข้าง, Sponge forceps, Artery clamps 2 อัน, กรรไกรตัดสายสะดือ, กรรไกรตัดฝีเย็บ, ก๊อซ, ลูกยางแดงดูดมูก)",
+      "ชุดฉีดยาชาเฉพาะที่: Syringe 10 mL + เข็มเบอร์ 22 + 1% Xylocaine (ซักประวัติแพ้ยาทุกครั้ง!)",
+      "สายสวนปัสสาวะ (หากกระเพาะปัสสาวะโป่ง/Full bladder), น้ำยาฆ่าเชื้อ Antiseptic, ถุงมือและเสื้อกาวน์ Sterile",
+      "Oxytocin สำหรับ Active Management of 3rd Stage of Labor (AMTSL) + ชุดเย็บซ่อมแผลฝีเย็บ (2-0 Chromic/Vicryl)"
     ],
     "steps": [
-      "ยืนยันตัวตนผู้ป่วย 2 ตัวบ่งชี้ อธิบายหัตถการ และล้างมือ 5 moments",
-      "เช็ดจุกยางขวด Hemoculture ด้วย 70% Alcohol และปล่อยให้แห้งสนิท",
-      "รัด Tourniquet เลือกหลอดเลือดดำใหญ่ที่ไม่ใช่ข้างที่ให้ IV fluid อยู่",
-      "ทำความสะอาดผิวหนังด้วย 2% Chlorhexidine in 70% Alcohol ถูวนออกด้านนอกรอแห้ง >=30 วินาที ห้ามคลำซ้ำด้วยนิ้วไม่ปลอดเชื้อ",
-      "เจาะเลือดปริมาณที่เหมาะสม (ผู้ใหญ่ ~8–10 mL/ขวด ตามฉลาก รพ.)",
-      "คลาย Tourniquet กดห้ามเลือด ฉีดเลือดลงขวด พลิกเบาๆ ติดฉลากระบุตำแหน่ง/เวลา ส่งห้องปฏิบัติการทันที"
+      "1) เตรียมตัวผู้ทำ (หมวก, Mask, ล้างมือแบบ Surgical scrub, สวมเสื้อและถุงมือ Sterile) และเตรียมผู้คลอด (ท่า Lithotomy, ทำความสะอาดอวัยวะสืบพันธุ์ภายนอกด้วย Antiseptic, ปูผ้าปราศจากเชื้อ และสวนปัสสาวะหากกระเพาะปัสสาวะเต็ม)",
+      "2) **ฉีดยาชาเฉพาะที่** (เมื่อมีข้อบ่งชี้ตัดฝีเย็บ): ซักประวัติแพ้ยา ดูดยาชาเข้า Syringe 10 mL ต่อเข็มเบอร์ 22 ไล่ลม แทงเข็มใต้ผิวหนังตามแนวเฉียงซ้าย/ขวา ดูดเช็กว่าไม่ได้เลือดแล้วจึงฉีดยาชา",
+      "3) **Selective Mediolateral Episiotomy** (ทำเมื่อมีข้อบ่งชี้ ไม่จำเป็นต้องตัดทุกราย): ทดสอบว่าไม่เจ็บ เมื่อเกิด **Crowning** สอดนิ้วมือกันระหว่างกรรไกรกับศีรษะทารกแล้วตัดฝีเย็บแบบ Right หรือ Left mediolateral episiotomy",
+      "4) **การทำคลอดศีรษะ (Modified Ritgen Maneuver)**: ให้ผู้คลอดเบ่งตามจังหวะมดลูกหดรัดตัวจน Subocciput ยันใต้ Symphysis pubis ใช้มือข้างถนัดประคองฝีเย็บ (Safe perineum) และมืออีกข้างควบคุมศีรษะไม่ให้คลอดพุ่งเร็วเกินไปจนเกิดการฉีกขาดรุนแรง",
+      "5) **หลังศีรษะคลอด**: ใช้ผ้าก๊อซเช็ดหน้า/ลูกยางแดงดูดมูกในปากและจมูก (เมื่อมีข้อบ่งชี้), ใช้นิ้วคลำรอบคอตรวจ **Nuchal cord** (หากหลวมให้รูดข้ามศีรษะ หากแน่นให้ Clamp 2 จุดแล้วตัด)",
+      "6) **คลอดไหล่และลำตัว**: รอ External rotation จับศีรษะทารกสองข้างดึงลงล่างตามแนวเชิงกรานจนไหล่หน้าคลอดใต้ Symphysis pubis แล้วดึงขึ้นบนให้ไหล่หลังคลอดตามด้วยลำตัว จากนั้นเช็ดตัวให้ความอบอุ่น วาง Skin-to-skin และประเมิน APGAR score (1, 5 นาที)",
+      "7) **Active Management of 3rd Stage (AMTSL)**: ฉีด **Oxytocin 10 units IM** (หรือ IV infusion ตามสูตร รพ.), หนีบและตัดสายสะดือ (Delayed cord clamping 1–3 นาทีหากทารกแข็งแรงดี), ทำคลอดรกด้วย **Controlled cord traction (Brandt-Andrews)** พร้อมมือซ้ายดันมดลูกเหนือหัวหน่าว (Counter-traction) เมื่อมีสัญญาณรกลอกตัว",
+      "8) **หลังรกคลอด**: คลึงมดลูกให้แข็งตัว, ตรวจรกและเยื่อหุ้มให้ครบถ้วน (เส้นเลือด 3 เส้น: 2A1V), ตรวจการฉีกขาดช่องทางคลอด/ปากมดลูก/หูรูดทวารหนัก, เย็บซ่อมแผลฝีเย็บ และเฝ้าระวัง PPH & V/S ต่อเนื่อง 2 ชม.แรก"
     ],
     "contraindications_red_flags": [
-      "ห้ามเจาะจากแขนที่มี AV fistula, Post-mastectomy หรือแขนที่กำลังให้ IV fluid",
-      "ห้ามเจาะซ้ำตำแหน่งเดิมเมื่อต้องการ 2 sites และห้ามทำให้การให้ Empiric ATB ใน Septic shock ล่าช้า"
-    ],
-    "flashcards": [
-      { "q": "ควรเจาะ Hemoculture กี่ตำแหน่งในผู้ป่วยสงสัย Sepsis และทำไม?", "a": "อย่างน้อย 2 ตำแหน่ง (2 peripheral sites) เพื่อเพิ่ม Sensitivity และแยก True bacteremia ออกจาก Skin contamination" },
-      { "q": "ทำไมต้องรอให้ 2% Chlorhexidine in 70% Alcohol แห้งสนิทก่อนแทงเข็ม?", "a": "ฆ่าเชื้อได้เต็มประสิทธิภาพเมื่อระเหยแห้ง ลดอัตราการปนเปื้อน (Contamination) และลดอาการแสบผิวหนัง" }
-    ]
-  },
-  {
-    "id": "foley",
-    "title": "Foley Catheterization",
-    "category": "Urology / Bedside Procedure",
-    "duration": "15–20 นาที",
-    "source_note": "MDCU Y4 PED/PROCEDURE (Foley catheter.pdf)",
-    "equipment": [
-      "Sterile Foley catheter (ผู้ใหญ่ 14–16 Fr; เด็กคำนวณขนาดตามอายุ/น้ำหนัก) + Urine drainage bag ระบบปิด",
-      "Sterile catheterization set (ผ้าเจาะกลาง, ถ้วย, Forceps, สำลี), Sterile gloves, Antiseptic solution",
-      "Sterile water-soluble lubricant / 2% Lidocaine jelly",
-      "Syringe 10 mL + Sterile water (ห้ามใช้ NSS เติม balloon!) + พลาสเตอร์ยึดสาย"
-    ],
-    "steps": [
-      "ตรวจสอบข้อบ่งชี้ ยืนยันตัวตน อธิบายหัตถการ และจัดท่าผู้ป่วยให้มิดชิด",
-      "เปิดชุด Sterile set เทน้ำยาฆ่าเชื้อ เตรียมหล่อลื่น และสวมถุงมือ Sterile",
-      "ทำความสะอาดบริเวณอวัยวะเพศและ Urethral meatus จากในออกนอกด้วยเทคนิคปลอดเชื้อ",
-      "ปูผ้าเจาะกลาง หล่อลื่นปลายสาย (เพศชายพิจารณาฉีด Lidocaine jelly เข้าท่อปัสสาวะและรอออกฤทธิ์)",
-      "สอดสาย Foley จนเห็นปัสสาวะไหล แล้วดันลึกเข้าไปจนสุดง่ามสาย (Y-junction) ก่อนเติม Sterile water เป่า Balloon",
-      "ดึงสายถอยกลับเบาๆ จนติดคอกระเพาะปัสสาวะ ต่อถุงปัสสาวะต่ำกว่าระดับกระเพาะปัสสาวะ และรูดหนังหุ้มปลายกลับในเพศชายทุกครั้ง"
-    ],
-    "contraindications_red_flags": [
-      "ห้ามใส่หากสงสัย Urethral injury (Blood at meatus, Perineal hematoma, Pelvic fracture, High-riding prostate) -> ปรึกษาศัลยกรรมทางเดินปัสสาวะทันที",
-      "ห้ามดันสู้แรงต้าน, ห้ามใช้ NSS เติม Balloon และต้องรูด Foreskin กลับทุกครั้งป้องกัน Paraphimosis"
+      "ห้ามดึงสายสะดือแรงโดยไม่ดันประคองมดลูกเหนือหัวหน่าว (เสี่ยง **Uterine inversion**!)",
+      "หากศีรษะคลอดแล้วเกิด Turtle sign / ไหล่ติด -> เข้าสู่โปรโตคอล **Shoulder Dystocia (CTA 7)** ทันที ห้ามดันยอดมดลูก!",
+      "เลือดออก >=500 mL หรือมดลูกนิ่มไม่หดรัดตัว -> Activate โปรโตคอล **PPH (4Ts)** ทันที!"
     ],
     "review_highlights": [
-      "ตรวจสอบขนาดสาย Foley และปริมาตรน้ำเป่า Balloon ในเด็กเล็กกับสูตรโรงพยาบาลก่อนทำหัตถการในแผนกกุมารฯ"
-    ],
-    "flashcards": [
-      { "q": "สัญญาณอันตราย 3 อย่างที่สงสัย Urethral injury ซึ่งเป็นข้อห้ามใส่ Foley คืออะไร?", "a": "1) Blood at urethral meatus, 2) Scrotal/Perineal hematoma, 3) Pelvic fracture หรือ High-riding prostate on DRE" },
-      { "q": "หากลืมรูด Foreskin กลับหลังใส่ Foley ในเพศชายจะเกิดภาวะใด?", "a": "Paraphimosis ซึ่งเป็นภาวะฉุกเฉินทางระบบปัสสาวะ" }
+      "สูตรและช่องทางการให้ Oxytocin ใน AMTSL (10 IU IM vs IV infusion) และเกณฑ์ Delayed cord clamping ให้ยืนยันตามแนวทางห้องคลอดของแต่ละโรงพยาบาล"
     ]
   },
   {
-    "id": "ng-tube",
-    "title": "Nasogastric (NG) Tube Insertion",
-    "category": "GI / Bedside Procedure",
-    "duration": "10–15 นาที",
-    "source_note": "MDCU Y4 PED/PROCEDURE (Nasogastric insertion.pdf)",
+    "id": "mdcu-pv-exam",
+    "dept": "OBGYN",
+    "title": "Pelvic Examination (PV) & Bishop Score (MDCU)",
+    "category": "OB-GYN Labor Assessment",
+    "duration": "5–10 นาที",
+    "source_note": "MDCU Y4 OB-GYN (0_PV, ANC, NL.pdf)",
     "equipment": [
-      "สาย NG tube ขนาดเหมาะสม (ผู้ใหญ่ Feed 12–14 Fr, Decompress 16–18 Fr; เด็กเลือกขนาดตามน้ำหนัก/อายุ)",
-      "Water-soluble lubricant, ถุงมือสะอาด, ชามรูปไต, Syringe 50 mL / Asepto syringe, Stethoscope, กระดาษวัด pH",
-      "แก้วน้ำพร้อมหลอดดูด (หากกลืนได้ปลอดภัย) และพลาสเตอร์ยึดสาย"
+      "ถุงมือปราศจากเชื้อ (ในผู้คลอดเจ็บครรภ์/น้ำเดิน) หรือถุงมือสะอาด",
+      "Hibitane cream / Water-soluble lubricant ปราศจากเชื้อ",
+      "Chaperone (พยาบาล/ผู้ช่วยหญิงอยู่ด้วยทุกครั้ง) และไฟส่องตรวจ"
     ],
     "steps": [
-      "ประเมินข้อบ่งชี้/ข้อห้าม ยืนยันตัวตน อธิบายหัตถการ และจัดท่านั่งศีรษะสูง 45–90 องศา",
-      "วัดความยาวสายแบบ NEX (ปลายจมูก -> ติ่งหู -> ลิ้นปี่ Xiphoid process) และทำเครื่องหมายไว้",
-      "หล่อลื่นปลายสาย สอดตามแนวพื้นโพรงจมูก (ขนานเพดานปาก ไม่ชี้ขึ้นบน) จนถึงหลังคอหอย",
-      "ให้ผู้ป่วยก้มคางชิดอก (Chin to chest) และกลืนน้ำลาย/จิบน้ำขณะดันสายลงจนถึงตำแหน่งที่วัดไว้",
-      "ยืนยันตำแหน่งปลายสาย (ดูด Gastric content ตรวจ pH <=5.5 และส่ง CXR เพื่อยืนยันก่อนเริ่ม Feed)",
-      "ติดพลาสเตอร์ยึดสายไม่กดทับปีกจมูก และบันทึกความยาวสายที่ขอบจมูก"
+      "ตรวจสอบข้อห้ามก่อนตรวจภายในทุกครั้ง (ห้ามทำหากมีเลือดออกก่อนคลอดโดยยังไม่ทราบตำแหน่งรก หรือ PPROM ที่ยังไม่เข้าสู่ระยะคลอด!)",
+      "อธิบายหัตถการ ขออนุญาตผู้ป่วย มี Chaperone อยู่ด้วย ให้ถ่ายปัสสาวะและจัดท่า Lithotomy",
+      "ล้างมือ สวมถุงมือ เคลือบนิ้วชี้และนิ้วกลางมือขวาด้วย Hibitane cream",
+      "มือซ้ายแหวก Labia สอดนิ้วชี้และนิ้วกลางมือขวาเข้าช่องคลอดอย่างนุ่มนวล คลำประเมินปากมดลูกและส่วนนำตามเกณฑ์ **Bishop Score**: 1) Dilatation (ซม.), 2) Effacement (%), 3) Consistency (Firm/Medium/Soft), 4) Position (Post/Mid/Ant), 5) Station (-3 ถึง +3 เทียบ Ischial spine)",
+      "ประเมินสถานะถุงน้ำคร่ำ (MI: Membranes intact vs MR: ruptured), ลักษณะส่วนนำ (Vertex/Breech, ตำแหน่ง Fontanelle/Caput/Molding) และประเมิน Clinical pelvimetry",
+      "บันทึกผลพร้อมเวลาและ FHR ลงใน Labor Record / Partograph"
     ],
     "contraindications_red_flags": [
-      "ห้ามใส่ทางจมูกในผู้ป่วยสงสัย Base of skull fracture (Raccoon eyes, Battle sign, CSF rhinorrhea) หรือ Severe midface trauma",
-      "หากผู้ป่วยไอรุนแรง หายใจลำบาก เสียงหาย หรือ SpO2 ตกขณะใส่ -> สายอาจเข้าหลอดลม ดึงออกทันที!"
-    ],
-    "flashcards": [
-      { "q": "Gold standard ในการยืนยันตำแหน่งปลายสาย NG tube ก่อนเริ่ม Feed คืออะไร?", "a": "Chest X-ray (CXR) เห็นสายวิ่งตามแนวกลางผ่าน Carina ทะลุกระบังลมและปลายสายอยู่ในกระเพาะอาหารใต้กระบังลมซ้าย" },
-      { "q": "NEX measurement วัดจากจุดใดถึงจุดใด?", "a": "Nose (ปลายจมูก) -> Earlobe (ติ่งหู) -> Xiphoid process (ปลายลิ้นปี่)" }
+      "**ห้ามทำ Digital PV เด็ดขาด** ในผู้ป่วย **Antepartum Hemorrhage** จนกว่า Ultrasound จะยืนยันว่าไม่ใช่ **Placenta Previa**!",
+      "หลีกเลี่ยง Digital PV ใน **PPROM** (ใช้ Sterile Speculum Exam แทน เพื่อลดความเสี่ยง Chorioamnionitis)"
     ]
   },
   {
-    "id": "suturing",
-    "title": "Simple Interrupted Suturing",
-    "category": "Minor Surgery / Wound Care",
-    "duration": "15–30 นาที",
-    "source_note": "Standard ER / Surgery OSCE",
+    "id": "mdcu-cta7-shoulder",
+    "dept": "OBGYN",
+    "title": "Shoulder Dystocia — HELPERR (MDCU CTA 7)",
+    "category": "OB-GYN Delivery Emergency",
+    "duration": "ฉุกเฉิน (<5 นาที)",
+    "source_note": "MDCU Y4 OB-GYN (CTA 7 - Shoulder dystocia.pdf, รุ่น 1/2568)",
     "equipment": [
-      "Sterile suture set (Needle holder, Toothed forceps, Iris scissors, ผ้าเจาะกลาง)",
-      "ไหมเย็บแผล (ใบหน้า 5-0/6-0 Nylon, ลำตัว/แขนขา 3-0/4-0 Nylon), 1–2% Lidocaine +/- Adrenaline",
-      "NSS ล้างแผล, Antiseptic เช็ดรอบแผล, Sterile gloves, ผ้าก๊อซ และพลาสเตอร์"
+      "อุปกรณ์ทำคลอดปกติ + กรรไกรตัดฝีเย็บ (สำหรับ Deep mediolateral episiotomy)",
+      "สายสวนปัสสาวะ + ลูกยางแดงดูดมูก",
+      "ทีมช่วยเหลือ: ผู้ช่วยคลอด >=2 คน, วิสัญญีแพทย์ และกุมารแพทย์เตรียมรับทารก"
     ],
     "steps": [
-      "ประเมินบาดแผล, **ตรวจและบันทึก Distal neurovascular & tendon function ก่อนฉีดยาชาทุกครั้ง!** และเช็กวัคซีนบาดทะยัก",
-      "ฉีดยาชาเฉพาะที่ รอจนชาสนิทแล้วทดสอบความรู้สึก",
-      "ล้างแผลด้วย NSS ปริมาณมาก ทำความสะอาดรอบแผลแบบปลอดเชื้อและปูผ้าเจาะกลาง",
-      "จับเข็มที่ 2/3 จากปลาย แทงตั้งฉาก 90° ห่างขอบแผลเท่ากันทั้งสองด้าน หมุนข้อมือตามความโค้งเข็มให้ขอบแผล Evert",
-      "ผูกปมด้วย Instrument tie (Surgeon's knot: พัน 2 รอบ + 1-1-1 สลับทิศ) วางปมด้านข้างรอยแผล ตัดหางไหมยาว ~0.5–1 ซม.",
-      "ทำแผล ปิดก๊อซ แนะนำอาการติดเชื้อและนัดวันตัดไหมตามตำแหน่ง"
+      "1) **Call for help ทันที!** ตามวิสัญญีแพทย์ กุมารแพทย์ และผู้ช่วยคลอด พร้อมจดเวลาที่ศีรษะคลอด",
+      "2) สวนปัสสาวะ, พิจารณา Deep mediolateral episiotomy, ใช้ลูกยางแดงดูดมูก และลองดึงศีรษะลงล่างเบาๆ พร้อมมารดาเบ่ง",
+      "3) **McRoberts maneuver**: ผู้ช่วย 2 คนยกขามารดาออกจาก Stirrups งอพับสะโพกและเข่าให้ต้นขาชิดหน้าท้อง ร่วมกับผู้ทำคลอดดึงศีรษะทารกลงล่าง",
+      "4) **Suprapubic pressure**: Mazzanti (กดเหนือหัวหน่าวลงตรงๆ) หรือ Rubin I (ผลักหลังไหล่หน้าเฉียงไปด้านหน้าทารกให้ไหล่หุบ Adduction)",
+      "5) พิจารณา Adequate anesthesia เมื่อจำเป็น และทำหัตถการภายในตามความชำนาญ: **Reverse Woods corkscrew**, **Woods screw**, หรือ **Deliver posterior arm**",
+      "6) หลังคลอด: ตรวจการฉีกขาดช่องทางคลอด (3rd/4th degree tear), เฝ้าระวัง PPH และให้กุมารแพทย์ตรวจทารก (Brachial plexus / Clavicle)"
     ],
     "contraindications_red_flags": [
-      "หลีกเลี่ยง Primary closure ในแผลสกปรกมาก แผลติดเชื้อ แผลสัตว์กัดที่มือ/เท้า/แผลเจาะ หรือแผลลึกบาดเจ็บเอ็น/เส้นประสาท",
-      "ห้ามลืมตรวจ Distal neurovascular status ก่อนฉีดยาชา และตรวจขนาดสูงสุดของ Lidocaine ตามน้ำหนักตัว"
+      "**ห้ามให้ผู้ช่วยดันยอดมดลูก (Fundal pressure) อย่างเด็ดขาด!** เพราะจะทำให้ไหล่หน้าติดแน่นขึ้นและเสี่ยงมดลูกแตก!",
+      "ห้ามดึงหรือบิดคอทารกรุนแรง (เสี่ยง Erb's palsy / Brachial plexus injury)"
     ],
-    "flashcards": [
-      { "q": "ระยะเวลาตัดไหมโดยประมาณสำหรับใบหน้า และลำตัว/แขนขา คือกี่วัน?", "a": "ใบหน้า ~5 วัน, ลำตัว/แขนขา ~7–10 วัน, บริเวณข้อต่อ/หลัง/ฝ่าเท้า ~10–14 วัน" },
-      { "q": "สิ่งสำคัญที่ต้องตรวจก่อนฉีดยาชาเฉพาะที่ทุกครั้งคืออะไร?", "a": "Distal neurovascular status (ความรู้สึก, การขยับเอ็น, ชีพจร/Capillary refill)" }
+    "review_highlights": [
+      "ลำดับการทำ McRoberts กับ Suprapubic pressure สามารถเริ่มพร้อมกันได้ทันทีหลัง Call for help — ยืนยันแนวทางห้องคลอดของ รพ."
     ]
   },
   {
-    "id": "lumbar-puncture",
-    "title": "Lumbar Puncture (LP)",
-    "category": "Neurology / Infectious Disease",
+    "id": "mdcu-cta6-mrp",
+    "dept": "OBGYN",
+    "title": "Manual Removal of Placenta (MDCU CTA 6-2)",
+    "category": "OB-GYN Third Stage Procedure",
+    "duration": "15–20 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 6-2, รุ่น 1/2568)",
+    "equipment": [
+      "ถุงมือยาวปราศจากเชื้อ (Elbow-length sterile glove) + เสื้อกาวน์/หมวก/Mask",
+      "ชุดทำความสะอาดปราศจากเชื้อ, น้ำยาฆ่าเชื้อ, ผ้าก๊อซ 4×4 นิ้วปราศจากเชื้อ",
+      "สายสวนปัสสาวะ + เตรียมเลือด/IV fluid และ Oxytocin (เตรียมให้ต่อหลังรกคลอด)"
+    ],
+    "steps": [
+      "ประเมินข้อบ่งชี้ (รกไม่คลอด >30 นาที หรือเลือดออกมากก่อนรกลอก), แจ้งผู้คลอด, จัดท่า Lithotomy, ตรวจ V/S และ **หยุด Oxytocin ชั่วคราว**",
+      "เตรียมผู้ทำสวมเสื้อและถุงมือยาว Sterile; สวนปัสสาวะและให้วิสัญญีแพทย์ให้ยาสลบ/ยาระงับปวด",
+      "เช็ดสายสะดือ มือซ้ายจับ Clamp ดึงสายสะดือตึงเล็กน้อย มือขวาทำรูปกรวยสอดตามสายสะดือผ่านปากมดลูกเข้าโพรงมดลูกคลำหาขอบรก",
+      "เลื่อนมือซ้ายกดยอดมดลูกทางหน้าท้อง มือขวาค่อยๆ สอดระหว่างรกและผนังมดลูก กวาดขึ้นลงตาม Plane อย่างนุ่มนวล (**ห้ามใช้ปลายนิ้วทิ่มผนังมดลูก!**)",
+      "ดึงรกออกแล้วตรวจรก; พันก๊อซ 4×4 ชุบน้ำยาฆ่าเชื้อรอบนิ้วชี้-กลาง-นางมือขวา สอดเช็ดเศษรก/เยื่อหุ้มในโพรงมดลูกซ้ำ 2–3 ครั้งพร้อมตรวจรอยทะลุ",
+      "คลึงมดลูกให้แข็งตัว เริ่มให้ **Oxytocin IV**, ตรวจรกและช่องทางคลอดซ้ำ, ติดตาม V/S และให้ Prophylactic Antibiotic หลังหัตถการ"
+    ],
+    "contraindications_red_flags": [
+      "ห้ามใช้ปลายนิ้วทิ่มผนังมดลูก (เสี่ยง Uterine perforation!) และหากคลำไม่พบ Plane เลาะรกให้สงสัย **Placenta Accreta Spectrum** หยุดดึงทันที!",
+      "เฝ้าระวัง PPH, Endometritis, Genital tract trauma, Uterine inversion"
+    ],
+    "review_highlights": [
+      "ชนิดและขนาดของ Prophylactic Antibiotic หลัง Manual Removal of Placenta ให้ตรวจสอบตามสูตรห้องคลอดของ รพ."
+    ]
+  },
+  {
+    "id": "mdcu-cta6-arm",
+    "dept": "OBGYN",
+    "title": "Artificial Rupture of Membranes — ARM (MDCU CTA 6-1)",
+    "category": "OB-GYN Labor Procedure",
+    "duration": "10 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 6-1, รุ่น 1/2568)",
+    "equipment": [
+      "ชุดตรวจภายในปราศจากเชื้อ, ถุงมือ Sterile, หมวก, Mask, Hibitane cream",
+      "Amnihook หรือ Kocher clamp ปราศจากเชื้อ + เครื่องฟัง FHR"
+    ],
+    "steps": [
+      "ยืนยันข้อบ่งชี้/ข้อห้าม (ศีรษะ Engage ดีแล้ว ไม่ใช่ Placenta previa / Vasa previa / Active HSV)",
+      "แจ้งผู้คลอด จัดท่า Lithotomy และ **ฟังนับเสียงหัวใจทารก (FHR) ก่อนเจาะทุกครั้ง**",
+      "สวมหมวก Mask ล้างมือ สวมถุงมือ Sterile เคลือบนิ้วด้วย Hibitane cream",
+      "ตรวจภายในยืนยันสภาพปากมดลูก ถุงน้ำคร่ำ ส่วนนำ และคลำยืนยันว่าไม่มีสายสะดือ (Cord presentation) หรือหลอดเลือดเต้นอยู่หน้าส่วนนำ",
+      "สอด Amnihook โดยใช้นิ้วป้องกันผนังช่องคลอด เจาะถุงน้ำคร่ำในช่วงมดลูกคลายตัว คงนิ้วไว้ให้ส่วนนำลงมากดปากมดลูกช้าๆ ป้องกันสายสะดือย้อย",
+      "ประเมินสี/กลิ่นน้ำคร่ำ (Clear / Meconium / Bloody) และ **ฟังนับเสียงหัวใจทารก (FHR) ทันทีหลังเจาะ!**"
+    ],
+    "contraindications_red_flags": [
+      "ห้ามทำ ARM หากส่วนนำยังไม่ Engage (เสี่ยง **Umbilical cord prolapse**!), สงสัย Vasa previa / Placenta previa, หรือ Active HSV",
+      "หากหลังเจาะพบ FHR drop ทันที -> ตรวจภายในเช็ก Cord prolapse ทันที!"
+    ]
+  },
+  {
+    "id": "mdcu-cta9-vacuum",
+    "dept": "OBGYN",
+    "title": "Vacuum Extraction (MDCU CTA 9)",
+    "category": "OB-GYN Operative Vaginal Delivery",
+    "duration": "15–20 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 9, รุ่น 1/2568)",
+    "equipment": [
+      "ชุดทำคลอดปกติ + สายสวนปัสสาวะ + Hibitane cream หล่อลื่น Cup",
+      "เครื่องดูดสุญญากาศ (Malmström metal cup เบอร์ 3, 4, 5 หรือ Silicone cup + สายต่อ + Handle)",
+      "ชุด Pudendal nerve block: Syringe 20 mL, เข็ม Spinal 22G, Iowa trumpet, 1% Xylocaine"
+    ],
+    "steps": [
+      "ตรวจสอบข้อบ่งชี้ (Maternal exhaustion, Non-reassuring FHR, Prolonged 2nd stage, Shorten 2nd stage) และข้อห้าม",
+      "ตรวจสอบ **Conditions to be fulfilled** ครบ 5 ข้อ: ไม่มี CPD, ปากมดลูกเปิดหมด (Fully dilated), ถุงน้ำคร่ำแตกแล้ว, ศีรษะ Engage & ลงต่ำ, ทารกยังมีชีวิต",
+      "แจ้งผู้คลอด จัดท่า Lithotomy สวนปัสสาวะ ทำ Pudendal nerve block และตรวจตำแหน่ง Suture/Fontanelle",
+      "วาง Cup ที่ **Flexion point** (แนวกลาง Sagittal suture ห่าง Posterior fontanelle มาด้านหน้า ~3 ซม.) และกวาดนิ้วเช็กรอบขอบ Cup ไม่ให้หนีบเนื้อเยื่อมารดา",
+      "เพิ่มแรงดูดตามมาตรฐาน ดึงตามแนวแกนเชิงกรานพร้อมจังหวะมดลูกหดรัดตัวและมารดาเบ่ง (ห้ามบิด Cup)",
+      "คลายแรงดูดเมื่อศีรษะคลอด ทำคลอดไหล่/ลำตัว ตรวจช่องทางคลอด และแจ้งกุมารแพทย์เฝ้าระวังภาวะแทรกซ้อนที่หนังศีรษะทารก"
+    ],
+    "contraindications_red_flags": [
+      "ข้อห้ามเด็ดขาด: CPD, Non-cephalic/Face presentation, Preterm (<34 wks), ทารกมีภาวะเลือดออกง่าย/กระดูกเปราะ, มารดาไม่ร่วมมือ",
+      "ภาวะแทรกซ้อนรุนแรงในทารก: **Subgaleal hematoma** (ข้ามแนว Suture บวมลามเร็ว ช็อกได้!), Cephalhematoma, ICH"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์จำกัดจำนวนครั้งที่ดึง (<=3 pulls), จำนวนครั้งที่ Cup หลุด (<=2–3 pop-offs) และแรงดูดสูงสุดตามแนวทางห้องคลอด รพ."
+    ]
+  },
+  {
+    "id": "mdcu-cta8-breech",
+    "dept": "OBGYN",
+    "title": "Breech Assisting — ช่วยคลอดท่าก้น (MDCU CTA 8)",
+    "category": "OB-GYN Operative Delivery",
     "duration": "20–30 นาที",
-    "source_note": "Standard Med OSCE",
+    "source_note": "MDCU Y4 OB-GYN (CTA 8 - Breech assisting.pdf, รุ่น 1/2568)",
     "equipment": [
-      "LP sterile tray + Spinal needle (ผู้ใหญ่ 20–22G พร้อม Stylet) + Manometer + 3-way stopcock",
-      "หลอดเก็บ CSF 4 หลอด (ติดฉลาก 1–4) + 2% Chlorhexidine in 70% Alcohol + 1% Lidocaine",
-      "ผ้าเจาะกลาง, Sterile gloves, Mask, Gown + ตรวจ Plasma glucose คู่กับ CSF glucose"
+      "ชุดทำคลอดปกติ + ผ้าปราศจากเชื้ออุ่นสำหรับประคองตัวทารก + กรรไกรตัดฝีเย็บ",
+      "สายสวนปัสสาวะ + Piper forceps (เตรียมพร้อมเผื่อ Aftercoming head ติด)",
+      "ทีมสูติแพทย์ผู้เชี่ยวชาญ, วิสัญญีแพทย์, กุมารแพทย์ และความพร้อมผ่าตัดคลอดฉุกเฉิน"
     ],
     "steps": [
-      "ประเมินข้อบ่งชี้, ตรวจ Fundoscope/Neuro signs, เช็ก Plt/Coag และเกณฑ์ CT brain ก่อนทำ; ขอ Informed consent",
-      "จัดท่า Lateral decubitus งอเข่าชิดอก หา Tuffier's line (L4) เลือกช่อง L3-L4 หรือ L4-L5",
-      "ทำความสะอาดผิวหนัง ปูผ้าเจาะกลาง และฉีดยาชา 1% Lidocaine",
-      "แทง Spinal needle (Bevel ขนานแนวแกนกระดูกสันหลัง) มุ่งไปทางสะดือจนผ่าน Ligamentum flavum ('Pop')",
-      "ดึง Stylet ออก ต่อ Manometer วัด Opening pressure (ปกติ ~10–20 cmH2O) แล้วเก็บ CSF ลงหลอด 1–4 ทีละหยด",
-      "ใส่ Stylet กลับเข้าเข็มก่อนดึงเข็มออกทุกครั้ง กดห้ามเลือด ปิดแผล และเจาะ Plasma glucose คู่กัน"
+      "ยืนยันเกณฑ์คลอดท่าก้นทางช่องคลอดครบทุกข้อ: ไม่มีข้อห้าม (ไม่มี CPD/รกเกาะต่ำ/สายสะดือย้อย/เคยผ่าคลอด), GA >=36 wks, เจ็บครรภ์เองไม่ชักนำ, US ยืนยัน **Frank หรือ Complete breech**, EFW 2,000–4,000 g และ **ไม่พบ Hyperextended head**",
+      "ให้ผู้คลอดเบ่งคลอดเองจนกระทั่งก้นและลำตัวทารกคลอดออกมาถึงระดับ **สะดือ (Umbilicus)** (**ห้ามดึงทารกก่อนสะดือคลอดเด็ดขาด!** เสี่ยงแขนเหยียดเหนือหัว Nuchal arm)",
+      "ประคองตัวทารกด้วยผ้าอุ่น จับบริเวณ **Bony pelvis (กระดูกเชิงกรานทารก)** ไม่บีบท้องทารก! ค่อยๆ ดึงสายสะดือหย่อนลงเล็กน้อย (Cord loop)",
+      "ช่วยคลอดขา (Pinard maneuver หากจำเป็น) และช่วยคลอดไหล่/แขน (เช่น **Loveset maneuver**: หมุนหลังทารกไปด้านหน้าให้ไหล่หลังหมุนมาอยู่ใต้ Symphysis pubis)",
+      "ช่วยคลอดศีรษะที่ตามมา (**Mauriceau-Smellie-Veit maneuver**): วางลำตัวทารกบนแขนซ้าย สอดนิ้วกดกระดูกโหนกแก้ม/ขากรรไกรล่างให้ศีรษะก้ม (Flexion) ร่วมกับผู้ช่วยกดเหนือหัวหน่าวเบาๆ จนศีรษะคลอด (หรือใช้ Piper forceps โดยแพทย์ผู้เชี่ยวชาญ)"
     ],
     "contraindications_red_flags": [
-      "ห้ามทำก่อน CT brain หากสงสัย Raised ICP / Mass lesion (Papilledema, Focal deficit, GCS ลดลง, ชักใหม่, Immunocompromised)",
-      "ห้ามทำหากมี Coagulopathy/Plt <50,000 หรือผิวหนังบริเวณแทงติดเชื้อ; หลังทำเฝ้าระวัง PDPH และ Spinal epidural hematoma"
+      "ข้อห้ามคลอดท่าก้นทางช่องคลอด: Footling breech, Hyperextended head, EFW <2,000 หรือ >4,000 g, เคยผ่าคลอด, CPD",
+      "ห้ามดึงทารกก่อนคลอดถึงสะดือ และห้ามจับบีบช่องท้องทารก (เสี่ยงตับ/ม้าม/ไตแตก!)"
     ],
-    "flashcards": [
-      { "q": "ทำไมต้องใส่ Stylet กลับเข้าไปใน Spinal needle ก่อนดึงเข็มออก?", "a": "ป้องกันการดูดติด Cauda equina nerve root และช่วยลดโอกาสเกิด Post-dural puncture headache (PDPH)" },
-      { "q": "CSF ของ Bacterial meningitis มีลักษณะเด่นอย่างไร?", "a": "Opening pressure สูง, WBC สูงมากเด่น PMN, Protein สูงมาก, CSF/Serum glucose ratio <0.4" }
+    "review_highlights": [
+      "การช่วยคลอดท่าก้นต้องทำภายใต้สูติแพทย์ผู้เชี่ยวชาญและมีความพร้อมผ่าตัดคลอดฉุกเฉินทันทีตามเกณฑ์ CTA 8"
+    ]
+  },
+  {
+    "id": "mdcu-cta3-mva-pack",
+    "dept": "OBGYN",
+    "title": "MVA & Vaginal Packing (MDCU CTA 3)",
+    "category": "GYN Emergency & Minor Procedure",
+    "duration": "15–30 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 3 - Vaginal packing, MVA, รุ่น 1/2568)",
+    "equipment": [
+      "Vaginal Packing: Bivalve speculum, **Foley catheter (ต้องใส่ก่อน pack!)**, Vaseline gauze, Uterine packing forceps, กรรไกร",
+      "MVA: Speculum, Tenaculum, Sponge holding forceps, Hegar dilator, ชุด MVA aspirator (Cylinder + Plunger + Valve lock + Cannula ตามขนาดมดลูก)"
+    ],
+    "steps": [
+      "--- Vaginal Packing (ห้ามเลือดจากรอยโรคปากมดลูก/ผนังช่องคลอด) ---",
+      "1) ถ่ายปัสสาวะ จัดท่า Lithotomy และ **ใส่ Retain Foley catheter** ก่อนเสมอ (เพราะหลัง pack จะปัสสาวะเองไม่ได้)",
+      "2) ใส่ Speculum ถ่างเห็นปากมดลูก เช็ดด้วยน้ำยาฆ่าเชื้อ แล้วใช้ Uterine packing forceps สอดคลี่ Vaseline gauze อัดจาก Fornix ด้านในออกมาให้แน่น (หากต่อม้วนใหม่ต้องผูกปมเงื่อนตายแน่นและจดจำนวนม้วนไว้!)",
+      "--- Manual Vacuum Aspiration (MVA — GA <=14 wks / Incomplete abortion) ---",
+      "3) ตรวจสอบข้อห้าม (ห้ามทำหาก V/S ไม่คงที่หรือติดเชื้อในอุ้งเชิงกรานคุมไม่ได้), ให้ยาระงับปวด/Paracervical block, ตรวจ PV ประเมินขนาด/ทิศมดลูก",
+      "4) สอด Speculum เช็ดปากมดลูกวนจาก os ออกนอก ยึดหลัก **No-Touch Technique** (ส่วนเครื่องมือที่จะเข้าโพรงมดลูกห้ามแตะผนังช่องคลอด!)",
+      "5) จับปากมดลูกด้านหน้าด้วย Tenaculum ขยายปากมดลูก สอด Cannula นุ่มนวลจนถึง Fundus แล้วถอยเล็กน้อย ต่อ MVA aspirator ที่สร้างสุญญากาศไว้แล้ว เปิด Valve ดูดหมุนไปมาจนได้ฟองสีชมพู/มดลูกบีบรัดตัว (Gritty sensation) และตรวจชิ้นเนื้อ"
+    ],
+    "contraindications_red_flags": [
+      "Vaginal Packing: ห้ามทำหากช่องคลอดฉีกขาดทะลุเข้าช่องท้อง; ต้องบันทึกจำนวนม้วนก๊อซและนัดเอาออกภายใน 24–48 ชม. (เสี่ยง Toxic shock / UTI)",
+      "MVA: ระวัง Uterine perforation (หาก Cannula ลึกผิดปกติหรือได้ไขมัน/ลำไส้ -> หยุดทันที!), Incomplete evacuation, Sepsis"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาด Cannula MVA ตามอายุครรภ์และเกณฑ์ Prophylactic Doxycycline/Antibiotic ก่อนทำ MVA ตามแนวทางนรีเวช รพ."
+    ]
+  },
+  {
+    "id": "mdcu-cta4-5-contraception",
+    "dept": "OBGYN",
+    "title": "IUD Insertion & Contraceptive Implant (MDCU CTA 4 & 5)",
+    "category": "GYN Family Planning",
+    "duration": "15–20 นาที",
+    "source_note": "MDCU Y4 OB-GYN (CTA 4 IUD & CTA 5 Implant, รุ่น 1/2568)",
+    "equipment": [
+      "IUD (Multiload): Bivalve speculum, Tenaculum/Allis, Uterine sound, Sponge holding forceps, กรรไกรตัดไหม, น้ำยาฆ่าเชื้อ, ห่วงอนามัยในซองยังไม่หมดอายุ",
+      "Implant: ยาฝังคุมกำเนิดพร้อม Applicator, 1% Lidocaine + Syringe, Antiseptic, Sterile gloves/ผ้าเจาะกลาง, ผ้าพันกดห้ามเลือด"
+    ],
+    "steps": [
+      "--- IUD Insertion (Multiload — คุมกำเนิด 3–5 ปี) ---",
+      "1) คัดกรองข้อห้าม (ตั้งครรภ์, โพรงมดลูกผิดรูป, PID/STI/Sepsis ใน 3 เดือน, เลือดออกไม่ทราบสาเหตุ, มะเร็งปาก/เยื่อบุโพรงมดลูก, แพ้ทองแดง/Wilson disease)",
+      "2) จัดท่า Lithotomy ตรวจ PV หาทิศทางมดลูก สอด Speculum เช็ดปากมดลูกด้วยน้ำยาฆ่าเชื้อ จับปากมดลูกด้วย Tenaculum ดึงให้แนวโพรงมดลูกตรง",
+      "3) ใช้ Uterine sound วัดความลึกโพรงมดลูก (No-touch) ตั้งระยะปลอกห่วงอนามัยให้ตรงความลึก สอดถึงยอดมดลูกแล้วถอยปลอกปล่อยห่วง ตัดสายห่วงเหลือยาว ~2–3 ซม. นอกปากมดลูก",
+      "--- Contraceptive Implant (ฝังยาคุมใต้ผิวหนัง) ---",
+      "4) คัดกรองข้อห้าม Absolute (ตั้งครรภ์, Active VTE, มะเร็งเต้านม/ตับ, โรคตับเฉียบพลัน, เลือดออกไม่ทราบสาเหตุ) และเช็กยาต้านชัก/Rifampicin ที่ลดฤทธิ์ยาฝัง",
+      "5) เลือกแขนข้างไม่ถนัด ด้านในต้นแขน (8–10 ซม. เหนือ Medial epicondyle หลีกเลี่ยงร่อง Sulcus ที่มีเส้นประสาท/หลอดเลือด!) ทำความสะอาด ฉีดยาชา 1% Lidocaine แล้วสอด Applicator ตื้นๆ ในชั้น **Subdermal** ปลดหลอดยา คลำยืนยันว่าคลำหลอดได้ ปิดแผลและพันผ้ากดห้ามเลือด"
+    ],
+    "contraindications_red_flags": [
+      "IUD: ระวัง Uterine perforation, Expulsion, PID และเพิ่มสัดส่วน Ectopic หากตั้งครรภ์ขณะใส่ห่วง",
+      "Implant: ห้ามฝังลึกเข้ากล้ามเนื้อ/ร่อง Sulcus (เสี่ยงบาดเจ็บ Ulnar nerve / Brachial artery และถอดยากมาก! ต้องคลำหลอดยาได้ทันทีหลังฝัง)"
+    ]
+  },
+  {
+    "id": "mdcu-anes-intubation",
+    "dept": "ER_TRAUMA",
+    "title": "Endotracheal Intubation & Airway Management (MDCU Anes)",
+    "category": "Anes / ER Resuscitation",
+    "duration": "ฉุกเฉิน (5–10 นาที)",
+    "source_note": "MDCU Y5 Anes (-Airway Management.pdf)",
+    "equipment": [
+      "Laryngoscope (เช็กไฟ! Macintosh blade ผู้ใหญ่ เบอร์ 3 เตรียมเบอร์ 4 เผื่อ; เด็กเล็กใช้ Miller straight blade) หรือ Video laryngoscope",
+      "ETT (ชาย 7.5–8.0, หญิง 7.0–7.5; เด็ก Uncuffed = (Age/4)+4, Cuffed = (Age/4)+3.5) + Stylet + Syringe 10 mL เช็ก Cuff รั่ว",
+      "Bag-Valve-Mask (BVM) + O2 100%, Suction พร้อมใช้งาน, OPA/NPA, LMA (Backup airway), EtCO2 capnography, Stethoscope, พลาสเตอร์ยึดท่อ"
+    ],
+    "steps": [
+      "1) ประเมิน Difficult Airway ด้วย **LEMON** & **Modified Mallampati** พร้อมเตรียมทีม/อุปกรณ์ (SOAP-ME: Suction, Oxygen, Airway, Pharmacology, Monitoring, Equipment)",
+      "2) **Preoxygenation** ด้วย 100% O2 นาน 3–5 นาที (ให้ SpO2 สูงสุดเพิ่ม Safe apnea time) และจัดท่า **Sniffing position** (Flex lower neck + Extend atlanto-occipital joint; หากสงสัย C-spine injury ให้ใช้ Manual in-line stabilization!)",
+      "3) ให้ยา RSI (Induction + Neuromuscular blocker ตามแนวทาง ER/Anes) หรือทำ Bag-Mask Ventilation ด้วยเทคนิค C-E grip (2-hand หากบีบยาก)",
+      "4) **Direct Laryngoscopy**: จับ Laryngoscope ด้วยมือซ้าย สอดเข้ามุมปากขวา กวาดลิ้นไปทางซ้าย วางปลาย Macintosh blade ใน **Vallecula** แล้ว **ยกด้ามเฉียงขึ้น-หน้า 45°** (ห้ามงัดฟันบน!)",
+      "5) เมื่อเห็น Vocal cords สอด ETT ผ่านสายเสียงให้ Cuff พ้นสายเสียง (ผู้ใหญ่มักลึก ~20–22 ซม. ที่มุมปาก; เด็ก ~3 × ETT size) ถอด Stylet และเป่า Cuff พอไม่รั่ว",
+      "6) **ยืนยันตำแหน่งท่อทันที**: 1) **Waveform EtCO2 (Gold standard!)**, 2) ฟังเสียงลมหายใจ 5 จุด (Epigastrium ไม่มีเสียงลม + ปอด 2 ข้างเท่ากัน), 3) ทรวงอกยกเท่ากัน + SpO2 ดี, 4) ยึดท่อให้แน่นและส่ง CXR เช็กปลายท่อ (2–4 ซม. เหนือ Carina)"
+    ],
+    "contraindications_red_flags": [
+      "หากไม่เห็น Vocal cords หรือใส่ไม่สำเร็จภายใน 30 วิ / SpO2 <90% -> หยุดใส่ กลับมา **Bag-Mask Ventilate** ด้วย 100% O2 ทันที (ผู้ป่วยเสียชีวิตจาก Hypoxia ไม่ใช่จากการไม่มีท่อ!)",
+      "Can't Intubate, Can't Oxygenate (CICO) -> ใส่ Supraglottic airway (LMA) หรือเตรียม Front-of-neck access (Cricothyrotomy) และตามวิสัญญี/ENT ด่วน!"
+    ],
+    "review_highlights": [
+      "ขนาดและชนิดยา RSI (Etomidate/Ketamine/Propofol + Succinylcholine/Rocuronium) ตรวจสอบข้อห้าม (เช่น Hyperkalemia/Burn ห้าม Succinylcholine!) และสูตรของแผนก ER/Anes รพ."
+    ]
+  },
+  {
+    "id": "mdcu-trauma-icd",
+    "dept": "ER_TRAUMA",
+    "title": "Needle Thoracostomy & Tube Thoracostomy — ICD (MDCU Trauma)",
+    "category": "Trauma / Thoracic Procedure",
+    "duration": "15–30 นาที",
+    "source_note": "MDCU Y5 Trauma (Thoracic Trauma.pdf)",
+    "equipment": [
+      "Needle Decompression: Large-bore angiocatheter 14G ยาว 5–8 ซม. (8 ซม. เข้าช่องอกได้ >90%)",
+      "ICD Set: Chest tube (Hemothorax 28–32 Fr / Massive 36–40 Fr; Pneumothorax 14–24 Fr), ขวดระบายใต้น้ำ (Underwater seal drainage), มีดผ่าตัด เบอร์ 11, Kelly clamp, ไหมเย็บ 0/1-0 Silk, 1% Lidocaine, 2% Chlorhexidine, ชุด Sterile"
+    ],
+    "steps": [
+      "--- Needle Thoracostomy (ฉุกเฉินใน Tension Pneumothorax — ห้ามรอ CXR!) ---",
+      "1) แทงเข็ม Large-bore 14G ตั้งฉากเหนือขอบบนซี่โครงที่ 2nd ICS MCL (หรือ 4th–5th ICS anterior/mid-axillary line ตาม ATLS 10–11th) จนได้ยินเสียงลมพุ่งออก แล้วเตรียมใส่ ICD ต่อทันที",
+      "--- Tube Thoracostomy (ICD) ---",
+      "2) ขอ Informed consent (หากทำได้), จัดท่านอนหงายยกแขนข้างที่จะทำขึ้นเหนือศีรษะ, หา **Triangle of Safety**: **5th ICS anterior-to-mid-axillary line** (ขอบหลัง Pectoralis major, ขอบหน้า Latissimus dorsi, เหนือระดับหัวนม)",
+      "3) ทำความสะอาดผิวหนัง ปูผ้า Sterile ฉีดยาชา 1% Lidocaine ตั้งแต่ผิวหนัง ชั้นใต้ผิวหนัง จนถึง **Periosteum ของซี่โครงและ Parietal pleura** (ดูดลม/เลือดยืนยันตำแหน่ง)",
+      "4) กรีดแผลยาว ~2–3 ซม. ขนานซี่โครง **เหนือขอบบนของซี่โครง** (หลีกเลี่ยง Neurovascular bundle ที่ขอบล่างซี่โครง!) ใช้ Kelly clamp แหวกกล้ามเนื้อแบบ Blunt dissection จนทะลุ Parietal pleura",
+      "5) **Finger sweep**: สอดนิ้วชี้เข้าช่องอกกวาดรอบๆ เพื่อยืนยันว่าอยู่ในช่องเยื่อหุ้มปอดจริงและไม่มีพังผืดติดปอด (ห้ามใช้ Trocar แทง!)",
+      "6) สอด Chest tube (ทิศบน-หน้าสำหรับลม / หลัง-ล่างสำหรับเลือด) จนรูสุดท้ายอยู่ในช่องอก ต่อขวด Underwater seal เช็กการขยับของระดับน้ำ (Fluctuation/Bubbling) เย็บยึดสายให้แน่น ปิดก๊อซ และส่ง **Post-ICD CXR** ยืนยันตำแหน่ง"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามใช้ Trocar แทงใส่ ICD** (เสี่ยงแทงทะลุปอด/หัวใจ/ตับ/ม้ามถึงชีวิต!) และต้องกรีด **เหนือขอบบนซี่โครง** เสมอ",
+      "หลังใส่ ICD หากเลือดออกทันที >1,500 mL (หรือ >200 mL/hr x 2–4 ชม.) -> **Massive Hemothorax** แจ้งศัลยกรรมทรวงอกเข้า OR ทันที!"
+    ],
+    "review_highlights": [
+      "ขนาดสาย ICD ใน Hemothorax (ATLS 10th/11th แนะนำ 28–32 Fr ขณะที่สไลด์เก่าบางส่วนระบุ 36–40 Fr) และนโยบายให้ Prophylactic Cefazolin ก่อนใส่ ICD ให้ยืนยันกับทีมศัลย์ รพ."
     ]
   },
   {
     "id": "mdcu-paracentesis",
+    "dept": "MED_PED",
     "title": "Abdominal Paracentesis (MDCU)",
     "category": "Med / Ped Procedure",
     "duration": "20–30 นาที",
@@ -153,149 +311,142 @@
     "equipment": [
       "2% Chlorhexidine gluconate, Alcohol swabs, ชุดและถุงมือ Sterile, ผ้าเจาะกลาง",
       "18G หรือ 20G Angiocatheter (Medicut), Syringe 5 mL, 20 mL และ 3-way stopcock",
-      "1% Lidocaine + Syringe/เข็มฉีดยาชา, ขวด Sterile ส่ง Lab (Cell count/diff, Albumin, Protein) + ขวด Hemoculture (ใส่ Ascites 10 mL)"
+      "1% Lidocaine + Syringe, ขวด Sterile ส่ง Lab (Cell count/diff, Albumin, Protein) + ขวด Hemoculture (ใส่ Ascites 10 mL)"
     ],
     "steps": [
-      "ขอ Informed consent (ในเด็กงดน้ำงดอาหาร 2–4 ชม. + IV maintenance ตามแผนก) ทำ Time-out ยืนยันตัวตนและข้อบ่งชี้",
-      "จัดท่านอนหงาย Supine คลำหน้าท้องและ Mark ตำแหน่งเจาะ: RLQ/LLQ ห่าง 4–5 ซม. cephalad และ medial ต่อ ASIS (lateral ต่อ Rectus sheath และ Inferior epigastric artery; เด็กใช้ความกว้าง 2 นิ้วมือจาก ASIS หรือ USG guide) นิยมเลือก LLQ ก่อนเพื่อเลี่ยงตับ",
+      "ขอ Informed consent ทำ Time-out จัดท่านอนหงาย Supine คลำและ Mark ตำแหน่ง: RLQ/LLQ ห่าง 4–5 ซม. cephalad & medial ต่อ ASIS (lateral ต่อ Rectus sheath และ Inferior epigastric artery; นิยม LLQ เพื่อเลี่ยงตับ หรือใช้ USG guide)",
       "สวมหมวก Mask ล้างมือ สวมชุดและถุงมือ Sterile; ต่อ Medicut กับ Syringe 5 mL และ Syringe 20 mL กับ 3-way stopcock",
       "ทำความสะอาดผิวหนังด้วย 2% Chlorhexidine รอแห้ง ปูผ้าเจาะกลาง ฉีดยาชา 1% Lidocaine ด้วยเทคนิค **Z-tracking**",
       "เจาะด้วย Medicut 18–20G ด้วยเทคนิค Z-tracking ค่อยๆ ดึง Negative pressure ช้าๆ เมื่อเห็นน้ำเข้า Syringe ให้หยุดเข็ม เลื่อน Catheter เข้าพร้อมถอนเข็มออก",
-      "ต่อ Syringe 20 mL + 3-way stopcock ดูดน้ำช้าๆ ทีละ 15–20 mL ส่งตรวจ Cell count/diff, Albumin/Protein (คำนวณ SAAG) และฉีดใส่ขวด Hemoculture 10 mL เพื่อเพาะเชื้อ",
-      "หากทำ Large-Volume Paracentesis (LVP): Monitor V/S q15min และพิจารณาให้ 20% Albumin (6–8 g ต่อ Ascites 1 L หรือ 1 g/kg ในเด็ก) เริ่มพร้อมหรือทันทีหลังเจาะ; ดึง Catheter ออกและเฝ้าระวังเลือดออก/น้ำรั่ว"
+      "ต่อ Syringe 20 mL + 3-way stopcock ดูดน้ำช้าๆ ทีละ 15–20 mL ส่งตรวจ Cell count/diff, Albumin/Protein (SAAG) และฉีดใส่ขวด Hemoculture 10 mL",
+      "หากทำ LVP: Monitor V/S q15min และพิจารณาให้ 20% Albumin (6–8 g/L หรือ 1 g/kg ในเด็ก) เริ่มพร้อมหรือหลังเจาะ; ดึง Catheter ออกและสังเกตเลือดออก/น้ำรั่ว"
     ],
     "contraindications_red_flags": [
-      "Relative contraindications: Massive hepatosplenomegaly (ตับโตเจาะ LLQ, ม้ามโตเจาะ RLQ), Severe thrombocytopenia (Plt <50,000) หรือ Coagulopathy รุนแรง",
-      "หยุดดูดทันทีหาก V/S unstable (SBP drop >=20 mmHg) หรือได้ Hemorrhagic tap!",
-      "ระวังภาวะแทรกซ้อน: Bowel/Bladder/Liver/Spleen perforation, Hematoma, Persistent ascitic fluid leak"
+      "Relative contraindications: Massive hepatosplenomegaly (ตับโตเจาะ LLQ, ม้ามโตเจาะ RLQ), Plt <50,000 หรือ Coagulopathy รุนแรง",
+      "หยุดดูดทันทีหาก V/S unstable (SBP drop >=20 mmHg) หรือได้ Hemorrhagic tap!"
     ],
     "review_highlights": [
       "เกณฑ์การให้ 20% Albumin ในผู้ใหญ่ (มักให้เมื่อ LVP >4–5 L) กับเด็ก (50–100 mL/kg -> 1 g/kg) แตกต่างกัน — ยืนยันสูตรกับทีม Med/Ped ก่อนสั่ง"
-    ],
-    "flashcards": [
-      { "q": "เหตุใดจึงต้องเจาะ Abdominal Paracentesis ด้าน lateral ต่อ Rectus sheath?", "a": "เพื่อหลีกเลี่ยงการบาดเจ็บต่อหลอดเลือด Inferior epigastric artery ซึ่งอาจทำให้เกิด Rectus sheath hematoma รุนแรง" },
-      { "q": "เทคนิค Z-tracking ในการเจาะ Paracentesis มีประโยชน์อย่างไร?", "a": "ช่วยปิดแนวรูเจาะเมื่อถอนเข็มออก ลดภาวะ Persistent ascitic fluid leak และลดโอกาสติดเชื้อเข้าช่องท้อง" },
-      { "q": "ควรหยุดดูดน้ำในช่องท้องทันทีเมื่อพบสัญญาณใด?", "a": "V/S unstable (SBP drop >=20 mmHg) หรือได้ Hemorrhagic tap (เลือดสดไหลไม่หยุด)" }
     ]
   },
   {
-    "id": "mdcu-cta7-shoulder",
-    "title": "Shoulder Dystocia — HELPERR (MDCU CTA 7)",
-    "category": "OB-GYN Delivery Emergency",
-    "duration": "ฉุกเฉิน (<5 นาที)",
-    "source_note": "MDCU Y4 OB-GYN (CTA 7 - Shoulder dystocia.pdf, รุ่น 1/2568)",
+    "id": "hemoculture",
+    "dept": "MED_PED",
+    "title": "Hemoculture (Blood Culture Sampling)",
+    "category": "Microbiology / Venipuncture",
+    "duration": "10–15 นาที",
+    "source_note": "Standard Ward Checklist",
     "equipment": [
-      "อุปกรณ์ทำคลอดปกติ + กรรไกรตัดฝีเย็บ (สำหรับ Deep mediolateral episiotomy)",
-      "สายสวนปัสสาวะ (In-out catheter) + ลูกยางแดงดูดมูก",
-      "ทีมช่วยเหลือ: ผู้ช่วยคลอด >=2 คน, วิสัญญีแพทย์ และกุมารแพทย์เตรียมรับทารก"
+      "ขวด Hemoculture (Aerobic +/- Anaerobic) ตรวจวันหมดอายุ",
+      "2% Chlorhexidine in 70% Alcohol + 70% Alcohol swabs เช็ดจุกยางขวด",
+      "Syringe 10–20 mL + เข็มเจาะเลือด + ถุงมือ + Tourniquet + ฉลากระบุ Site & เวลา"
     ],
     "steps": [
-      "1) **Call for help ทันที!** ตามวิสัญญีแพทย์ กุมารแพทย์ และผู้ช่วยคลอด พร้อมจดเวลาที่ศีรษะคลอด",
-      "2) สวนปัสสาวะ, พิจารณา Deep mediolateral episiotomy (ช่วยเพิ่มพื้นที่ให้มือแพทย์ทำหัตถการภายใน), ใช้ลูกยางแดงดูดมูกในปาก/จมูกทารก และลองดึงศีรษะลงล่างเบาๆ พร้อมมารดาเบ่ง",
-      "3) **McRoberts maneuver**: ผู้ช่วย 2 คนยกขามารดาออกจาก Stirrups งอพับสะโพกและเข่าให้ต้นขาชิดหน้าท้อง ร่วมกับผู้ทำคลอดดึงศีรษะทารกลงล่าง",
-      "4) **Suprapubic pressure** (ทำร่วมกับ McRoberts): Mazzanti (กดเหนือหัวหน่าวลงตรงๆ) หรือ Rubin I (ผลักหลังไหล่หน้าเฉียงไปด้านหน้าทารกให้ไหล่หุบ Adduction)",
-      "5) พิจารณา Adequate anesthesia โดยวิสัญญีแพทย์เมื่อจำเป็น และทำหัตถการภายในตามความชำนาญ: **Reverse Woods corkscrew**, **Woods screw**, หรือ **Deliver posterior arm**",
-      "6) หลังคลอด: ตรวจการฉีกขาดช่องทางคลอด (3rd/4th degree tear), เฝ้าระวัง PPH และให้กุมารแพทย์ตรวจทารก (Brachial plexus / Clavicle fracture / HIE)"
+      "ยืนยันตัวตนผู้ป่วย 2 ตัวบ่งชี้ อธิบายหัตถการ และล้างมือ 5 moments",
+      "เช็ดจุกยางขวด Hemoculture ด้วย 70% Alcohol และปล่อยแห้งสนิท",
+      "รัด Tourniquet เลือกหลอดเลือดดำใหญ่ที่ไม่ใช่ข้างที่ให้ IV fluid อยู่",
+      "เช็ดผิวหนังด้วย 2% Chlorhexidine in 70% Alcohol วนออกด้านนอกรอแห้ง >=30 วิ ห้ามคลำซ้ำ",
+      "เจาะเลือดปริมาณมาตรฐาน (~8–10 mL/ขวดในผู้ใหญ่) ฉีดลงขวด พลิกเบาๆ ติดฉลากระบุ Site/เวลา ส่งห้องปฏิบัติการทันที"
     ],
     "contraindications_red_flags": [
-      "**ห้ามให้ผู้ช่วยดันยอดมดลูก (Fundal pressure) อย่างเด็ดขาด!** เพราะจะทำให้ไหล่หน้ายิ่งติดแน่นกับกระดูกหัวหน่าวและเสี่ยงมดลูกแตก (Uterine rupture)!",
-      "ห้ามดึงหรือบิดคอทารกรุนแรง (เสี่ยง Erb's palsy / Brachial plexus injury)"
-    ],
-    "review_highlights": [
-      "ลำดับการทำ McRoberts กับ Suprapubic pressure สามารถเริ่มพร้อมกันได้ทันทีหลัง Call for help — ยืนยันแนวทางห้องคลอดของแต่ละ รพ."
-    ],
-    "flashcards": [
-      { "q": "เหตุใดจึงห้ามทำ Fundal pressure (ดันยอดมดลูก) ใน Shoulder dystocia เด็ดขาด?", "a": "จะยิ่งดันให้ไหล่หน้า (Anterior shoulder) ไปติดแน่นกับกระดูกหัวหน่าวมากขึ้น และเพิ่มความเสี่ยงมดลูกแตก (Uterine rupture)" },
-      { "q": "McRoberts maneuver ทำอย่างไรและช่วยคลอดไหล่ได้อย่างไร?", "a": "งอสะโพกและเข่ามารดาให้ต้นขาชิดหน้าท้อง ช่วยหมุนกระดูกเชิงกรานให้ Sacral promontory แบนลงและเพิ่มเส้นผ่านศูนย์กลางช่องเชิงกราน" }
+      "ห้ามเจาะจากแขนที่มี AV fistula, Post-mastectomy หรือแขนที่ให้ IV fluid อยู่ และห้ามทำให้การให้ Empiric ATB ใน Septic shock ล่าช้า"
     ]
   },
   {
-    "id": "mdcu-cta6-mrp",
-    "title": "Manual Removal of Placenta (MDCU CTA 6-2)",
-    "category": "OB-GYN Third Stage Procedure",
+    "id": "foley",
+    "dept": "MED_PED",
+    "title": "Foley Catheterization (MDCU)",
+    "category": "Urology / Bedside Procedure",
     "duration": "15–20 นาที",
-    "source_note": "MDCU Y4 OB-GYN (CTA 6-2 Manual Removal of Placenta, รุ่น 1/2568)",
+    "source_note": "MDCU Y4 PED/PROCEDURE (Foley catheter.pdf)",
     "equipment": [
-      "ถุงมือยาวปราศจากเชื้อ (Long sterile elbow-length glove) + เสื้อกาวน์/หมวก/Mask",
-      "ชุดทำความสะอาดปราศจากเชื้อ, น้ำยาฆ่าเชื้อ, ผ้าก๊อซ 4×4 นิ้วปราศจากเชื้อ",
-      "สายสวนปัสสาวะ 1 เส้น + เตรียมเลือด/IV fluid และ Oxytocin (เตรียมให้หลังล้วงรกเสร็จ)"
+      "Sterile Foley catheter (ผู้ใหญ่ 14–16 Fr; เด็กเลือกขนาดตามอายุ/น้ำหนัก) + ถุงปัสสาวะระบบปิด",
+      "Sterile catheterization set, Sterile gloves, Antiseptic, Water-soluble / 2% Lidocaine jelly",
+      "Syringe 10 mL + Sterile water (ห้ามใช้ NSS เติม Balloon!) + พลาสเตอร์ยึดสาย"
     ],
     "steps": [
-      "ประเมินข้อบ่งชี้ (รกไม่คลอด >30 นาที หรือเลือดออกมากก่อนรกลอกตัว), แจ้งผู้คลอด, จัดท่า Lithotomy, ตรวจ V/S และ **หยุด Oxytocin ชั่วคราว** (เตรียมให้ต่อหลังรกคลอด)",
-      "เตรียมผู้ทำ (หมวก/Mask/ล้างมือ/สวมเสื้อและถุงมือยาว sterile); สวนปัสสาวะและให้วิสัญญีแพทย์ให้ยาสลบ/ยาระงับปวด",
-      "เช็ดสายสะดือด้วยน้ำยาฆ่าเชื้อ มือซ้ายจับ Clamp ดึงสายสะดือตึงเล็กน้อย มือขวาทำเป็นรูปกรวยสอดตามสายสะดือผ่านปากมดลูกเข้าโพรงมดลูกคลำหาขอบรก",
-      "เลื่อนมือซ้ายมากดยอดมดลูกทางหน้าท้อง (Stabilize fundus) มือขวาค่อยๆ สอดระหว่างรกและผนังมดลูก กวาดขึ้นลงตาม Plane อย่างนุ่มนวลจนรกลอกหมด (**ห้ามใช้ปลายนิ้วทิ่มผนังมดลูก!**)",
-      "ดึงรกออกแล้วตรวจรกและเยื่อหุ้มอย่างรวดเร็ว; พันก๊อซ 4×4 ชุบน้ำยาฆ่าเชื้อรอบนิ้วชี้-กลาง-นางมือขวา สอดเช็ดเศษรก/เยื่อหุ้มในโพรงมดลูกซ้ำ 2–3 ครั้งพร้อมตรวจรอยทะลุ",
-      "คลึงมดลูกให้แข็งตัว เริ่มให้ **Oxytocin IV**, ตรวจรกซ้ำอย่างถี่ถ้วน, ตรวจช่องทางคลอด, ติดตาม V/S และ **ให้ยาปฏิชีวนะ (Prophylactic ATB)** หลังหัตถการ"
+      "ตรวจสอบข้อบ่งชี้ ยืนยันตัวตน อธิบายหัตถการ และจัดท่าผู้ป่วยให้มิดชิด",
+      "เปิดชุด Sterile set เตรียมหล่อลื่นและสวมถุงมือ Sterile ทำความสะอาดอวัยวะเพศและ Urethral meatus จากในออกนอก",
+      "ปูผ้าเจาะกลาง หล่อลื่นปลายสาย (เพศชายฉีด Lidocaine jelly เข้าท่อปัสสาวะรอออกฤทธิ์)",
+      "สอดสาย Foley จนเห็นปัสสาวะไหล และดันต่อจนสุดง่ามสาย (Y-junction) ก่อนเติม Sterile water เป่า Balloon",
+      "ดึงถอยเบาๆ จนติดคอกระเพาะปัสสาวะ ต่อถุงปัสสาวะต่ำกว่าระดับกระเพาะปัสสาวะ และรูดหนังหุ้มปลายกลับในเพศชายทุกครั้ง"
     ],
     "contraindications_red_flags": [
-      "ห้ามใช้ปลายนิ้วทิ่มเข้าไปในผนังมดลูก (ผนังมดลูกหลังคลอดนุ่มมาก เสี่ยง Uterine perforation!) และห้ามดึงรกแรงหากไม่มี Plane เลาะ (สงสัย **Placenta Accreta Spectrum** -> หยุดทันที เสี่ยงเลือดออกถึงชีวิต!)",
-      "เฝ้าระวังภาวะแทรกซ้อน: PPH, Endometritis/Sepsis, Genital tract trauma, Uterine perforation, Uterine inversion"
+      "ห้ามใส่หากสงสัย Urethral injury (Blood at meatus, Perineal hematoma, Pelvic fracture, High-riding prostate)",
+      "ห้ามดันสู้แรงต้าน, ห้ามใช้ NSS เติม Balloon และต้องรูด Foreskin กลับทุกครั้งป้องกัน Paraphimosis"
     ],
     "review_highlights": [
-      "ชนิดและขนาดของ Prophylactic Antibiotic หลัง Manual Removal of Placenta (เช่น Cefazolin หรือ Ampicillin+Metronidazole) ให้ตรวจตามสูตรห้องคลอดของ รพ."
-    ],
-    "flashcards": [
-      { "q": "ข้อบ่งชี้หลัก 2 ข้อของ Manual Removal of Placenta คืออะไร?", "a": "1) รกไม่คลอดหลังคลอดทารกแล้ว >=30 นาที (Prolonged 3rd stage), 2) เลือดออกปริมาณมากก่อนรกลอกตัว" },
-      { "q": "ระหว่างสอดมือล้วงรก มือข้างไม่ถนัดต้องทำอะไร และหากคลำไม่พบ Plane เลาะรกต้องทำอย่างไร?", "a": "มือข้างไม่ถนัดต้องกดประคองยอดมดลูกทางหน้าท้องตลอดเพื่อป้องกัน Uterine inversion/perforation; หากไม่มี Plane เลาะให้สงสัย Placenta Accreta Spectrum และหยุดดึงทันที" }
+      "ตรวจสอบขนาดสาย Foley และปริมาตรน้ำเป่า Balloon ในเด็กเล็กกับสูตรโรงพยาบาลก่อนทำหัตถการ"
     ]
   },
   {
-    "id": "mdcu-cta9-vacuum",
-    "title": "Vacuum Extraction (MDCU CTA 9)",
-    "category": "OB-GYN Operative Vaginal Delivery",
-    "duration": "15–20 นาที",
-    "source_note": "MDCU Y4 OB-GYN (CTA 9 - Vacuum extraction.pdf, รุ่น 1/2568)",
+    "id": "ng-tube",
+    "dept": "MED_PED",
+    "title": "Nasogastric (NG) Tube Insertion (MDCU)",
+    "category": "GI / Bedside Procedure",
+    "duration": "10–15 นาที",
+    "source_note": "MDCU Y4 PED/PROCEDURE (Nasogastric insertion.pdf)",
     "equipment": [
-      "ชุดทำคลอดปกติ + สายสวนปัสสาวะ + Hibitane cream หล่อลื่น Cup",
-      "ชุดเครื่องดูดสุญญากาศ (Malmström metal cup เบอร์ 3, 4, 5 หรือ Silicone cup + สายต่อ + Handle)",
-      "ชุด Pudendal nerve block: Syringe 20 mL, เข็ม Spinal เบอร์ 22, Iowa trumpet, 1% Xylocaine"
+      "สาย NG tube (ผู้ใหญ่ Feed 12–14 Fr, Decompress 16–18 Fr; เด็กตามอายุ/น้ำหนัก)",
+      "Water-soluble lubricant, ถุงมือสะอาด, ชามรูปไต, Syringe 50 mL, Stethoscope, กระดาษวัด pH, พลาสเตอร์ยึดสาย"
     ],
     "steps": [
-      "ตรวจสอบข้อบ่งชี้ (Maternal exhaustion, Non-reassuring FHR, Prolonged 2nd stage, ต้องการ shorten 2nd stage) และข้อห้ามให้ครบถ้วน",
-      "ตรวจสอบ **Conditions to be fulfilled** ครบ 5 ข้อ: ไม่มี CPD, ปากมดลูกเปิดหมด (Fully dilated), ถุงน้ำคร่ำแตกแล้ว, ศีรษะเด็ก Engage & ลงต่ำ, ทารกยังมีชีวิต",
-      "แจ้งผู้คลอด จัดท่า Lithotomy สวนปัสสาวะ ทำ Pudendal nerve block (ถ้าจำเป็น) และตรวจตำแหน่ง Suture/Fontanelle ให้แม่นยำ",
-      "หล่อลื่น Cup ด้วย Hibitane วาง Cup ที่ **Flexion point** (แนวกลาง Sagittal suture ห่าง Posterior fontanelle ไปทางด้านหน้า ~3 ซม.) และกวาดนิ้วเช็กรอบขอบ Cup ให้แน่ใจว่าไม่มีเนื้อเยื่อมารดาถูกหนีบ",
-      "เพิ่มแรงดูดตามมาตรฐาน ดึงตามแนวแกนเชิงกรานพร้อมจังหวะมดลูกหดรัดตัวและมารดาเบ่ง (ไม่บิด Cup และหยุดหาก Cup หลุดซ้ำเกินเกณฑ์หรือศีรษะไม่ลงตามแรงดึง)",
-      "คลายแรงดูดเมื่อศีรษะคลอด พิจารณา Episiotomy ตามข้อบ่งชี้ ทำคลอดไหล่/ลำตัว ตรวจช่องทางคลอดและแจ้งกุมารแพทย์เฝ้าระวังภาวะแทรกซ้อนที่หนังศีรษะทารก"
+      "ประเมินข้อบ่งชี้/ข้อห้าม อธิบายหัตถการ จัดท่านั่งศีรษะสูง 45–90 องศา",
+      "วัดความยาวสายแบบ NEX (ปลายจมูก -> ติ่งหู -> ลิ้นปี่ Xiphoid process) และทำเครื่องหมายไว้",
+      "หล่อลื่นปลายสาย สอดตามแนวพื้นโพรงจมูก (ขนานเพดานปาก ไม่ชี้ขึ้นบน) จนถึงหลังคอหอย",
+      "ให้ผู้ป่วยก้มคางชิดอกและกลืนน้ำลาย/จิบน้ำขณะดันสายลงจนถึงจุดที่วัดไว้",
+      "ตรวจสอบตำแหน่งปลายสาย (ดูด Gastric content ตรวจ pH <=5.5 และส่ง CXR ยืนยันก่อนเริ่ม Feed) แล้วติดพลาสเตอร์ยึดสาย"
     ],
     "contraindications_red_flags": [
-      "ข้อห้ามเด็ดขาด: CPD, Non-cephalic/Face presentation, Preterm (<34 wks), ทารกเสี่ยงเลือดออก/กระดูกเปราะ (Hemophilia, Thrombocytopenia, OI), มารดาไม่ร่วมมือ",
-      "ภาวะแทรกซ้อนรุนแรงในทารก: **Subgaleal hematoma** (ข้ามแนว Suture บวมลามเร็ว ช็อกเสียเลือดได้!), Cephalhematoma, Intracranial hemorrhage, Retinal hemorrhage"
-    ],
-    "review_highlights": [
-      "ตรวจสอบเกณฑ์จำกัดจำนวนครั้งที่ดึง (มัก <=3 pulls), จำนวนครั้งที่ Cup หลุด (pop-offs <=2–3) และแรงดูดสูงสุด (0.6–0.8 kg/cm²) ตามแนวทางห้องคลอดของ รพ."
-    ],
-    "flashcards": [
-      { "q": "Conditions to be fulfilled 5 ข้อก่อนทำ Vacuum extraction คืออะไร?", "a": "1) ไม่มี CPD, 2) ปากมดลูกเปิดหมด (Fully dilated), 3) ถุงน้ำคร่ำแตกแล้ว, 4) ศีรษะ Engage & ลงต่ำ, 5) ทารกยังมีชีวิต" },
-      { "q": "ภาวะแทรกซ้อนหลัง Vacuum ที่อันตรายถึงชีวิตในทารกซึ่งเลือดออกข้ามแนว Suture ได้คืออะไร?", "a": "Subgaleal hematoma (ต้องติดตามเส้นรอบวงศีรษะและสัญญาณช็อกในทารกอย่างใกล้ชิด)" }
+      "ห้ามใส่ทางจมูกในผู้ป่วยสงสัย Base of skull fracture หรือ Severe midface trauma",
+      "หากผู้ป่วยไอรุนแรง หายใจลำบาก เสียงหาย หรือ SpO2 ตกขณะใส่ -> ดึงสายออกทันที!"
     ]
   },
   {
-    "id": "mdcu-cta6-arm",
-    "title": "Artificial Rupture of Membranes — ARM (MDCU CTA 6-1)",
-    "category": "OB-GYN Labor Procedure",
-    "duration": "10 นาที",
-    "source_note": "MDCU Y4 OB-GYN (CTA 6-1 ARM, รุ่น 1/2568)",
+    "id": "suturing",
+    "dept": "ER_TRAUMA",
+    "title": "Simple Interrupted Suturing",
+    "category": "Minor Surgery / Wound Care",
+    "duration": "15–30 นาที",
+    "source_note": "Standard ER / Surgery Checklist",
     "equipment": [
-      "ชุดตรวจภายในปราศจากเชื้อ, ถุงมือ sterile, หมวก, Mask, Hibitane cream",
-      "Amnihook หรือ Kocher clamp ปราศจากเชื้อ",
-      "เครื่องฟังเสียงหัวใจทารก (Fetal Doppler / EFM)"
+      "Sterile suture set (Needle holder, Toothed forceps, Iris scissors, ผ้าเจาะกลาง)",
+      "ไหมเย็บแผล (ใบหน้า 5-0/6-0 Nylon, ลำตัว/แขนขา 3-0/4-0 Nylon), 1–2% Lidocaine +/- Adrenaline",
+      "NSS ล้างแผล, Antiseptic เช็ดรอบแผล, Sterile gloves, ก๊อซ และพลาสเตอร์"
     ],
     "steps": [
-      "ตรวจสอบข้อบ่งชี้/ข้อห้าม (ยืนยันศีรษะ Engage ดีแล้ว ไม่ใช่ Placenta previa / Vasa previa / Active genital herpes)",
-      "แจ้งผู้คลอด จัดท่า Lithotomy และ **ฟังนับเสียงหัวใจทารก (FHR) ก่อนเจาะทุกครั้ง**",
-      "สวมหมวก Mask ล้างมือ สวมถุงมือ sterile เคลือบนิ้วด้วย Hibitane cream",
-      "ตรวจภายในยืนยันสภาพเชิงกราน ปากมดลูก ถุงน้ำคร่ำ ส่วนนำ และคลำหาว่าไม่มีสายสะดือ (Cord presentation) หรือหลอดเลือดเต้น (Vasa previa) อยู่หน้าส่วนนำ",
-      "สอด Amnihook/เครื่องมือโดยใช้นิ้วป้องกันผนังช่องคลอด เจาะถุงน้ำคร่ำในช่วงระหว่างมดลูกคลายตัว คงนิ้วไว้ให้ส่วนนำลงมากดปากมดลูกช้าๆ ป้องกันสายสะดือย้อย",
-      "ประเมินสี/กลิ่นน้ำคร่ำ (Clear vs Meconium-stained vs Bloody) และ **ฟังนับเสียงหัวใจทารก (FHR) ทันทีหลังเจาะ!**"
+      "ประเมินแผล, **ตรวจและบันทึก Distal neurovascular & tendon function ก่อนฉีดยาชาทุกครั้ง!** และเช็กวัคซีนบาดทะยัก",
+      "ฉีดยาชาเฉพาะที่ รอจนชาสนิทแล้วทดสอบความรู้สึก ล้างแผลด้วย NSS ปริมาณมากและปูผ้าเจาะกลาง",
+      "จับเข็มที่ 2/3 แทงตั้งฉาก 90° ห่างขอบแผลเท่ากันทั้งสองด้าน หมุนข้อมือตามความโค้งเข็มให้ขอบแผล Evert",
+      "ผูกปม Instrument tie (Surgeon's knot: พัน 2 รอบ + 1-1-1) วางปมด้านข้างรอยแผล ตัดหางไหมยาว ~0.5–1 ซม. และนัดตัดไหมตามตำแหน่ง"
     ],
     "contraindications_red_flags": [
-      "ห้ามทำ ARM หากส่วนนำยังไม่ Engage (เสี่ยง **Umbilical cord prolapse**!), สงสัย Vasa previa / Placenta previa, หรือ Active HSV lesion",
-      "หากหลังเจาะพบ FHR drop ทันที -> ตรวจภายในทันทีเพื่อเช็ก Cord prolapse! หากพบสายสะดือย้อย ให้ดันส่วนนำขึ้นค้างไว้และเตรียม Emergency C-section ทันที"
+      "หลีกเลี่ยง Primary closure ในแผลสกปรกมาก แผลติดเชื้อ แผลสัตว์กัดที่มือ/เท้า/แผลเจาะ หรือแผลบาดเจ็บเอ็น/เส้นประสาท",
+      "ห้ามลืมตรวจ Distal neurovascular ก่อนฉีดยาชา และเช็กขนาดสูงสุดของ Lidocaine ตามน้ำหนักตัว"
+    ]
+  },
+  {
+    "id": "lumbar-puncture",
+    "dept": "MED_PED",
+    "title": "Lumbar Puncture (LP)",
+    "category": "Neurology / Infectious Disease",
+    "duration": "20–30 นาที",
+    "source_note": "Standard Med Checklist",
+    "equipment": [
+      "LP sterile tray + Spinal needle (ผู้ใหญ่ 20–22G พร้อม Stylet) + Manometer + 3-way stopcock",
+      "หลอดเก็บ CSF 4 หลอด (1–4) + 2% Chlorhexidine in 70% Alcohol + 1% Lidocaine + Plasma glucose tube"
     ],
-    "flashcards": [
-      { "q": "สิ่งสำคัญที่สุดที่ต้องทำทั้งก่อนและทันทีหลังทำ ARM คืออะไร?", "a": "ฟังและนับเสียงหัวใจทารก (FHR) และประเมินลักษณะน้ำคร่ำ เพื่อตรวจจับ Umbilical cord prolapse หรือ Meconium-stained amniotic fluid ทันที" }
+    "steps": [
+      "ตรวจ Fundoscope/Neuro signs, เช็ก Plt/Coag และเกณฑ์ CT brain ก่อนทำ; ขอ Informed consent",
+      "จัดท่า Lateral decubitus งอเข่าชิดอก หา Tuffier's line (L4) เลือกช่อง L3-L4 หรือ L4-L5",
+      "ทำความสะอาดผิวหนัง ปูผ้าเจาะกลาง และฉีดยาชา 1% Lidocaine",
+      "แทง Spinal needle (Bevel ขนานแนวแกนกระดูกสันหลัง) มุ่งไปทางสะดือจนผ่าน Ligamentum flavum ('Pop')",
+      "ดึง Stylet ออก ต่อ Manometer วัด Opening pressure (ปกติ ~10–20 cmH2O) เก็บ CSF ลงหลอด 1–4 ทีละหยด",
+      "ใส่ Stylet กลับเข้าเข็มก่อนดึงออกทุกครั้ง กดห้ามเลือด ปิดแผล และเจาะ Plasma glucose คู่กัน"
+    ],
+    "contraindications_red_flags": [
+      "ห้ามทำก่อน CT brain หากสงสัย Raised ICP / Mass lesion (Papilledema, Focal deficit, GCS ลดลง, ชักใหม่, Immunocompromised)",
+      "ห้ามทำหาก Plt <50,000 / Coagulopathy หรือผิวหนังบริเวณแทงติดเชื้อ"
     ]
   }
 ]

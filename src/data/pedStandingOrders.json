@@ -448,5 +448,53 @@
     "review_highlights": [
       "ย้ำ: ห้าม Insulin IV Bolus ในเด็กและเริ่ม Infusion หลังให้สารน้ำ 1–2 ชม. — ยืนยันสูตร Two-Bag System และขนาด 3% NaCl ข้างเตียงกับทีม PICU รพ."
     ]
+  },
+  {
+    "id": "ped-nrp-2025",
+    "setting": "PED",
+    "triage_hint": "Neonatology • Golden Minute (2025 CPG)",
+    "title": "Neonatal Resuscitation (AHA/AAP NRP 2025)",
+    "subtitle": "Delayed Cord >=60s, Assisted Ventilation, 3:1 Compressions & UVC Epi",
+    "evidence_basis": "AHA/AAP 2025 Neonatal Resuscitation Guidelines (Circulation 2025)",
+    "source_note": "Y5/TheHeart/2025 Neonnatal resus.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินทันทีหลังคลอด 3 ข้อ: **ครบกำหนด (Term)? / ความตึงตัวกล้ามเนื้อดี (Tone)? / หายใจหรือร้องดี (Breathing/Crying)?** — หากดีทั้ง 3 ข้อ ให้ทำ **Delayed Cord Clamping >=60 วินาที** และ Skin-to-skin care กับมารดา",
+      "หากไม่หายใจ/หอบเฮือก (Gasping) หรือ HR <100/min -> ย้ายไป Radiant warmer ทำ Initial steps (ให้ความอบอุ่น, จัดท่าเปิดทางเดินหายใจ, ดูดเสมหะเฉพาะเมื่ออุดกั้น, เช็ดตัวแห้ง, กระตุ้นเบาๆ) และเริ่ม **Assisted Ventilation (PPV) ภายใน 60 วินาทีแรก (Golden Minute!)**",
+      "ติด **Preductal Pulse Oximeter ที่มือ/ข้อมือขวา** และ EKG 3-lead หากต้องช่วยหายใจ/กู้ชีพต่อเนื่อง (ถ้าอกไม่ขยับให้แก้ด้วย **MR. SOPA** หรือพิจารณาใส่ **Supraglottic airway / LMA** หรือ ETT!)"
+    ],
+    "key_labs": [
+      "Preductal SpO2 (ข้อมือขวา) + 3-lead EKG monitoring ระหว่างกู้ชีพ (แม่นยำกว่าการคลำสายสะดือ)",
+      "หลังกู้ชีพสำเร็จ (Post-resuscitation care): Stat DTX (เฝ้าระวัง Neonatal hypoglycemia!), VBG/ABG/Lactate, CBC, H/C (หากสงสัย Sepsis), และประเมินเกณฑ์ Therapeutic Hypothermia หากมี HIE"
+    ],
+    "pediatric_dose_caution": [
+      "ความเข้มข้น O2 เริ่มต้น (AHA/AAP 2025): ทารกครบกำหนด/Late preterm (>=35 wks) เริ่ม **21% O2 (Room air)** | Preterm 32–35 wks เริ่ม **21%–30% O2** | Very preterm <32 wks อาจต้องใช้ **30%–100% O2** ปรับตามเป้าหมาย Preductal SpO2 เพื่อลดทั้ง Hypoxia และ Hyperoxia!",
+      "Epinephrine (ความเข้มข้น 0.1 mg/mL = 1:10,000 เท่านั้น!): ทางหลอดเลือดดำสายสะดือ (UVC/IO) **0.01–0.03 mg/kg (0.1–0.3 mL/kg)** ตามด้วย **0.9% NaCl flush 3 mL** ทุกน้ำหนักตัว! | ทางท่อช่วยหายใจ (ETT ระหว่างเปิดเส้น) ใช้ขนาดสูงกว่า **0.05–0.1 mg/kg (0.5–1 mL/kg)**"
+    ],
+    "review_highlights": [
+      "AHA/AAP 2025 ย้ำใช้ **2 thumb–encircling hands technique** สำหรับการกดหน้าอก 3:1 (ไม่แนะนำ 2-finger technique) และรองรับ Supraglottic airway (LMA) เป็นทางเลือกเปิดทางเดินหายใจ — ตรวจสอบขนาด ETT/LMA, ตาราง SpO2 เป้าหมายรายนาที และชุดสาย UVC ในห้องคลอด รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "จับเวลาตั้งแต่คลอด (Apgar 1 & 5 min), ติด Preductal SpO2 ข้อมือขวา + EKG 3-lead, ประเมิน HR & Chest movement ทุก 15–30 วินาทีระหว่างกู้ชีพ",
+        "Post-resuscitation: เฝ้าระวังอุณหภูมิกาย (36.5–37.5°C), DTX, การหายใจ และ Neuro status ใน NICU"
+      ],
+      "investigations": [
+        "หลังคงที่ในรายที่ต้องกู้ชีพขั้นสูง: Stat DTX, Cord blood gas / VBG, CBC, Electrolytes, +/- CXR (เช็กตำแหน่ง ETT/UVC)"
+      ],
+      "fluids_diet": [
+        "เตรียมอุปกรณ์ให้ความอบอุ่น (Pre-warmed radiant warmer, พลาสติกห่อตัวในทารก <32 wks), Delayed cord clamping >=60 วินาทีหากไม่ต้องกู้ชีพทันที",
+        "Volume Expansion (เฉพาะเมื่อสงสัยเสียเลือด/Abruption และไม่ตอบสนองต่อ IV Epinephrine): 0.9% NaCl หรือ O-negative pRBC 10 mL/kg IV ช้าๆ ใน 5–10 นาที"
+      ],
+      "medications": [
+        "Assisted Ventilation (เมื่อ Apnea/Gasping หรือ HR <100): อัตรา **30–60 ครั้ง/นาที** (Inflation ~0.5 วิ, TV 5–10 mL/kg) เริ่ม 21% O2 ในทารกครบกำหนด -> แก้ไขด้วย MR. SOPA หรือใส่ LMA/ETT หากอกไม่ขยับ",
+        "Chest Compressions (เมื่อ HR <60/min แม้ช่วยหายใจจนอกขยับครบ 30 วิ — ควรมี ETT/LMA แล้ว): ปรับเป็น **100% O2**, กดหน้าอกแบบ **2 thumb–encircling hands** อัตรา **3:1** (90 กด : 30 ช่วยหายใจ/นาที)",
+        "Epinephrine (เมื่อ HR ยัง <60/min หลังกดหน้าอก+ช่วยหายใจครบ 60 วิ): **UVC/IO 0.01–0.03 mg/kg** (0.1–0.3 mL/kg ของ 0.1 mg/mL) + **3 mL NSS flush** (หรือ ETT 0.05–0.1 mg/kg ระหว่างเปิดเส้น) ซ้ำได้ทุก 3–5 นาที"
+      ],
+      "red_flags": [
+        "HR ยัง <60/min ต่อเนื่อง -> ตรวจเช็กตำแหน่งท่อช่วยหายใจ (DOPE), ภาวะ Pneumothorax, Hypovolemia/Blood loss และรีบแจ้ง Neonatologist อาวุโสทันที!"
+      ]
+    }
   }
 ]

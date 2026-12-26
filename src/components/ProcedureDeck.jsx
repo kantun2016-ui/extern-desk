@@ -7,7 +7,9 @@ const DEPT_TABS = [
   { id: 'OBGYN', label: `สูติฯ (${proceduresData.filter((p) => p.dept === 'OBGYN').length})` },
   { id: 'ER_TRAUMA', label: `ER / Trauma / Anes (${proceduresData.filter((p) => p.dept === 'ER_TRAUMA').length})` },
   { id: 'MED_PED', label: `Med / Ped (${proceduresData.filter((p) => p.dept === 'MED_PED').length})` },
-];
+  { id: 'SURG_ORTHO', label: `Surg / Ortho (${proceduresData.filter((p) => p.dept === 'SURG_ORTHO').length})` },
+  { id: 'EYE_ENT', label: `Eye / ENT (${proceduresData.filter((p) => p.dept === 'EYE_ENT').length})` },
+].filter((t) => t.id === 'ALL' || proceduresData.some((p) => p.dept === t.id));
 
 export default function ProcedureDeck() {
   const [deptFilter, setDeptFilter] = useState('ALL');

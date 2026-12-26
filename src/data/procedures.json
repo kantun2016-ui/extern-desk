@@ -448,5 +448,72 @@
       "ห้ามทำก่อน CT brain หากสงสัย Raised ICP / Mass lesion (Papilledema, Focal deficit, GCS ลดลง, ชักใหม่, Immunocompromised)",
       "ห้ามทำหาก Plt <50,000 / Coagulopathy หรือผิวหนังบริเวณแทงติดเชื้อ"
     ]
+  },
+  {
+    "id": "mdcu-eye-procedures",
+    "dept": "EYE_ENT",
+    "title": "Ophthalmic Exam, Lid Eversion, Corneal/Conjunctival FB Removal & Pressure Patch",
+    "category": "Ophthalmology • Basic Eye Procedures",
+    "duration": "10–15 นาที",
+    "source_note": "MDCU Y5 EYE (Ophthalmic Instruments & Basic Procedures)",
+    "equipment": [
+      "Snellen / ETDRS chart + Pinhole occluder (วัด VA ก่อนทำหัตถการตาทุกครั้ง!)",
+      "Topical anesthetic eye drops (เช่น 0.5% Tetracaine)",
+      "Fluorescein strip + Cobalt blue light (Direct ophthalmoscope blue filter / Slit lamp)",
+      "Moistened sterile cotton bud (สำหรับ Lid eversion & Conjunctival/Superficial FB)",
+      "Jeweler forceps หรือ 27G ½\" needle (ติดบน syringe เป็นด้ามจับ สำหรับ Corneal FB ตื้นๆ)",
+      "Sterile eye pad x 2 แผ่น + Micropore tape + Antibiotic eye ointment (สำหรับ Pressure patch)",
+      "Schiotz tonometer + Alcohol swab (กรณีวัด IOP — เฉพาะเมื่อไม่มีข้อห้าม!)"
+    ],
+    "steps": [
+      "วัด **Visual Acuity (VA)** ทีละข้างก่อนทำหัตถการทุกครั้ง! (ปิดอีกข้างโดยไม่กดลูกตา; ถ้า <20/20 ให้ตรวจ **Pinhole** -> ถ้าอ่านไม่เห็นใช้ step-down: เดินเข้าใกล้ -> FC -> HM -> PJ/PL)",
+      "ตรวจคัดกรอง **Ruptured Globe** และ **Corneal Ulcer** ก่อนสัมผัสหรือกดลูกตาทุกครั้ง (หากสงสัยให้ครอบ Hard Eye Shield ทันทีและส่งจักษุแพทย์!)",
+      "**Lid Eversion (พลิกเปลือกตาบนหา FB)**: ให้ผู้ป่วยมองลงล่าง -> จับขนตาบนดึงลงและออกเบาๆ -> วางก้าน Cotton bud เหนือ Tarsal plate แล้วพลิกเปลือกตาขึ้นตรวจ Tarsal conjunctiva",
+      "**Removal of Conjunctival / Superficial Corneal FB**: หยอดยาชา Tetracaine -> เขี่ยสิ่งแปลกปลอมออกเบาๆ ด้วย Cotton bud ชุบ NSS (หรือใช้ปลายเข็ม 27G เอียงขนานผิวกระจกตาเข้าหาขอบ FB โดย **ไม่ทิ่มตั้งฉากกับกระจกตา!**)",
+      "ย้อม **Fluorescein + แสงสีฟ้า (Blue filter)** ประเมิน Corneal abrasion/ulcer และ Seidel test (ดูน้ำรั่วจากลูกตาแตก)",
+      "**Pressure Patch** (เฉพาะ Corneal abrasion ที่ไม่มีการติดเชื้อ/ไม่ใส่คอนแทคเลนส์ หรือหลัง I&C): ป้ายยาปฏิชีวนะ -> พับ Eye pad แผ่นแรกวางบนเปลือกตาที่หลับสนิท -> แปะแผ่นที่ 2 ทับและติด Micropore เฉียงจากหน้าผากไปแก้มให้แน่นพอไม่ให้เปลือกตาเปิด",
+      "บันทึก VA, ผลการตรวจ Direct ophthalmoscope (Optic disc, Vessels, Background, Macula) และนัดตรวจซ้ำภายใน 24 ชม."
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามกดลูกตา ห้ามทำ Lid Eversion, Schiotz Tonometry หรือ Pressure Patch เด็ดขาดหากสงสัย Ruptured Globe (ลูกตาแตก)!** -> ครอบ Eye shield + NPO + ปรึกษาจักษุแพทย์ด่วน",
+      "**ห้ามทำ Pressure Patch ในผู้ป่วย Corneal Ulcer, แผลจากพืช/อินทรีย์วัตถุ หรือผู้ใส่ Contact lens** (เสี่ยง Pseudomonas keratitis ลุกลามตาบอด!)",
+      "Deeply embedded corneal FB, Metallic rust ring กลางกระจกตา, Hyphema หรือ Intraocular foreign body -> ห้ามเขี่ยเอง ส่งจักษุแพทย์ทันที!"
+    ],
+    "review_highlights": [
+      "แนวทางปฏิบัติปัจจุบันบาง รพ. ไม่นิยมทำ Pressure patch ใน Corneal abrasion ทั่วไป (ใช้ Antibiotic ointment/drops แทน) — ยืนยันแนวทางแผนกจักษุฯ รพ. และเช็กวิธีทำความสะอาดหัว Schiotz tonometer ก่อนใช้"
+    ]
+  },
+  {
+    "id": "mdcu-ortho-splint-openfx",
+    "dept": "SURG_ORTHO",
+    "title": "Fracture Splinting (Plaster Slab) & Initial Open Fracture Management",
+    "category": "Orthopedics & ER • Immobilization & Open Fx",
+    "duration": "15–20 นาที",
+    "source_note": "MDCU Y5 ORTHO BAH (Principle of Fracture Management) & ATLS 11e",
+    "equipment": [
+      "Stockinette และสำลีรองเฝือก (Webril / Cotton padding)",
+      "Plaster of Paris (POP) slab ขนาดเหมาะกับแขน/ขา (แขน ~8–10 ชั้น, ขา ~12–15 ชั้น) + กะละมังน้ำอุณหภูมิห้อง",
+      "Elastic bandage (ผ้ายืดพันเฝือก) + กรรไกรตัดผ้า/เทป",
+      "Sterile NSS + Sterile gauze/dressing (กรณี Open fracture — ปิดแผลก่อนดาม!)",
+      "IV Antibiotic (Cefazolin +/- Gentamicin ตาม Gustilo grade) + Tetanus prophylaxis (dT/TIG)",
+      "IV Analgesia (Fentanyl / Morphine) ก่อนจัดกระดูก/ดามเฝือก"
+    ],
+    "steps": [
+      "**ตรวจและบันทึก Distal Neurovascular Status ก่อนดามทุกครั้ง!** (ชีพจรส่วนปลาย, Capillary refill, Sensation และ Motor ของเส้นประสาทที่เกี่ยวข้อง เช่น Radial/Median/Ulnar หรือ Peroneal/Tibial)",
+      "**หากเป็น Open Fracture (กระดูกหักมีแผลเปิด)**: ให้ **Early IV Antibiotic ทันที!** + Tetanus prophylaxis -> ถ่ายรูปแผลครั้งเดียว (ไม่เปิดดูซ้ำบ่อยๆ ลดติดเชื้อ) -> ล้างเศษสกปรกหยาบด้วย NSS แล้วปิดด้วย **Sterile moist dressing** ก่อนดามเฝือก",
+      "วัดความยาว Slab ให้คลุม **ข้อต่อเหนือและใต้ตำแหน่งกระดูกหัก (Joint above & below)** เพื่อป้องกันการเคลื่อนไหวและลดปวด/เลือดออก",
+      "สวม Stockinette และพัน Cotton padding ให้เรียบเสมอกัน (เสริม Padding พิเศษบริเวณปุ่มกระดูก เช่น ข้อศอก, ตาตุ่ม, ส้นเท้า เพื่อป้องกันแผลกดทับ)",
+      "ชุบ Plaster slab ในน้ำอุณหภูมิห้อง (ห้ามใช้น้ำร้อนเสี่ยงผิวไหม้!) รีดน้ำออกให้เรียบ วางทาบด้านที่ต้องการแล้วจัดท่า Functional position (ใช้ฝ่ามือประคอง ห้ามใช้นิ้วกดจนเกิดรอยบุ๋ม!)",
+      "พัน Elastic bandage ด้วยแรงตึงสม่ำเสมอไม่แน่นเกินไป (ใช้ **Slab ไม่ใช่เฝือกวงกลมปิดสนิท** ในภาวะบาดเจ็บเฉียบพลันเพื่อเผื่ออาการบวม!)",
+      "**ตรวจ Distal Neurovascular ซ้ำหลังดามทันที** + ส่ง X-ray AP/Lateral (เห็นข้อบนและข้อล่างครบ) + ยกอวัยวะสูงและแนะนำสัญญาณอันตราย Compartment Syndrome"
+    ],
+    "contraindications_red_flags": [
+      "**Acute Compartment Syndrome**: ปวดรุนแรงเกินสัดส่วน (**Pain out of proportion**) และ **ปวดมากเมื่อยืดกล้ามเนื้อแบบ Passive stretch** -> **ปลดผ้ายืดและตัด Padding ออกถึงผิวหนังทันที** และปรึกษาออร์โธฯ ทำ Emergency Fasciotomy (ห้ามรอจนชีพจรหาย!)",
+      "Open fracture ที่มี Vascular injury (Gustilo IIIC — ปลายมือ/เท้าเย็น ซีด ไม่มีชีพจร) หรือ Dislocation ที่กดเส้นเลือด/เส้นประสาท -> จัดดึงเข้าที่และปรึกษา Ortho/Vascular ด่วนทันที!",
+      "ห้ามใส่เฝือกปูนปิดรอบวง (Circular cast) ในผู้ป่วยกระดูกหักเฉียบพลันที่ยังบวมมาก เพราะเสี่ยง Compartment syndrome & Cast burn"
+    ],
+    "review_highlights": [
+      "ยืนยันสูตร Early IV Antibiotic สำหรับ Open Fracture ของ รพ. (เช่น Gustilo I–II: Cefazolin 2 g IV | Gustilo III / ปนเปื้อนดิน-น้ำ: เพิ่ม Gentamicin หรือ Ceftriaxone +/- Metronidazole/Penicillin G ในแผลปนเปื้อนฟาร์ม)"
+    ]
   }
 ]

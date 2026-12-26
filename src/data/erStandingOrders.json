@@ -1157,5 +1157,55 @@
         "BP ตกต่อเนื่อง / Pulseless Electrical Activity (PEA) -> ทำ Emergent Bedside Pericardiocentesis ควบคู่ ACLS ทันที!"
       ]
     }
+  },
+  {
+    "id": "er-acute-agitation",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Safety & Medical Rule-Out)",
+    "title": "Acute Agitation & Psychiatric Emergency (2026)",
+    "subtitle": "Medical Until Proven Otherwise, Verbal De-escalation & Rapid Tranquilization",
+    "evidence_basis": "AAEP BETA Guidelines, Rosen’s 10e & MDCU ER/Psychiatry 2026",
+    "source_note": "Y5/ER/-Agitation.pdf & Y5/Psychiatry/-Psychiatric_Emergency_2026.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ความปลอดภัยของทีมและผู้ป่วยต้องมาก่อน!** จัดพื้นที่โล่งไม่มีของมีคม มีทางออกเปิดเสมอ และใช้ **Verbal De-escalation เป็นอันดับ 1** ในทุกรายที่ยังสื่อสารได้ (เป้าหมายคือ *สงบพอตรวจร่างกายได้* ไม่ใช่หลับลึก!)",
+      "**Treat as Medical Until Proven Otherwise!** แยกสาเหตุอันตรายทางกายก่อนสรุปว่าโรคจิตเวช: **Hypoglycemia (DTX!), Hypoxia, Head trauma/ICH, Sepsis/CNS infection, Alcohol/Benzo withdrawal, Stimulant intoxication, NMS, Serotonin syndrome, Delirium**",
+      "คัดกรองความเสี่ยงฆ่าตัวตาย (**SAD PERSONS / Modified SAD PERSONS**) — ห้ามมองข้ามประวัติกรีดข้อมือ/ทำร้ายตัวเอง (Self-injury) ว่าความเสี่ยงต่ำ!"
+    ],
+    "key_labs": [
+      "Stat DTX + Full V/S (BT, BP, HR, RR, SpO2 — ไข้สูง/Autonomic instability ให้สงสัย NMS, Serotonin syndrome, Withdrawal หรือ Sepsis!)",
+      "12-lead EKG (เช็ก **QTc** ก่อน/หลังให้ Antipsychotic!), Electrolytes, BUN, Cr, CBC, LFT, Serum CK (หากสงสัย NMS/Rhabdomyolysis), Urine toxicology +/- CT Brain ตามข้อบ่งชี้"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กและวัยรุ่นที่มี Acute Agitation ให้เน้น **De-escalation + ลดสิ่งกระตุ้น + ให้ผู้ปกครองที่ปลอดภัยช่วยปลอบ** ก่อนใช้ยาเสมอ และคัดกรอง Autism/Developmental delay, การบาดเจ็บ หรือพิษยาที่กินเข้าไป",
+      "หากจำเป็นต้องใช้ยาในเด็ก/วัยรุ่น: ใช้ขนาดต่ำและปรับตามน้ำหนักตัว (เช่น Oral Lorazepam 0.05 mg/kg หรือ Antipsychotic ขนาดต่ำภายใต้กุมารแพทย์/จิตแพทย์เด็ก — ระวัง **Paradoxical agitation** จาก Benzodiazepine และ **Acute dystonia** จาก Haloperidol!)"
+    ],
+    "review_highlights": [
+      "ข้อห้ามสำคัญมาก (MDCU ER): **ห้ามฉีด IM Olanzapine ร่วมกับ IM/IV Benzodiazepine ภายใน 1 ชั่วโมง** เพราะเสี่ยง Respiratory depression และ Hypotension รุนแรง!",
+      "ตรวจสอบสูตรยา Rapid Tranquilization ใน ER ของ รพ. (เช่น Haloperidol 2.5–5 mg IM +/- Lorazepam 1–2 mg vs Olanzapine 5–10 mg PO/IM vs Midazolam 5 mg IM) และเกณฑ์ขออนุญาต/เฝ้าระวัง Physical Restraint ตามนโยบาย รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2, ระดับความรู้สึกตัว (Sedation scale), Airway และตรวจปลายมือ-เท้าทุก 15–30 นาทีหากมีการผูกยึด (Physical restraint — ถอดออกเร็วที่สุดเมื่อปลอดภัย!)",
+        "เฝ้าระวัง **QTc prolongation**, Acute dystonia (คอเอียง ตาเหลือก), Hypotension และ Respiratory depression หลังให้ยา"
+      ],
+      "investigations": [
+        "Stat DTX, V/S + SpO2, 12-lead EKG (QTc), CBC, Electrolytes, BUN, Cr, LFT, +/- CK, Urine Tox screen, CT Brain (หากมีอาการทางระบบประสาท/บาดเจ็บศีรษะ)"
+      ],
+      "fluids_diet": [
+        "จัดสิ่งแวดล้อมสงบ แสงพอเหมาะ ไม่มีสิ่งของอันตราย, ให้ **Verbal De-escalation** ซ้ำทุกขั้นตอน และเสนอ **ยากิน (PO/ODT) ก่อนยาฉีด (IM)** เสมอหากผู้ป่วยร่วมมือ"
+      ],
+      "medications": [
+        "1) Psychosis / Known Psychiatric (ร่วมมือได้): เสนอ PO เช่น **Olanzapine 5–10 mg PO/ODT** หรือ **Risperidone 1–2 mg PO** +/- Lorazepam 1–2 mg PO",
+        "2) Severe Uncooperative / Violent Psychosis: **Haloperidol 2.5–5 mg IM** (รวมกับ **Lorazepam 1–2 mg IM** ได้เพื่อลด EPS และออกฤทธิ์เร็วขึ้น) หรือ **Olanzapine 5–10 mg IM เดี่ยว** (**ห้ามให้ร่วมกับ IM/IV Benzo ภายใน 1 ชม.!**)",
+        "3) Stimulant Intoxication (แอมเฟตามีน/โคเคน) หรือ Alcohol Withdrawal: ใช้ **Benzodiazepine เป็นหลัก** (เช่น Lorazepam 1–2 mg PO/IM หรือ Midazolam 5 mg IM — หลีกเลี่ยง Antipsychotic เดี่ยวเพราะลด Seizure threshold!)",
+        "4) Delirium (สาเหตุทางกาย): รักษาสาเหตุต้นตอ + Low-dose Haloperidol (0.5–2.5 mg; หลีกเลี่ยงใน Parkinson/LBD!) | แก้ Acute Dystonia ด้วย **Diphenhydramine 25–50 mg IV/IM หรือ Benztropine**"
+      ],
+      "red_flags": [
+        "ไข้สูง กล้ามเนื้อเกร็งแข็งแบบ Lead-pipe, CK สูง, Autonomic instability -> สงสัย **Neuroleptic Malignant Syndrome (NMS)** หยุด Antipsychotic ทันที + Cooling + IV Fluid + แจ้ง ICU!",
+        "Hyperreflexia/Clonus + ไข้ + สับสน (Serotonin syndrome) หรือ Active suicidal plan/attempt -> ห้ามปล่อยผู้ป่วยอยู่ลำพัง (1:1 Constant observation) และปรึกษาจิตเวชด่วน!"
+      ]
+    }
   }
 ]

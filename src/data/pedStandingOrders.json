@@ -496,5 +496,51 @@
         "HR ยัง <60/min ต่อเนื่อง -> ตรวจเช็กตำแหน่งท่อช่วยหายใจ (DOPE), ภาวะ Pneumothorax, Hypovolemia/Blood loss และรีบแจ้ง Neonatologist อาวุโสทันที!"
       ]
     }
+  },
+  {
+    "id": "ped-neonatal-hypoglycemia",
+    "setting": "PED",
+    "triage_hint": "Neonatology • AAP Thresholds (0–24 hr)",
+    "title": "Neonatal Hypoglycemia (AAP Clinical Report)",
+    "subtitle": "At-Risk Screening (IDM/LGA/SGA/LPT), D10W 2 mL/kg Minibolus & GIR",
+    "evidence_basis": "AAP Clinical Report: Postnatal Glucose Homeostasis & Avery’s Newborn 11e",
+    "source_note": "Y4/PED/Material/Hypoglycemia Guidelines AAP.pdf & Avery’s Newborn 11e 2024",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คัดกรองทารกกลุ่มเสี่ยงสูง (At-Risk): **IDM (มารดาเบาหวาน) / LGA** (คัดกรอง 0–12 ชม.) และ **Late Preterm (34–36+6 wks) / Term SGA** (คัดกรองอย่างน้อย 0–24 ชม.) — เริ่มป้อนนมภายใน **1 ชม.หลังคลอด** และเจาะเลือดหลังมื้อนม **30 นาที**",
+      "แยก **Symptomatic** (ซึม, สั่น/Jitteriness, ดูดนมไม่ดี, หยุดหายใจ/Apnea, เขียว, อุณหภูมิต่ำ, ตากลอก/ชัก) + Glucose **<40 mg/dL** -> **ให้ IV D10W ทันที!**",
+      "เกณฑ์ **Asymptomatic At-Risk (AAP)**: **0–4 ชม.** (<25 mg/dL -> ป้อนนมซ้ำและเจาะที่ 1 ชม.; ถ้ายัง <25 ให้ IV D10W!) | **4–24 ชม.** (<35 mg/dL -> ป้อนนมซ้ำและเจาะที่ 1 ชม.; ถ้ายัง <35 ให้ IV D10W!) เป้าหมายก่อนมื้อนม **>45 mg/dL**"
+    ],
+    "key_labs": [
+      "Point-of-care DTX + ส่ง **Plasma Glucose ยืนยันทางห้องปฏิบัติการ** (ห้ามรอผลแล็บก่อนรักษาหากมีอาการหรือต่ำมาก!)",
+      "หากน้ำตาลยัง <45 mg/dL หลังอายุ 24 ชม. หรือต้องใช้ GIR สูง: เก็บ **Critical Sample ขณะน้ำตาล <40 mg/dL** (Insulin, Cortisol, GH, Ketone, Lactate, Free fatty acid) และปรึกษา Pediatric Endocrinology!"
+    ],
+    "pediatric_dose_caution": [
+      "**ห้ามใช้ 50% DW หรือ 25% DW ดันทางหลอดเลือดในทารกแรกเกิดเด็ดขาด!** ใช้เฉพาะ **10% Dextrose in Water (D10W) Minibolus 2 mL/kg (200 mg/kg) IV** แล้วต่อ Continuous D10W infusion ที่ **GIR 5–8 mg/kg/min** (~72–115 mL/kg/day ของ D10W)",
+      "เป้าหมายระดับน้ำตาลระหว่างให้ IV ในทารกที่มีอาการคือ **40–50 mg/dL** (หลีกเลี่ยงการดันน้ำตาลสูงเกินไปเพราะจะกระตุ้น Insulin หลั่งเพิ่มจนน้ำตาลตกซ้ำ — Rebound hypoglycemia!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบความเข้มข้น Dextrose สูงสุดที่อนุญาตทาง Peripheral IV ของ NICU รพ. (ปกติ <=12.5% DW; หากต้องใช้ >12.5% หรือ GIR >8–10 mg/kg/min ต้องเปิด Umbilical Venous Catheter / Central line) และนโยบายการใช้ 40% Oral Dextrose Gel ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "เจาะ DTX ซ้ำทุก 30–60 นาทีหลังป้อนนมหรือหลังให้ IV D10W จนระดับน้ำตาลคงที่ >45 mg/dL ต่อเนื่องอย่างน้อย **3 รอบการกิน-อดอาหาร (Feed-fast cycles)** ก่อนจำหน่าย",
+        "เฝ้าระวังอุณหภูมิกาย (Hypothermia กระตุ้น Hypoglycemia!), อาการชัก, Apnea และอัตราการไหลของ IV (ป้องกัน Extravasation!)"
+      ],
+      "investigations": [
+        "Serial DTX + Lab Plasma glucose ยืนยัน; ส่ง Sepsis workup หากซึม/BT ผิดปกติ; เก็บ Critical sample หาก Persistent hypoglycemia หลัง 24 ชม."
+      ],
+      "fluids_diet": [
+        "กระตุ้นกินนมแม่/นมผสมภายใน 1 ชม.แรกหลังคลอด (ทุก 2–3 ชม.); หากไม่สามารถกินได้หรือเข้าเกณฑ์ IV -> เริ่ม Continuous **D10W infusion (GIR 5–8 mg/kg/min)**"
+      ],
+      "medications": [
+        "Symptomatic (<40 mg/dL) หรือ Asymptomatic ไม่ตอบสนองหลังป้อนนม (<25 ที่ 0–4 ชม. / <35 ที่ 4–24 ชม.): **10% DW 2 mL/kg IV minibolus** (200 mg/kg) ช้าๆ แล้วต่อ Continuous **D10W infusion GIR 5–8 mg/kg/min**",
+        "Refractory hypoglycemia (ต้องการ GIR >10–12 mg/kg/min): ปรึกษา Neonatology/Endocrine พิจารณา Central line (D12.5–D15W) หรือ Glucagon / Hydrocortisone / Diazoxide ตามสาเหตุ"
+      ],
+      "red_flags": [
+        "ชัก, หยุดหายใจ (Apnea), ซึมปลุกไม่ตื่น, หรือน้ำตาลยัง <40 mg/dL แม้ให้ D10W bolus + infusion -> แจ้ง NICU/Neonatologist ทันที!"
+      ]
+    }
   }
 ]

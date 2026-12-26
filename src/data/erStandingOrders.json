@@ -1253,5 +1253,52 @@
         "SpO2 <92% แม้ได้ O2, หอบเหนื่อยมากขึ้น/Pink frothy sputum (ARDS), ซึมลง/ชัก, หรือ Core temp <32°C + Arrhythmia -> เตรียม Intubation + PEEP + Active rewarming & ICU ทันที!"
       ]
     }
+  },
+  {
+    "id": "er-spinal-cord-injury",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (C-Spine + MAP 85–90!)",
+    "title": "Acute Spine & Spinal Cord Injury (ATLS 11e)",
+    "subtitle": "In-Line Immobilization, Neurogenic Shock (Avoid Phenylephrine!) & CT/MRI",
+    "evidence_basis": "ATLS 11th Edition, AANS/CNS Spine Trauma CPG & MDCU Trauma",
+    "source_note": "Y5/Trauma/Spine - Spinal Cord Injury.pdf & ATLS 11th Edition",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คง C-Spine Immobilization** (Rigid cervical collar + Supportive blocks + Log-roll) และมี **Low threshold สำหรับ Intubation** ใน Upper C-spine injury (C3–C5 ควบคุมกะบังลม — ทำ RSI ด้วย **Manual In-Line Stabilization** เสมอ!)",
+      "แยก **Neurogenic Shock** (บาดเจ็บระดับ >=T6: **BP ตก + หัวใจเต้นช้า Bradycardia + ผิวอุ่น** จากสูญเสีย Sympathetic tone — **ต้องตัด Hemorrhagic shock ออกก่อนเสมอ!**) ออกจาก **Spinal Shock** (การหายไปชั่วคราวของ Reflex/Flaccid paralysis ใต้ระดับบาดเจ็บ)",
+      "ประเมินระดับบาดเจ็บด้วย **ASIA Neurological Exam** (Motor/Sensory + Rectal tone/Perianal sensation/Bulbocarvernosus reflex — ระวัง Priapism!) และใช้ **Canadian C-Spine Rule** (ความไวสูงกว่า NEXUS) เพื่อตัดสินใจทำ Imaging"
+    ],
+    "key_labs": [
+      "**CT C-Spine / CT Whole Spine** ตามข้อบ่งชี้ (Canadian C-Spine Rule / NEXUS / Coma — **ไม่แนะนำ Dynamic flexion-extension X-ray ในระยะเฉียบพลัน!**)",
+      "**MRI Spine ภายใน 48 ชม.** หากมี Neurological deficit หรือ CT ปกติแต่ยังไม่รู้สึกตัว; Lab Trauma: CBC, BUN, Cr, Electrolytes, VBG/Lactate, Coag, Type & Screen"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กอายุน้อย (<8 ปี) มีศีรษะค่อนข้างโตกว่าลำตัว: **ต้องรองแผ่นหนุนใต้ลำตัว (Thoracic pad) หรือใช้ช่องเว้ารองท้ายทอย** เพื่อไม่ให้คอพับไปข้างหน้าขณะนอนบนกระดานแข็ง!",
+      "เด็กมีโอกาสเกิด **SCIWORA** (Spinal Cord Injury Without Radiographic Abnormality — X-ray/CT ปกติแต่มีอาการทางระบบประสาท) -> ต้องคง Collar และส่ง **MRI Spine** พร้อมปรึกษาประสาทศัลยแพทย์เด็กทันที; เป้าหมาย MAP ปรับตามอายุเด็ก!"
+    ],
+    "review_highlights": [
+      "**High-dose Methylprednisolone (NASCIS)** ไม่แนะนำให้ใช้เป็นประจำแล้วเนื่องจากหลักฐานขัดแย้งและเพิ่มความเสี่ยงติดเชื้อ, GI bleeding และ Hyperglycemia — ยืนยันเป้าหมาย **MAP 85–90 mmHg นาน 7 วัน** และแนวทางส่งผ่าตัด Early Decompression (<24 ชม.) กับทีม Ortho Spine / Neurosurg รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG (เฝ้าระวัง Bradycardia/Asystole ใน High cervical SCI!), SpO2, BP (ตั้งเป้า **SBP >90 & MAP 85–90 mmHg**), Serial Motor/Sensory exam และ Strict I/O (ใส่ Foley catheter ระบายปัสสาวะคั่ง!)"
+      ],
+      "investigations": [
+        "CT C-Spine / Thoracolumbar Spine + MRI Spine (หากมี Neuro deficit), Bedside eFAST (ตัดเลือดออกในท้องก่อนสรุปว่าเป็น Neurogenic shock!), CBC, Electrolytes, Lactate, Coag, Type & Screen"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมผ่าตัด Decompression/Stabilization; ให้ **Balanced Crystalloid (Ringer Lactate)** พยุง Euvolemia (หลีกเลี่ยงการโหลด NSS ปริมาณมากเสี่ยง Hyperchloremic metabolic acidosis และระวัง Fluid overload ใน Neurogenic shock!)"
+      ],
+      "medications": [
+        "Vasopressor สำหรับ Neurogenic Shock (หลังให้สารน้ำเพียงพอเพื่อคง **MAP 85–90 mmHg**): 1st-line **Norepinephrine** (หรือ Dopamine / Epinephrine ที่มีทั้ง Alpha+Beta) — **หลีกเลี่ยง Phenylephrine** เพราะทำให้ Reflex bradycardia แย่ลง!",
+        "Symptomatic Bradycardia: **Atropine 1 mg IV** (และเตรียม Transcutaneous Pacing หากมี High cervical vagal surge ระหว่างดูดเสมหะ!)",
+        "ไม่ให้ High-dose Methylprednisolone เป็นประจำ; พิจารณา Stress ulcer & DVT prophylaxis (Mechanical IPC ก่อน) ร่วมกับทีมศัลย์/ICU"
+      ],
+      "red_flags": [
+        "Upper C-spine (C3–C5) เริ่มหายใจแผ่ว/พูดเบา/Vital capacity ตก -> Intubate ทันทีด้วย Manual in-line stabilization!",
+        "Motor/Sensory level ไต่สูงขึ้น (Ascending neurological deficit) หรือ Complete/Incomplete cord compression -> ปรึกษา Ortho Spine / Neurosurg เพื่อ Emergent MRI & Surgical Decompression ทันที!"
+      ]
+    }
   }
 ]

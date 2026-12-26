@@ -6,9 +6,12 @@ rules_version = '2';
 //    caseId: string (required, immutable, 1..80, ^[a-zA-Z0-9_-]+$),
 //    code: string (required, 1..40), ward: string (required, <= 60),
 //    bed: string (required, <= 20), ageSex: string (required, <= 20),
-//    dx: string (required, <= 500), priority: string (required, urgent|watch|stable),
+//    dx: string (required, <= 500), underlyingDisease: string (required, <= 500),
+//    homeMeds: string (required, <= 1000),
+//    priority: string (required, urgent|watch|stable),
 //    allergies: list (required, <= 30), weightKg: string (required, <= 16),
-//    creatinine: string (required, <= 16), crDate: string (required, <= 20),
+//    creatinine: string (required, <= 16), baselineCr: string (required, <= 16),
+//    crDate: string (required, <= 20), soapDate: string (required, <= 20),
 //    soap: map {s,o,a,p <= 2000} (required), soapHistory: list (required, <= 60),
 //    tasks: list (required, <= 100), contingency: string (required, <= 1000),
 //    createdAt: timestamp (required, immutable), updatedAt: timestamp (required)
@@ -62,13 +65,15 @@ service cloud.firestore {
     function isValidWardCase(data) {
       return hasRequiredFields([
           'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
-          'priority', 'allergies', 'weightKg', 'creatinine', 'crDate',
-          'soap', 'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
+          'underlyingDisease', 'homeMeds', 'priority', 'allergies', 'weightKg',
+          'creatinine', 'baselineCr', 'crDate', 'soapDate', 'soap',
+          'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
         ])
         && hasOnlyAllowedFields([
           'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
-          'priority', 'allergies', 'weightKg', 'creatinine', 'crDate',
-          'soap', 'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
+          'underlyingDisease', 'homeMeds', 'priority', 'allergies', 'weightKg',
+          'creatinine', 'baselineCr', 'crDate', 'soapDate', 'soap',
+          'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
         ])
         && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
         && data.caseId is string && data.caseId.size() >= 1 && data.caseId.size() <= 80
@@ -78,11 +83,15 @@ service cloud.firestore {
         && data.bed is string && data.bed.size() <= 20
         && data.ageSex is string && data.ageSex.size() <= 20
         && data.dx is string && data.dx.size() <= 500
+        && data.underlyingDisease is string && data.underlyingDisease.size() <= 500
+        && data.homeMeds is string && data.homeMeds.size() <= 1000
         && data.priority in ['urgent', 'watch', 'stable']
         && data.allergies is list && data.allergies.size() <= 30
         && data.weightKg is string && data.weightKg.size() <= 16
         && data.creatinine is string && data.creatinine.size() <= 16
+        && data.baselineCr is string && data.baselineCr.size() <= 16
         && data.crDate is string && data.crDate.size() <= 20
+        && data.soapDate is string && data.soapDate.size() <= 20
         && isValidSoap(data.soap)
         && data.soapHistory is list && data.soapHistory.size() <= 60
         && data.tasks is list && data.tasks.size() <= 100

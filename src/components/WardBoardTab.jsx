@@ -1,10 +1,9 @@
 import { useState, useMemo, useEffect, useCallback } from 'react';
-import { Plus, Search, FileDown, Copy, Sunrise, LayoutGrid, Clock } from 'lucide-react';
+import { Plus, Search, FileDown, Copy, LayoutGrid, Clock, CheckCheck } from 'lucide-react';
 import WardCaseCard from './WardCaseCard';
 import WardCaseModal from './WardCaseModal';
 import WardTasksTimeline from './WardTasksTimeline';
 import WardDischargeModal from './WardDischargeModal';
-import WardNewDayModal from './WardNewDayModal';
 import WardMediaModal from './WardMediaModal';
 import {
   sortCasesByPriority,
@@ -12,6 +11,7 @@ import {
   copyToClipboard,
   downloadFile,
 } from '../utils/formatters';
+import { getTodayLocalDate } from '../utils/clinicalUtils';
 import { countMediaByCase, deleteAllMediaForCase } from '../utils/mediaStorage';
 
 export default function WardBoardTab({ cases, setCases, privacyMask, showToast, onDischargeCase }) {
@@ -23,7 +23,6 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
   const [editingCase, setEditingCase] = useState(null);
   const [dischargingCase, setDischargingCase] = useState(null);
   const [mediaCase, setMediaCase] = useState(null);
-  const [newDayOpen, setNewDayOpen] = useState(false);
   const [mediaCounts, setMediaCounts] = useState({});
 
   const refreshMediaCounts = useCallback(() => {
@@ -34,6 +33,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
 
   const wards = useMemo(() => Array.from(new Set(cases.map((c) => c.ward).filter(Boolean))).sort(), [cases]);
   const totalPendingTasks = useMemo(() => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0), [cases]);
+  const totalDoneTasks = useMemo(() => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => t.done).length, 0), [cases]);
 
   const filteredCases = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -41,7 +41,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
       if (wardFilter !== 'ALL' && c.ward !== wardFilter) return false;
       if (priorityFilter !== 'ALL' && c.priority !== priorityFilter) return false;
       if (!q) return true;
-      const hay = [c.code, c.ward, c.bed, c.dx, c.contingency, ...(c.allergies || []), ...(c.tasks || []).map((t) => t.text)].join(' ').toLowerCase();
+      const hay = [c.code, c.ward, c.bed, c.dx, c.underlyingDisease, c.homeMeds, c.contingency, ...(c.allergies || []), ...(c.tasks || []).map((t) => t.text)].join(' ').toLowerCase();
       return hay.includes(q);
     });
     return sortCasesByPriority(list);
@@ -61,26 +61,35 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
   };
 
   const updateTasks = (caseId, updater) =>
-    setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, tasks: updater(c.tasks || []) } : c)));
+    setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, tasks: updater(c.tasks || []), updatedAt: new Date().toISOString() } : c)));
 
-  const handleStartNewDay = () => {
-    const archiveDate = new Date().toISOString().slice(0, 10);
+  const handleUpdateTodaySoap = (caseId, field, value) => {
+    const today = getTodayLocalDate();
+    setCases((prev) =>
+      prev.map((c) =>
+        c.id === caseId
+          ? { ...c, soapDate: today, soap: { s: '', o: '', a: '', p: '', ...(c.soap || {}), [field]: value }, updatedAt: new Date().toISOString() }
+          : c
+      )
+    );
+  };
+
+  const handleUpdateHistorySoap = (caseId, histIdx, nextSoap) => {
     setCases((prev) =>
       prev.map((c) => {
-        const cur = c.soap || { s: '', o: '', a: '', p: '' };
-        const hasSoap = cur.s || cur.o || cur.a || cur.p;
-        const oldHist = Array.isArray(c.soapHistory) ? c.soapHistory : [];
-        const nextHistory = hasSoap ? [{ date: archiveDate, ...cur }, ...oldHist] : oldHist;
-        return {
-          ...c,
-          soapHistory: nextHistory,
-          soap: { s: '', o: '', a: '', p: cur.p || '' },
-          tasks: (c.tasks || []).filter((t) => !t.done),
-          updatedAt: new Date().toISOString(),
-        };
+        if (c.id !== caseId) return c;
+        const hist = Array.isArray(c.soapHistory) ? [...c.soapHistory] : [];
+        if (!hist[histIdx]) return c;
+        hist[histIdx] = { ...hist[histIdx], ...nextSoap };
+        return { ...c, soapHistory: hist, updatedAt: new Date().toISOString() };
       })
     );
-    showToast('เริ่มวันใหม่แล้ว: เก็บ SOAP วันเดิมเข้าประวัติเทียบทุกวัน และล้างงานที่เสร็จแล้ว');
+    showToast('อัปเดต SOAP ย้อนหลังแล้ว');
+  };
+
+  const handleClearDoneTasks = () => {
+    setCases((prev) => prev.map((c) => ({ ...c, tasks: (c.tasks || []).filter((t) => !t.done), updatedAt: new Date().toISOString() })));
+    showToast(`ล้างงานที่ทำเสร็จแล้ว (${totalDoneTasks} รายการ) เรียบร้อย`);
   };
 
   const handleCopyMarkdown = async () => {
@@ -89,7 +98,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
   };
 
   const handleDownloadMarkdown = () => {
-    downloadFile(formatWardCasesMarkdown(filteredCases), `ward-round-${new Date().toISOString().slice(0, 10)}.md`, 'text/markdown');
+    downloadFile(formatWardCasesMarkdown(filteredCases), `ward-round-${getTodayLocalDate()}.md`, 'text/markdown');
     showToast('ดาวน์โหลดไฟล์ Markdown แล้ว');
   };
 
@@ -99,14 +108,16 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
         <div>
           <h1 className="text-xl font-bold text-slate-900">Ward Round & Case Tracker</h1>
           <p className="text-xs text-slate-500">
-            Auto CrCl + Multi-day SOAP + แนะนำประจำวัน + แนบรูป/วิดีโอ • {filteredCases.length}/{cases.length} เคส
+            เปิดช่อง SOAP วันใหม่อัตโนมัติ ({getTodayLocalDate()}) • Auto CrCl & Baseline AKI • {filteredCases.length}/{cases.length} เคส
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <button type="button" id="btn-start-new-day" onClick={() => setNewDayOpen(true)} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900 hover:bg-amber-100">
-            <Sunrise className="w-3.5 h-3.5 text-amber-600" /> เริ่มวันใหม่
-          </button>
+          {totalDoneTasks > 0 && (
+            <button type="button" onClick={handleClearDoneTasks} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-200/70">
+              <CheckCheck className="w-3.5 h-3.5 text-teal-600" /> ล้างงานเสร็จ ({totalDoneTasks})
+            </button>
+          )}
           <button type="button" id="btn-ward-copy-md" onClick={handleCopyMarkdown} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50">
             <Copy className="w-3.5 h-3.5" /> Copy MD
           </button>
@@ -131,7 +142,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
 
         <div className="relative flex-1">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา รหัสเคส, เตียง, Diagnosis, แพ้ยา, งานค้าง..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา รหัสเคส, Diagnosis, โรคประจำตัว, ยาเดิม, แพ้ยา, งานค้าง..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs focus:outline-none focus:border-teal-500" />
         </div>
 
         <div className="flex gap-2">
@@ -170,6 +181,8 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
               onAddTask={(id, text, dueTime) => updateTasks(id, (ts) => [...ts, { id: `t-${Date.now()}`, text, dueTime: dueTime || '', done: false }])}
               onToggleTask={(id, tid) => updateTasks(id, (ts) => ts.map((t) => (t.id === tid ? { ...t, done: !t.done } : t)))}
               onDeleteTask={(id, tid) => updateTasks(id, (ts) => ts.filter((t) => t.id !== tid))}
+              onUpdateTodaySoap={handleUpdateTodaySoap}
+              onUpdateHistorySoap={handleUpdateHistorySoap}
             />
           ))}
         </div>
@@ -177,7 +190,6 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
 
       <WardCaseModal isOpen={modalOpen} editingCase={editingCase} onClose={() => { setModalOpen(false); setEditingCase(null); }} onSave={handleSaveCase} />
       <WardDischargeModal caseItem={dischargingCase} onClose={() => setDischargingCase(null)} onConfirm={(payload) => { deleteAllMediaForCase(payload.caseId).catch(() => {}); onDischargeCase(payload); }} />
-      <WardNewDayModal isOpen={newDayOpen} cases={cases} onClose={() => setNewDayOpen(false)} onConfirm={handleStartNewDay} />
       <WardMediaModal caseItem={mediaCase} privacyMask={privacyMask} onClose={() => setMediaCase(null)} onMediaChanged={refreshMediaCounts} showToast={showToast} />
     </section>
   );

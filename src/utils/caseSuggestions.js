@@ -1,6 +1,6 @@
 // Local-first Smart Daily Suggestion Engine analyzing case overview + multi-day SOAP trends
 
-import { calculateCaseCrCl, evaluateCaseRenalAlert, getAllSoapDays } from './clinicalUtils';
+import { calculateCaseCrCl, evaluateCaseRenalAlert, evaluateAkiStatus, getAllSoapDays } from './clinicalUtils';
 
 function daysSince(dateStr) {
   if (!dateStr) return null;
@@ -12,7 +12,8 @@ function daysSince(dateStr) {
 export function generateDailySuggestions(caseItem, mediaCount = 0) {
   const suggestions = [];
   const days = getAllSoapDays(caseItem);
-  const dx = (caseItem.dx || '').toLowerCase();
+  const dx = `${caseItem.dx || ''} ${caseItem.underlyingDisease || ''}`.toLowerCase();
+  const meds = (caseItem.homeMeds || '').toLowerCase();
   const allSoapText = days.map((d) => `${d.s} ${d.o} ${d.a} ${d.p}`).join(' ').toLowerCase();
   const today = days[0];
   const existingTaskTexts = (caseItem.tasks || []).map((t) => t.text.toLowerCase()).join(' ');
@@ -22,7 +23,20 @@ export function generateDailySuggestions(caseItem, mediaCount = 0) {
     suggestions.push({ id, category, priority, text, taskText: taskText || text });
   };
 
-  // 1. Auto CrCl & Renal Trend Checks
+  // 1. Auto CrCl, Baseline Cr (KDIGO AKI) & Home Med Safety Checks
+  const aki = evaluateAkiStatus(caseItem.creatinine, caseItem.baselineCr);
+  if (aki && aki.stage >= 1) {
+    const nephroHit = /metformin|nsaid|ibuprofen|naproxen|diclofenac|enalapril|losartan|valsartan|ramipril|spironolactone|gentamicin/i.test(meds);
+    add(
+      'aki-baseline',
+      `KDIGO AKI Stage ${aki.stage}`,
+      'high',
+      nephroHit
+        ? `${aki.badge} — พบยาเดิมที่เสี่ยงต่อไต/Metformin/ACEi-ARB ใน Home Meds พิจารณา Hold ยาและตรวจ BUN/Cr/Electrolytes`
+        : aki.alert,
+      `ทบทวน Hold ยาเดิมเสี่ยงต่อไต (AKI Stage ${aki.stage}) และติดตาม BUN/Cr/I/O`
+    );
+  }
   const crcl = calculateCaseCrCl(caseItem);
   const renalAlert = evaluateCaseRenalAlert(crcl);
   if (renalAlert && renalAlert.severity !== 'normal') {
@@ -34,8 +48,26 @@ export function generateDailySuggestions(caseItem, mediaCount = 0) {
       `ทวนขนาดยาปรับตามค่าไต (CrCl ${crcl} mL/min) และติดตาม I/O`
     );
   }
+  if (Number(caseItem.creatinine) > 1.2 && !caseItem.baselineCr) {
+    add(
+      'missing-base-cr',
+      'Baseline Cr',
+      'low',
+      `ค่า Cr สูง (${caseItem.creatinine}) แต่ยังไม่ได้กรอก Baseline Cr เดิม — กรอกเพิ่มเพื่อประเมิน AKI vs CKD อัตโนมัติ`,
+      'สืบค้นและกรอกค่า Baseline Cr เดิมของผู้ป่วย'
+    );
+  }
+  if (/warfarin|rivaroxaban|apixaban|dabigatran|edoxaban|clopidogrel|aspirin/i.test(meds)) {
+    add(
+      'anticoag-check',
+      'Home Meds',
+      'medium',
+      'ผู้ป่วยมียาเดิมกลุ่ม Anticoagulant / Antiplatelet — ทบทวนความจำเป็นในการ Continue/Hold และเช็ก INR/Bleeding risk',
+      'ทบทวนคำสั่ง Continue/Hold ยาละลายลิ่มเลือด (Home Meds) และเช็ก INR/อาการเลือดออก'
+    );
+  }
   const crAge = daysSince(caseItem.crDate);
-  if (caseItem.creatinine && crAge !== null && crAge >= 2 && (renalAlert?.severity !== 'normal' || dx.includes('aki') || dx.includes('hf'))) {
+  if (caseItem.creatinine && crAge !== null && crAge >= 2 && (renalAlert?.severity !== 'normal' || aki?.stage >= 1 || dx.includes('aki') || dx.includes('hf'))) {
     add(
       'repeat-cr',
       'Lab Follow-up',

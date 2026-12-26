@@ -5,10 +5,10 @@ Local-first PWA web application designed for medical externs / interns (`localSt
 ## Features (5 Focused Modules)
 - **Real-Time Multi-Device Sync (PC ⇄ Mobile)**: Sign in with the same Google Account on desktop and mobile to sync Ward Cases (SOAP, tasks, CrCl parameters), Shift Roster, and Privacy Mask live via Cloud Firestore (`onSnapshot`) while keeping clinical photos/videos local-only in IndexedDB.
 - **Ward Round & Case Tracker**:
-  - De-identified cases (`code`, `ward`, `bed`, `age/sex`, `priority`), drug allergies, weight, Cr + lab date.
-  - **Automatic Cockcroft-Gault CrCl & Renal Dose Alerts** calculated automatically for every case (`<15`, `<30`, `<60` mL/min warnings).
-  - **Multi-Day SOAP Comparison**: Compare S/O/A/P side-by-side across all hospital days (Start New Day archives daily SOAP and clears completed tasks).
-  - **Smart Daily Suggestions**: Analyzes case overview + multi-day SOAP trends to recommend follow-up actions with 1-click `+ Task`.
+  - De-identified cases (`code`, `ward`, `bed`, `age/sex`, `priority`), **Underlying Disease (U/D)**, **Home Medications (ยาเดิม)**, drug allergies, weight, **Baseline Cr** + latest Cr & lab date.
+  - **Automatic Cockcroft-Gault CrCl & KDIGO AKI Stage Detection** (comparing latest Cr vs Baseline Cr with real-time nephrotoxic home-med alerts).
+  - **Automatic Daily SOAP Rollover & Inline Dashboard Editor**: Automatically archives yesterday's SOAP at the start of each new day (zero manual "Start New Day" button needed) and lets you type/edit Today's S/O/A/P directly on the dashboard side-by-side with all previous days (plus 1-click Copy Yesterday's Plan).
+  - **Smart Daily Suggestions**: Analyzes case overview, U/D, home meds, Baseline Cr AKI status, and multi-day SOAP trends with 1-click `+ Task`.
   - **Per-Case Photo & Video Uploads (IndexedDB)**: Attach de-identified wound, lab, EKG, or imaging photos/videos per case (blurred when Privacy Mask is ON, stored locally only).
   - **All-Ward Task Timeline** sorted by due time + **Discharge/Transfer** from Ward Board.
 - **Handover & Sign-out Builder**: Auto-synced from Ward Board with Auto CrCl badges, Hospital PDPA banner, and default-ON Strict De-ID mode for LINE/chat.

@@ -41,6 +41,16 @@
           "description": "Working diagnosis or active problem.",
           "maxLength": 500
         },
+        "underlyingDisease": {
+          "type": "string",
+          "description": "Underlying diseases / comorbidities.",
+          "maxLength": 500
+        },
+        "homeMeds": {
+          "type": "string",
+          "description": "Current / home medications list.",
+          "maxLength": 1000
+        },
         "priority": {
           "type": "string",
           "description": "Clinical triage priority.",
@@ -58,12 +68,22 @@
         },
         "creatinine": {
           "type": "string",
-          "description": "Serum creatinine in mg/dL.",
+          "description": "Latest serum creatinine in mg/dL.",
+          "maxLength": 16
+        },
+        "baselineCr": {
+          "type": "string",
+          "description": "Baseline serum creatinine in mg/dL for AKI comparison.",
           "maxLength": 16
         },
         "crDate": {
           "type": "string",
-          "description": "Date of creatinine measurement (YYYY-MM-DD).",
+          "description": "Date of latest creatinine measurement (YYYY-MM-DD).",
+          "maxLength": 20
+        },
+        "soapDate": {
+          "type": "string",
+          "description": "Local calendar date (YYYY-MM-DD) for current editable SOAP.",
           "maxLength": 20
         },
         "soap": {
@@ -88,7 +108,7 @@
         },
         "createdAt": {
           "type": "string",
-          "description": "Server/client Firestore timestamp when created."
+          "description": "Firestore timestamp when created."
         },
         "updatedAt": {
           "type": "string",
@@ -103,11 +123,15 @@
         "bed",
         "ageSex",
         "dx",
+        "underlyingDisease",
+        "homeMeds",
         "priority",
         "allergies",
         "weightKg",
         "creatinine",
+        "baselineCr",
         "crDate",
+        "soapDate",
         "soap",
         "soapHistory",
         "tasks",

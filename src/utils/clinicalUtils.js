@@ -177,8 +177,86 @@ export function sortAllWardTasks(cases) {
   });
 }
 
+export function getTodayLocalDate() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function evaluateAkiStatus(creatinine, baselineCr) {
+  const scr = Number(creatinine);
+  const base = Number(baselineCr);
+  if (!Number.isFinite(scr) || scr <= 0 || !Number.isFinite(base) || base <= 0) return null;
+  const ratio = scr / base;
+  const delta = scr - base;
+  if (ratio >= 3.0 || scr >= 4.0) {
+    return {
+      stage: 3,
+      severity: 'critical',
+      badge: `AKI Stage 3 (Cr ${scr} vs Base ${base})`,
+      alert: `Cr เพิ่มขึ้น ${ratio.toFixed(1)} เท่าจาก Baseline (${base}) — ประเมินภาวะวิกฤต (AEIOU), หยุดยา Nephrotoxic/Metformin/NSAIDs และปรึกษา Nephro/Resident ทันที`,
+    };
+  }
+  if (ratio >= 2.0) {
+    return {
+      stage: 2,
+      severity: 'high',
+      badge: `AKI Stage 2 (Cr ${scr} vs Base ${base})`,
+      alert: `Cr เพิ่มขึ้น ${ratio.toFixed(1)} เท่าจาก Baseline (${base}) — หยุดยา Nephrotoxic (NSAIDs/ACEi/ARB/Metformin/Aminoglycosides), เช็ก Volume status & Urine output`,
+    };
+  }
+  if (ratio >= 1.5 || delta >= 0.3) {
+    return {
+      stage: 1,
+      severity: 'caution',
+      badge: `AKI Stage 1 (Cr ${scr} vs Base ${base})`,
+      alert: `Cr เพิ่มจาก Baseline ${base} (+${delta.toFixed(2)} / ${ratio.toFixed(1)}x) — ทบทวนยาเดิมที่เสี่ยงต่อไต, เช็ก I/O และติดตาม Cr/Electrolytes ซ้ำ`,
+    };
+  }
+  return {
+    stage: 0,
+    severity: 'normal',
+    badge: `Base Cr ${base} (คงที่)`,
+    alert: null,
+  };
+}
+
+export function rolloverCaseToToday(caseItem, today = getTodayLocalDate()) {
+  if (!caseItem) return caseItem;
+  const caseDate = caseItem.soapDate || (caseItem.updatedAt || today).slice(0, 10);
+  if (caseDate >= today) {
+    return caseItem.soapDate ? caseItem : { ...caseItem, soapDate: today };
+  }
+  const cur = caseItem.soap || { s: '', o: '', a: '', p: '' };
+  const hasSoap = Boolean((cur.s || '').trim() || (cur.o || '').trim() || (cur.a || '').trim() || (cur.p || '').trim());
+  const oldHist = Array.isArray(caseItem.soapHistory) ? caseItem.soapHistory : [];
+  const alreadyArchived = oldHist.some((h) => h.date === caseDate);
+  const nextHistory = hasSoap && !alreadyArchived
+    ? [{ date: caseDate, s: cur.s || '', o: cur.o || '', a: cur.a || '', p: cur.p || '' }, ...oldHist]
+    : oldHist;
+  return {
+    ...caseItem,
+    soapDate: today,
+    soap: { s: '', o: '', a: '', p: '' },
+    soapHistory: nextHistory,
+    tasks: (caseItem.tasks || []).filter((t) => !t.done),
+  };
+}
+
+export function rolloverCasesToToday(cases, today = getTodayLocalDate()) {
+  let changed = false;
+  const next = cases.map((c) => {
+    const rolled = rolloverCaseToToday(c, today);
+    if (rolled !== c) changed = true;
+    return rolled;
+  });
+  return { cases: next, changed };
+}
+
 export function getAllSoapDays(caseItem) {
-  const todayDate = (caseItem.updatedAt || new Date().toISOString()).slice(0, 10);
+  const todayDate = caseItem.soapDate || getTodayLocalDate();
   const current = caseItem.soap || { s: '', o: '', a: '', p: '' };
   const history = Array.isArray(caseItem.soapHistory)
     ? caseItem.soapHistory
@@ -187,7 +265,7 @@ export function getAllSoapDays(caseItem) {
       : [];
 
   return [
-    { date: todayDate, label: `วันนี้ (${todayDate})`, isToday: true, ...current },
+    { date: todayDate, label: `วันนี้ (${todayDate})`, isToday: true, s: current.s || '', o: current.o || '', a: current.a || '', p: current.p || '' },
     ...history.map((h, idx) => ({
       date: h.date || `Day -${idx + 1}`,
       label: h.date || `วันก่อนหน้า #${idx + 1}`,

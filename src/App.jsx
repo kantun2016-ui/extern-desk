@@ -1,4 +1,4 @@
-import { useState, useCallback, useRef } from 'react';
+import { useState, useCallback, useRef, useEffect } from 'react';
 import {
   useLocalStorage,
   STORAGE_KEYS,
@@ -8,6 +8,7 @@ import {
 import { useCloudSync } from './hooks/useCloudSync';
 import { INITIAL_CASES, INITIAL_SHIFTS } from './utils/seedDefaults';
 import { downloadFile } from './utils/formatters';
+import { rolloverCasesToToday } from './utils/clinicalUtils';
 import AppNavigation from './components/AppNavigation';
 import Toast from './components/Toast';
 import WardBoardTab from './components/WardBoardTab';
@@ -29,6 +30,23 @@ export default function App() {
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(() => setToast(null), 3500);
   }, []);
+
+  useEffect(() => {
+    const checkRollover = () => {
+      setCases((prev) => {
+        const { cases: next, changed } = rolloverCasesToToday(prev);
+        return changed ? next : prev;
+      });
+    };
+    checkRollover();
+    const onVisible = () => { if (document.visibilityState === 'visible') checkRollover(); };
+    document.addEventListener('visibilitychange', onVisible);
+    const interval = setInterval(checkRollover, 60000);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      clearInterval(interval);
+    };
+  }, [setCases]);
 
   const sync = useCloudSync({
     cases,

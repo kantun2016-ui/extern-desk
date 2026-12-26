@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { Copy, AlertTriangle, Square, CheckCircle2, FileText, ChevronDown, ChevronUp, ShieldAlert, Clock } from 'lucide-react';
 import { PRIORITY_META, sortCasesByPriority, formatHandoverSummary, copyToClipboard } from '../utils/formatters';
-import { calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
+import { calculateCaseCrCl, evaluateCaseRenalAlert, evaluateAkiStatus } from '../utils/clinicalUtils';
 
 export default function HandoverTab({ cases, onToggleTask, privacyMask, showToast }) {
   const [scope, setScope] = useState('urgent_watch');
@@ -96,6 +96,7 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
             const pMeta = PRIORITY_META[c.priority] || PRIORITY_META.stable;
             const pendingTasks = (c.tasks || []).filter((t) => !t.done);
             const renal = evaluateCaseRenalAlert(calculateCaseCrCl(c));
+            const aki = evaluateAkiStatus(c.creatinine, c.baselineCr);
             return (
               <article key={c.id} className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2.5 shadow-xs">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -113,12 +114,19 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
                         {renal.badge}
                       </span>
                     )}
+                    {aki && aki.stage >= 1 && (
+                      <span className={`px-2 py-0.5 rounded border font-mono text-[11px] font-bold bg-rose-50 text-rose-800 border-rose-300 ${maskCls}`}>
+                        {aki.badge}
+                      </span>
+                    )}
                   </div>
                   <span className="text-xs font-medium text-slate-500">งานค้าง {pendingTasks.length} รายการ</span>
                 </div>
 
                 <div className={`space-y-1 ${maskCls}`}>
                   <p className="text-sm font-semibold text-slate-800">{c.dx}</p>
+                  {c.underlyingDisease && <p className="text-xs text-slate-600"><span className="font-semibold">U/D:</span> {c.underlyingDisease}</p>}
+                  {c.homeMeds && <p className="text-xs text-indigo-900/90"><span className="font-semibold">ยาเดิม:</span> {c.homeMeds}</p>}
                   {c.soap?.a && <p className="text-xs text-slate-600">Assessment: {c.soap.a}</p>}
                 </div>
 

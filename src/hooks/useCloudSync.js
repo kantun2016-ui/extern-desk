@@ -11,6 +11,7 @@ import {
   workspaceFingerprint,
   toFirestoreWorkspaceDoc,
 } from '../utils/cloudSyncHelpers';
+import { rolloverCasesToToday } from '../utils/clinicalUtils';
 
 export function useCloudSync({ cases, setCases, shifts, setShifts, privacyMask, setPrivacyMask, showToast }) {
   const [user, setUser] = useState(null);
@@ -106,10 +107,11 @@ export function useCloudSync({ cases, setCases, shifts, setShifts, privacyMask, 
           latestCloudCases = parsed;
           remoteCasesRef.current = nextMap;
 
+          const rolled = rolloverCasesToToday(parsed);
           if (snap.size > 0 || readyRef.current.hydrated) {
-            applyingRemoteRef.current = true;
-            setCases(parsed);
-            setTimeout(() => { applyingRemoteRef.current = false; }, 0);
+            if (!rolled.changed) applyingRemoteRef.current = true;
+            setCases(rolled.cases);
+            if (!rolled.changed) setTimeout(() => { applyingRemoteRef.current = false; }, 0);
             setLastSyncedAt(new Date());
             setSyncStatus(snap.metadata.hasPendingWrites ? 'syncing' : 'synced');
           }

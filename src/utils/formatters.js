@@ -45,13 +45,22 @@ export function formatWardCasesMarkdown(cases) {
     const pLabel = PRIORITY_META[c.priority]?.label?.toUpperCase() || 'STABLE';
     lines.push(`## [${pLabel}] ${c.code} — ${c.ward} Bed ${c.bed} (${c.ageSex})`);
     lines.push(`- **Dx / Active Problems:** ${c.dx || '-'}`);
+    if (c.underlyingDisease) {
+      lines.push(`- **Underlying Disease:** ${c.underlyingDisease}`);
+    }
+    if (c.homeMeds) {
+      lines.push(`- **Medications / ยาเดิม:** ${c.homeMeds}`);
+    }
     if (c.allergies?.length) {
       lines.push(`- **Drug Allergies:** ${Array.isArray(c.allergies) ? c.allergies.join(', ') : c.allergies}`);
     }
-    if (c.weightKg || c.creatinine) {
-      lines.push(
-        `- **Parameters:** Wt ${c.weightKg || '-'} kg | Cr ${c.creatinine || '-'}${c.crDate ? ` (${c.crDate})` : ''}`
-      );
+    if (c.weightKg || c.creatinine || c.baselineCr) {
+      const crPart = c.creatinine
+        ? `Cr ${c.creatinine}${c.baselineCr ? ` (Base ${c.baselineCr})` : ''}${c.crDate ? ` [${c.crDate}]` : ''}`
+        : c.baselineCr
+          ? `Base Cr ${c.baselineCr}`
+          : 'Cr -';
+      lines.push(`- **Parameters:** Wt ${c.weightKg || '-'} kg | ${crPart}`);
     }
     if (c.soap?.s || c.soap?.o || c.soap?.a || c.soap?.p) {
       if (c.soap.s) lines.push(`- **S:** ${c.soap.s}`);
@@ -99,6 +108,11 @@ export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
 
     lines.push(header);
     lines.push(`   Dx: ${c.dx || '-'}`);
+    if (c.underlyingDisease) lines.push(`   U/D: ${c.underlyingDisease}`);
+    if (c.homeMeds) lines.push(`   Meds: ${c.homeMeds}`);
+    if (c.creatinine) {
+      lines.push(`   Cr: ${c.creatinine}${c.baselineCr ? ` (Base ${c.baselineCr})` : ''}`);
+    }
     if (c.allergies?.length) {
       lines.push(`   Allergy: ${Array.isArray(c.allergies) ? c.allergies.join(', ') : c.allergies}`);
     }

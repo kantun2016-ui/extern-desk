@@ -13,9 +13,9 @@ coverage/
 *.map
 *.d.ts
 *.tsbuildinfo
-src/
-public/
-vite.config.js
-index.html
-README.md
-GEMINI.md
+/src/
+/public/
+/index.html
+/README.md
+/GEMINI.md
+/vite.config.js

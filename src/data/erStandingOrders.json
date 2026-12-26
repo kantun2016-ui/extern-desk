@@ -8,6 +8,7 @@
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
+      "วัด BP ให้ถูกวิธีตาม EMCC KCMH: นั่งพัก >=5 นาที วัดซ้ำ 2 ครั้งห่าง 1–2 นาที (ต่าง <=10 mmHg), ถุงลมกว้าง 80% ของรอบแขน",
       "แยก Hypertensive Emergency (มี TOD) ออกจาก Urgency (ไม่มี TOD)",
       "ตรวจ TOD ทุกระบบ: Brain, Heart, Aorta (วัด BP 2 แขนต่างกัน >20 mmHg), Kidney, Eye, Pregnancy",
       "เป้าหมายลด MAP <=20–25% ใน 1 ชม.แรก (ยกเว้น Aortic Dissection ลด SBP <120 & HR <60 เร็วที่สุด; Ischemic Stroke ใช้ Permissive HTN)"
@@ -42,7 +43,11 @@
         "BP ตกเร็วเกิน 25% ใน 1 ชม. ร่วมกับซึมลง อ่อนแรง หรือเจ็บอก -> หยุด/ลดยา IV และแจ้งแพทย์เวรทันที",
         "เจ็บอกทะลุหลัง / ชีพจรไม่เท่ากัน -> สงสัย Acute Aortic Dissection ปรึกษา CVT ทันที"
       ]
-    }
+    },
+    "source_note": "MDCU Y5 ER (Hypertensive Crisis — EMCC KCMH)",
+    "review_highlights": [
+      "เกณฑ์ DBP ของ Hypertensive Crisis ในสไลด์ EMCC KCMH ระบุ >110 mmHg ขณะที่บางแนวทางใช้ >=120 mmHg — ยืนยันเกณฑ์และขนาด IV Nicardipine/Labetalol ของ รพ."
+    ]
   },
   {
     "id": "er-dog-bite",
@@ -64,8 +69,8 @@
     ],
     "quick_reference": [
       "WHO Cat I (เลียผิวปกติไม่มีแผล): ล้างน้ำสบู่ ไม่ต้องฉีดวัคซีนหรือ RIG",
-      "WHO Cat II (ถลอกไม่มีเลือด): ล้างแผล + Rabies Vaccine",
-      "WHO Cat III (เลือดออก/ทะลุผิวหนัง/โดนเยื่อเมือก/ค้างคาว): ล้างแผล + Rabies Vaccine + RIG ทันที!"
+      "WHO Cat II (ถลอกไม่มีเลือด): ล้างแผล + Rabies Vaccine (สูตร TRC-ID 2-2-2-0-2-0 หรือ ESSEN IM 1-1-1-1-1-0)",
+      "WHO Cat III (เลือดออก/ทะลุผิวหนัง/โดนเยื่อเมือก/ค้างคาว): ล้างแผล + Rabies Vaccine + RIG (ERIG หรือ HRIG หาก Skin test ERIG บวก!)"
     ],
     "pediatric_dose_caution": [
       "Rabies Vaccine ในเด็กใช้ขนาดเท่าผู้ใหญ่ (ห้ามลดขนาดตามน้ำหนัก!); ฉีด IM ที่ Anterolateral thigh ในเด็กเล็ก <2 ปี (ห้ามฉีดสะโพก!)",
@@ -88,13 +93,19 @@
         "Rabies Vaccine (ID/IM ตามแนวทางสถานเสาวภา/รพ. เช่น TRC-ID 2-2-2-0-2)",
         "RIG (WHO Cat III): ERIG 40 IU/kg หรือ HRIG 20 IU/kg ฉีดแทรกรอบแผลให้มากที่สุด ที่เหลือฉีด IM คนละตำแหน่ง/syringe กับวัคซีน",
         "Tetanus (dT/Td +/- TIG) ตามประวัติวัคซีนและลักษณะแผล",
-        "Prophylactic Antibiotic: Amoxicillin-Clavulanate PO 3–5 วัน (เช็กประวัติแพ้ Penicillin!)"
+        "Prophylactic Antibiotic: Amoxicillin-Clavulanate PO 3–5 วัน (เช็กประวัติแพ้ Penicillin!)",
+        "ข้อห้ามสำคัญ (MDCU 2026): หลีกเลี่ยง Corticosteroids ในผู้สัมผัสโรคพิษสุนัขบ้า เพราะลดการสร้างภูมิคุ้มกัน; หากปริมาณ RIG ไม่พอฉีดทุกแผล ให้เจือจางด้วย NSS ตามอัตราส่วน รพ."
       ],
       "red_flags": [
         "Anaphylaxis หลังฉีด ERIG/วัคซีน -> ฉีด Adrenaline IM ทันที!",
         "แผลทะลุข้อ/เอ็น/เส้นประสาท หรือผู้ป่วยตัดม้าม/ตับแข็งมีไข้ -> Admit & IV ATB + ปรึกษาศัลย์"
       ]
-    }
+    },
+    "source_note": "MDCU Y5 ER (Rabies and Tetanus 2026)",
+    "review_highlights": [
+      "ตรวจสอบอัตราส่วนการเจือจาง RIG (สไลด์ระบุเจือจาง NSS หากไม่พอฉีดทุกแผล) และนโยบาย Skin Test ของ ERIG ของโรงพยาบาลก่อนฉีด",
+      "ตรวจสอบสูตรยาปฏิชีวนะทางเลือกกรณีแพ้ Penicillin และเกณฑ์ Booster ในผู้ที่เคยฉีดวัคซีนครบมาก่อน (<6 เดือน vs >=6 เดือน)"
+    ]
   },
   {
     "id": "er-acs",
@@ -650,6 +661,277 @@
       ],
       "red_flags": [
         "ซึมลง หมดแรงหายใจ SpO2 <88% แม้ใส่ NIV หรือ SBP ตก <90 -> หยุด NTG และเตรียม Intubation / Vasopressor ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-acute-pe",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (AHA/ACC 2026 Cat A–E)",
+    "title": "Acute Pulmonary Embolism (AHA/ACC 2026)",
+    "subtitle": "Categories A–E (±R), RV Strain Assessment & Anticoagulation",
+    "source_note": "MDCU Y5 ER (Acute PE — AHA/ACC 2026)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Pretest Probability (Wells/Geneva) -> D-dimer (ถ้า Low/Unlikely) หรือ CTPA ทันที (ถ้า Likely/High)",
+      "จัดระดับความเสี่ยงตาม AHA/ACC 2026 (Categories A–E ± R): ประเมิน Hemodynamics (BP/Perfusion), RV dysfunction (Echo/CT: RV/LV >=1.0, TAPSE <1.6 cm), และ Biomarkers (Troponin, BNP, Lactate)",
+      "ระวัง RV Failure Spiral: หลีกเลี่ยงการโหลดสารน้ำมากเกินไป (ทำให้ RV โตดันผนังกั้นห้องหัวใจจน LV เติมเลือดไม่ได้!)"
+    ],
+    "key_labs": [
+      "CTPA (Gold standard) หรือ Bedside Echo (หาก Unstable เคลื่อนย้ายไม่ได้)",
+      "12-lead EKG (Sinus tachycardia พบบ่อยสุด; S1Q3T3/RBBB), High-sensitivity Troponin, BNP/NT-proBNP, Serum Lactate",
+      "CBC, BUN, Cr (เช็กก่อนฉีดสี CTPA & เลือก Anticoagulant), Coagulogram, D-dimer (เฉพาะกลุ่ม Unlikely)"
+    ],
+    "pediatric_dose_caution": [
+      "PE ในเด็กพบน้อยแต่มักสัมพันธ์กับ Central venous catheter, Malignancy, Congenital heart หรือ Thrombophilia — ปรึกษากุมารแพทย์โลหิตวิทยา/ICU",
+      "Anticoagulation ในเด็ก: UFH bolus/infusion หรือ Enoxaparin 1 mg/kg SC q12h (ทารก <2 เดือนอาจต้อง 1.5 mg/kg q12h — ตรวจสูตร Pediatric รพ. เสมอ!)"
+    ],
+    "review_highlights": [
+      "แนวทาง AHA/ACC 2026 ใช้ Category A–E (±R) แทน Massive/Submassive — ตรวจสอบเกณฑ์ PERT activation และขนาด Systemic Thrombolysis (Alteplase) ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2 (keep >=92–94%), BP q15min และติดตาม Lactate / Urine output ในกลุ่ม Category C3–E"
+      ],
+      "investigations": [
+        "CTPA (หรือ Bedside Echo หาก Unstable), 12-lead EKG, Troponin, BNP, Lactate, CBC, BUN, Cr, Coag"
+      ],
+      "fluids_diet": [
+        "NPO เผื่อหัตถการ/Catheter-directed therapy; จำกัดสารน้ำอย่างระมัดระวัง (ไม่เกิน 250–500 mL bolus หากต้องประเมิน)"
+      ],
+      "medications": [
+        "เริ่ม Anticoagulation ทันที (แม้ระหว่างรอ CTPA หาก High probability และไม่มีข้อห้ามเลือดออก): Enoxaparin 1 mg/kg SC q12h (เช็ก CrCl!) หรือ UFH IV infusion (เลือก UFH หาก CrCl <30 หรืออาจต้องให้ Thrombolysis/หัตถการ)",
+        "Category D–E (Shock/Cardiopulmonary collapse): ปรึกษา PERT พิจารณา Systemic Thrombolysis (เช่น Alteplase) หรือ Catheter-directed / Surgical embolectomy + Norepinephrine คุม MAP"
+      ],
+      "red_flags": [
+        "SBP <90 mmHg นาน >15 นาที, Obstructive shock, Lactate สูงขึ้น, หรือ Cardiac arrest -> เตรียม Thrombolysis / PERT & ACLS ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "er-pneumothorax",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Tension = Clinical Dx!)",
+    "title": "Pneumothorax (Simple / Tension / Open)",
+    "subtitle": "Bedside US (Barcode Sign), Needle Decompression & ICD",
+    "source_note": "MDCU Y5 ER (Pneumothorax — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**Tension Pneumothorax วินิจฉัยทางคลินิก ห้ามรอ CXR!** (เสียงปอดหาย, เคาะโปร่ง, หลอดลมเบี่ยง, หลอดเลือดดำคอโป่ง, Hypotension -> เจาะระบายลมทันที!)",
+      "แยก Primary Spontaneous (PSP: คนหนุ่มผอมสูบบุหรี่) vs Secondary (SSP: COPD/TB) vs Traumatic/Open pneumothorax",
+      "Bedside Ultrasound: Loss of lung sliding + Barcode/Stratosphere sign on M-mode (ระวัง False positive ใน Blebs/Severe COPD/ARDS)"
+    ],
+    "key_labs": [
+      "CXR upright (ในราย Stable เท่านั้น! วัดขนาด BTS >2 cm ที่ระดับ Hilum หรือ Collins method a+b+c >6)",
+      "Bedside Lung Ultrasound; CBC/Coag/Type & Screen หากเป็น Traumatic หรือเตรียมทำ ICD"
+    ],
+    "pediatric_dose_caution": [
+      "Needle decompression ในเด็ก: ใช้เข็ม 18–22G (ทารก) หรือ 14–16G (เด็กโต) แทงที่ 2nd ICS MCL หรือ 4th–5th ICS anterior/mid-axillary line เหนือขอบบนซี่โครง",
+      "ขนาดสาย ICD ในเด็กคำนวณตามน้ำหนัก/อายุ (ทารก 8–12 Fr, เด็กเล็ก 12–16 Fr, วัยรุ่น 16–24 Fr) และใช้ยาชา Lidocaine ไม่เกิน 3–5 mg/kg"
+    ],
+    "review_highlights": [
+      "ตำแหน่ง Needle Decompression ผู้ใหญ่ (ATLS 10th/11th นิยม 4th–5th ICS anterior-to-mid-axillary line หรือ 2nd ICS MCL) — ยืนยันขนาดสาย Pigtail vs ICD ของแผนก ER/ศัลย์ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous SpO2, EKG, BP, Work of breathing และติดตามอาการซ้ำหลังใส่ ICD / Conservative 4 ชม."
+      ],
+      "investigations": [
+        "CXR upright (ราย Stable เท่านั้น) + Bedside Lung US + Post-ICD CXR ยืนยันตำแหน่งสายและการขยายปอด"
+      ],
+      "fluids_diet": [
+        "High-flow O2 (ช่วยเร่งการดูดซึมลมในช่องเยื่อหุ้มปอด); NPO เตรียมทำหัตถการ ICD"
+      ],
+      "medications": [
+        "Tension Pneumothorax: Needle Decompression ทันทีตามด้วย Tube Thoracostomy (ICD) ต่อขวดระบายใต้น้ำ",
+        "Open Pneumothorax (Sucking chest wound): ปิดแผลด้วย 3-sided occlusive dressing ทันทีแล้วใส่ ICD คนละตำแหน่ง",
+        "Analgesia IV + ยาชา 1% Lidocaine ก่อนใส่ ICD (SSP/Large symptomatic มักพิจารณา Pigtail/ICD; PSP <50 ปีอาการน้อยมากพิจารณา Conservative & Observe 4 ชม. ตาม BTS)"
+      ],
+      "red_flags": [
+        "หลังใส่ ICD มีเลือดออกทันที >1,500 mL (หรือ >200 mL/hr x 2–4 ชม.) -> Massive Hemothorax ปรึกษาศัลยกรรมทรวงอก (CVT) เพื่อเข้า OR ทันที!"
+      ]
+    }
+  },
+  {
+    "id": "er-heat-stroke",
+    "setting": "ER",
+    "triage_hint": "ESI 1 (Cool First, Lab Second)",
+    "title": "Heat Stroke & Heat-Related Illness",
+    "subtitle": "Core Temp >=40°C + CNS Dysfunction & Rapid Cooling",
+    "source_note": "MDCU Y5 ER (Heat Illness — ER Teaching)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "วินิจฉัย Heat Stroke: **Core temperature (Rectal) >=40°C ร่วมกับ CNS dysfunction** (สับสน, เพ้อ, ชัก, หมดสติ — เหงื่อออกได้ใน Exertional heat stroke!)",
+      "แยก Classical (ผู้สูงอายุช่วงอากาศร้อน) vs Exertional (ฝึกทหาร/นักกีฬา — เสี่ยง Rhabdomyolysis & AKI สูงมาก!)",
+      "เริ่ม **Rapid Cooling ทันที!** เป้าหมายลด Core temp ลง <39°C ภายใน 30 นาที (หยุดลดอุณหภูมิที่ ~38.3–38.5°C ป้องกัน Overshoot hypothermia)"
+    ],
+    "key_labs": [
+      "Core (Rectal) temperature monitoring ต่อเนื่อง + Stat DTX",
+      "CBC, BUN, Cr, Electrolytes (ระวัง Hyperkalemia/Hyponatremia), LFT, **Serum CK**, UA (Myoglobinuria), Coagulogram (DIC!), VBG/Lactate, 12-lead EKG"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กเล็กมีความเสี่ยง Heat stroke สูงมาก (เช่น ถูกทิ้งในรถจอดตากแดด) — ใช้วิธี Evaporative cooling (พ่นละอองน้ำอุณหภูมิห้อง + พัดลมเป่า) หรือประคบน้ำแข็งรักแร้/ขาหนีบ",
+      "ห้ามเช็ดตัวด้วย Alcohol (ซึมผ่านผิวหนังเด็กเป็นพิษ!) และห้ามให้ Paracetamol/NSAIDs เพื่อลดอุณหภูมิใน Heat stroke (ไม่ได้ผลและทำลายตับ/ไตเพิ่ม!)"
+    ],
+    "review_highlights": [
+      "วิธีการ Cooling หลักขึ้นกับอุปกรณ์ ER (Cold-water immersion ใน Exertional vs Evaporative mist+fan ใน Classical) — ยืนยันโปรโตคอลระบายความร้อนของ ER รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous Rectal core temp, EKG, SpO2, BP, GCS และ Strict I/O (เป้าหมาย UO >=1–2 mL/kg/hr หากมี Rhabdomyolysis)"
+      ],
+      "investigations": [
+        "Stat DTX, CBC, BUN, Cr, Electrolytes, LFT, Serum CK, UA, Coagulogram (คัดกรอง DIC), VBG/Lactate, EKG"
+      ],
+      "fluids_diet": [
+        "NPO, ถอดเสื้อผ้า, เริ่ม Rapid Cooling ทันที (Evaporative mist + พัดลม หรือ Ice packs ที่คอ/รักแร้/ขาหนีบ หรือ Cold-water immersion) + Chilled 0.9% NaCl IV (ระวัง Fluid overload ในผู้สูงอายุ)"
+      ],
+      "medications": [
+        "ห้ามให้ Antipyretics (Paracetamol / NSAIDs) เพราะกลไกไม่ใช่ไข้จาก Hypothalamus และเพิ่มพิษต่อตับ/ไต!",
+        "หากผู้ป่วยหนาวสั่นรุนแรงระหว่าง Cooling หรือชัก: ให้ IV Benzodiazepine (เช่น Diazepam / Midazolam ตามสูตร รพ.)"
+      ],
+      "red_flags": [
+        "ชักไม่หยุด, DIC (เลือดออกตามรอยเข็ม), Hyperkalemia/Rhabdomyolysis, Acute Liver/Kidney Failure -> เตรียม Intubation & ICU Admission ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-thyroid-storm",
+    "setting": "ER",
+    "triage_hint": "ESI 1 (Mortality 8–25%)",
+    "title": "Thyroid Storm",
+    "subtitle": "Burch-Wartofsky >=45 & 5-Step Blockade (ATD Before Iodine!)",
+    "source_note": "MDCU Y5 ER (Hyperthyroid / Thyroid Storm)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Burch-Wartofsky Point Scale (>=45 = Thyroid Storm, 25–44 = Impending) และ JTA Criteria (TS1/TS2): ไข้สูง, HR เร็วมาก/AF with RVR, CNS, GI/ตับ, Heart failure",
+      "หา Precipitating cause ทันที (การติดเชื้อ, หยุดยาไทรอยด์, ผ่าตัด, DKA, Trauma, Iodine load)",
+      "**ลำดับยาสำคัญมาก**: ต้องให้ Antithyroid drug (PTU/MMI) **ก่อน**ให้ Lugol iodine อย่างน้อย 1 ชม.!"
+    ],
+    "key_labs": [
+      "Free T4, Free T3, TSH (รักษาทันทีตามคลินิก ห้ามรอผล TFT!)",
+      "12-lead EKG, CBC (เช็ก Baseline ANC/WBC ก่อนเริ่ม ATD!), LFT (เช็กตับ!), BUN, Cr, Electrolytes, DTX, Hemoculture/CXR/UA หาตัวกระตุ้น"
+    ],
+    "pediatric_dose_caution": [
+      "Thyroid storm ในเด็กพบน้อยแต่รุนแรง: นิยมใช้ Methimazole (0.5–1 mg/kg/day) มากกว่า PTU เนื่องจากความเสี่ยงตับวายจาก PTU ในเด็ก (ปรึกษากุมารแพทย์ต่อมไร้ท่อทันที!)",
+      "Beta-blocker ในเด็ก: Propranolol 0.5–1 mg/kg/dose PO หรือ Esmolol IV (ระวังในเด็กที่มี Asthma หรือ Heart failure!)"
+    ],
+    "review_highlights": [
+      "เลือกระหว่าง PTU (200–250 mg q4h ยับยั้ง T4->T3 ด้วย) กับ Methimazole และสูตรหยด Lugol solution / SSKI ให้ตรวจสอบตามสูตร Endocrine ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG (เฝ้าระวัง AF with RVR / High-output HF), V/S, BT, GCS และ Strict I/O"
+      ],
+      "investigations": [
+        "FT4, FT3, TSH, 12-lead EKG, CBC, LFT, BUN, Cr, Electrolytes, DTX, Infection workup (CXR/UA/H/C)"
+      ],
+      "fluids_diet": [
+        "Active cooling (เช็ดตัว/ผ้าห่มเย็น — ห้ามใช้ Aspirin เพราะไล่ Free T4 ออกจากโปรตีนทำให้ Storm แย่ลง!), IV fluid + Dextrose และประเมินภาวะ Heart failure"
+      ],
+      "medications": [
+        "1) ยับยั้ง Adrenergic: Propranolol 60–80 mg PO q4–6h หรือ Esmolol IV (ระวัง Asthma/Decompensated HF!)",
+        "2) ยับยั้งการสร้างฮอร์โมน: PTU 500–1,000 mg loading แล้ว 200–250 mg q4h PO/NG (หรือ Methimazole 20 mg q4–6h)",
+        "3) ยับยั้งการหลั่งฮอร์โมน (**ให้หลัง PTU/MMI >=1 ชม.!**): Lugol iodine 5–10 drops PO/NG q6–8h หรือ SSKI",
+        "4) ลด T4->T3 & คุม Adrenal insufficiency: Hydrocortisone 100 mg IV q8h (หรือ Dexamethasone 2 mg IV q6h) + รักษาสาเหตุกระตุ้น (เช่น IV ATB)"
+      ],
+      "red_flags": [
+        "ห้ามให้ Aspirin ลดไข้เด็ดขาด!; หากมี High-output Heart failure / Shock / Coma -> รับเข้า ICU และปรึกษา Endocrine ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-oncologic-emergency",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (ATB <=60 min in FN!)",
+    "title": "Oncologic Emergency (Febrile Neutropenia & TLS)",
+    "subtitle": "ANC <500 + Fever, Antipseudomonal IV <=60m & NO PR Exam!",
+    "source_note": "MDCU Y5 ER (Oncologic Emergency — Narudom MD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "Febrile Neutropenia (FN): ไข้ >=38.3°C ครั้งเดียว หรือ >=38.0°C นาน >=1 ชม. + ANC <500 (มักเกิด 7–14 วันหลังเคมีบำบัด) -> **เริ่ม IV ATB ภายใน 60 นาที ห้ามรอผล Lab!**",
+      "**ห้ามวัดไข้ทางทวารหนัก (Rectal temp) และห้ามตรวจ PR (Digital rectal exam) เด็ดขาด!** เสี่ยงเยื่อบุฉีกขาดติดเชื้อในกระแสเลือด",
+      "ประเมินภาวะฉุกเฉินมะเร็งอื่นร่วมด้วย: Tumor Lysis Syndrome (K+/PO4/Uric สูง, Ca ต่ำ), Hypercalcemia, SVC Syndrome, Cord compression"
+    ],
+    "key_labs": [
+      "CBC with diff (คำนวณ ANC, Plt), **Hemoculture >=2 sets** (Peripheral + ทุก lumen ของ Central line/Port!)",
+      "BUN, Cr, Electrolytes (รวม Ca, PO4, Mg, Uric acid หากสงสัย TLS/HyperCa), LFT, Lactate, UA + Urine C/S (ใน Neutropenia อาจไม่พบ WBC/Pyuria ใน UA!), CXR"
+    ],
+    "pediatric_dose_caution": [
+      "Pediatric Febrile Neutropenia: ให้ Antipseudomonal Beta-lactam IV ภายใน 60 นาที (เช่น Cefepime 50 mg/kg q8h max 2 g/dose หรือ Pip-Tazo / Meropenem ตามสูตร Ped Onco รพ.)",
+      "ห้ามวัดไข้ทางก้น/เหน็บยาทางก้นในเด็ก Neutropenia; ในเด็กสงสัย TLS ให้ Hyperhydration ไม่มี K+ และปรึกษา Ped Onco พิจารณา Allopurinol/Rasburicase"
+    ],
+    "review_highlights": [
+      "เลือก Antipseudomonal backbone (Cefepime vs Pip-Tazo vs Meropenem) และเกณฑ์เพิ่ม Vancomycin (Catheter/MRSA/Shock/Severe mucositis) ตาม Antibiogram ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2 q1–2h, Strict I/O และแยกห้อง/Protective isolation ตามนโยบาย รพ. + ประเมิน MASCC score (<21 = High risk Admit)"
+      ],
+      "investigations": [
+        "CBC with diff (ANC), Hemoculture >=2 sets (Peripheral + Central line), BUN, Cr, Electrolytes (Ca, PO4, Uric), LFT, Lactate, UA/Urine C/S, CXR"
+      ],
+      "fluids_diet": [
+        "IV Fluid resuscitation ตามภาวะ Sepsis; กรณี TLS/Hypercalcemia ให้ IV Hydration 0.9% NaCl ปริมาณมาก (ห้ามเติม KCl ใน TLS!)"
+      ],
+      "medications": [
+        "FN Empiric IV ATB <=60 min: Antipseudomonal Beta-lactam (Cefepime 2 g IV q8h หรือ Pip-Tazo 4.5 g q6h หรือ Meropenem 1 g q8h — ปรับตาม CrCl!)",
+        "พิจารณาเพิ่ม Vancomycin เฉพาะเมื่อสงสัย Catheter infection, Skin/soft tissue, Pneumonia, Hemodynamic instability, MRSA หรือ Severe mucositis",
+        "TLS: Hyperhydration + Allopurinol/Rasburicase + แก้ Hyperkalemia | Hypercalcemia: Aggressive 0.9% NaCl +/- Calcitonin/Bisphosphonate ตามแนวทาง Onco"
+      ],
+      "red_flags": [
+        "Septic shock, Severe mucositis/Perianal cellulitis, ปวดหลังร่วมกับขาอ่อนแรง/กลั้นปัสสาวะไม่ได้ (Cord compression -> IV Dexamethasone & MRI ด่วน!), หรือ SVC obstruction -> แจ้ง Onco/ICU ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-acute-burn",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Airway & Parkland Fluid)",
+    "title": "Acute Burn Management (MDCU Trauma)",
+    "subtitle": "Inhalation Injury, %TBSA, Parkland Formula & Escharotomy Watch",
+    "source_note": "MDCU Y5 Trauma (Trauma11_Burn — อ.จตุพร/อ.มัลลิกา)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "Primary Survey ABCDE: คัดกรอง **Inhalation Injury** (ไฟไหม้ในที่ปิด, ขนจมูก/ขนตาไหม้, เขม่าในปาก/เสมหะ, เสียงแหบ Stridor -> **Early Intubation ทันทีก่อนทางเดินหายใจบวมปิด!**)",
+      "ประเมิน 4 ข้อ: **Type** (Thermal/Chemical/Electrical), **%TBSA** (Rule of 9s / Lund-Browder — ไม่นับ 1st degree!), **Depth** (ประเมินซ้ำจริงที่ 48–72 ชม.), **Location** (หน้า/มือ/เท้า/อวัยวะเพศ/ข้อต่อ/Circumferential)",
+      "กรณี Chemical burn: ล้างน้ำสะอาดปริมาณมากต่อเนื่อง (ยกเว้นปูนขาวแห้งให้ปัดผงออกก่อน!) | Electrical burn: ติด EKG และระวัง Rhabdomyolysis!"
+    ],
+    "key_labs": [
+      "Major Burn (>20% TBSA ผู้ใหญ่ / >10% เด็ก): CBC, BUN, Cr, Electrolytes, VBG/ABG + **Carboxyhemoglobin (COHb)** หากสงสัยสูดควัน, Serum Lactate",
+      "Electrical burn: 12-lead EKG, Serum CK, UA (Myoglobinuria), CXR"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กใช้ **Lund-Browder chart** ประเมิน %TBSA (ศีรษะเด็กสัดส่วนใหญ่กว่าผู้ใหญ่! ห้ามใช้ Rule of 9s ของผู้ใหญ่ตรงๆ)",
+      "สารน้ำเด็ก (>10% TBSA): ใช้ Parkland (3–4 mL × kg × %TBSA) ด้วย RLS **ร่วมกับ Maintenance fluid ที่มี Dextrose (5%D/N/2 หรือ 5%D/NSS)** ในเด็กเล็ก <20–30 kg เพื่อป้องกัน Hypoglycemia! เป้าหมาย Urine output เด็ก = **1 mL/kg/hr** (ผู้ใหญ่ 0.5 mL/kg/hr)"
+    ],
+    "review_highlights": [
+      "ATLS 10th/11th ปรับสูตรเริ่มต้นผู้ใหญ่เป็น 2 mL × kg × %TBSA (4 mL ใน Electrical/เด็ก 3 mL) ขณะที่สูตร Parkland ดั้งเดิมใช้ 4 mL — ปรับอัตราตาม Urine output จริงและยืนยันสูตร Burn Unit รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2 (ระวัง SpO2 หลอกว่าปกติใน CO poisoning!), Strict I/O ทุก 1 ชม. (ผู้ใหญ่ target UO 0.5 mL/kg/hr, เด็ก 1 mL/kg/hr) และตรวจ 5Ps ในแผลรอบแขนขา/รอบอก"
+      ],
+      "investigations": [
+        "CBC, BUN, Cr, Electrolytes, ABG/COHb (หากสูดควัน), Lactate, CXR +/- EKG & CK (Electrical burn)"
+      ],
+      "fluids_diet": [
+        "หยุดกระบวนการไหม้ ถอดเสื้อผ้า/เครื่องประดับทั้งหมด (ป้องกันนิ้วบวมรัด!), ห่มผ้าอุ่นป้องกัน Hypothermia (ห้ามประคบน้ำแข็ง!)",
+        "Resuscitation fluid (RLS): คำนวณจาก **เวลาที่เกิดไฟไหม้** (ให้ครึ่งแรกใน 8 ชม.แรก, ครึ่งหลังใน 16 ชม.ถัดมา) และปรับตาม Urine output ทุก ชม."
+      ],
+      "medications": [
+        "IV Opioid analgesia (เช่น Morphine / Fentanyl titrate ช้าๆ ทาง IV — ห้ามฉีด IM ใน Major burn!)",
+        "Tetanus prophylaxis (dT/Td +/- TIG) + ปิดแผลด้วยผ้าสะอาด/Topical agent (เช่น Silver sulfadiazine หลังปรึกษาศัลย์ ไม่ทาแผลหากจะส่งต่อทันที!)",
+        "ไม่ให้ Prophylactic systemic antibiotic ทุกรายในระยะแรก; 100% O2 หากสงสัย CO poisoning"
+      ],
+      "red_flags": [
+        "เสียงแหบ Stridor เขม่าในคอ -> Early Intubation ทันที!; แผลไหม้รอบอกหายใจลำบาก หรือรอบแขนขาชีพจรหาย -> ปรึกษาศัลยกรรมทำ **Escharotomy** ด่วน!"
       ]
     }
   }

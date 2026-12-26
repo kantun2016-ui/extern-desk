@@ -37,7 +37,14 @@ export default function ProcedureDeck() {
 
       <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h2 className="text-base font-bold text-slate-900">{proc.title}</h2>
+          <div className="flex flex-wrap items-center gap-2">
+            <h2 className="text-base font-bold text-slate-900">{proc.title}</h2>
+            {proc.source_note && (
+              <span className="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[10px] font-semibold">
+                {proc.source_note}
+              </span>
+            )}
+          </div>
           <p className="text-xs text-slate-500">
             {proc.category} • เวลาโดยประมาณ {proc.duration}
           </p>
@@ -68,6 +75,15 @@ export default function ProcedureDeck() {
 
       {mode === 'guide' ? (
         <div className="space-y-4">
+          {Array.isArray(proc.review_highlights) && proc.review_highlights.length > 0 && (
+            <div className="rounded-2xl bg-yellow-50 border border-yellow-300 p-3.5 space-y-1 text-xs text-yellow-950">
+              <div className="font-bold">Highlight เพื่อตรวจยืนยัน/แก้ไขภายหลัง (Needs Verify)</div>
+              <ul className="list-disc pl-5 space-y-0.5 leading-relaxed">
+                {proc.review_highlights.map((rh, i) => <li key={i}>{rh}</li>)}
+              </ul>
+            </div>
+          )}
+
           <div className="rounded-2xl bg-red-50 border border-red-200 p-4 space-y-2">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-red-800">
               <AlertOctagon className="w-4 h-4 text-red-600" />

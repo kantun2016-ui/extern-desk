@@ -39,11 +39,18 @@ export default function ErQuickWorkupBanner({ protocol }) {
           <Icon className="w-4 h-4 shrink-0" />
           <span>{cfg.title}</span>
         </div>
-        {protocol.triage_hint && (
-          <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.badgeBg}`}>
-            {protocol.triage_hint}
-          </span>
-        )}
+        <div className="flex flex-wrap items-center gap-1.5">
+          {protocol.source_note && (
+            <span className="px-2 py-0.5 rounded-full bg-white/90 text-slate-700 border border-slate-200 text-[10px] font-semibold">
+              {protocol.source_note}
+            </span>
+          )}
+          {protocol.triage_hint && (
+            <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.badgeBg}`}>
+              {protocol.triage_hint}
+            </span>
+          )}
+        </div>
       </div>
 
       <div className="p-4 grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
@@ -85,6 +92,15 @@ export default function ErQuickWorkupBanner({ protocol }) {
           </div>
           <ul className="space-y-0.5 text-teal-950">
             {protocol.quick_reference.map((line, i) => <li key={i} className="leading-snug">• {line}</li>)}
+          </ul>
+        </div>
+      )}
+
+      {Array.isArray(protocol.review_highlights) && protocol.review_highlights.length > 0 && (
+        <div className="px-4 py-3 bg-yellow-50 border-t border-yellow-300 space-y-1 text-xs text-yellow-950">
+          <div className="font-bold">Highlight เพื่อตรวจยืนยัน/แก้ไขภายหลัง (Needs Verify)</div>
+          <ul className="list-disc pl-4 space-y-0.5 leading-relaxed">
+            {protocol.review_highlights.map((line, i) => <li key={i}>{line}</li>)}
           </ul>
         </div>
       )}

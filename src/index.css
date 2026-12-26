@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.privacy-blur {
+  filter: blur(5px);
+  user-select: none;
+  transition: filter 150ms ease;
+}
+
+.privacy-clear {
+  filter: none;
+  transition: filter 150ms ease;
+}

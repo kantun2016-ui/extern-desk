@@ -1,0 +1,368 @@
+[
+  {
+    "id": "er-htn-emergency",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Emergent)",
+    "title": "Hypertensive Emergency",
+    "subtitle": "SBP >=180 / DBP >=120 + Acute Target Organ Damage (TOD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยก Hypertensive Emergency (มี Target Organ Damage) ออกจาก Urgency (ไม่มี TOD)",
+      "ประเมิน TOD ทุกระบบ: Brain (ซึม/ชัก/อ่อนแรง/ปวดหัวรุนแรง), Heart (เจ็บอก/หอบเหนื่อยนอนราบไม่ได้), Aorta (เจ็บอกทะลุหลัง + วัด BP แขน 2 ข้างต่างกัน >20 mmHg), Kidney (ปัสสาวะออกน้อย), Eye (Fundoscope), หญิงตั้งครรภ์ (Preeclampsia/Eclampsia)",
+      "กำหนดเป้าหมายลด BP ตามโรค: ทั่วไปลด MAP ไม่เกิน 20–25% ใน 1 ชม.แรก (ยกเว้น Aortic Dissection ลด SBP <120 & HR <60 เร็วที่สุด; Acute Ischemic Stroke ใช้เกณฑ์ Permissive HTN)"
+    ],
+    "key_labs": [
+      "12-lead EKG + High-sensitivity Troponin (คัดกรอง ACS)",
+      "BUN, Cr, Electrolytes, CBC (ดู Microangiopathic hemolytic anemia / Plt ต่ำ)",
+      "Urinalysis (ดู Proteinuria / Hematuria) + UPT ในหญิงวัยเจริญพันธุ์",
+      "CXR (ดู Pulmonary edema / Widened mediastinum) +/- CT Brain non-contrast หากมีอาการทางระบบประสาท"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2 และวัด NIBP ทุก 5–15 นาที (พิจารณา Arterial line หากใช้ IV titratable drug ต่อเนื่อง)",
+        "ประเมิน Neuro signs (GCS, Motor power, Pupils) ทุก 15–30 นาที และวัด BP แขนทั้ง 2 ข้างแรกรับ",
+        "Record strict I/O (เฝ้าระวังปัสสาวะออกน้อยจาก Renal hypoperfusion)"
+      ],
+      "investigations": [
+        "12-lead EKG ทันที + Serial Troponin (หากสงสัย ACS / Cardiac TOD)",
+        "CBC (with PBS หากสงสัย TMA), BUN, Cr, Electrolytes, UA, UPT (หญิงวัยเจริญพันธุ์)",
+        "CXR (คัดกรอง Pulmonary edema / Widened mediastinum)",
+        "CT Brain non-contrast stat (หากมี neuro deficit / ปวดศีรษะรุนแรง / ซึม) หรือ CTA Chest/Abdomen (หากสงสัย Aortic dissection)"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวระหว่างประเมินอาการฉุกเฉินและปรับยา IV",
+        "เปิด IV access 2 เส้น (หลีกเลี่ยงการโหลดสารน้ำเกินความจำเป็น โดยเฉพาะใน Pulmonary edema)"
+      ],
+      "medications": [
+        "IV Titratable Antihypertensive ตามกลุ่มโรคและสูตร รพ. (เช่น Nicardipine IV infusion หรือ Labetalol IV; หาก Pulmonary edema พิจารณา Nitroglycerin IV + Furosemide IV)",
+        "กรณีสงสัย Aortic Dissection: คุม HR ก่อนคุม BP (IV Beta-blocker เช่น Esmolol/Labetalol ก่อน Vasodilator) — ปรึกษาแพทย์อาวุโสทันที",
+        "ห้ามใช้ Sublingual Nifedipine เด็ดขาด! (ลด BP เร็วเกินคุมไม่ได้ เสี่ยง Cerebral/Coronary ischemia)",
+        "กรณี Eclampsia / Severe Preeclampsia: พิจารณา MgSO4 + Hydralazine/Labetalol IV ตามแนวทางสูติกรรม รพ."
+      ],
+      "red_flags": [
+        "BP ตกเร็วเกิน 25% ใน 1 ชม. ร่วมกับซึมลง อ่อนแรงมากขึ้น หรือเจ็บหน้าอก -> หยุด/ลด IV antihypertensive และแจ้งแพทย์เวรทันที",
+        "เจ็บอกเหมือนฉีกขาดทะลุหลัง / ชีพจรแขนขาไม่เท่ากัน / Widened mediastinum -> สงสัย Acute Aortic Dissection (ภาวะวิกฤต ปรึกษา CVT/Radiology ทันที)"
+      ]
+    }
+  },
+  {
+    "id": "er-dog-bite",
+    "setting": "ER",
+    "triage_hint": "ESI 3–4 (Urgent / PEP & Wound Care)",
+    "title": "Dog / Animal Bite Wound (Rabies PEP, RIG & ATB)",
+    "subtitle": "การล้างแผล, วัคซีนพิษสุนัขบ้า, RIG, บาดทะยัก และยาปฏิชีวนะ",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "จัดระดับ WHO Rabies Exposure Category (I / II / III) เพื่อตัดสินใจให้ Vaccine +/- RIG",
+      "ประเมินบาดแผล: ความลึก/แผลเจาะ (Puncture wound), ตำแหน่งเสี่ยงสูง (ใบหน้า/มือ/นิ้ว/ใกล้ข้อต่อ/เอ็น), ตรวจ Distal neurovascular & tendon function ก่อนฉีดยาชา",
+      "ซักประวัติสัตว์ (สุนัข/แมว/ค้างคาว, มีเจ้าของ/ฉีดวัคซีนหรือไม่, กักดูอาการ 10 วันได้ไหม) และประวัติวัคซีนพิษสุนัขบ้า + บาดทะยักของผู้ป่วย"
+    ],
+    "key_labs": [
+      "แผลทั่วไปที่ไม่ติดเชื้อรุนแรง: ไม่จำเป็นต้องเจาะ Lab ทุกราย",
+      "X-ray บริเวณบาดแผล: หากสงสัยเศษเขี้ยวสัตว์ค้าง, กระดูกหัก (Crush injury) หรือแผลทะลุข้อ (Joint penetration)",
+      "CBC, BUN/Cr, Hemoculture / Wound C/S: เฉพาะกรณีมาช้ามีอาการติดเชื้อลุกลาม (Cellulitis/Abscess/Fever/Immunocompromised)"
+    ],
+    "quick_reference": [
+      "WHO Cat I (สัมผัส/เลียผิวหนังปกติไม่มีแผล): ล้างน้ำสบู่ ไม่ต้องฉีดวัคซีนหรือ RIG",
+      "WHO Cat II (งับ/ข่วนผิวหนังถลอก ไม่มีเลือดออก): ล้างแผล + ฉีด Rabies Vaccine (ไม่ต้องให้ RIG ยกเว้นภูมิคุ้มกันบกพร่องรุนแรง)",
+      "WHO Cat III (กัด/ข่วนทะลุผิวหนังมีเลือดออก / น้ำลายโดนเยื่อเมือกหรือแผลเปิด / ค้างคาว): ล้างแผล + Rabies Vaccine + RIG ทันที!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S แรกรับ และสังเกตอาการแพ้ยา/Anaphylaxis หลังฉีด RIG (ERIG/HRIG) หรือวัคซีนอย่างน้อย 30 นาที",
+        "ตรวจบันทึก Distal neurovascular status และ Range of motion (เอ็น/ข้อ) ของอวัยวะที่ถูกกัด",
+        "นัดติดตามดูแผลซ้ำใน 24–48 ชม. (เฝ้าระวังแผลติดเชื้อ บวมแดง หนอง ไข้)"
+      ],
+      "investigations": [
+        "พิจารณา Film X-ray หากแผลลึกบริเวณมือ/เท้า/ข้อต่อ หรือสงสัยกระดูกแตก/สิ่งแปลกปลอม",
+        "CBC, Hemoculture (เฉพาะกรณีมีไข้ หนาวสั่น หรือสงสัย Sepsis / Asplenia / Cirrhosis — ระวัง Capnocytophaga)"
+      ],
+      "fluids_diet": [
+        "ล้างแผลด้วยน้ำสะอาดและสบู่นานอย่างน้อย 15 นาทีทันที + ล้างด้วย NSS ปริมาณมากและเช็ดด้วย Povidone-iodine",
+        "หลีกเลี่ยงการเย็บปิดแผลทันที (Avoid Primary Closure) โดยเฉพาะแผลเจาะ/แผลที่มือเท้า (ยกเว้นแผลใบหน้าหรือเลือดออกมาก ให้ฉีด RIG แทรกรอบแผลก่อนและเย็บหลวมๆ โดยแพทย์)"
+      ],
+      "medications": [
+        "Rabies Vaccine (ID หรือ IM ตามสูตร รพ./สถานเสาวภา เช่น TRC-ID 2-2-2-0-2 วันที่ 0,3,7,28 หรือ Essen IM — หากเคยฉีดครบมาก่อนให้ Booster ตามเกณฑ์ไม่ต้องให้ RIG)",
+        "RIG (เฉพาะ WHO Cat III ที่ไม่เคยได้วัคซีนครบมาก่อน): ERIG 40 IU/kg หรือ HRIG 20 IU/kg (ตรวจสูตร รพ./Skin test ตามนโยบาย) ฉีดแทรกรอบและใต้แผลให้มากที่สุดเท่าที่ทำได้ ส่วนที่เหลือฉีด IM คนละตำแหน่งและคนละ syringe กับวัคซีน",
+        "Tetanus Prophylaxis: dT / Td booster หากฉีดเข็มสุดท้าย >5 ปีในแผลสกปรก (พิจารณา TIG ร่วมด้วยหากเคยฉีด <3 เข็มหรือไม่ทราบประวัติ)",
+        "Prophylactic Antibiotic (แผลลึก/มือ/หน้า/เท้า/ภูมิคุ้มกันบกพร่อง/แมวกัด): Amoxicillin-Clavulanate PO 3–5 วัน (เช็กประวัติแพ้ Penicillin! หากแพ้พิจารณา Doxycycline + Metronidazole/Clindamycin ตามสูตร รพ.)",
+        "Paracetamol prn for pain (หลีกเลี่ยงการให้ Steroid หากไม่จำเป็นเพราะอาจลดการสร้างภูมิคุ้มกันต่อวัคซีน)"
+      ],
+      "red_flags": [
+        "อาการแพ้รุนแรงหลังฉีด ERIG/วัคซีน (ลมพิษ แน่นหน้าอก เสียงแหบ BP ตก) -> หยุดและฉีด Adrenaline IM ทันที!",
+        "แผลลึกเข้าข้อต่อ/ปลอกหุ้มเอ็น/บาดเจ็บเส้นประสาทหรือหลอดเลือด, แผลติดเชื้อลุกลามเร็ว, หรือผู้ป่วยตัดม้าม/ตับแข็งมีไข้สูง -> ปรึกษาศัลยแพทย์ / Admit ให้ IV ATB ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-acs",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Time-Critical)",
+    "title": "Acute Coronary Syndrome (STEMI / NSTEMI)",
+    "subtitle": "Door-to-EKG <=10 min & Reperfusion / Antithrombotic Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ทำและอ่าน 12-lead EKG ภายใน 10 นาที (หากเป็น Inferior STEMI ให้ขอ Right-sided V3R-V4R และ Posterior V7-V9 เพิ่ม!)",
+      "ซักเวลาเริ่มเจ็บหน้าอก (Onset), Killip Class (ฟังปอด/ประเมิน shock), และคัดกรองข้อห้ามของยาละลายลิ่มเลือด / Anticoagulant / Nitrates",
+      "ประเมิน Differential ที่ห้ามให้ Anticoagulant: Aortic Dissection, Pericarditis, Pneumothorax, PE"
+    ],
+    "key_labs": [
+      "12-lead EKG ทันที (และทำซ้ำทุก 15–30 นาทีหากยังเจ็บหน้าอก)",
+      "Serial High-sensitivity Troponin (0 hr & 1–3 hr ตาม protocol รพ.)",
+      "CBC, BUN, Cr, Electrolytes (K+, Mg2+), Coagulogram (PT/INR, aPTT), DTX, Lipid profile",
+      "Portable CXR (ห้ามรอผล CXR จนทำให้การเปิดหลอดเลือดใน STEMI ล่าช้า)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG monitoring + เตรียม Defibrillator ไว้ข้างเตียงตลอดเวลา",
+        "Record V/S + SpO2 q15–30min และประเมิน Pain score หลังให้ยา",
+        "O2 therapy เฉพาะเมื่อ SpO2 < 90% หรือมีภาวะหายใจลำบาก/Pulmonary edema"
+      ],
+      "investigations": [
+        "12-lead EKG stat (<=10 min) + V3R–V4R / V7–V9 หากสงสัย Inferior/RV/Posterior MI",
+        "High-sensitivity Troponin (baseline & repeat), CBC, BUN, Cr, Electrolytes, Coagulogram, DTX",
+        "Portable CXR (คัดกรอง Pulmonary edema / Widened mediastinum)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมความพร้อมสำหรับ Primary PCI / Cath lab (หรือ Soft/Low-salt diet เมื่ออาการคงที่ใน NSTEMI)",
+        "เปิด IV access 2 เส้น (หากเป็น RV infarction ที่ BP ต่ำ ระวังให้ IV fluid อย่างเหมาะสมและห้ามให้ Nitrate)"
+      ],
+      "medications": [
+        "Aspirin (ASA) loading dose เคี้ยวกลืน (เช่น 162–325 mg) ทันทีหากไม่มีข้อห้าม (เช็กประวัติแพ้/Active bleeding)",
+        "P2Y12 inhibitor loading (เช่น Clopidogrel / Ticagrelor) ตามแนวทาง Primary PCI หรือ Fibrinolysis ของ รพ. — ยืนยันกับแพทย์เวร/Cardio",
+        "Anticoagulation (เช่น Enoxaparin หรือ UFH ตาม eGFR และแผน PCI/Fibrinolysis — ตรวจสอบสูตร รพ.)",
+        "Sublingual NTG / IV NTG ลดอาการเจ็บหน้าอก (ห้ามใช้หาก SBP <90, RV infarct, หรือใช้ PDE-5 inhibitor ภายใน 24–48 ชม.)",
+        "High-intensity Statin (เช่น Atorvastatin) และ Activate STEMI Fast Track (Primary PCI <=90 min หรือ Fibrinolysis <=30 min)"
+      ],
+      "red_flags": [
+        "VT/VF, Complete Heart Block, หรือ Cardiogenic shock (SBP <90, ปลายมือเย็น, ปอดบวมน้ำ) -> ACLS / ปรึกษา Cardio ด่วนทันที",
+        "STEMI หรือ Refractory chest pain แม้ให้ยา -> Activate Cath Lab / Transfer ตามระบบ Fast Track ทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-acute-stroke",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Stroke Fast Track)",
+    "title": "Acute Stroke (Fast Track)",
+    "subtitle": "Time-Critical CT Brain, LKW Assessment & rt-PA / EVT Prep",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยันเวลา Last Known Well (LKW) ให้แม่นยำ (เกณฑ์ IV Thrombolysis <=4.5 ชม., Endovascular Thrombectomy สูงสุด 24 ชม.)",
+      "เจาะ Stat DTX ทันที! (Hypoglycemia เป็น Stroke mimic ที่แก้ได้ทันที)",
+      "ประเมิน ABC (Airway/GCS), NIHSS score, และคัดกรองข้อห้ามของ IV Thrombolysis (ประวัติเลือดออก/ผ่าตัด/ยา Anticoagulant)"
+    ],
+    "key_labs": [
+      "Stat DTX (Capillary blood glucose) ทันทีที่ถึง ER",
+      "Stat Non-contrast CT Brain (เป้าหมาย Door-to-CT <=25 นาที เพื่อแยก Hemorrhage ออกจาก Ischemia)",
+      "CBC (Plt >=100,000), PT/INR, aPTT, BUN, Cr, Electrolytes, 12-lead EKG (คัดกรอง AF/MI)",
+      "CTA Brain & Neck (หากสงสัย Large Vessel Occlusion สำหรับ Mechanical Thrombectomy)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Neuro signs (GCS, Pupils, Motor power, NIHSS) q15–30min",
+        "Continuous EKG monitoring + SpO2 (keep SpO2 >= 94%)",
+        "Elevate head of bed 30 องศา (หากไม่มีภาวะ Hypotension) และป้องกัน Aspiration"
+      ],
+      "investigations": [
+        "Stat DTX + Non-contrast CT Brain ทันที (ห้ามรอผล Lab อื่นก่อนส่ง CT!)",
+        "CBC, Coagulogram (PT/INR, aPTT), BUN, Cr, Electrolytes, 12-lead EKG",
+        "พิจารณา CTA Brain/Neck ตาม Stroke Fast Track protocol ของโรงพยาบาล"
+      ],
+      "fluids_diet": [
+        "NPO เด็ดขาด (รวมทั้งห้ามกินยาทางปาก) จนกว่าจะผ่านการประเมินการกลืน (Swallowing screening)",
+        "Isotonic IV fluid (0.9% NaCl) — หลีกเลี่ยง Hypotonic fluid และสารน้ำผสม Dextrose (ยกเว้นมี Hypoglycemia)"
+      ],
+      "medications": [
+        "หาก DTX < 60 mg/dL -> แก้ด้วย 50% Glucose IV ทันทีและประเมินอาการทางระบบประสาทซ้ำ",
+        "ห้ามให้ Aspirin/Anticoagulant ก่อนผล CT Brain ยืนยันว่าไม่มีเลือดออกในสมอง!",
+        "การคุม BP: หากไม่ได้ให้ rt-PA ใช้ Permissive HTN (ไม่ลดเว้นแต่ BP >=220/120); หากจะให้ rt-PA ต้องลด BP <185/110 ด้วย IV Nicardipine/Labetalol ตามสูตร รพ.",
+        "หากผล CT เป็น ICH -> หยุด/แก้ฤทธิ์ Anticoagulant (Reversal), คุม SBP ตามแนวทาง ICH และปรึกษาศัลยกรรมประสาททันที"
+      ],
+      "red_flags": [
+        "GCS ลดลง >=2 คะแนน, รูม่านตาไม่เท่ากัน (Anisocoria), ชัก, หรือ Cushing triad -> สงสัย Brain herniation / Hemorrhagic transformation แจ้ง Neuro/Neurosurg ทันที",
+        "Airway ไม่ปลอดภัย / หายใจผิดปกติ -> เตรียม Intubation"
+      ]
+    }
+  },
+  {
+    "id": "er-sepsis",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 (Hour-1 Bundle)",
+    "title": "Sepsis & Septic Shock (ER Hour-1 Bundle)",
+    "subtitle": "Lactate, Hemoculture, IV ATB <=1 hr & Fluid/Vasopressor",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน qSOFA / NEWS2 และสัญญาณ Hypoperfusion (MAP <65, ซึมลง, Capillary refill >3 วิ, ปลายมือลาย Mottling, ปัสสาวะออกน้อย)",
+      "ค้นหาตำแหน่งติดเชื้อ (Source control: Lung, Urine, Abdomen, Skin/Soft tissue, Line/Device, CNS)",
+      "เปิด Large-bore IV access 2 เส้น และเริ่ม Hour-1 Bundle ทันที"
+    ],
+    "key_labs": [
+      "Serum Lactate ทันที (และเจาะซ้ำใน 2–4 ชม. หากค่าเริ่มต้น >2 mmol/L)",
+      "Hemoculture x 2 sites ก่อนให้ยาปฏิชีวนะ (ต้องไม่ทำให้การให้ยาช้าเกิน 1 ชม.)",
+      "CBC, BUN, Cr, Electrolytes, LFT (Bilirubin), Coagulogram (INR/aPTT), VBG/ABG, DTX",
+      "Source workup: UA + Urine C/S, CXR, Sputum/Pus C/S +/- Ultrasound/CT ตามอาการ"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S (MAP target >=65 mmHg), SpO2, GCS q15–30min ในระยะ Resuscitation",
+        "Strict I/O ทุก 1 ชม. (ประเมิน Urine output >= 0.5 mL/kg/hr) + ประเมิน Fluid responsiveness",
+        "O2 therapy keep SpO2 >= 94%"
+      ],
+      "investigations": [
+        "Serum Lactate (stat + repeat if >2 mmol/L) + Hemoculture x 2 sites",
+        "CBC, BUN, Cr, Electrolytes, LFT, Coagulogram, VBG/ABG, DTX",
+        "CXR, UA + Urine C/S, และ Imaging เพื่อหา Source ที่ต้องระบายหนอง/ผ่าตัด (Source control)"
+      ],
+      "fluids_diet": [
+        "NPO ในภาวะ Septic shock / หายใจเหนื่อยมาก",
+        "IV Crystalloid resuscitation (Balanced crystalloid หรือ 0.9% NaCl) เช่น 30 mL/kg ใน 3 ชม.แรก (ปรับลดและประเมินปอด/IVC ใกล้ชิดในผู้ป่วย Heart failure/CKD)"
+      ],
+      "medications": [
+        "Empiric Broad-Spectrum IV Antibiotic ภายใน 1 ชม. (เลือกตามตำแหน่งติดเชื้อ, ความเสี่ยงเชื้อดื้อยา/ESBL/Pseudomonas, ประวัติแพ้ยา และ Antibiogram รพ.)",
+        "First-line Vasopressor: Norepinephrine IV infusion หาก MAP <65 mmHg ระหว่างหรือหลังให้สารน้ำ (สามารถเริ่มผ่านสาย Peripheral ใหญ่ชั่วคราวระหว่างรอ Central line ตามนโยบาย รพ.)",
+        "พิจารณา Hydrocortisone IV ใน Refractory septic shock ตามคำสั่งแพทย์อาวุโส"
+      ],
+      "red_flags": [
+        "MAP <65 mmHg ไม่ตอบสนองต่อสารน้ำ, Lactate สูงขึ้นต่อเนื่อง, หรือ Anuria -> เตรียม Vasopressor & ICU Admission ทันที",
+        "สงสัย Necrotizing fasciitis / Obstructed infected stone / Perforated viscus -> ปรึกษาศัลยกรรมเพื่อ Source control ฉุกเฉิน"
+      ]
+    }
+  },
+  {
+    "id": "er-anaphylaxis",
+    "setting": "ER",
+    "triage_hint": "ESI 1 (Immediate Resuscitation)",
+    "title": "Anaphylaxis",
+    "subtitle": "Immediate IM Adrenaline & Airway/Shock Stabilization",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "วินิจฉัยจากอาการทางคลินิกทันที — ห้ามรอผล Lab หรือรอให้เกิดผื่นก่อนฉีด Adrenaline!",
+      "ประเมิน Airway (เสียงแหบ Stridor, ลิ้น/ปากบวม), Breathing (Wheezing, SpO2), Circulation (BP ตก, หน้ามืด, ชีพจรเร็ว), GI (ปวดท้อง/อาเจียน)",
+      "หยุดสารกระตุ้นทันที (เช่น หยุดยา IV/เลือดที่กำลังให้)"
+    ],
+    "key_labs": [
+      "ไม่ต้องรอผล Lab ใดๆ ก่อนฉีด Adrenaline IM!",
+      "หลังผู้ป่วยอาการคงที่: พิจารณา 12-lead EKG (ผู้สูงอายุ/เจ็บอก) และ Lab ตามภาวะแทรกซ้อน (VBG/Lactate หากมี Shock)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2 และวัด BP ทุก 5–15 นาทีจนคงที่",
+        "ประเมิน Airway (Stridor/เสียงเปลี่ยน) และเสียงปอดซ้ำทุก 5–10 นาทีหลังฉีด Adrenaline",
+        "สังเกตอาการต่อที่ ER/Ward อย่างน้อย 4–24 ชม. ตามความรุนแรงเพื่อเฝ้าระวัง Biphasic reaction"
+      ],
+      "investigations": [
+        "บันทึกเวลาที่เกิดอาการ, สารต้องสงสัย และออกบัตรแพ้ยาเมื่ออาการคงที่",
+        "12-lead EKG / CXR เฉพาะกรณีมีอาการเจ็บหน้าอก, Arrhythmia หรือหอบเหนื่อยไม่ดีขึ้น"
+      ],
+      "fluids_diet": [
+        "จัดท่านอนราบยกขาสูง (Supine + Leg elevation) — ห้ามให้ผู้ป่วยลุกยืนกะทันหัน (เสี่ยง Empty ventricle syndrome)",
+        "High-flow O2 และเปิด Large-bore IV access โหลด 0.9% NaCl 500–1,000 mL IV rapid bolus หาก BP ต่ำ"
+      ],
+      "medications": [
+        "FIRST-LINE ทันที: Adrenaline (Epinephrine) 1:1,000 (1 mg/mL) 0.01 mg/kg (ผู้ใหญ่ทั่วไป 0.3–0.5 mg) ฉีด IM หน้าขาด้านนอก (Anterolateral thigh) ซ้ำได้ทุก 5–15 นาทีหากไม่ดีขึ้น (ตรวจสอบขนาดยา รพ.)",
+        "Nebulized Salbutamol หากยังมี Bronchospasm/Wheezing หลังได้ Adrenaline",
+        "Adjunct therapy (ให้หลัง Adrenaline เท่านั้น ไม่ใช้แทน!): H1-antihistamine (เช่น Chlorpheniramine IV), H2-blocker และ Systemic Corticosteroid (เช่น Hydrocortisone/Dexamethasone IV ตามแนวทาง รพ.)",
+        "หากผู้ป่วยกิน Beta-blocker และไม่ตอบสนองต่อ Adrenaline -> ปรึกษาแพทย์อาวุโสพิจารณา IV Glucagon"
+      ],
+      "red_flags": [
+        "Upper airway obstruction (Stridor รุนแรง, ลิ้นบวมมาก, SpO2 ตก) -> เตรียม Difficult airway / Early Intubation ทันที!",
+        "Refractory anaphylactic shock แม้ฉีด IM Adrenaline >=2–3 ครั้ง -> เตรียม Adrenaline IV infusion ภายใต้การดูแลใกล้ชิด"
+      ]
+    }
+  },
+  {
+    "id": "er-acute-abdomen",
+    "setting": "ER",
+    "triage_hint": "ESI 2–3 (Surgical / OB-GYN Rule-out)",
+    "title": "Acute Abdomen (ER Workup)",
+    "subtitle": "Peritonitis, Ruptured Ectopic & Surgical Emergency Workup",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "หญิงวัยเจริญพันธุ์ทุกรายต้องตรวจ Urine Pregnancy Test (UPT) เพื่อตัดภาวะ Ruptured Ectopic Pregnancy!",
+      "ตรวจ Peritoneal signs (Guard/Rigidity/Rebound tenderness), ตำแหน่งปวด, Hernia orifices, และประเมิน Shock/Sepsis",
+      "อย่าลืมสาเหตุนอกช่องท้อง: Inferior MI (EKG ในผู้สูงอายุ/DM ปวดลิ้นปี่), DKA (DTX), Ruptured AAA (ผู้สูงอายุปวดท้อง+BP ตก)"
+    ],
+    "key_labs": [
+      "UPT (หญิงวัยเจริญพันธุ์ทุกราย!), DTX, 12-lead EKG (หากปวดลิ้นปี่/อายุ >50/มีปัจจัยเสี่ยงโรคหัวใจ)",
+      "CBC, BUN, Cr, Electrolytes, LFT, Serum Amylase / Lipase, Serum Lactate (หากสงสัย Mesenteric ischemia/Sepsis)",
+      "UA, Coagulogram + Type & Screen (หากมีโอกาสผ่าตัดด่วน)",
+      "Imaging: Upright CXR (ดู Free air ใต้กระบังลม), Acute abdomen series / Bedside US / CT Abdomen ตามข้อบ่งชี้"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S q15–60min และตรวจหน้าท้องซ้ำเป็นระยะ (Serial abdominal exam)",
+        "Record strict I/O (ประเมินภาวะขาดน้ำจากอาเจียน/Third-space loss)"
+      ],
+      "investigations": [
+        "UPT (หญิงวัยเจริญพันธุ์), DTX, 12-lead EKG (กรณีปวดท้องส่วนบน/สูงอายุ)",
+        "CBC, BUN, Cr, Electrolytes, LFT, Amylase/Lipase, Lactate, UA, Coagulogram, Type & Screen",
+        "Upright CXR / Film Abdomen หรือ Bedside Ultrasound / CT Abdomen ตามการประเมินของแพทย์"
+      ],
+      "fluids_diet": [
+        "NPO เด็ดขาด (เตรียมความพร้อมหากต้องผ่าตัดฉุกเฉิน)",
+        "IV Crystalloid resuscitation (0.9% NaCl / RLS) และแก้ Electrolyte imbalance"
+      ],
+      "medications": [
+        "Analgesia ที่เหมาะสม (การให้ยาแก้ปวด IV อย่างเหมาะสมไม่ปิดบัง Peritoneal signs — ปรึกษาแพทย์ผู้ควบคุม/ศัลย์)",
+        "Antiemetic IV (เช่น Ondansetron / Metoclopramide — หลีกเลี่ยง Metoclopramide ในภาวะลำไส้อุดตันสมบูรณ์)",
+        "Empiric IV Antibiotic ครอบคลุม Gram-negative + Anaerobes (เช่น Ceftriaxone + Metronidazole หรือ Pip-Tazo ตามสูตร รพ.) หากสงสัย Peritonitis/Perforation/Cholangitis — หลังปรึกษาทีมศัลย์"
+      ],
+      "red_flags": [
+        "UPT บวก + ปวดท้องน้อย + BP ตก -> สงสัย Ruptured Ectopic Pregnancy เปิด IV 2 เส้น จองเลือด ปรึกษาสูติฯ ด่วนทันที!",
+        "Generalized guarding/rigidity, Free air on CXR, หรือปวดท้องรุนแรงร่วมกับ Shock (สงสัย Ruptured AAA / Mesenteric ischemia) -> ปรึกษาศัลยกรรมฉุกเฉินทันที"
+      ]
+    }
+  },
+  {
+    "id": "er-snakebite",
+    "setting": "ER",
+    "triage_hint": "ESI 2–3 (Toxicology / Antivenom Watch)",
+    "title": "Snakebite (งูกัด — Hemotoxic / Neurotoxic)",
+    "subtitle": "20WBCT, Ptosis/Respiratory Watch & Antivenom Indications",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยกกลุ่มอาการ: Hemotoxic (งูเขียวหางไหม้/กะปะ/แมวเซา — บวม/เลือดออก) vs Neurotoxic (งูเห่า/จงอาง/สามเหลี่ยม/ทับสมิงคลา — หนังตาตก/กลืนลำบาก/หายใจอ่อนแรง)",
+      "ห้ามขันชะเนาะ ห้ามกรีดแผล ห้ามดูดพิษ! ให้นิ่งอวัยวะ (Immobilize) และขีดเส้นวัดขอบบวม + เส้นรอบวงแขนขาทุก 1 ชม.",
+      "ตรวจ Neurotoxic signs ทุก 30–60 นาที: Ptosis (หนังตาตก), Ophthalmoplegia, Dysphagia, Weak neck flexion, Single breath count"
+    ],
+    "key_labs": [
+      "20-minute Whole Blood Clotting Test (20WBCT) / VCT (เจาะแรกรับและซ้ำทุก 6 ชม. อย่างน้อย 24 ชม. ในกลุ่ม Hemotoxic)",
+      "CBC (ดู Platelet < 50,000), PT/INR, aPTT (หากส่งได้)",
+      "BUN, Cr, Electrolytes, UA (ดู Hematuria / Hemoglobinuria), Serum CK (หากสงสัยงูแมวเซา/Rhabdomyolysis)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q1h และสังเกตอาการใน รพ. อย่างน้อย 24 ชม. (แม้แรกรับยังไม่มีอาการ!)",
+        "ขีดเส้นและวัดเส้นรอบวงอวัยวะที่บวมทุก 1–2 ชม. + ตรวจ 5Ps เฝ้าระวัง Compartment syndrome",
+        "ตรวจ Neuro signs (Ptosis, Single breath count, Peak flow/Respiratory effort) ทุก 30–60 นาทีในกลุ่ม Neurotoxic"
+      ],
+      "investigations": [
+        "20WBCT / VCT (แรกรับ และซ้ำ q6h x 24 ชม. ใน Hemotoxic)",
+        "CBC (Platelet count), PT/INR, aPTT, BUN, Cr, Electrolytes, UA +/- CK"
+      ],
+      "fluids_diet": [
+        "ทำความสะอาดแผลอ่อนโยน (ห้ามกรีด/ดูด/ขันชะเนาะ) และจัดวางอวัยวะให้นิ่งระดับเดียวกับหัวใจ",
+        "NPO หากมีอาการกลืนลำบาก/Neurotoxic signs หรือเสี่ยงต้องใส่ท่อช่วยหายใจ"
+      ],
+      "medications": [
+        "Antivenom (เซรุ่มแก้พิษงูจำเพาะ/Polyvalent ตามแนวทางสถานเสาวภาและ รพ.) เฉพาะเมื่อมีข้อบ่งชี้ Systemic envenoming (เช่น เลือดไม่แข็งตัว/20WBCT >20 นาที, Plt <50,000, Systemic bleeding, หรือมี Ptosis/Neurotoxic signs) — เตรียม Adrenaline ข้างเตียงรับมือ Anaphylaxis เสมอ!",
+        "Tetanus prophylaxis (dT/Td ตามประวัติวัคซีน — ระวังการฉีด IM หากผู้ป่วยมี Coagulopathy!)",
+        "Paracetamol สำหรับอาการปวด (หลีกเลี่ยง NSAIDs / Aspirin ในงูพิษต่อระบบเลือด!)",
+        "ไม่ให้ Prophylactic antibiotic ทุกราย (พิจารณาให้เฉพาะเมื่อมีแผลติดเชื้อ/Necrosis — เช่น Amox-Clav ตามสูตร รพ.)"
+      ],
+      "red_flags": [
+        "หนังตาตก พูดไม่ชัด กลืนลำบาก อ่อนแรง หรือหายใจแผ่ว -> เตรียม Early Intubation + ให้ Neurotoxic Antivenom ทันที!",
+        "Systemic bleeding (เลือดออกตามไรฟัน/ปัสสาวะ/อาเจียน/สมอง), Severe swelling เสี่ยง Compartment syndrome, หรือ Anaphylaxis ระหว่างให้เซรุ่ม -> แจ้งแพทย์อาวุโสทันที"
+      ]
+    }
+  }
+]

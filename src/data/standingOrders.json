@@ -1,0 +1,203 @@
+[
+  {
+    "id": "cap",
+    "title": "Community-Acquired Pneumonia (CAP)",
+    "subtitle": "Non-ICU Inpatient Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q4h (keep SpO2 >= 94%, หรือ 88–92% หากมี COPD)",
+        "Record I/O q8h และประเมิน CURB-65 / Respiratory distress",
+        "O2 therapy (cannula/mask) titrate ตาม target SpO2"
+      ],
+      "investigations": [
+        "CXR (PA upright / Portable) + เปรียบเทียบฟิล์มเก่า",
+        "CBC, BUN, Cr, Electrolytes, LFT (หากสงสัย severe/sepsis), DTX",
+        "Hemoculture x 2 sites ก่อนให้ยาปฏิชีวนะ (กรณี severe CAP / sepsis)",
+        "Sputum Gram stain & C/S (หากได้เสมหะคุณภาพดี) + Viral panel / COVID-19 ตามข้อบ่งชี้"
+      ],
+      "fluids_diet": [
+        "Soft diet / Regular diet หากไม่มีภาวะสำลักหรือหายใจเหนื่อยมาก",
+        "IV fluid (เช่น 0.9% NaCl) ตาม volume status — ระวัง Fluid overload ในผู้สูงอายุ/โรคหัวใจ"
+      ],
+      "medications": [
+        "Empiric IV Beta-lactam + Macrolide (เช่น Ceftriaxone + Azithromycin) — ตรวจสอบขนาดยากับสูตร รพ. และประวัติแพ้ยา",
+        "Paracetamol prn for fever / myalgia (เช็ก max dose และการทำงานตับ)",
+        "พิจารณาหยุด/ปรับยาโรคประจำตัวตามภาวะผู้ป่วย"
+      ],
+      "red_flags": [
+        "RR >= 30/min, SpO2 < 90% แม้ได้ O2, หรือใช้กล้ามเนื้อช่วยหายใจ -> แจ้งแพทย์เวร/Resident ทันที",
+        "BP < 90/60 mmHg หรือ MAP < 65 mmHg, ซึมลง (GCS drop), Urine output < 0.5 mL/kg/hr -> ประเมิน Sepsis/Septic shock"
+      ]
+    }
+  },
+  {
+    "id": "cuti",
+    "title": "Complicated UTI / Acute Pyelonephritis",
+    "subtitle": "Inpatient Empiric Management Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S q4h (เฝ้าระวังไข้สูง หนาวสั่น และ Hypotension)",
+        "Record strict I/O q8h (ประเมิน Urine output >= 0.5 mL/kg/hr)",
+        "ประเมินอาการปวดสีข้าง (CVA tenderness) และอาการคลื่นไส้อาเจียน"
+      ],
+      "investigations": [
+        "Urinalysis (UA) + Urine culture ก่อนเริ่มยาปฏิชีวนะ (เก็บแบบ midstream clean-catch หรือ sterile cath)",
+        "Hemoculture x 2 sites (กรณีไข้สูง/สงสัย urosepsis)",
+        "CBC, BUN, Cr, Electrolytes, DTX (คัดกรอง DM และ AKI)",
+        "พิจารณา Ultrasound KUB / CT KUB หากสงสัยอุดกั้นทางเดินปัสสาวะ นิ่ว หรือไข้ไม่ลงใน 48–72 ชม."
+      ],
+      "fluids_diet": [
+        "Encourage oral hydration หากทานได้ไม่มีอาเจียน",
+        "IV hydration (0.9% NaCl หรือ RLS) หากทานไม่ได้/ขาดน้ำ ปรับตาม cardiac & renal status"
+      ],
+      "medications": [
+        "Empiric IV Antibiotic (เช่น Ceftriaxone หรือพิจารณาครอบคลุม ESBL หากมีปัจจัยเสี่ยง — ตรวจ antibiogram รพ.)",
+        "Paracetamol prn for fever/pain (หลีกเลี่ยง NSAIDs ในผู้ป่วย AKI/เสี่ยงไตวาย)",
+        "Antiemetic (เช่น Metoclopramide / Ondansetron) prn หากคลื่นไส้อาเจียน"
+      ],
+      "red_flags": [
+        "มีภาวะอุดกั้นทางเดินปัสสาวะร่วมกับการติดเชื้อ (Obstructed infected kidney) -> ภาวะฉุกเฉิน ปรึกษาศัลยกรรมทางเดินปัสสาวะทันที",
+        "Urosepsis (BP drop, lactate สูง, สับสน, oliguria) -> Activate Sepsis protocol"
+      ]
+    }
+  },
+  {
+    "id": "adhf",
+    "title": "Acute Decompensated Heart Failure (ADHF)",
+    "subtitle": "Congestion & Volume Overload Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q1–4h และ Continuous EKG monitoring หากมี arrhythmia/ACS",
+        "Record strict I/O ทุกเวร + ชั่งน้ำหนักตัวทุกเช้า (Daily body weight) ก่อนอาหารเช้า",
+        "Head elevation 30–45 องศา + O2 therapy หาก SpO2 < 94%"
+      ],
+      "investigations": [
+        "12-lead EKG ทันที (คัดกรอง ACS, AF with RVR, Arrhythmia)",
+        "CXR (ประเมิน Cardiomegaly, Pulmonary congestion, Pleural effusion)",
+        "CBC, BUN, Cr, Electrolytes (Na, K, Mg), Troponin (หากสงสัย ACS), NT-proBNP/BNP ตามข้อบ่งชี้",
+        "ตรวจหา Precipitating factors (Infection, Non-adherence, Anemia, Thyroid, High salt)"
+      ],
+      "fluids_diet": [
+        "Low-salt diet (Na < 2 g/day)",
+        "Fluid restriction (เช่น <= 1,000–1,500 mL/day ตามภาวะผู้ป่วยและคำสั่งแพทย์)",
+        "หลีกเลี่ยง IV fluid ที่ไม่จำเป็น (Keep IV lock)"
+      ],
+      "medications": [
+        "IV Loop diuretic (เช่น Furosemide IV ตาม protocol รพ.) และประเมิน Urine output หลังให้ยา",
+        "พิจารณา IV Vasodilator (เช่น Nitroglycerin) หาก BP สูงและมี Pulmonary edema — ภายใต้การดูแลแพทย์ผู้ควบคุม",
+        "ทบทวน GDMT เดิม (ระวัง hold/adjust ACEi/ARB/Beta-blocker ชั่วคราวหากมี Hypotension/Cardiogenic shock/AKI รุนแรง)"
+      ],
+      "red_flags": [
+        "Hypoperfusion / Cardiogenic shock (SBP < 90 mmHg, ปลายมือเย็น, ปัสสาวะออกน้อย, ซึม) -> แจ้งแพทย์เวรทันที",
+        "Acute respiratory failure / Pink frothy sputum / SpO2 < 90% -> เตรียม NIV (CPAP/BiPAP) หรือ Intubation"
+      ]
+    }
+  },
+  {
+    "id": "asthma-copd",
+    "title": "Acute Asthma / COPD Exacerbation",
+    "subtitle": "Bronchospasm & Airway Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 + Work of breathing q1–4h",
+        "Target SpO2: Asthma 93–95% | COPD 88–92% (ระวัง hyperoxia ใน COPD)",
+        "ติดตาม PEFR (ใน Asthma) และฟังเสียงปอด (Wheezing / Silent chest) หลังพ่นยา"
+      ],
+      "investigations": [
+        "CXR (คัดกรอง Pneumonia, Pneumothorax, Pulmonary edema)",
+        "ABG / VBG หากเหนื่อยมาก, ซึม, หรือ SpO2 ต่ำ (ประเมิน pH และ PaCO2 retention)",
+        "CBC, BUN, Cr, Electrolytes (ระวัง Hypokalemia จาก SABA), 12-lead EKG หากมี tachycardia/อายุมาก"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวหากหายใจเหนื่อยมาก/เสี่ยงใส่ท่อช่วยหายใจ; เริ่ม Soft diet เมื่ออาการคงที่",
+        "IV fluid ประคับประคองเฉพาะกรณีขาดน้ำ ระวัง fluid overload"
+      ],
+      "medications": [
+        "Short-acting bronchodilator พ่นขยายหลอดลม (SABA +/- SAMA เช่น Salbutamol + Ipratropium) ตาม protocol รพ.",
+        "Systemic Corticosteroid (เช่น Prednisolone PO หรือ Hydrocortisone/Dexamethasone IV ตามความรุนแรงและสูตร รพ.)",
+        "พิจารณา Antibiotic ใน COPD exacerbation ที่มีเสมหะข้นเหลือง/เขียวมากขึ้นและปริมาณมากขึ้น หรือใช้เครื่องช่วยหายใจ"
+      ],
+      "red_flags": [
+        "Silent chest, พูดไม่เป็นประโยค, หมดแรงหายใจ (Exhaustion), สับสน/ซึม -> ภาวะใกล้หยุดหายใจ แจ้ง Resident/Staff ทันที",
+        "pH < 7.35 ร่วมกับ PaCO2 สูงขึ้น -> พิจารณา NIV (BiPAP) หรือเตรียม Intubation"
+      ]
+    }
+  },
+  {
+    "id": "dka",
+    "title": "Diabetic Ketoacidosis (DKA)",
+    "subtitle": "High-Alert Metabolic Emergency Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S + Neuro signs (GCS) q1h",
+        "DTX (Capillary blood glucose) q1h ระหว่าง IV Insulin infusion",
+        "Strict I/O q1h (ประเมิน Urine output >= 0.5 mL/kg/hr)"
+      ],
+      "investigations": [
+        "VBG/ABG, Serum Electrolytes (Na, K, Cl, HCO3) + คำนวณ Anion gap และ Corrected Na ซ้ำ q2–4h",
+        "Blood ketone (Beta-hydroxybutyrate) หรือ Urine ketone, Plasma glucose, BUN, Cr, CBC",
+        "12-lead EKG ทันที (ประเมินผลจาก K+ ผิดปกติ และคัดกรอง MI ที่เป็นตัวกระตุ้น)",
+        "ตรวจหา Precipitating causes (CXR, UA, Hemoculture ตามอาการ)"
+      ],
+      "fluids_diet": [
+        "NPO ในระยะแรกจนกว่าภาวะ acidosis ดีขึ้นและผู้ป่วยรู้สึกตัวดีไม่มีอาเจียน",
+        "Resuscitation IV fluid (0.9% NaCl) ตาม protocol DKA และปรับชนิดสารน้ำตาม Corrected Na",
+        "เปลี่ยนเป็นสารน้ำผสม Dextrose (เช่น 5%D/N/2) เมื่อ DTX <= 200–250 mg/dL โดยยังไม่หยุด Insulin จนกว่า Anion gap ปิด"
+      ],
+      "medications": [
+        "ตรวจสอบ Serum K+ ก่อนเริ่ม Insulin เสมอ! หาก K+ < 3.3 mEq/L ให้ Hold Insulin และเติม KCl ก่อน",
+        "Regular Insulin IV infusion ตามน้ำหนักตัวและ protocol DKA โรงพยาบาล (High-Alert)",
+        "Potassium replacement (KCl diluted IV) ตามระดับ Serum K+ และยืนยันว่ามีปัสสาวะออกดี",
+        "รักษาสาเหตุกระตุ้น (เช่น Empiric antibiotic หากมีการติดเชื้อ)"
+      ],
+      "red_flags": [
+        "K+ < 3.3 mEq/L หรือเกิด Hypoglycemia (DTX < 70 mg/dL) -> รายงานแพทย์เวรและแก้ไขทันที",
+        "ปวดศีรษะรุนแรง ซึมลง ชัก ชีพจรช้า -> สงสัย Cerebral edema แจ้งแพทย์ทันที",
+        "Anion gap ไม่ลดลงหรือ DTX ลดช้ากว่าเป้าหมาย -> ตรวจสอบสาย IV, อัตรา infusion และสาเหตุแทรกซ้อน"
+      ]
+    }
+  },
+  {
+    "id": "ugib",
+    "title": "Acute Upper GI Bleeding (Acute UGIB)",
+    "subtitle": "Resuscitation & Endoscopy Prep Draft",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "categories": {
+      "monitoring": [
+        "Record V/S (BP, HR, Orthostatic if stable) + SpO2 q15–30min ในระยะแรก แล้วห่างออกเมื่อคงที่",
+        "เปิด Large-bore IV access 2 เส้น (เช่น No. 16–18G) และบันทึก Strict I/O + ลักษณะอาเจียน/อุจจาระ (Melena/Hematemesis)",
+        "ประเมิน Glasgow-Blatchford Score (GBS) และเตรียมความพร้อมสำหรับ EGD"
+      ],
+      "investigations": [
+        "CBC (Hct/Hb serial q4–6h ในระยะแรก), Type & Crossmatch (จอง PRC เผื่อตามความรุนแรง)",
+        "BUN, Cr, Electrolytes, LFT, Coagulogram (PT/INR, aPTT)",
+        "12-lead EKG (คัดกรอง myocardial ischemia จากภาวะเสียเลือด/anemia)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมส่องกล้องทางเดินอาหารส่วนต้น (EGD)",
+        "IV Crystalloid resuscitation (0.9% NaCl / RLS) เพื่อรักษา hemodynamic stability",
+        "PRC transfusion ตามเกณฑ์ (restrictive threshold เช่น Hb < 7 g/dL หรือ < 8 g/dL ในโรคหัวใจขาดเลือด — ยืนยันกับแพทย์)"
+      ],
+      "medications": [
+        "High-dose IV PPI (เช่น Omeprazole 80 mg IV bolus ตามด้วย infusion หรือ q12h ตามสูตร รพ.)",
+        "หากสงสัย Variceal bleeding (โรคตับแข็ง): พิจารณา IV Vasoactive drug (เช่น Octreotide/Terlipressin) + Prophylactic IV Antibiotic (เช่น Ceftriaxone)",
+        "Hold Anticoagulants / Antiplatelets / NSAIDs ชั่วคราวและพิจารณา Reversal agent ร่วมกับทีมแพทย์"
+      ],
+      "red_flags": [
+        "Active hematemesis ต่อเนื่อง, SBP < 90 mmHg หรือ HR > 120/min ไม่ตอบสนองต่อสารน้ำ -> แจ้งแพทย์เวร/GI ทันที",
+        "ซึมลง / Airway ไม่ปลอดภัยระหว่างอาเจียนเป็นเลือด -> เตรียม Intubation เพื่อป้องกัน Aspiration"
+      ]
+    }
+  }
+]

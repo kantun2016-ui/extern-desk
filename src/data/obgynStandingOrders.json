@@ -586,5 +586,127 @@
         "**ไข้ >=38–39°C + กดเจ็บมดลูก/น้ำคาวปลาเหม็น (Endometritis -> IV Clindamycin + Gentamicin!)**, แผลบวมแดงมีหนอง/แยก (**Wound Dehiscence**), หรือขาบวมข้างเดียว/หอบเจ็บอก (**DVT/PE**) -> ประเมินและเริ่มรักษาด่วนทันที!"
       ]
     }
+  },
+  {
+    "id": "ob-acute-aub",
+    "title": "Acute Abnormal Uterine Bleeding (Acute AUB — PALM-COEIN & ACOG)",
+    "subtitle": "GYN Urgent — ตัดการตั้งครรภ์ (UPT) & Resuscitate ก่อน • Medical Hemostasis (IV CEE / COC / MPA / TXA) • เกณฑ์ Endometrial Biopsy",
+    "triage_hint": "GYN Urgent — เช็ก Hemodynamics, UPT & คัดกรอง Coagulopathy / Malignancy",
+    "evidence_basis": "ACOG Committee Opinion: Management of Acute AUB, FIGO PALM-COEIN, RCOG, Berek & Novak's Gynecology 16e",
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Abnormal Uterine Bleeding ppt.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน ABCs & Hemodynamics (Orthostatic BP/HR, ซีด, ภาวะช็อก) + ส่ง Urine Pregnancy Test (UPT) ในหญิงวัยเจริญพันธุ์ทุกรายทันที (ตัดแท้ง/ท้องนอกมดลูก/GTD ก่อน!)",
+      "ตรวจภายใน (Speculum + Bimanual exam) เมื่อปลอดภัย เพื่อยืนยันว่าเลือดออกจากปากมดลูกจริง (แยก Cervical lesion/CA cervix, Vaginal laceration, GI/GU bleeding) และประเมินขนาดมดลูก/ก้อน",
+      "ประเมินข้อบ่งชี้ Endometrial Sampling (Pipelle / Fractional Curettage): อายุ ≥ 45 ปี ทุกราย! หรืออายุน้อยกว่า 45 ปีที่มีความเสี่ยง Unopposed Estrogen (อ้วน/BMI สูง, PCOS, DM, Chronic anovulation, ใช้ Tamoxifen, หรือไม่ตอบสนองต่อยา)"
+    ],
+    "key_labs": [
+      "Urine Pregnancy Test (UPT / Serum β-hCG) STAT ทุกรายในวัยเจริญพันธุ์!",
+      "CBC (Hb/Hct, Platelet), Blood Group / Type & Screen (Crossmatch PRC หาก Hb ต่ำมากหรือ Unstable)",
+      "PT/INR, aPTT, Fibrinogen (หากมีประวัติเลือดออกง่าย/จ้ำเลือด/เลือดออกมากตั้งแต่วัยรุ่น — คัดกรอง vWD/Coagulopathy), TSH, Prolactin (ตามอาการ)",
+      "Pelvic Ultrasound (TVS/TAS — ประเมิน Endometrial thickness, Myoma, Polyp, Adenomyosis ตาม PALM-COEIN)"
+    ],
+    "pediatric_dose_caution": [
+      "วัยรุ่น (Adolescent AUB) ที่เลือดออกมากตั้งแต่มามีประจำเดือนแรกๆ: สาเหตุพบบ่อยคือ Anovulation (Immature HPO axis) แต่ต้องคัดกรอง Bleeding disorder (เช่น von Willebrand disease / ITP พบได้ถึง 20%!) ก่อนให้ Estrogen และหลีกเลี่ยงการทำ Curettage ในวัยรุ่นที่ไม่มีข้อบ่งชี้"
+    ],
+    "quick_reference": [
+      "Medical Hemostasis (ACOG — เลือกตามความรุนแรงและข้อห้าม VTE/Estrogen):",
+      "1) IV Conjugated Equine Estrogen (Premarin) 25 mg IV q4–6h นาน ≤24 ชม. (เคสเลือดออกหนัก/Admit — ควรให้ Antiemetic ร่วมด้วย และตามด้วย Progestin/COC!)",
+      "2) Multi-dose Combined Oral Contraceptive (Monophasic 35 mcg EE): 1 tab PO TID × 7 วัน (หรือสูตรบรรยาย 2 tabs PO BID จนเลือดหยุดแล้วลดเหลือ OD × 21 วัน — ห้ามใช้หากมีข้อห้าม Estrogen เช่น VTE/Migraine with aura/HT รุนแรง!)",
+      "3) High-dose Oral Progestin (ปลอดภัยในรายห้ามใช้ Estrogen): Medroxyprogesterone acetate (MPA) 20 mg PO TID × 7 วัน → 20 mg OD × 3 สัปดาห์ (หรือ Norethisterone 5 mg PO BID–TID)",
+      "4) Non-hormonal Antifibrinolytic: Tranexamic Acid (TXA) 1–1.3 g PO TID (หรือ 10 mg/kg IV q8h, max 600–1,000 mg/dose) × 5 วัน (ลดเลือดได้ 47–54% — ระวัง/เลี่ยงใช้คู่ High-dose Estrogen ในผู้เสี่ยง VTE!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรยาที่มีในบัญชียา รพ. (IV Premarin อาจไม่มีในหลาย รพ. ไทย จึงนิยมใช้ Multi-dose COC / High-dose MPA / Norethisterone / TXA แทน) และตรวจสอบข้อห้าม Estrogen (WHO MEC Cat 4) ก่อนสั่งยาทุกครั้ง",
+      "หากผู้ป่วยอายุ ≥ 45 ปี หรือสงสัย Endometrial hyperplasia/CA → ต้องทำ Endometrial sampling (Pipelle / Fractional Curettage) ก่อนหรือควบคู่กับการให้ฮอร์โมน!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S, BP, HR, Pad count (จำนวนผ้าอนามัยชุ่มเลือด/ชม.) และติดตาม Hct ซ้ำทุก 6–12 ชม. ในรายเลือดออกมาก",
+        "ประเมินการตอบสนองหลังเริ่มยาหยุดเลือดใน 12–24 ชม. (หากไม่ลดลงหรือ Unstable ต้องเตรียม Surgical/Tamponade intervention!)"
+      ],
+      "investigations": [
+        "Urine Pregnancy Test (UPT) STAT ในหญิงวัยเจริญพันธุ์ทุกราย",
+        "CBC, Type & Screen / Crossmatch PRC (หาก Hb <7–8 g/dL หรือ Hemodynamic instability), Coagulogram (PT/INR, aPTT), TSH",
+        "Speculum & Bimanual Pelvic Exam + Pap smear (หากถึงรอบ/สงสัยรอยโรคปากมดลูก) + Pelvic Ultrasound (TVS/TAS)",
+        "Endometrial sampling (Pipelle biopsy / Fractional Curettage) ในอายุ ≥ 45 ปี หรืออายุน้อยกว่าที่มีความเสี่ยง Unopposed Estrogen / Failed medical Rx"
+      ],
+      "fluids_diet": [
+        "IV access 1–2 เส้น + Crystalloid resuscitation (0.9% NSS / LRS) และเติม PRC หาก Hb < 7 g/dL หรือมีอาการขาดเลือด/Unstable",
+        "NPO ไว้ก่อนหากเลือดออกรุนแรงและอาจต้องทำ Emergency Fractional Curettage / MVA / Tamponade"
+      ],
+      "medications": [
+        "ตัวเลือก 1 (เลือดออกรุนแรง/Admit ไม่มีข้อห้าม Estrogen): IV Conjugated Equine Estrogen 25 mg IV q4–6h × ≤24 ชม. (+ Ondansetron 4 mg IV กันอาเจียน) จากนั้นต่อด้วย COC/Progestin",
+        "ตัวเลือก 2 (Oral Estrogen-Progestin — ไม่มีข้อห้าม VTE): Monophasic COC (35 mcg EE) 1 tab PO TID × 7 วัน (หรือ 2 tabs BID ตามแนวทาง รพ. จนหยุด) แล้วลดเป็น 1 tab OD ต่อเนื่อง",
+        "ตัวเลือก 3 (ห้ามใช้ Estrogen / มีความเสี่ยง VTE): Oral MPA 20 mg PO TID × 7 วัน แล้วลดเป็น 20 mg OD (หรือ Norethisterone 5 mg PO BID–TID × 10–14 วัน)",
+        "ตัวเลือก 4 (Non-hormonal): Tranexamic Acid 1,000 mg PO TID × 5 วัน (หรือ 10 mg/kg IV q8h — ระวังความเสี่ยง VTE!) ± Mefenamic acid 500 mg PO TID pc (หากไม่มีเลือดออกทางเดินอาหาร/AKI)",
+        "Iron supplementation (Ferrous fumarate / Ferrous sulfate + Vitamin C) หลังคุมเลือดได้เพื่อฟื้นฟูภาวะโลหิตจาง"
+      ],
+      "red_flags": [
+        "Hemodynamic instability (Shock, Tachycardia, Syncope) หรือเลือดออกไม่หยุดแม้ให้ Medical Rx 12–24 ชม. → Consult สูติ-นรีเวช STAT เพื่อทำ Intrauterine Foley Balloon Tamponade (30 mL), Emergency Curettage/MVA, UAE หรือ Hysterectomy!",
+        "UPT Positive → ห้ามรักษาแบบ Non-pregnant AUB! ประเมิน Abortion, Ectopic Pregnancy หรือ Molar/GTD ทันที!",
+        "Postmenopausal bleeding ทุกราย → ต้องทำ Endometrial sampling / TVS วัดความหนาเยื่อบุโพรงมดลูก (>4 mm) เพื่อคัดกรอง Endometrial Cancer เสมอ!"
+      ]
+    }
+  },
+  {
+    "id": "ob-ovarian-torsion",
+    "title": "Ovarian / Adnexal Torsion & Acute Gynecologic Pelvic Pain",
+    "subtitle": "GYN Surgical Emergency — ปวดท้องน้อยข้างเดียวเฉียบพลัน + คลื่นไส้อาเจียน • Doppler ปกติไม่ตัด Torsion! • Emergency Laparoscopy Detorsion",
+    "triage_hint": "GYN Emergency — ผ่าตัดคลายขั้วด่วน (Detorsion) เพื่อรักษารังไข่!",
+    "evidence_basis": "ACOG Practice Bulletin / Committee Opinion: Adnexal Torsion, Berek & Novak's Gynecology 16e, นรีเวชวิทยา จุฬาฯ",
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-ACUTE PELVIC PAIN.pdf (Dr. Nathaya Khuakoonratt)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ส่ง Urine Pregnancy Test (UPT) ในหญิงวัยเจริญพันธุ์ทุกรายทันทีเพื่อแยก Ruptured Ectopic Pregnancy (สามารถเกิด Torsion ร่วมกับการตั้งครรภ์ได้ด้วย โดยเฉพาะหลังกระตุ้นไข่/OHSS หรือไตรมาสแรก!)",
+      "ลักษณะเด่นของ Ovarian Torsion: ปวดท้องน้อยข้างเดียวรุนแรงเฉียบพลัน (มักขวา > ซ้าย) ปวดเป็นพักๆ หรือปวดตลอด + คลื่นไส้อาเจียนเด่น (พบได้ถึง 70–85%!) + ตรวจพบก้อนปีกมดลูกกดเจ็บ (Adnexal mass ≥ 5 ซม. เช่น Dermoid cyst / Functional cyst)",
+      "หลักสำคัญของ Ultrasound: การตรวจพบ Doppler blood flow ปกติ ไม่สามารถตัด Ovarian Torsion ออกได้! (เพราะรังไข่มี Dual blood supply จาก Ovarian + Uterine arteries และการบิดอาจเป็นแบบ Incomplete/Intermittent — ต้องใช้คลินิกเป็นหลัก!)"
+    ],
+    "key_labs": [
+      "Urine Pregnancy Test (UPT / Quantitative β-hCG) STAT ทุกราย!",
+      "CBC (Leukocytosis เล็กน้อยได้; Hb/Hct เพื่อแยก Ruptured ovarian cyst with hemoperitoneum / Ectopic), Urinalysis (แยก UTI / Ureteric stone)",
+      "Pre-op labs: BUN/Cr, Electrolytes, Type & Screen, Coagulogram (หากเตรียม OR)",
+      "Pelvic Ultrasound (Transvaginal + Transabdominal with Color Doppler): ดู Enlarged edematous ovary, Peripheral follicles (string of pearls), Whirlpool sign ของขั้วรังไข่, Free fluid (และตัด Appendicitis / Hemoperitoneum)"
+    ],
+    "pediatric_dose_caution": [
+      "ในเด็กหญิง/วัยรุ่น (< 18 ปี): Torsion เกิดได้แม้ในรังไข่ปกติที่ไม่มีก้อน (Hypermobile infundibulopelvic ligament) — ใช้ Transabdominal Ultrasound (Full bladder) แทน TVS และเน้น Laparoscopic Detorsion เพื่อเก็บรักษารังไข่ไว้เสมอ (ห้ามตัดรังไข่เพียงเพราะดูคล้ำ/บวม!)"
+    ],
+    "quick_reference": [
+      "Clinical Diagnosis เป็นหลัก! สงสัยสูง (ปวดท้องน้อยเฉียบพลัน + อาเจียน + Adnexal mass กดเจ็บ) → NPO + IV Fluid + Analgesia + Consult นรีเวชทำ Emergency Diagnostic Laparoscopy ทันที ไม่ต้องรอจน Doppler หาย!",
+      "ACOG Standard of Care ในห้องผ่าตัด: ทำ Detorsion (คลายขั้ว) และเก็บรักษารังไข่ (Ovarian Conservation) แม้รังไข่จะดูสีม่วงคล้ำ/บวมน้ำ (ส่วนใหญ่กลับมาทำงานได้หลังคลายขั้ว!) ± Cystectomy (เฉพาะวัยหมดประจำเดือนหรือสงสัยมะเร็งจึงพิจารณา Salpingo-oophorectomy)",
+      "DDx สำคัญที่ต้องแยก: Ruptured Ectopic Pregnancy (UPT+, Hemoperitoneum), Ruptured Hemorrhagic Ovarian Cyst (มักปวดกลางรอบเดือน/หลังเพศสัมพันธ์ + Free fluid), PID/TOA (ไข้สูง, ตกขาว, CMT+), Acute Appendicitis"
+    ],
+    "review_highlights": [
+      "ย้ำ Clinical Pitfall: ผล Doppler Ultrasound มีเลือดมาเลี้ยงปกติพบได้ถึง 40–60% ของเคส Ovarian Torsion จริง — ห้ามใช้ผล Doppler ปกติมาตัดการปรึกษาสูติ-นรีเวชหากอาการทางคลินิกเข้าได้ชัดเจน!",
+      "หากพบผู้ป่วยตั้งครรภ์มี Torsion → ยังคงต้องผ่าตัด Emergency Laparoscopy เพื่อ Detorsion โดยให้ Consult สูติแพทย์ประเมิน FHR และพิจารณา Progesterone support หากตัด Corpus luteum ในไตรมาสแรก"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S (HR, BP, Temp), Pain score และ Serial Abdominal exam (เฝ้าระวัง Signs ของ Peritonitis หรือ Intra-abdominal bleeding จาก Ruptured cyst/Ectopic)",
+        "บันทึกเวลาเริ่มปวด (Onset-to-OR time สั้นที่สุดเพิ่มโอกาสรอดของรังไข่!)"
+      ],
+      "investigations": [
+        "Urine Pregnancy Test (UPT) STAT ในหญิงวัยเจริญพันธุ์ทุกราย",
+        "CBC, Urinalysis, BUN/Cr, Electrolytes, Type & Screen (เตรียม OR)",
+        "Pelvic Ultrasound with Color Doppler (TVS/TAS — ดู Adnexal mass, Ovarian edema, Whirlpool sign, Free fluid)",
+        "Consult สูติ-นรีเวชกรรม (OB-GYN) STAT เพื่อประเมิน Emergency Diagnostic Laparoscopy"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมเข้าห้องผ่าตัด Emergency Laparoscopy",
+        "IV Crystalloid Hydration (0.9% NSS / Acetar 100–125 mL/hr ปรับตามภาวะอาเจียน/ขาดน้ำ)"
+      ],
+      "medications": [
+        "IV Analgesia: IV Morphine / Fentanyl titrate หรือ IV Paracetamol (คุมปวดรุนแรงระหว่างรอผ่าตัด)",
+        "IV Antiemetic: Ondansetron 4 mg IV q8h prn (ผู้ป่วย Torsion มักอาเจียนรุนแรง)",
+        "Pre-op Prophylactic Antibiotic ตามคำสั่งสูติ-นรีเวช (หากสงสัย PID/TOA ร่วมให้เริ่ม Empiric PID regimen: Ceftriaxone + Doxycycline + Metronidazole)"
+      ],
+      "red_flags": [
+        "ปวดท้องน้อยข้างเดียวเฉียบพลัน + อาเจียนมาก + กดเจ็บปีกมดลูก → สงสัย Ovarian Torsion ส่ง Consult สูติ-นรีเวช STAT แม้ Doppler flow จะยังปกติ!",
+        "Hypotension, Tachycardia, Free fluid ปริมาณมากในท้อง + UPT Positive → Ruptured Ectopic Pregnancy! Resuscitate + PRC + Emergency OR ทันที!",
+        "ไข้สูง, ซีดลงเร็ว, Guarding ทั่วท้อง → แยก Ruptured TOA / Ovarian necrosis / Perforated Appendicitis และเตรียม Emergency Surgery"
+      ]
+    }
   }
 ]

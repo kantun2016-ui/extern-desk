@@ -549,5 +549,68 @@
         "หลังทำ ERCP แล้วปวดท้องรุนแรงมาก ท้องแข็ง ไข้พุ่ง หรืออาเจียนเป็นเลือด → คัดกรอง Post-ERCP Pancreatitis / Perforation / Hemorrhage ทันที"
       ]
     }
+  },
+  {
+    "id": "hyponatremia-dysnatremia",
+    "title": "Symptomatic Hyponatremia & Dysnatremia (AJKD / Endocrine Reviews 2023)",
+    "subtitle": "Ward Nephro/Med — 3% NaCl Bolus 100–150 mL เมื่อชัก/ซึม • จำกัดอัตราขึ้น ≤6–8 mEq/L/24h กัน ODS • Furst Ratio ใน SIADH",
+    "triage_hint": "Ward High-Alert — ระวัง Cerebral Edema (ช้าเกิน) และ ODS (เร็วเกิน)!",
+    "evidence_basis": "European Clinical Practice Guideline on Hyponatremia, AJKD Core Curriculum 2020, Endocrine Reviews 2023, Brenner & Rector's 11e",
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Electrolyte for Students2025.pdf (Dr. Suree Yoowannakul, BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินอาการทางสมอง (Severe: ชัก, ซึม/Coma, อาเจียนพุ่ง, หายใจลำบาก → ให้ 3% NaCl Bolus ทันทีโดยไม่รอผล Lab อื่น!) และระยะเวลา (Acute <48 ชม. vs Chronic >48 ชม. — หากไม่ทราบ Baseline Na ให้ถือเป็น Chronic เสมอ!)",
+      "คำนวณ Corrected Na ใน Hyperglycemia ด้วย Hillier Formula: Corrected Na = Measured Na + 2.4 × (Glucose − 100) / 100 และเช็ก Plasma Osmolality เพื่อแยก True Hypotonic Hyponatremia (<275–280 mOsm/kg) vs Pseudohyponatremia / Translocational",
+      "คัดกรอง High-Risk Osmotic Demyelination Syndrome (ODS) 5 ข้อก่อนเริ่มแก้: (1) Na ≤ 105 mEq/L (2) Hypokalemia (3) Alcoholism (4) Advanced liver disease/Cirrhosis (5) Malnutrition!"
+    ],
+    "key_labs": [
+      "Serum Na, K, Cl, HCO3, BUN, Cr, Glucose, Serum Osmolality (ยืนยัน Hypotonicity)",
+      "Urine Osmolality (แยก ADH effect: <100 = Primary polydipsia/Beer potomania vs >100 = มี ADH) + Urine Na & Urine K (แยก Hypovolemia UNa <20–30 vs SIADH/Diuretics UNa >30 และคำนวณ Furst Ratio (UNa + UK) / PNa!)",
+      "หากเป็น Euvolemic (สงสัย SIADH): ต้องคัดกรอง TSH และ Morning Cortisol (ตัด Hypothyroidism & Adrenal insufficiency ก่อนวินิจฉัย SIADH!)",
+      "ติดตาม Serum Na ถี่ทุก 2–4 ชม. ใน 24 ชม.แรก (และทุก 4–6 ชม. หลังเสถียร) พร้อม Strict Urine Output (ระวัง Water diuresis >100 mL/hr ที่ทำให้ Na พุ่งเกินเกณฑ์!)"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กมีความเสี่ยง Acute Cerebral Edema สูงกว่าผู้ใหญ่! หากมีอาการรุนแรง (ชัก/ซึม): ให้ 3% NaCl 2–3 mL/kg IV bolus over 10–20 นาที (max 100–150 mL) ซ้ำได้จนอาการสงบ และคุมอัตราเพิ่ม Na ใน Chronic hyponatremia ≤ 6–8 mEq/L/24h"
+    ],
+    "quick_reference": [
+      "Severe Symptomatic (ชัก/Coma/อาเจียนพุ่ง): 3% NaCl 100–150 mL IV bolus over 10–20 นาที (ให้ซ้ำได้สูงสุด 3 ครั้ง ห่าง 10–20 นาที) เพื่อดึง Na ขึ้นเร็ว 4–6 mEq/L ลดสมองบวมทันที!",
+      "Safe 24-Hour Correction Limits (Chronic / Unknown onset): เป้าหมาย 4–6 mEq/L/24h | High-risk ODS → ห้ามเกิน 8 mEq/L ใน 24 ชม.! | Normal-risk → ห้ามเกิน 8–10 mEq/L ใน 24 ชม. (และ ≤18 mEq/L ใน 48 ชม.)",
+      "SIADH Fluid Restriction ตาม Furst Ratio (UNa + UK) / PNa: Ratio >1 → จำกัดน้ำ <500 mL/วัน (มักล้มเหลว พิจารณา Oral NaCl 5–15 g/วัน + Furosemide 20–40 mg หรือ Urea 15–30 g/วัน) | Ratio ~1 → 500–700 mL/วัน | Ratio <1 → <1,000 mL/วัน",
+      "Overcorrection Rescue (หาก Na พุ่งเกินเป้า หรือมี Water diuresis มาก): หยุดสารน้ำ Na ทันที → ให้ 5% D/W (Replace urine output 1:1 หรือคำนวณดึง Na กลับ) ± Desmopressin (DDAVP) 1–2 mcg IV/SC q6–8h!"
+    ],
+    "review_highlights": [
+      "ระวังกับดักสำคัญ: การแก้ Hypokalemia ร่วมด้วยจะทำให้ Serum Na เพิ่มสูงขึ้นเอง (K+ เข้าเซลล์ดัน Na+ ออก) — ต้องนับรวมในงบการเพิ่ม Na ไม่ให้เกิน 6–8 mEq/L/24h!",
+      "ตรวจสอบความเข้มข้นและโปรโตคอลการบริหาร 3% NaCl (Peripheral IV line ขนาดใหญ่สามารถให้ Bolus ระยะสั้นได้ตามแนวทางปัจจุบัน แต่ตรวจสอบนโยบาย Central/Peripheral line ของ รพ.)"
+    ],
+    "categories": {
+      "monitoring": [
+        "ติดตาม Serum Na ทุก 2–4 ชม. ในช่วง 24 ชม.แรก (และหลังให้ 3% NaCl Bolus ทุกครั้ง) เพื่อป้องกัน Overcorrection → ODS!",
+        "Strict Urine Output ทุก 1–2 ชม. (หากปัสสาวะใสออกมาก >100–150 mL/hr แสดงว่า ADH ถูกกดแล้ว — เสี่ยง Auto-correction พุ่งเร็ว ต้องรีบแจ้งแพทย์!)",
+        "Neuro signs (GCS, อาการชัก, สับสน, ซึม) และ Volume status ทุก 1–4 ชม."
+      ],
+      "investigations": [
+        "Serum Electrolytes (Na, K, Cl, HCO3), BUN, Cr, Glucose, Serum Osmolality, Uric acid",
+        "Spot Urine Osmolality, Urine Na, Urine K (ก่อนให้ Diuretic หรือ 0.9% NSS หากทำได้)",
+        "Morning Serum Cortisol & TSH (ใน Euvolemic hyponatremia เพื่อคัดกรอง Adrenal insufficiency & Hypothyroidism ก่อนวินิจฉัย SIADH)",
+        "ค้นหาสาเหตุ SIADH / Volume loss (CXR, ทบทวนยาเดิม: Thiazides, SSRI, Carbamazepine, Desmopressin, Opioids)"
+      ],
+      "fluids_diet": [
+        "หยุดสารน้ำ Hypotonic (5% D/W, 0.45% NSS, 5% D/N/2) และหยุดยาที่เป็นสาเหตุ (เช่น Thiazide diuretics) ทันที",
+        "Hypovolemic Hyponatremia: 0.9% NSS ช้าๆ แก้ภาวะขาดน้ำ (ระวังเมื่อ volume เต็ม ADH จะถูกปิดทันทีทำให้ Na พุ่งเร็ว — เฝ้าดู UO!)",
+        "Euvolemic (SIADH): จำกัดน้ำดื่มตาม Furst Ratio (<500–1,000 mL/วัน) + อาหารโปรตีน/เกลือเพียงพอ | Hypervolemic (CHF/Cirrhosis): จำกัดน้ำและเกลือ + Loop diuretic"
+      ],
+      "medications": [
+        "Severe Symptomatic (ชัก/ซึม/Coma): 3% NaCl 100–150 mL IV over 10–20 min (ให้ซ้ำได้ถึง 3 ครั้ง เป้าหมาย ΔNa +4–6 mEq/L) — จากนั้นชะลอไม่ให้รวม 24 ชม. เกิน 8 mEq/L!",
+        "SIADH ที่จำกัดน้ำอย่างเดียวไม่ได้ผล (Uosm >500 หรือ Furst ratio >1): Oral NaCl tablets (เช่น 3–9 g/วัน แบ่งกิน) ± Furosemide 20–40 mg PO/IV หรือ Oral Urea 15–30 g/วัน (ตามแนวทาง รพ.)",
+        "Overcorrection Rescue (Na เพิ่ม >6–8 mEq/L ใน High-risk หรือ >8–10 mEq/L ใน 24 ชม.): หยุด Na ทันที + ให้ 5% D/W IV ± Desmopressin (DDAVP) 1–2 mcg IV/SC q6–8h เพื่อดึง Na กลับลงมาอยู่ในเกณฑ์ปลอดภัย!",
+        "แก้ Hypokalemia อย่างระมัดระวังควบคู่ไปพร้อมลดอัตรา Na infusion เพื่อไม่ให้ Na ขึ้นเร็วเกินกำหนด"
+      ],
+      "red_flags": [
+        "ซึมลงกะทันหัน, ชัก, หยุดหายใจ → Acute Cerebral Edema / Brainstem Herniation! ให้ 3% NaCl 100–150 mL IV STAT ทันที!",
+        "Urine output พุ่ง >100–150 mL/hr และใสมาก (Water diuresis) → สัญญาณเตือน Overcorrection กำลังจะเกิด! รีบตรวจ Serum Na และเตรียม D5W + DDAVP!",
+        "ผู้ป่วยมีอาการสับสน/กลืนลำบาก/อ่อนแรงทั้ง 4 ข้างหลังแก้ Na ผ่านไป 2–6 วัน → สงสัย Osmotic Demyelination Syndrome (ODS / CPM) ส่ง MRI Brain และปรึกษา Neurologist ทันที!"
+      ]
+    }
   }
 ]

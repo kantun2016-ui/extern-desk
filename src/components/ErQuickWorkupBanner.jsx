@@ -17,6 +17,14 @@ const THEME = {
     title: 'Pediatric Rapid Workup — สิ่งที่ต้องดู, Lab สำคัญ & Weight-Based Dose',
     cautionTitle: 'Pediatric Dose & Caution (ขนาดยาตามน้ำหนักและข้อควรระวังในเด็ก)',
   },
+  NEONATE: {
+    border: 'border-cyan-200',
+    headerBg: 'bg-cyan-50 border-cyan-200 text-cyan-900',
+    badgeBg: 'bg-cyan-600 text-white',
+    icon: Baby,
+    title: 'Neonatology / NICU Rapid Workup — สิ่งที่ต้องดู, Lab สำคัญ & Neonatal Dose',
+    cautionTitle: 'Neonatal Dose & Caution (ขนาดยาและข้อควรระวังในทารกแรกเกิด)',
+  },
   OBGYN: {
     border: 'border-fuchsia-200',
     headerBg: 'bg-fuchsia-50 border-fuchsia-200 text-fuchsia-900',

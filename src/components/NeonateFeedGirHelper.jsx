@@ -1,14 +1,13 @@
 import { useState, useMemo, useEffect } from 'react';
 import { Baby, ChevronDown, ChevronUp, Copy, Send, AlertTriangle, ArrowDownToLine } from 'lucide-react';
 import {
-  TFI_PRESETS, MILK_CALORIES, FEED_SCHEDULES, NEONATE_PROTOCOL_IDS,
+  TFI_PRESETS, MILK_CALORIES, FEED_SCHEDULES,
   calcNeonateMilkAndFluid, calcNeonateGir, buildNeonateOrderLines,
 } from '../utils/neonateCalc';
 import { copyToClipboard } from '../utils/formatters';
 
-export default function NeonateFeedGirHelper({ protocolId, targetCase, onSendOrders, showToast }) {
-  const isNeonateProtocol = NEONATE_PROTOCOL_IDS.includes(protocolId);
-  const [open, setOpen] = useState(isNeonateProtocol);
+export default function NeonateFeedGirHelper({ targetCase, onSendOrders, showToast }) {
+  const [open, setOpen] = useState(true);
   const [gestation, setGestation] = useState('term');
   const [weightKg, setWeightKg] = useState('3.0');
   const [tfi, setTfi] = useState('80');
@@ -18,10 +17,6 @@ export default function NeonateFeedGirHelper({ protocolId, targetCase, onSendOrd
   const [dextrosePct, setDextrosePct] = useState('10');
   const [ivRateMlHr, setIvRateMlHr] = useState('10');
   const [targetGir, setTargetGir] = useState('6');
-
-  useEffect(() => {
-    if (isNeonateProtocol) setOpen(true);
-  }, [isNeonateProtocol]);
 
   useEffect(() => {
     const w = parseFloat(targetCase?.weightKg);

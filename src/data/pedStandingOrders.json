@@ -362,7 +362,7 @@
   },
   {
     "id": "ped-neonatal-jaundice",
-    "setting": "PED",
+    "setting": "NEONATE",
     "triage_hint": "Neonatology • Bilirubin Watch",
     "title": "Neonatal Jaundice (Hyperbilirubinemia)",
     "subtitle": "Hour-Specific Nomogram, Phototherapy & Kernicterus Prevention",
@@ -451,7 +451,7 @@
   },
   {
     "id": "ped-nrp-2025",
-    "setting": "PED",
+    "setting": "NEONATE",
     "triage_hint": "Neonatology • Golden Minute (2025 CPG)",
     "title": "Neonatal Resuscitation (AHA/AAP NRP 2025)",
     "subtitle": "Delayed Cord >=60s, Assisted Ventilation, 3:1 Compressions & UVC Epi",
@@ -499,7 +499,7 @@
   },
   {
     "id": "ped-neonatal-hypoglycemia",
-    "setting": "PED",
+    "setting": "NEONATE",
     "triage_hint": "Neonatology • AAP Thresholds (0–24 hr)",
     "title": "Neonatal Hypoglycemia (AAP Clinical Report)",
     "subtitle": "At-Risk Screening (IDM/LGA/SGA/LPT), D10W 2 mL/kg Minibolus & GIR",
@@ -604,7 +604,8 @@
         "ห้ามใช้ Ceftriaxone ในทารกอายุ ≤ 28 วัน เด็ดขาด (เสี่ยง Kernicterus และ Calcium-Ceftriaxone precipitation!)",
         "ห้ามให้ Empirical ATB ยืดเยื้อเกิน 36–48 ชม. ในทารกที่สบายดีและ H/C ไม่ขึ้นเชื้อ (เพิ่มความเสี่ยง NEC และ Mortality ใน Preterm)"
       ]
-    }
+    },
+    "setting": "NEONATE"
   },
   {
     "id": "ped-kawasaki",
@@ -665,6 +666,7 @@
         "BP ต่ำ, CRT ช้า, Tachycardia เด่น, แลคเตตสูง → Kawasaki Disease Shock Syndrome (KDSS) / Myocarditis! Resuscitate อย่างระมัดระวัง + Pulse Steroid + ย้ายเข้า PICU",
         "ทารกอายุ < 6 เดือนมีไข้ ≥ 5–7 วันโดยไม่พบสาเหตุ → เสี่ยง Incomplete KD และ Coronary aneurysm สูงมาก! ส่ง CRP/ESR/Echo คัดกรองทันที"
       ]
-    }
+    },
+    "setting": "PED"
   }
 ]

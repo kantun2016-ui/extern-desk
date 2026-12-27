@@ -104,8 +104,8 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
-          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS &amp; NRP Algorithms, Pediatric Caution, แจ้งเตือนแพ้ยา &amp; CrCl</p>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • Neonate • สูติฯ • Ward)</h1>
+          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS &amp; NRP Algorithms, เครื่องมือคำนวณนม/GIR (ฝั่ง Neonate), แจ้งเตือนแพ้ยา &amp; CrCl</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
           {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
@@ -124,7 +124,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); if (!ACLS_PROTOCOL_IDS.includes(p.id)) setAclsView('order'); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
-              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting}]</span>}
+              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting === 'NEONATE' ? 'Neonate' : p.setting}]</span>}
               {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[{p.id === 'ped-nrp-2025' ? 'NRP 2025' : 'ACLS 2025'}]</span>}
               {p.title}
             </button>
@@ -150,7 +150,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
           <ErQuickWorkupBanner protocol={protocol} />
           {protocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
           {protocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
-          {(protocol.setting === 'PED' || settingFilter === 'PED') && <NeonateFeedGirHelper protocolId={protocol.id} targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
+          {settingFilter === 'NEONATE' && <NeonateFeedGirHelper protocolId={protocol.id} targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
 
           <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">

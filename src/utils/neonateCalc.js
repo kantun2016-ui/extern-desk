@@ -127,13 +127,13 @@ export function buildNeonateOrderLines({ milk, gir, dextrosePct, ivRateMlHr }) {
   if (milk) {
     const interval = milk.feeds === 12 ? 'q2h' : milk.feeds === 6 ? 'q4h' : 'q3h';
     if (milk.usedMilkPerFeed > 0) {
-      lines.push(`[PED•CONTINUE•FLUIDS_DIET] Feed ${milk.calLabel.split(' ')[0]} kcal/oz: ${milk.usedMilkPerFeed} mL x ${milk.feeds} feeds (${interval}) = ${milk.actualMilkDay} mL/day (${milk.actualMilkKgDay} mL/kg/day, ~${milk.enteralKcalKgDay} kcal/kg/day) [BW ${milk.bw} kg, Target TFI ${milk.tfi} mL/kg/day]`);
+      lines.push(`[NEONATE•CONTINUE•FLUIDS_DIET] Feed ${milk.calLabel.split(' ')[0]} kcal/oz: ${milk.usedMilkPerFeed} mL x ${milk.feeds} feeds (${interval}) = ${milk.actualMilkDay} mL/day (${milk.actualMilkKgDay} mL/kg/day, ~${milk.enteralKcalKgDay} kcal/kg/day) [BW ${milk.bw} kg, Target TFI ${milk.tfi} mL/kg/day]`);
     } else {
-      lines.push(`[PED•CONTINUE•FLUIDS_DIET] NPO (BW ${milk.bw} kg, Target TFI ${milk.tfi} mL/kg/day = ${milk.totalFluidDay} mL/day)`);
+      lines.push(`[NEONATE•CONTINUE•FLUIDS_DIET] NPO (BW ${milk.bw} kg, Target TFI ${milk.tfi} mL/kg/day = ${milk.totalFluidDay} mL/day)`);
     }
   }
   if (gir && Number(ivRateMlHr) > 0 && Number(dextrosePct) > 0) {
-    lines.push(`[PED•CONTINUE•FLUIDS_DIET] ${dextrosePct}% DW IV rate ${ivRateMlHr} mL/hr (${gir.ivMlKgDay} mL/kg/day, GIR ${gir.gir} mg/kg/min, ~${gir.ivKcalKgDay} kcal/kg/day)${Number(dextrosePct) > 12.5 ? ' — *ต้องให้ทาง Central line/UVC (>12.5% DW)*' : ''}`);
+    lines.push(`[NEONATE•CONTINUE•FLUIDS_DIET] ${dextrosePct}% DW IV rate ${ivRateMlHr} mL/hr (${gir.ivMlKgDay} mL/kg/day, GIR ${gir.gir} mg/kg/min, ~${gir.ivKcalKgDay} kcal/kg/day)${Number(dextrosePct) > 12.5 ? ' — *ต้องให้ทาง Central line/UVC (>12.5% DW)*' : ''}`);
   }
   return lines;
 }

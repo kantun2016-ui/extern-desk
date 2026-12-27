@@ -284,5 +284,57 @@
       "Cut-off Vascular Screening: ABI ปกติ 0.90–1.40 | PAD <= 0.90 | Critical Limb Ischemia (CLI) < 0.40 | Calcified/Non-compressible > 1.40 (ให้ใช้ Toe-Brachial Index [TBI] < 0.70 แทน!)"
     ],
     "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — Vascular Sx)"
+  },
+  {
+    "id": "obgyn-molar-snowstorm-us",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound (TAS / TVUS + Doppler)",
+    "diagnosis": "Complete Hydatidiform Mole (\"Snowstorm / Bunch of Grapes\" Appearance)",
+    "image": "/radiology/obgyn-molar-snowstorm-us.webp",
+    "findings": [
+      "Echogenic intrauterine mass เต็มโพรงมดลูกพร้อมถุงน้ำขนาดเล็กจำนวนมาก (\"Snowstorm\" หรือ \"Bunch of grapes\" appearance — ลูกศร) โดยไม่พบตัวอ่อน (No fetus/amniotic sac)",
+      "Color Doppler พบ Hypervascularity ชัดเจน และอาจพบรังไข่โตสองข้างจาก Bilateral theca lutein cysts (มักพบเมื่อ Serum β-hCG สูงมาก > 100,000 mIU/mL)",
+      "Cut-off High-Risk Mole: Serum β-hCG > 100,000 mIU/mL, ขนาดมดลูกใหญ่กว่าอายุครรภ์ชัดเจน, Theca lutein cyst > 6 cm หรืออายุ > 40 ปี"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf"
+  },
+  {
+    "id": "obgyn-placenta-previa-us",
+    "ward": "OBGYN",
+    "modality": "Ultrasound (TAS & TVUS)",
+    "diagnosis": "Placenta Previa & Low-Lying Placenta",
+    "image": "/radiology/obgyn-placenta-previa-us.webp",
+    "findings": [
+      "Cut-off การวินิจฉัย (Williams 26e / ACOG): Low-lying placenta = ขอบรกอยู่ห่างจาก Internal cervical os < 2 cm (20 mm) | Placenta previa = เนื้อรกคลุมทับ Internal cervical os (ภาพ B)",
+      "Transvaginal Ultrasound (TVUS — ภาพ B) แม่นยำและปลอดภัยกว่า Transabdominal US (ภาพ A — ซึ่งอาจหลอกตาจากกระเพาะปัสสาวะเต็มหรือมดลูกบีบตัว) และควรนัดประเมินซ้ำที่ GA 32 สัปดาห์",
+      "ห้ามทำ Digital PV Exam เด็ดขาดจนกว่าจะทำอัลตราซาวด์ยืนยันตำแหน่งรก! หากมีประวัติผ่าตัดคลอดเดิมต้องคัดกรอง Placenta Accreta Spectrum (PAS) ร่วมด้วย"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (Williams Obstetrics 26e Fig. 46.1)"
+  },
+  {
+    "id": "ortho-intertrochanteric-hip-fx-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray (Both Hips AP & Cross-Table Lateral)",
+    "diagnosis": "Right Intertrochanteric Femoral Fracture (with Subtrochanteric Extension)",
+    "image": "/radiology/ortho-intertrochanteric-hip-fx-xray.webp",
+    "findings": [
+      "Complete oblique fracture line ผ่านบริเวณ Intertrochanteric ของกระดูกต้นขาขวา (Extracapsular) ลุกลามลง Subtrochanteric region + Disruption of right Shenton's line",
+      "พบ Varus angulation, Superolateral displacement ของ distal fragment, ขาสั้นลง (Shortening) และ External rotation ของขาขวา",
+      "ความสำคัญทางคลินิก: Intertrochanteric fracture เป็น Extracapsular (เลือดเลี้ยงหัวกระดูกดี เสี่ยง AVN ต่ำกว่า Femoral neck fx แต่เสียเลือดในเนื้อเยื่อได้มาก ~500–1,000 mL!) → มักยึดด้วย Cephalomedullary nail (PFNA) / DHS ภายใน 24–48 ชม."
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/-ใบเหลือง ortho trauma-Hip fracture.pdf"
+  },
+  {
+    "id": "med-complete-heart-block-ekg",
+    "ward": "MED",
+    "modality": "EKG (Rhythm Strip & Ladder Diagram)",
+    "diagnosis": "Complete Heart Block (3rd-Degree AV Block — Complete AV Dissociation)",
+    "image": "/radiology/med-complete-heart-block-ekg.webp",
+    "findings": [
+      "Complete AV Dissociation: คลื่น P wave และ QRS complex เต้นแยกอิสระต่อกันโดยสิ้นเชิง (PR interval เปลี่ยนแปลงไม่คงที่ตลอดแถบ)",
+      "P-P interval สม่ำเสมอ และ R-R interval สม่ำเสมอ (Atrial rate > Ventricular escape rate) — แยก Junctional escape (QRS แคบ < 120 ms, HR 40–60 bpm) เทียบ Ventricular escape (QRS กว้าง >= 120 ms, HR 20–40 bpm, ไม่เสถียร!)",
+      "Cut-off AV Block: 1st-degree = PR > 200 ms ทุกตัว | Mobitz I = PR ยาวขึ้นเรื่อยๆ แล้ว drop | Mobitz II = PR คงที่แล้ว drop กะทันหัน (Infra-nodal >80%, เสี่ยงเป็น CHB → ข้อบ่งชี้ Permanent Pacemaker!)"
+    ],
+    "source_note": "Y5/TheHeart/Bradycardia_jarusit.pdf.pdf (Jarusit Jangsawang, MD — BAH)"
   }
 ]

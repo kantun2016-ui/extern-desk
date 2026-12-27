@@ -813,5 +813,56 @@
         "ปวดท้องน้อยรุนแรงข้างเดียว + Free fluid ในช่องท้อง + โพรงมดลูกว่าง -> **Ruptured Ectopic Pregnancy!** เตรียม Emergency OR STAT!"
       ]
     }
+  },
+  {
+    "id": "ob-gtd-molar",
+    "setting": "OBGYN",
+    "title": "Hydatidiform Mole & Gestational Trophoblastic Disease (FIGO / RTCOG / Williams 26e)",
+    "subtitle": "Pre-Evac Workup (TFT/CXR/hCG), Suction Curettage, Serial β-hCG Surveillance & เกณฑ์วินิจฉัย Post-Molar GTN",
+    "evidence_basis": "FIGO Cancer Report on Gestational Trophoblastic Disease (2021), ACOG/RTCOG Guidelines & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คัดกรองภาวะแทรกซ้อนอันตรายก่อนทำหัตถการ Suction Curettage (Medical Stabilization First!)**: 1) **Hyperthyroidism / Thyroid Storm** (จาก α-subunit ของ hCG คล้าย TSH → เจาะ TFT ทุกราย!), 2) **Early-onset Preeclampsia (< 20 wk)**, 3) **Severe Anemia / Hemorrhage**, 4) **Trophoblastic Embolization / Acute Pulmonary Distress** (ในมดลูกขนาดใหญ่มาก > 16 wk)",
+      "**ประเมิน High-Risk Hydatidiform Mole** (เสี่ยงพัฒนาเป็น Post-molar GTN ~15–20% ใน Complete mole): Serum **β-hCG > 100,000 mIU/mL**, มดลูกใหญ่กว่าอายุครรภ์ชัดเจน, **Theca lutein cyst > 6 cm**, หรืออายุ > 40 ปี",
+      "**ห้ามใช้ Medical Induction (เช่น Misoprostol / Oxytocin เดี่ยว) ก่อนดูดชิ้นเนื้อ** เพราะเพิ่มความเสี่ยง Trophoblastic embolization และเลือดออกรุนแรง! การรักษาหลักคือ **Suction Curettage ภายใต้ Ultrasound guidance** (ให้ Oxytocin IV หลังขยายปากมดลูกและเริ่มดูดแล้วเท่านั้น!) และส่งชิ้นเนื้อตรวจ Pathology ทุกราย"
+    ],
+    "key_labs": [
+      "Baseline **Quantitative Serum β-hCG**, **CBC**, **Coagulogram (PT/aPTT/INR, Fibrinogen)**, **Type & Crossmatch (เตรียม PRC >= 2 units!)**, **Blood group + Rh** (ให้ RhIg หาก Rh-negative!)",
+      "**Liver Function Test (LFT)**, **BUN/Cr**, **Electrolytes**, **Thyroid Function Test (TSH, Free T4)** และ **Chest X-ray (CXR)** (คัดกรอง Lung metastasis ตั้งแต่แรกเริ่ม — ห้ามข้าม!)",
+      "Pelvic Ultrasound (ยืนยัน Complete mole \"Snowstorm\" vs Partial mole + วัดขนาด Bilateral theca lutein cysts)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบนโยบาย **Post-Evacuation β-hCG Surveillance** ของแผนกสูติ-นรีเวช รพ.: เจาะ **Serum β-hCG ทุก 1–2 สัปดาห์จนเป็นลบ (Undetectable) 3 ครั้งติดต่อกัน** จากนั้นติดตามทุกเดือนต่ออีก **6 เดือน** (Partial mole อาจสั้นกว่าตามแนวทาง รพ.) พร้อมคุมกำเนิดที่มีประสิทธิภาพสูง (เช่น OCP — ห้ามใส่ IUD จนกว่า hCG จะลงปกติ!)",
+      "ไม่แนะนำให้ **Prophylactic Chemotherapy** แบบ routine ในผู้ป่วยที่ติดตามนัดได้ดี (ตาม Cochrane / FIGO) — ใช้เกณฑ์วินิจฉัย **Post-Molar GTN (FIGO)**: 1) hCG คงที่ (Plateau ±10%) >= 4 ค่าใน 3 สัปดาห์ (วันที่ 1, 7, 14, 21), 2) hCG เพิ่มขึ้น >= 10% ใน >= 3 ค่าใน 2 สัปดาห์ (วันที่ 1, 7, 14), หรือ 3) ผลชิ้นเนื้อเป็น Choriocarcinoma!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, HR, BP, SpO2, อาการใจสั่น/เหนื่อยหอบ (คัดกรอง Thyroid storm / Trophoblastic embolization / Preeclampsia) และปริมาณเลือดออกทางช่องคลอด (Pad count) q1–4h",
+        "หลัง Suction Curettage: เฝ้าระวังเลือดออกหลังทำหัตถการ, Uterine tone, SpO2 (ภาวะหายใจล้มเหลวเฉียบพลันใน 24 ชม.แรก) และนัดติดตาม Quantitative β-hCG อย่างเคร่งครัด"
+      ],
+      "investigations": [
+        "Quantitative Serum β-hCG (Baseline ก่อนดูด และตรวจซ้ำภายใน 48 ชม. แล้วทุก 1–2 สัปดาห์)",
+        "CBC, Coagulogram, Blood Group/Rh + Type & Crossmatch PRC >= 2 units, LFT, BUN/Cr, Electrolytes, **TSH + Free T4** และ **CXR**",
+        "ส่งชิ้นเนื้อทั้งหมดจาก Suction Curettage ตรวจ **Histopathology** (ยืนยัน Complete vs Partial mole / R/O Choriocarcinoma)",
+        "Consult **Gynecologic Oncology** หากสงสัย Metastasis (CXR ผิดปกติ/มีก้อนในช่องคลอด — ห้าม Biopsy ก้อนในช่องคลอดเพราะเลือดออกรุนแรง!) หรือเข้าเกณฑ์ Post-molar GTN"
+      ],
+      "fluids_diet": [
+        "**NPO >= 6–8 ชม.** เตรียมเข้าห้องผ่าตัดทำ **Suction Curettage** ภายใต้การระงับความรู้สึก",
+        "เปิด Large-bore IV access + สารน้ำ Isotonic Crystalloid (0.9% NaCl / LRS) ± เตรียมเติมเลือดหาก Hb ต่ำหรือเสียเลือดมากระหว่างดูด"
+      ],
+      "medications": [
+        "Uterotonic **หลังเริ่มขยายปากมดลูกและดูดชิ้นเนื้อแล้วเท่านั้น**: **Oxytocin 20–40 units ใน 1,000 mL LRS/NSS IV drip** (ห้ามให้ก่อนดูด! + เตรียม Methylergonovine / Misoprostol PR สำรองหากมดลูกหดรัดตัวไม่ดี)",
+        "หากพบ **Hyperthyroidism / Tachycardia**: ควบคุมด้วย **Beta-blocker (Propranolol)** ± Antithyroid drug (PTU/MMI) ร่วมกับอายุรแพทย์ก่อนเข้าห้องผ่าตัดเพื่อป้องกัน Thyroid storm!",
+        "หากมารดา **Rh-negative**: ฉีด **Anti-D Immunoglobulin (RhIg)** ภายใน 72 ชม.หลังทำหัตถการ (เนื่องจาก Trophoblast แสดง RhD antigen!)",
+        "Discharge Contraception: เริ่ม **Combined Oral Contraceptive Pills (OCP)** หรือ Progestin-only method ทันทีหลังดูดชิ้นเนื้อและคุมกำเนิดต่อเนื่อง **6–12 เดือน** (ห้ามตั้งครรภ์ระหว่างติดตาม hCG เพราะจะแยกจากการกลับเป็นซ้ำของ GTN ไม่ได้!)"
+      ],
+      "red_flags": [
+        "ไข้สูง ใจสั่นมาก (>130–140 bpm) สับสน กระสับกระส่าย -> **Thyroid Storm จาก hCG สูงมาก!** ห้ามเข้า OR โดยยังไม่คุมอัตราหัวใจ/ให้ Beta-blocker & Antithyroid!",
+        "หลังดูดชิ้นเนื้อเกิด **หายใจเหนื่อยหอบฉับพลัน SpO2 ตก ไอมีฟองเลือด** -> สงสัย **Trophoblastic Pulmonary Embolization / Acute Pulmonary Edema!** ให้ออกซิเจน + CXR + ICU support STAT!",
+        "ตรวจพบก้อนสีม่วงคล้ำเลือดคั่งที่ผนังช่องคลอด (**Vaginal Metastasis of GTN**) -> **ห้าม Biopsy เด็ดขาด!** เสี่ยงตกเลือดรุนแรงถึงตาย — ปรึกษา Gynecologic Oncology ทันที!"
+      ]
+    }
   }
 ]

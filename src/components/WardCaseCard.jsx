@@ -1,30 +1,25 @@
 import { useState, useMemo } from 'react';
-import { ChevronDown, ChevronUp, Edit3, Trash2, Plus, CheckSquare, Square, AlertTriangle, X, LogOut, Clock, ShieldAlert, Camera, Sparkles, Pill } from 'lucide-react';
+import { ChevronDown, ChevronUp, Edit3, Trash2, Plus, CheckSquare, Square, AlertTriangle, X, LogOut, Clock, ShieldAlert, Camera, Sparkles, Pill, BedDouble, ClipboardList } from 'lucide-react';
 import { PRIORITY_META } from '../utils/formatters';
 import { calculateCaseCrCl, evaluateCaseRenalAlert, evaluateAkiStatus, normalizeAllergies, parseTaskWithTime, getAllSoapDays } from '../utils/clinicalUtils';
+import { isCaseAdmitted, hasInitialAssessmentContent } from '../utils/caseAssessmentSchema';
 import { generateDailySuggestions } from '../utils/caseSuggestions';
 import WardSoapTimeline from './WardSoapTimeline';
+import WardInitialAssessmentPanel from './WardInitialAssessmentPanel';
 
 export default function WardCaseCard({
-  item,
-  mediaCount = 0,
-  privacyMask,
-  onEdit,
-  onDelete,
-  onDischarge,
-  onOpenMedia,
-  onAddTask,
-  onToggleTask,
-  onDeleteTask,
-  onUpdateTodaySoap,
-  onUpdateHistorySoap,
+  item, mediaCount = 0, privacyMask, onEdit, onDelete, onDischarge, onOpenMedia,
+  onAdmitCase, onUpdateInitialAssessment, onAddTask, onToggleTask, onDeleteTask,
+  onUpdateTodaySoap, onUpdateHistorySoap,
 }) {
+  const admitted = isCaseAdmitted(item);
+  const isTrauma = item.caseType === 'trauma';
   const hasTodaySoap = Boolean((item.soap?.s || '').trim() || (item.soap?.o || '').trim() || (item.soap?.a || '').trim() || (item.soap?.p || '').trim());
-  const [soapOpen, setSoapOpen] = useState(!hasTodaySoap);
+  const [assessmentOpen, setAssessmentOpen] = useState(!admitted);
+  const [soapOpen, setSoapOpen] = useState(admitted && !hasTodaySoap);
   const [suggestionsOpen, setSuggestionsOpen] = useState(true);
   const [taskInput, setTaskInput] = useState('');
   const [dueTime, setDueTime] = useState('');
-
   const pMeta = PRIORITY_META[item.priority] || PRIORITY_META.stable;
   const maskCls = privacyMask ? 'privacy-blur' : 'privacy-clear';
   const tasks = item.tasks || [];
@@ -33,8 +28,8 @@ export default function WardCaseCard({
   const renalAlert = evaluateCaseRenalAlert(calculateCaseCrCl(item));
   const aki = evaluateAkiStatus(item.creatinine, item.baselineCr);
   const soapDayCount = getAllSoapDays(item).length;
+  const hasInitial = hasInitialAssessmentContent(item);
   const suggestions = useMemo(() => generateDailySuggestions(item, mediaCount), [item, mediaCount]);
-
   const handleTaskSubmit = (e) => {
     e.preventDefault();
     if (!taskInput.trim()) return;
@@ -43,7 +38,6 @@ export default function WardCaseCard({
     setTaskInput('');
     setDueTime('');
   };
-
   const renalBannerCls = renalAlert?.severity === 'critical' || renalAlert?.severity === 'high' ? 'bg-red-50 border-red-200 text-red-900' : 'bg-amber-50 border-amber-200 text-amber-900';
 
   return (
@@ -54,6 +48,12 @@ export default function WardCaseCard({
             <div className="flex flex-wrap items-center gap-1.5">
               <span className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold border ${pMeta.badgeClass}`}>
                 <span className={`w-1.5 h-1.5 rounded-full ${pMeta.dotClass}`} /> {pMeta.label}
+              </span>
+              <span className={`px-1.5 py-0.5 rounded-md text-[10px] font-bold border ${isTrauma ? 'bg-rose-50 text-rose-800 border-rose-200' : 'bg-sky-50 text-sky-800 border-sky-200'}`}>
+                {isTrauma ? 'TRAUMA' : 'NON-TRAUMA'}
+              </span>
+              <span className={`px-1.5 py-0.5 rounded-md text-[10px] font-semibold border ${admitted ? 'bg-teal-50 text-teal-800 border-teal-200' : 'bg-amber-50 text-amber-900 border-amber-300'}`}>
+                {admitted ? 'Admitted' : 'รอ Admit (Pre-SOAP)'}
               </span>
               <span className={`font-mono text-sm font-bold text-slate-900 ${maskCls}`}>{item.code}</span>
               <span className={`text-xs text-slate-500 ${maskCls}`}>{item.ward} • Bed {item.bed} • {item.ageSex}</span>
@@ -85,12 +85,8 @@ export default function WardCaseCard({
               Cr {item.creatinine || '-'}{item.baselineCr ? ` (Base ${item.baselineCr})` : ''}{item.crDate ? ` • ${item.crDate}` : ''}
             </span>
           )}
-          {renalAlert && (
-            <span className={`px-2 py-0.5 rounded-md font-mono font-semibold border ${renalAlert.severity === 'normal' ? 'bg-teal-50 text-teal-800 border-teal-200' : renalBannerCls}`}>{renalAlert.badge}</span>
-          )}
-          {aki && aki.stage >= 1 && (
-            <span className="px-2 py-0.5 rounded-md font-mono font-bold border bg-rose-50 text-rose-800 border-rose-300">{aki.badge}</span>
-          )}
+          {renalAlert && <span className={`px-2 py-0.5 rounded-md font-mono font-semibold border ${renalAlert.severity === 'normal' ? 'bg-teal-50 text-teal-800 border-teal-200' : renalBannerCls}`}>{renalAlert.badge}</span>}
+          {aki && aki.stage >= 1 && <span className="px-2 py-0.5 rounded-md font-mono font-bold border bg-rose-50 text-rose-800 border-rose-300">{aki.badge}</span>}
         </div>
 
         {(renalAlert?.shortAlert || aki?.alert) && (
@@ -104,26 +100,41 @@ export default function WardCaseCard({
         )}
       </div>
 
-      {/* Direct Dashboard Inline SOAP + Multi-Day Comparison */}
+      {/* Initial Assessment (Trauma: Primary/Secondary Survey | Non-Trauma: CC/PI/PH/PE) */}
       <div className="border-b border-slate-100">
-        <button type="button" onClick={() => setSoapOpen((v) => !v)} className="w-full px-4 py-2 flex items-center justify-between text-xs font-semibold text-slate-700 hover:bg-slate-50">
-          <span className="flex items-center gap-2">
-            <span>SOAP วันนี้ & เทียบทุกวัน ({soapDayCount} วัน)</span>
-            <span className={`px-1.5 py-0.2 rounded text-[10px] font-semibold border ${hasTodaySoap ? 'bg-teal-50 text-teal-700 border-teal-200' : 'bg-amber-50 text-amber-800 border-amber-200'}`}>
-              {hasTodaySoap ? 'ลงแล้ว • กดแก้ได้' : 'รอบันทึกวันนี้'}
-            </span>
+        <button type="button" onClick={() => setAssessmentOpen((v) => !v)} className="w-full px-4 py-2 flex items-center justify-between text-xs font-semibold text-slate-700 hover:bg-slate-50">
+          <span className="inline-flex items-center gap-1.5">
+            <ClipboardList className={`w-3.5 h-3.5 ${isTrauma ? 'text-rose-600' : 'text-teal-600'}`} />
+            {isTrauma ? 'Trauma Primary (X-ABCDE) & Secondary (AMPLE)' : 'ประวัติแรกรับ (CC/PI/PH) & ตรวจร่างกาย (PE)'}
+            {hasInitial && <span className="px-1.5 rounded text-[10px] bg-slate-100 text-slate-600 border border-slate-200">บันทึกแล้ว</span>}
           </span>
-          {soapOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+          {assessmentOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
         </button>
-        {soapOpen && (
-          <WardSoapTimeline
-            caseItem={item}
-            privacyMask={privacyMask}
-            onUpdateTodaySoap={onUpdateTodaySoap}
-            onUpdateHistorySoap={onUpdateHistorySoap}
-          />
-        )}
+        {assessmentOpen && <WardInitialAssessmentPanel caseItem={item} privacyMask={privacyMask} onUpdateAssessment={onUpdateInitialAssessment} />}
       </div>
+
+      {/* Pre-Admit CTA OR Post-Admit Daily SOAP Timeline */}
+      {!admitted ? (
+        <div className="px-4 py-2.5 bg-amber-50/70 border-b border-amber-200/80 flex flex-wrap items-center justify-between gap-2">
+          <span className="text-[11px] text-amber-950 font-medium">เคสนี้ยังไม่ได้ Admit — กด Admit เมื่อรับเข้า Ward เพื่อเริ่มบันทึก SOAP รายวัน</span>
+          <button type="button" onClick={() => { onAdmitCase(item.id); setAssessmentOpen(false); setSoapOpen(true); }} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-teal-600 text-white text-xs font-bold hover:bg-teal-700 shadow-2xs">
+            <BedDouble className="w-3.5 h-3.5" /> Admit เข้า Ward (เปิด SOAP)
+          </button>
+        </div>
+      ) : (
+        <div className="border-b border-slate-100">
+          <button type="button" onClick={() => setSoapOpen((v) => !v)} className="w-full px-4 py-2 flex items-center justify-between text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            <span className="flex items-center gap-2">
+              <span>SOAP วันนี้ &amp; เทียบทุกวัน ({soapDayCount} วัน)</span>
+              <span className={`px-1.5 py-0.2 rounded text-[10px] font-semibold border ${hasTodaySoap ? 'bg-teal-50 text-teal-700 border-teal-200' : 'bg-amber-50 text-amber-800 border-amber-200'}`}>
+                {hasTodaySoap ? 'ลงแล้ว • กดแก้ได้' : 'รอบันทึกวันนี้'}
+              </span>
+            </span>
+            {soapOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+          </button>
+          {soapOpen && <WardSoapTimeline caseItem={item} privacyMask={privacyMask} onUpdateTodaySoap={onUpdateTodaySoap} onUpdateHistorySoap={onUpdateHistorySoap} />}
+        </div>
+      )}
 
       {suggestions.length > 0 && (
         <div className="border-b border-slate-100 bg-teal-50/40">
@@ -149,7 +160,6 @@ export default function WardCaseCard({
           <span className="text-xs font-semibold text-slate-600 uppercase tracking-wide">Pending Tasks</span>
           <span className="text-xs font-medium text-slate-500">ค้าง {pendingCount} / {tasks.length}</span>
         </div>
-
         <ul className={`space-y-1.5 ${maskCls}`}>
           {tasks.length === 0 && <li className="text-xs text-slate-400 italic">ยังไม่มีรายการงานค้าง</li>}
           {tasks.map((t) => (
@@ -165,7 +175,6 @@ export default function WardCaseCard({
             </li>
           ))}
         </ul>
-
         <form onSubmit={handleTaskSubmit} className="flex items-center gap-1.5 pt-1">
           <input type="text" value={taskInput} onChange={(e) => setTaskInput(e.target.value)} placeholder="เพิ่มงาน เช่น Hct 18:00" className="flex-1 min-w-0 text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:border-teal-500" />
           <input type="time" aria-label="เวลาครบกำหนด" value={dueTime} onChange={(e) => setDueTime(e.target.value)} className="w-24 text-xs px-1.5 py-1.5 rounded-lg border border-slate-200 text-slate-600" />

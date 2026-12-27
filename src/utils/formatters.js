@@ -43,26 +43,47 @@ export function formatWardCasesMarkdown(cases) {
 
   sortCasesByPriority(cases).forEach((c) => {
     const pLabel = PRIORITY_META[c.priority]?.label?.toUpperCase() || 'STABLE';
-    lines.push(`## [${pLabel}] ${c.code} — ${c.ward} Bed ${c.bed} (${c.ageSex})`);
+    const typeTag = c.caseType === 'trauma' ? 'TRAUMA' : 'NON-TRAUMA';
+    const statusTag = c.admitted === false ? 'Pre-Admit' : 'Admitted';
+    lines.push(`## [${pLabel}] [${typeTag} • ${statusTag}] ${c.code} — ${c.ward} Bed ${c.bed} (${c.ageSex})`);
     lines.push(`- **Dx / Active Problems:** ${c.dx || '-'}`);
-    if (c.underlyingDisease) {
-      lines.push(`- **Underlying Disease:** ${c.underlyingDisease}`);
-    }
-    if (c.homeMeds) {
-      lines.push(`- **Medications / ยาเดิม:** ${c.homeMeds}`);
-    }
-    if (c.allergies?.length) {
-      lines.push(`- **Drug Allergies:** ${Array.isArray(c.allergies) ? c.allergies.join(', ') : c.allergies}`);
-    }
+    if (c.underlyingDisease) lines.push(`- **Underlying Disease:** ${c.underlyingDisease}`);
+    if (c.homeMeds) lines.push(`- **Medications / ยาเดิม:** ${c.homeMeds}`);
+    if (c.allergies?.length) lines.push(`- **Drug Allergies:** ${Array.isArray(c.allergies) ? c.allergies.join(', ') : c.allergies}`);
     if (c.weightKg || c.creatinine || c.baselineCr) {
       const crPart = c.creatinine
         ? `Cr ${c.creatinine}${c.baselineCr ? ` (Base ${c.baselineCr})` : ''}${c.crDate ? ` [${c.crDate}]` : ''}`
-        : c.baselineCr
-          ? `Base Cr ${c.baselineCr}`
-          : 'Cr -';
+        : c.baselineCr ? `Base Cr ${c.baselineCr}` : 'Cr -';
       lines.push(`- **Parameters:** Wt ${c.weightKg || '-'} kg | ${crPart}`);
     }
-    if (c.soap?.s || c.soap?.o || c.soap?.a || c.soap?.p) {
+    const ia = c.initialAssessment;
+    if (ia && c.caseType === 'trauma') {
+      const pr = ia.trauma?.primary || {};
+      const sc = ia.trauma?.secondary || {};
+      if (Object.values(pr).some((v) => String(v || '').trim())) {
+        lines.push('- **Primary Survey (X-ABCDE):**');
+        [['x', 'Exsanguinous bleeding'], ['a', 'Airway'], ['b', 'Breathing'], ['c', 'Circulation'], ['d', 'Disability'], ['e', 'Environments']].forEach(([k, lbl]) => {
+          if (pr[k]) lines.push(`  - ${lbl}: ${pr[k]}`);
+        });
+      }
+      if (Object.values(sc).some((v) => String(v || '').trim())) {
+        lines.push('- **Secondary Survey (AMPLE):**');
+        [['allergy', 'Allergy'], ['medications', 'Medications'], ['pastHistory', 'Past history'], ['lastMeal', 'Last meal'], ['event', 'Event']].forEach(([k, lbl]) => {
+          if (sc[k]) lines.push(`  - ${lbl}: ${sc[k]}`);
+        });
+      }
+    } else if (ia?.nonTrauma) {
+      const nt = ia.nonTrauma;
+      if (nt.cc) lines.push(`- **CC:** ${nt.cc}`);
+      if (nt.pi) lines.push(`- **PI:** ${nt.pi}`);
+      if (nt.ph) lines.push(`- **PH:** ${nt.ph}`);
+      const peEntries = [['vs', 'V/S'], ['ga', 'GA'], ['heent', 'HEENT'], ['heart', 'Heart'], ['lung', 'Lung'], ['abdomen', 'Abdomen'], ['extremities', 'Extremities'], ['neuro', 'Neuro']].filter(([k]) => nt.pe?.[k]);
+      if (peEntries.length > 0) {
+        lines.push('- **Physical Exam:**');
+        peEntries.forEach(([k, lbl]) => lines.push(`  - ${lbl}: ${nt.pe[k]}`));
+      }
+    }
+    if (c.admitted !== false && (c.soap?.s || c.soap?.o || c.soap?.a || c.soap?.p)) {
       if (c.soap.s) lines.push(`- **S:** ${c.soap.s}`);
       if (c.soap.o) lines.push(`- **O:** ${c.soap.o}`);
       if (c.soap.a) lines.push(`- **A:** ${c.soap.a}`);

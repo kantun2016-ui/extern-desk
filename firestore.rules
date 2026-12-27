@@ -8,6 +8,8 @@ rules_version = '2';
 //    bed: string (required, <= 20), ageSex: string (required, <= 20),
 //    dx: string (required, <= 500), underlyingDisease: string (required, <= 500),
 //    homeMeds: string (required, <= 1000),
+//    caseType: string (required, non-trauma|trauma), admitted: bool (required),
+//    initialAssessment: map {nonTrauma: {cc,pi,ph,pe:{vs,ga,heent,heart,lung,abdomen,extremities,neuro}}, trauma: {primary:{x,a,b,c,d,e}, secondary:{allergy,medications,pastHistory,lastMeal,event}}} (required),
 //    priority: string (required, urgent|watch|stable),
 //    allergies: list (required, <= 30), weightKg: string (required, <= 16),
 //    creatinine: string (required, <= 16), baselineCr: string (required, <= 16),
@@ -62,22 +64,71 @@ service cloud.firestore {
         && soap.p is string && soap.p.size() <= 2000;
     }
 
+    function isValidNonTraumaPe(pe) {
+      return pe is map
+        && pe.keys().hasAll(['vs', 'ga', 'heent', 'heart', 'lung', 'abdomen', 'extremities', 'neuro'])
+        && pe.keys().hasOnly(['vs', 'ga', 'heent', 'heart', 'lung', 'abdomen', 'extremities', 'neuro'])
+        && pe.vs is string && pe.vs.size() <= 300
+        && pe.ga is string && pe.ga.size() <= 300
+        && pe.heent is string && pe.heent.size() <= 300
+        && pe.heart is string && pe.heart.size() <= 300
+        && pe.lung is string && pe.lung.size() <= 300
+        && pe.abdomen is string && pe.abdomen.size() <= 300
+        && pe.extremities is string && pe.extremities.size() <= 300
+        && pe.neuro is string && pe.neuro.size() <= 300;
+    }
+
+    function isValidInitialAssessment(ia) {
+      return ia is map
+        && ia.keys().hasAll(['nonTrauma', 'trauma'])
+        && ia.keys().hasOnly(['nonTrauma', 'trauma'])
+        && ia.nonTrauma is map
+        && ia.nonTrauma.keys().hasAll(['cc', 'pi', 'ph', 'pe'])
+        && ia.nonTrauma.keys().hasOnly(['cc', 'pi', 'ph', 'pe'])
+        && ia.nonTrauma.cc is string && ia.nonTrauma.cc.size() <= 500
+        && ia.nonTrauma.pi is string && ia.nonTrauma.pi.size() <= 1500
+        && ia.nonTrauma.ph is string && ia.nonTrauma.ph.size() <= 1000
+        && isValidNonTraumaPe(ia.nonTrauma.pe)
+        && ia.trauma is map
+        && ia.trauma.keys().hasAll(['primary', 'secondary'])
+        && ia.trauma.keys().hasOnly(['primary', 'secondary'])
+        && ia.trauma.primary is map
+        && ia.trauma.primary.keys().hasAll(['x', 'a', 'b', 'c', 'd', 'e'])
+        && ia.trauma.primary.keys().hasOnly(['x', 'a', 'b', 'c', 'd', 'e'])
+        && ia.trauma.primary.x is string && ia.trauma.primary.x.size() <= 500
+        && ia.trauma.primary.a is string && ia.trauma.primary.a.size() <= 500
+        && ia.trauma.primary.b is string && ia.trauma.primary.b.size() <= 500
+        && ia.trauma.primary.c is string && ia.trauma.primary.c.size() <= 500
+        && ia.trauma.primary.d is string && ia.trauma.primary.d.size() <= 500
+        && ia.trauma.primary.e is string && ia.trauma.primary.e.size() <= 500
+        && ia.trauma.secondary is map
+        && ia.trauma.secondary.keys().hasAll(['allergy', 'medications', 'pastHistory', 'lastMeal', 'event'])
+        && ia.trauma.secondary.keys().hasOnly(['allergy', 'medications', 'pastHistory', 'lastMeal', 'event'])
+        && ia.trauma.secondary.allergy is string && ia.trauma.secondary.allergy.size() <= 400
+        && ia.trauma.secondary.medications is string && ia.trauma.secondary.medications.size() <= 800
+        && ia.trauma.secondary.pastHistory is string && ia.trauma.secondary.pastHistory.size() <= 800
+        && ia.trauma.secondary.lastMeal is string && ia.trauma.secondary.lastMeal.size() <= 300
+        && ia.trauma.secondary.event is string && ia.trauma.secondary.event.size() <= 1000;
+    }
+
     function isValidWardCase(data) {
       return hasRequiredFields([
-          'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
+          'ownerId', 'caseId', 'caseType', 'admitted', 'code', 'ward', 'bed', 'ageSex', 'dx',
           'underlyingDisease', 'homeMeds', 'priority', 'allergies', 'weightKg',
-          'creatinine', 'baselineCr', 'crDate', 'soapDate', 'soap',
+          'creatinine', 'baselineCr', 'crDate', 'initialAssessment', 'soapDate', 'soap',
           'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
         ])
         && hasOnlyAllowedFields([
-          'ownerId', 'caseId', 'code', 'ward', 'bed', 'ageSex', 'dx',
+          'ownerId', 'caseId', 'caseType', 'admitted', 'code', 'ward', 'bed', 'ageSex', 'dx',
           'underlyingDisease', 'homeMeds', 'priority', 'allergies', 'weightKg',
-          'creatinine', 'baselineCr', 'crDate', 'soapDate', 'soap',
+          'creatinine', 'baselineCr', 'crDate', 'initialAssessment', 'soapDate', 'soap',
           'soapHistory', 'tasks', 'contingency', 'createdAt', 'updatedAt'
         ])
         && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
         && data.caseId is string && data.caseId.size() >= 1 && data.caseId.size() <= 80
         && data.caseId.matches('^[a-zA-Z0-9_-]+$')
+        && data.caseType in ['non-trauma', 'trauma']
+        && data.admitted is bool
         && data.code is string && data.code.size() >= 1 && data.code.size() <= 40
         && data.ward is string && data.ward.size() <= 60
         && data.bed is string && data.bed.size() <= 20
@@ -91,6 +142,7 @@ service cloud.firestore {
         && data.creatinine is string && data.creatinine.size() <= 16
         && data.baselineCr is string && data.baselineCr.size() <= 16
         && data.crDate is string && data.crDate.size() <= 20
+        && isValidInitialAssessment(data.initialAssessment)
         && data.soapDate is string && data.soapDate.size() <= 20
         && isValidSoap(data.soap)
         && data.soapHistory is list && data.soapHistory.size() <= 60

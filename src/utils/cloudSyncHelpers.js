@@ -23,6 +23,48 @@ export function detectDeviceLabel() {
 export function normalizeCaseForSync(item) {
   const soap = item?.soap || {};
   const priority = VALID_PRIORITIES.has(item?.priority) ? item.priority : 'stable';
+  const caseType = item?.caseType === 'trauma' ? 'trauma' : 'non-trauma';
+  const admitted = item?.admitted !== false;
+  const ia = item?.initialAssessment || {};
+  const nt = ia?.nonTrauma || {};
+  const pe = nt?.pe || {};
+  const tr = ia?.trauma || {};
+  const pr = tr?.primary || {};
+  const sc = tr?.secondary || {};
+  const initialAssessment = {
+    nonTrauma: {
+      cc: clampStr(nt.cc, 500),
+      pi: clampStr(nt.pi, 1500),
+      ph: clampStr(nt.ph, 1000),
+      pe: {
+        vs: clampStr(pe.vs, 300),
+        ga: clampStr(pe.ga, 300),
+        heent: clampStr(pe.heent, 300),
+        heart: clampStr(pe.heart, 300),
+        lung: clampStr(pe.lung, 300),
+        abdomen: clampStr(pe.abdomen, 300),
+        extremities: clampStr(pe.extremities, 300),
+        neuro: clampStr(pe.neuro, 300),
+      },
+    },
+    trauma: {
+      primary: {
+        x: clampStr(pr.x, 500),
+        a: clampStr(pr.a, 500),
+        b: clampStr(pr.b, 500),
+        c: clampStr(pr.c, 500),
+        d: clampStr(pr.d, 500),
+        e: clampStr(pr.e, 500),
+      },
+      secondary: {
+        allergy: clampStr(sc.allergy, 400),
+        medications: clampStr(sc.medications, 800),
+        pastHistory: clampStr(sc.pastHistory, 800),
+        lastMeal: clampStr(sc.lastMeal, 300),
+        event: clampStr(sc.event, 1000),
+      },
+    },
+  };
   const allergies = Array.isArray(item?.allergies)
     ? item.allergies.slice(0, 30).map((a) => clampStr(a, 80))
     : [];
@@ -46,6 +88,8 @@ export function normalizeCaseForSync(item) {
 
   return {
     caseId: sanitizeCaseId(item?.id || item?.caseId),
+    caseType,
+    admitted,
     code: clampStr(item?.code || 'CASE', 40) || 'CASE',
     ward: clampStr(item?.ward, 60),
     bed: clampStr(item?.bed, 20),
@@ -59,6 +103,7 @@ export function normalizeCaseForSync(item) {
     creatinine: clampStr(item?.creatinine, 16),
     baselineCr: clampStr(item?.baselineCr, 16),
     crDate: clampStr(item?.crDate, 20),
+    initialAssessment,
     soapDate: clampStr(item?.soapDate || new Date().toISOString().slice(0, 10), 20),
     soap: {
       s: clampStr(soap.s, 2000),
@@ -95,6 +140,8 @@ export function fromFirestoreCaseDoc(data) {
 
   return {
     id: data.caseId,
+    caseType: data.caseType === 'trauma' ? 'trauma' : 'non-trauma',
+    admitted: data.admitted !== false,
     code: data.code || 'CASE',
     ward: data.ward || '',
     bed: data.bed || '',
@@ -108,6 +155,7 @@ export function fromFirestoreCaseDoc(data) {
     creatinine: data.creatinine || '',
     baselineCr: data.baselineCr || '',
     crDate: data.crDate || '',
+    initialAssessment: data.initialAssessment || null,
     soapDate: data.soapDate || updatedAtIso.slice(0, 10),
     soap: data.soap || { s: '', o: '', a: '', p: '' },
     soapHistory: Array.isArray(data.soapHistory) ? data.soapHistory : [],

@@ -51,6 +51,20 @@
           "description": "Current / home medications list.",
           "maxLength": 1000
         },
+        "caseType": {
+          "type": "string",
+          "description": "Initial case pathway (non-trauma or trauma).",
+          "enum": ["non-trauma", "trauma"]
+        },
+        "admitted": {
+          "type": "boolean",
+          "description": "Whether the case has been admitted to the ward (enables daily SOAP notes)."
+        },
+        "initialAssessment": {
+          "type": "object",
+          "description": "Structured pre-admit intake: nonTrauma (cc, pi, ph, pe 8 systems) and trauma (primary X-ABCDE, secondary AMPLE).",
+          "required": ["nonTrauma", "trauma"]
+        },
         "priority": {
           "type": "string",
           "description": "Clinical triage priority.",
@@ -125,6 +139,9 @@
         "dx",
         "underlyingDisease",
         "homeMeds",
+        "caseType",
+        "admitted",
+        "initialAssessment",
         "priority",
         "allergies",
         "weightKg",

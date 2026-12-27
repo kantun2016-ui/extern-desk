@@ -224,7 +224,7 @@ export function evaluateAkiStatus(creatinine, baselineCr) {
 }
 
 export function rolloverCaseToToday(caseItem, today = getTodayLocalDate()) {
-  if (!caseItem) return caseItem;
+  if (!caseItem || caseItem.admitted === false) return caseItem;
   const caseDate = caseItem.soapDate || (caseItem.updatedAt || today).slice(0, 10);
   if (caseDate >= today) {
     return caseItem.soapDate ? caseItem : { ...caseItem, soapDate: today };

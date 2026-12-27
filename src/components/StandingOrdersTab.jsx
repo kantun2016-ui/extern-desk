@@ -6,6 +6,7 @@ import OpenFractureHelper from './OpenFractureHelper';
 import AclsAlgorithmPanel, { ACLS_PROTOCOL_IDS } from './AclsAlgorithmPanel';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { ALL_PROTOCOLS, DEFAULT_PROTOCOL_ID, SETTING_TABS, PILL_ACTIVE_CLS } from '../utils/standingOrdersCatalog';
+import { classifyOrderSchedule, getOrderItemText } from '../utils/orderScheduleClassifier';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
 import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
 
@@ -43,7 +44,10 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   }, [protocol, checkedKeys]);
 
   const flatSelectedItems = useMemo(
-    () => Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((text) => `[${protocol.setting}-${cat.toUpperCase()}] ${text}`)),
+    () => Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((raw) => {
+      const sideTag = classifyOrderSchedule(cat, raw) === 'one_day' ? 'ONE DAY' : 'CONTINUE';
+      return `[${protocol.setting}•${sideTag}•${cat.toUpperCase()}] ${getOrderItemText(raw)}`;
+    })),
     [protocol.setting, selectedItemsByCategory]
   );
 
@@ -71,16 +75,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     setCheckedKeys((prev) => ({ ...prev, [`${protocol.id}:${catKey}:${idx}`]: !prev[`${protocol.id}:${catKey}:${idx}`] }));
     setPendingAllergyConfirm(null);
   };
-  const selectAllCurrent = (checked) => {
+  const selectAllCurrent = (checked, scheduleFilter = null) => {
     const next = { ...checkedKeys };
-    CATEGORY_META.forEach(({ key }) => (protocol.categories[key] || []).forEach((_, idx) => { next[`${protocol.id}:${key}:${idx}`] = checked; }));
+    CATEGORY_META.forEach(({ key }) => (protocol.categories[key] || []).forEach((raw, idx) => {
+      if (!scheduleFilter || classifyOrderSchedule(key, raw) === scheduleFilter) next[`${protocol.id}:${key}:${idx}`] = checked;
+    }));
     setCheckedKeys(next);
     setPendingAllergyConfirm(null);
   };
   const handleCopyDraft = async () => {
     if (flatSelectedItems.length === 0) return showToast('กรุณาติ๊กเลือกรายการอย่างน้อย 1 รายการก่อนคัดลอก', 'error');
-    await copyToClipboard(formatStandingOrderDraft(protocol, selectedItemsByCategory));
-    showToast(`คัดลอก Draft Orders (${flatSelectedItems.length} รายการ) แล้ว`);
+    await copyToClipboard(formatStandingOrderDraft(protocol, selectedItemsByCategory, classifyOrderSchedule));
+    showToast(`คัดลอก Draft Orders (${flatSelectedItems.length} รายการ — แยก One Day / Continue) แล้ว`);
   };
   const handleSend = (forceOverride = false) => {
     if (flatSelectedItems.length === 0) return showToast('กรุณาติ๊กเลือกรายการที่ต้องการส่งเข้าเคสก่อน', 'error');
@@ -182,7 +188,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
             )}
           </div>
 
-          <StandingOrderChecklistGrid protocol={protocol} checkedKeys={checkedKeys} targetAllergies={targetAllergies} onToggleItem={toggleItem} />
+          <StandingOrderChecklistGrid protocol={protocol} checkedKeys={checkedKeys} targetAllergies={targetAllergies} onToggleItem={toggleItem} onSelectSchedule={(sched, checked) => selectAllCurrent(checked, sched)} />
         </>
       )}
     </section>

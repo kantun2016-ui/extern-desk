@@ -156,7 +156,7 @@ export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
   return lines.join('\n').trim();
 }
 
-export function formatStandingOrderDraft(protocol, selectedItemsByCategory) {
+export function formatStandingOrderDraft(protocol, selectedItemsByCategory, classifySchedule) {
   const refLine = [protocol.evidence_basis, protocol.source_note].filter(Boolean).join(' | ');
   const lines = [
     `# DRAFT STANDING ORDERS — ${protocol.title}`,
@@ -168,16 +168,38 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory) {
   const categoryLabels = {
     monitoring: 'Monitoring',
     investigations: 'Investigations',
-    fluids_diet: 'Fluids & Diet',
-    medications: 'Medications',
+    fluids_diet: 'Fluids & Diet / Wound Care',
+    medications: 'Medications / Vaccines / RIG',
     red_flags: 'Red Flags / Notify Physician',
   };
+
+  if (typeof classifySchedule === 'function') {
+    const sections = [
+      { key: 'one_day', title: 'ORDER FOR ONE DAY (คำสั่งทำครั้งเดียว / Stat / วันนี้)' },
+      { key: 'continue', title: 'ORDER FOR CONTINUATION (คำสั่งต่อเนื่องประจำวัน)' },
+    ];
+    sections.forEach((sec) => {
+      const secLines = [];
+      Object.entries(categoryLabels).forEach(([catKey, label]) => {
+        const matched = (selectedItemsByCategory[catKey] || []).filter((item) => classifySchedule(catKey, item) === sec.key);
+        if (matched.length > 0) {
+          secLines.push(`### ${label}`);
+          matched.forEach((item) => secLines.push(`- [ ] ${typeof item === 'object' ? item.text : item}`));
+          secLines.push('');
+        }
+      });
+      if (secLines.length > 0) {
+        lines.push(`## ${sec.title}`, ...secLines);
+      }
+    });
+    return lines.join('\n').trim();
+  }
 
   Object.entries(categoryLabels).forEach(([key, label]) => {
     const items = selectedItemsByCategory[key] || [];
     if (items.length > 0) {
       lines.push(`## ${label}`);
-      items.forEach((item) => lines.push(`- [ ] ${item}`));
+      items.forEach((item) => lines.push(`- [ ] ${typeof item === 'object' ? item.text : item}`));
       lines.push('');
     }
   });

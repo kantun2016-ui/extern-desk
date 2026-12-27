@@ -723,5 +723,102 @@
       ]
     },
     "setting": "SURG"
+  },
+  {
+    "id": "acute-diverticulitis",
+    "setting": "SURG",
+    "title": "Acute Colonic Diverticulitis (Hinchey I–IV — WSES / AGA / ASCRS)",
+    "subtitle": "CT Abdomen w/ Contrast, Modified Hinchey Staging, IV ATB vs PCD vs OR & Follow-up Colonoscopy",
+    "evidence_basis": "WSES Guidelines for Acute Left-Sided Colonic Diverticulitis (2020), AGA 2021, ASCRS & Schwartz’s Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินความรุนแรงและแยก **Uncomplicated** vs **Complicated Diverticulitis** ด้วย **CT Abdomen & Pelvis with IV contrast** (หมายเหตุบริบทไทย: คนเอเชียพบบ่อยทั้ง **Right-sided / Cecal diverticulitis** ซึ่งคล้าย Acute Appendicitis และ Left-sided LLQ pain!)",
+      "จำแนกตาม **Modified Hinchey Classification**: **Stage Ia** (Phlegmon/Pericolic inflammation) | **Stage Ib** (Pericolic abscess) | **Stage II** (Pelvic/Distant abscess) | **Stage III** (Purulent peritonitis) | **Stage IV** (Fecal peritonitis — Emergency OR!)",
+      "**ห้ามส่องกล้อง Colonoscopy ในระยะเฉียบพลัน!** (เสี่ยงลำไส้ทะลุสูง!) — ให้นัด **Colonoscopy หลังอาการหาย 6–8 สัปดาห์** เพื่อคัดกรอง **Colorectal Cancer** โดยเฉพาะใน Complicated diverticulitis หรือไม่เคยส่องกล้องมาก่อน!"
+    ],
+    "key_labs": [
+      "**CT Abdomen & Pelvis with IV contrast** (Gold standard — ประเมิน Abscess size, Free air, Fistula, Hinchey staging และแยก CA Colon/Appendicitis)",
+      "CBC (Leukocytosis), BUN/Cr (เช็ก CrCl ก่อนฉีดสี CT!), Electrolytes, CRP, VBG/Lactate (หากสงสัย Sepsis/Peritonitis), UA (แยก UTI/Colovesical fistula), UPT (หญิงวัยเจริญพันธุ์), Hemoculture x 2 (กรณีไข้สูง/Sepsis)"
+    ],
+    "review_highlights": [
+      "หมายเหตุเทียบแนวทาง CPG กับสไลด์สอน: (1) **WSES 2020 / AGA 2021** ระบุว่า Uncomplicated diverticulitis ในผู้ป่วยภูมิคุ้มกันปกติที่ไม่มี Sepsis อาจพิจารณา **ไม่ให้ยาปฏิชีวนะ** ได้แบบคัดเลือก (ต่างจากสไลด์เดิมที่ให้ Oral ATB ทุกราย) แต่ยังคงต้องให้ ATB เสมอในภูมิคุ้มกันต่ำ, ตั้งครรภ์, ไข้สูง/SIRS, อาเจียนกินไม่ได้ หรือ Complicated! (2) ใน **Hinchey III** ปัจจุบัน ASCRS/WSES แนะนำ Resection (Hartmann’s หรือ Primary anastomosis ± diverting ileostomy) มากกว่า Laparoscopic lavage แบบ Routine — ตรวจสอบแนวทางแผนกศัลยกรรม รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q4h (เฝ้าระวังไข้สูง, Tachycardia, Hypotension และสัญญาณ Sepsis)",
+        "Serial Abdominal Examination ทุก 4–6 ชม. (เฝ้าระวัง Generalized tenderness, Guarding/Rebound, ท้องอืด/Colonic obstruction)",
+        "Record I/O และประเมินความสามารถในการรับประทานอาหาร/อาการปวดลดลงภายใน 48–72 ชม."
+      ],
+      "investigations": [
+        "CT Abdomen & Pelvis with IV contrast (และ CXR upright หากสงสัย Perforation/Free air)",
+        "CBC, BUN/Cr, Electrolytes, CRP, UA, UPT (หญิงวัยเจริญพันธุ์) ± Hemoculture x 2 + Lactate + Type & Crossmatch (กรณี Complicated / เตรียมผ่าตัด)",
+        "Consult General Surgery (และ Interventional Radiology สำหรับ Percutaneous Drainage [PCD] หาก Abscess >=4–5 cm)",
+        "วางแผนนัด **Colonoscopy 6–8 สัปดาห์หลังหาย** เพื่อ Rule-out Colorectal Carcinoma (ห้ามส่องในช่วงอักเสบเฉียบพลัน!)"
+      ],
+      "fluids_diet": [
+        "NPO (กรณี Complicated / อาเจียนมาก / สงสัยต้องผ่าตัด) หรือ Clear liquid diet (กรณี Uncomplicated อาการน้อย) แล้วค่อยๆ ปรับเป็น Low-residue/Soft diet เมื่ออาการดีขึ้น",
+        "IV Crystalloid resuscitation / maintenance (0.9% NaCl หรือ LRS) ตาม Volume status และใส่ NG decompression เฉพาะกรณีมี Ileus/Obstruction/อาเจียนมาก"
+      ],
+      "medications": [
+        "Empiric IV Antibiotics (สำหรับ Complicated / Admit / High-risk / Sepsis — คลุม Gram-negative & Anaerobes): **Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h** (หรือ Piperacillin-Tazobactam 4.5 g IV q6–8h ใน Severe sepsis — เช็กแพ้ยาและ CrCl!) เปลี่ยนเป็น Oral (เช่น Amox-Clav หรือ Ciprofloxacin + Metronidazole) เมื่อไข้ลงและกินได้ รวม 4–7 วันหลัง Source control",
+        "IV Analgesia & Antiemetic: Paracetamol IV / Opioid titrate (หลีกเลี่ยง NSAIDs และ Corticosteroids เพราะเพิ่มความเสี่ยง Diverticular perforation!)",
+        "Abscess **>=4–5 cm (Hinchey Ib/II)**: ร่วมทำ **CT/US-guided Percutaneous Drainage (PCD)** คู่กับ IV ATB; Abscess `<4 cm` รักษาด้วย IV ATB และติดตามใกล้ชิด"
+      ],
+      "red_flags": [
+        "Generalized peritonitis (Board-like rigidity / Rebound), Free air จำนวนมาก หรือ Septic shock (**Hinchey III / IV**) -> **Emergency Laparotomy** (Sigmoidectomy + Hartmann’s procedure หรือ Resection + Primary anastomosis ตามสภาพผู้ป่วย) ทันที!",
+        "ไม่ดีขึ้นหรือไข้/ปวดมากขึ้นหลังได้ IV ATB 48–72 ชม. -> ส่ง Repeat CT Abdomen หา Abscess ที่โตขึ้นหรือ Perforation แฝง!",
+        "ปัสสาวะมีฟองลม/เศษอุจจาระ (Pneumaturia/Fecaluria) -> สงสัย **Colovesical fistula** ปรึกษาศัลยกรรมและยูโร!"
+      ]
+    }
+  },
+  {
+    "id": "incarcerated-strangulated-hernia",
+    "setting": "SURG",
+    "title": "Incarcerated & Strangulated Groin Hernia (WSES / HerniaSurge)",
+    "subtitle": "แยก Strangulation/Femoral/Richter, เกณฑ์ Safe Taxis (<4–6 ชม.), ห้ามดันแรง & Emergency OR",
+    "evidence_basis": "WSES Guidelines for Emergency Repair of Complicated Abdominal Wall Hernias & HerniaSurge International Guidelines",
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Inguinal Hernia PPT.pdf (น.อ. เสรษฐสิริ พันธุ์ธนากุล — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยกภาวะแทรกซ้อนของไส้เลื่อนทันที: **Incarcerated** (ดันกลับไม่ได้แต่ยังไม่ขาดเลือด) vs **Obstructed** (มีอาการลำไส้อุดตันร่วม) vs **Strangulated** (ขาดเลือดไปเลี้ยงลำไส้: **ปวดรุนแรงมาก**, ก้อนตึงแข็ง กดเจ็บมาก, **ผิวหนังแดง/คล้ำ/ร้อน**, ไข้, Tachycardia, Leukocytosis, Lactate สูง!)",
+      "**ข้อห้ามเด็ดขาดในการดันกลับ (No Manual Reduction / Taxis!)**: ห้ามดันไส้เลื่อนกลับหากมีอาการนาน **>4–6 ชม.** หรือมีสัญญาณ **Strangulation** ใดๆ (ผิวหนังแดงคล้ำ, ไข้, กดเจ็บมาก, Peritonitis, Lactate สูง) เพราะเสี่ยงดันลำไส้ที่เน่าแล้วกลับเข้าช่องท้อง (**Reduction en masse** → Generalized peritonitis ตายได้!)",
+      "ระวังภาวะพิเศษที่พลาดบ่อย: **Femoral hernia** (ต่ำกว่า Inguinal ligament, พบบ่อยในหญิงสูงอายุ — เสี่ยง Strangulation สูงมากต้องผ่าตัดเร่งด่วน!) และ **Richter’s hernia** (หนีบเฉพาะขอบผนังลำไส้ด้านเดียว — **ขาดเลือด/ทะลุได้โดยไม่มีอาการลำไส้อุดตัน!**)"
+    ],
+    "key_labs": [
+      "CBC (WBC สูงชี้บ่ง Strangulation), BUN/Cr, Electrolytes, **VBG + Serum Lactate** (ตัวช่วยสำคัญในการคัดกรอง Bowel ischemia!), Coagulogram, Type & Crossmatch (เตรียม OR), CXR/EKG ตามเกณฑ์ดมยา",
+      "Imaging (เฉพาะรายที่ไม่ชัดและยังไม่เร่งด่วนเข้า OR ทันที): **Bedside Ultrasound Groin** (ดู Bowel wall thickening, Fluid in sac, Absent color Doppler flow) หรือ Acute Abdomen X-ray หากสงสัย Obstructed hernia"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางศัลยกรรม รพ. เรื่องการเลือกซ่อมแบบ **Mesh repair (Lichtenstein)** เทียบ **Tissue repair (Bassini / McVay / Shouldice)** ในภาวะฉุกเฉิน: หากไม่มีลำไส้เน่า/ปนเปื้อน (Clean / Incarcerated) มักใช้ Synthetic mesh ได้ แต่หากมี Bowel necrosis / Perforation (Contaminated) ให้หลีกเลี่ยง Synthetic mesh และใช้ Tissue repair ตาม WSES!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q1–2h ระหว่างรอผ่าตัด (หรือหลังทำ Safe Taxis ต้อง Observe ใน รพ. อย่างน้อย 12–24 ชม. เฝ้าระวัง Late bowel ischemia/perforation!)",
+        "ประเมินขนาด ความตึง สีผิวหนังบริเวณขาหนีบ/ถุงอัณฑะ อาการปวดท้อง และ Bowel sounds เป็นระยะ + Record Strict I/O"
+      ],
+      "investigations": [
+        "Pre-op labs STAT: CBC, BUN/Cr, Electrolytes, VBG/Lactate, Coagulogram, Type & Screen/Crossmatch",
+        "Acute Abdomen Series (CXR upright + Supine/Upright Abd X-ray) หากมีอาเจียน/ท้องอืดสงสัย Obstructed hernia (อย่ารอฟิล์มหากชัดว่า Strangulated!)",
+        "Consult **General Surgery STAT!** เพื่อประเมิน Emergency Hernia Repair / Exploratory Laparotomy"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียมเข้าห้องผ่าตัดฉุกเฉิน",
+        "เปิด IV access + Resuscitate ด้วย **Isotonic Crystalloid (0.9% NaCl / LRS)** แก้ภาวะขาดน้ำและเติม K+ เมื่อปัสสาวะออกดี",
+        "ใส่ **NG Tube decompression** หากมีอาเจียนหรือท้องอืดจาก Obstructed hernia; ในรายที่เข้าเกณฑ์ Safe Taxis (<4–6 ชม., ไม่มีสัญญาณขาดเลือด): จัดท่า **Trendelenburg** + ประคบเย็น + ให้ยาแก้ปวด/คลายกล้ามเนื้อก่อนดันเบาๆ ตามแนวคลองขาหนีบ"
+      ],
+      "medications": [
+        "Pre-op IV Antibiotics (กรณีสงสัย **Strangulation / Bowel ischemia / เตรียมผ่าตัดฉุกเฉิน**): **Ceftriaxone 2 g IV + Metronidazole 500 mg IV** (หรือ Cefazolin 2 g IV ก่อนลงมีดกรณี Clean incarcerated ไม่มีการเน่า — ตรวจสอบประวัติแพ้ยาและสูตร รพ.!)",
+        "IV Analgesia & Antiemetic (เช่น Morphine / Fentanyl / Paracetamol IV + Ondansetron — ระวังไม่ให้ยาบดบังอาการ Peritonitis หลังดันกลับ!)",
+        "วางแผนแก้ไขปัจจัยกระตุ้นแรงดันช่องท้อง (หลังผ่าตัด/ก่อนจำหน่าย): รักษา **Constipation**, **BPH**, **COPD / ไอเรื้อรัง** และควบคุม **Ascites** เพื่อป้องกันการกลับเป็นซ้ำ"
+      ],
+      "red_flags": [
+        "ปวดขาหนีบรุนแรงมาก, ผิวหนังเหนือก้อนแดง/คล้ำ/บวมร้อน, ไข้, Tachycardia, Guarding/Rebound หรือ **Lactate สูง** -> **Strangulated Hernia!** ห้ามดันกลับ! รีบนำเข้า **Emergency OR** ภายใน <4–6 ชม.!",
+        "ดันก้อนกลับได้แล้วแต่ผู้ป่วย **ยังปวดท้องรุนแรงขึ้น, มีไข้ หรือท้องแข็ง** -> สงสัย **Reduction en masse** (ดันลำไส้ที่ขาดเลือด/ยังถูกบีบรัดกลับเข้าช่องท้อง) -> Emergency Laparotomy STAT!",
+        "ก้อนที่ต่ำกว่าขาหนีบ (Inguinal ligament) ในหญิงสูงอายุ -> **Femoral Hernia** เสี่ยง Strangulation สูงมาก ปรึกษาศัลยกรรมทันที!"
+      ]
+    }
   }
 ]

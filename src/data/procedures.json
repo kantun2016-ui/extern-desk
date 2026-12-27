@@ -721,5 +721,34 @@
     "review_highlights": [
       "ตรวจสอบป้าย Bedside Tracheostomy Sign ของ รพ. (สีเขียว = Tracheostomy มี Upper airway, สีแดง = Laryngectomy ไม่มี Upper airway) และโปรโตคอลการเปลี่ยนท่อครั้งแรกโดยทีม ENT/ศัลย์ (ปกติหลังผ่าตัด >=7 วัน)"
     ]
+  },
+  {
+    "id": "mdcu-ped-stool-smear",
+    "dept": "MED_PED",
+    "title": "Direct Stool Smear & Scotch Tape Test (การตรวจอุจจาระหาพยาธิ & โปรโตซัว)",
+    "category": "Pediatrics & Medicine • Bedside Microscopy / Parasitology",
+    "duration": "10–15 นาที",
+    "source_note": "Y4/PED/PROCEDURE/stool smear.pdf (MDCU Pediatrics) & Parasitology Reference",
+    "equipment": [
+      "กระจกสไลด์สะอาด (Glass slide), กระจกปิดสไลด์ (Cover slip) และไม้จิ้มฟัน/Applicator stick + ถุงมือสะอาด",
+      "น้ำยาตรวจ 2 ชนิด: **0.9% Normal Saline (NSS)** (สำหรับดูการเคลื่อนไหวของ Trophozoite & Larva!) และ **1% Lugol’s Iodine** (สำหรับย้อมนิวเคลียสของ Cyst ให้เห็นชัด)",
+      "กล้องจุลทรรศน์ (Light microscope — เลนส์วัตถุ 10x สำหรับสแกนหาไข่พยาธิ และ 40x สำหรับดูรายละเอียด Cyst/Trophozoite)",
+      "ชุด **Scotch Tape Test** (สำหรับพยาธิเข็มหมุด *Enterobius vermicularis*): เทปใส (Clear adhesive tape) + ไม้กดลิ้น + Glass slide"
+    ],
+    "steps": [
+      "**การเก็บตัวอย่างอุจจาระที่ถูกต้อง**: เก็บอุจจาระสดใหม่ (โดยเฉพาะส่วนที่มี **มูกเลือด** เพื่อหา *Entamoeba histolytica*!) ในภาชนะแห้งสะอาด ห้ามปนเปื้อนปัสสาวะหรือน้ำส้วม — หากเป็นอุจจาระเหลว/มูกเลือดควรตรวจภายใน **30 นาที** เพื่อให้ยังเห็น Motile trophozoite!",
+      "**การทำ Direct Wet Mount (2 หยดบนสไลด์เดียว)**: หยด **0.9% NSS** 1 หยดด้านซ้าย และหยด **1% Lugol’s Iodine** 1 หยดด้านขวาของกระจกสไลด์ → ใช้ไม้จิ้มฟันแตะอุจจาระปริมาณเท่าหัวไม้ขีด (เลือกส่วนมีมูกเลือด) ผสมในหยด NSS ก่อนแล้วจึงผสมในหยด Iodine ให้บางพออ่านตัวหนังสือทะลุได้ (อย่าทึบเกินไป!)",
+      "**การวาง Cover slip & ส่องกล้องอย่างเป็นระบบ**: วาง Cover slip เอียง 45° ค่อยๆ ปล่อยลงเพื่อลดฟองอากาศ → เริ่มส่องด้วย **หัว 10x** (ลดแสง Condenser ลงเล็กน้อยเพื่อเพิ่ม Contrast!) ไล่สแกนเป็นแนวซิกแซกให้ทั่วแผ่นหาไข่พยาธิ/ตัวอ่อน จากนั้นปรับ **หัว 40x** ยืนยันรายละเอียดของ Cyst, Trophozoite, RBC และ WBC",
+      "**การแปลผลเชื้อพบบ่อยในไทย (Direct Smear)**: (1) **Hookworm**: ไข่เปลือกบางใส 4–8 cell stage (Rx: Albendazole 400 mg OD once) (2) **Ascaris**: ไข่เปลือกหนาขรุขระสีน้ำตาล (Rx: Albendazole 400 mg once — ระวัง Gut/Biliary obstruction!) (3) **Strongyloides**: พบ **Rhabditiform larva** เคลื่อนไหวใน NSS (Rx: **Ivermectin 0.2 mg/kg/day x 1–2 วัน** หรือ Albendazole 400 mg bid x 3 วัน) (4) **E. histolytica**: พบ Trophozoite กินเม็ดเลือดแดง (Erythrophagocytosis!) ใน NSS หรือ Cyst 1–4 nuclei ใน Iodine (Rx: Metronidazole 35–50 mg/kg/day PO TID x 7–10 วัน) (5) **Trichuris**: ไข่รูปร่างคล้ายถังเบียร์มีจุก 2 ข้าง",
+      "**การทำ Scotch Tape Test (หาพยาธิเข็มหมุด — Enterobius vermicularis)**: ให้ผู้ปกครองเก็บ **ตอนเช้าตรู่ทันทีหลังตื่นนอน ก่อนอาบน้ำและก่อนถ่ายอุจจาระ** โดยแปะเทปใสลงบริเวณผิวหนังรอบทวารหนัก (Perianal folds) เบาๆ 2–3 ครั้ง แล้วนำมาแปะเรียบบน Glass slide ส่งส่องกล้องหาไข่รูปตัว D ด้านหนึ่งแบน (Rx: Albendazole 400 mg OD once และรักษาสมาชิกในบ้านร่วมกัน + ซักผ้าปูที่นอนน้ำร้อน!)"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามเริ่ม Steroids หรือยากดภูมิคุ้มกัน** ในผู้ป่วยที่มี Eosinophilia หรือมีปัจจัยเสี่ยงโดยไม่คัดกรอง **Strongyloidiasis**! เพราะเสี่ยงเกิด **Strongyloides Hyperinfection Syndrome / Disseminated Strongyloidiasis** และ Gram-negative sepsis/meningitis ถึงแก่ชีวิตได้!",
+      "หากพบเม็ดเลือดแดง + เม็ดเลือดขาวจำนวนมากในอุจจาระ (Inflammatory / Invasive diarrhea) หรือมีไข้สูง/ปวดเบ่ง -> แยก *E. histolytica* ออกจาก Bacillary dysentery (*Shigella/Salmonella/Campylobacter*) และส่ง Stool Culture ประกอบเสมอ",
+      "ผล Direct Smear เป็นลบ 1 ครั้ง **ไม่ตัดโรคพยาธิออก 100%** (Sensitivity ต่ำกว่า Concentration method — ควรเก็บส่งซ้ำ 3 วันต่างกันหากสงสัยทางคลินิกสูง เช่น *Strongyloides* หรือ *Giardia*)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดยาถ่ายพยาธิในเด็กเล็ก (<2 ปี) ตามบัญชียา รพ. (เช่น Albendazole 200 mg ในเด็ก 1–2 ปี เทียบ 400 mg ในเด็ก >=2 ปี และเกณฑ์น้ำหนัก Ivermectin >=15 kg ในเด็กเล็ก)"
+    ]
   }
 ]

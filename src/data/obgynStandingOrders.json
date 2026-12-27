@@ -708,5 +708,110 @@
         "ไข้สูง, ซีดลงเร็ว, Guarding ทั่วท้อง → แยก Ruptured TOA / Ovarian necrosis / Perforated Appendicitis และเตรียม Emergency Surgery"
       ]
     }
+  },
+  {
+    "id": "ob-postpartum-endometritis",
+    "setting": "OBGYN",
+    "triage_hint": "OB Postpartum • Puerperal Fever (>=38°C) — Clindamycin + Gentamicin",
+    "title": "Postpartum Endometritis & Puerperal Fever (Williams 26e / ACOG)",
+    "subtitle": "Uterine Tenderness/Foul Lochia, Rule-out Mastitis/UTI/Wound, IV Clinda+Gent & GAS Alert",
+    "evidence_basis": "Williams Obstetrics 26th Edition & ACOG Practice Bulletin on Postpartum Infection",
+    "source_note": "Y4/OB GYN/Lecture/OB/-หลังคลอด.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "วินิจฉัย **Postpartum Endometritis (Metritis)** ทางคลินิก: **ไข้ >=38.0°C** ร่วมกับ **กดเจ็บบริเวณมดลูก (Uterine fundal tenderness)**, Tachycardia, น้ำคาวปลามีกลิ่นเหม็น (Foul-smelling lochia) หรือมดลูกเข้าอู่ช้า — ปัจจัยเสี่ยงสูงสุดคือ **Cesarean Section** (โดยเฉพาะหลังเจ็บครรภ์/ถุงน้ำคร่ำแตกนาน!)",
+      "**ไข้สูงลอย >=39.0°C ภายใน 24 ชม.แรกหลังคลอด + ปวดท้อง/ช็อกเร็ว** -> สงสัย **Group A Streptococcus (GAS — *S. pyogenes*)** ซึ่งลุกลามเป็น Toxic Shock / Necrotizing myometritis เร็วมาก ต้องให้ IV ATB & Resuscitate ทันที!",
+      "ตรวจร่างกายแยกสาเหตุไข้หลังคลอดอื่นๆ เสมอ (**5Ws**): เต้านม (**Breast engorgement** มักหายใน 4–16 ชม. vs **Mastitis/Abscess** แข็งแดงปวดมาก), ปัสสาวะ (**UTI/Pyelonephritis**), แผล (**C/S wound / Episiotomy infection**), ปอด (**Atelectasis/Pneumonia**), และหลอดเลือด (**DVT / Septic pelvic thrombophlebitis**)"
+    ],
+    "key_labs": [
+      "CBC (หมายเหตุ: หลังคลอดปกติ WBC อาจสูงได้ถึง 15,000–20,000/mm3 จึงต้องดู Shift to left & อาการทางคลินิกประกอบ!), **Hemoculture x 2 sites** (กรณีไข้สูง/หนาวสั่น/Sepsis), **UA + Urine C/S**",
+      "BUN/Cr (เช็ก CrCl ก่อนให้ Gentamicin!), Electrolytes, VBG/Lactate (หากมีสัญญาณ Sepsis)",
+      "**Ultrasound Pelvis / CT Abdomen & Pelvis** (เฉพาะกรณีไข้ไม่ลงภายใน 48–72 ชม. เพื่อหา **Retained Products of Conception [RPOC]**, **Parametrial phlegmon / Pelvic abscess**, หรือ **Septic Pelvic Thrombophlebitis**!)"
+    ],
+    "pediatric_dose_caution": [
+      "**การให้นมบุตร (Breastfeeding Safety)**: มารดาที่เป็น Postpartum Endometritis ที่อาการคงที่และ **Mastitis** สามารถ **ให้นมบุตรต่อไปได้ตามปกติ!** (การดูดนม/ระบายน้ำนมสม่ำเสมอช่วยรักษา Mastitis ได้ดีขึ้น — ยา Clindamycin, Gentamicin, Ampicillin, Cephalexin และ Dicloxacillin มีความปลอดภัยสูงต่อทารกครบกำหนดที่กินนมแม่; เฝ้าระวังถ่ายเหลว/ผื่นในทารกหากมารดาได้ Clindamycin)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรยาต้านจุลชีพของแผนกสูติฯ รพ.: หลัง C/S สูตรมาตรฐานคือ **Clindamycin 900 mg IV q8h + Gentamicin 5 mg/kg IV q24h** (หลังคลอดปกติอาจใช้ Ampicillin + Gentamicin ตามสไลด์/รพ.) — ปกติให้ IV จนไข้ลง **>=24–48 ชม.** และอาการดีขึ้นโดยไม่จำเป็นต้องให้ยาปฏิชีวนะกินต่อ (ยกเว้นมี Bacteremia / Staph / Severe wound infection)!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q4h (q1h หากมี Sepsis/หนาวสั่น), ประเมินระดับยอดมดลูก (Fundal height), อาการกดเจ็บมดลูก, กลิ่น/ปริมาณน้ำคาวปลา และแผลผ่าตัด/ฝีเย็บทุกเวร",
+        "Record I/O และติดตามการลดลงของไข้ภายใน 48–72 ชม. หลังเริ่ม IV Antibiotics"
+      ],
+      "investigations": [
+        "CBC, BUN/Cr (เช็ก CrCl ก่อนให้ Gentamicin!), Electrolytes, UA + Urine C/S",
+        "Hemoculture x 2 sites ก่อนให้ IV Antibiotic (ในรายไข้สูง/หนาวสั่น/Sepsis) ± Wound swab C/S หากแผลมีหนอง",
+        "Ultrasound Pelvis / CT (เฉพาะกรณีไข้ไม่ลงใน 48–72 ชม. เพื่อคัดกรอง RPOC, Pelvic abscess, Parametrial phlegmon หรือ Septic pelvic thrombophlebitis)"
+      ],
+      "fluids_diet": [
+        "Regular diet หากไม่มีคลื่นไส้อาเจียน/Sepsis (หรือ NPO หากสงสัยต้องขูดมดลูก RPOC / ผ่าตัดระบายฝี)",
+        "IV Crystalloid (0.9% NaCl / LRS) ชดเชยสารน้ำจากไข้สูง และสนับสนุนการให้นมบุตร/บีบน้ำนมสม่ำเสมอ (ป้องกัน Breast engorgement/Mastitis ซ้ำซ้อน)"
+      ],
+      "medications": [
+        "**Gold-Standard Empiric IV Regimen (คลุม Polymicrobial & Anaerobes — Williams 26e / ACOG)**: **Clindamycin 900 mg IV q8h** + **Gentamicin 5 mg/kg IV q24h** (Extended-interval — เช็ก CrCl!; หรือ 1.5 mg/kg IV q8h) ให้ต่อเนื่องจน **ไข้ลง >=24–48 ชม.** และมดลูกไม่กดเจ็บ",
+        "หากไข้ไม่ลงใน 48 ชม. (สงสัยเชื้อดื้อยา *Enterococcus*): **เพิ่ม Ampicillin 2 g IV q4–6h** ร่วมในสูตรเดิม (หรือพิจารณา Ampicillin-Sulbactam / Pip-Tazo ตามแนวทาง รพ.)",
+        "กรณีวินิจฉัยเป็น **Mastitis** (เต้านมบวมแดงแข็งปวดข้างเดียว + ไข้): **Dicloxacillin 500 mg PO q6h** หรือ **Cephalexin 500 mg PO q6h** (แพ้ Penicillin: Clindamycin 300 mg PO q8h) นาน 10–14 วัน + ประคบอุ่นก่อนให้นม/เย็นหลังให้นม + **ระบายน้ำนมต่อเนื่อง**",
+        "Paracetamol 500–1,000 mg PO q6h prn for fever/pain (และ Ibuprofen หากไม่มี AKI/Preeclampsia/GI bleed)"
+      ],
+      "red_flags": [
+        "ไข้สูง >=39°C ใน 24 ชม.แรกหลังคลอด + ปวดท้องรุนแรง/BP ตก/Lactate สูง -> สงสัย **Group A Strep (GAS) Toxic Shock / Necrotizing Myometritis!** Activate Sepsis Bundle + Broad-spectrum IV ATB + Clindamycin + Consult OB อาวุโส/OR STAT!",
+        "ไข้ไม่ลงหลังได้ IV ATB ครบ 48–72 ชม. -> ประเมิน **Pelvic Abscess / Parametrial Phlegmon / RPOC / Wound Dehiscence** หรือ **Septic Pelvic Thrombophlebitis** (พิจารณา CT Pelvis & Therapeutic Anticoagulation หลังตัด Abscess ออก!)",
+        "ก้อนเต้านมแดงนุ่มเป็นหนอง (Fluctuant mass) หรือ Mastitis ไม่ดีขึ้นใน 48–72 ชม. -> สงสัย **Breast Abscess** ส่ง Ultrasound + Needle aspiration / I&D!"
+      ]
+    }
+  },
+  {
+    "id": "ob-abortion-management",
+    "setting": "OBGYN",
+    "triage_hint": "OB-GYN <20 wks • Early Pregnancy Loss, MVA / Misoprostol & Septic Abortion",
+    "title": "Spontaneous & Septic Abortion (Early Pregnancy Loss — ACOG / Williams 26e)",
+    "subtitle": "Rule-out Ectopic First, แยก Threatened/Incomplete/Missed/Septic, MVA & Anti-D",
+    "evidence_basis": "ACOG Practice Bulletin on Early Pregnancy Loss, WHO Abortion Care Guideline & Williams Obstetrics 26e",
+    "source_note": "Y4/OB GYN/Lecture/OB/-abortion.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ตัดภาวะ Ectopic Pregnancy (ท้องนอกมดลูก) ออกก่อนเสมอ!** ในหญิงตั้งครรภ์ `<20 wks` ที่เลือดออกทางช่องคลอด/ปวดท้องน้อย — ตรวจ **UPT / Quantitative beta-hCG + TVUS** (ยืนยัน Intrauterine pregnancy!)",
+      "จำแนกชนิดแท้งจากการตรวจภายใน (**Speculum + PV: ปากมดลูกเปิด/ปิด**) ร่วมกับ **TVUS**: **Threatened** (Os ปิด, ทารกยังมีชีวิต) | **Inevitable** (Os เปิด, ยังไม่หลุด) | **Incomplete** (Os เปิด, หลุดไม่หมด) | **Complete** (Os ปิด, โพรงมดลูกบาง `<15 mm`) | **Missed** (ทารกเสียชีวิตค้างในโพรงมดลูก, Os ปิด)",
+      "คัดกรอง **Septic Abortion** (ภาวะฉุกเฉินถึงตาย!): ไข้ >=38°C, หนาวสั่น, ตกขาว/เลือดมีกลิ่นเหม็น, กดเจ็บมดลูก/ปีกมดลูก, Tachycardia/BP ตก -> **Activate Sepsis Bundle + Broad-spectrum IV ATB + รีบ Evacuate โพรงมดลูกทันที!**"
+    ],
+    "key_labs": [
+      "UPT / Quantitative Serum beta-hCG + **Transvaginal Ultrasound (TVUS)** (ยืนยันตำแหน่งการตั้งครรภ์, Fetal cardiac activity, Endometrial thickness และคัดกรอง Ectopic / Molar pregnancy)",
+      "CBC (Hct/Hb), **Blood Group & Rh Typing** (จำเป็นสำหรับ **Anti-D Immunoglobulin** ในมารดา Rh-negative!), Type & Screen/Crossmatch (หากเลือดออกมาก)",
+      "กรณี **Septic Abortion**: Hemoculture x 2 sites, BUN/Cr, Electrolytes, Coagulogram (คัดกรอง DIC!), VBG/Lactate และ Cervical/Product swab C/S"
+    ],
+    "pediatric_dose_caution": [
+      "**การป้องกันภาวะ Rh Isoimmunization (Anti-D / RhoGAM)**: หากมารดาเลือดหมู่ **Rh-negative** (และยังไม่ถูก Sensitize) แนะนำพิจารณาให้ **Anti-D Immunoglobulin** ภายใน 72 ชม. หลังแท้ง/ทำหัตถการ MVA/Curettage (ขนาด 50–300 mcg IM ตามอายุครรภ์และนโยบาย รพ.) และให้คำแนะนำคุมกำเนิดเพราะไข่ตกกลับมาได้เร็วภายใน 2–4 สัปดาห์!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Misoprostol** สำหรับ Medical management ของ Incomplete/Missed abortion ตามแนวทาง รพ./ACOG (เช่น Misoprostol 800 mcg PV หรือ 600 mcg PO/400 mcg SL ตามชนิดแท้งและอายุครรภ์) และเกณฑ์ให้ **Prophylactic Doxycycline 200 mg PO single dose** ก่อนทำ MVA/Curettage ในเคสที่ไม่ติดเชื้อ!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q15–30min (หากเลือดออกมากหรือ Septic) หรือ q4h เมื่อเสถียร, ประเมินปริมาณเลือดออก (Pad count) และอาการปวดท้องน้อย",
+        "ติดตามอาการหลังให้ Misoprostol หรือหลังทำ MVA/Curettage (สังเกตเลือดออกซ้ำ, ไข้, ปวดท้องรุนแรงสงสัย Uterine perforation)"
+      ],
+      "investigations": [
+        "Speculum + PV examination (ประเมิน Cervical os เปิด/ปิด, ชิ้นเนื้อค้างที่ปากมดลูก, กลิ่นตกขาว, Cervical motion tenderness) + **TVUS STAT**",
+        "CBC, Blood Group & Rh typing, Type & Crossmatch (กรณีเลือดออกมาก/Unstable) ± Quantitative beta-hCG (หากสงสัย PUL/Ectopic/Complete abortion)",
+        "กรณี Septic Abortion: Hemoculture x 2, Coagulogram (DIC workup), BUN/Cr, Electrolytes, Lactate และส่งชิ้นเนื้อที่หลุด/ขูดตรวจ **Pathology** ทุกราย (คัดกรอง Molar/GTD!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** หากเลือดออกมาก, Hemodynamically unstable, Septic abortion หรือวางแผนทำ MVA/Suction Curettage",
+        "เปิด Large-bore IV + Resuscitate ด้วย **Isotonic Crystalloid (0.9% NaCl / LRS)** ± เติม PRC หาก Hb ต่ำ/ช็อก; กรณี Threatened abortion อาการคงที่: พักผ่อน งดเพศสัมพันธ์ (Pelvic rest) และนัดติดตาม TVUS"
+      ],
+      "medications": [
+        "**Incomplete / Missed Abortion (Stable, ไม่ติดเชื้อ)**: พิจารณา Medical management (**Misoprostol** ตามสูตร ACOG/รพ.) หรือ Surgical evacuation (**MVA / Suction Curettage** — ให้ **Doxycycline 200 mg PO** ก่อนทำหัตถการ 1 ชม. ป้องกันติดเชื้อ!)",
+        "**Septic Abortion (EMERGENCY — เริ่มทันทีภายใน 1 ชม.ก่อน Evacuate!)**: **Clindamycin 900 mg IV q8h + Gentamicin 5 mg/kg IV q24h** (± **Ampicillin 2 g IV q4–6h** เพื่อคลุม *Enterococcus* หรือ Ceftriaxone + Metronidazole ตามแนวทาง รพ.) ร่วมกับ **รีบทำ MVA/Suction Curettage เพื่อกำจัดแหล่งติดเชื้อ!**",
+        "**Rh-negative Mother**: ฉีด **Anti-D Immunoglobulin (RhoGAM)** IM ภายใน 72 ชม. ตามเกณฑ์อายุครรภ์ของ รพ. + **Paracetamol** / NSAIDs (หากไม่มีข้อห้าม) ลดปวดบีบมดลูก"
+      ],
+      "red_flags": [
+        "เลือดออกมากไม่หยุด (ชุ่มผ้าอนามัย >=2 ผืน/ชม. ติดต่อกัน 2 ชม.) หรือ Hypotension/Tachycardia -> **Hemorrhagic Shock!** เปิด IV 2 เส้น + PRC + ทำ **Emergency MVA / Suction Curettage** ทันที (หากพบชิ้นเนื้อคาปากมดลูกที่ทำให้เกิด Cervical shock ให้คีบออกด้วย Ring forceps ทันที!)",
+        "ไข้สูง หนาวสั่น ตกขาวเหม็น มดลูกกดเจ็บมาก + Shock/DIC -> **Septic Abortion (ระวัง GAS / *Clostridium*!)** IV Broad-spectrum ATB + Resuscitate + Prompt Uterine Evacuation!",
+        "ปวดท้องน้อยรุนแรงข้างเดียว + Free fluid ในช่องท้อง + โพรงมดลูกว่าง -> **Ruptured Ectopic Pregnancy!** เตรียม Emergency OR STAT!"
+      ]
+    }
   }
 ]

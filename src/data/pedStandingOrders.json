@@ -775,5 +775,60 @@
         "พบ Sacral dimple ลึก/กลุ่มขนบริเวณก้นกบ หรือกล้ามเนื้อขาอ่อนแรง/Reflex ลดลง -> สงสัย **Spinal Dysraphism / Tethered Cord** ส่งตรวจ Neuro/MRI!"
       ]
     }
+  },
+  {
+    "id": "ped-apsgn-nephrotic",
+    "setting": "PED",
+    "triage_hint": "Ped Nephro • APSGN (Nephritic/HTN) vs Nephrotic Syndrome (KDIGO)",
+    "title": "Pediatric APSGN & Nephrotic Syndrome (KDIGO / Nelson)",
+    "subtitle": "Tea-colored Urine/HTN/Low C3 vs Massive Proteinuria/Hypoalbuminemia • Furosemide & Prednisolone",
+    "evidence_basis": "KDIGO Clinical Practice Guideline for Glomerular Diseases (2021), Nelson Essentials of Pediatrics & Harriet Lane 23e",
+    "source_note": "Y4/PED/LECTURE/KUB/-Common glomerular disease in childhood.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยก 2 กลุ่มอาการชัดเจนจาก UA + BP + Albumin: **APSGN / Acute Nephritic** (อายุ 3–15 ปี หลังเจ็บคอ 1–2 สัปดาห์ หรือแผลพุพอง 3–6 สัปดาห์: ปัสสาวะสีน้ำล้างเนื้อ/โค้ก, **RBC cast**, บวม, **ความดันโลหิตสูง**, Oliguria, **C3 ต่ำ + C4 ปกติ + ASO สูง**) เทียบกับ **Nephrotic Syndrome** (อายุ 1–6 ปี: **Proteinuria 3+–4+ / UPCR >2**, **Albumin <2.5–3.0 g/dL**, บวมทั้งตัว/ท้องมาน, Cholesterol สูง)",
+      "ประเมินภาวะฉุกเฉินใน **APSGN**: **Hypertensive Encephalopathy** (ปวดหัวมาก, อาเจียน, ตาพร่า, ซึม, ชัก!), **Acute Pulmonary Edema / Heart Failure** (หอบ, นอนราบไม่ได้, Crepitation, CXR Cardiomegaly/Congestion) และ **Hyperkalemia / AKI**!",
+      "ประเมินภาวะฉุกเฉินใน **Nephrotic Syndrome**: **Hypovolemic Shock** (แม้ตัวบวมมากแต่ Intravascular volume ต่ำ — ปวดท้อง, CRT ช้า, BP ตก!), **Spontaneous Bacterial Peritonitis [SBP]** (ไข้ + ปวดท้อง/กดเจ็บ — เชื้อเด่น *S. pneumoniae*!) และ **Venous/Arterial Thrombosis**"
+    ],
+    "key_labs": [
+      "Urinalysis (UA — ดู RBC, Dysmorphic RBC, RBC cast, Protein) + **Spot Urine Protein/Creatinine Ratio (UPCR)**",
+      "CBC, BUN/Cr (เช็ก AKI!), **Electrolytes (ระวัง Hyperkalemia & Hyponatremia!)**, Serum Albumin, Lipid profile (Cholesterol)",
+      "Workup แยกโรค: **Complement C3, C4**, **ASO titer / Anti-DNase B** (APSGN: C3 ต่ำและต้องกลับมาปกติใน 6–8 สัปดาห์!), ± ANA / Anti-dsDNA / HBsAg / Anti-HCV (หากสงสัย Secondary GN / อายุ >10 ปี / C3 ไม่ขึ้น) และ **CXR** หากหอบหรือสงสัยน้ำเกิน"
+    ],
+    "pediatric_dose_caution": [
+      "**APSGN (Fluid overload / HTN)**: จำกัดน้ำ (**Insensible loss 400 mL/m2/day + Urine output เมื่อวาน**) และจำกัดเกลือ (<2 g/day) + **IV Furosemide 1–2 mg/kg/dose** (max 40–80 mg) — หลีกเลี่ยง ACEi/ARB ในระยะเฉียบพลันที่มี AKI/Hyperkalemia!",
+      "**Nephrotic Syndrome (ห้ามให้ Furosemide เดี่ยวๆ หาก Intravascular volume ต่ำ!)**: ให้ **20–25% Human Albumin 0.5–1 g/kg IV drip ช้าๆ ใน 2–4 ชม.** ตามด้วย **IV Furosemide 1 mg/kg** เฉพาะกรณีบวมรุนแรงมาก/Pleural effusion/Scrotal edema/Hypovolemia (เฝ้าระวัง Pulmonary edema!)",
+      "**First-Episode Nephrotic Syndrome**: ตรวจคัดกรองการติดเชื้อแฝง (TB/CXR, Varicella) ก่อนเริ่ม **Prednisolone 60 mg/m2/day (หรือ 2 mg/kg/day, max 60 mg/day)** นาน 4–6 สัปดาห์ แล้วปรับเป็นวันเว้นวันตามแนวทาง KDIGO/รพ."
+    ],
+    "review_highlights": [
+      "ตรวจสอบตารางความดันโลหิตตามอายุ/ส่วนสูงเด็ก (AAP BP Percentile) และเกณฑ์ส่งทำ **Renal Biopsy** (เช่น APSGN ที่ C3 ยังต่ำเกิน 8–12 สัปดาห์ / Gross hematuria นาน >4 สัปดาห์ / RPGN; หรือ Nephrotic ที่อายุ <1 ปี หรือ >12 ปี, Steroid-resistant, C3 ต่ำ, มี Gross hematuria/HTN เด่น)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + **Blood Pressure (เทียบ BP Percentile ตามอายุ/ส่วนสูง!)** q1–4h (q15–30min หากมี Severe HTN / Hypertensive encephalopathy)",
+        "Record **Strict I/O**, **ชั่งน้ำหนักทุกวัน (Daily Body Weight)**, วัดรอบท้อง (Abdominal girth ใน Nephrotic) และตรวจ Urine Dipstick (Protein/Blood) ประจำวัน"
+      ],
+      "investigations": [
+        "UA + Microscopic exam (หา RBC cast / Oval fat body) + Spot UPCR STAT",
+        "CBC, BUN/Cr, Electrolytes (K+, Na+, HCO3-), Serum Albumin, Total Cholesterol",
+        "Serum C3, C4, ASO titer / Anti-DNase B ± CXR (หากมีอาการหอบ/Pulmonary congestion) และ Renal Ultrasound เพื่อประเมินขนาดไตและตัด Obstruction"
+      ],
+      "fluids_diet": [
+        "**APSGN**: Low-salt diet (<2 g Na/day) + Low-potassium diet (หาก Oliguria/K+ สูง) + **Fluid Restriction** (Insensible loss 400 mL/m2/day + Urine output)",
+        "**Nephrotic Syndrome**: No-added-salt diet + โปรตีนตามวัยปกติ (ไม่เสริมโปรตีนเกินขนาด), จำกัดน้ำเฉพาะกรณีบวมมากหรือ Hyponatremia"
+      ],
+      "medications": [
+        "**APSGN — Fluid Overload / Hypertension**: **IV Furosemide 1–2 mg/kg/dose** q6–12h prn; หาก Severe HTN พิจารณา **PO Nifedipine 0.25–0.5 mg/kg** หรือ **IV Nicardipine infusion** ใน PICU (ลด BP ลง <=25% ใน 6–8 ชม.แรก!)",
+        "**APSGN — กำจัดเชื้อ GAS (หากยังมีเชื้อ/เจ็บคอ/แผลผิวหนัง)**: **Penicillin V หรือ Amoxicillin PO นาน 10 วัน** (หรือ Erythromycin/Azithromycin หากแพ้ Penicillin — เพื่อป้องกันการแพร่เชื้อให้ผู้อื่น)",
+        "**Nephrotic Syndrome (First episode, ไม่มี Infection/TB)**: **Oral Prednisolone 60 mg/m2/day** (หรือ 2 mg/kg/day, max 60 mg/day) นาน 4–6 สัปดาห์ ตามด้วย 40 mg/m2 วันเว้นวันตามสูตร KDIGO/รพ.",
+        "**Nephrotic — Severe Symptomatic Edema / Intravascular Depletion**: **20–25% Human Albumin 0.5–1 g/kg IV ช้าๆ ใน 2–4 ชม.** + **IV Furosemide 1 mg/kg** (ติดตาม HR/RR/Lung sound ใกล้ชิด!)"
+      ],
+      "red_flags": [
+        "BP สูงรุนแรงร่วมกับปวดศีรษะมาก, อาเจียน, ตาพร่า, ซึม หรือชัก -> **Hypertensive Encephalopathy!** ย้ายเข้า PICU + IV Antihypertensive (Nicardipine/Labetalol) ทันที!",
+        "หอบเหนื่อย, นอนราบไม่ได้, SpO2 ตก, ฟังปอดมี Crepitation หรือ K+ >6.0 mEq/L + Anuria -> **Acute Pulmonary Edema / Severe AKI** ให้ IV Furosemide + แก้ Hyperkalemia และเตรียม Emergency Dialysis!",
+        "ผู้ป่วย Nephrotic มีไข้ + ปวดท้อง/กดเจ็บทั่วท้อง -> สงสัย **Spontaneous Bacterial Peritonitis (SBP — *S. pneumoniae* / Gram-negative)!** เจาะ H/C + Ascitic tap และให้ Empiric IV Ceftriaxone ทันที!"
+      ]
+    }
   }
 ]

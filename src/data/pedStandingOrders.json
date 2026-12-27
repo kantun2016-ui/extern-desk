@@ -883,5 +883,58 @@
         "ชีพจรขาหาย + Shock + Metabolic acidosis รุนแรง -> สงสัย **Ductal-dependent Systemic Flow (HLHS / Severe CoA / IAA)** เริ่ม PGE1 + Inotrope ระมัดระวัง + ย้าย NICU/PICU STAT!"
       ]
     }
+  },
+  {
+    "id": "ped-pals-2025",
+    "setting": "PED",
+    "triage_hint": "Ped Resuscitation • AHA/AAP 2025 PALS (Shockable & Non-Shockable)",
+    "title": "Pediatric Cardiac Arrest & Resuscitation (AHA/AAP 2025 PALS)",
+    "subtitle": "CPR 15:2 (2 Rescuers), Defib 2→4 J/kg, Epi 0.01 mg/kg IV/IO & Post-Arrest Care",
+    "evidence_basis": "2025 AHA/AAP Guidelines for Pediatric Advanced Life Support (PALS — Circulation 2025)",
+    "source_note": "Y5/TheHeart/2025 PALS.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**หัวใจหยุดเต้นในเด็กส่วนใหญ่มักเกิดจากภาวะขาดออกซิเจน (Hypoxic / Respiratory arrest) หรือ Shock!** เริ่ม **High-quality CPR ทันที** (100–120/min, กดลึก >=1/3 ความหนาอก, อัตรา **15:2** เมื่อมีผู้ช่วย >=2 คน หรือ **30:2** เมื่อช่วยคนเดียว; เมื่อใส่ ETT แล้วกดต่อเนื่อง + ช่วยหายใจ **1 ครั้งทุก 2–3 วินาที = 20–30/min!**)",
+      "ติด Defibrillator / Monitor ทันทีเพื่อแยกรูปคลื่นไฟฟ้า: **Shockable (VF / pVT)** → ช็อกไฟ **2 J/kg → 4 J/kg → >=4 J/kg (max 10 J/kg)** | **Non-Shockable (Asystole / PEA)** → กดหน้าอกต่อเนื่อง + ให้ **Epinephrine IV/IO เร็วที่สุด!**",
+      "**Pediatric Bradycardia with Pulse + Poor Perfusion (HR <60/min แม้ช่วยหายใจ/ให้ออกซิเจนแล้ว)** -> **เริ่มกดหน้าอก (CPR) ทันที!** ร่วมกับ Epinephrine 0.01 mg/kg IV/IO (Atropine 0.02 mg/kg ใช้กรณี Vagal tone สูงหรือ Primary AV block) และค้นหา **6Hs & 5Ts** เสมอ!"
+    ],
+    "key_labs": [
+      "ระหว่างกู้ชีพ: **Stat DTX** (Hypoglycemia พบบ่อยมากในเด็ก!), VBG/ABG + Lactate, **Point-of-care Electrolytes (K+, Ca2+)**, Hct/Hb, EtCO2 waveform capnography",
+      "หลัง ROSC (Post-Cardiac Arrest Care): 12-lead EKG, CXR (เช็กตำแหน่ง ETT), CBC, BUN/Cr, LFT, Coag, Toxicology/Sepsis workup ตามสาเหตุ"
+    ],
+    "pediatric_dose_caution": [
+      "**Epinephrine (ความเข้มข้น 0.1 mg/mL = 1:10,000)**: **0.01 mg/kg (`0.1 mL/kg`) IV/IO** (max 1 mg/dose) ซ้ำทุก 3–5 นาที — ใช้ **Broselow / Length-based tape** เทียบน้ำหนักและขนาดอุปกรณ์ทุกครั้ง!",
+      "**Refractory VF/pVT (หลังช็อกครั้งที่ 2–3)**: **Amiodarone 5 mg/kg IV/IO bolus** (ซ้ำได้สูงสุดรวม 3 ครั้ง, max 300 mg/dose) หรือ **Lidocaine 1 mg/kg IV/IO loading** (2025 PALS ยืนยันประสิทธิภาพใกล้เคียงกัน)",
+      "**AHA/AAP 2025 PALS Warning**: **ไม่แนะนำให้ Sodium Bicarbonate หรือ Calcium แบบ Routine** ระหว่าง Pediatric cardiac arrest (สัมพันธ์กับอัตราการรอดชีวิตที่ลดลง!) — ให้เฉพาะเมื่อมีข้อบ่งชี้ชัดเจน ได้แก่ **Hyperkalemia, Hypocalcemia, CCB/Na-channel blocker (TCA) toxicity หรือ Hypermagnesemia**!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดยาฉุกเฉินบน **Broselow Tape / Pediatric Code Sheet** ของ ER & PICU รพ. และเกณฑ์ **Post-ROSC Targeted Temperature Management (ป้องกันไข้ <=37.5°C หรือคุมอุณหภูมิ 32–34°C / 36–37.5°C)**, เป้าหมาย SpO2 94–99% (ลด FiO2 ทันทีเมื่อเสถียรเพื่อเลี่ยง Hyperoxia) และ BP >= 5th percentile ตามอายุ!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG + Waveform Capnography (EtCO2 เป้าหมายระหว่าง CPR >=15–20 mmHg) + เปลี่ยนคนกดหน้าอกทุก 2 นาทีและเช็ก Rhythm/Pulse <=10 วินาที",
+        "Post-ROSC: คุม **SpO2 94–99%** (หลีกเลี่ยงทั้ง Hypoxia & Hyperoxia!), คุม Normocapnia, คุม **SBP >= 5th percentile ตามอายุ**, คุมอุณหภูมิป้องกันไข้ (<=37.5°C) และติดตาม DTX + Neuro status ใน PICU"
+      ],
+      "investigations": [
+        "Stat DTX, VBG/ABG + Lactate, Electrolytes (K+, Ionized Ca2+), Hct ระหว่างกู้ชีพ (ค้นหา 6Hs & 5Ts)",
+        "หลัง ROSC: 12-lead EKG, Portable CXR (ยืนยันตำแหน่ง ETT & ตัด Pneumothorax), CBC, BUN/Cr, LFT, Coagulogram และประสาน PICU STAT!"
+      ],
+      "fluids_diet": [
+        "เปิด **IV หรือ Intraosseous (IO) access** ทันที (อย่าเสียเวลาแทง IV เกิน 60–90 วินาทีในเด็ก Arrest — แทง IO ทันที!) + ให้ออกซิเจน 100% ระหว่าง CPR",
+        "หากสงสัย Hypovolemia / Septic Shock (6Hs): โหลด Isotonic Crystalloid **20 mL/kg IV/IO bolus** (หรือ Warmed pRBC 10 mL/kg ใน Trauma/Hemorrhage) และประเมินซ้ำป้องกัน Fluid overload"
+      ],
+      "medications": [
+        "**Defibrillation (VF / pVT)**: **2 J/kg** ครั้งที่ 1 → **4 J/kg** ครั้งที่ 2 → **>=4 J/kg** ครั้งถัดไป (max 10 J/kg หรือขนาดผู้ใหญ่) + กดหน้าอกต่อทันที 2 นาทีหลังช็อก",
+        "**Epinephrine (0.1 mg/mL = 1:10,000)**: **0.01 mg/kg (0.1 mL/kg) IV/IO** (max 1 mg) ซ้ำทุก **3–5 นาที** (ให้เร็วที่สุดใน Asystole/PEA)",
+        "**Refractory VF / pVT**: **Amiodarone 5 mg/kg IV/IO bolus** (ซ้ำได้ถึง 3 ครั้ง) หรือ **Lidocaine 1 mg/kg IV/IO** | **Torsades de Pointes**: **MgSO4 25–50 mg/kg IV/IO** (max 2 g)",
+        "**Specific Reversible Causes (ไม่ให้ Routine!)**: Hypoglycemia → **10% DW 2–5 mL/kg IV** (ทารกใช้ D10W 2 mL/kg) | Hyperkalemia / TCA → **10% Calcium Gluconate** / **NaHCO3 1 mEq/kg IV**"
+      ],
+      "red_flags": [
+        "Bradycardia HR <60/min + สัญญาณ Poor perfusion แม้ช่วยหายใจด้วย O2 แล้ว -> **อย่ารอดูอาการ! เริ่ม CPR ทันที!**",
+        "หลีกเลี่ยง **Hyperventilation** หลังใส่ ETT (จำกัดอัตรา **20–30 ครั้ง/นาที** เท่านั้น!) เพราะจะลด Venous return และ Coronary perfusion pressure!",
+        "ไม่แนะนำให้ **Sodium Bicarbonate** หรือ **Calcium** แบบ Routine ระหว่าง CPR (ให้เฉพาะ Hyper-K / Hypo-Ca / Na-channel blocker toxicity เท่านั้น!)"
+      ]
+    }
   }
 ]

@@ -869,5 +869,53 @@
         "**Blood at Urethral Meatus / Perineal Hematoma** -> **ห้ามใส่ Foley catheter!** เสี่ยงเปลี่ยน Partial tear เป็น Complete urethral disruption!"
       ]
     }
+  },
+  {
+    "id": "tia-minor-stroke",
+    "setting": "MED",
+    "title": "High-Risk TIA & Minor / Lacunar Ischemic Stroke (2026 AHA/ASA)",
+    "subtitle": "ABCD2 Score, Short-Term DAPT 21 วัน (ASA+Clopidogrel), High-Intensity Statin & Etiology Workup",
+    "evidence_basis": "2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke (Stroke 2026)",
+    "source_note": "Y5/Chronic Medicine/Stroke TIA Lacunar.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยัน **Last Known Well (LKW)** และเจาะ **Stat DTX ทันที** (Hypoglycemia เป็น Stroke mimic ที่พบบ่อยและแก้ไขได้เร็วที่สุด!) + ประเมิน **NIHSS** และ **Non-contrast CT Brain** เพื่อตัด Intracerebral hemorrhage (ICH) ออกก่อนให้ยาต้านเกล็ดเลือดทุกชนิด!",
+      "ประเมินความเสี่ยงเกิดสโตรกซ้ำด้วย **ABCD2 Score** (Age >=60 [1], BP >=140/90 [1], Clinical: Unilateral weakness [2] / Speech without weakness [1], Duration >=60 min [2] / 10–59 min [1], Diabetes [1]): **High-Risk TIA (ABCD2 >=4)** หรือ **Minor Non-Cardioembolic Ischemic Stroke (NIHSS <=3)** ภายใน 24 ชม. (ที่ไม่ได้รับ IV Thrombolysis) -> **เริ่ม Short-Term DAPT นาน 21 วันทันที!**",
+      "จำแนก **Lacunar Syndromes** (Small-vessel disease — มักไม่มี Cortical signs เช่น Aphasia/Neglect/Visual field cut): Pure Motor Hemiparesis, Pure Sensory Stroke, Ataxic Hemiparesis, Dysarthria-Clumsy Hand — และ **ต้องทำ Bedside Dysphagia / Swallowing Screen ก่อนให้กินอาหาร น้ำ หรือยาทางปากทุกราย!**"
+    ],
+    "key_labs": [
+      "Stat DTX, **Non-contrast CT Brain** (ตัด ICH/Mass ออกก่อนให้ Antiplatelet!), **CTA Head & Neck หรือ Carotid Duplex Ultrasound** (ค้นหา Symptomatic Carotid Stenosis >=50–70% เพื่อส่งทำ Early CEA/CAS!)",
+      "12-lead **EKG** + Prolonged Cardiac Monitoring / Holter (คัดกรอง Paroxysmal AF → หากพบ AF ต้องเปลี่ยนเป็น **Anticoagulant [DOAC]** แทน DAPT!), **Echocardiogram** (หา Cardioembolic source), CBC, Coag, BUN/Cr, Electrolytes, **Fasting Lipid Profile (LDL-C)**, **HbA1c / FPG**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **Short-Term DAPT** ของแผนกประสาทวิทยา รพ. ตาม **2026 AHA/ASA Guideline**: **Aspirin (Load 160–325 mg → 81 mg/day) + Clopidogrel (Load 300–600 mg → 75 mg/day) นาน 21 วัน** แล้วลดเหลือ Single antiplatelet (ห้ามให้ DAPT เกิน 21–90 วันโดยไม่มีข้อบ่งชี้ Stent เพราะเพิ่มความเสี่ยงเลือดออกในสมอง!) และเกณฑ์หยุด/รอ 24 ชม. หากผู้ป่วยเพิ่งได้รับ IV Thrombolysis!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + **Neurological Signs (NIHSS / GCS / Motor power)** q2–4h ใน 24–48 ชม.แรก (เฝ้าระวัง Early neurological deterioration / Stroke-in-evolution โดยเฉพาะใน Lacunar/Capsular warning syndrome!)",
+        "Continuous EKG monitoring (อย่างน้อย 24–48 ชม. เพื่อคัดกรอง Paroxysmal AF) + **Bedside Swallowing / Dysphagia Screen** ก่อนเริ่มอาหารและยาทางปากทุกชนิด + คุม DTX 140–180 mg/dL (เลี่ยง Hypoglycemia!)"
+      ],
+      "investigations": [
+        "Non-contrast CT Brain STAT (ก่อนให้ Antiplatelet!) ± MRI Brain (DWI) หากต้องการยืนยัน Acute lacunar / Posterior circulation infarct",
+        "Vascular Imaging ภายใน 24–48 ชม.: **CTA Head & Neck / MRA / Carotid Duplex Ultrasound** (คัดกรอง Symptomatic ICA stenosis >=50–70%)",
+        "12-lead EKG, CBC, Coagulogram, BUN/Cr, Electrolytes, Fasting Lipid Profile (LDL), HbA1c/FPG, ± Echocardiogram & Holter monitoring (หา Cardioembolic source)"
+      ],
+      "fluids_diet": [
+        "**NPO จนกว่าจะผ่าน Bedside Dysphagia / Swallowing Screen!** (หากกลืนลำบากให้ใส่ NG tube เพื่อป้อนยาและอาหารอย่างปลอดภัย ป้องกัน Aspiration pneumonia)",
+        "IV Isotonic Crystalloid (0.9% NaCl — **หลีกเลี่ยง Hypotonic fluid / Dextrose-containing fluid** ที่อาจเพิ่มสมองบวม!) และเริ่ม Early mobilization / Physical & Speech therapy consult เมื่ออาการคงที่"
+      ],
+      "medications": [
+        "**High-Risk TIA (ABCD2 >=4) หรือ Minor Non-Cardioembolic Stroke (NIHSS <=3)** ภายใน 24 ชม. (หลัง CT ไม่มีเลือดออกและไม่ได้รับ IVT): **Short-Term DAPT 21 วัน** — **Aspirin (Load 160–325 mg → 81 mg PO OD) + Clopidogrel (Load 300 mg → 75 mg PO OD)** แล้วปรับเป็น Single Antiplatelet ระยะยาว (กรณี Low-risk TIA/Stroke ทั่วไปให้ Single Antiplatelet)",
+        "**High-Intensity Statin** ทันที (เป้าหมาย LDL <70 mg/dL หรือ <55 mg/dL ในความเสี่ยงสูงมาก): **Atorvastatin 40–80 mg PO OD** หรือ **Rosuvastatin 20–40 mg PO OD**",
+        "**Blood Pressure Management (Permissive Hypertension ใน 24–48 ชม.แรก!)**: ห้ามรีบลดความดันลงเร็วใน Acute ischemic stroke ที่ไม่ได้รับ IVT ยกเว้น **BP >=220/120 mmHg** (ลดลงไม่เกิน 15% ใน 24 ชม.) — เริ่ม/ปรับยาลดความดันระยะยาวหลังพ้น 24–48 ชม. และเสถียร (เป้าหมายระยะยาว `<130/80 mmHg`)",
+        "หากตรวจพบ **Atrial Fibrillation (Cardioembolic)** -> ปรึกษาประสาทวิทยาเพื่อเปลี่ยนเป็น **Oral Anticoagulant (DOAC)** ตามขนาด Infarct (Rule of 1-3-6-12 / ELAN-TIMING criteria) แทน Antiplatelet!"
+      ],
+      "red_flags": [
+        "อาการอ่อนแรง/พูดไม่ชัด/ซึม **แย่ลงอย่างรวดเร็ว (NIHSS เพิ่ม >=2–4 คะแนน)** -> **Stroke-in-Evolution / Hemorrhagic Transformation / Large Vessel Occlusion!** ส่ง **Repeat CT Brain + CTA STAT** เพื่อประเมิน Mechanical Thrombectomy (EVT)!",
+        "พบอาการ **Crescendo TIA / Capsular Warning Syndrome** (อ่อนแรงซ้ำๆ หลายรอบใน 24 ชม.) -> เสี่ยง Complete stroke สูงมาก ต้อง Admit Monitor ใกล้ชิด + คง Hydration + ห้ามลด BP เร็ว!",
+        "สำลัก ไอเวลาดื่มน้ำ หรือเสียงเปลี่ยนหลังกลืน -> **ห้ามให้กินทางปากเด็ดขาด!** ใส่ NG tube และส่งประเมินการกลืน (Prevent Aspiration Pneumonia!)"
+      ]
+    }
   }
 ]

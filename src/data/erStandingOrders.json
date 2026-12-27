@@ -1829,5 +1829,56 @@
         "หลังใส่ท่อช่วยหายใจแล้ว BP ตกฉับพลัน (Post-intubation hypotension) -> แก้ด้วย IV Fluid bolus + Vasopressor (Push-dose Phenylephrine/Epinephrine หรือ Norepinephrine) และเช็ก Tension pneumothorax / Auto-PEEP!"
       ]
     }
+  },
+  {
+    "id": "er-syncope",
+    "setting": "ER",
+    "triage_hint": "ER Cardio • Risk Stratification, High-Risk EKG & Disposition (ESC / ACC-AHA / NEJM)",
+    "title": "Acute Syncope (Cardiac Red Flags & Risk Stratification — NEJM / ACC-AHA)",
+    "subtitle": "แยก Cardiac vs Reflex vs Orthostatic, High-Risk EKG (LQTS/Brugada/WPW/AVB) & เกณฑ์ Admit",
+    "evidence_basis": "ACC/AHA/HRS Syncope Guideline, ESC Syncope Guidelines & NEJM Review on Syncope",
+    "source_note": "Y5/TheHeart/Syncope_NEJM.pdf.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ยืนยันว่าเป็น **True Syncope** (Transient loss of consciousness จากสมองขาดเลือดชั่วคราว + ฟื้นตัวเร็วสมบูรณ์ ไม่ซึมสับสนยาว) และแยกจาก **Seizure, Stroke/TIA, Hypoglycemia, Head trauma** — ในผู้สูงอายุ Syncope อาจมาด้วย **Unexplained fall** โดยไม่มีพยานเห็น!",
+      "จำแนก 3 กลไกหลักจากประวัติ + V/S ท่ายืน + 12-lead EKG: (1) **Reflex / Vasovagal** (>90%, มี Prodrome เหงื่อแตก/คลื่นไส้/ตาลาย) (2) **Orthostatic Hypotension** (ยืน 1–3 นาทีแล้ว **SBP ตก >=20 mmHg หรือ DBP ตก >=10 mmHg**; Postprandial: SBP ตก >=20 mmHg ภายใน 2 ชม.หลังอาหาร) (3) **Cardiac Syncope** (อันตรายสูงสุด — เสี่ยง Sudden Cardiac Death!)",
+      "คัดกรอง **High-Risk Features (ต้อง Admit + Telemetry!)**: วูบขณะ **ออกแรง (Exertional)** หรือขณะ **นอนราบ (Supine)**, ไม่มี Prodrome นำ, มีอาการ **เจ็บหน้าอก/ใจสั่น/หอบ**, มีประวัติครอบครัว **Sudden cardiac death อายุน้อย**, โรคหัวใจโครงสร้าง (HF/AS/HCM/MI เดิม), Hb ต่ำ/GI bleed, หรือ **EKG ผิดปกติ!**"
+    ],
+    "key_labs": [
+      "**12-lead EKG STAT ทุกราย!** ไล่เช็ก **6 High-Risk EKG Patterns** เสมอ: (1) **Long QT / QTc >460–500 ms** (2) **Brugada Type 1** (Coved ST elevation V1–V3) (3) **WPW** (Short PR + Delta wave) (4) **HCM** (LVH + Deep Q waves) (5) **ARVC** (Epsilon wave / TWI V1–V3) (6) **Conduction disease** (QRS >=0.12s, Bifascicular block, Mobitz II / 3rd° AVB, Sinus bradycardia <40/min, NSVT)",
+      "**Stat DTX**, **Orthostatic V/S** (นอน vs ยืน 1–3 นาที), **UPT** (หญิงวัยเจริญพันธุ์ทุกราย — ตัด Ruptured Ectopic!), CBC (ตัด Acute blood loss/Anemia), Electrolytes (K+, Mg2+, Ca2+ → LQTS!), ± **Troponin** (เฉพาะสงสัย ACS/Cardiac) / **D-dimer-CTPA** (เฉพาะสงสัย PE) / **Echocardiogram** (สงสัย Structural heart / AS / HCM)",
+      "**ไม่ต้องส่ง CT Brain, EEG หรือ Carotid Doppler แบบ Routine!** ส่งเฉพาะเมื่อมี Head injury, Focal neuro deficit หรือประวัติชักชัดเจน"
+    ],
+    "pediatric_dose_caution": [
+      "**Syncope ในเด็กและวัยรุ่น**: ส่วนใหญ่เป็น Benign Vasovagal (ยืนตากแดด/เข้าแถวหน้าเสาธง) แต่ **ต้องคัดกรอง Cardiac Red Flags ทุกราย!** ได้แก่ **วูบขณะออกกำลังกาย/ว่ายน้ำ (Exertional)**, วูบจากเสียงดังตกใจ (**LQTS!**), เจ็บหน้าอก/ใจสั่นนำ, หรือมีประวัติครอบครัวเสียชีวิตฉับพลันอายุน้อย -> ส่ง 12-lead EKG (วัด **QTc ด้วย Bazett formula** เสมอ!) และปรึกษา **Pediatric Cardiology** พร้อม **งดออกกำลังกายแข่งขันจนกว่าจะตรวจครบ!**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ประเมินความเสี่ยง (เช่น **Canadian Syncope Risk Score** หรือ **San Francisco Syncope Rule**) และแนวทางส่งตรวจ **Holter / Loop Recorder / Tilt Table Test** ของแผนกอายุรกรรมโรคหัวใจ รพ. สำหรับผู้ป่วยกลุ่ม Intermediate risk"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous **EKG Telemetry + SpO2 + V/S** ทันทีในผู้ป่วยกลุ่ม Intermediate-to-High risk (หรือสงสัย Arrhythmic syncope)",
+        "ตรวจวัด **Orthostatic Vital Signs** (ท่านอนเทียบท่ายืนที่ 1 และ 3 นาที — Positive หาก SBP ลด >=20 หรือ DBP ลด >=10 mmHg) และทบทวนรายการยาที่ทำให้ความดันตก/QT ยาว"
+      ],
+      "investigations": [
+        "**12-lead EKG STAT** ทุกราย (คัดกรอง Brugada, LQTS, WPW, HCM, ARVC, AV block, Ischemia)",
+        "Stat DTX, **UPT** (หญิงวัยเจริญพันธุ์ทุกราย!), CBC (คัดกรอง Anemia/GI bleed), BUN/Cr, Electrolytes (K+, Mg2+, Ca2+)",
+        "Targeted workup ตามอาการ (ไม่สั่ง Routine): Troponin (สงสัย ACS), D-dimer / CTPA (สงสัย PE), **Transthoracic Echocardiogram** (สงสัย AS/HCM/HF) และ Consult Cardiology หากพบ High-risk EKG/Cardiac syncope"
+      ],
+      "fluids_diet": [
+        "ให้นอนราบยกขาสูงในระยะเฉียบพลันหากยังหน้ามืด/ความดันต่ำ และให้ IV Crystalloid (0.9% NaCl) กรณีขาดน้ำ / Orthostatic hypotension / เลือดออก",
+        "กรณี Low-risk Reflex/Vasovagal หรือ Orthostatic ที่จำหน่ายได้: แนะนำดื่มน้ำ 2–3 L/วัน, เพิ่มเกลือ (หากไม่มี HTN/HF), สอนท่า **Physical Counter-Pressure Maneuvers** (ไขว้ขาเกร็ง/กำมือแน่นเมื่อเริ่มตาลาย) และลุกเปลี่ยนท่าช้าๆ"
+      ],
+      "medications": [
+        "**ทบทวนและหยุด/ปรับยาที่เป็นสาเหตุ (Medication Review)**: หยุด/ลดขนาดยาความดันเกินขนาด (Diuretics, Vasodilators, Alpha-blockers) และ **หยุดยาที่ทำให้ QT ยาว** (เช่น Macrolides, Fluoroquinolones, Antipsychotics, Ondansetron) หาก QTc ยาว!",
+        "แก้ไขภาวะผิดปกติที่พบร่วม: เติม **KCl / MgSO4** (เป้าหมาย K+ >=4.0, Mg2+ >=2.0 ใน QTc ยาว!), รักษาตามสาเหตุจำเพาะ (เช่น ACLS Bradycardia/Tachycardia, Anticoagulation ใน PE, PRC ใน GI bleed)"
+      ],
+      "red_flags": [
+        "วูบขณะ **ออกกำลังกาย (Exertional)**, ขณะ **นอนราบ**, ไม่มี Prodrome, มี **High-risk EKG** (Brugada, QTc >500 ms, Mobitz II/3rd° AVB, WPW, HCM, NSVT), หรือมีประวัติครอบครัว Sudden death -> **Admit + Continuous Telemetry + Consult Cardiology STAT!**",
+        "Syncope ร่วมกับปวดท้องน้อย/ขาดประจำเดือน (หญิงวัยเจริญพันธุ์) -> **Ruptured Ectopic Pregnancy!** | ปวดหลัง/ท้อง + ก้อนเต้นในท้อง -> **Ruptured AAA!** | หอบเหนื่อย/SpO2 ต่ำ/ขาบวม -> **Massive PE!**",
+        "ห้ามจำหน่ายผู้ป่วย Syncope ที่มี **New abnormal EKG**, **Unexplained anemia / GI bleed**, **Severe Aortic Stenosis murmur** หรือ **Persistent hypotension** กลับบ้าน!"
+      ]
+    }
   }
 ]

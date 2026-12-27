@@ -156,15 +156,29 @@ export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
   return lines.join('\n').trim();
 }
 
-export function formatStandingOrderDraft(protocol, selectedItemsByCategory, classifySchedule) {
-  const refLine = [protocol.evidence_basis, protocol.source_note].filter(Boolean).join(' | ');
-  const lines = [
-    `# DRAFT STANDING ORDERS — ${protocol.title}`,
-    `> Verification: ${protocol.verification_status} (${protocol.source_org})${refLine ? ` | Ref: ${refLine}` : ''}`,
-    '> หมายเหตุ: ฉบับร่างเพื่อเสนอแพทย์ผู้ควบคุม/Resident ตรวจสอบก่อนสั่งการรักษาจริง',
-    '',
-  ];
+function cleanOrderText(raw) {
+  const rawStr = typeof raw === 'object' ? raw?.text : raw;
+  return String(rawStr || '')
+    .replace(/\*\*/g, '')
+    .replace(/\*/g, '')
+    .replace(/#/g, '')
+    .replace(/\[\s*[xX]?\s*\]/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 
+function formatReadableOrderItem(raw) {
+  const cleaned = cleanOrderText(raw);
+  if (!cleaned) return '';
+  const parts = cleaned
+    .split(/\s*\|\s*|\s*;\s+(?![^()]*\))/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length <= 1) return `- ${cleaned}`;
+  return [`- ${parts[0]}`, ...parts.slice(1).map((p) => `  - ${p}`)].join('\n');
+}
+
+export function formatStandingOrderDraft(protocol, selectedItemsByCategory, classifySchedule) {
   const categoryLabels = {
     monitoring: 'Monitoring',
     investigations: 'Investigations',
@@ -175,36 +189,36 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory, clas
 
   if (typeof classifySchedule === 'function') {
     const sections = [
-      { key: 'one_day', title: 'ORDER FOR ONE DAY (คำสั่งทำครั้งเดียว / Stat / วันนี้)' },
-      { key: 'continue', title: 'ORDER FOR CONTINUATION (คำสั่งต่อเนื่องประจำวัน)' },
+      { key: 'one_day', title: 'ORDER FOR ONE DAY' },
+      { key: 'continue', title: 'ORDER FOR CONTINUATION' },
     ];
+    const blocks = [];
     sections.forEach((sec) => {
-      const secLines = [];
+      const catBlocks = [];
       Object.entries(categoryLabels).forEach(([catKey, label]) => {
         const matched = (selectedItemsByCategory[catKey] || []).filter((item) => classifySchedule(catKey, item) === sec.key);
         if (matched.length > 0) {
-          secLines.push(`### ${label}`);
-          matched.forEach((item) => secLines.push(`- [ ] ${typeof item === 'object' ? item.text : item}`));
-          secLines.push('');
+          const itemLines = matched.map(formatReadableOrderItem).filter(Boolean);
+          catBlocks.push([label, ...itemLines].join('\n'));
         }
       });
-      if (secLines.length > 0) {
-        lines.push(`## ${sec.title}`, ...secLines);
+      if (catBlocks.length > 0) {
+        blocks.push([sec.title, '', catBlocks.join('\n\n')].join('\n'));
       }
     });
-    return lines.join('\n').trim();
+    return blocks.join('\n\n\n').trim();
   }
 
+  const catBlocks = [];
   Object.entries(categoryLabels).forEach(([key, label]) => {
     const items = selectedItemsByCategory[key] || [];
     if (items.length > 0) {
-      lines.push(`## ${label}`);
-      items.forEach((item) => lines.push(`- [ ] ${typeof item === 'object' ? item.text : item}`));
-      lines.push('');
+      const itemLines = items.map(formatReadableOrderItem).filter(Boolean);
+      catBlocks.push([label, ...itemLines].join('\n'));
     }
   });
 
-  return lines.join('\n').trim();
+  return catBlocks.join('\n\n').trim();
 }
 
 export async function copyToClipboard(text) {

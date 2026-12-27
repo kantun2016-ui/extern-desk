@@ -36,8 +36,8 @@ export default function NeonateFeedGirHelper({ targetCase, onSendOrders, showToa
 
   const handleCopy = async () => {
     if (!orderLines.length) return showToast('กรุณากรอกน้ำหนักและค่าที่ต้องการคำนวณก่อน', 'error');
-    const draft = `# NEONATE MILK & GIR DRAFT (needs_hospital_check)\n${orderLines.map((l) => `- [ ] ${l}`).join('\n')}`;
-    await copyToClipboard(draft);
+    const cleanLines = orderLines.map((l) => `- ${l.replace(/^\[[^\]]+\]\s*/, '').replace(/[*#]/g, '')}`);
+    await copyToClipboard(['ORDER FOR CONTINUATION', '', 'Fluids & Diet', ...cleanLines].join('\n'));
     showToast('คัดลอกคำสั่งนม & GIR ทารกแรกเกิดแล้ว');
   };
 

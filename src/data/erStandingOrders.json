@@ -1427,5 +1427,63 @@
         "ผู้ป่วยมี Septic Shock / Hemodynamic instability → ให้ IV Broad-spectrum ATB ภายใน 1 ชม. ทันที ห้ามรอเจาะข้อจนล่าช้า!"
       ]
     }
+  },
+  {
+    "id": "er-acute-appendicitis",
+    "title": "Acute Appendicitis (WSES Jerusalem / Schwartz's — Adult, Ped & Pregnancy)",
+    "subtitle": "ER / Surgery — RLQ Migratory Pain • UPT หญิงวัยเจริญพันธุ์ทุกราย • NPO + IV Fluid + Pre-op ATB • Urgent Appendectomy",
+    "triage_hint": "Surgery Urgent — ระวัง Rupture/Peritonitis & ตัด Ectopic Pregnancy ในผู้หญิงเสมอ",
+    "evidence_basis": "WSES Jerusalem Guidelines for Acute Appendicitis (2020), Schwartz's Principles of Surgery 11e, MDCU/BAH Surgery",
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Gen Sx/-12-Appendix.pdf (Dr. Chanchai Suwannakij)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประวัติและตรวจร่างกายคลาสสิก: ปวดตื้อๆ รอบสะดือ/ลิ้นปี่ (Visceral) → เบื่ออาหาร/คลื่นไส้ → ย้ายมาปวดชัดเจนที่ RLQ ใน 4–6 ชม. (Somatic), กดเจ็บ McBurney's point, Rebound tenderness / Guarding, Rovsing / Psoas / Obturator / Dunphy sign",
+      "หญิงวัยเจริญพันธุ์ทุกราย: ต้องส่ง Urine Pregnancy Test (UPT) ทันทีเพื่อคัดกรอง Ruptured Ectopic Pregnancy และพิจารณา Pelvic exam แยก PID / Ovarian torsion / Ruptured ovarian cyst!",
+      "หญิงตั้งครรภ์ (สาเหตุ Acute abdomen ที่พบบ่อยที่สุดในคนท้อง!): ไตรมาส 2–3 มดลูกดันไส้ติ่งสูงขึ้นอาจปวดที่ RUQ หรือสีข้างได้ → ใช้ Ultrasound (และ MRI ไม่ฉีดสีเป็นทางเลือกที่ 2 เลี่ยงรังสี!) และต้องรีบผ่าตัดเพราะการล่าช้าจนแตกเพิ่มอัตราแท้ง/คลอดก่อนกำหนดสูงมาก!"
+    ],
+    "key_labs": [
+      "CBC (Leukocytosis + PMN shift; WBC > 18,000/mm³ ชี้บ่งความเสี่ยง Perforation/Complicated — แต่ 1/3 อาจ WBC ปกติได้!), Urinalysis (ตัด UTI — ระวัง Mild sterile pyuria จากไส้ติ่งอักเสบวางชิด Ureter!), Urine Pregnancy Test (UPT ในหญิงวัยเจริญพันธุ์ทุกราย!)",
+      "Pre-op labs (หากสงสัยสูง/เตรียม OR): BUN/Cr, Electrolytes, Coagulogram (ถ้ามีข้อบ่งชี้), Type & Screen",
+      "Imaging (กรณี Alvarado/AIR score ก้ำกึ่ง, ผู้หญิง, ผู้สูงอายุ, หรือสงสัย Mass/Abscess): Adult → CT Abdomen & Pelvis with IV contrast (ความไว/จำเพาะสูงสุด; ดู Appendix >6 mm, fat stranding, fecalith, fluid/abscess) | เด็ก & หญิงตั้งครรภ์ → Graded-compression Ultrasound เป็น First-line!"
+    ],
+    "pediatric_dose_caution": [
+      "เด็กเล็ก (< 5 ปี) มักบอกตำแหน่งปวดไม่ชัดและมาพบแพทย์ช้า ทำให้อัตราไส้ติ่งแตกสูงมาก! ใช้ Pediatric Appendicitis Score (PAS) + Ultrasound RLQ เป็น First-line เพื่อเลี่ยงรังสีจาก CT",
+      "Pediatric Pre-op / Complicated IV ATB: Cefoxitin 40 mg/kg/dose IV q6–8h หรือ Ceftriaxone 50 mg/kg/day IV + Metronidazole 10 mg/kg/dose IV q8h (หรือ Piperacillin-Tazobactam 100 mg/kg/dose IV q8h ใน Perforated appendicitis)"
+    ],
+    "quick_reference": [
+      "Uncomplicated Acute Appendicitis: NPO + IV Fluid + Analgesia (ให้ IV Opioid/Paracetamol ลดปวดได้โดยไม่บดบังการวินิจฉัย!) + Pre-op Prophylactic ATB ภายใน 30–60 นาทีก่อนผ่าตัด → Urgent Laparoscopic / Open Appendectomy (หยุด ATB หลังผ่าตัด!)",
+      "Complicated / Perforated Appendicitis (Generalized peritonitis / Free air / WBC >18,000): Resuscitate + Broad-spectrum IV ATB (Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h หรือ Pip-Tazo / Ertapenem) → Emergency Appendectomy + ATB ต่อ 3–5 วันหลัง Source control",
+      "Appendiceal Phlegmon / Abscess (คลำได้ก้อนที่ RLQ มักปวดมาหลายวัน–1 สัปดาห์): ยืนยันด้วย CT (ตัด CA Cecum ในผู้สูงอายุ!) → Conservative (NPO + IV ATB ± Percutaneous Drainage [PCD] หากฝีใหญ่ >3–5 ซม.) และติดตาม Colonoscopy ในอายุ ≥ 40 ปี!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร Pre-op Antibiotic ประจำแผนกศัลยกรรม รพ. (Cefoxitin 2 g IV vs Ceftriaxone 2 g + Metronidazole 500 mg IV vs Cefazolin + Metronidazole) และเกณฑ์ให้ Non-operative management (Antibiotics-first) เฉพาะราย Uncomplicated ไม่มี Fecalith ตามการตัดสินใจของศัลยแพทย์",
+      "ห้ามชะลอการผ่าตัดในหญิงตั้งครรภ์ที่มี Acute Appendicitis เพราะหากไส้ติ่งแตกจะเพิ่มความเสี่ยง Fetal loss สูงขึ้นอย่างมาก"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S (Temp, HR, BP), Pain score และ Serial Abdominal exam (เฝ้าระวัง Guarding/Rigidity ที่ลุกลามเป็น Generalized peritonitis)",
+        "หญิงตั้งครรภ์: ประเมิน Fetal Heart Rate (FHR) ก่อนและหลังผ่าตัดร่วมกับสูติแพทย์"
+      ],
+      "investigations": [
+        "CBC, Urinalysis, Urine Pregnancy Test (UPT ในหญิงวัยเจริญพันธุ์ทุกราย!), BUN/Cr, Electrolytes (± Coag / Type & Screen เตรียม OR)",
+        "Imaging เมื่อวินิจฉัยไม่ชัดเจน: Graded-compression Ultrasound (First-line ในเด็กและหญิงตั้งครรภ์) หรือ CT Abdomen/Pelvis with IV contrast (ผู้ใหญ่/ผู้สูงอายุ/สงสัย Phlegmon-Abscess)",
+        "Consult ศัลยกรรมทั่วไป (General Surgery) STAT เพื่อวางแผน Appendectomy หรือ PCD (ใน Appendiceal abscess)"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมผ่าตัด Appendectomy",
+        "IV Crystalloid Hydration (0.9% NSS / Acetar 100–125 mL/hr หรือ Bolus หากขาดน้ำ/Sepsis)"
+      ],
+      "medications": [
+        "Analgesia (ให้ได้ทันทีเมื่อตรวจร่างกายแล้ว — ไม่บดบังการวินิจฉัยตาม WSES!): IV Paracetamol 1 g หรือ IV Morphine/Fentanyl titrate + Antiemetic (Ondansetron 4 mg IV prn)",
+        "Pre-op / Empiric IV Antibiotics (คลุม Gram-negative enteric + Anaerobes): Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h — หรือ Cefoxitin 2 g IV (หรือ Piperacillin-Tazobactam 4.5 g IV q6–8h ใน Perforated/Septic/High-risk)",
+        "Uncomplicated Appendicitis หลังผ่าตัด: ไม่ต้องให้ Post-op ATB ต่อ | Complicated/Perforated หลัง Source control สมบูรณ์: ให้ต่อ 3–5 วันตามอาการ (WSES)"
+      ],
+      "red_flags": [
+        "Generalized Peritonitis (Board-like rigidity), Tachycardia, Hypotension, ไข้สูง หรือ WBC > 18,000 → สงสัย Perforated Appendicitis! Resuscitate + Broad-spectrum IV ATB + Emergency OR ทันที!",
+        "หญิงวัยเจริญพันธุ์มี UPT positive + ปวดท้องน้อย/หน้ามืด → Ruptured Ectopic Pregnancy! Resuscitate + Bedside FAST + Consult สูติฯ STAT",
+        "ผู้ป่วยอายุ ≥ 40 ปีที่มาด้วย Appendiceal phlegmon/abscess หรือไส้ติ่งอักเสบไม่ชัดเจน → อย่าลืมคัดกรอง CA Cecum / Appendiceal neoplasm ด้วย CT และ Colonoscopy หลังหายอักเสบ!"
+      ]
+    }
   }
 ]

@@ -542,5 +542,129 @@
         "ชัก, หยุดหายใจ (Apnea), ซึมปลุกไม่ตื่น, หรือน้ำตาลยัง <40 mg/dL แม้ให้ D10W bolus + infusion -> แจ้ง NICU/Neonatologist ทันที!"
       ]
     }
+  },
+  {
+    "id": "ped-neonatal-sepsis",
+    "title": "Neonatal Sepsis (EOS & LOS — AAP / Kaiser Calculator / 2568)",
+    "subtitle": "Pediatrics NICU/NB — Hemoculture ≥1 mL • Ampicillin + Gentamicin (EOS) • Stop ATB 36–48 ชม. หาก H/C ลบ & ปกติ",
+    "triage_hint": "Neonatal Emergency — อาการมักไม่จำเพาะ ต้องประเมิน Risk Factor & เจาะ H/C ก่อนให้ ATB",
+    "evidence_basis": "AAP Clinical Report on Neonatal Sepsis (Pediatrics 2018–2019), ACOG 2019 GBS Guideline, Avery's Diseases of the Newborn 11e (2024)",
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-Neonatal sepsis 2568.pdf (Dr. Vasita Jirasakuldech, BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "จำแนก Early-Onset Sepsis (EOS: 0–72 ชม. หลังเกิด — Vertical transmission: Term GBS > E. coli; Preterm E. coli > GBS) vs Late-Onset Sepsis (LOS: >72 ชม.–28 วัน — Horizontal: CoNS, S. aureus, E. coli, GNR)",
+      "คัดกรอง Antenatal Risk Factors ของ EOS: Maternal fever > 38°C / Chorioamnionitis (Triple I), PROM > 18 ชม., Maternal GBS positive ที่ได้ IAP ไม่ครบ (< 4 ชม. ก่อนคลอด), Preterm < 37 wk (และใช้ Kaiser Permanente EOS Calculator ในทารก ≥ 34–35 wk)",
+      "อาการทารกมักไม่จำเพาะและซ่อนเร้น: อุณหภูมิไม่คงที่ (ไข้หรือตัวเย็น <36.5°C), ซึม/ดูดนมลดลง, หายใจเร็ว/กรน/หยุดหายใจ (apnea), ตัวลาย/CRT ช้า, ท้องอืด/อาเจียน, น้ำตาลตก/สูงผิดปกติ"
+    ],
+    "key_labs": [
+      "Hemoculture 1 ขวดก่อนเริ่ม ATB (ปริมาณเลือดอย่างน้อย ≥ 1.0 mL! — ปริมาณ 0.5 mL โอกาสพลาดเชื้อสูงในทารกที่มี colony count ต่ำ)",
+      "CBC with Diff (ควรเจาะที่อายุ 6–12 ชม. หลังเกิดเพื่อให้ค่าแม่นยำกว่าเจาะทันทีที่เกิด: สงสัยเมื่อ WBC <5,000, ANC <1,500–2,000, I:T ratio >0.25–0.3, Plt <50,000) ± Serial CRP (เจาะที่ 6–12 ชม. และซ้ำที่ 24–48 ชม., NPV 99.7%!) / Procalcitonin",
+      "Lumbar Puncture (LP): ทำเมื่อมีอาการชี้บ่ง Sepsis ชัดเจน, Hemoculture positive (พบ Meningitis ร่วมได้ถึง 23%!), หรืออาการแย่ลงหลังได้ ATB (CSF ปกติทารก: WBC <25, ไม่มี PMN, Protein Term <150 / Preterm <180 mg/dL, CSF/Blood glucose >2/3)",
+      "LOS (>72 ชม.): เพิ่ม Urine culture (SPA/Catheterized) + CXR หากมีอาการทางเดินหายใจ (ไม่ต้องส่ง Gastric aspirate หรือ Body surface culture!)"
+    ],
+    "pediatric_dose_caution": [
+      "ขนาดยาในทารกแรกเกิดต้องปรับตาม Postnatal Age (PNA) และ Gestational Age (GA) เสมอ (อ้างอิง Neofax / Harriet Lane 23e)!",
+      "Ampicillin: 50 mg/kg/dose IV (เพิ่มเป็น 100 mg/kg/dose หากสงสัย Meningitis!) ทุก 12 ชม. (PNA ≤7d) หรือทุก 8 ชม. (PNA >7d) | Gentamicin: 4–5 mg/kg/dose IV q24–48h ตาม GA (เช็ก Renal function & Trough หากให้ >48 ชม.)",
+      "ห้ามใช้ Ceftriaxone ในทารกแรกเกิด ≤ 28 วัน (แย่งจับ Albumin เกิด Kernicterus และตกตะกอนกับ Calcium ในปอด/ไต!) — ให้ใช้ Cefotaxime 50 mg/kg/dose IV แทนหากสงสัย Meningitis หรือเชื้อดื้อ Ampicillin"
+    ],
+    "quick_reference": [
+      "Kaiser EOS Calculator (ทารก ≥ 34–35 wk, Baseline incidence 0.5/1,000): Risk ≥ 1/1,000 → เจาะ H/C + สังเกตอาการใกล้ชิด 48 ชม. | Risk ≥ 3/1,000 หรือ Ill-appearing → เจาะ H/C + เริ่ม Empiric IV ATB ทันที!",
+      "Empiric EOS ATB: Ampicillin + Gentamicin (First-line) — เพิ่ม/เปลี่ยนเป็น Cefotaxime + Ampicillin (± Gentamicin) เฉพาะเมื่อสงสัย E. coli Meningitis หรือเสี่ยงเชื้อดื้อ Ampicillin (เช่น มารดาได้ Ampicillin ยาว/PROM นาน)",
+      "Empiric LOS ATB (8–28 วัน): Community → Ampicillin + Gentamicin หรือ Cefotaxime/Ceftazidime | NICU/Nosocomial → Vancomycin + Gentamicin / Cefotaxime / Cefepime ตาม Antibiogram ของ NICU",
+      "ATB Stewardship Duration: Unlikely (H/C ลบ + ปกติ) → หยุด ATB ภายใน 36–48 ชม.! | Probable sepsis (H/C ลบแต่คลินิกชัด) → 7–10 วัน | Proven bacteremia → 10–14 วัน | Meningitis → 14–21 วัน"
+    ],
+    "review_highlights": [
+      "ตรวจสอบตารางขนาดยา Gentamicin และ Ampicillin ตาม GA/PNA (Neofax) และแนวทาง Kaiser EOS Calculator / Serial Physical Exam ของแผนกทารกแรกเกิด รพ.",
+      "หลีกเลี่ยงการให้ Cefotaxime เป็น Routine แทน Gentamicin ใน EOS ที่ไม่มี Meningitis เพราะเพิ่มอัตราการดื้อยา (ESBL) และอัตราตายใน NICU"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S (Temp, HR, RR, BP, SpO2), ภาวะ Apnea/Bradycardia, CRT, สีผิว, การดูดนม และ Blood glucose (DTX) ทุก 2–4 ชม.",
+        "กรณีไม่เริ่ม ATB ในทารกที่มีความเสี่ยง (Observation group): ตรวจร่างกายและ V/S ซ้ำอย่างเป็นระบบทุก 4–6 ชม. จนครบ 48–72 ชม."
+      ],
+      "investigations": [
+        "Hemoculture ≥ 1 mL ก่อนเริ่ม IV Antibiotic ทันที",
+        "CBC with Diff (ที่อายุ 6–12 ชม. หลังเกิดเพื่อดู ANC และ I:T ratio) + Serial CRP (± Procalcitonin)",
+        "Lumbar Puncture (CSF cell count/diff, protein, sugar + คู่ Blood sugar, Gram stain, C/S) หากคลินิกชัดเจน, H/C ขึ้นเชื้อ, หรือไม่ตอบสนองต่อการรักษา",
+        "LOS: ส่ง Urine culture (Catheter/SPA) + CXR หากมีอาการหายใจลำบาก + DTX, Electrolytes, Blood gas (หากซึม/หอบ/Shock)"
+      ],
+      "fluids_diet": [
+        "Keep warm (Neutral thermal environment — ป้องกัน Hypothermia) และ Maintain airway/O2/CPAP หากมี Respiratory distress",
+        "NPO หากหอบเหนื่อย/ท้องอืด/Shock พร้อมให้ IV 10% D/W (GIR 4–6 mg/kg/min) และปรับตาม Fluid/Electrolyte ของทารกแรกเกิด"
+      ],
+      "medications": [
+        "Empiric EOS First-line (หลังเจาะ H/C): Ampicillin 50 mg/kg/dose IV (100 mg/kg/dose หากสงสัย Meningitis) + Gentamicin 4–5 mg/kg/dose IV (ความถี่ตาม GA/PNA ตาม Neofax)",
+        "สงสัย Meningitis หรือความเสี่ยง Ampicillin-resistant GNR: Ampicillin (meningitic dose) + Cefotaxime 50 mg/kg/dose IV (ห้ามใช้ Ceftriaxone ในทารก ≤ 28 วัน!)",
+        "Empiric LOS (Nosocomial/NICU): Vancomycin + Gentamicin หรือ Cefotaxime/Ceftazidime ตาม NICU Antibiogram",
+        "ตั้งเวลา Re-evaluate ที่ 36–48 ชม.: หาก H/C No growth และอาการปกติสมบูรณ์ → หยุด ATB ทันทีเพื่อลดความเสี่ยง NEC และเชื้อดื้อยา!"
+      ],
+      "red_flags": [
+        "Septic Shock / Poor perfusion / Refractory Apnea / Seizures / Acidosis → ย้ายเข้า NICU ทันที! ให้ Fluid bolus 0.9% NSS 10 mL/kg ระวัง overload + Vasopressor (Dopamine/Epinephrine) + พิจารณา LP เมื่อเสถียร",
+        "ห้ามใช้ Ceftriaxone ในทารกอายุ ≤ 28 วัน เด็ดขาด (เสี่ยง Kernicterus และ Calcium-Ceftriaxone precipitation!)",
+        "ห้ามให้ Empirical ATB ยืดเยื้อเกิน 36–48 ชม. ในทารกที่สบายดีและ H/C ไม่ขึ้นเชื้อ (เพิ่มความเสี่ยง NEC และ Mortality ใน Preterm)"
+      ]
+    }
+  },
+  {
+    "id": "ped-kawasaki",
+    "title": "Kawasaki Disease (AHA 2024 Update — IVIG + Aspirin & High-Risk)",
+    "subtitle": "Pediatrics Cardio — ไข้ ≥5 วัน + ≥4/5 เกณฑ์ • IVIG 2 g/kg ใน 10 วัน + ASA • High-Risk เสริม Steroid • เลื่อนวัคซีนเชื้อเป็น 11 เดือน",
+    "triage_hint": "Pediatric Urgent — เริ่ม IVIG ภายใน 10 วัน ลด Coronary Aneurysm จาก 25% เหลือ 4–5%",
+    "evidence_basis": "AHA 2024 Scientific Statement on Kawasaki Disease (Circulation 2024;150), AHA 2017 KD Guideline, Nelson Essentials of Pediatrics",
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เกณฑ์ Complete KD: ไข้สูง ≥ 5 วัน ร่วมกับ ≥ 4 ใน 5 อาการหลัก — (1) ตาแดง 2 ข้างไม่มีขี้ตา + Perilimbal sparing (2) ปากแดงแตก/ลิ้นสตรอว์เบอร์รี (3) ผื่น Polymorphous (4) มือเท้าบวมแดง/ลอกปลายนิ้ว (5) ต่อมน้ำเหลืองที่คอโตข้างเดียว ≥ 1.5 ซม. (ในเด็กไทยพบรอยแผลเป็น BCG บวมแดงได้บ่อยมาก!)",
+      "Incomplete (Atypical) KD: ไข้ ≥ 5 วัน + อาการหลักเพียง 2–3 ข้อ (หรือทารกไข้ไม่ทราบสาเหตุ ≥ 7 วัน) → เช็ก CRP ≥ 3 mg/dL หรือ ESR ≥ 40 + Supplemental labs ≥ 3 ข้อ (Anemia, Plt ≥ 450,000 หลัง Day 7, Albumin ≤ 3.0, ALT สูง, WBC ≥ 15,000, Sterile pyuria ≥ 10 WBC/HPF) หรือ Echo ผิดปกติ!",
+      "คัดกรอง High-Risk KD (AHA 2024): อายุ ≤ 6 เดือน, Initial LAD/RCA Z-score ≥ 2.5, Kawasaki Disease Shock Syndrome (KDSS), หรือ Macrophage Activation Syndrome (KD-MAS) → ต้องให้ Primary Intensification ด้วย Steroid ร่วมกับ IVIG!"
+    ],
+    "key_labs": [
+      "KD Panel (ตามเอกสาร Y4/PED CVS): Hemoculture (ตัด Sepsis), CBC, UA (หา Sterile pyuria!), ESR, CRP, LFT (ALT, Albumin), GGT, BUN/Cr, Electrolytes (Na+ ต่ำบ่งชี้ความเสี่ยงสูง!)",
+      "12-lead ECG, CXR และ Baseline Echocardiogram (วัด Coronary artery diameter & Z-score — ห้ามรอผล Echo จนทำให้เริ่ม IVIG ล่าช้า!)",
+      "หากสงสัย KD Shock Syndrome (KDSS) / Myocarditis / MAS: เพิ่ม hs-Troponin T, NT-proBNP, Ferritin, Triglyceride, Fibrinogen, LDH"
+    ],
+    "pediatric_dose_caution": [
+      "IVIG 2 g/kg IV infusion ช้าๆ นาน 10–12 ชม. (เริ่มอัตราช้าแล้วค่อยๆ ไต่ระดับ — ระวัง Fluid overload ในเด็กที่มี Myocarditis/KDSS และระวัง Infusion reaction/Aseptic meningitis/Hemolytic anemia)",
+      "ห้ามให้ NSAIDs (เช่น Ibuprofen) ร่วมกับ Low-dose Aspirin เพราะ Ibuprofen แย่งจับ COX-1 ทำให้ฤทธิ์ต้านเกล็ดเลือดของ Aspirin เสียไป!",
+      "เตือนผู้ปกครองเรื่อง Reye Syndrome (หลีกเลี่ยง Aspirin หากติดเชื้อ Influenza/Varicella — แนะนำฉีดวัคซีนไข้หวัดใหญ่ชนิดเชื้อตายทุกปีหากต้องกิน ASA นาน) และ **เลื่อนวัคซีนเชื้อเป็น (MMR, Varicella) ออกไป 11 เดือนหลังได้รับ IVIG**!"
+    ],
+    "quick_reference": [
+      "Standard First-Line (ภายใน Day 10 ของไข้; ให้หลัง Day 10 ได้หากยังมีไข้/CRP-ESR สูง/มี Coronary abnormality): IVIG 2 g/kg IV single infusion (10–12 ชม.) + Aspirin Moderate dose 30–50 mg/kg/day PO (÷ q6h) จนไข้ลง 48–72 ชม. → ลดเป็น Low-dose ASA 3–5 mg/kg/day OD × 6–8 สัปดาห์ (จน Echo ปกติ)",
+      "High-Risk KD (AHA 2024 — อายุ ≤6 เดือน, Z-score ≥2.5, KDSS, KD-MAS): IVIG 2 g/kg + IV Methylprednisolone 2 mg/kg/day (÷ q8–12h) × 5 วัน → Taper Oral Prednisolone 15 วัน (2 → 1 → 0.5 mg/kg/d อย่างละ 5 วัน) | หากเป็น KDSS/Myocarditis → Pulse Methylprednisolone 10–30 mg/kg/day × 1–3 วัน!",
+      "IVIG-Resistant KD (ไข้ไม่ลงหรือไข้กลับมาภายใน ≥ 36 ชม. หลัง IVIG จบ): Consult Ped Cardio ให้ 2nd-dose IVIG 2 g/kg ± Corticosteroids / Infliximab 5–10 mg/kg IV"
+    ],
+    "review_highlights": [
+      "AHA 2024 อนุญาตให้ใช้ Moderate-dose Aspirin (30–50 mg/kg/day ตามแนวทางในไทย/บรรยาย) แทน High-dose (80–100 mg/kg/day) เนื่องจากผลป้องกัน Coronary aneurysm ไม่ต่างกันและลดผลข้างเคียงต่อกระเพาะ/ตับ — ตรวจสอบขนาดยา ASA ของแผนกกุมารฯ รพ.",
+      "กรณีพบ Giant Coronary Aneurysm (Z-score ≥ 10 หรือ ≥ 8 mm) → ต้องให้ Anticoagulation (Warfarin / LMWH) ร่วมกับ Low-dose ASA ภายใต้กุมารแพทย์โรคหัวใจ"
+    ],
+    "categories": {
+      "monitoring": [
+        "Monitor V/S (Temp, HR, RR, BP) ทุก 15–30 นาทีช่วงเริ่มหยด IVIG และทุก 4 ชม. หลังจบ (ติดตามว่าไข้ลงสนิทภายใน 36 ชม. หลัง IVIG หรือไม่)",
+        "เฝ้าระวัง Signs ของ Myocarditis / KD Shock Syndrome (Tachycardia ไม่สัมพันธ์กับไข้, Gallop, Hepatomegaly, BP ต่ำ, Poor perfusion) และ Infusion reaction ระหว่างหยด IVIG"
+      ],
+      "investigations": [
+        "CBC, ESR, CRP, UA (Sterile pyuria), LFT (Albumin, ALT, Bilirubin), GGT, BUN/Cr, Electrolytes (Na+), Hemoculture",
+        "CXR, 12-lead ECG และ Baseline Echocardiogram (ซ้ำที่ 1–2 สัปดาห์ และ 4–6 สัปดาห์ เพื่อติดตาม Coronary Z-score)",
+        "หากสงสัย KDSS / Myocarditis / MAS: เพิ่ม hs-Troponin T, NT-proBNP, Ferritin, Fibrinogen, Triglyceride",
+        "Consult กุมารแพทย์โรคหัวใจ (Pediatric Cardiology) ทุกรายที่สงสัย KD"
+      ],
+      "fluids_diet": [
+        "รับประทานอาหารอ่อนตามวัย / ส่งเสริมน้ำดื่มเพียงพอ (ระวัง Fluid overload ระหว่างหยด IVIG 2 g/kg! — หากมี Myocarditis อาจต้องแบ่งหยดช้าลงหรือให้ Diuretic ร่วม)"
+      ],
+      "medications": [
+        "IVIG 2 g/kg IV infusion ช้าๆ นาน 10–12 ชม. (เริ่มภายใน 10 วันแรกของไข้เพื่อลด Coronary aneurysm จาก 25% → 4–5%)",
+        "Acute Phase Anti-inflammatory: Aspirin (ASA) Moderate dose 30–50 mg/kg/day PO แบ่งให้ q6h (พร้อมอาหาร/PPI หากจำเป็น) จนไข้ลง 48–72 ชม.",
+        "Subacute / Convalescent Antiplatelet: ลด ASA เป็น 3–5 mg/kg/day PO OD นาน 6–8 สัปดาห์ (หยุดได้เมื่อ Echo ปกติ; ห้ามใช้ Ibuprofen ร่วมกับ ASA!)",
+        "High-Risk KD (อายุ ≤6 เดือน / Z-score ≥2.5 / KDSS / MAS — AHA 2024): เพิ่ม IV Methylprednisolone 2 mg/kg/day (÷ q8–12h) × 5 วัน → Taper 15 วัน (หรือ Pulse Methylprednisolone 10–30 mg/kg/day × 1–3 วันใน KDSS/Myocarditis)",
+        "Discharge Counseling: **เลื่อนวัคซีนเชื้อเป็น (MMR, Varicella) ออกไป 11 เดือนหลังได้รับ IVIG** และนัด Serial Echocardiography"
+      ],
+      "red_flags": [
+        "ไข้ไม่ลงหรือไข้กลับมาซ้ำหลัง IVIG จบ ≥ 36 ชม. → IVIG-Resistant KD! แจ้งกุมารแพทย์โรคหัวใจเพื่อพิจารณา 2nd-dose IVIG / Steroids / Infliximab ทันที",
+        "BP ต่ำ, CRT ช้า, Tachycardia เด่น, แลคเตตสูง → Kawasaki Disease Shock Syndrome (KDSS) / Myocarditis! Resuscitate อย่างระมัดระวัง + Pulse Steroid + ย้ายเข้า PICU",
+        "ทารกอายุ < 6 เดือนมีไข้ ≥ 5–7 วันโดยไม่พบสาเหตุ → เสี่ยง Incomplete KD และ Coronary aneurysm สูงมาก! ส่ง CRP/ESR/Echo คัดกรองทันที"
+      ]
+    }
   }
 ]

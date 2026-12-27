@@ -1,7 +1,9 @@
 import {
   NON_TRAUMA_PE_FIELDS,
+  NON_TRAUMA_PE_NORMAL,
   TRAUMA_PRIMARY_FIELDS,
   TRAUMA_SECONDARY_FIELDS,
+  buildNormalPePatch,
 } from '../utils/caseAssessmentSchema';
 
 export default function CaseAssessmentFields({ caseType, assessment, onChangeNonTrauma, onChangePe, onChangeTraumaPrimary, onChangeTraumaSecondary }) {
@@ -47,6 +49,10 @@ export default function CaseAssessmentFields({ caseType, assessment, onChangeNon
     );
   }
 
+  const pe = assessment.nonTrauma.pe;
+  const hasAnyFilledNonVs = Object.keys(NON_TRAUMA_PE_NORMAL).some((k) => String(pe[k] || '').trim());
+  const hasAnyEmptyNonVs = Object.keys(NON_TRAUMA_PE_NORMAL).some((k) => !String(pe[k] || '').trim());
+
   return (
     <div className="space-y-3">
       <div className="p-3 rounded-xl bg-teal-50/50 border border-teal-200/80 space-y-2">
@@ -83,19 +89,50 @@ export default function CaseAssessmentFields({ caseType, assessment, onChangeNon
       </div>
 
       <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-        <div className="text-xs font-bold text-slate-800">ตรวจร่างกาย (Physical Examination)</div>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-bold text-slate-800">ตรวจร่างกาย (Physical Examination)</span>
+          <button
+            type="button"
+            onClick={() => onChangePe(buildNormalPePatch(pe))}
+            className="px-2 py-0.5 rounded-lg border border-teal-300 bg-teal-50 text-teal-800 text-[11px] font-bold hover:bg-teal-100 transition-colors"
+            title="กรอกผลตรวจปกติลงช่องที่ยังไม่กรอก (ยกเว้น V/S)"
+          >
+            {hasAnyFilledNonVs && hasAnyEmptyNonVs ? 'N/A ช่องที่ว่าง (ยกเว้น V/S)' : 'N/A ทั้งหมด (ยกเว้น V/S)'}
+          </button>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-          {NON_TRAUMA_PE_FIELDS.map(([key, label, ph]) => (
-            <label key={key} className="block text-[11px] font-semibold text-slate-700">
-              {label}
-              <input
-                value={assessment.nonTrauma.pe[key]}
-                onChange={(e) => onChangePe(key, e.target.value)}
-                placeholder={ph}
-                className="mt-1 w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-normal text-slate-900 focus:outline-none focus:border-teal-500"
-              />
-            </label>
-          ))}
+          {NON_TRAUMA_PE_FIELDS.map(([key, label, ph]) => {
+            const normalText = NON_TRAUMA_PE_NORMAL[key];
+            const isNormal = Boolean(normalText && pe[key] === normalText);
+            return (
+              <div key={key} className="space-y-1">
+                <div className="flex items-center justify-between gap-1.5">
+                  <label htmlFor={`modal-pe-${key}`} className="text-[11px] font-semibold text-slate-700">{label}</label>
+                  {normalText && (
+                    <button
+                      type="button"
+                      onClick={() => onChangePe(key, isNormal ? '' : normalText)}
+                      title={isNormal ? 'กดเพื่อล้างค่าปกติ' : `กรอกปกติ: ${normalText}`}
+                      className={`px-1.5 py-0.5 rounded-md text-[10px] font-bold border transition-colors ${
+                        isNormal
+                          ? 'bg-teal-600 text-white border-teal-600'
+                          : 'bg-white text-slate-600 border-slate-200 hover:border-teal-400 hover:text-teal-700'
+                      }`}
+                    >
+                      N/A
+                    </button>
+                  )}
+                </div>
+                <input
+                  id={`modal-pe-${key}`}
+                  value={pe[key]}
+                  onChange={(e) => onChangePe(key, e.target.value)}
+                  placeholder={ph}
+                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-normal text-slate-900 focus:outline-none focus:border-teal-500"
+                />
+              </div>
+            );
+          })}
         </div>
       </div>
     </div>

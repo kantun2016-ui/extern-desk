@@ -11,6 +11,19 @@ export const NON_TRAUMA_PE_FIELDS = [
   ['neuro', 'Neuro', 'E4V5M6, pupils 3mm RTLBE, motor Gr V all'],
 ];
 
+export const NON_TRAUMA_PE_NORMAL = Object.fromEntries(
+  NON_TRAUMA_PE_FIELDS.filter(([key]) => key !== 'vs').map(([key, , normalText]) => [key, normalText])
+);
+
+export function buildNormalPePatch(currentPe = {}) {
+  const keys = Object.keys(NON_TRAUMA_PE_NORMAL);
+  const emptyKeys = keys.filter((k) => !String(currentPe[k] || '').trim());
+  const targetKeys = emptyKeys.length > 0 ? emptyKeys : keys;
+  const patch = {};
+  targetKeys.forEach((k) => { patch[k] = NON_TRAUMA_PE_NORMAL[k]; });
+  return patch;
+}
+
 export const TRAUMA_PRIMARY_FIELDS = [
   ['x', 'a. Exsanguinous bleeding', 'Active arterial/massive hemorrhage control (Direct pressure / Tourniquet)'],
   ['a', 'b. Airway', 'Patent / C-spine immobilization / ETT / Obstruction'],

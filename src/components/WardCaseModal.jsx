@@ -15,7 +15,7 @@ export default function WardCaseModal({ isOpen, editingCase, onClose, onSave }) 
 
   const updateField = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
   const setNonTrauma = (k, v) => setForm((p) => ({ ...p, assessment: { ...p.assessment, nonTrauma: { ...p.assessment.nonTrauma, [k]: v } } }));
-  const setPe = (k, v) => setForm((p) => ({ ...p, assessment: { ...p.assessment, nonTrauma: { ...p.assessment.nonTrauma, pe: { ...p.assessment.nonTrauma.pe, [k]: v } } } }));
+  const setPe = (k, v) => setForm((p) => ({ ...p, assessment: { ...p.assessment, nonTrauma: { ...p.assessment.nonTrauma, pe: { ...p.assessment.nonTrauma.pe, ...(typeof k === 'object' ? k : { [k]: v }) } } } }));
   const setPrimary = (k, v) => setForm((p) => ({ ...p, assessment: { ...p.assessment, trauma: { ...p.assessment.trauma, primary: { ...p.assessment.trauma.primary, [k]: v } } } }));
   const setSecondary = (k, v) =>
     setForm((p) => ({

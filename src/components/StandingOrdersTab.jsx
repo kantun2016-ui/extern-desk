@@ -1,44 +1,19 @@
 import { useState, useMemo } from 'react';
-import { Copy, Send, ShieldAlert, Search, Siren, Baby, HeartHandshake, BedDouble, AlertTriangle, Eye } from 'lucide-react';
-import wardOrdersData from '../data/standingOrders.json';
-import erOrdersData from '../data/erStandingOrders.json';
-import pedOrdersData from '../data/pedStandingOrders.json';
-import obgynOrdersData from '../data/obgynStandingOrders.json';
-import specialtyOrdersData from '../data/specialtyStandingOrders.json';
+import { Copy, Send, ShieldAlert, Search, AlertTriangle, ClipboardList, HeartPulse } from 'lucide-react';
 import ErQuickWorkupBanner from './ErQuickWorkupBanner';
 import RabiesTetanusHelper from './RabiesTetanusHelper';
 import OpenFractureHelper from './OpenFractureHelper';
+import AclsAlgorithmPanel, { ACLS_PROTOCOL_IDS } from './AclsAlgorithmPanel';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
+import { ALL_PROTOCOLS, DEFAULT_PROTOCOL_ID, SETTING_TABS, PILL_ACTIVE_CLS } from '../utils/standingOrdersCatalog';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
 import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert } from '../utils/clinicalUtils';
-
-const ALL_PROTOCOLS = [
-  ...erOrdersData.map((p) => ({ ...p, setting: 'ER' })),
-  ...specialtyOrdersData.map((p) => ({ ...p, setting: 'EYE_ENT' })),
-  ...pedOrdersData.map((p) => ({ ...p, setting: 'PED' })),
-  ...obgynOrdersData.map((p) => ({ ...p, setting: 'OBGYN' })),
-  ...wardOrdersData.map((p) => ({ ...p, setting: 'WARD' })),
-];
-const SETTING_TABS = [
-  { id: 'ER', label: `ER (${erOrdersData.length})`, icon: Siren, activeCls: 'bg-rose-600 text-white' },
-  { id: 'EYE_ENT', label: `Eye/ENT (${specialtyOrdersData.length})`, icon: Eye, activeCls: 'bg-violet-600 text-white' },
-  { id: 'PED', label: `กุมาร (${pedOrdersData.length})`, icon: Baby, activeCls: 'bg-sky-600 text-white' },
-  { id: 'OBGYN', label: `สูติฯ (${obgynOrdersData.length})`, icon: HeartHandshake, activeCls: 'bg-fuchsia-600 text-white' },
-  { id: 'WARD', label: `Ward (${wardOrdersData.length})`, icon: BedDouble, activeCls: 'bg-teal-600 text-white' },
-  { id: 'ALL', label: `ทั้งหมด (${ALL_PROTOCOLS.length})`, icon: null, activeCls: 'bg-slate-800 text-white' },
-];
-const PILL_ACTIVE_CLS = {
-  ER: 'bg-rose-600 text-white border-rose-600',
-  EYE_ENT: 'bg-violet-600 text-white border-violet-600',
-  PED: 'bg-sky-600 text-white border-sky-600',
-  OBGYN: 'bg-fuchsia-600 text-white border-fuchsia-600',
-  WARD: 'bg-teal-600 text-white border-teal-600',
-};
 
 export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, showToast }) {
   const [settingFilter, setSettingFilter] = useState('ER');
   const [query, setQuery] = useState('');
-  const [selectedId, setSelectedId] = useState(erOrdersData[0].id);
+  const [selectedId, setSelectedId] = useState(DEFAULT_PROTOCOL_ID);
+  const [aclsView, setAclsView] = useState('order'); // 'order' | 'algorithm'
   const [checkedKeys, setCheckedKeys] = useState({});
   const [targetCaseId, setTargetCaseId] = useState(cases[0]?.id || '');
   const [pendingAllergyConfirm, setPendingAllergyConfirm] = useState(null);
@@ -46,12 +21,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   const visibleProtocols = useMemo(() => {
     const q = query.trim().toLowerCase();
     return ALL_PROTOCOLS.filter((p) => {
-      if (settingFilter !== 'ALL' && p.setting !== settingFilter) return false;
+      if (settingFilter === 'ACLS') {
+        if (!ACLS_PROTOCOL_IDS.includes(p.id)) return false;
+      } else if (settingFilter !== 'ALL' && p.setting !== settingFilter) {
+        return false;
+      }
       if (!q) return true;
       return `${p.title} ${p.subtitle} ${p.source_note || ''} ${p.evidence_basis || ''} ${(p.key_labs || []).join(' ')} ${(p.pediatric_dose_caution || []).join(' ')}`.toLowerCase().includes(q);
     });
   }, [settingFilter, query]);
+
   const protocol = useMemo(() => visibleProtocols.find((p) => p.id === selectedId) || visibleProtocols[0] || ALL_PROTOCOLS[0], [visibleProtocols, selectedId]);
+  const isAclsProtocol = ACLS_PROTOCOL_IDS.includes(protocol.id);
   const effectiveTargetCaseId = useMemo(() => (cases.some((c) => c.id === targetCaseId) ? targetCaseId : cases[0]?.id || ''), [cases, targetCaseId]);
   const targetCase = useMemo(() => cases.find((c) => c.id === effectiveTargetCaseId) || null, [cases, effectiveTargetCaseId]);
 
@@ -76,9 +57,16 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   const handleSwitchSetting = (next) => {
     setSettingFilter(next);
     setPendingAllergyConfirm(null);
+    if (next === 'ACLS') {
+      setSelectedId('er-cardiac-arrest');
+      setAclsView('algorithm');
+      return;
+    }
+    setAclsView('order');
     const first = ALL_PROTOCOLS.find((p) => next === 'ALL' || p.setting === next);
     if (first) setSelectedId(first.id);
   };
+
   const toggleItem = (catKey, idx) => {
     setCheckedKeys((prev) => ({ ...prev, [`${protocol.id}:${catKey}:${idx}`]: !prev[`${protocol.id}:${catKey}:${idx}`] }));
     setPendingAllergyConfirm(null);
@@ -109,8 +97,8 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
-          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Pediatric/Fetal Caution, แจ้งเตือนแพ้ยา และค่า CrCl ประจำเคส</p>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS 2025 • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
+          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS Algorithms, Pediatric Caution, แจ้งเตือนแพ้ยา &amp; CrCl</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
           {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
@@ -124,73 +112,79 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Gustilo, Open fracture, Glaucoma, SSNHL, Epistaxis, Croup, Preeclampsia, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Arrest, Tachyarrhythmia, Bradycardia, Gustilo, Glaucoma, SSNHL, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
-            <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
+            <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); if (!ACLS_PROTOCOL_IDS.includes(p.id)) setAclsView('order'); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
               {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting}]</span>}
+              {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[ACLS 2025]</span>}
               {p.title}
             </button>
           ))}
         </div>
       </div>
 
-      <ErQuickWorkupBanner protocol={protocol} />
-      {protocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
-      {protocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
-
-      <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-bold text-slate-800">{protocol.title}</span>
-            <span className="px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-mono">{protocol.verification_status}</span>
-            <button type="button" onClick={() => selectAllCurrent(true)} className="text-xs font-semibold text-teal-700 hover:underline ml-1">เลือกทั้งหมด</button>
-            <button type="button" onClick={() => selectAllCurrent(false)} className="text-xs font-medium text-slate-500 hover:underline">ล้างที่เลือก</button>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <button type="button" id="btn-copy-standing-draft" onClick={handleCopyDraft} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50">
-              <Copy className="w-3.5 h-3.5" /> Copy Draft ({flatSelectedItems.length})
-            </button>
-            <select aria-label="เลือกเคสปลายทาง" value={effectiveTargetCaseId} onChange={(e) => { setTargetCaseId(e.target.value); setPendingAllergyConfirm(null); }} className={`px-2.5 py-2 rounded-xl border border-slate-200 text-xs bg-white text-slate-700 max-w-[190px] ${privacyMask ? 'privacy-blur' : ''}`}>
-              {cases.length === 0 ? <option value="">ไม่มีเคส</option> : cases.map((c) => <option key={c.id} value={c.id}>{c.code} ({c.ward} B{c.bed})</option>)}
-            </select>
-            <button type="button" id="btn-send-to-ward" disabled={!effectiveTargetCaseId} onClick={() => handleSend(false)} className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 disabled:opacity-50 shadow-xs">
-              <Send className="w-3.5 h-3.5" /> Send to Ward Case
-            </button>
-          </div>
+      {isAclsProtocol && (
+        <div className="inline-flex rounded-xl bg-white border border-red-200 p-1 shadow-2xs gap-1">
+          <button type="button" id="acls-tab-order" onClick={() => setAclsView('order')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${aclsView === 'order' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100'}`}>
+            <ClipboardList className="w-3.5 h-3.5" /> Standing Order &amp; Checklist
+          </button>
+          <button type="button" id="acls-tab-algorithm" onClick={() => setAclsView('algorithm')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${aclsView === 'algorithm' ? 'bg-red-600 text-white shadow-2xs' : 'text-red-700 hover:bg-red-50'}`}>
+            <HeartPulse className="w-3.5 h-3.5" /> รูป ACLS 2025 Algorithm (AHA ล่าสุด)
+          </button>
         </div>
-        {(targetAllergies.length > 0 || targetRenal?.shortAlert) && (
-          <div className={`flex flex-wrap items-center gap-3 text-xs font-semibold ${privacyMask ? 'privacy-blur' : ''}`}>
-            {targetAllergies.length > 0 && (
-              <span className="inline-flex items-center gap-1 text-red-700">
-                <ShieldAlert className="w-3.5 h-3.5 shrink-0" /> เคส {targetCase?.code} แพ้ยา: {targetAllergies.join(', ')}
-              </span>
-            )}
-            {targetRenal?.shortAlert && (
-              <span className="inline-flex items-center gap-1 text-amber-800">
-                <AlertTriangle className="w-3.5 h-3.5 shrink-0" /> {targetRenal.badge} — ตรวจสอบขนาดยาปรับไตก่อนสั่ง
-              </span>
-            )}
-          </div>
-        )}
-        {pendingAllergyConfirm && (
-          <div className="rounded-xl bg-red-50 border border-red-300 p-3 space-y-2 text-xs text-red-900">
-            <div className="font-bold flex items-center gap-1.5 text-red-800">
-              <ShieldAlert className="w-4 h-4 text-red-600" /> ตรวจพบคำสั่งที่อาจตรงกับประวัติแพ้ยาของเคส {targetCase?.code}:
-            </div>
-            <ul className="list-disc pl-5 space-y-0.5">
-              {pendingAllergyConfirm.map((c, i) => <li key={i}><strong>{c.match.reason}</strong> — {c.item}</li>)}
-            </ul>
-            <div className="flex gap-2 pt-1">
-              <button type="button" onClick={() => setPendingAllergyConfirm(null)} className="px-3 py-1.5 rounded-lg bg-white border border-red-200 text-red-800 font-semibold">ยกเลิกเพื่อแก้ไข</button>
-              <button type="button" id="btn-confirm-allergy-override" onClick={() => handleSend(true)} className="px-3 py-1.5 rounded-lg bg-red-600 text-white font-semibold hover:bg-red-700">ยืนยันส่งเป็น Draft</button>
-            </div>
-          </div>
-        )}
-      </div>
+      )}
 
-      <StandingOrderChecklistGrid protocol={protocol} checkedKeys={checkedKeys} targetAllergies={targetAllergies} onToggleItem={toggleItem} />
+      {isAclsProtocol && aclsView === 'algorithm' ? (
+        <AclsAlgorithmPanel activeProtocolId={protocol.id} onSelectProtocol={(id) => { setSelectedId(id); setPendingAllergyConfirm(null); }} />
+      ) : (
+        <>
+          <ErQuickWorkupBanner protocol={protocol} />
+          {protocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
+          {protocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
+
+          <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-xs font-bold text-slate-800">{protocol.title}</span>
+                <span className="px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-mono">{protocol.verification_status}</span>
+                <button type="button" onClick={() => selectAllCurrent(true)} className="text-xs font-semibold text-teal-700 hover:underline ml-1">เลือกทั้งหมด</button>
+                <button type="button" onClick={() => selectAllCurrent(false)} className="text-xs font-medium text-slate-500 hover:underline">ล้างที่เลือก</button>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <button type="button" id="btn-copy-standing-draft" onClick={handleCopyDraft} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+                  <Copy className="w-3.5 h-3.5" /> Copy Draft ({flatSelectedItems.length})
+                </button>
+                <select aria-label="เลือกเคสปลายทาง" value={effectiveTargetCaseId} onChange={(e) => { setTargetCaseId(e.target.value); setPendingAllergyConfirm(null); }} className={`px-2.5 py-2 rounded-xl border border-slate-200 text-xs bg-white text-slate-700 max-w-[190px] ${privacyMask ? 'privacy-blur' : ''}`}>
+                  {cases.length === 0 ? <option value="">ไม่มีเคส</option> : cases.map((c) => <option key={c.id} value={c.id}>{c.code} ({c.ward} B{c.bed})</option>)}
+                </select>
+                <button type="button" id="btn-send-to-ward" disabled={!effectiveTargetCaseId} onClick={() => handleSend(false)} className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 disabled:opacity-50 shadow-xs">
+                  <Send className="w-3.5 h-3.5" /> Send to Ward Case
+                </button>
+              </div>
+            </div>
+            {(targetAllergies.length > 0 || targetRenal?.shortAlert) && (
+              <div className={`flex flex-wrap items-center gap-3 text-xs font-semibold ${privacyMask ? 'privacy-blur' : ''}`}>
+                {targetAllergies.length > 0 && <span className="inline-flex items-center gap-1 text-red-700"><ShieldAlert className="w-3.5 h-3.5 shrink-0" /> เคส {targetCase?.code} แพ้ยา: {targetAllergies.join(', ')}</span>}
+                {targetRenal?.shortAlert && <span className="inline-flex items-center gap-1 text-amber-800"><AlertTriangle className="w-3.5 h-3.5 shrink-0" /> {targetRenal.badge} — ตรวจสอบขนาดยาปรับไตก่อนสั่ง</span>}
+              </div>
+            )}
+            {pendingAllergyConfirm && (
+              <div className="rounded-xl bg-red-50 border border-red-300 p-3 space-y-2 text-xs text-red-900">
+                <div className="font-bold flex items-center gap-1.5 text-red-800"><ShieldAlert className="w-4 h-4 text-red-600" /> ตรวจพบคำสั่งที่อาจตรงกับประวัติแพ้ยาของเคส {targetCase?.code}:</div>
+                <ul className="list-disc pl-5 space-y-0.5">{pendingAllergyConfirm.map((c, i) => <li key={i}><strong>{c.match.reason}</strong> — {c.item}</li>)}</ul>
+                <div className="flex gap-2 pt-1">
+                  <button type="button" onClick={() => setPendingAllergyConfirm(null)} className="px-3 py-1.5 rounded-lg bg-white border border-red-200 text-red-800 font-semibold">ยกเลิกเพื่อแก้ไข</button>
+                  <button type="button" id="btn-confirm-allergy-override" onClick={() => handleSend(true)} className="px-3 py-1.5 rounded-lg bg-red-600 text-white font-semibold hover:bg-red-700">ยืนยันส่งเป็น Draft</button>
+                </div>
+              </div>
+            )}
+          </div>
+
+          <StandingOrderChecklistGrid protocol={protocol} checkedKeys={checkedKeys} targetAllergies={targetAllergies} onToggleItem={toggleItem} />
+        </>
+      )}
     </section>
   );
 }

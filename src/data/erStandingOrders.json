@@ -517,6 +517,66 @@
     ]
   },
   {
+    "id": "er-cardiac-arrest",
+    "setting": "ER",
+    "triage_hint": "ESI 1 — CODE BLUE (AHA 2025 ACLS)",
+    "title": "Adult Cardiac Arrest (AHA 2025 ACLS — VF/pVT & Asystole/PEA)",
+    "subtitle": "High-Quality CPR • Shock 200 J Biphasic • Epinephrine 1 mg IV/IO • Amiodarone / Lidocaine • 5 H's & 5 T's",
+    "evidence_basis": "2025 AHA Guidelines for CPR and ECC (Advanced Life Support — Circulation 2025) & 2025 PALS",
+    "source_note": "GoodNotes/MDCU/Y5/TheHeart/CPG/ACLS AHA 2025.pdf & ACLS 2025.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เริ่ม High-Quality CPR ทันที (กดลึก 5–6 ซม., เร็ว 100–120/นาที, ปล่อยอกคืนตัวสุด, ลดช่วงหยุดกด, เปลี่ยนคนกดทุก 2 นาที, 30:2 หากยังไม่ใส่ท่อช่วยหายใจ) + ติด Defibrillator pads ประเมิน Rhythm ภายใน <10 วินาที!",
+      "แยก Shockable (VF / Pulseless VT) → ช็อกทันที 200 J Biphasic (ไต่ 200→300→360 J) vs Non-shockable (Asystole / PEA) → เช็ก Flat-line protocol (เช็กสาย, เปลี่ยน lead, เพิ่ม amplitude) + ฉีด Epinephrine 1 mg IV/IO ASAP!",
+      "AHA 2025 Update: เปิด IV access เป็น First-line (IO เป็นทางเลือก; Central line เป็นทางเลือกสุดท้าย; **ตัดการให้ยาทางท่อช่วยหายใจ [ET route] ออกจากแนวทางปี 2025 แล้ว!**)"
+    ],
+    "key_labs": [
+      "Continuous Waveform Capnography (ETCO2 เป้าหมาย >10 mmHg ระหว่าง CPR; หากพุ่งขึ้นกะทันหันบ่งชี้ ROSC!)",
+      "Point-of-Care Bedside Labs & Echo (ห้ามขัดจังหวะ CPR!): DTX STAT, VBG/ABG + Potassium + Lactate + Hct/Hb, Bedside Echo/Lung U/S (หา Tamponade/Tension PTX/PE) ทำเฉพาะช่วง Rhythm check <10 วินาที!",
+      "หลัง ROSC: 12-lead EKG STAT (คัดกรอง STEMI → PCI), Electrolytes, Troponin, CXR, ABG"
+    ],
+    "pediatric_dose_caution": [
+      "AHA 2025 PALS Cardiac Arrest: 2 rescuers ใช้ 15:2 (1 rescuer 30:2); เมื่อใส่ Advanced airway ช่วยหายใจ 1 ครั้งทุก 2–3 วินาที (20–30/นาที) ไม่ต้องหยุดกดหน้าอก!",
+      "Pediatric Defibrillation (VF/pVT): เข็มแรก 2 J/kg → เข็มสอง 4 J/kg → ถัดไป ≥4 J/kg (สูงสุด 10 J/kg หรือขนาดผู้ใหญ่)",
+      "Pediatric Drugs: Epinephrine 0.01 mg/kg (0.1 mL/kg ของ 1:10,000) IV/IO q3–5min (max 1 mg) | Amiodarone 5 mg/kg IV/IO bolus (max 300 mg, ซ้ำได้ถึง 3 ครั้ง) หรือ Lidocaine 1 mg/kg IV/IO"
+    ],
+    "quick_reference": [
+      "Shockable (VF/pVT): Shock 1 (200 J) → CPR 2 min + IV/IO → Shock 2 → CPR 2 min + Epinephrine 1 mg q3–5min → Shock 3 → CPR 2 min + Amiodarone 300 mg (ครั้งที่สอง 150 mg) หรือ Lidocaine 1–1.5 mg/kg (ครั้งที่สอง 0.5–0.75 mg/kg, max 3 mg/kg)",
+      "Refractory VF/pVT (≥3 shocks): ตรวจสอบการติดแผ่น Pad และคุณภาพ CPR; พิจารณา Vector Change (เปลี่ยนเป็น Antero-Posterior) หรือ Double Sequential External Defibrillation (DSED) ตามดุลพินิจ/แนวทาง รพ.",
+      "Non-shockable (Asystole/PEA): CPR 2 min + IV/IO + Epinephrine 1 mg IV/IO เร็วที่สุด (ASAP) ทุก 3–5 นาที + ไล่แก้ 5 H's (Hypovolemia, Hypoxia, H+ Acidosis, Hypo/Hyperkalemia, Hypothermia) & 5 T's (Tension PTX, Tamponade, Toxins, Thrombosis Pulmonary/Coronary)",
+      "AHA 2025 ไม่แนะนำให้ใช้ Routine Vasopressin, High-dose Epinephrine, Routine Calcium, Sodium Bicarbonate หรือ Magnesium (เก็บ Ca/NaHCO3 ไว้เฉพาะ Hyperkalemia/Toxic ingestion และ MgSO4 ไว้เฉพาะ Torsades de Pointes!)"
+    ],
+    "review_highlights": [
+      "อัปเดตตาม AHA 2025 ACLS: ยืนยันการตัด ET drug route ออก, เน้น IV access ก่อน IO, และตรวจสอบพลังงาน Biphasic Defibrillator ของแต่ละยี่ห้อใน ER (200 J → 300 J → 360 J) รวมถึงโปรโตคอล Vector Change / DSED ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "บันทึกเวลา Code Blue, จับเวลา CPR cycle ทุก 2 นาที + เปลี่ยนคนกดหน้าอกทุก 2 นาที (เช็กชีพจรและ Rhythm <10 วินาที)",
+        "ติด Continuous Waveform Capnography (ETCO2 >10 mmHg = คุณภาพ CPR ดี; ถ้า <10 ให้ปรับการกดหน้าอก) และ Arterial line DBP >25–30 mmHg หากมี"
+      ],
+      "investigations": [
+        "ประเมิน 5 H's & 5 T's ทันที: DTX STAT, Point-of-care VBG/ABG (pH, K+, Lactate, Hb/Hct), Bedside POCUS (ทำเฉพาะช่วงเช็กจังหวะไม่ให้ขัดจังหวะ CPR!)",
+        "หลัง ROSC: 12-lead EKG STAT (R/O STEMI), CBC, BUN/Cr, Electrolytes, Troponin, CXR, ABG"
+      ],
+      "fluids_diet": [
+        "เปิด IV access ขนาดใหญ่ (First-line) หรือ IO access (Alternative) ทันที — ห้ามให้ยาทาง ET tube (ตัดออกใน AHA 2025!)",
+        "ให้ Crystalloid bolus หากสงสัย Hypovolemia; ช่วยหายใจด้วย BVM + O2 100% (30:2) หรือ Advanced airway (1 breath q6s = 10/min, ห้าม Hyperventilate!)"
+      ],
+      "medications": [
+        "Epinephrine 1 mg IV/IO push + NSS 20 mL flush ยกแขนสูง ทุก 3–5 นาที (Asystole/PEA ให้ ASAP; VF/pVT ให้หลัง Shock ครั้งที่ 2)",
+        "Refractory VF/pVT (หลัง Shock ครั้งที่ 3): Amiodarone 300 mg IV/IO bolus (ครั้งที่ 2: 150 mg) — หรือ Lidocaine (preservative-free) 1–1.5 mg/kg IV/IO (ครั้งที่ 2: 0.5–0.75 mg/kg, max 3 mg/kg)",
+        "เฉพาะข้อบ่งชี้จำเพาะ (ห้ามให้ Routine!): Hyperkalemia / CCB overdose → 10% Calcium Gluconate/Chloride + NaHCO3; Torsades de Pointes → MgSO4 1–2 g IV; สงสัย Opioid overdose → Naloxone",
+        "เมื่อได้ ROSC: ย้ายเข้า Post-Cardiac Arrest Care (คุม SpO2 92–98%, ETCO2 35–45 mmHg, SBP ≥90 / MAP ≥65 mmHg, 12-lead EKG → PCI หาก STEMI, Temperature control ป้องกันไข้)"
+      ],
+      "red_flags": [
+        "ห้ามหยุดกดหน้าอกนานเกิน 10 วินาที (รวมถึงขณะใส่ท่อช่วยหายใจหรือทำ POCUS!) และห้ามบีบช่วยหายใจเร็วเกินไป (Hyperventilation ลด Venous return!)",
+        "ไม่แนะนำ Head-up CPR และไม่แนะนำให้ Routine Calcium / Sodium Bicarbonate / Magnesium / Vasopressin ใน Cardiac arrest ทั่วไป (AHA 2025)",
+        "Asystole ที่จอมอนิเตอร์ → ทำ Flat-line protocol เสมอ (เช็กสายติดแน่น, เปลี่ยน Lead, เพิ่ม Gain) เพื่อไม่ให้พลาด Fine VF!"
+      ]
+    }
+  },
+  {
     "id": "er-tachyarrhythmia",
     "setting": "ER",
     "triage_hint": "ESI 1–2 (ACLS Tachycardia)",
@@ -559,6 +619,12 @@
     "source_note": "Y5/TheHeart/CPG/ACLS AHA 2025.pdf & 10 Brady-Tachycardia",
     "review_highlights": [
       "ตรวจสอบพลังงานเริ่มต้น Synchronized Cardioversion ตามชนิดเครื่อง Defibrillator (Biphasic) และยา Rate control ที่เลือกใช้ใน HFrEF ของ รพ."
+    ],
+    "quick_reference": [
+      "AHA 2025 Synchronized Cardioversion (Sedate ก่อนหากทำได้ — Fentanyl 1–2 mcg/kg IV / Midazolam / Diazepam): Atrial Fibrillation & Atrial Flutter = 200 J | Narrow-complex Tachycardia & Monomorphic VT = 100 J",
+      "Polymorphic VT → Unsynchronized High-Energy Defibrillation ทันที! (Long QT → IV MgSO4 + แก้ Hypo-K, เลี่ยงยาที่ยืด QT; Normal QT → หา Ischemia/PCI + Lidocaine/Amiodarone/Beta-blocker)",
+      "Adenosine IV (access เหนือกระบังลม + NSS flush ทันที): 6 mg → 12 mg (ใช้ใน Regular Narrow SVT หรือ Regular Monomorphic WCT — ห้ามใช้ใน Irregular WCT / Pre-excited AF!)",
+      "Antiarrhythmic Infusions (Stable Wide-QRS): Amiodarone 150 mg IV over 10 min → 1 mg/min × 6 hr หรือ Procainamide 20–50 mg/min (max 17 mg/kg, เลี่ยงใน Prolonged QT/CHF)"
     ]
   },
   {
@@ -604,6 +670,11 @@
     "source_note": "Y5/TheHeart/CPG/ACLS AHA 2025.pdf & Y5/TheHeart/2025 PALS.pdf",
     "review_highlights": [
       "AHA ACLS 2025 ใช้ Atropine 1 mg IV q3–5min (max 3 mg) — ตรวจสอบสูตรผสม Epinephrine/Dopamine infusion และแนวทาง Transcutaneous Pacing (TCP) ของ ER"
+    ],
+    "quick_reference": [
+      "AHA 2025 Atropine: First dose 1 mg IV bolus ซ้ำได้ทุก 3–5 นาที (Max total dose 3 mg) — ห้ามล่าช้าใน 2nd-degree Mobitz II / 3rd-degree AV block ให้เตรียม TCP/Infusion ทันที!",
+      "Transcutaneous Pacing (TCP — Sedate ก่อนด้วย Fentanyl 1–2 mcg/kg / Midazolam): เปิดโหมด PACE → ตั้ง HR 60–80/min → ไต่ Output (mA) จนได้ Electrical Capture แล้วเพิ่มอีก 10% → ยืนยัน Mechanical Capture (คลำชีพจร Femoral/Carotid!)",
+      "Chronotropic Infusion: Dopamine 5–20 mcg/kg/min IV หรือ Epinephrine 2–10 mcg/min IV titrate ตามการตอบสนอง + ประสาน Transvenous Pacing เมื่อเสถียร"
     ]
   },
   {

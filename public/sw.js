@@ -1,5 +1,14 @@
-const CACHE_NAME = 'extern-desk-v2';
-const APP_SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg', '/icon-maskable.svg'];
+const CACHE_NAME = 'extern-desk-v3';
+const APP_SHELL = [
+  '/',
+  '/index.html',
+  '/manifest.webmanifest',
+  '/icon.svg',
+  '/icon-maskable.svg',
+  '/acls/acls-2025-arrest.webp',
+  '/acls/acls-2025-tachycardia.webp',
+  '/acls/acls-2025-bradycardia.webp',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

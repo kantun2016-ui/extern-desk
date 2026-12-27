@@ -1024,5 +1024,56 @@
         "ผู้ป่วย **Oliguria/Anuria/AKI** หรือ **TPP** -> เสี่ยง **Life-threatening Rebound Hyperkalemia!** ห้ามสั่ง KCl ต่อเนื่องแบบไม่เช็ก Urine output และ Serial K+!"
       ]
     }
+  },
+  {
+    "id": "pleural-effusion-ward",
+    "setting": "MED",
+    "title": "Pleural Effusion — Light's Criteria, TB Pleuritis & Empyema (BTS 2023)",
+    "subtitle": "แยก Transudate vs Exudate (Light's + Albumin Gradient), เกณฑ์ ADA >=40 (TB) & เกณฑ์ใส่ ICD ใน Complicated Parapneumonic/Empyema",
+    "evidence_basis": "BTS Guideline for Pleural Disease (Thorax 2023) & ATS/STS/STR Parapneumonic Effusion Guidelines",
+    "source_note": "Y4/MED/Lecture/-20.3 Pleural Effusion Senior.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมิน Respiratory Distress & Red Flags ก่อนเจาะปอด**: หากมี Dyspnea รุนแรง/SpO2 ตก/Mediastinal shift → พิจารณา **Ultrasound-guided Therapeutic Thoracentesis** (ระวัง Re-expansion pulmonary edema: ไม่ควรดูดเกิน **1–1.5 L** ในครั้งเดียว หรือหยุดทันทีหากไอ/เจ็บหน้าอกแน่น!)",
+      "**แยก Exudate vs Transudate ด้วย Light's Criteria** (เข้าเกณฑ์เพียง **>=1 ข้อ** = Exudate; Sensitivity 98%): 1) **PF/Serum Protein > 0.5**, 2) **PF/Serum LDH > 0.6**, 3) **PF LDH > 2/3 ULN ของ Serum LDH** — *ข้อควรระวัง:* หากผู้ป่วย CHF/Cirrhosis ได้ยาขับปัสสาวะแล้วเข้าเกณฑ์ Exudate (Pseudo-exudate) ให้เช็ก **Serum–PF Albumin gradient > 1.2 g/dL** (หรือ Serum–PF Protein > 3.1 g/dL) เพื่อยืนยัน Transudate!",
+      "**เกณฑ์ใส่สายระบายทรวงอก (ICD / Small-bore Chest Drain) ใน Parapneumonic Effusion / Empyema**: **Frank pus (หนองข้น)**, **Positive Gram stain หรือ Culture**, **Pleural fluid pH < 7.20** (วัดด้วย Blood gas analyzer!), **Pleural fluid Glucose < 40–60 mg/dL**, **PF LDH > 1,000 U/L** หรือมี **Loculated effusion**!"
+    ],
+    "key_labs": [
+      "เจาะเลือดคู่กันในวันเดียวกับเจาะปอด: **Serum Total Protein, Serum Albumin, Serum LDH, Serum Glucose**, CBC, BUN/Cr, Coagulogram (INR/Platelet ก่อนหัตถการ)",
+      "ส่งตรวจ **Pleural Fluid Panel** ครบชุด: Cell count & Diff, Total Protein, Albumin, LDH, Glucose, **pH (ใส่ Heparinized ABG syringe แช่น้ำแข็งส่งทันทีหากสงสัย Parapneumonic!)**, Gram stain + Aerobic/Anaerobic culture (หยอดขวด Hemoculture เพิ่ม yield!), AFB stain + TB culture + **GeneXpert MTB/RIF**, **Pleural ADA (cut-off TB >= 40 U/L)** และ **Cytology (ส่งอย่างน้อย 50–60 mL หากสงสัยมะเร็ง)**",
+      "Imaging: **CXR (PA + Lateral)** ± **Bedside Chest Ultrasound** (แม่นยำกว่า CXR ในการตรวจน้ำปริมาณน้อย, ดู Septation/Loculation และนำทางเจาะปอดลด Pneumothorax!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **Cut-off ของ Pleural Fluid ADA** และนโยบายส่งตรวจ **GeneXpert / Cytology / Chylothorax (TG > 110 mg/dL)** ของห้องปฏิบัติการ รพ. (ในบริบทไทยที่มี TB ชุกสูง Exudate + Lymphocyte predominant + ADA >= 40 U/L มีความจำเพาะสูงต่อ TB Pleuritis)",
+      "ตรวจสอบแนวทาง **Intrapleural Fibrinolytic (tPA + DNase)** และการปรึกษา **CVT Surgery (VATS decortication)** ของ รพ. ในเคส Loculated Empyema ที่ไม่ตอบสนองต่อ ICD + IV Antibiotic ภายใน 48–72 ชม."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q2–4h (q15–30min หลัง Thoracentesis/ใส่ ICD นาน 2 ชม. เฝ้าระวัง Pneumothorax, Hemothorax และ Re-expansion pulmonary edema!)",
+        "กรณีคา ICD: บันทึกปริมาณและลักษณะน้ำ/หนองที่ออกต่อวัน, เช็ก Air leak / Fluctuation ในขวด และประเมินไข้ + อาการเหนื่อยทุกวัน"
+      ],
+      "investigations": [
+        "เจาะ Paired Serum (Protein, Albumin, LDH, Glucose) + CBC, BUN/Cr, Coagulogram ก่อนทำ Diagnostic Thoracentesis",
+        "ส่ง Pleural Fluid: Cell count/diff, Protein, Albumin, LDH, Glucose, pH (heparinized syringe), Gram stain/C/S (+ Hemoculture bottle), AFB/TB C/S/GeneXpert, **ADA**, Cytology (± Triglyceride หากน้ำขุ่นคล้ายน้ำนมสงสัย Chylothorax)",
+        "Bedside Chest Ultrasound นำทางเจาะปอด และส่ง CXR ซ้ำหลังใส่ ICD หรือหากมีอาการเจ็บหน้าอก/เหนื่อยหลัง Thoracentesis (± CT Chest with Contrast หากสงสัย Empyema/Malignancy)",
+        "Consult **Pulmonology / CVT Surgery** หากเป็น Loculated empyema, ไม่ตอบสนองต่อ ICD, สงสัย Malignant effusion (วางแผน Pleurodesis/IPC) หรือ Undiagnosed exudate (Pleural biopsy/Thoracoscopy)"
+      ],
+      "fluids_diet": [
+        "กรณี Transudate (CHF / Cirrhosis / Nephrotic syndrome): **Low-salt diet (< 2 g Na/day)** ± จำกัดน้ำ + รักษาโรคต้นเหตุด้วย Diuretics (ไม่ต้องเจาะปอดทุกรายหาก Bilateral สมมาตรและลักษณะเข้ากับ CHF ชัดเจน!)",
+        "กรณี Parapneumonic / Empyema: High-protein nutrition support + IV hydration ตามสถานะสารน้ำ (NPO เฉพาะกรณีเตรียมผ่าตัด VATS/Decortication)"
+      ],
+      "medications": [
+        "กรณี **Parapneumonic Effusion / Empyema (Community-acquired)**: เริ่ม **Empiric IV Broad-Spectrum ATB คลุม Anaerobes** ทันที เช่น **Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h** หรือ **Ampicillin-Sulbactam 3 g IV q6h** (กรณี Hospital-acquired: คลุม MRSA + *Pseudomonas* เช่น Piperacillin-Tazobactam / Cefepime + Metronidazole + Vancomycin ตาม antibiogram รพ. — นานอย่างน้อย 2–6 สัปดาห์!)",
+        "กรณี **TB Pleuritis** (Lymphocytic exudate + ADA >= 40 U/L / AFB-PCR บวก): เริ่มสูตรยารักษาวัณโรคมาตรฐาน **2IRZE / 4IR** (เช็ก Baseline LFT, HIV, ตาบอดสี และปรับขนาดตามน้ำหนัก!)",
+        "กรณี **Transudate จาก CHF / Cirrhosis**: ปรับเพิ่มยาขับปัสสาวะ (เช่น Furosemide ± Spironolactone) และติดตาม BUN/Cr + Electrolytes",
+        "Analgesia ก่อนและหลังใส่ ICD (เช่น Local 1–2% Lidocaine + Oral/IV Paracetamol หรือ Opioid ขนาดต่ำตามความปวด)"
+      ],
+      "red_flags": [
+        "หลัง Thoracentesis เกิด **ไอถี่ แน่นหน้าอก เหนื่อยหอบเฉียบพลัน SpO2 ตก** -> สงสัย **Iatrogenic Pneumothorax** หรือ **Re-expansion Pulmonary Edema!** หยุดดูดทันที ให้ออกซิเจน + CXR STAT!",
+        "เจาะได้ **หนองข้น (Frank pus)** หรือผล **PF pH < 7.20 / Glucose < 40 mg/dL / Gram stain บวก** -> **Complicated Parapneumonic Effusion / Empyema!** ต้องรีบใส่ **ICD ระบายทันที** (Antibiotic อย่างเดียวไม่หาย!)",
+        "เจาะได้เลือดสด (**Pleural Hct > 50% ของ Peripheral Hct**) -> **Hemothorax!** ใส่ Large-bore ICD + ปรึกษา CVT Surgery ทันที!"
+      ]
+    }
   }
 ]

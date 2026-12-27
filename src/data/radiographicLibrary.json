@@ -1,0 +1,223 @@
+[
+  {
+    "id": "ortho-avn-femoral-head-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray (Pelvis AP)",
+    "diagnosis": "Avascular Necrosis (Osteonecrosis) of Femoral Head — Post-Collapse",
+    "image": "/radiology/ortho-avn-femoral-head-xray.webp",
+    "findings": [
+      "Femoral head flattening / collapse (loss of sphericity) บริเวณ weight-bearing dome (Ficat/ARCO Stage III–IV)",
+      "Patchy subchondral sclerosis สลับ lucency และอาจพบ Crescent sign (subchondral fracture line)",
+      "ระยะท้าย (Stage IV) พบ Joint space narrowing และ Secondary osteoarthritis ของข้อสะโพก"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis.pdf"
+  },
+  {
+    "id": "ortho-avn-femoral-head-mri",
+    "ward": "ORTHO",
+    "modality": "MRI Hip (Coronal T1)",
+    "diagnosis": "Bilateral Avascular Necrosis (Osteonecrosis) of Femoral Head — Early / Pre-Collapse",
+    "image": "/radiology/ortho-avn-femoral-head-mri.webp",
+    "findings": [
+      "MRI มีความไวสูงสุด (> 95%) ในระยะแรก (Pre-collapse / Plain X-ray ปกติ) และใช้คัดกรองสะโพกอีกข้างที่ยังไม่ปวด",
+      "พบ Subchondral geographic low-signal-intensity band บน T1W (และ Double-line sign บน T2W) ล้อมรอบ necrotic marrow",
+      "มักพบประวัติเสี่ยง Steroid, แอลกอฮอล์ หรือโรค SLE (ระยะก่อนทรุดยังพิจารณา Core decompression เพื่อชะลอการทรุดได้)"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis Case.pdf"
+  },
+  {
+    "id": "ortho-oa-knee",
+    "ward": "ORTHO",
+    "modality": "X-ray Knee (Standing AP & Lat)",
+    "diagnosis": "Osteoarthritis (OA) of Knee — Valgus / Lateral Compartment Disease",
+    "image": "/radiology/ortho-oa-knee.webp",
+    "findings": [
+      "Asymmetric joint space narrowing (เคสนี้แคบชัดที่ lateral compartment ร่วมกับ valgus deformity; Kellgren-Lawrence Grade 3–4)",
+      "Marginal osteophytes (กระดูกงอกขอบข้อ), Subchondral sclerosis และ Subchondral cysts (หลัก LOSS)",
+      "Cut-off/เทคนิค: ควรถ่าย Standing weight-bearing film (normal tibiofemoral joint space ~3–5 mm) เพื่อประเมินช่องข้อและ mechanical alignment"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis Case.pdf"
+  },
+  {
+    "id": "med-mitral-stenosis-cxr",
+    "ward": "MED",
+    "modality": "CXR (PA & Lateral)",
+    "diagnosis": "Mitral Stenosis (Left Atrial Enlargement)",
+    "image": "/radiology/med-mitral-stenosis-cxr.webp",
+    "findings": [
+      "Double density sign ด้านขวาของเงาหัวใจ (ลูกศรหนา) จาก Left atrium โต (Cut-off: ขอบซ้ายของ LA ห่างจาก mid-left main bronchus > 7 cm)",
+      "Straightening of left heart border / 4th mogul จาก Left atrial appendage โปร่งนูน (ลูกศรบาง) และมุม Carina กางออก (> 90°)",
+      "ภาพด้านข้าง (Lateral) พบเงาหัวใจด้านหลังโป่งเบียดหลอดอาหาร / Retrocardiac space แคบลง"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf"
+  },
+  {
+    "id": "med-pericardial-effusion-cxr",
+    "ward": "MED",
+    "modality": "CXR (PA Upright)",
+    "diagnosis": "Large Pericardial Effusion (\"Water-Bottle Heart\")",
+    "image": "/radiology/med-pericardial-effusion-cxr.webp",
+    "findings": [
+      "เงาหัวใจโตสมมาตรทรงขวดน้ำ/ลูกแพร์ (Globular / Water-bottle silhouette; Cut-off Cardiomegaly บน PA CXR: CTR > 0.50; มักเห็นชัดเมื่อมีน้ำ > 200–250 mL)",
+      "เนื้อปอดทั้งสองข้างใส (Clear lung fields) ไม่มีภาวะน้ำท่วมปอดเด่นชัด ต่างจาก Cardiogenic pulmonary edema",
+      "ต้องรีบยืนยันด้วย Bedside Echocardiogram (Large effusion > 20 mm ใน diastole) และคัดกรอง Cardiac Tamponade"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf"
+  },
+  {
+    "id": "obgyn-ectopic-ring-of-fire-us",
+    "ward": "OBGYN",
+    "modality": "TVUS + Color Doppler",
+    "diagnosis": "Tubal Ectopic Pregnancy (\"Ring of Fire\" Sign)",
+    "image": "/radiology/obgyn-ectopic-ring-of-fire-us.webp",
+    "findings": [
+      "พบ Adnexal mass / Extrauterine gestational sac แยกตัวออกจากรังไข่ ร่วมกับโพรงมดลูกว่างเปล่า (Cut-off Discriminatory zone: TVUS ควรเห็น IUP เมื่อ β-hCG > 1,500–3,500 mIU/mL)",
+      "Color Doppler พบเลือดมาเลี้ยงรอบก้อนเป็นวงแหวนชัดเจน (\"Ring of Fire\" sign — ต้องแยกจาก Corpus luteum cyst)",
+      "หากพบ Free fluid ใน Cul-de-sac / Morison pouch ร่วมกับ BP ตก ให้สงสัย Ruptured ectopic pregnancy ทันที"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-ectopic_4.pdf"
+  },
+  {
+    "id": "obgyn-cs-scar-pregnancy-us",
+    "ward": "OBGYN",
+    "modality": "TVUS (Sagittal Uterus)",
+    "diagnosis": "Cesarean Section Scar Ectopic Pregnancy",
+    "image": "/radiology/obgyn-cs-scar-pregnancy-us.webp",
+    "findings": [
+      "Gestational sac ฝังตัวต่ำที่ตำแหน่งแผลผ่าตัดคลอดเดิม (Anterior lower uterine segment) ขณะที่โพรงมดลูกและ cervical canal ว่างเปล่า",
+      "Cut-off: Residual myometrial thickness ด้านหน้าระหว่างถุงการตั้งครรภ์กับกระเพาะปัสสาวะบางมาก (< 2–3 mm หรือหายไป) + ถุงโป่งยื่นออกด้านหน้า",
+      "Negative sliding organs sign (ถุงไม่เลื่อนเมื่อกดหัวตรวจ) — เสี่ยงมดลูกแตกและตกเลือดรุนแรง ห้ามขูดมดลูกแบบ Blind D&C!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-ectopic_4.pdf"
+  },
+  {
+    "id": "ped-tof-boot-heart-cxr",
+    "ward": "PED",
+    "modality": "CXR (PA Upright)",
+    "diagnosis": "Tetralogy of Fallot (TOF — \"Boot-Shaped Heart\")",
+    "image": "/radiology/ped-tof-boot-heart-cxr.webp",
+    "findings": [
+      "Boot-shaped heart (Coeur en sabot): ปลายหัวใจยกเชิดขึ้น (Upturned cardiac apex) จาก Right ventricular hypertrophy (RVH)",
+      "Concave main pulmonary artery segment (เว้าเข้าที่ขอบหัวใจซ้ายบน) จาก Pulmonary stenosis / hypoplasia",
+      "Decreased pulmonary vascularity (ปอดดำโปร่งกว่าปกติ) และอาจพบ Right-sided aortic arch ร่วมด้วย (~25%)"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf"
+  },
+  {
+    "id": "neonate-rds-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (Neonatal AP)",
+    "diagnosis": "Neonatal Respiratory Distress Syndrome (RDS / Hyaline Membrane Disease)",
+    "image": "/radiology/ped-neonatal-rds-cxr.webp",
+    "findings": [
+      "Low lung volume (Cut-off: ขอบกะบังลมอยู่สูงกว่าซี่โครงหลังคู่ที่ 7–8 / < 8 posterior ribs) จากภาวะขาด Surfactant ในทารกคลอดก่อนกำหนด",
+      "Diffuse bilateral fine reticulogranular (\"Ground-glass\") opacities ทั่วทั้งสองข้าง",
+      "พบ Air bronchograms ชัดเจน (ระยะรุนแรง Grade 4 จะขาวทึบทั้งปอดแบบ White-out lung จนมองไม่เห็นขอบหัวใจ)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+  },
+  {
+    "id": "neonate-ttnb-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (Neonatal AP)",
+    "diagnosis": "Transient Tachypnea of the Newborn (TTNB)",
+    "image": "/radiology/ped-ttnb-cxr.webp",
+    "findings": [
+      "Perihilar linear streaking แผ่ออกจากขั้วปอด (\"Sunburst\" appearance) จากการคั่งของน้ำในท่อน้ำเหลืองปอด",
+      "Fluid in the minor fissure (เส้นทึบแนวขวางชัดเจนที่ปอดขวา — ลูกศรสีขาว)",
+      "ปอดขยายตัวปกติถึงมาก (Mild hyperinflation: ซี่โครงหลัง >= 8–9 คู่ / กะบังลมแบน) มักดีขึ้นเองภายใน 24–72 ชม."
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+  },
+  {
+    "id": "neonate-pneumothorax-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (Neonatal AP)",
+    "diagnosis": "Neonatal Pneumothorax (Right Air Leak Syndrome)",
+    "image": "/radiology/ped-neonatal-pneumothorax-cxr.webp",
+    "findings": [
+      "Hyperlucent hemithorax ด้านขวาโดยไม่เห็น lung markings ที่ขอบปอดด้านนอก + เห็นเส้น Visceral pleural line ชัดเจน",
+      "ปอดข้างเดียวกันแฟบยุบเข้าหาขั้วปอด + กระบังลมด้านขวาแบนต่ำลง (Deep sulcus sign ในท่านอนหงาย)",
+      "หากมี Mediastinal shift ไปด้านตรงข้ามร่วมกับ BP/SpO2 ตก → Tension Pneumothorax ต้องทำ Needle thoracentesis / ICD ทันที!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+  },
+  {
+    "id": "neonate-cdh-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (Neonatal AP)",
+    "diagnosis": "Congenital Diaphragmatic Hernia (CDH — Left Bochdalek)",
+    "image": "/radiology/ped-cdh-cxr.webp",
+    "findings": [
+      "Multiple cystic / air-filled bowel loops เลื่อนขึ้นมาอยู่ในทรวงอกด้านซ้าย (และเห็นสาย OG tube วกขึ้นไปในอกซ้ายในภาพขวา)",
+      "Contralateral mediastinal shift (หัวใจและหลอดลมถูกดันไปด้านขวา) ร่วมกับปอดซ้ายเจริญไม่เต็มที่",
+      "Paucity of bowel gas ในช่องท้อง (Scaphoid abdomen) — ห้าม Bag-Mask Ventilation! ต้องรีบ Intubate + ใส่ OG tube decompression"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+  },
+  {
+    "id": "surg-pneumoperitoneum-cxr",
+    "ward": "SURG",
+    "modality": "CXR (PA Upright)",
+    "diagnosis": "Pneumoperitoneum (Perforated Hollow Viscus / Peptic Ulcer)",
+    "image": "/radiology/surg-pneumoperitoneum-cxr.webp",
+    "findings": [
+      "Crescentic free air under both hemidiaphragms (ลมรูปพระจันทร์เสี้ยวใต้กะบังลมขวาและซ้าย — เห็นชัดสุดใต้กะบังลมขวาเหนือเงาตับ; ตรวจจับลมได้ตั้งแต่ ~1–2 mL)",
+      "เทคนิค: ต้องจัดท่ายืน (Upright CXR) หรือท่านอนตะแคงซ้าย (Left lateral decubitus) นานอย่างน้อย 5–10 นาทีเพื่อให้ลมลอยขึ้น",
+      "เป็นภาวะฉุกเฉินทางศัลยกรรม (Perforated peptic ulcer / hollow viscus) → NPO + IV fluid + IV ATB + Consult Surgery STAT!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Stomach  4yr Dudsadee copy.pdf.pdf"
+  },
+  {
+    "id": "surg-acute-cholecystitis-us",
+    "ward": "SURG",
+    "modality": "Ultrasound (RUQ / Hepatobiliary)",
+    "diagnosis": "Acute Calculous Cholecystitis & Gallstones",
+    "image": "/radiology/surg-acute-cholecystitis-us.webp",
+    "findings": [
+      "Intraluminal hyperechoic gallstones พร้อม Posterior acoustic shadowing ชัดเจน และกลิ้งเปลี่ยนตำแหน่งตามท่า (ต่างจาก GB polyp)",
+      "Cut-off Acute Cholecystitis: Gallbladder wall thickening > 3–4 mm, Pericholecystic fluid, GB distension (ยาว > 8–10 cm / กว้าง > 4 cm) + Sonographic Murphy's sign บวก",
+      "Cut-off Biliary Obstruction (จากสไลด์): Intrahepatic duct > 4 mm, Extrahepatic duct / CBD > 10 mm (คนไทย > 8 mm; อายุ > 60 ปี เพิ่ม 1 mm ทุก 10 ปี)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-172395_GB and biliary system.pdf.pdf"
+  },
+  {
+    "id": "med-svt-narrow-qrs-ekg",
+    "ward": "MED",
+    "modality": "EKG (12-Lead)",
+    "diagnosis": "Supraventricular Tachycardia (Regular Narrow-QRS Tachycardia — AVNRT/AVRT)",
+    "image": "/radiology/med-svt-narrow-qrs-ekg.webp",
+    "findings": [
+      "Regular narrow-complex tachycardia (Cut-off: HR > 150 bpm [เคสนี้ ~188 bpm] และ QRS duration < 120 ms [เคสนี้ 86 ms])",
+      "ไม่เห็น Sinus P wave นำหน้า QRS ชัดเจน (อาจซ่อนใน QRS หรือเห็น Retrograde P / Pseudo-r' ใน V1 และ Pseudo-S ใน inferior leads — Short RP < 70–90 ms ชวนนึกถึง Typical AVNRT)",
+      "อาจพบ Rate-related ST depression (ต้องเทียบกับ EKG หลังให้ Adenosine 6 → 12 mg IV rapid push เพื่อแยก Ischemia และคัดกรอง WPW delta wave!)"
+    ],
+    "source_note": "Y5/TheHeart/ECG con_SVT_BAHAug 2.pdf (Jarusit Jangsawang, MD — BAH)"
+  },
+  {
+    "id": "surg-acute-appendicitis-ct",
+    "ward": "SURG",
+    "modality": "CT Abdomen (Axial w/ Contrast)",
+    "diagnosis": "Acute Appendicitis with Appendicolith & Periappendiceal Fat Stranding",
+    "image": "/radiology/surg-acute-appendicitis-ct.webp",
+    "findings": [
+      "Cut-off CT/US Acute Appendicitis: ไส้ติ่งขยายโตผิดปกติ เส้นผ่านศูนย์กลางภายนอก > 6 mm (และผนังหนา > 3 mm พร้อม Wall enhancement)",
+      "ภาพ A (ลูกศร): พบ Appendicolith / Fecalith ทึบแสงอุดตันในรูไส้ติ่งด้านหน้ากล้ามเนื้อ Psoas และ Cecum",
+      "ภาพ B (ลูกศร/หัวลูกศร): พบ Fluid-filled dilated appendix ร่วมกับ Periappendiceal fat stranding และ Free fluid รอบๆ (สงสัย Perforation หากมี extraluminal air หรือ abscess)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-12-Appendix.pdf (Chanchai Suwannakij, MD — BAH)"
+  },
+  {
+    "id": "neonate-midgut-volvulus-ugi",
+    "ward": "NEONATE",
+    "modality": "X-ray Abdomen + Upper GI Contrast",
+    "diagnosis": "Intestinal Malrotation with Midgut Volvulus (\"Double Bubble\" & \"Corkscrew\" Sign)",
+    "image": "/radiology/neonate-midgut-volvulus-ugi.webp",
+    "findings": [
+      "Plain Abdominal X-ray: พบ \"Double bubble sign\" (ลมคั่งในกระเพาะอาหาร [S] และ Duodenum ส่วนต้น [D] ร่วมกับลมในลำไส้ส่วนปลายน้อย/หายไป — แยกจาก Duodenal atresia)",
+      "Upper GI Contrast Series (Gold standard): พบ \"Corkscrew appearance\" (ลำไส้เล็กส่วน Duodenum/Jejunum บิดเป็นเกลียวรอบแกน SMA และ DJ junction ไม่ข้ามซ้ายของกระดูกสันหลัง)",
+      "Surgical Emergency ในทารก/เด็กที่มีอาเจียนเป็นน้ำดี (Bilious vomiting) — 50% พบในเดือนแรก, 90% ในขวบปีแรก → NPO + OG decompression + Emergency Ladd's procedure!"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-Emergency ped GI.pdf (Wyllie Pediatric GI & Liver Disease 6e)"
+  }
+]

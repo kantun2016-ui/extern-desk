@@ -16,6 +16,7 @@ import HandoverTab from './components/HandoverTab';
 import StandingOrdersTab from './components/StandingOrdersTab';
 import ShiftRosterTab from './components/ShiftRosterTab';
 import ProceduresLogTab from './components/ProceduresLogTab';
+import RadiographicLibraryTab from './components/RadiographicLibraryTab';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('ward');
@@ -155,6 +156,7 @@ export default function App() {
           {activeTab === 'orders' && (
             <StandingOrdersTab cases={cases} onSendToCase={handleSendOrdersToCase} privacyMask={privacyMask} showToast={showToast} />
           )}
+          {activeTab === 'radiology' && <RadiographicLibraryTab />}
           {activeTab === 'shifts' && (
             <ShiftRosterTab shifts={shifts} setShifts={setShifts} showToast={showToast} />
           )}

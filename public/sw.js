@@ -1,4 +1,4 @@
-const CACHE_NAME = 'extern-desk-v4';
+const CACHE_NAME = 'extern-desk-v5';
 const APP_SHELL = [
   '/',
   '/index.html',

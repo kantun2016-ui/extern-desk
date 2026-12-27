@@ -936,5 +936,58 @@
         "ไม่แนะนำให้ **Sodium Bicarbonate** หรือ **Calcium** แบบ Routine ระหว่าง CPR (ให้เฉพาะ Hyper-K / Hypo-Ca / Na-channel blocker toxicity เท่านั้น!)"
       ]
     }
+  },
+  {
+    "id": "ped-gi-bleed-volvulus",
+    "setting": "PED",
+    "title": "Pediatric GI Emergency — GI Bleeding, Button Battery/Corrosive & Midgut Volvulus",
+    "subtitle": "Resuscitation, Apt Test, Variceal Bleed (Octreotide), Button Battery <2 ชม., ห้ามล้างท้องกรด-ด่าง & อาเจียนน้ำดี = Volvulus!",
+    "evidence_basis": "NASPGHAN/ESPGHAN Clinical Guidelines (Foreign Body & GI Bleeding), Nelson Essentials of Pediatrics & Wyllie Pediatric GI 6e",
+    "source_note": "Y4/PED/LECTURE/GI/-Emergency ped GI.pdf (Korppong Plubjang, MD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมิน Hemodynamic Instability & Resuscitation ก่อนเสมอ**: แยก Major GI bleeding (Tachycardia, Delayed CRT > 2 sec, Hypotension, ซีดมาก) → เปิด IV 2 เส้น + Isotonic crystalloid **20 mL/kg** bolus + Type & Crossmatch PRC **10–15 mL/kg**!",
+      "**แยกเลือดแท้ vs เลือดเทียม/เลือดแม่**: ซักประวัติยา/อาหารสีแดง (ยาแดง/บีทรูท/Rifampin/Cefdinir) และใน **ทารกแรกเกิด** ที่อาเจียนหรือถ่ายเป็นเลือด ให้ส่ง **Apt-Downey test** (เลือดแม่เปลี่ยนเป็นสีน้ำตาล-เหลือง vs เลือดทารก HbF คงสีชมพู!)",
+      "**อาเจียนเป็นน้ำดี (Bilious Vomiting) ในทารก/เด็ก = Surgical Emergency จนกว่าจะพิสูจน์เป็นอย่างอื่น!** สงสัย **Intestinal Malrotation with Midgut Volvulus** (50% พบในเดือนแรก, 90% ในขวบปีแรก) → NPO + OG/NG decompression + Emergency Upper GI Series + ปรึกษา Pediatric Surgery STAT!",
+      "**ถ่านกระดุม (Button Battery) ค้างในหลอดอาหาร = Ultra-Emergency (< 2 ชม.!)**: เกิด Liquefaction necrosis ทะลุหลอดอาหาร/Aorta ได้ภายใน 2 ชม.! แยกจากเหรียญด้วย **Double-ring / Halo sign** (AP) และ **Step-off sign** (Lateral); กรณีกลืนกรด/ด่าง (**Corrosive ingestion**) **ห้ามทำให้อาเจียน, ห้ามใส่ NG tube แบบ Blind และห้ามให้สารต้านกรด-ด่าง (Neutralization)!**"
+    ],
+    "key_labs": [
+      "GI Bleeding: **CBC (Serial Hct), Platelet, Coagulogram (PT/INR, aPTT), Type & Crossmatch**, LFT + Albumin (คัดกรอง Portal hypertension / Biliary atresia!), BUN/Cr (BUN:Cr สูงชี้บ่ง UGIB), Electrolytes ± **Apt-Downey test** (ในทารกแรกเกิด)",
+      "Painless Maroon LGIB ในเด็กเล็ก (สงสัย **Meckel's Diverticulum** — กฎเลข 2): ส่ง **Meckel Radionuclide Scan (Tc-99m pertechnetate)** หลังให้ H2-blocker/PPI ตามโปรโตคอลเวชศาสตร์นิวเคลียร์",
+      "Foreign Body / Volvulus: **CXR + Neck + Abdomen X-ray (AP & Lateral)** (คัดกรอง Button battery / Sharp / Multiple magnets!) | **Plain Abdominal X-ray** (Double bubble sign) + **Emergency Upper GI Contrast Series** (Corkscrew sign ใน Midgut volvulus!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **NASPGHAN สำหรับ Button Battery Ingestion** กับแผนกกุมารเวชศาสตร์ทางเดินอาหาร รพ.: หากเด็ก **อายุ > 1 ปี** กลืนถ่านกระดุมภายใน **< 12 ชม.** และไม่มีข้อห้าม อาจให้ **น้ำผึ้ง (Honey) 10 mL (2 ช้อนชา) ป้อนทุก 10 นาที** สูงสุด 6 ครั้ง ระหว่างรีบนำส่งส่องกล้อง (ห้ามให้ในเด็ก `< 1 ปี` เสี่ยง Botulism และห้ามทำให้การส่องกล้องล่าช้า!)",
+      "ตรวจสอบขนาดยา **Octreotide IV** (1 mcg/kg bolus [max 50 mcg] ตามด้วย 1–2 mcg/kg/hr infusion) และ **IV Omeprazole / Pantoprazole** (1 mg/kg/dose q12h) ตามบัญชียากุมารเวชศาสตร์ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, HR, BP, CRT, SpO2 และปริมาณ/สีอาเจียน-อุจจาระ ทุก 15–30 นาทีในราย Major GI bleed / Shock / สงสัย Volvulus",
+        "ติดตาม **Serial Hct q4–6h** ในภาวะเลือดออกทางเดินอาหาร, **Strict I/O** (เป้า Urine output >= 1–2 mL/kg/hr) และเฝ้าระวังอาการ Peritonitis / Stridor (ใน Corrosive ingestion)"
+      ],
+      "investigations": [
+        "CBC, Coagulogram, Type & Crossmatch, BUN/Cr, Electrolytes, LFT (± Apt-Downey test ในทารกแรกเกิด)",
+        "กรณีกลืนสิ่งแปลกปลอม: **Film Neck + Chest + Abdomen (AP & Lateral)** แยก Button battery (Double-halo/Step-off) vs Coin vs Multiple magnets",
+        "กรณีอาเจียนเป็นน้ำดี (สงสัย Malrotation/Volvulus): **Plain Abdominal X-ray** + **Emergency Upper GI Contrast Series** (ห้ามรอถ้าช็อก/Peritonitis — เข้า OR ทันที!)",
+        "Consult **Pediatric GI (EGD ฉุกเฉิน)** สำหรับ Variceal/Major UGIB, Button battery ในหลอดอาหาร (< 2 ชม.) หรือ Corrosive ingestion (ส่องกล้องภายใน 12–24 ชม.) และ **Pediatric Surgery STAT** สำหรับ Midgut volvulus / Perforation / Multiple magnets!"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** ในเคส Major GI bleeding, Bilious vomiting (สงสัย Volvulus), Corrosive ingestion หรือเตรียมส่องกล้อง/ผ่าตัดฉุกเฉิน",
+        "Resuscitate ด้วย **0.9% NaCl / LRS 20 mL/kg IV bolus** หากมี Shock/Dehydration และเติม **PRC 10–15 mL/kg** หาก Unstable / Hb < 7–8 g/dL (เป้า Hb 7–8 g/dL ใน Portal HTN เพื่อไม่ให้ Portal pressure พุ่ง!)",
+        "ใส่ **OG / NG Tube Decompression** ในรายสงสัย Midgut volvulus / Obstruction (**ห้ามใส่ NG tube แบบ Blind ใน Corrosive ingestion!**)"
+      ],
+      "medications": [
+        "Upper GI Bleeding: **IV PPI** (เช่น Omeprazole หรือ Esomeprazole **1 mg/kg/dose IV q12h**, max 40 mg/dose — ตรวจสอบขนาดยา รพ.)",
+        "สงสัย **Portal Hypertension / Variceal Bleeding** (เช่น Biliary atresia, ตับโต-ม้ามโต): เริ่ม **Vasoactive drug (Octreotide 1 mcg/kg IV bolus [max 50 mcg] ตามด้วย 1–2 mcg/kg/hr IV infusion)** + **Vitamin K IV** (หาก INR ยาว) + **Prophylactic IV Antibiotic** (เช่น Ceftriaxone 50 mg/kg/day IV)",
+        "กรณี **Button Battery** ในเด็ก > 1 ปี (กลืน < 12 ชม. ระหว่างรอ EGD): พิจารณาป้อน **Honey 10 mL PO q10min** (สูงสุด 6 ครั้ง — ห้ามในเด็ก < 1 ปี!) ตามแนวทาง NASPGHAN",
+        "กรณี **Corrosive Ingestion**: ให้ IV fluid + IV Analgesia + ประเมิน Airway/Stridor (**ห้ามให้ Activated charcoal, ห้ามทำให้อาเจียน และห้ามให้กรด-ด่างมาทำลายฤทธิ์!**)"
+      ],
+      "red_flags": [
+        "ทารก/เด็กมี **อาเจียนเป็นน้ำดีสีเขียว (Bilious vomiting) + ท้องอืด/ซึม/ถ่ายเป็นเลือด** -> **Midgut Volvulus with Bowel Ischemia!** ปรึกษา Pediatric Surgery นำเข้า **Emergency OR (Ladd's procedure) STAT!**",
+        "พบ **ถ่านกระดุมค้างในหลอดอาหาร** หรือ **กลืนแม่เหล็กมากกว่า 1 ชิ้น (Multiple magnets)** -> เสี่ยงทะลุหลอดอาหาร/Aorto-esophageal fistula หรือ Bowel necrosis ทะลุถึงกัน! ต้อง **Emergent Endoscopy (< 2 ชม.) / Surgery!**",
+        "กลืนกรด-ด่าง (Corrosive) ร่วมกับ **Stridor, Drooling, เสียงแหบ หรือเจ็บอก/ท้องแข็ง** -> เสี่ยง Airway edema / Esophageal perforation ห้ามทำให้อาเจียนหรือใส่ NG tube!"
+      ]
+    }
   }
 ]

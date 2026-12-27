@@ -5,6 +5,7 @@ import {
   FileCheck2,
   CalendarDays,
   Stethoscope,
+  ScanLine,
   Eye,
   EyeOff,
   Download,
@@ -17,6 +18,7 @@ export const NAV_TABS = [
   { id: 'ward', label: 'Ward Board', shortLabel: 'Ward', icon: ClipboardList },
   { id: 'handover', label: 'Handover', shortLabel: 'Handover', icon: ArrowRightLeft },
   { id: 'orders', label: 'Standing Orders', shortLabel: 'Orders', icon: FileCheck2 },
+  { id: 'radiology', label: 'Radiographic Library', shortLabel: 'X-Ray', icon: ScanLine },
   { id: 'shifts', label: 'Shift Roster', shortLabel: 'Roster', icon: CalendarDays },
   { id: 'procedures', label: 'Procedures', shortLabel: 'หัตถการ', icon: Stethoscope },
 ];
@@ -135,7 +137,7 @@ export default function AppNavigation({
         </div>
       </header>
 
-      <nav aria-label="Mobile Navigation" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 grid grid-cols-5 px-1 py-1.5 shadow-[0_-2px_10px_rgba(15,23,42,0.05)]">
+      <nav aria-label="Mobile Navigation" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 grid grid-cols-6 px-1 py-1.5 shadow-[0_-2px_10px_rgba(15,23,42,0.05)]">
         {NAV_TABS.map(({ id, shortLabel, icon: Icon }) => (
           <button key={id} type="button" id={`nav-mobile-${id}`} onClick={() => onSelectTab(id)} className={`relative flex flex-col items-center justify-center py-1 rounded-lg text-[10px] font-medium ${activeTab === id ? 'text-teal-700 bg-teal-50/70' : 'text-slate-500'}`}>
             <Icon className="w-4 h-4 mb-0.5" />

@@ -779,5 +779,35 @@
     "review_highlights": [
       "ตรวจสอบรหัสสีและอัตราไหล (L/min) ของหัว **Venturi Mask** ที่มีในหอผู้ป่วยของ รพ. (สีน้ำเงิน 24%, ขาว 28%, ส้ม 31%, เหลือง 35%, แดง 40%, เขียว 60%) และแนวทางติดตาม ROX Index ในหอผู้ป่วยที่ใช้ HFNC"
     ]
+  },
+  {
+    "id": "mdcu-ob-forceps-delivery",
+    "dept": "OBGYN",
+    "title": "Forceps Delivery (Operative Vaginal Delivery — Outlet / Low Forceps)",
+    "category": "OB-GYN • Operative Vaginal Delivery",
+    "duration": "10–20 นาที",
+    "source_note": "Y4/OB GYN/Lecture/OB/Ob_Procedure_Forceps_Delivery.pdf & Williams Obstetrics 26e / ACOG Practice Bulletin",
+    "equipment": [
+      "ชุดคีมช่วยคลอดที่เหมาะสม (เช่น **Simpson forceps** สำหรับศีรษะที่มี Molding ยาว หรือ **Tucker-McLane / Elliot** สำหรับศีรษะกลม — ตรวจคู่ซ้าย-ขวาและ Lock ให้เรียบร้อยก่อนเสมอ!)",
+      "สารหล่อลื่นปราศจากเชื้อ (Sterile lubricant), ชุดสวนปัสสาวะ (Nelaton catheter), ชุดฉีดยาชา **Pudendal nerve block** (1% Lidocaine + Iowa trumpet)",
+      "ชุดตัดและเย็บฝีเย็บ (Episiotomy & Repair set), เครื่องฟังเสียงหัวใจทารก (FHR monitor), และทีม/อุปกรณ์กู้ชีพทารกแรกเกิด (NRP) + ยาป้องกัน PPH (Oxytocin)"
+    ],
+    "steps": [
+      "**ตรวจยืนยันข้อบ่งชี้ (Indications) และเงื่อนไขครบทุกข้อ (Prerequisites — ห้ามข้ามเด็ดขาด!)**: ข้อบ่งชี้ด้านมารดา (Prolonged 2nd stage, Maternal exhaustion, โรคหัวใจ/ปอด/ระบบประสาทที่ห้ามเบ่ง) หรือด้านทารก (Nonreassuring FHR, Premature placental separation) — **เงื่อนไขครบ (A-B-C-D-E-F-G-H-I-J)**: 1) ปากมดลูกเปิดหมด (Full dilatation 10 cm), 2) ถุงน้ำคร่ำแตกแล้ว (Ruptured membranes), 3) ศีรษะทารก Engagement และ **ทราบ Position & Station แน่นอน** (คลำ Sagittal suture, Fontanels หรือ Posterior ear; Outlet: หนังศีรษะเห็นที่ introitus, Station >= +2, Rotation <= 45°), 4) ไม่มี CPD, 5) **สวนปัสสาวะให้ว่าง**, 6) ระงับปวดเพียงพอ (Pudendal block / Epidural), 7) พร้อมผ่าตัดคลอดฉุกเฉินหากล้มเหลว",
+      "**จัดวางคีมจำลองหน้าช่องคลอด (Phantom Application) & ทาสารหล่อลื่น**: ประกอบคีมดูแนวการวางตรงหน้าฝีเย็บให้ตรงกับตำแหน่งศีรษะทารก (ส่วนใหญ่ OA) แล้วแยกข้างและทาสารหล่อลื่นปราศจากเชื้อที่ใบคีมทั้งสองข้าง",
+      "**ใส่ใบคีมซ้ายก่อนเสมอ (\"Left Blade, Left Hand, Left Side of Mother\")**: สอดนิ้วชี้และนิ้วกลางมือขวาระหว่างศีรษะทารกกับผนังช่องคลอดด้านซ้าย (ตำแหน่ง **4–5 นาฬิกา**) เพื่อป้องกันผนังช่องคลอด → มือซ้ายจับด้ามคีมซ้ายเบาๆ เหมือนจับปากกา ค่อยๆ สอดใบคีมซ้ายแนบศีรษะทารกระหว่างนิ้วกับศีรษะทารกแล้วหมุนวางลงด้านข้างศีรษะอย่างนุ่มนวล (ห้ามออกแรงดันฝืน!)",
+      "**ใส่ใบคีมขวา & ล็อกด้าม (Locking)**: สอดนิ้วมือซ้ายป้องกันผนังช่องคลอดด้านขวา (7–8 นาฬิกา) → มือขวาใส่ใบคีมขวาแล้วหมุนวางคู่กัน → **ล็อกด้ามทั้งสองเข้าด้วยกันอย่างนุ่มนวล** (หากล็อกไม่ได้ง่ายๆ **ห้ามบีบฝืนเด็ดขาด!** ให้ถอดออกตรวจตำแหน่งศีรษะใหม่แล้วใส่ซ้ำ) + **ฟัง FHR ทันทีหลังล็อกคีม!** (หาก FHR drop ชัดอาจหนีบสายสะดือ → ปลดล็อกและจัดใหม่ทันที!)",
+      "**ตรวจความถูกต้องของการจับ 3 ข้อ (3 Safety Checks for Correct Cephalic Application — สำคัญมาก!)**: (1) **Posterior fontanel** อยู่เหนือระนาบของก้านคีม (Shanks) ประมาณ **1 นิ้วมือ (1 fingerbreadth)**, (2) **Sagittal suture** ตั้งฉากกับระนาบของก้านคีมและอยู่กึ่งกลางเท่ากันระหว่างใบคีมทั้งสองข้าง, (3) ช่องเปิดของใบคีม (**Fenestration**) คลำผ่านได้ **ไม่เกิน 1 ปลายนิ้วมือ (<= 1 fingertip)**",
+      "**ทำ Test Traction & ดึงคลอดตามแนวแกนเชิงกราน (Pajot Maneuver / Axis Traction)**: ออกแรงดึงเบาๆ เป็นจังหวะสัมพันธ์กับการหดรัดตัวของมดลูกและแรงเบ่งมารดา — ดึงแนวนอน/ลงล่างเล็กน้อยจน Occiput มาอยู่ใต้ Symphysis pubis (พิจารณาทำ Episiotomy เมื่อฝีเย็บตึงโป่งและมีข้อบ่งชี้) จากนั้นค่อยๆ ยกด้ามคีมขึ้นโค้งเป็นรูปตัว J เพื่อคลอดศีรษะ → ถอดใบคีมออก (**ถอดข้างขวาก่อนแล้วจึงข้างซ้าย** สวนทางตอนใส่!) เมื่อคางใกล้พ้นฝีเย็บแล้วช่วยคลอดต่อด้วย Modified Ritgen maneuver",
+      "**ตรวจหลังคลอดครบถ้วน**: ตรวจประเมินช่องคลอด ปากมดลูก และหูรูดทวารหนักอย่างละเอียด (ระวัง **3rd/4th degree perineal laceration / OASIS** และ Cervical/Sulcus tear!), ตรวจทารกแรกเกิดคัดกรองการบาดเจ็บ (Facial nerve palsy, Brachial plexus injury, Depressed skull fx, Corneal abrasion) และให้ Active Management of 3rd Stage ป้องกัน PPH"
+    ],
+    "contraindications_red_flags": [
+      "**ข้อห้ามเด็ดขาด**: ปากมดลูกยังเปิดไม่หมด, ไม่ทราบ Position/Station แน่นอน, ศีรษะยังไม่ Engaged (High forceps ห้ามทำเด็ดขาด!), สงสัย CPD ชัดเจน, ท่าผิดปกติ (เช่น Brow / Mentum posterior) หรือทารกมีภาวะเลือดออกง่าย/กระดูกเปราะ",
+      "**กฎการยุติหัตถการ (Abandon Rules)**: หากคีมล็อกไม่ได้, FHR ตกทันทีหลังล็อก (สงสัยหนีบสายสะดือ), หรือดึงอย่างถูกต้องพร้อมแรงเบ่งแล้ว **ไม่มีการเคลื่อนลง (No descent) ใน 3 ครั้ง** → **ต้องหยุดทันทีและเปลี่ยนเป็น Cesarean Section!** ห้ามเปลี่ยนไปใช้ Vacuum ต่อจาก Forceps ที่ล้มเหลว (Sequential operative delivery เพิ่มความเสี่ยงเลือดออกในสมองทารกสูงมาก!)",
+      "เฝ้าระวังภาวะแทรกซ้อนสำคัญ: มารดา (**3rd/4th degree perineal tear**, PPH, ปัสสาวะคั่ง/Pelvic floor injury) และทารก (**Facial nerve palsy**, Skull fracture, Intracranial hemorrhage, Corneal abrasion)"
+    ],
+    "review_highlights": [
+      "หัตถการ Forceps Delivery ต้องทำภายใต้การควบคุมใกล้ชิดของอาจารย์/แพทย์ประจำบ้านสูติฯ เท่านั้น — ตรวจสอบนโยบายห้องคลอด รพ. เรื่องเกณฑ์การเลือก **Forceps vs Vacuum Extraction** และเกณฑ์การทำ Mediolateral Episiotomy เพื่อลด 3rd/4th degree tear"
+    ]
   }
 ]

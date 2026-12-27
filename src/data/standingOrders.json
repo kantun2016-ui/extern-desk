@@ -1075,5 +1075,56 @@
         "เจาะได้เลือดสด (**Pleural Hct > 50% ของ Peripheral Hct**) -> **Hemothorax!** ใส่ Large-bore ICD + ปรึกษา CVT Surgery ทันที!"
       ]
     }
+  },
+  {
+    "id": "spontaneous-ich",
+    "setting": "SURG",
+    "title": "Spontaneous Intracerebral Hemorrhage (ICH — AHA/ASA 2022 & Neuro Sx)",
+    "subtitle": "คุม SBP ~140 mmHg (เลี่ยงตกเร็ว!), 4 ตำแหน่ง HTN vs Atypical (CTA/MRV), Reversal ยาต้านแข็งตัว & เกณฑ์ผ่าตัด",
+    "evidence_basis": "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage (Stroke 2022)",
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (Flt.Lt. Tanabat Somboonsub — BAH Neuro Sx)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมิน Airway (GCS <= 8 → Intubate!), Neurological deficit (GCS, Pupils, Motor) และขนาด/ตำแหน่งเลือดออกใน Non-Contrast CT Brain STAT** (คำนวณปริมาตรด้วยสูตร **ABC/2**)",
+      "**แยกตำแหน่ง Hypertensive ICH vs Atypical ICH (ต้องหา Secondary cause!)**: 4 ตำแหน่งพบบ่อยของ Hypertensive hemorrhage ได้แก่ **1) Basal ganglia (Putamen), 2) Thalamus, 3) Pons, 4) Cerebellum** — หากเลือดออกนอก 4 ตำแหน่งนี้ (เช่น Lobar ในคนอายุน้อย หรือไม่เคยเป็น HTN) ต้องส่ง **CTA/MRA** (หา Aneurysm/AVM/AVF), **CTV/MRV** (หา Cerebral Venous Sinus Thrombosis — *Empty delta sign*) หรือ **MRI** (หา Tumor/Cavernoma/CAA)!",
+      "**คุมความดันโลหิตอย่างนุ่มนวลและต่อเนื่อง (AHA/ASA 2022)**: เป้าหมาย **SBP 130–140 mmHg** ในผู้ป่วยที่แรกรับ SBP 150–220 mmHg เพื่อลด Hematoma expansion (**ระวัง:** หลีกเลี่ยงการลด SBP ลง < 130 mmHg หรือลดฮวบ > 60 mmHg ใน 1 ชม. เพราะเสี่ยง AKI และ Brain ischemia!)",
+      "**คัดกรองยา Anticoagulant / Antiplatelet ทันที**: หากได้ Warfarin (INR >= 1.4) ให้ **4-factor PCC + Vitamin K 10 mg IV STAT**! หากได้ DOAC พิจารณา Specific reversal (Idarucizumab/Andexanet) หรือ 4-factor PCC ตามแนวทาง รพ."
+    ],
+    "key_labs": [
+      "Non-Contrast CT Brain STAT (ยืนยัน ICH, คำนวณปริมาตร ABC/2, ประเมิน Intraventricular extension [IVH], Hydrocephalus และ Midline shift) ± **CTA/MRA** (หา Spot sign / Aneurysm / AVM) ± **CTV/MRV** (หากสงสัย CVST)",
+      "CBC (Platelet), **Coagulogram (PT, aPTT, INR)** STAT, BUN/Cr, Electrolytes, DTX, **Type & Crossmatch (PRC / FFP / SDP กรณีเตรียมผ่าตัดหรือ Reversal)**, CXR, 12-lead EKG, Anti-HIV (ตามเกณฑ์เตรียม OR)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **ความเข้มข้นและสูตรปรับอัตรา IV Nicardipine** ของ รพ. (สไลด์ BAH ใช้ Nicardipine 1:10 IV drip เริ่ม 5 mL/hr titrate เพิ่มทีละ 5 mL/hr q15min คุม SBP < 140 mmHg) และเทียบกับเกณฑ์ **AHA/ASA 2022** ที่เตือนไม่ให้ลด SBP ต่ำกว่า 130 mmHg!",
+      "ตรวจสอบ **เกณฑ์ผ่าตัดของแผนกศัลยกรรมประสาท รพ.**: Cerebellar hematoma **> 15 mL (หรือ > 3 cm)** / กดก้านสมอง / Hydrocephalus → ผ่าตัด/EVD เร่งด่วน; Supratentorial Basal ganglia **> 30 mL** ที่มีอาการทรุดลงพิจารณา Craniotomy/Craniectomy หรือ Minimally invasive evacuation; ไม่แนะนำให้ Prophylactic anticonvulsant หากไม่เคยชัก!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Admit ICU / Stroke Unit: Record V/S, **Neuro signs (GCS, Pupils, Motor power) q1h** ใน 24 ชม.แรก และ Record Strict I/O",
+        "จัดท่านอน **ยกหัวสูง 30° (Head elevation 30°)** ศีรษะแนวตรงไม่พับคอเพื่อช่วย Venous return และลด ICP + เจาะ **DTX q6h** (คุมน้ำตาล **80–180 mg/dL** — ห้าม Hypoglycemia!)"
+      ],
+      "investigations": [
+        "Non-Contrast CT Brain STAT (และพิจารณา Repeat CT Brain ใน 6–24 ชม. หรือทันทีหาก GCS ลดลง >= 2 คะแนนเพื่อดู Hematoma expansion / Hydrocephalus)",
+        "CBC, BUN/Cr, Electrolytes, **PT/aPTT/INR**, Type & Crossmatch (เตรียม PRC / FFP / SDP หาก Set OR), CXR, 12-lead EKG, Anti-HIV",
+        "หากตำแหน่งเลือดออกไม่ใช่ 4 ตำแหน่ง HTN หรืออายุน้อย: ส่ง **CTA/MRA Brain** (R/O Aneurysm/AVM/dAVF) หรือ **CTV/MRV** (R/O CVST)",
+        "Consult **Neurosurgery STAT!** เพื่อประเมินข้อบ่งชี้ Craniotomy / Craniectomy / **External Ventricular Drain (EVD / Ventriculostomy)** หากมี Hydrocephalus หรือ Cerebellar ICH > 15 mL!"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียมประเมินผ่าตัดฉุกเฉิน และห้ามรับประทานทางปากจนกว่าจะผ่านการประเมินการกลืน (Bedside dysphagia screen)",
+        "**0.9% NaCl (Isotonic Crystalloid) IV maintenance** (ห้ามให้สารน้ำ Hypotonic เช่น D5W / 0.45% NaCl เพราะทำให้สมองบวมมากขึ้น!)"
+      ],
+      "medications": [
+        "Antihypertensive IV Titration (คุม **SBP 130–140 mmHg**, หลีกเลี่ยง < 130 mmHg): **Nicardipine IV drip** (เช่น 1:10 เริ่ม 5 mL/hr ปรับเพิ่ม 5 mL/hr q15min หรือ 5 mg/hr ปรับทีละ 2.5 mg/hr max 15 mg/hr ตามสูตร รพ.)",
+        "Reversal of Anticoagulation STAT (หากกำลังใช้): Warfarin → **4-factor PCC + Vitamin K 10 mg IV**; DOAC → Specific antidote หรือ 4-factor PCC; Heparin → Protamine sulfate (หยุด Antiplatelet/Anticoagulant ทุกตัวทันที!)",
+        "Stress ulcer prophylaxis / Supportive: **Omeprazole 40 mg IV OD**, **Ondansetron 4 mg IV prn q8h** (ลดอาเจียนไม่ให้ ICP พุ่ง), IV Analgesia ตามอาการ (เช่น Paracetamol IV / Tramadol 50 mg IV prn q6h — ระวังกดสติ/ลด seizure threshold!) และยาลดไข้คุมอุณหภูมิ < 37.5°C",
+        "กรณีมีภาวะสมองบวม/IICP รุนแรง (Herniation): พิจารณา **Hyperosmolar therapy** (**3% NaCl** หรือ **20% Mannitol 0.5–1 g/kg IV**) ร่วมกับศัลยแพทย์ประสาท — ให้ Anticonvulsant (เช่น Levetiracetam IV) **เฉพาะเมื่อมีอาการชักจริง** (ไม่ให้แบบ Prophylaxis ในทุกรายตาม AHA/ASA 2022)"
+      ],
+      "red_flags": [
+        "**Cerebellar Hemorrhage > 15 mL (หรือ > 3 cm)**, กดก้านสมอง (Brainstem compression) หรือมี **Obstructive Hydrocephalus** -> เสี่ยง Tonsillar herniation เสียชีวิตเฉียบพลัน! ปรึกษา **Neurosurgery ผ่าตัด/ใส่ EVD STAT!**",
+        "GCS ลดลง >= 2 คะแนน, รูม่านตาขยายไม่เท่ากัน (Anisocoria), Cushing's triad (BP สูง + HR ช้า + หายใจผิดปกติ) -> **Impending Brain Herniation!** Secure airway + Hyperosmolar therapy + Repeat CT / Emergency OR!",
+        "ปวดศีรษะรุนแรงที่สุดในชีวิต (\"Thunderclap headache\") + CT พบเลือดใน Basal cisterns -> **Ruptured Aneurysm / SAH!** ต้องเริ่ม **Oral Nimodipine 60 mg q4h** ป้องกัน Vasospasm + CTA + Clipping/Coiling STAT!"
+      ]
+    }
   }
 ]

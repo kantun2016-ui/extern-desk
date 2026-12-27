@@ -219,5 +219,70 @@
       "Surgical Emergency ในทารก/เด็กที่มีอาเจียนเป็นน้ำดี (Bilious vomiting) — 50% พบในเดือนแรก, 90% ในขวบปีแรก → NPO + OG decompression + Emergency Ladd's procedure!"
     ],
     "source_note": "Y4/PED/LECTURE/GI/-Emergency ped GI.pdf (Wyllie Pediatric GI & Liver Disease 6e)"
+  },
+  {
+    "id": "ped-croup-steeple-sign-xray",
+    "ward": "PED",
+    "modality": "X-ray Neck (AP & Lateral)",
+    "diagnosis": "Croup (Viral Laryngotracheobronchitis — \"Steeple Sign\")",
+    "image": "/radiology/ped-croup-steeple-sign-xray.webp",
+    "findings": [
+      "ภาพ a (AP Neck): พบ Subglottic narrowing ปลายเรียวแหลมคล้ายยอดโบสถ์ (\"Steeple sign\" — ลูกศรดำ) จากการบวมของเยื่อบุใต้เส้นเสียง สูญเสียความโค้งมนปกติของ subglottic shoulders",
+      "ภาพ b (Lateral Neck): พบ Subglottic tracheal narrowing (ลูกศรขาว) ร่วมกับ Overdistension / Ballooning ของ Hypopharynx (*) ขณะหายใจเข้า",
+      "หมายเหตุคลินิก: Croup วินิจฉัยจากอาการทางคลินิกเป็นหลัก (Barking cough, Inspiratory stridor, Hoarseness) — ถ่ายฟิล์มเฉพาะเมื่ออาการไม่ชัดเจนเพื่อแยก Epiglottitis / Foreign body / RPA และห้ามรบกวนเด็กที่มี severe distress!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (Darras K, Radiographics 2015)"
+  },
+  {
+    "id": "ped-retropharyngeal-abscess-ct",
+    "ward": "PED",
+    "modality": "X-ray Lateral Neck + CT Neck w/ Contrast",
+    "diagnosis": "Pediatric Retropharyngeal Abscess (Prevertebral Soft Tissue Thickening)",
+    "image": "/radiology/ped-retropharyngeal-abscess-ct.webp",
+    "findings": [
+      "Cut-off Film Lateral Neck (ภาพ a — ลูกศรดำ): Prevertebral / Retropharyngeal soft tissue หนาผิดปกติ — ระดับ C2 > 7 mm หรือระดับ C6–C7 > 14 mm ในเด็ก (> 21–22 mm ในผู้ใหญ่) หรือหนาเกิน 50% ของความกว้าง vertebral body ที่ C2 (ถ่ายขณะยืดคอและหายใจเข้าเต็มที่เพื่อลด false positive!)",
+      "CT Neck with IV Contrast (ภาพ b — ลูกศรขาว): พบ Rim-enhancing hypoattenuating fluid collection ใน Retropharyngeal space ยืนยันภาวะฝีหนอง (Abscess) และประเมินการลุกลามเข้า Danger space / Mediastinum",
+      "ระวังภาวะ Airway obstruction เฉียบพลัน: ห้ามส่งเด็กไปทำ CT หากยังไม่ได้ประเมินและคุม Airway ให้ปลอดภัย!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (Darras K, Radiographics 2015)"
+  },
+  {
+    "id": "surg-edh-ct-brain",
+    "ward": "SURG",
+    "modality": "CT Brain (Non-Contrast Axial & Coronal)",
+    "diagnosis": "Acute Epidural Hematoma (EDH — Biconvex / Lens-Shaped)",
+    "image": "/radiology/surg-edh-ct-brain.webp",
+    "findings": [
+      "Hyperdense extra-axial hematoma รูปเลนส์นูนสองด้าน (Biconvex / Lentiform) — ไม่ข้ามรอยประสานกะโหลก (Does NOT cross cranial sutures) แต่ข้ามแนว Falx / Tentorium ได้ (ดังภาพ Coronal ด้านล่าง)",
+      "มักเกิดจากการฉีกขาดของ Middle Meningeal Artery (MMA) ร่วมกับ Temporal/Parietal skull fracture (อาจพบ Lucid interval และ Swirl sign ชี้บ่ง active bleeding)",
+      "Cut-off ผ่าตัดฉุกเฉิน (BTF Guideline): ปริมาตรก้อนเลือด > 30 mL (สูตร ABC/2) ไม่ว่า GCS เท่าไร, ความหนา > 15 mm, Midline shift > 5 mm หรือมี Anisocoria / GCS ลดลง!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (Flt.Lt. Tanabat Somboonsub — BAH Neuro Sx)"
+  },
+  {
+    "id": "surg-sdh-ct-brain",
+    "ward": "SURG",
+    "modality": "CT Brain (Non-Contrast Axial)",
+    "diagnosis": "Acute Subdural Hematoma (SDH — Crescent-Shaped)",
+    "image": "/radiology/surg-sdh-ct-brain.webp",
+    "findings": [
+      "Hyperdense extra-axial hematoma รูปพระจันทร์เสี้ยว (Crescent-shaped / Concave inner margin) แผ่คลุมผิวสมอง — ข้ามรอยประสานกะโหลกได้ (Crosses sutures) แต่ไม่ข้าม Falx cerebri หรือ Tentorium",
+      "เกิดจากการฉีกขาดของ Cortical bridging veins หรือ Burst lobe brain contusion (ภาพนี้พบร่วมกับ Hemorrhagic contusion บริเวณ temporal/frontal lobe)",
+      "Cut-off ผ่าตัดฉุกเฉิน (BTF Guideline): ความหนา > 10 mm หรือ Midline shift > 5 mm ไม่ว่า GCS เท่าไร (หรือ GCS <= 8 ที่ลดลง >= 2 คะแนน / รูม่านตาไม่เท่ากัน / ICP > 20 mmHg)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (Flt.Lt. Tanabat Somboonsub — BAH Neuro Sx)"
+  },
+  {
+    "id": "surg-sfa-occlusion-angiography",
+    "ward": "SURG",
+    "modality": "Vascular Angiography (Lower Extremity)",
+    "diagnosis": "Peripheral Arterial Disease — CFA Stenosis & Superficial Femoral Artery (SFA) Occlusion",
+    "image": "/radiology/surg-sfa-occlusion-angiography.webp",
+    "findings": [
+      "ภาพซ้าย: Common Femoral Artery (CFA) focal stenosis (ลูกศร) ร่วมกับหลอดเลือดแขนง Collateral circulation ที่พัฒนาขึ้นรอบตำแหน่งตีบ",
+      "ภาพขวา: Complete occlusion ของ Superficial Femoral Artery (SFA — ลูกศร) โดยมี Profunda femoris และ collateral vessel พาเลือดอ้อมลงส่วนปลาย (แยก Acute embolism: sharp meniscus cut-off, collateral น้อย vs Chronic thrombosis: tapered occlusion + collateral มาก)",
+      "Cut-off Vascular Screening: ABI ปกติ 0.90–1.40 | PAD <= 0.90 | Critical Limb Ischemia (CLI) < 0.40 | Calcified/Non-compressible > 1.40 (ให้ใช้ Toe-Brachial Index [TBI] < 0.70 แทน!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — Vascular Sx)"
   }
 ]

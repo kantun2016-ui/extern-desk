@@ -1777,5 +1777,57 @@
         "พบ **Seatbelt Sign** (รอยเข็มขัดนิรภัยพาดท้อง) -> เสี่ยง **Bowel/Mesenteric Perforation & Lumbar Chance Fracture** สูงมาก ต้อง Admit ติดตาม Serial Abdominal Exam แม้ CT แรกปกติ!"
       ]
     }
+  },
+  {
+    "id": "er-acute-resp-failure",
+    "setting": "ER",
+    "triage_hint": "ER Airway • Type I vs Type II, HFNC / NIV (CPAP/BiPAP) vs RSI Intubation",
+    "title": "Acute Respiratory Failure (Type I/II — HFNC, NIV/BiPAP & RSI)",
+    "subtitle": "ห้ามรอ ABG ก่อนให้ออกซิเจน/Airway, Target SpO2 (94–98% vs COPD 88–92%), ข้อห้าม NIV & ROX Index",
+    "evidence_basis": "ERS/ATS Clinical Practice Guidelines for NIV, BTS Emergency Oxygen Guideline & Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/ER/-Acute Respiratory Failure in the ER.pdf (RTAF ED Orientation)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ห้ามชะลอการให้ออกซิเจน, NIV หรือใส่ท่อช่วยหายใจเพื่อรอผล ABG!** — ประเมิน Airway & Breathing ทันที: แยก **Type I Hypoxemic** (กระสับกระส่าย, สับสน, เขียว, SpO2 <90%: Pneumonia, ARDS, Pulmonary edema, PE) เทียบ **Type II Hypercapnic** (ซึม, ง่วง, สับสน, Asterixis: COPD, Opioid overdose [RR <8, Pinpoint pupil → **Naloxone!**], Neuromuscular [MG/GBS/งูกัด → วัด VC & NIF!], Flail chest)",
+      "กำหนด **Target SpO2 ให้ตรงกลุ่มผู้ป่วย**: ผู้ป่วยทั่วไป **94–98%** | ผู้ป่วย Chronic Hypercapnia (**COPD / Obesity hypoventilation**) **88–92%** (หมายเหตุ: ห้ามงดออกซิเจนหากผู้ป่วย Hypoxia รุนแรง!)",
+      "คัดกรอง **ข้อห้ามของ NIV (CPAP/BiPAP)** ก่อนสวมหน้ากากทุกครั้ง: **อาเจียน/เลือดออกทางเดินอาหารบน, ซึม/GCS ≤8 ไม่สามารถป้องกันทางเดินหายใจได้, บาดเจ็บใบหน้ารุนแรง, ช็อก/Hemodynamic instability, เสมหะมากจัดการไม่ได้** — หากมีข้อห้ามหรือ NIV ไม่ดีขึ้นใน 1–2 ชม. -> **รีบ Intubate (RSI) ทันที!**"
+    ],
+    "key_labs": [
+      "Continuous SpO2 + Waveform Capnography (EtCO2 หากมี), **ABG / VBG + Lactate** (ประเมิน pH, PaCO2, PaO2/FiO2 ratio — เจาะได้โดยไม่ถ่วงเวลาการช่วยหายใจ!)",
+      "Portable **CXR**, **12-lead EKG**, Bedside **Lung & Cardiac POCUS** (แยก Pulmonary edema B-lines, Pneumothorax absent sliding, Pleural effusion, RV strain/PE), CBC, BUN/Cr, Electrolytes, DTX (± Troponin / NT-proBNP / D-dimer ตามสาเหตุ)"
+    ],
+    "pediatric_dose_caution": [
+      "**เด็กมี Functional Residual Capacity (FRC) ต่ำและใช้ออกซิเจนสูงกว่าผู้ใหญ่มาก -> SpO2 ตกเร็วมากและหัวใจหยุดเต้นจาก Hypoxia ได้เร็ว!** คัดกรอง Upper airway obstruction (Croup/Epiglottitis/FB) ก่อนเสมอ และหลีกเลี่ยงการทำให้เด็กร้องกวนหากสงสัย Epiglottitis",
+      "การใช้ **HFNC ในเด็ก** มักเริ่ม Flow **1–2 L/kg/min** (ปรับตามอายุ/เครื่อง) และหากต้อง **RSI Intubation**: เตรียมท่อ Cuffed ETT ขนาด **(Age/4) + 3.5** + Pre-oxygenate เต็มที่ + คำนวณยาตามน้ำหนักอย่างเคร่งครัด (เช่น Ketamine 1–2 mg/kg IV, Rocuronium 1 mg/kg IV — เตรียม Atropine 0.02 mg/kg ไว้กรณีทารกเสี่ยง Bradycardia!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางตั้งค่าเริ่มต้น **BiPAP** ของ ER/ICU รพ. (เช่น COPD exacerbation: IPAP 10–12 / EPAP 4–5 cmH2O แล้วค่อยๆ ไต่ IPAP ทีละ 2 cmH2O; Acute Cardiogenic Pulmonary Edema: CPAP 5–10 cmH2O) และเกณฑ์ติดตาม **ROX Index** `[SpO2/FiO2] / RR` หลังเริ่ม HFNC (ROX <2.85 ที่ 2 ชม. หรือ <3.47 ที่ 6 ชม. เสี่ยงล้มเหลวต้องเตรียม Intubation!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, RR, BP q5–15min และประเมิน Work of breathing (การใช้กล้ามเนื้อคอ, Paradoxical breathing, ระดับความรู้สึกตัว GCS) อย่างใกล้ชิด",
+        "ประเมินการตอบสนองหลังเริ่ม HFNC / NIV ภายใน **30–60 นาที** (วัด **ROX Index** ใน HFNC และเจาะ Repeat ABG/VBG ที่ 1–2 ชม. หลังเริ่ม NIV หาก pH/PaCO2/RR ไม่ดีขึ้นให้เตรียม Intubate ทันที!)"
+      ],
+      "investigations": [
+        "ABG (หรือ VBG + SpO2) + Serum Lactate + Stat DTX",
+        "Portable CXR + 12-lead EKG + Bedside Lung/Cardiac POCUS (BLUE protocol)",
+        "CBC, BUN/Cr, Electrolytes (K+, Mg2+, PO4 ต่ำทำให้กล้ามเนื้อหายใจอ่อนแรง!), ± Troponin / NT-proBNP / Toxicology screen / VC & NIF (กรณีสงสัย Neuromuscular weakness)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียมพร้อมสำหรับ NIV หรือ Emergency RSI Intubation และจัดท่านั่งหัวสูง 45–90° (Upright position) หาก BP ปกติ",
+        "เลือกอุปกรณ์ออกซิเจนตามลำดับความรุนแรง: Nasal Cannula (1–6 L/min) → Venturi Mask (ใน COPD) / Non-Rebreather Mask (10–15 L/min) → **HFNC** (Hypoxemic Type I: Flow 30–60 L/min) → **NIV** (CPAP ใน SCAPE / BiPAP ใน COPD Acidosis pH 7.25–7.35) → **RSI Intubation**"
+      ],
+      "medications": [
+        "รักษาสาเหตุจำเพาะทันที: **Bronchodilator** (Salbutamol ± Ipratropium nebulizer) + Systemic steroid ใน Asthma/COPD | **IV Nitroglycerin + Furosemide** ใน SCAPE | **Empiric IV Antibiotics** ใน Pneumonia/Sepsis",
+        "กรณีสงสัย **Opioid Overdose** (RR <8–10, Pinpoint pupils, ซึม): **Naloxone 0.04–0.4 mg IV/IM/IN** titrate จนหายใจเองได้ (ระวัง Acute withdrawal / Re-sedation!)",
+        "กรณีเข้าเกณฑ์ **Emergency RSI Intubation** (เป้าหมายคือ Oxygenation ไม่ใช่แค่ใส่ท่อ!): Pre-oxygenate ด้วย NRB/HFNC/NIV + Induction agent (เช่น **Etomidate 0.3 mg/kg IV** หรือ **Ketamine 1–2 mg/kg IV** ในราย BP ต่ำ/Asthma) + Paralytic (**Rocuronium 1–1.2 mg/kg IV** หรือ Succinylcholine 1–1.5 mg/kg หากไม่มีข้อห้าม Hyper-K!)"
+      ],
+      "red_flags": [
+        "GCS ≤8, หายใจเฮือก/Apnea, หมดแรงหายใจ (Silent chest / RR ลดลงแต่ซึมมากขึ้น), Hypoxemia รุนแรงไม่ตอบสนองต่อ NRB/HFNC, หรือ NIV ล้มเหลวภายใน 1–2 ชม. -> **Emergency RSI Intubation ทันที!**",
+        "ห้ามใส่หน้ากาก NIV ในผู้ป่วยที่อาเจียน, ซึมไม่รู้สึกตัว, บาดเจ็บใบหน้ารุนแรง หรือ Hemodynamic instability -> เสี่ยง Aspiration และ Cardiac arrest!",
+        "หลังใส่ท่อช่วยหายใจแล้ว BP ตกฉับพลัน (Post-intubation hypotension) -> แก้ด้วย IV Fluid bolus + Vasopressor (Push-dose Phenylephrine/Epinephrine หรือ Norepinephrine) และเช็ก Tension pneumothorax / Auto-PEEP!"
+      ]
+    }
   }
 ]

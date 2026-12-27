@@ -750,5 +750,34 @@
     "review_highlights": [
       "ตรวจสอบขนาดยาถ่ายพยาธิในเด็กเล็ก (<2 ปี) ตามบัญชียา รพ. (เช่น Albendazole 200 mg ในเด็ก 1–2 ปี เทียบ 400 mg ในเด็ก >=2 ปี และเกณฑ์น้ำหนัก Ivermectin >=15 kg ในเด็กเล็ก)"
     ]
+  },
+  {
+    "id": "mdcu-anes-oxygen-therapy",
+    "dept": "ER_TRAUMA",
+    "title": "Oxygen Therapy & Delivery Device Selection (NC, Mask, NRB, Venturi, HFNC & NIV)",
+    "category": "Anes / ER / Ward • Oxygenation & Device Escalation",
+    "duration": "5–10 นาที",
+    "source_note": "Y5/Anes/-Oxygen Therapy.pdf (MDCU Anesthesiology) & BTS Emergency Oxygen Guideline",
+    "equipment": [
+      "แหล่งจ่ายออกซิเจน (Wall O2 flowmeter หรือถัง O2 + Humidifier bottle เมื่อใช้ Flow >4 L/min) และ Pulse Oximeter (SpO2 monitor)",
+      "อุปกรณ์ **Low-Flow (Variable-Performance)**: **Nasal Cannula** (1–6 L/min), **Simple Face Mask** (5–10 L/min), **Non-Rebreather Mask (NRB)** พร้อม Reservoir bag และ One-way valve (10–15 L/min)",
+      "อุปกรณ์ **High-Flow (Fixed-Performance)**: **Venturi Mask** (หัวปรับสีบอก FiO2 แม่นยำ 24%, 28%, 31%, 35%, 40%, 50% — เหมาะมากกับ **COPD!**) และ **High-Flow Nasal Cannula (HFNC)** พร้อมเครื่องทำความร้อน-ความชื้น (Heated humidifier, Flow สูงสุด 60 L/min, FiO2 21–100%)"
+    ],
+    "steps": [
+      "**ประเมินภาวะ Hypoxemia และตั้ง Target SpO2 ก่อนเปิดออกซิเจน**: ผู้ป่วยทั่วไปตั้งเป้า **SpO2 94–98%** | ผู้ป่วย Chronic Hypercapnia (**COPD / Chronic CO2 retainer**) ตั้งเป้า **SpO2 88–92%** (หมายเหตุ: หากผู้ป่วยกำลัง Hypoxia รุนแรง/ช็อก/Cardiac arrest ให้ High-flow O2 ทันทีก่อน แล้วค่อยปรับลดลงสู่เป้า!)",
+      "**เลือกอุปกรณ์ Low-Flow (Variable FiO2 — เหมาะกับผู้ป่วยที่หายใจสม่ำเสมอ RR <20–25, ไม่หอบมาก)**: (1) **Nasal Cannula**: 1–6 L/min (FiO2 ~24–44%, เพิ่มประมาณ 4% ต่อ 1 L/min; เกิน 4–6 L/min เยื่อบุจมูกแห้งและไม่เพิ่ม FiO2 มาก) (2) **Simple Face Mask**: **5–10 L/min** (FiO2 ~40–60% — **ห้ามเปิดต่ำกว่า 5 L/min** เพราะจะเกิด CO2 ค้างในหน้ากาก!) (3) **Non-Rebreather Mask (NRB)**: **10–15 L/min** (FiO2 ~80–90% — **ต้องเอานิ้วอุดวาล์วให้ถุง Reservoir พองเต็มก่อนสวมให้ผู้ป่วยเสมอ!**)",
+      "**เลือกอุปกรณ์ High-Flow (Fixed FiO2 — แม่นยำแม้ผู้ป่วยหอบเร็ว)**: (1) **Venturi Mask**: เลือกหัวสีตาม FiO2 ที่ต้องการ (เช่น 24% หรือ 28% สำหรับ **COPD** เพื่อคุม SpO2 88–92% อย่างแม่นยำ!) และตั้ง Flow ตามตัวเลขที่ระบุบนหัว Venturi (2) **HFNC**: ตั้ง Flow **30–60 L/min** (ให้มากกว่า Peak inspiratory flow ของผู้ป่วย!) + ปรับ FiO2 21–100% + อุณหภูมิ 34–37°C ช่วยล้าง Dead space และให้ Low-level PEEP (2–5 cmH2O)",
+      "**ประเมินกลไก Hypoxemia (A-a Gradient & P/F Ratio)**: คำนวณ **PaO2/FiO2 ratio** (`>400` ปกติ, `<400` V/Q mismatch, `<200` True shunt / Moderate-Severe ARDS) และ **A-a gradient** (ปกติที่ Room air `10–20 mmHg` หรือ `Age/4 + 4` — สูงขึ้นใน V/Q mismatch, Shunt, Diffusion defect; ปกติใน Hypoventilation!)",
+      "**ติดตามการตอบสนองและปรับลด (Titrate Down) หรือยกระดับ (Escalate)**: เช็ก SpO2, RR, Work of breathing และความรู้สึกตัวภายใน **5–15 นาที** → หาก SpO2 คงที่ในเป้าให้ค่อยๆ ลด FiO2 เพื่อป้องกัน Oxygen toxicity; หากต้องการ FiO2 สูงขึ้นเรื่อยๆ หรือหอบเหนื่อยมากขึ้น ให้ยกระดับเป็น **HFNC / NIV (CPAP/BiPAP) หรือเตรียม RSI Intubation** ทันที!"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามเปิด Simple Face Mask ต่ำกว่า 5 L/min และห้ามใช้ NRB โดยที่ถุง Reservoir แฟบ!** จะเกิด **CO2 Rebreathing** ทำให้ผู้ป่วยคั่งคาร์บอนไดออกไซด์และซึมลง!",
+      "**อันตรายจากการให้ออกซิเจนมากเกินไป (Hyperoxia Hazards)**: (1) **Hypercapnic Respiratory Failure ใน COPD** (Haldane effect + ลด Hypoxic pulmonary vasoconstriction + กด Hypoxic drive → คุม SpO2 88–92% ด้วย Venturi/NC!) (2) **Absorption Atelectasis** (3) **Oxygen Toxicity / ROS / ARDS** (ลด FiO2 <=0.6 เร็วที่สุดเท่าที่ทำได้) (4) **ROP ในทารก Preterm** (คุม 90–94%)",
+      "**Fire Hazard**: ห้ามจุดไฟ/ใช้จี้ไฟฟ้าใกล้แหล่งจ่ายออกซิเจนความเข้มข้นสูง โดยเฉพาะบริเวณใบหน้า/ทางเดินหายใจ!",
+      "ภาวะ **Carbon Monoxide Poisoning** (SpO2 บนเครื่องวัดปกติหลอก!) ให้ **100% O2 via NRB** ทันทีไม่ว่า SpO2 จะขึ้นเท่าไร และส่ง Co-oximetry / Carboxyhemoglobin!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบรหัสสีและอัตราไหล (L/min) ของหัว **Venturi Mask** ที่มีในหอผู้ป่วยของ รพ. (สีน้ำเงิน 24%, ขาว 28%, ส้ม 31%, เหลือง 35%, แดง 40%, เขียว 60%) และแนวทางติดตาม ROX Index ในหอผู้ป่วยที่ใช้ HFNC"
+    ]
   }
 ]

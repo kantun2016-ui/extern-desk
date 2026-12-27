@@ -820,5 +820,54 @@
         "ก้อนที่ต่ำกว่าขาหนีบ (Inguinal ligament) ในหญิงสูงอายุ -> **Femoral Hernia** เสี่ยง Strangulation สูงมาก ปรึกษาศัลยกรรมทันที!"
       ]
     }
+  },
+  {
+    "id": "kub-trauma",
+    "setting": "SURG",
+    "title": "KUB Trauma — Renal, Bladder & Urethral Injury (AUA / EAU / ATLS 11e)",
+    "subtitle": "CT w/ Delayed Phase, NOM ไต, Extraperitoneal vs Intraperitoneal Bladder & RUG ก่อนใส่ Foley",
+    "evidence_basis": "AUA Urotrauma Guideline (2020), EAU Urological Trauma Guidelines & ATLS 11th Edition (2025)",
+    "source_note": "Y5/Trauma/KUB Trauma.pdf (Chayanon Jaiua, MD — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ระดับ Hematuria ไม่ได้สัมพันธ์กับความรุนแรงของการบาดเจ็บไตเสมอไป!** (เช่น Renal pedicle avulsion / UPJ disruption อาจไม่มี Hematuria เลย!) — ข้อบ่งชี้ส่ง **CT Abdomen & Pelvis with IV contrast + Delayed (Excretory) phase (10–15 นาที)**: **Gross hematuria**, Microscopic hematuria (>5 RBC/HPF) ร่วมกับ **SBP <90 mmHg**, Rapid deceleration / ตกจากที่สูง, แผลทะลุสีข้าง/หลัง หรือกระดูกซี่โครงล่างหัก",
+      "**Urethral Injury (ต้องคัดกรองก่อนใส่ Foley เสมอ!)**: หากมี **เลือดออกปลายท่อปัสสาวะ (Blood at urethral meatus), Perineal/Scrotal butterfly hematoma, ปัสสาวะไม่ออกร่วมกับ Pelvic fracture, หรือ High-riding prostate** -> **ห้ามใส่ Foley catheter เด็ดขาด!** ต้องส่งทำ **Retrograde Urethrogram (RUG)** ก่อนและปรึกษา Urology!",
+      "**Bladder Rupture**: ยืนยันด้วย **CT Cystogram / Retrograde Cystogram** (ฉีดสารทึบรังสีเข้ากระเพาะปัสสาวะ `>=300 mL`!) แยก **Extraperitoneal** (~80%, พบร่วม Pelvic fx → รักษาด้วย Foley drainage 10–14 วัน) เทียบ **Intraperitoneal** (แตกที่ Dome ลุกลามเข้าช่องท้อง → **ต้องผ่าตัดเย็บซ่อม OR ทุกราย!**)"
+    ],
+    "key_labs": [
+      "Urinalysis (UA — Gross vs Microscopic hematuria >5 RBC/HPF), CBC (Serial Hct), BUN/Cr, Electrolytes, Coagulogram, Type & Crossmatch (หาก Unstable / High-grade injury)",
+      "**CT Abdomen & Pelvis with IV Contrast + Delayed Phase** (ประเมิน AAST Renal Grade I–V, Vascular blush, Medial hematoma/Urinoma, UPJ/Ureteral injury) | **CT/Retrograde Cystogram** (Bladder) | **Retrograde Urethrogram (RUG)** (Urethra)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ **Non-Operative Management (NOM)** ของแผนกศัลยศาสตร์ยูโร รพ.: ไตบาดเจ็บ Grade I–IV (และ Grade V ที่เสถียร) รักษาแบบ NOM ได้ด้วย Bed rest + Serial Hct + **Repeat CT ภายใน 48–72 ชม.** ใน Grade IV–V หรือมี Urinary extravasation; หากมี Active arterial contrast blush ให้พิจารณา **Angioembolization** ก่อนผ่าตัด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q1–4h (q15min หาก Unstable), ติดตาม **Serial Hct q4–6h** ใน 24 ชม.แรก และบันทึกสี/ปริมาณปัสสาวะ (Gross hematuria ค่อยๆ จางลงหรือไม่ — Strict I/O)",
+        "เฝ้าระวังอาการแทรกซ้อนของ NOM: ไข้, ปวดสีข้างมากขึ้น, Hct ตกลงต่อเนื่อง, ท้องอืด/Ileus (สงสัย Delayed bleeding หรือ Urinoma/Infection!)"
+      ],
+      "investigations": [
+        "UA, CBC (Baseline & Serial Hct), BUN/Cr, Electrolytes, Coagulogram, Type & Screen/Crossmatch",
+        "CT Abdomen & Pelvis with IV contrast + **Delayed (Excretory) phase** (ในผู้ป่วยเสถียรที่มีข้อบ่งชี้ Renal/Ureteral trauma)",
+        "ส่ง **Retrograde Urethrogram (RUG)** ก่อนใส่ Foley หากสงสัย Urethral injury และ **CT/Retrograde Cystogram** หากมี Gross hematuria + Pelvic fracture",
+        "Consult **Urology / Trauma Surgery STAT!** (และ Repeat CT ใน 48–72 ชม. สำหรับ High-grade renal injury Grade IV–V ที่มี Urinary extravasation)"
+      ],
+      "fluids_diet": [
+        "NPO (ในราย Unstable, High-grade renal injury, สงสัย Intraperitoneal bladder rupture หรือเตรียมผ่าตัด/Angioembolization) + **Absolute Bed Rest** จนกว่า Gross hematuria จะจางลงใน Renal NOM",
+        "เปิด IV access + Resuscitate ด้วย Isotonic Crystalloid (0.9% NaCl / LRS) ± เติม PRC หาก Hct ตก/Unstable",
+        "กรณี **Uncomplicated Extraperitoneal Bladder Rupture**: คา **Large-bore Foley Catheter (18–20 Fr)** ระบายต่อเนื่อง 10–14 วัน แล้วทำ Cystogram ซ้ำก่อนถอดสาย | กรณี **Urethral Disruption**: ห้ามฝืนใส่ Foley เตรียม **Suprapubic Cystostomy (SPC)** โดย Urology!"
+      ],
+      "medications": [
+        "IV Analgesia (Paracetamol IV / Opioid titrate — หลีกเลี่ยง NSAIDs เพราะเสี่ยงไตเสื่อมและเลือดออกเพิ่ม!)",
+        "Prophylactic / Empiric IV Antibiotics (เฉพาะกรณี **Penetrating trauma**, **Urinary extravasation / Urinoma**, **Intraperitoneal rupture** หรือเตรียมทำหัตถการ/ผ่าตัด — เช่น Ceftriaxone 2 g IV หรือตามแนวทาง Urology รพ.)",
+        "Stool softener (เช่น Lactulose / Senna) ระหว่าง Bed rest เพื่อป้องกันการเบ่งถ่ายที่กระตุ้นเลือดออกซ้ำจากไต"
+      ],
+      "red_flags": [
+        "**Absolute Indications for Immediate Renal OR / Intervention**: Hemodynamic instability ไม่ตอบสนองต่อ Resuscitation, **Pulsatile / Expanding retroperitoneal hematoma**, สงสัย **Renal vascular pedicle avulsion** หรือ **UPJ avulsion**!",
+        "**Intraperitoneal Bladder Rupture** (สารทึบรังสีรั่วล้อมลำไส้ในช่องท้อง) หรือ Extraperitoneal ที่มีชิ้นกระดูกทิ่ม/ทะลุช่องคลอด-ทวารหนัก/Bladder neck -> **Emergency Surgical Repair!**",
+        "**Blood at Urethral Meatus / Perineal Hematoma** -> **ห้ามใส่ Foley catheter!** เสี่ยงเปลี่ยน Partial tear เป็น Complete urethral disruption!"
+      ]
+    }
   }
 ]

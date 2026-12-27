@@ -3,6 +3,7 @@ import { Copy, Send, ShieldAlert, Search, AlertTriangle, ClipboardList, HeartPul
 import ErQuickWorkupBanner from './ErQuickWorkupBanner';
 import RabiesTetanusHelper from './RabiesTetanusHelper';
 import OpenFractureHelper from './OpenFractureHelper';
+import NeonateFeedGirHelper from './NeonateFeedGirHelper';
 import AclsAlgorithmPanel, { ACLS_PROTOCOL_IDS } from './AclsAlgorithmPanel';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { ALL_PROTOCOLS, DEFAULT_PROTOCOL_ID, SETTING_TABS, PILL_ACTIVE_CLS } from '../utils/standingOrdersCatalog';
@@ -149,6 +150,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
           <ErQuickWorkupBanner protocol={protocol} />
           {protocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
           {protocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
+          {(protocol.setting === 'PED' || settingFilter === 'PED') && <NeonateFeedGirHelper protocolId={protocol.id} targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
 
           <div className="bg-white p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">

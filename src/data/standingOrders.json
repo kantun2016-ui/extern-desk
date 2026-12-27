@@ -660,5 +660,54 @@
         "ไม่ตอบสนองทางคลินิกหลังได้ยาครบ 48 ชม. -> พิจารณา Repeat LP (เช็กเชื้อดื้อยา/TBM/Fungus) และ MRI Brain หา Brain abscess / Subdural empyema"
       ]
     }
+  },
+  {
+    "id": "acute-sbo",
+    "title": "Acute Small Bowel Obstruction (SBO — Bologna / Schwartz’s 11e)",
+    "subtitle": "Drip & Suck (NG Decompression + IVF/K+), ตรวจ Hernia/PR, CT หา Strangulation & Gastrografin",
+    "evidence_basis": "WSES Bologna Guidelines for Adhesive SBO & Schwartz’s Principles of Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-27-Duodenum and Small Intestine.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน 4 อาการหลัก: **Colicky abdominal pain, Nausea/Vomiting, Abdominal distension, Obstipation** (หมายเหตุ: ช่วงแรกหรือ Partial SBO อาจยังมีถ่ายเหลวได้ — **ห้ามตัด SBO ออกเพราะมี Diarrhea!**)",
+      "ตรวจร่างกายสำคัญที่ห้ามลืมเด็ดขาด: (1) คลำ **Groin / Femoral / Inguinal / Incisional Hernia** ทุกจุด (สาเหตุอันดับ 2 รองจาก Post-op adhesion!) (2) ทำ **Rectal Examination (PR)** (ดู Empty rectum / Mass / Blood) (3) ประเมิน **SIRS / Fever / Localized tenderness / Guarding / Rebound** เพื่อคัดกรอง **Strangulation / Bowel ischemia**!",
+      "แยกระหว่าง **Simple Adhesive SBO** (ลอง Non-operative management \"Drip & Suck\" ได้ 24–72 ชม.) กับ **Complicated / Strangulated / Closed-loop SBO / Incarcerated Hernia** (ต้อง **Emergency Laparotomy ทันที!**)"
+    ],
+    "key_labs": [
+      "Acute Abdomen Series: **CXR upright** (หา Free air) + **Supine & Upright Abdominal X-ray** (ดู Dilated small bowel >3 cm, Valvulae conniventes ครบวง, Stepladder multiple air-fluid levels)",
+      "**CT Abdomen & Pelvis with IV contrast** (Gold standard — บอก Transition point, สาเหตุ, Closed-loop obstruction, Bowel wall ischemia / Pneumatosis intestinalis / Portal venous gas)",
+      "CBC (WBC สูงชี้บ่ง Strangulation), BUN/Cr (Pre-renal AKI จาก Third-space loss), **Electrolytes (Hypokalemia / Hypochloremic metabolic alkalosis)**, VBG + **Serum Lactate** (สูงใน Bowel ischemia!), Coag, Type & Screen"
+    ],
+    "review_highlights": [
+      "ตรวจสอบโปรโตคอล **Water-soluble contrast (Gastrografin) challenge** ของแผนกศัลยกรรม รพ. (หลังดูด NG จนยุบใน Adhesive SBO ที่ไม่มี Strangulation: หากสารทึบรังสีผ่านถึง Colon ใน 24 ชม. ทำนายความสำเร็จของ Non-operative management ได้สูง) และเกณฑ์เวลาทดลอง Conservative (ปกติไม่เกิน 48–72 ชม.)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q2–4h (เฝ้าระวังไข้, Tachycardia, Hypotension ซึ่งชี้บ่ง Strangulation/Sepsis)",
+        "Record Strict I/O + บันทึกปริมาณและสีของ **NG content** (Feculent / Bilious / Bloody) ทุก 8 ชม. (Keep UOP >= 0.5 mL/kg/hr)",
+        "Serial Abdominal Examination ทุก 4–6 ชม. โดยทีมแพทย์ชุดเดิม (เฝ้าระวัง Rebound, Guarding, ปวดรุนแรงขึ้นต่อเนื่อง)"
+      ],
+      "investigations": [
+        "Acute Abdomen Series (CXR upright + Supine & Upright Abdominal X-ray) STAT",
+        "CT Abdomen & Pelvis with IV contrast (หากไม่มีข้อห้ามและยังไม่ชัดเจนว่าต้องเข้า OR ทันที)",
+        "CBC, BUN/Cr, Electrolytes, VBG/Lactate, Coagulogram, Type & Screen/Crossmatch และ Consult General Surgery STAT!"
+      ],
+      "fluids_diet": [
+        "**NPO เด็ดขาด** (งดน้ำและอาหารทางปากทุกราย)",
+        "ใส่ **Nasogastric (NG) Tube ขนาดใหญ่ (No. 16–18 Fr)** ต่อ Intermittent/Low continuous suction เพื่อ Decompress ลำไส้ ลดอาเจียนและลดเสี่ยง Aspiration",
+        "Resuscitate ด้วย **Isotonic Crystalloid (0.9% NaCl หรือ LRS)** แก้ Dehydration + **เติม KCl ในน้ำเกลือเมื่อยืนยันว่ามีปัสสาวะออกดี** (แทนที่การสูญเสียน้ำ/K+/Cl- จากอาเจียนและ NG content แบบ 1:1)"
+      ],
+      "medications": [
+        "IV Analgesia & Antiemetic (เช่น Paracetamol IV / Ondansetron / Opioid titrate — หลีกเลี่ยง Prokinetic เช่น Metoclopramide ใน Mechanical obstruction เด็ดขาด!)",
+        "กรณีสงสัย **Strangulation / Perforation / Sepsis** หรือเตรียมเข้า OR: เริ่ม Broad-spectrum IV Antibiotic ครอบคลุม Gram-negative & Anaerobes (เช่น **Ceftriaxone 2 g IV q24h + Metronidazole 500 mg IV q8h** หรือ Pip-Tazo ตามแนวทาง รพ.)",
+        "กรณี **Adhesive SBO ที่ไม่มีสัญญาณ Strangulation**: พิจารณา **Water-soluble contrast (Gastrografin 50–100 mL)** ทางสาย NG ตามคำสั่งศัลยแพทย์ (ติดตามฟิล์มที่ 8–24 ชม.)"
+      ],
+      "red_flags": [
+        "ไข้สูง, ชีพจรเต้นเร็วไม่ลงหลังให้น้ำเกลือ, ปวดท้องรุนแรงต่อเนื่อง (เปลี่ยนจาก Colicky เป็น Constant pain), Guarding/Rebound, WBC สูง หรือ **Lactate สูง** -> สงสัย **Strangulated SBO / Bowel Necrosis!** เข้า Emergency OR ทันที!",
+        "CT พบ **Closed-loop obstruction, Pneumatosis intestinalis, Mesenteric venous gas, Free air** หรือคลำพบ **Incarcerated/Strangulated Hernia** -> ห้ามรอดูอาการ! Emergency Surgery STAT!",
+        "Non-operative management ไม่ดีขึ้นภายใน 48–72 ชม. หรือ NG output สูงต่อเนื่อง -> ประเมินผ่าตัดกับศัลยแพทย์"
+      ]
+    }
   }
 ]

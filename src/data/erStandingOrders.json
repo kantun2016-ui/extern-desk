@@ -1667,5 +1667,60 @@
         "ปวดน่องตึงรุนแรงขึ้นหลังผ่าตัดเปิดหลอดเลือด (Pain out of proportion / Pain on passive stretch) -> **Reperfusion Compartment Syndrome!** แจ้ง Vascular Surgery ทำ **4-Compartment Fasciotomy** ทันที!"
       ]
     }
+  },
+  {
+    "id": "er-electrical-injury",
+    "setting": "ER",
+    "triage_hint": "ER / Trauma • Low vs High Voltage (>=1000 V), Lightning & Rhabdomyolysis",
+    "title": "Electrical & Lightning Injury (Rosen’s 10e / ATLS 11e)",
+    "subtitle": "Cardiac Monitor, UOP 1.5–2 mL/kg/hr (Myoglobinuria), Compartment & Reverse Triage",
+    "evidence_basis": "Rosen’s Emergency Medicine 10e & ATLS 11th Edition (2025)",
+    "source_note": "Y5/ER/-Electrical injury.pdf (Panida Ruangrith — Emergency Department)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "แยกประเภทและแรงดันไฟฟ้าทันที: **Low Voltage (<1,000 V — ไฟบ้าน)** vs **High Voltage (>=1,000 V — สายแรงสูง)** vs **Electrical Arc / Flash Burn** vs **Lightning (ฟ้าผ่า — ใช้ Reverse Triage ในอุบัติภัยหมู่: ช่วยผู้ที่ดูเหมือนเสียชีวิต/Asystole ก่อน เพราะ Prolonged CPR มีโอกาสรอดสูง!)",
+      "ทำ **Primary Survey (X-ABCDE) + C-Spine Immobilization** เสมอใน High-voltage / ตกจากที่สูง / ฟ้าผ่า (แรงกระตุก Tetanic contraction ทำให้เกิด **Spine fracture** และ **Posterior shoulder dislocation** ได้!)",
+      "ตรวจหา **Entry & Exit wounds**, แผลไหม้ลึกใต้ผิวหนัง (**Iceberg effect — ผิวหนังดูไหม้น้อยแต่กล้ามเนื้อลึกตายมาก!**), ภาวะ **Compartment syndrome** และในหญิงตั้งครรภ์ **GA >=20–24 wks** ต้องติด **FHR & Uterine monitoring >=4 ชม.** (เสี่ยง Abruptio placentae!)"
+    ],
+    "key_labs": [
+      "**12-lead EKG STAT** ทุกราย (คัดกรอง VF/Asystole, PVC/Bigeminy, Conduction block, Myocardial injury/Ischemia)",
+      "ใน High-voltage / มีอาการ / แผลไหม้ / ผิดปกติ EKG: **CBC, BUN/Cr, Electrolytes (K+ สูงจาก Muscle necrosis!), CPK, UA (Blood+ แต่ไม่พบ RBC = Myoglobinuria!), Coag, Troponin (ตามอาการ), VBG/Lactate**",
+      "Imaging ตามกลไกบาดเจ็บ: X-ray C-spine / Shoulder (Axillary/Y-view หา Posterior dislocation!) / Long bones หากปวดหรือสงสัยกระดูกหัก"
+    ],
+    "pediatric_dose_caution": [
+      "**เด็กเล็กกัดสายไฟ (Oral Commissure Burn)**: มักเป็นแผลไหม้เฉพาะที่มุมปาก/ลิ้น — ระวัง **Delayed Labial Artery Bleeding รุนแรงในช่วงวันที่ 5–14** เมื่อสะเก็ดแผล (Eschar) หลุด! ต้องสอนผู้ปกครองวิธีกดห้ามเลือดที่มุมปากด้วยนิ้วและนัดติดตามใกล้ชิดกับศัลยกรรมตกแต่ง/ENT",
+      "Fluid Resuscitation ในเด็ก High-voltage / Rhabdomyolysis: เริ่ม Balanced crystalloid **20 mL/kg IV bolus** หากช็อก แล้วปรับอัตราหยดให้ได้ **Urine output 1.5–2 mL/kg/hr** (สูตร Parkland มักประเมินความเสียหายของกล้ามเนื้อลึกต่ำกว่าความจริง — อย่าใช้ %TBSA ผิวหนังอย่างเดียว!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ Admission ของ รพ.: Low-voltage (<1,000 V) ที่ไม่มีอาการและ EKG ปกติสามารถจำหน่ายได้; หากมีอาการ/EKG ผิดปกติใหม่ให้ Observe >=6–24 ชม.; High-voltage (>=1,000 V) หรือมี Myoglobinuria/LOC/Chest pain ต้อง Admit ติด Cardiac monitor และส่งต่อ Burn Center หากแผลกว้าง"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG monitoring + Record V/S + SpO2 (Low-voltage ผิดปกติ Observe >=6 ชม.; High-voltage >=1,000 V Admit Cardiac monitor >=24 ชม.)",
+        "Record Strict Hourly Urine Output (Foley catheter ใน High-voltage/Burn ลึก — เป้าหมาย **UOP 1.5–2 mL/kg/hr** จนปัสสาวะใสไม่เป็นสีโค้ก!)",
+        "Serial Neurovascular & Compartment check ของรยางค์ทุก 1–2 ชม. และ Continuous FHR/UC monitoring >=4 ชม. ในหญิงตั้งครรภ์ GA >=20 wks"
+      ],
+      "investigations": [
+        "12-lead EKG STAT ทุกราย (หา Arrhythmia / Conduction block / Ischemia)",
+        "High-voltage / Symptomatic: CBC, BUN/Cr, Electrolytes (K+), CPK, UA (Myoglobinuria), VBG/Lactate ± Troponin",
+        "Plain X-ray C-spine / Shoulder / Extremities ตามการตรวจร่างกาย (คัดกรอง Fracture & Posterior shoulder dislocation) และ Consult Burn/Plastic/Ortho STAT หากแผลลึกหรือสงสัย Compartment syndrome"
+      ],
+      "fluids_diet": [
+        "NPO หากมี High-voltage injury, แผลไหม้รุนแรง หรือเตรียมผ่าตัด Fasciotomy / Debridement",
+        "เปิด Large-bore IV 2 เส้น + Aggressive Isotonic Crystalloid (0.9% NaCl / LRS) resuscitation ปรับอัตราหยดตาม **Urine output 1.5–2 mL/kg/hr** (ไม่ยึดติด Parkland formula จากแผลผิวหนังอย่างเดียว!)",
+        "ทำความสะอาดและปิดแผลไหม้ด้วย Sterile moist dressing + ดูแล C-spine immobilization จนกว่าจะ Clear"
+      ],
+      "medications": [
+        "Tetanus Prophylaxis (**dT 0.5 mL IM** ± **TIG** ตามประวัติวัคซีนและลักษณะแผลไหม้)",
+        "IV Analgesia (เช่น Morphine / Fentanyl IV titrate — ระวังอย่าให้บดบังอาการ Compartment syndrome)",
+        "รักษาภาวะแทรกซ้อน: แก้ **Hyperkalemia** (10% Calcium Gluconate, Insulin+D50W) หาก K+ สูง/EKG เปลี่ยน; ให้ **Sodium Bicarbonate** เฉพาะกรณี Severe acidosis / Rhabdomyolysis ตามแนวทาง รพ. (ไม่ให้ Routine หากปัสสาวะออกดี)"
+      ],
+      "red_flags": [
+        "ปวดรยางค์ตึงมาก (Pain out of proportion), ชา, ชีพจรปลายมือ/เท้าเบาลง -> **Acute Compartment Syndrome จาก Deep muscle necrosis!** แจ้งศัลย์ทำ **Emergency Fasciotomy / Escharotomy** ทันที!",
+        "ปัสสาวะสีแดงเข้ม/สีโค้ก + CPK สูงมาก + K+ สูง -> **Severe Rhabdomyolysis & AKI!** เพิ่ม IV Fluid ให้ UOP 1.5–2 mL/kg/hr และเฝ้าระวัง Arrhythmia จาก Hyperkalemia!",
+        "หญิงตั้งครรภ์โดนไฟดูด (แม้แรงดันต่ำ) หรือเด็กมี Oral commissure burn -> เสี่ยง Abruptio placentae / Delayed labial artery hemorrhage วันที่ 5–14!"
+      ]
+    }
   }
 ]

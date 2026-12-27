@@ -724,5 +724,56 @@
         "Labile hypoxia + Pre/Post-ductal SpO2 ต่าง >10% ไม่ตอบสนองต่อ O2 -> สงสัย **PPHN หรือ Critical CCHD** (เตรียม Echo + ปรึกษา Neonatology/Ped Cardio STAT)"
       ]
     }
+  },
+  {
+    "id": "ped-functional-constipation",
+    "setting": "PED",
+    "triage_hint": "Ped GI • Thai CPG 2564 / ROME IV — คัดกรอง Red Flags ก่อนให้ยาระบาย",
+    "title": "Pediatric Constipation (Disimpaction & Maintenance — Thai CPG 2564)",
+    "subtitle": "Rule-out Hirschsprung / Obstruction, PEG 4000 / Lactulose & Infant Dyschezia",
+    "evidence_basis": "แนวทางเวชปฏิบัติการดูแลรักษาเด็กท้องผูก พ.ศ. 2564 (สมาคมกุมารเวชศาสตร์ทางเดินอาหารและตับแห่งประเทศไทย) & ROME IV",
+    "source_note": "Y4/PED/LECTURE/NB/Common gastrointestinal disorder in newborn (Dr. Napas / Dr. Phatchara, BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คัดกรอง Red Flags ทางศัลยกรรม/โรคทางกายก่อนเสมอ!** (ห้ามวินิจฉัย Functional constipation หากมีข้อใดข้อหนึ่ง): เริ่มท้องผูก **อายุน้อยกว่า 1 เดือน**, **ถ่ายขี้เทาช้า >48 ชม.** (Hirschsprung!), **อาเจียนสีเขียว (Bilious vomiting)**, **ถ่ายเป็นมูกเลือดโดยไม่มี Anal fissure**, ท้องอืดมาก, **Ribbon stool**, Failure to thrive, รูทวารผิดตำแหน่ง หรือ **Sacral dimple / Tuft of hair / ขาอ่อนแรง** (Spinal dysraphism)!",
+      "เกณฑ์ **ROME IV (Functional Constipation)**: มี >=2 ใน 6 ข้อ อย่างน้อยสัปดาห์ละ 1 ครั้ง นาน >=1 เดือน (ถ่าย <=2 ครั้ง/สัปดาห์, กลั้นอุจจาระ/Retentive posturing, ถ่ายแข็งเจ็บ, ก้อนอุจจาระใหญ่ใน Rectum, อุจจาระขนาดใหญ่จนอุดตันส้วม, อุจจาระเล็ด >=1 ครั้ง/สัปดาห์หลังฝึกขับถ่าย) — **ไม่จำเป็นต้องทำ PR หรือ Film Abdomen แบบ Routine!**",
+      "แยก **Infant Dyschezia (<9 เดือน)** ออกจากการท้องผูก: ทารกร้องเบ่งหน้าแดง 10–20 นาทีแต่ถ่ายออกมาเป็น **อุจจาระนิ่ม** → หายเองได้ตามวัย **ห้ามให้ยาระบายและห้ามสวน/กระตุ้นก้น!**"
+    ],
+    "key_labs": [
+      "Functional constipation ที่ไม่มี Red flags: **ไม่ต้องส่ง Plain abdominal X-ray หรือเจาะ Lab แบบ Routine!**",
+      "เฉพาะรายที่มี Red flags หรือไม่ตอบสนองต่อการรักษามาตรฐาน: ส่งตรวจตามสาเหตุ (เช่น Barium enema / Rectal biopsy หา Hirschsprung, Free T4/TSH หา Hypothyroidism, Serum Ca, Spinal MRI หากสงสัย Tethered cord)"
+    ],
+    "pediatric_dose_caution": [
+      "**ห้ามใช้ Sodium Phosphate Enema (เช่น Unison/Fleet) ในทารกอายุน้อยกว่า 1–2 ปี หรือเด็กโรคไต!** เสี่ยง Hyperphosphatemia, Severe Hypocalcemia และ Electrolyte imbalance ถึงแก่ชีวิต! (หากจำเป็นต้องสวนในเด็กเล็กใช้ **0.9% NaCl enema** 6 mL/kg/day หรือ 5–10 mL ในทารก)",
+      "**PEG 4000** แนะนำเป็น First-line ในเด็กอายุ **>1 ปี** (Disimpaction 1–2 g/kg/day max 100 g/day นาน 3–7 วัน; Maintenance 0.5–1 g/kg/day) | เด็ก **<1 ปี** เลือกใช้ **Lactulose** (1–3 mL/kg/day แบ่ง 1–2 ครั้ง) | **Milk of Magnesia (MOM)** ใช้ในอายุ >2 ปีและระวังในไตเสื่อม"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรยาและขนาดซอง **PEG 4000** (เช่น Forlax 4 g / 10 g) ที่มีในบัญชียา รพ. และเน้นย้ำผู้ปกครองว่า **Maintenance therapy ต้องกินต่อเนื่องอย่างน้อย 2 เดือน** (และอาการหายสนิทอย่างน้อย 1 เดือน) แล้วค่อยๆ ลดยาใน 1–3 เดือน มิฉะนั้นจะกลับเป็นซ้ำ!"
+    ],
+    "categories": {
+      "monitoring": [
+        "บันทึก **Stool Diary (Bristol Stool Scale เป้าหมาย Type 4)**, ความถี่การถ่าย, อาการปวดท้อง/ถ่ายเล็ด และน้ำหนัก-ส่วนสูงติดตามการเจริญเติบโต",
+        "ประเมินการตอบสนองหลัง Disimpaction ภายใน 1–2 สัปดาห์ และนัดติดตาม Maintenance ทุก 1–2 เดือน"
+      ],
+      "investigations": [
+        "กรณี Functional constipation ชัดเจนและไม่มี Red flags: ไม่ต้องส่ง Abdominal X-ray หรือ PR แบบ Routine",
+        "กรณีมี Red flags (ถ่ายขี้เทาช้า >48 ชม., อาเจียนเขียว, ท้องอืดมาก, FTT): ปรึกษากุมารศัลย์/กุมารแพทย์ระบบทางเดินอาหาร และส่งตรวจเฉพาะโรค (เช่น Contrast enema, TSH/FT4, Electrolytes/Ca)"
+      ],
+      "fluids_diet": [
+        "เด็กทารก: **ไม่ต้องหยุดนมแม่**; ในเด็กกินนมผสมให้ตรวจสอบการชงนมให้ถูกสัดส่วน (หากสงสัยแพ้โปรตีนนมวัว CMPA ลองเปลี่ยนเป็น eHF 2–4 สัปดาห์)",
+        "เด็กโต: ดื่มน้ำให้เพียงพอ + ใยอาหารเป้าหมาย **(อายุ + 5) กรัม/วัน** + ออกกำลังกาย ~60 นาที/วัน + ฝึกนั่งส้วมหลังมื้ออาหาร 5–10 นาที (Toilet training + ที่วางเท้า + ระบบรางวัล ไม่ลงโทษ!)"
+      ],
+      "medications": [
+        "**Step 1 — Fecal Disimpaction** (หากมีก้อนอุจจาระอัดแน่น — นาน 3–7 วัน): **Oral PEG 4000 1–2 g/kg/day** (max 100 g/day แบ่ง 1–2 ครั้ง) หรือ **Lactulose 4–6 mL/kg/day** นาน 6 วัน (หรือ Rectal NSS / Bisacodyl 5–10 mg OD ในอายุ >2 ปี หากกินไม่ได้)",
+        "**Step 2 — Maintenance Therapy** (ให้ต่อเนื่องอย่างน้อย **2 เดือน** และอาการหาย >=1 เดือนก่อนค่อยๆ Taper 1–3 เดือน): **PEG 4000 0.5–1 g/kg/day** (อายุ >1 ปี) หรือ **Lactulose 1–3 mL/kg/day** แบ่ง 1–2 ครั้ง หรือ **MOM 1–3 mL/kg/day** (อายุ >2 ปี ระวังโรคไต)",
+        "Adjunct ระยะสั้น (<3 เดือนในอายุ >2 ปี หากยังถ่ายยาก): พิจารณา Stimulant laxative เช่น **Senna 7.5–15 mg hs** หรือ **Bisacodyl 5–10 mg hs**"
+      ],
+      "red_flags": [
+        "ถ่ายขี้เทาช้า >48 ชม. หลังคลอด, ท้องผูกตั้งแต่เดือนแรก, ท้องอืดมาก + ถ่ายพุ่ง/ไข้ -> สงสัย **Hirschsprung’s Disease / Hirschsprung-Associated Enterocolitis (HAEC)!** NPO + IV Fluid + IV ATB + Consult กุมารศัลย์ STAT!",
+        "อาเจียนสีเขียว (Bilious vomiting) หรือปวดท้องบีบเป็นพักๆ ร้องกวนไม่หยุด + ถ่ายเป็นมูกเลือด -> สงสัย **Malrotation with Volvulus / Intussusception!** ภาวะฉุกเฉินทางศัลยกรรม!",
+        "พบ Sacral dimple ลึก/กลุ่มขนบริเวณก้นกบ หรือกล้ามเนื้อขาอ่อนแรง/Reflex ลดลง -> สงสัย **Spinal Dysraphism / Tethered Cord** ส่งตรวจ Neuro/MRI!"
+      ]
+    }
   }
 ]

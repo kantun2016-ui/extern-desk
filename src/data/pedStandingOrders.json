@@ -830,5 +830,58 @@
         "ผู้ป่วย Nephrotic มีไข้ + ปวดท้อง/กดเจ็บทั่วท้อง -> สงสัย **Spontaneous Bacterial Peritonitis (SBP — *S. pneumoniae* / Gram-negative)!** เจาะ H/C + Ascitic tap และให้ Empiric IV Ceftriaxone ทันที!"
       ]
     }
+  },
+  {
+    "id": "ped-cchd-emergency",
+    "setting": "NEONATE",
+    "triage_hint": "Neonatal / Ped Cardio • Ductal-Dependent CCHD (PGE1) & Tet Spell",
+    "title": "Critical Congenital Heart Disease (CCHD — PGE1) & Tet Spell",
+    "subtitle": "Pre/Post-ductal SpO2, Hyperoxia Test, PGE1 (เฝ้าระวัง Apnea!) & Hypercyanotic Spell",
+    "evidence_basis": "AHA/AAP Neonatal Cardiac Care Guidelines, Nelson Essentials of Pediatrics & Harriet Lane 23e",
+    "source_note": "Y5/TheHeart/emergency in CCHD lec resident Mar 2026.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คัดกรองภาวะ **Ductal-Dependent CCHD** ในทารกแรกเกิด (มักทรุดช่วงวันที่ 1–14 เมื่อ PDA เริ่มปิด!): (1) **Severe Cyanosis / Parallel circulation** (`d-TGA`, `PA-VSD`, `PA-IVS`) (2) **Shock / Low Cardiac Output / ชีพจรขาเบา** (`HLHS`, `Severe CoA`, `IAA` — แยกจาก Neonatal Sepsis เสมอ!) (3) **Obstructed TAPVR** (เขียวมาก + หอบ + CXR \"Snowman in snowstorm\" / Pulmonary venous congestion)",
+      "วัด **Pre-ductal SpO2 (มือขวา) เทียบ Post-ductal SpO2 (เท้า)** และวัด **BP ทั้ง 4 รยางค์ (4-extremity BP)**: **Pre > Post** (Differential cyanosis = PPHN, CoA, IAA) | **Pre < Post** (Reverse differential cyanosis = **d-TGA + PPHN / CoA**!) | BP แขนขวาสูงกว่าขา `>10–20 mmHg` = Coarctation of Aorta!",
+      "หากสงสัย **Ductal-Dependent CCHD สูง** (เขียวรุนแรงไม่ตอบสนองต่อ O2 / Hyperoxia test PaO2 <100–150 mmHg หรือ Shock + ชีพจรขาหาย): **เริ่ม Prostaglandin E1 (PGE1) IV ทันทีโดยไม่ต้องรอผล Echocardiogram!** และเตรียมชุด Intubation ข้างเตียงเสมอ (PGE1 ทำให้เกิด **Apnea** ได้ 10–12%!)"
+    ],
+    "key_labs": [
+      "Pre/Post-ductal SpO2, 4-Extremity BP, **Hyperoxia Test** (100% O2 นาน 10 นาที → Pre-ductal ABG `PaO2 >150 mmHg` บ่งชี้โรคปอด, `<100 mmHg` บ่งชี้ CCHD), VBG/ABG + Lactate, Stat DTX, CBC, Electrolytes (Ca2+ ใน DiGeorge/Truncus!), Hemoculture (ตัด Sepsis!)",
+      "**CXR** (ดูขนาดหัวใจ + Pulmonary blood flow: Egg on string = d-TGA, Boot-shaped = TOF, Snowman/Congestion = TAPVR), **12-lead EKG** และ **Echocardiogram STAT** + Consult Pediatric Cardiology!"
+    ],
+    "pediatric_dose_caution": [
+      "**Prostaglandin E1 (Alprostadil / PGE1) IV Infusion**: เริ่ม **0.05–0.1 mcg/kg/min** IV continuous (เมื่อ PDA เปิดและ SpO2/Perfusion ดีขึ้นอาจลดลงเหลือ Maintenance **0.01–0.05 mcg/kg/min** เพื่อลดผลข้างเคียง!) — **ผลข้างเคียงสำคัญ: Apnea (เตรียม ETT!), Hypotension (เตรียม NSS bolus 10 mL/kg), ไข้, Flushing!**",
+      "**เป้าหมาย SpO2 ใน CCHD (ห้ามให้ออกซิเจนมากเกินไป!)**: ตั้งเป้า **SpO2 75–85%** ใน Ductal-dependent / Single-ventricle lesions (เช่น HLHS / d-TGA) — การให้ FiO2 สูงเกินไปจะลด PVR ทำให้เลือดไหลท่วมปอดและขโมยเลือดจากร่างกาย (Systemic hypoperfusion / Acidosis!) + จำกัดสารน้ำ ~80% Maintenance ในรายมี CHF!",
+      "**Tet Spell (Hypercyanotic Spell ใน TOF)**: (1) ปลอบให้สงบ + จัดท่า **Knee-chest** (2) ให้ออกซิเจน (3) **Morphine 0.1–0.2 mg/kg IV/IM/SC** (4) 0.9% NaCl **10–20 mL/kg IV bolus** (5) หากไม่ดีขึ้นให้ **Phenylephrine 5–20 mcg/kg IV** (เพิ่ม SVR) หรือ **Propranolol 0.01–0.1 mg/kg IV ช้าๆ** + แก้ Acidosis ด้วย **NaHCO3 1–2 mEq/kg IV**!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรผสม **PGE1 (Alprostadil)** ของ NICU รพ. (ต้องเดินผ่านสาย IV/UVC ที่มั่นคง 2 เส้น ห้าม Flush แรงหรือหยุดสายกะทันหัน!) และระวังว่า **Obstructed TAPVR** อาจมีอาการแย่ลงหลังได้ PGE1 (ต้องรีบแจ้ง Ped Cardio / CVT ทำ Emergency Surgery หรือ Balloon Atrial Septostomy [BAS] ใน d-TGA/IVS!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous Cardiorespiratory monitor + **Pre-ductal (มือขวา) & Post-ductal (เท้า) SpO2** (เป้าหมาย **75–85%** ใน Ductal-dependent CCHD) + 4-Extremity BP",
+        "เฝ้าระวัง **Apnea, Hypotension, Bradycardia และไข้** อย่างใกล้ชิดระหว่างให้ PGE1 (เตรียมอุปกรณ์ Intubation & PPV ข้างเตียงตลอดเวลา!) + Record Strict I/O & Serial Lactate/VBG"
+      ],
+      "investigations": [
+        "Pre/Post-ductal ABG/VBG + Lactate (± Hyperoxia test 100% O2 x 10 min หากยังแยกโรคปอดไม่ได้), Stat DTX, CBC, Electrolytes (รวม Ionized Ca2+), Hemoculture (ตัด Sepsis ควบคู่เสมอ!)",
+        "CXR + 12-lead EKG + **Echocardiogram STAT** และ Consult Pediatric Cardiology / CVT Surgery STAT!"
+      ],
+      "fluids_diet": [
+        "**NPO** ทันทีในทารกที่สงสัย CCHD รุนแรง / Shock / ได้รับ PGE1 (เปิด IV access ที่มั่นคงอย่างน้อย 2 เส้น หรือ UVC — ใช้กล่องคำนวณ Milk/TFI & GIR ด้านบนโดยจำกัดสารน้ำ ~80% Maintenance หากมีภาวะหัวใจล้มเหลว!)",
+        "หลีกเลี่ยงการใช้ O2 ความเข้มข้นสูงเกินจำเป็นใน Ductal-dependent systemic lesions (Keep SpO2 75–85%) และให้ความอบอุ่น 36.5–37.5°C ลด Oxygen consumption",
+        "กรณี **Tet Spell (TOF)**: จัดท่า **Knee-chest position** ทันที + ลดสิ่งกระตุ้น/ความเจ็บปวด + ให้ 0.9% NaCl 10–20 mL/kg IV bolus"
+      ],
+      "medications": [
+        "**Ductal-Dependent CCHD (เริ่มก่อนรอ Echo!)**: **Prostaglandin E1 (PGE1 / Alprostadil) 0.05–0.1 mcg/kg/min IV infusion** (ปรับลดเป็น 0.01–0.05 mcg/kg/min เมื่อเสถียรเพื่อลดความเสี่ยง Apnea)",
+        "**Tet Spell (Hypercyanotic Spell)**: **Morphine 0.1–0.2 mg/kg IV/IM/SC** + **Phenylephrine 5–20 mcg/kg IV bolus** (ตามด้วย 0.1–0.5 mcg/kg/min drip หากจำเป็น) หรือ **Propranolol 0.01–0.1 mg/kg IV ช้าๆ** + **NaHCO3 1–2 mEq/kg IV** หาก Severe metabolic acidosis",
+        "กรณีแยก **Neonatal Sepsis** ออกไม่ได้ในทารกที่มาด้วย Shock: ให้ Empiric **IV Ampicillin + IV Gentamicin** ควบคู่หลังเจาะ Hemoculture (ห้ามลืมรักษาทั้ง 2 ภาวะพร้อมกันจนกว่าจะยืนยัน!)"
+      ],
+      "red_flags": [
+        "Apnea หรือหายใจแผ่วหลังเริ่ม PGE1 -> ช่วยหายใจและ **Intubate ทันที** (ห้ามหยุด PGE1 ใน Ductal-dependent CCHD!)",
+        "เขียวรุนแรง SpO2 <60–70% ไม่ขึ้นแม้ได้ PGE1 (สงสัย **d-TGA/IVS with restrictive PFO** หรือ **Obstructed TAPVR**) -> แจ้ง Ped Cardio / CVT ทำ **Emergency Balloon Atrial Septostomy (BAS)** หรือ Emergency Surgery ทันที!",
+        "ชีพจรขาหาย + Shock + Metabolic acidosis รุนแรง -> สงสัย **Ductal-dependent Systemic Flow (HLHS / Severe CoA / IAA)** เริ่ม PGE1 + Inotrope ระมัดระวัง + ย้าย NICU/PICU STAT!"
+      ]
+    }
   }
 ]

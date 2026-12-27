@@ -1722,5 +1722,60 @@
         "หญิงตั้งครรภ์โดนไฟดูด (แม้แรงดันต่ำ) หรือเด็กมี Oral commissure burn -> เสี่ยง Abruptio placentae / Delayed labial artery hemorrhage วันที่ 5–14!"
       ]
     }
+  },
+  {
+    "id": "er-abdominal-trauma",
+    "setting": "ER",
+    "triage_hint": "Trauma • Blunt vs Penetrating, eFAST, Laparotomy vs NOM (ATLS 11e)",
+    "title": "Blunt & Penetrating Abdominal Trauma (ATLS 11e / WSES)",
+    "subtitle": "eFAST, เกณฑ์ Emergency Laparotomy, ห้ามดึงอาวุธปักคา/ห้ามดันลำไส้กลับ & Solid Organ NOM",
+    "evidence_basis": "ATLS 11th Edition (2025), WSES Solid Organ Trauma Guidelines & Schwartz’s Surgery 11e",
+    "source_note": "Y5/Trauma/Abdominal injury.pdf (Trauma Unit, Dept of Surgery — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ทำ **Primary Survey (X-ABCDE)** + **Bedside eFAST STAT!** แยกบริเวณบาดเจ็บ 3 โซน: **Anterior Abdomen**, **Thoracoabdominal** (หัวนม/ใต้สะบักถึงชายโครง — ต้องคัดกรองบาดเจ็บกระบังลม/ช่องอกร่วมเสมอ!) และ **Flank/Back** (เสี่ยง Retroperitoneal/Kidney/Duodenum/Pancreas!)",
+      "**Blunt Abdominal Trauma**: Hemodynamically **Unstable + eFAST Positive** -> **Emergency Exploratory Laparotomy ทันที!** (ห้ามเข็นผู้ป่วย Unstable เข้า CT Scan!) | **Stable** -> ส่ง **CT Abdomen & Pelvis with IV contrast** เพื่อจัดเกรด AAST และพิจารณา Non-Operative Management (NOM) ± Angioembolization",
+      "**Penetrating Trauma (แทง/ถูกยิง)**: ข้อบ่งชี้เข้า **OR Laparotomy ทันที** ได้แก่ (1) Hemodynamic instability (2) **Peritonitis** (3) **Evisceration** (ลำไส้/Omentum โผล่ — ห้ามดันกลับ! คลุมด้วยก๊อซชุบ NSS อุ่น!) (4) เลือดออกจาก NG/PR (5) **อาวุธปักคา (Impaled object)** — **ห้ามดึงออกที่ ER เด็ดขาด!** ให้ตรึงไว้แล้วนำเข้า OR!"
+    ],
+    "key_labs": [
+      "Adjunct to Primary Survey: **eFAST** (RUQ Morrison’s pouch, LUQ Splenorenal, Pelvic, Pericardial + Lung sliding) + **CXR upright** (หา Free air / Hemopneumothorax / Elevated hemidiaphragm) + **Pelvis AP**",
+      "Type & Crossmatch (Activate **MTP 1:1:1** หาก Unstable!), CBC (Serial Hct), BUN/Cr, Electrolytes, Coagulogram + Fibrinogen, VBG/ABG + Lactate, **LFT + Lipase** (คัดกรอง Liver/Pancreas injury), **UA** (Gross hematuria → KUB injury!), **UPT** (หญิงวัยเจริญพันธุ์ทุกราย!)",
+      "**CT Abdomen & Pelvis with IV contrast** (เฉพาะผู้ป่วย Stable — หากมี **Seatbelt sign** ต้องเฝ้าระวัง Hollow viscus / Mesenteric injury และ Lumbar Chance fracture ซึ่ง CT แรกอาจยังไม่ชัด ต้อง Serial abdominal exam!)"
+    ],
+    "pediatric_dose_caution": [
+      "**เด็กมีตับและม้ามขนาดใหญ่เมื่อเทียบกับลำตัว + ซี่โครงยืดหยุ่นมาก**: >90% ของเด็กที่บาดเจ็บตับ/ม้ามแบบ Blunt ที่ **Hemodynamically stable** รักษาแบบ **Non-Operative Management (NOM)** ได้สำเร็จ (หลีกเลี่ยงการตัดม้ามเพื่อลดเสี่ยง OPSI!) — ต้องย้ายเข้า PICU/Ward ศัลย์ติดตาม V/S, Serial Hct และ Bed rest อย่างใกล้ชิด",
+      "Resuscitation ในเด็กบาดเจ็บช่องท้อง: Warmed isotonic crystalloid **20 mL/kg IV bolus** (ซ้ำได้ไม่เกิน 1 ครั้ง หากยังไม่คงที่ให้รีบเปลี่ยนเป็น **Warmed pRBC 10 mL/kg** + Balanced blood products!) — หากยัง Unstable แม้ได้รับ pRBC รวม >40 mL/kg ให้พิจารณา Emergency Surgery/Angioembolization และคัดกรอง **Child Abuse (Non-Accidental Trauma)** เสมอหากกลไกไม่สอดคล้อง!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง Trauma Center รพ. สำหรับ **Non-Operative Management (NOM)** ใน Solid organ injury (Liver/Spleen AAST Grade I–V ที่เสถียร), ข้อบ่งชี้ **Angioembolization** (Active contrast blush / Pseudoaneurysm) และแนวทาง Local Wound Exploration (LWE) vs Serial Exam/CT ในผู้ป่วย Stab wound Anterior abdomen ที่เสถียรและไม่มี Peritonitis"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, BP q5–15min (ในระยะ Resuscitation) และ Serial Abdominal Examination ทุก 2–4 ชม. โดยทีมแพทย์ชุดเดิมในรายสังเกตอาการ/NOM",
+        "Record Strict Hourly Urine Output (Foley catheter หลังคัดกรองไม่มี Urethral injury!) + ติดตาม Serial Hct q4–6h และ Serum Lactate"
+      ],
+      "investigations": [
+        "Bedside **eFAST STAT** + CXR + Pelvis AP X-ray",
+        "Type & Crossmatch (Activate MTP หาก Unstable), CBC, Coagulogram + Fibrinogen, VBG/Lactate, BUN/Cr, Electrolytes, LFT, Lipase, UA, UPT (หญิงวัยเจริญพันธุ์)",
+        "Consult **Trauma / General Surgery STAT!**",
+        "CT Abdomen & Pelvis with IV contrast (เฉพาะผู้ป่วย Hemodynamically Stable เท่านั้น! ห้ามส่งผู้ป่วยช็อกเข้า CT!)"
+      ],
+      "fluids_diet": [
+        "**NPO เด็ดขาด** เตรียมเข้าห้องผ่าตัด / Angioembolization / NOM monitoring",
+        "เปิด Large-bore IV 2 เส้น (No. 14–16G) + Balanced resuscitation (จำกัด Crystalloid ≤1 L ในผู้ใหญ่ช็อกและรีบให้ **PRC:FFP:Plt = 1:1:1** ตาม MTP + ให้ความอบอุ่นร่างกายป้องกัน Hypothermia)",
+        "กรณี **Evisceration** (ลำไส้โผล่): คลุมด้วย **Warm sterile NSS-soaked gauze** (ห้ามดันกลับเข้าท้อง!) | กรณี **Impaled object**: ตรึงอาวุธให้อยู่นิ่ง (ห้ามดึงออกที่ ER!) | ใส่ NG tube decompression (ระวังใน Midface/Basilar skull fracture)"
+      ],
+      "medications": [
+        "Tranexamic Acid (**TXA 1 g IV** ใน 10 นาที ภายใน 3 ชม.หลังบาดเจ็บ แล้วต่อ 1 g IV drip 8 ชม.) ในผู้ป่วยสงสัยเสียเลือดรุนแรง / Unstable",
+        "Pre-op Broad-spectrum IV Antibiotics (กรณี **Penetrating trauma** หรือสงสัย **Hollow viscus perforation** — ให้ก่อนเข้า OR): **Ceftriaxone 2 g IV + Metronidazole 500 mg IV** หรือ **Cefoxitin / Ampicillin-Sulbactam / Pip-Tazo** ตามแนวทาง Trauma รพ.",
+        "Tetanus Prophylaxis (**dT 0.5 mL IM** ± **TIG** ในแผลเปิด/Penetrating) + IV Analgesia (Fentanyl IV titrate — ระวัง BP ตก)"
+      ],
+      "red_flags": [
+        "Hemodynamically **Unstable + eFAST Positive** -> **Emergency Exploratory Laparotomy ทันที!** ห้ามเสียเวลาส่ง CT Scan!",
+        "Peritonitis (Guarding/Rebound), **Evisceration**, **Impaled object**, Free air บน CXR หรือเลือดออกทาง NG/PR ใน Penetrating trauma -> **Emergency OR STAT!**",
+        "พบ **Seatbelt Sign** (รอยเข็มขัดนิรภัยพาดท้อง) -> เสี่ยง **Bowel/Mesenteric Perforation & Lumbar Chance Fracture** สูงมาก ต้อง Admit ติดตาม Serial Abdominal Exam แม้ CT แรกปกติ!"
+      ]
+    }
   }
 ]

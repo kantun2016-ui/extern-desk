@@ -1,0 +1,298 @@
+[
+  {
+    "id": "ortho-ankle-fracture",
+    "setting": "ORTHO",
+    "title": "[Ortho] Ankle Fracture, Syndesmosis Injury & Severe Sprain (Film Views & Ottawa Rules)",
+    "subtitle": "Film Ankle AP + Lateral + Mortise (15–20° IR) • เช็ก Proximal Fibula (Maisonneuve!) • เกณฑ์ Instability & Short Leg Slab",
+    "evidence_basis": "AAOS / AO Trauma Ankle Fracture Guidelines, Ottawa Ankle Rules & Rockwood and Green's Fractures in Adults 9e",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf & 3. Lower/Foot and ankle problems.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film ให้ตรงตำแหน่งที่สงสัย (Ankle Trauma Series)**: สั่ง **Film Ankle 3 Views: AP, Lateral และ Mortise View (หมุนขาเข้าใน 15–20° internal rotation เพื่อเปิดช่องข้อ tibiotalar เต็มที่!)** — หากกดเจ็บโคนกระดูก 5th MT / Navicular ให้สั่ง **Film Foot AP, Oblique, Lateral** ร่วมด้วย! และหากกดเจ็บ **Proximal fibula (ใต้เข่าด้านนอก)** ต้องสั่ง **Film Full-Length Tibia-Fibula AP & Lateral** เพื่อไม่พลาด **Maisonneuve Fracture**!",
+      "**Ottawa Ankle Rules (เกณฑ์คัดกรองการส่ง X-ray)**: ปวดรอบ Malleoli ร่วมกับกดเจ็บขอบหลัง/ปลาย Lateral หรือ Medial malleolus ยาว 6 cm หรือลงน้ำหนักเดิน 4 ก้าวไม่ได้ทั้งที่เกิดเหตุและที่ ER",
+      "**ประเมิน Skin Tenting & Neurovascular Status ทันที (Emergency Closed Reduction!)**: หากข้อเท้าผิดรูปมากจน **ผิวหนังด้านในตึงซีด (Skin tenting)** หรือชีพจร Dorsalis pedis / Posterior tibial เบา/หาย → **ห้ามรอฟิล์ม X-ray!** ให้รีบจัดดึงเข้าที่ (Gentle longitudinal traction & reduction + Splint) ทันทีเพื่อป้องกันผิวหนังเน่าตายและ Open fracture!"
+    ],
+    "key_labs": [
+      "**Film Ankle AP, Lateral, Mortise (15–20° IR)** ± **Film Full-Length Tibia-Fibula AP & Lat** (ถ้ากดเจ็บ Proximal fibula / สงสัย Maisonneuve) ± **Film Foot AP, Oblique, Lat** (ถ้ากดเจ็บ Midfoot / Base of 5th MT — แยก Avulsion vs Jones fracture!)",
+      "Cut-offs ความไม่มั่นคงบน Mortise View: **Medial clear space > 4 mm** (หรือกว้างกว่า Superior clear space → Deltoid ligament tear!), **Tibiofibular clear space > 6 mm** หรือ **Tibiofibular overlap < 1 mm** (Syndesmotic injury!), Talar tilt / Subluxation | ส่ง **CT Ankle** หากเป็น **Pilon (Tibial plafond) หรือ Trimalleolar fracture** เพื่อวางแผนผ่าตัด!",
+      "Pre-op labs (หากเข้าเกณฑ์ผ่าตัด ORIF): CBC, BUN/Cr, Electrolytes, Coagulogram ± CXR/EKG ตามเกณฑ์ดมยา"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ส่ง **Gravity Stress View / Weight-Bearing AP Ankle** กับแผนกออโธฯ รพ. ในราย Isolated Lateral Malleolus Fracture (Weber B) ที่ Medial clear space ปกติบนฟิล์มแรก แต่สงสัย Deep deltoid ligament tear (Unstable SER IV!)",
+      "ตรวจสอบเกณฑ์เลือกผ่าตัด ORIF vs รักษาด้วย Short Leg Cast (Stable isolated Weber A / non-displaced Weber B ที่ไม่มี medial injury) และแนวทาง DVT prophylaxis ในผู้ป่วยที่ต้อง Immobilize นาน"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจ **Neurovascular check (DP/PT pulse, CRT, Motor/Sensory นิ้วเท้า)** และอาการ **Skin tenting / Blister / Compartment syndrome** ก่อนและหลังใส่เฝือกอ่อนทุกครั้ง!",
+        "Record V/S + Pain score q4h และเฝ้าระวังอาการบวมตึงในเฝือก (ถ้าปวดมากผิดปกติหรือนิ้วชา/ซีดให้คลายพันผ้าพันเฝือกทันที!)"
+      ],
+      "investigations": [
+        "**Film Ankle AP, Lateral, and Mortise (15–20° internal rotation)** STAT (สั่งซ้ำ Post-reduction AP/Lat/Mortise หลังจัดกระดูกและใส่เฝือกเสมอ!)",
+        "**Film Full-Length Tibia-Fibula AP & Lateral** (หากกดเจ็บ Proximal fibula สงสัย Maisonneuve fx) และ **Film Foot AP, Oblique, Lateral** (หากกดเจ็บ 5th MT / Navicular / Midfoot)",
+        "ส่ง **CT Ankle (3D reconstruction)** กรณี Intra-articular Pilon fracture หรือ Trimalleolar/Posterior malleolus fracture ขนาดใหญ่ (ตามออโธฯ)",
+        "Consult **Orthopedics** (STAT หากเป็น Fracture-dislocation, Open fracture, Skin tenting, Neurovascular deficit หรือ Bimalleolar/Trimalleolar/Pilon fracture)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมทำ Procedural sedation สำหรับ Closed reduction หรือเตรียมเข้าห้องผ่าตัด ORIF (หากเป็น Unstable fracture)",
+        "**RICE / Elevation**: ใส่ **Well-padded Short Leg Posterior Slab (หรือ Sugar-Tong / U-slab)** โดยจัดข้อเท้า **Neutral 90° (ห้าม Equinus!)** + ยกขาสูงเหนือระดับหัวใจ + ประคบเย็นเพื่อลดบวม/ลด Fracture blister!"
+      ],
+      "medications": [
+        "Analgesia: **Paracetamol 500–1,000 mg PO/IV q6h** ± **IV Morphine/Fentanyl titrate** (ขณะจัดดึงข้อเท้า) ± Short-course NSAID (เช่น Ibuprofen/Celecoxib เฉพาะในรายไม่มีข้อห้ามไต/GI และไม่ใช่เคสเสี่ยงเลือดออก)",
+        "หากเป็น **Open Ankle Fracture**: เริ่ม **IV Antibiotic (Gustilo protocol: Cefazolin ± Gentamicin) + Tetanus prophylaxis** ภายใน 1 ชม. และคลุมแผลด้วยผ้าก๊อซชุบ NSS ปราศจากเชื้อ!",
+        "กรณีต้อง Admit นอนรอผ่าตัดนาน (รอผิวหนังยุบบวมมี Wrinkle sign): พิจารณา **Mechanical/Pharmacologic VTE prophylaxis** ตามความเสี่ยงและคำสั่งออโธฯ"
+      ],
+      "red_flags": [
+        "ข้อเท้าบิดผิดรูป + **ผิวหนังตึงซีด (Skin tenting)** หรือคลำชีพจรหลังเท้าไม่ได้ -> **Orthopedic Emergency!** จัดดึงเข้าที่ + ใส่เฝือกทันทีโดยไม่รอฟิล์ม!",
+        "Medial malleolus หักเดี่ยว หรือ Medial clear space กว้าง `> 4 mm` โดยไม่มี Fibula หักที่ข้อเท้า -> **คลำ Proximal Fibula และส่ง Film Tibia-Fibula ทันที!** (ห้ามพลาด **Maisonneuve Fracture**!)",
+        "พบ Fracture blisters ตึงใส/เลือดคั่งรอบข้อเท้า (มักใน Pilon/Severe ankle fx) -> ห้ามเจาะถุงน้ำและมักต้องใส่ External fixator / รอผิวหนังยุบบวมมี Wrinkle sign ก่อนผ่า ORIF!"
+      ]
+    }
+  },
+  {
+    "id": "ortho-wrist-scaphoid-fx",
+    "setting": "ORTHO",
+    "title": "[Ortho] Distal Radius (Colles/Smith/Barton) & Scaphoid Fracture (Film Views & Casts)",
+    "subtitle": "Film Wrist PA/Lat/Oblique + Scaphoid View (Ulnar Deviation) ± Clenched-Fist • เช็ก Median Nerve & Thumb Spica Cast",
+    "evidence_basis": "AAOS Distal Radius Fracture CPG (2020), Rockwood and Green's 9e & MDCU Orthopedics Upper Extremity Injuries II",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf & 2. Upper/Upper Extremity injuries ll.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film ให้ตรงตำแหน่งที่สงสัย (Wrist / Scaphoid / Forearm)**: สั่ง **Film Wrist 3 Views: PA, True Lateral, Semi-pronated Oblique** — หากกดเจ็บ **Anatomical Snuffbox / Scaphoid Tubercle / Axial thumb load** ต้องสั่งเพิ่ม **Special Scaphoid View (PA with Ulnar Deviation ± 30° angulation)**! หากสงสัย Scapholunate (SL) ligament tear ให้สั่ง **Clenched-Fist PA View** (ดู Terry Thomas sign gap `> 3 mm`)! และหากปวดปลายแขน/ข้อศอกร่วมด้วยต้องสั่ง **Film Forearm AP & Lateral (รวมข้อศอกและข้อมือ)** เพื่อไม่พลาด **Monteggia / Galeazzi**!",
+      "**กฎทอง Scaphoid Fracture (Occult Fracture!)**: ฟิล์ม X-ray ครั้งแรกอาจปกติได้ถึง 15–20%! หากตรวจพบ **Snuffbox tenderness ชัดเจนแม้ X-ray ปกติ** **ห้ามปล่อยกลับบ้านมือเปล่า!** ต้องใส่ **Thumb Spica Splint/Cast** แล้วนัด **Repeat X-ray ใน 10–14 วัน** หรือส่ง **MRI Wrist** (Gold standard แม่นยำสุดและช่วยไม่ให้เกิด AVN / Nonunion ของ Proximal pole!)",
+      "**ประเมิน Median Nerve (Acute Carpal Tunnel Syndrome!)**: ตรวจความรู้สึกนิ้วโป้ง-ชี้-กลาง และกล้ามเนื้อ Thenar (OK sign / Thumb abduction) ก่อนและหลัง Closed reduction ของ Distal radius fracture เสมอ!"
+    ],
+    "key_labs": [
+      "**Film Wrist PA, Lateral, Oblique + PA with Ulnar Deviation (Scaphoid View)** ± **Clenched-Fist PA View** (R/O SL dissociation: gap `> 3 mm`) ± **Film Hand AP, Oblique, Lateral** (หากสงสัย Bennett/Boxer/Phalanx fx — ในนิ้วมือให้สั่ง **Isolated Finger AP, Oblique, Lateral**!)",
+      "Cut-offs การประเมิน **Distal Radius Alignment** (ค่าปกติ vs เกณฑ์ยอมรับ): Radial inclination ปกติ **22–23°** (ยอมรับ `>= 15°`), Volar tilt ปกติ **11°** (dorsal tilt เกิน `10°` = Unacceptable!), Radial shortening `<= 3 mm`, **Intra-articular step-off `< 2 mm`**!",
+      "Cut-offs **Scaphoid Displacement** (ข้อบ่งชี้ผ่าตัด ORIF): **Fracture gap / step `> 1 mm`**, Proximal pole fracture, Lateral intrascaphoid angle `> 45°`, หรือ **DISI deformity** (Scapholunate angle `> 60°`, Radiolunate angle `> 15°`)!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **Hematoma Block** (1% Lidocaine plain 5–10 mL ฉีดเข้าจุดหักแบบ Aseptic — ห้ามผสม Adrenaline!) สำหรับ Closed Reduction ของ Colles Fracture และเกณฑ์นัดตรวจฟิล์มซ้ำที่ 1–2 สัปดาห์เพื่อเฝ้าระวัง Loss of reduction!",
+      "ตรวจสอบระยะเวลาใส่ **Thumb Spica Cast** สำหรับ Non-displaced Scaphoid Fracture ตามตำแหน่งเลือดเลี้ยงแบบ Retrograde (สไลด์ MDCU: Scaphoid tubercle 6–8 wk, Waist 8–12 wk, Proximal pole 12–14 wk — Proximal pole มักพิจารณา ORIF เร็วเพราะเสี่ยง AVN สูง!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจ **Neurovascular Check (Radial/Ulnar pulse, CRT, Median/Ulnar/Radial nerve — โดยเฉพาะ Median nerve paresthesia!)** ก่อนและหลังจัดกระดูก/เข้าเฝือกทุกครั้ง",
+        "ตรวจสอบ **Finger ROM (MCP/PIP/DIP ขยับได้เต็มที่!)** — ขอบเฝือกด้านฝ่ามือต้องไม่เลย Distal palmar crease เพื่อป้องกันข้อยึดติด และติดตามอาการบวมตึง/ปวดในเฝือก"
+      ],
+      "investigations": [
+        "**Film Wrist PA, True Lateral, Semi-Pronated Oblique** (และสั่งซ้ำ **Post-reduction Wrist PA & Lateral** หลังจัดกระดูกใส่เฝือกทุกครั้ง!)",
+        "**Film Special Scaphoid View (PA with Ulnar Deviation)** ทุกรายที่กดเจ็บ Anatomical snuffbox / Scaphoid tubercle (± **Clenched-Fist PA View** หากสงสัย SL ligament injury)",
+        "ส่ง **MRI Wrist** (หาก X-ray แรกปกติแต่สงสัย Scaphoid fx สูงและต้องการคำตอบเร็ว) หรือ **CT Wrist** (ใน Intra-articular comminuted distal radius / Barton fracture)",
+        "Consult **Orthopedics / Hand Surgery** (เร่งด่วนหากมี Acute Carpal Tunnel / Median nerve deficit, Open fracture, Unstable volar Barton / Smith fracture หรือ Scaphoid displacement `> 1 mm`)"
+      ],
+      "fluids_diet": [
+        "NPO เฉพาะกรณีต้องทำ Procedural sedation หรือเตรียมเข้า OR (ผ่าตัด ORIF Volar locking plate / Headless compression screw)",
+        "Immobilization ให้ตรงโรค: **Distal Radius Fx** → **Sugar-Tong Splint / Short Arm Slab** (ห้ามงอข้อมือมากเกินไปในท่า Cotton-Loder เพราะกด Median nerve!) | **Scaphoid Fx (หรือ Suspected Occult)** → **Short Thumb Spica Splint/Cast** (คลุมข้อมือ + 1st CMC + 1st MCP เหลือปลายนิ้วโป้ง IP ขยับได้!) + **Arm Sling ยกแขนสูงลดบวม**"
+      ],
+      "medications": [
+        "Analgesia: **Paracetamol 500–1,000 mg PO q6h** ± Short-course NSAID / Tramadol ตามความปวด (กรณีจัดกระดูก Distal radius พิจารณา **Hematoma Block ด้วย 1% Lidocaine plain** โดยแพทย์ผู้ควบคุม)",
+        "ในผู้ป่วยสูงอายุ (> 50–60 ปี) ที่หักจาก Low-energy fall (Fragility Colles fracture): วางแผนคัดกรอง **Osteoporosis** (Calcium + Vitamin D + นัดตรวจ DEXA!)"
+      ],
+      "red_flags": [
+        "ชานิ้วโป้ง-ชี้-กลาง-ครึ่งนิ้วนางมากขึ้นเรื่อยๆ หลังข้อมือหักหรือหลังใส่เฝือก -> **Acute Carpal Tunnel Syndrome!** คลายเฝือกทันที (ลดการงอข้อมือ) และ Consult Ortho เพื่อทำ Carpal Tunnel Release / ORIF STAT!",
+        "กดเจ็บ Anatomical snuffbox แต่ X-ray แรกปกติแล้วไม่ใส่เฝือก -> เสี่ยง **Missed Scaphoid Fracture → AVN / Nonunion / SNAC Wrist!** ต้องใส่ Thumb Spica + นัด Repeat X-ray 10–14 วันหรือทำ MRI!",
+        "Volar-displaced fracture (Smith / Volar Barton) หรือ Loss of reduction ที่ 1–2 สัปดาห์ -> ไม่เสถียรในเฝือก ต้องส่ง Ortho พิจารณา ORIF!"
+      ]
+    }
+  },
+  {
+    "id": "ortho-shoulder-dislocation",
+    "setting": "ORTHO",
+    "title": "[Ortho] Shoulder Dislocation, Proximal Humerus & Clavicle Trauma (Trauma Shoulder Series)",
+    "subtitle": "True AP (Grashey) + Scapular Y + Axillary/Velpeau View • ห้ามดู AP เดี่ยว (พลาด Posterior!) • เช็ก Axillary Nerve!",
+    "evidence_basis": "AAOS / Rockwood and Green's Fractures in Adults 9e & MDCU Orthopedics Trauma Radiographics",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf & Y5/Orthopedics CU/07 Upper Extremities Injuries I.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film Trauma Shoulder Series ครบ 3 ท่าเสมอ (ห้ามสั่ง AP ท่าเดียวเด็ดขาด!)**: 1) **True AP (Grashey View — หมุนตัว 35–45° ให้เห็น Glenohumeral joint space เปิดชัด)**, 2) **Scapular Y-View (Lateral)**, 3) **Axillary View** (หรือ **Velpeau View** หากผู้ป่วยกางแขนไม่ได้!) — การดู AP ท่าเดียวพลาด **Posterior Shoulder Dislocation** ได้ถึง > 50% (มองหา **'Lightbulb sign'** + ร่องข้อหายไปในคนไข้หลังชัก/ถูกไฟดูด!)",
+      "**ส่ง Film เพิ่มเติมตามตำแหน่งที่สงสัย**: หากสงสัย **Clavicle fracture / AC joint separation** ให้สั่ง **Film Clavicle AP & 20–45° Cephalic Tilt (Zanca View)** (± Bilateral AC weight-bearing view หากสงสัย AC joint grade II vs III); หากสงสัย **Humeral shaft fracture** ให้สั่ง **Film Humerus AP & Lateral (รวมข้อไหล่และข้อศอก)** และเช็ก **Radial nerve (Wrist drop)**!",
+      "**ตรวจและบันทึก Neurovascular Status ก่อนและหลังดึงไหล่เข้าที่ทุกครั้ง (Medico-legal Mandatory!)**: โดยเฉพาะ **Axillary Nerve** (ความรู้สึกบริเวณ **Regimental badge area** ด้านข้างหัวไหล่ + การเกร็ง Deltoid) และ **Radial pulse / Brachial plexus**!"
+    ],
+    "key_labs": [
+      "**Trauma Shoulder Series: True AP (Grashey), Scapular Y-View, and Axillary (or Velpeau) View** — ต้องถ่าย **Post-reduction X-ray ครบอย่างน้อย 2 ท่าตั้งฉาก (True AP + Scapular Y/Axillary)** เพื่อยืนยันหัวกระดูกเข้าเบ้าและคัดกรอง **Hill-Sachs lesion, Bony Bankart และ Greater Tuberosity fracture**!",
+      "**Film Clavicle AP + 20–45° Cephalic Tilt (Zanca)** (กรณีสงสัย Clavicle / AC joint) | **CT Shoulder (3D)** กรณี **Proximal Humerus 3–4 Part Fracture (Neer classification)** หรือ Glenoid rim fracture ขนาดใหญ่ เพื่อวางแผนผ่าตัด!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางการให้ยา **Intra-articular 1% Lidocaine Injection (10–20 mL)** เทียบ **Procedural Sedation** และท่าดึงไหล่ที่ปลอดภัย (เช่น **FARES, Cunningham, Traction-Countertraction, Stimson, Milch**) ของ ER/ออโธฯ รพ. — หลีกเลี่ยงวิธี Kocher/Hippocratic ที่ใช้แรงบิดมากเพราะเสี่ยงหัก Humeral neck และบาดเจ็บ Axillary artery!",
+      "ห้ามดึงปิดเองในกรณี **Fracture-Dislocation ที่มี Surgical Neck Fracture ร่วมด้วย** (เสี่ยงแยกหัวกระดูกขาดเลือดเป็น AVN หรือบาดเจ็บหลอดเลือดใหญ่!) — ต้องปรึกษาออโธฯ ทำในห้องผ่าตัด! (ต่างจาก Isolated Greater Tuberosity fracture ที่มักลดลงเข้าที่เองเมื่อดึงไหล่เข้า!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจและบันทึก **Axillary Nerve (Regimental badge sensation), Radial/Median/Ulnar nerve และ Radial pulse** ทั้งก่อนและหลังทำ Closed reduction ทุกครั้ง!",
+        "ระหว่างทำ Procedural sedation: Continuous SpO2, ECG, BP monitoring พร้อมอุปกรณ์กู้ชีพและ Oxygen ข้างเตียงจนผู้ป่วยตื่นดี"
+      ],
+      "investigations": [
+        "**Film Trauma Shoulder Series: True AP (Grashey), Scapular Y-View, and Axillary (or Velpeau) View** STAT (และถ่ายซ้ำ Post-reduction ครบ >= 2 ท่าเสมอ!)",
+        "**Film Clavicle AP & 20–45° Cephalic Tilt (Zanca View)** หากกดเจ็บกระดูกไหปลาร้าหรือข้อ AC joint",
+        "**CT Shoulder** หากพบ Comminuted Proximal Humerus Fracture (3–4 part) หรือ Bony Bankart / Glenoid fracture ขนาดใหญ่",
+        "Consult **Orthopedics STAT** หากเป็น **Fracture-dislocation (มี Surgical neck fx)**, **Posterior / Inferior (Luxatio erecta) dislocation**, ดึงไม่เข้า (Irreducible), มี Vascular injury หรือ Open clavicle fracture (Skin tenting!)"
+      ],
+      "fluids_diet": [
+        "NPO เตรียมทำ Procedural sedation สำหรับ Closed reduction หรือเตรียมเข้าห้องผ่าตัด (หากเป็น Fracture-dislocation / Irreducible)",
+        "หลังจัดเข้าที่ (Post-reduction): ใส่ **Arm Sling / Shoulder Immobilizer** นาน 1–3 สัปดาห์ (ผู้สูงอายุลดเวลาให้น้อยลงและรีบทำ Pendulum exercise เพื่อป้องกัน **Frozen shoulder**!) | กรณี **Humeral shaft fx**: ใส่ **Coaptation (U-slab) splint** + Collar-and-cuff!"
+      ],
+      "medications": [
+        "Analgesia / Procedural Relief: **Intra-articular 1% Lidocaine (10–20 mL)** หรือ **IV Fentanyl/Morphine ± Procedural sedation** ตามแนวทาง ER/ออโธฯ รพ.",
+        "Oral Analgesia กลับบ้าน: **Paracetamol 500–1,000 mg PO q6h** ± Short-course NSAID (หากไม่มีข้อห้าม) + ประคบเย็น 48 ชม.แรก"
+      ],
+      "red_flags": [
+        "ชักหรือถูกไฟฟ้าดูดแล้วปวดไหล่ **แขนล็อกในท่า Adduction + Internal Rotation หมุนออกนอกไม่ได้** -> **Posterior Shoulder Dislocation!** ห้ามดู AP ท่าเดียว ต้องสั่ง **Axillary / Scapular Y view** เสมอ!",
+        "พบ **Surgical Neck Fracture ร่วมกับ Shoulder Dislocation** -> **ห้ามพยายามดึงปิดเองที่ ER!** เสี่ยงกระชากหัวกระดูกหลุด/บาดเจ็บ Axillary artery → ปรึกษาออโธฯ เข้า OR!",
+        "ไหล่หลุดในผู้ป่วยอายุ `> 40 ปี` ที่ยังยกแขนไม่ได้หลังดึงเข้า -> สงสัย **Rotator Cuff Tear** หรือ **Axillary Nerve Injury** (นัด Ortho follow-up 1–2 สัปดาห์ + ประเมิน US/MRI!)"
+      ]
+    }
+  },
+  {
+    "id": "ortho-elbow-supracondylar-fx",
+    "setting": "ORTHO",
+    "title": "[Ortho] Elbow Trauma & Pediatric Supracondylar Humerus Fracture (Film Views & Lines)",
+    "subtitle": "True AP + True Lateral (± Radial Head-Capitellum) • Anterior Humeral Line, Posterior Fat Pad & เช็ก AIN ('OK Sign')!",
+    "evidence_basis": "AAOS Pediatric Supracondylar Humerus Fractures CPG (2011/2022), Tachdjian's Pediatric Orthopaedics & Rockwood 9e",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/5. Ped/Childern's Fracture and Orthopaedics.pdf & 07 Upper Extremities Injuries I.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film ข้อศอกให้ถูกท่า (Elbow Trauma Views)**: สั่ง **Film Elbow True AP และ True Lateral (งอศอก 90°, นิ้วโป้งชี้ขึ้น!)** — หากสงสัย **Radial head / Capitellum fracture** (ในผู้ใหญ่) ให้สั่งเพิ่ม **Radial Head-Capitellum (Greenspan) View** หรือ Oblique views! และในเด็กที่สงสัย **Monteggia fracture-dislocation** ต้องสั่ง **Film Full-Length Forearm AP & Lateral** เพื่อให้เห็นข้อศอกและข้อมือครบ!",
+      "**3 เส้น + 1 Fat Pad ที่ห้ามพลาดบน Film Elbow**: 1) **Anterior Humeral Line** (Lateral): ต้องลากผ่าน **Middle 1/3 ของ Capitellum** (ถ้าผ่านส่วนหน้า/ไม่โดนเลย = Extension-type Supracondylar fx!), 2) **Radiocapitellar Line**: แกนของ Radius ต้องชี้ตรงเข้ากลาง **Capitellum ในทุกท่า!** (ถ้าไม่ตรง = Radial head dislocation / Monteggia!), 3) **Posterior Fat Pad Sign ('Sail sign')** บน True Lateral = มี Hemarthrosis ในข้อศอก → **ถือว่ามี Occult Fracture เสมอ** (เด็ก = Supracondylar; ผู้ใหญ่ = Radial head fx!), 4) **Baumann Angle** (AP): ปกติ **64–81°**",
+      "**ตรวจและบันทึก 3 เส้นประสาท + ชีพจรแขนทันที (เฉพาะเด็ก Supracondylar!)**: **AIN (Anterior Interosseous Nerve — พบบ่อยสุดใน Extension type!)** ตรวจด้วยท่า **'OK Sign' (งอปลายนิ้วโป้ง IP + ปลายนิ้วชี้ DIP)**, **Radial nerve** (กระดกนิ้วโป้ง 'Thumbs up'), **Ulnar nerve** (กางนิ้ว / ชานิ้วก้อย) และคลำ **Radial pulse + CRT + สีมือ (Pink Pulseless Hand vs Pale Cold Hand!)**"
+    ],
+    "key_labs": [
+      "**Film Elbow True AP & True Lateral** (± **Oblique / Radial Head-Capitellum View** ในผู้ใหญ่ ± **Film Forearm AP & Lat** หากสงสัย Monteggia/Forearm fx)",
+      "Gartland Classification (Extension-type Pediatric Supracondylar Fx): **Type I** (Non-displaced / Fat pad sign only → Posterior slab 3 wk), **Type II** (Displaced แต่ Posterior cortex ยังติด → CRPP), **Type III** (Completely displaced, เสี่ยง Brachial artery & AIN injury สูงมาก → Urgent CRPP!)",
+      "Pre-op labs (Gartland Type II–III / Displaced adult elbow fx): CBC, Coag (ตามเกณฑ์ดมยา)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบนโยบายแผนกออโธฯ รพ. สำหรับ **\"Pink Pulseless Hand\"** ใน Gartland Type III Supracondylar Fracture: ทำ **Urgent Closed Reduction & Percutaneous Pinning (CRPP)** ก่อนแล้วตรวจ Doppler/Perfusion ซ้ำทันที — หากมือ **ซีด เย็น CRT > 3 sec (White/Pale Pulseless Hand)** ต้องปรึกษา **Ortho + Vascular Surgery เข้า OR Exploration STAT!**",
+      "**ข้อห้ามสำคัญในการเข้าเฝือกข้อศอกที่บวมมาก**: ใส่ **Long-Arm Posterior Slab โดยงอข้อศอกเพียง ~30–45°** (ห้ามงอ > 90° ในขณะที่ข้อศอกบวมตึง เพราะจะกดทับ Brachial artery ทำให้เกิด **Forearm Compartment Syndrome & Volkmann Ischemic Contracture!**)"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจ **Neurovascular Status (Radial pulse, Capillary refill, สีและความอุ่นของมือ, OK sign [AIN], Thumbs up [Radial], Finger abduction [Ulnar])** ทุก 1–2 ชม. ก่อนและหลังใส่เฝือก/ผ่าตัด!",
+        "เฝ้าระวังอาการ **Forearm Compartment Syndrome**: ปวดมากขึ้นเรื่อยๆ ไม่ทุเลาด้วยยาแก้ปวด, ปวดรุนแรงเมื่อยืดนิ้วมือออก (Pain on passive finger extension!) และอาการบวมแข็งที่หน้าแขน (Anterior puckering / Ecchymosis = **Brachialis sign** ชี้บ่งเสี่ยงสูง!)"
+      ],
+      "investigations": [
+        "**Film Elbow True AP & True Lateral** STAT (± **Radial Head-Capitellum View** หากสงสัย Radial head fx ± **Film Forearm AP & Lat** เพื่อ R/O Monteggia!)",
+        "กรณีคลำชีพจรข้อมือไม่ได้แต่มีมืออุ่นชมพู: ใช้ **Handheld Vascular Doppler** ตรวจสัญญาณ Radial/Ulnar artery (อย่ารอทำ CTA จนทำให้การผ่าตัด CRPP ล่าช้าในเด็ก!)",
+        "Consult **Orthopedics STAT** สำหรับ Gartland Type II–III, Flexion-type supracondylar, Elbow dislocation, Monteggia หรือ Displaced intra-articular elbow fracture!"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** ในเคส Gartland Type II–III, Displaced elbow fracture หรือ Elbow dislocation เพื่อเตรียมเข้า OR ทำ CRPP / Closed reduction",
+        "ใส่ **Well-padded Long-Arm Posterior Slab โดยงอข้อศอกในท่าสบาย ~30–45° เท่านั้น** (**ห้ามงอ >= 90° และห้ามพันแน่นเมื่อข้อศอกบวมมาก!**) + ยกแขนสูงระดับหัวใจ"
+      ],
+      "medications": [
+        "Analgesia ตามน้ำหนักตัว: **Paracetamol 15 mg/kg/dose PO/IV q6h** (ผู้ใหญ่ 500–1,000 mg) ± **IV Morphine 0.05–0.1 mg/kg** (ระวังไม่ให้ยาแก้ปวดกลบอาการ Compartment syndrome ในรายบวมมาก!)",
+        "Pre-op Antibiotic (เมื่อเข้า OR ทำ CRPP / ORIF): **Cefazolin 25–30 mg/kg IV** (ผู้ใหญ่ 1–2 g IV) ภายใน 30–60 นาทีก่อนลงมีด"
+      ],
+      "red_flags": [
+        "**มือซีด เย็น แข็ง CRT > 3 วินาที และคลำชีพจรไม่ได้ (Pale / Cold Pulseless Hand)** -> **Vascular Emergency!** ปรึกษา **Ortho + Vascular Surgery เข้า OR ทันที!** (ห้ามรอฟิล์มซ้ำหรือรอ CTA!)",
+        "พบ **Anterior Antecubital Ecchymosis / Skin Puckering (\"Brachialis Sign\")** -> ปลายกระดูกแทงทะลุกล้ามเนื้อ Brachialis เสี่ยงบาดเจ็บ Brachial artery & Median nerve สูงมาก!",
+        "เด็กปวดแขนมากขึ้นเรื่อยๆ ขอยาแก้ปวดถี่ขึ้น (**Increasing analgesic requirement** = 3A's ในเด็ก: Anxiety, Agitation, Analgesic need!) + ปวดเมื่อยืดนิ้ว -> **Forearm Compartment Syndrome!** คลายเฝือกทันทีและเข้า OR Fasciotomy!"
+      ]
+    }
+  },
+  {
+    "id": "ortho-compartment-syndrome",
+    "setting": "ORTHO",
+    "title": "[Ortho] Acute Compartment Syndrome (ACS) & Tibial Shaft / Knee Trauma (Film Views & Fasciotomy)",
+    "subtitle": "Film Full-Length Tibia-Fibula AP/Lat หรือ Knee AP/Lat/Sunrise/Oblique • ΔP <=30 mmHg • ถอดเฝือก & วางขาระดับหัวใจ!",
+    "evidence_basis": "AAOS Clinical Practice Guideline: Management of Acute Compartment Syndrome (2019) & Rockwood and Green's 9e",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/3. Lower/Lower extremity injuries l.pdf & Y5/ORTHO BAH",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film ให้ตรงตำแหน่งบาดเจ็บขา/เข่า**: **Tibial Shaft Fx** (สาเหตุอันดับ 1 ของ ACS!) → สั่ง **Film Full-Length Tibia-Fibula AP & Lateral (ต้องเห็นทั้งข้อเข่าและข้อเท้าครบ!)** | **Knee Trauma / Tibial Plateau / Patella** → สั่ง **Film Knee AP, Lateral** + **Sunrise / Skyline View** (หากสงสัย Patella fx/dislocation!) + **45° Internal & External Oblique Views** (หากสงสัย Tibial plateau fx — และส่ง **CT Knee 3D** เพื่อดู Joint depression!) + **Cross-Table Lateral** (ดู **Lipohemarthrosis = Fat-fluid level** บ่งชี้ Intra-articular fracture!)",
+      "**วินิจฉัย Acute Compartment Syndrome (ACS) จากอาการทางคลินิกเป็นหลัก — อย่ารอจนชีพจรหาย (Pulselessness = สายไปแล้ว!)**: อาการเตือนเร็วที่สุดคือ **1) Pain out of proportion (ปวดรุนแรงเกินบาดแผล ไม่หายด้วย IV Opioid)** และ **2) Pain on passive stretch** ของกล้ามเนื้อในช่องนั้น (เช่น ดัดนิ้วเท้าขึ้น-ลงแล้วปวดจี๊ด!) + **Tense/Woody compartment** (ในเด็กดู **3A's: Anxiety, Agitation, Increasing Analgesia!**)",
+      "**เกณฑ์วัดความดันช่องกล้ามเนื้อ (AAOS 2019 — ใช้เฉพาะรายหมดสติ/ประเมินอาการไม่ได้/ก้ำกึ่ง)**: **ΔP = Diastolic BP (DBP) − Intramuscular Compartment Pressure <= 30 mmHg** (หรือ Absolute pressure `> 30 mmHg` ร่วมกับอาการคลินิก) → **ข้อบ่งชี้ Emergency Fasciotomy STAT!**"
+    ],
+    "key_labs": [
+      "**Film Full-Length Tibia-Fibula AP & Lateral** (เห็น Knee + Ankle ครบ!) หรือ **Film Knee AP, Lateral, Sunrise/Skyline, Oblique** (± **CT Knee** สำหรับ Tibial plateau / Schatzker classification ± **CTA Lower Extremity** หากสงสัย Knee dislocation + Popliteal artery injury!)",
+      "**Pre-op & Rhabdomyolysis Labs STAT**: CBC, **Serum CPK (Creatine Kinase)**, **Serum Electrolytes (ระวัง Hyperkalemia!)**, BUN/Cr, VBG/Lactate, Coagulogram, Type & Crossmatch PRC, **Urinalysis (Urine myoglobin / Blood positive แต่ไม่มี RBC!)**"
+    ],
+    "review_highlights": [
+      "**กฎการปฐมพยาบาลเร่งด่วนที่ห้ามทำผิดเด็ดขาดใน ACS**: 1) **ตัดและถอดเฝือก/ผ้ายืด/พลาสเตอร์ทุกชั้นออกจนถึงผิวหนังทันที!** (ลดความดันในช่องได้ถึง 50–85%), 2) **วางแขน/ขาให้อยู่ในระดับหัวใจ (Heart Level) — ห้ามยกขาสูง!** (การยกขาสูงลด Arteriovenous perfusion gradient ทำให้กล้ามเนื้อขาดเลือดเร็วขึ้น!), 3) รักษาความดันโลหิตให้ปกติ (ห้าม Hypotension!)",
+      "ตรวจสอบแนวทาง **Emergency 4-Compartment Fasciotomy (Two-Incision Technique)** ของแผนกออโธฯ รพ. (เป้าหมายทำให้เร็วที่สุดภายใน **< 6 ชม.** ก่อนกล้ามเนื้อเน่าตายถาวร!) และการให้สารน้ำป้องกัน **Myoglobinuric AKI**!"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจประเมิน **Compartment Checks (Pain score, Pain on passive stretch, ความตึงแข็งของน่อง/แขน, Paresthesia, Motor, Distal pulses/CRT)** ทุก **15–30 นาที** หากสงสัยหรืออยู่ในกลุ่มเสี่ยงสูง (Tibial shaft/plateau fx, Crush injury, Reperfusion!)",
+        "Record V/S, **Strict I/O** (เป้า Urine output **>= 1–2 mL/kg/hr** หรือ 100–200 mL/hr ในผู้ใหญ่ที่มี Rhabdomyolysis!) และติดตามสีปัสสาวะ (สีน้ำโค้ก = Myoglobinuria!)"
+      ],
+      "investigations": [
+        "**Film Full-Length Tibia-Fibula AP & Lateral (รวม Knee & Ankle)** หรือ **Film Knee AP, Lateral, Sunrise (Patella), Oblique (Tibial Plateau)** (Cross-table lateral ดู Lipohemarthrosis)",
+        "CBC, **Serum CPK**, Electrolytes (K+, Ca2+, PO4), BUN/Cr, VBG/Lactate, Coagulogram, Type & Crossmatch, UA",
+        "กรณีสงสัย **Knee Dislocation** (แม้เข้าที่เองแล้ว!): ตรวจ **ABI (< 0.90 ผิดปกติ)** และส่ง **CTA Lower Extremity STAT** เพื่อคัดกรอง **Popliteal Artery Injury**!",
+        "Consult **Orthopedics STAT!** เตรียม **Emergency Fasciotomy** ทันทีที่สงสัย ACS (อย่ารอตรวจซ้ำหลายรอบจนเกิน 6 ชม.!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียมเข้าห้องผ่าตัด **Emergency 4-Compartment Fasciotomy**",
+        "**ตัดและถอด Cast / Splint / ผ้าพันรัดทุกชั้นออกจนเห็นผิวหนังทันที** + **วางแขน/ขาราบที่ระดับหัวใจ (Keep Limb at Heart Level — ห้ามยกสูงและห้ามประคบน้ำแข็งจัด!)**",
+        "เปิด IV access + **Aggressive Isotonic Crystalloid (0.9% NaCl)** (เป้าหมาย Urine output `>= 100–200 mL/hr` เพื่อขับ Myoglobin ป้องกัน Rhabdomyolysis-induced AKI!)"
+      ],
+      "medications": [
+        "Pre-op IV Antibiotic (ก่อนเข้า OR ทำ Fasciotomy): **Cefazolin 2 g IV** (กรณี Open fracture ใช้สูตร Gustilo: Cefazolin ± Gentamicin + Tetanus prophylaxis!)",
+        "IV Analgesia (เช่น Fentanyl/Morphine IV titrate — **หมายเหตุ:** ห้ามทำ Regional nerve block / Epidural ในผู้ป่วยกลุ่มเสี่ยง ACS สูงเพราะจะบดบังอาการปวดที่เป็นสัญญาณเตือนแรก!)",
+        "ให้ **Supplemental Oxygen** เพื่อเพิ่ม Oxygen delivery สู่เนื้อเยื่อ และรักษา **Hyperkalemia** ทันทีหาก K+ สูงจากกล้ามเนื้อสลาย (Rhabdomyolysis)"
+      ],
+      "red_flags": [
+        "**ปวดรุนแรงเกินบาดแผลไม่ทุเลาด้วยยาแก้ปวด + ปวดจี๊ดเมื่อยืดกล้ามเนื้อแบบ Passive + น่องตึงแข็งเหมือนไม้** -> **Acute Compartment Syndrome!** ตัดเฝือกถึงผิวหนัง + วางขาระดับหัวใจ + **Emergency Fasciotomy STAT!** (อย่ารอชีพจรหาย!)",
+        "**Knee Dislocation** (เข่าหลุดหรือเอ็นฉีกขาดหลายเส้น) -> เสี่ยง **Popliteal Artery Injury สูงถึง 20–40%!** ต้องตรวจ ABI + CTA STAT!",
+        "ปัสสาวะสีดำ/โค้ก, **CPK พุ่งสูงมาก**, K+ สูง -> **Rhabdomyolysis + Hyperkalemia + AKI!** ให้ Aggressive 0.9% NaCl + ECG monitor STAT!"
+      ]
+    }
+  },
+  {
+    "id": "ortho-hip-fracture",
+    "setting": "ORTHO",
+    "title": "[Ortho] Geriatric Hip Fracture — Femoral Neck & Intertrochanteric (Film Views & AAOS 2021)",
+    "subtitle": "Pelvis AP (15° IR) + Hip AP & Cross-Table Lat (± Judet / Inlet-Outlet / MRI Occult Fx) • ผ่าตัดใน 24–48 ชม.",
+    "evidence_basis": "AAOS Clinical Practice Guideline: Management of Hip Fractures in Older Adults (2021) & NICE Hip Fracture Guideline",
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/-ใบเหลือง ortho trauma-Hip fracture.pdf & 1. Trauma/Trauma radiographics.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film สะโพกและเชิงกรานให้ตรงโรค (Hip & Pelvis Views)**: สั่ง **Film Pelvis AP (จัดเท้าหมุนเข้าใน 15° Internal Rotation เพื่อกาง Femoral neck ไม่ให้ซ้อนทับ!) + Affected Hip AP & Cross-Table Lateral** (ห้ามสั่ง Frog-leg lateral ในรายสงสัยสะโพกหักเพราะเจ็บมากและทำให้กระดูกเคลื่อน!) — หากสงสัย **Acetabular fracture** สั่งเพิ่ม **Judet Views (Iliac & Obturator Oblique)**; หากสงสัย **Pelvic Ring** สั่ง **Inlet & Outlet Views**; หาก **X-ray ปกติแต่ผู้สูงอายุปวดลงน้ำหนักไม่ได้** → ส่ง **MRI Hip** หา **Occult Hip Fracture**!",
+      "**ประเมินสาเหตุการล้ม (Why did they fall?) & คัดกรองโรคร่วมผู้สูงอายุทันที**: แยก Mechanical fall vs **Syncope, Arrhythmia, ACS, Stroke, Hypoglycemia, Sepsis/UTI หรือ Hypotension** — ต้องทำ **12-lead EKG, DTX และ Neuro exam** ทุกราย!",
+      "**ตรวจ Neurovascular Status & ภาวะเสียเลือดซ่อนเร้น**: ประเมินขาสั้น + หมุนออกนอก (Shortening & External rotation), DP/PT pulse และระวัง **Hidden Blood Loss (~500–1,000 mL)** โดยเฉพาะใน **Intertrochanteric / Subtrochanteric fracture**!",
+      "**เป้าหมายผ่าตัดเร็วภายใน 24–48 ชม. (AAOS Strong Recommendation!)**: ช่วยลดอัตราตาย, Delirium, ปอดอักเสบ, แผลกดทับ และ DVT — **ไม่แนะนำให้ใส่ Skin traction แบบ routine** ก่อนผ่าตัด!"
+    ],
+    "key_labs": [
+      "**Film Pelvis AP (15° IR) + Affected Hip AP & Cross-Table Lateral** (เช็ก **Shenton's line**, แยก Intracapsular Femoral Neck [เสี่ยง AVN → Hemiarthroplasty/THA] vs Extracapsular Intertrochanteric [PFNA/DHS]; สงสัย Occult fx → **MRI Hip**!)",
+      "Pre-op & Metabolic Bone Panel: **CBC (Serial Hct), Coagulogram (เช็ก Anticoagulant/Antiplatelet เดิม!), Type & Crossmatch PRC, BUN/Cr, Electrolytes, Serum Calcium, Albumin, Phosphate, 25-OH Vitamin D, UA, CXR และ 12-lead EKG**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **Pre-op Regional Analgesia (Ultrasound-guided Fascia Iliaca Compartment Block / Femoral Nerve Block)** ของแผนกวิสัญญี-ออโธฯ รพ. (AAOS 2021 แนะนำระดับ Strong เพื่อลดปวด ลดการใช้ Opioid และลด Delirium ในผู้สูงอายุ!)",
+      "ตรวจสอบสูตรและระยะเวลา **VTE / DVT Prophylaxis** ของแผนกออโธฯ รพ. (เช่น Mechanical IPC + **LMWH [Enoxaparin] หรือ Aspirin/DOAC** นานถึง **28–35 วัน** หลังผ่าตัดสะโพก และเกณฑ์หยุด/Reversal ยาละลายลิ่มเลือดเดิมก่อนทำ Spinal anesthesia!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 + Pain score q4h, ตรวจ **Distal Neurovascular check** ขาข้างที่หัก และเฝ้าระวัง **Delirium (CAM score)** ทุกวัน",
+        "ป้องกันภาวะแทรกซ้อนจากการนอนติดเตียง: พลิกตะแคงตัว/เบาะลมป้องกัน **แผลกดทับ (Pressure injury)** ที่ส้นเท้าและก้นกบ + สังเกตอาการปัสสาวะคั่ง/UTI + Record Strict I/O"
+      ],
+      "investigations": [
+        "**Film Pelvis AP (15° internal rotation) + Affected Hip AP & Cross-Table Lateral** (ห้ามทำ Frog-leg lateral ใน Acute hip fx! ± **Judet / Inlet-Outlet / MRI Hip** ตามข้อบ่งชี้)",
+        "CBC, Coagulogram (PT/INR, aPTT), Type & Crossmatch PRC, BUN/Cr, Electrolytes, LFT/Albumin, **Calcium, PO4, 25-OH Vitamin D**, UA, CXR, 12-lead EKG",
+        "Consult **Orthopedics STAT** (วางแผนผ่าตัดภายใน **24–48 ชม.**) + Consult **Internal Medicine / Geriatrics** (Co-management ปรับโรคร่วมและยาเดิม) + **Anesthesiology**"
+      ],
+      "fluids_diet": [
+        "NPO ตามเวลาเตรียม OR (อนุญาต Clear fluid จนถึง 2 ชม.ก่อนดมยาตามแนวทางวิสัญญีเพื่อลดภาวะขาดน้ำในผู้สูงอายุ)",
+        "IV Fluid Hydration (**0.9% NaCl / Acetar** ปรับตามสถานะหัวใจ-ไต) + เตรียม **PRC transfusion** หาก Hb < 8 g/dL (หรือ < 9–10 g/dL ในผู้ป่วยโรคหัวใจขาดเลือดมีอาการ)",
+        "หลังผ่าตัด: **Early Mobilization** (ลุกนั่ง/ฝึกเดินลงน้ำหนักตามคำสั่งออโธฯ ภายใน **24 ชม.แรกหลังผ่าตัด!**) + กายภาพบำบัดป้องกันปอดแฟบและ DVT"
+      ],
+      "medications": [
+        "Multimodal Analgesia (ลด Delirium!): **Paracetamol 500–1,000 mg IV/PO q6–8h** ร่วมกับ **Regional Nerve Block (Fascia Iliaca / Femoral Block)** — ใช้ Opioid ขนาดต่ำเฉพาะจำเป็น (**หลีกเลี่ยง NSAIDs ในผู้สูงอายุ/CKD และหลีกเลี่ยง Benzodiazepines / Anticholinergics!**)",
+        "Pre-op Prophylactic Antibiotic: **Cefazolin 1–2 g IV** ภายใน 30–60 นาทีก่อนลงมีด (แพ้รุนแรง: Clindamycin/Vancomycin) + พิจารณา **Tranexamic Acid (TXA)** ช่วงผ่าตัดตามออโธฯ",
+        "**VTE / DVT Prophylaxis**: Intermittent Pneumatic Compression (IPC) + ยาป้องกันลิ่มเลือด (เช่น **Enoxaparin** ปรับตาม CrCl หรือสูตรที่ออโธฯ รพ.กำหนด โดยประสานเวลาหยุดยาก่อนทำ Spinal block!)",
+        "Secondary Fracture / Osteoporosis Prevention: **Calcium + Vitamin D** และนัดตรวจ DEXA / พิจารณาเริ่ม **Bisphosphonate / Denosumab** (Fracture Liaison Service!)"
+      ],
+      "red_flags": [
+        "ซึมลง สับสน กระสับกระส่ายเฉียบพลัน หรือ **SpO2 ตก + หายใจเร็ว + ผื่นจุดเลือดออก (Petechiae)** -> คัดกรอง **Delirium**, **Pulmonary Embolism (PE)** และ **Fat Embolism Syndrome (FES)** ทันที!",
+        "Hct ลดลงมาก > 2–3 g/dL หรือ Hypotension ใน Intertrochanteric/Subtrochanteric fracture -> **Hidden Blood Loss ปริมาณมาก!** Resuscitate + จองเลือด STAT!",
+        "ผู้สูงอายุหกล้มปวดสะโพกเดินลงน้ำหนักไม่ได้ แต่ X-ray แรกดูปกติ -> **ห้ามปล่อยกลับโดยไม่ประเมินซ้ำ!** สงสัย **Occult Femoral Neck Fracture** ส่ง **MRI Hip**!"
+      ]
+    }
+  }
+]

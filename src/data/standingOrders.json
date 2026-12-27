@@ -1126,55 +1126,5 @@
         "ปวดศีรษะรุนแรงที่สุดในชีวิต (\"Thunderclap headache\") + CT พบเลือดใน Basal cisterns -> **Ruptured Aneurysm / SAH!** ต้องเริ่ม **Oral Nimodipine 60 mg q4h** ป้องกัน Vasospasm + CTA + Clipping/Coiling STAT!"
       ]
     }
-  },
-  {
-    "id": "ortho-hip-fracture",
-    "setting": "SURG",
-    "title": "Geriatric Hip Fracture — Femoral Neck & Intertrochanteric Fracture (AAOS 2021 / NICE)",
-    "subtitle": "ผ่าตัดเร็วใน 24–48 ชม., Regional Nerve Block ลด Delirium, VTE Prophylaxis & Secondary Osteoporosis Prevention",
-    "evidence_basis": "AAOS Clinical Practice Guideline: Management of Hip Fractures in Older Adults (2021) & NICE Hip Fracture Guideline",
-    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/-ใบเหลือง ortho trauma-Hip fracture.pdf",
-    "verification_status": "needs_hospital_check",
-    "source_org": "PENDING_VERIFY",
-    "must_check_first": [
-      "**ประเมินสาเหตุการล้ม (Why did they fall?) & คัดกรองโรคร่วมผู้สูงอายุทันที**: แยก Mechanical fall vs **Syncope, Arrhythmia, ACS, Stroke, Hypoglycemia, Sepsis/UTI หรือ Hypotension** — ต้องทำ **12-lead EKG, DTX และ Neuro exam** ทุกราย!",
-      "**ตรวจ Neurovascular Status & ภาวะเสียเลือดซ่อนเร้น**: ประเมินขาสั้น + หมุนออกนอก (Shortening & External rotation), Dorsalis pedis/Posterior tibial pulse, Sensory/Motor และระวัง **Hidden Blood Loss (~500–1,000 mL)** โดยเฉพาะใน **Intertrochanteric / Subtrochanteric fracture**!",
-      "**เป้าหมายผ่าตัดเร็วภายใน 24–48 ชม. (Early Surgery — AAOS Strong Recommendation!)**: การผ่าตัดเร็วช่วยลดอัตราตาย, Delirium, ปอดอักเสบ, แผลกดทับ และ DVT — หลีกเลี่ยงการเลื่อนผ่าตัดโดยไม่จำเป็น และ **ไม่แนะนำให้ใส่ Skin traction แบบ routine** ก่อนผ่าตัด (ไม่ลดปวดและเพิ่มเสี่ยงแผลกดทับ/ผิวหนังฉีก!)"
-    ],
-    "key_labs": [
-      "X-ray **Pelvis AP + Affected Hip AP & Cross-Table Lateral** (แยก Intracapsular Femoral Neck [เสี่ยง AVN → Hemiarthroplasty/THA ในผู้สูงอายุ] vs Extracapsular Intertrochanteric [PFNA/Cephalomedullary nail หรือ DHS]; หากฟิล์มปกติแต่ปวดลงน้ำหนักไม่ได้ส่ง **MRI Hip** หา Occult hip fracture!)",
-      "Pre-op & Metabolic Bone Panel: **CBC (Serial Hct), Coagulogram (เช็กยา Anticoagulant/Antiplatelet เดิม!), Type & Crossmatch PRC, BUN/Cr, Electrolytes, Serum Calcium, Albumin, Phosphate, 25-OH Vitamin D, UA, CXR และ 12-lead EKG**"
-    ],
-    "review_highlights": [
-      "ตรวจสอบแนวทาง **Pre-op Regional Analgesia (Ultrasound-guided Fascia Iliaca Compartment Block / Femoral Nerve Block)** ของแผนกวิสัญญี-ออโธฯ รพ. (AAOS 2021 แนะนำระดับ Strong เพื่อลดปวด ลดการใช้ Opioid และลด Delirium ในผู้สูงอายุ!)",
-      "ตรวจสอบสูตรและระยะเวลา **VTE / DVT Prophylaxis** ของแผนกออโธฯ รพ. (เช่น Mechanical IPC + **LMWH [Enoxaparin] หรือ Aspirin/DOAC** นานถึง **28–35 วัน** หลังผ่าตัดสะโพก และเกณฑ์หยุด/Reversal ยาละลายลิ่มเลือดเดิมก่อนทำ Spinal anesthesia!)"
-    ],
-    "categories": {
-      "monitoring": [
-        "Record V/S + SpO2 + Pain score q4h, ตรวจ **Distal Neurovascular check** ขาข้างที่หัก และเฝ้าระวัง **Delirium (CAM score)** ทุกวัน",
-        "ป้องกันภาวะแทรกซ้อนจากการนอนติดเตียง: พลิกตะแคงตัว/เบาะลมป้องกัน **แผลกดทับ (Pressure injury)** ที่ส้นเท้าและก้นกบ + สังเกตอาการปัสสาวะคั่ง/UTI + Record Strict I/O"
-      ],
-      "investigations": [
-        "Film Both Hips AP + Cross-Table Lateral (และ CXR + 12-lead EKG ทุกราย)",
-        "CBC, Coagulogram (PT/INR, aPTT), Type & Crossmatch PRC, BUN/Cr, Electrolytes, LFT/Albumin, **Calcium, PO4, 25-OH Vitamin D**, UA",
-        "Consult **Orthopedics STAT** (วางแผนผ่าตัดภายใน **24–48 ชม.**) + Consult **Internal Medicine / Geriatrics** (Co-management ปรับโรคร่วมและยาเดิม) + **Anesthesiology**"
-      ],
-      "fluids_diet": [
-        "NPO ตามเวลาเตรียม OR (หลีกเลี่ยงการงดน้ำงดอาหารยาวเกินความจำเป็นในผู้สูงอายุ — อนุญาต Clear fluid จนถึง 2 ชม.ก่อนดมยาตามแนวทางวิสัญญี)",
-        "IV Fluid Hydration (**0.9% NaCl / Acetar** ปรับตามสถานะหัวใจ-ไต) + เตรียม **PRC transfusion** หาก Hb < 8 g/dL (หรือ < 9–10 g/dL ในผู้ป่วยโรคหัวใจขาดเลือดมีอาการ)",
-        "หลังผ่าตัด: **Early Mobilization** (ลุกนั่ง/ฝึกเดินลงน้ำหนักตามคำสั่งออโธฯ ภายใน **24 ชม.แรกหลังผ่าตัด!**) + กายภาพบำบัดป้องกันปอดแฟบและ DVT"
-      ],
-      "medications": [
-        "Multimodal Analgesia (ลดความเสี่ยง Delirium!): **Paracetamol 500–1,000 mg IV/PO q6–8h** ร่วมกับ **Regional Nerve Block (Fascia Iliaca / Femoral Block)** — ใช้ Opioid ขนาดต่ำเฉพาะจำเป็น (**หลีกเลี่ยง NSAIDs ในผู้สูงอายุ/CKD/เสี่ยง GI bleed และหลีกเลี่ยง Benzodiazepines / Anticholinergics!**)",
-        "Pre-op Prophylactic Antibiotic: **Cefazolin 1–2 g IV** ภายใน 30–60 นาทีก่อนลงมีด (แพ้รุนแรง: Clindamycin/Vancomycin) + พิจารณา **Tranexamic Acid (TXA)** ช่วงผ่าตัดตามออโธฯ เพื่อลดการเสียเลือด",
-        "**VTE / DVT Prophylaxis**: Intermittent Pneumatic Compression (IPC) + ยาป้องกันลิ่มเลือด (เช่น **Enoxaparin** ปรับตาม CrCl หรือสูตรที่ออโธฯ รพ.กำหนด โดยประสานเวลาหยุดยาก่อนทำ Spinal block!)",
-        "Secondary Fracture / Osteoporosis Prevention (วางแผนก่อนจำหน่าย): **Calcium + Vitamin D** (แก้ Vitamin D deficiency) และนัดตรวจ DEXA / พิจารณาเริ่ม **Bisphosphonate / Denosumab** (Fracture Liaison Service!)"
-      ],
-      "red_flags": [
-        "ซึมลง สับสน กระสับกระส่ายเฉียบพลัน หรือ **SpO2 ตก + หายใจเร็ว + ผื่นจุดเลือดออก (Petechiae)** -> คัดกรอง **Delirium**, **Pulmonary Embolism (PE)** และ **Fat Embolism Syndrome (FES)** ทันที!",
-        "Hct ลดลงมาก > 2–3 g/dL หรือ Hypotension ใน Intertrochanteric/Subtrochanteric fracture -> **Hidden Blood Loss ปริมาณมาก!** Resuscitate + จองเลือด STAT!",
-        "ขาข้างที่หักปวดตึงมากผิดปกติ เท้าเย็น ซีด คลำชีพจรไม่ได้ -> สงสัย **Vascular Injury / Acute Compartment Syndrome** ปรึกษาออโธฯ/ศัลยกรรมหลอดเลือด STAT!"
-      ]
-    }
   }
 ]

@@ -388,5 +388,44 @@
       "High-Risk Features: Type A (Ascending aorta) เสี่ยงแตก/เป็น Dissection สูงมาก → คุม HR < 60 bpm + SBP 100–120 mmHg ด้วย IV Beta-blocker และ Consult CVT Surgery ฉุกเฉิน!"
     ],
     "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline)"
+  },
+  {
+    "id": "ortho-shoulder-dislocation-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Shoulder (True AP / Trauma Series)",
+    "diagnosis": "Anterior Shoulder Dislocation & Greater Tuberosity Fracture-Dislocation",
+    "image": "/radiology/ortho-shoulder-dislocation-xray.webp",
+    "findings": [
+      "Humeral head หลุดออกจาก Glenoid fossa ลงมาด้านหน้าและด้านล่าง (Subcoracoid position — พบบ่อยสุด ~95% ของไหล่หลุด) และภาพขวาพบ Greater tuberosity avulsion fracture ร่วมด้วย",
+      "Film Views ที่ต้องสั่ง (Trauma Shoulder Series): True AP (Grashey), Scapular Y-View และ Axillary (หรือ Velpeau) View — ห้ามดู AP ท่าเดียวเพราะพลาด Posterior Dislocation (\"Lightbulb sign\") ได้!",
+      "ตรวจและบันทึก Axillary nerve (Regimental badge area) + Radial pulse ทั้งก่อนและหลังดึงไหล่เข้าที่ทุกครั้ง และห้ามดึงเองหากมี Surgical neck fracture ร่วมด้วย!"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf"
+  },
+  {
+    "id": "ortho-scaphoid-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Wrist (PA with Ulnar Deviation — Scaphoid View)",
+    "diagnosis": "Scaphoid Waist Fracture (Special Scaphoid View)",
+    "image": "/radiology/ortho-scaphoid-fracture-xray.webp",
+    "findings": [
+      "Radiolucent fracture line ผ่านส่วนเอวของกระดูก Scaphoid (Scaphoid waist — วงกลมและลูกศร) ซึ่งกางออกให้เห็นชัดที่สุดบนท่า PA with Ulnar Deviation (Scaphoid View)",
+      "Cut-off ข้อบ่งชี้ผ่าตัด ORIF (Displacement): Fracture gap / step > 1 mm, Proximal pole fx, Lateral intrascaphoid angle > 45° หรือ DISI deformity (SL angle > 60°, RL angle > 15°)",
+      "ข้อควรระวัง: หากกดเจ็บ Anatomical snuffbox แต่ฟิล์มแรกปกติ ห้ามปล่อยกลับบ้านมือเปล่า! ให้ใส่ Thumb spica splint แล้วนัด Repeat X-ray 10–14 วัน หรือส่ง MRI Wrist (ป้องกัน AVN / Nonunion)"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/2. Upper/Upper Extremity injuries ll.pdf"
+  },
+  {
+    "id": "ortho-bennett-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Thumb / Hand (AP, Oblique, Lateral)",
+    "diagnosis": "Bennett's Fracture (Intra-Articular Base of 1st Metacarpal Fracture-Dislocation)",
+    "image": "/radiology/ortho-bennett-fracture-xray.webp",
+    "findings": [
+      "Intra-articular 2-part fracture ที่ฐานกระดูกฝ่ามือชิ้นที่ 1 (1st Metacarpal base — วงกลม) แยกชิ้นกระดูกเล็กด้าน Volar-ulnar (\"Bennett fragment\") ไว้ติดกับ Trapezium โดย Anterior oblique ligament",
+      "ชิ้นกระดูกหลักของ 1st metacarpal shaft ถูกดึงเคลื่อนขึ้นด้านบน-ข้าง (Proximal, dorsal & radial subluxation) จากแรงดึงของกล้ามเนื้อ Abductor pollicis longus (APL) → ไม่เสถียรในเฝือก!",
+      "แยกจาก Rolando fracture (Comminuted Y- or T-shaped intra-articular base of 1st MC) — ทั้งสองแบบมักต้องรักษาด้วยการผ่าตัด CRPP / ORIF เพื่อให้ผิวข้อ CMC เรียบ (< 1–2 mm step-off)!"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/2. Upper/Upper Extremity injuries ll.pdf"
   }
 ]

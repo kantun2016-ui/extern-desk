@@ -421,5 +421,65 @@
         "หากให้ยาแก้ปวดกลุ่ม Opioid ในผู้ป่วย UAO ต้องระวังภาวะกดการหายใจอย่างยิ่ง"
       ]
     }
+  },
+  {
+    "id": "ent-deep-neck-infection",
+    "title": "[ENT] Deep Neck Infection (DNI) & Ludwig's Angina (Parapharyngeal / Retropharyngeal)",
+    "subtitle": "Airway First (Awake Fiberoptic / Tracheostomy) • IV Broad-Spectrum ATB ทันที • CT Neck + เกณฑ์ Surgical I&D",
+    "triage_hint": "ENT / Airway Emergency — เสี่ยง Sudden UAO, Descending Mediastinitis, Lemierre & Carotid Blowout",
+    "evidence_basis": "Cummings Otolaryngology, Bailey's Head & Neck Surgery 5e & IDSA Odontogenic / Deep Space Neck Infection Principles",
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/Deep Neck Infection -.pdf (Pannarat Budsayapanpong, MD — BAH ENT)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**AIRWAY FIRST! (ห้ามประมาทภาวะอุดกั้นทางเดินหายใจเฉียบพลัน!)**: ประเมิน Stridor, เสียงเปลี่ยน, Drooling, Tripod position, **Severe trismus** และ **พื้นช่องปากบวมแข็งดันลิ้นยกไปด้านหลัง (Ludwig’s angina)** → หาก Airway ไม่ปลอดภัย **ห้ามส่งไปทำ CT Scan ก่อน!** และหลีกเลี่ยงการใช้ยาหย่อนกล้ามเนื้อ/Blind intubation — เตรียม **Awake Fiberoptic Intubation หรือ Awake Tracheostomy** ร่วมกับ ENT & วิสัญญี STAT!",
+      "**ระบุ Neck Space & แหล่งต้นเหตุ (Odontogenic พบบ่อยสุด!)**: แยก **Ludwig’s angina** (Cellulitis รุกรานเร็วของ Bilateral sublingual + submandibular space, ไม่ใช่หนองก้อนเดียว, ลามตาม Myofascial plane), **Parapharyngeal space** (Prestyloid: Trismus + ดันทอนซิลเข้ากลาง vs Poststyloid: Carotid sheath → CN IX–XII palsy / Horner!), **Retropharyngeal / Danger space** (คอแข็ง ปวดคอ กลืนลำบาก ลามลง Mediastinum ได้เร็วมาก!)",
+      "**คัดกรองโรคประจำตัวเสี่ยงสูงในบริบทไทย**: ตรวจ **DTX / HbA1c** (ผู้ป่วยเบาหวานคุมไม่ได้เสี่ยง Multi-space DNI, Gas-forming / Necrotizing cervical fasciitis และเชื้อ *Klebsiella pneumoniae* / *Burkholderia pseudomallei* สูงมาก!)"
+    ],
+    "key_labs": [
+      "CBC, **DTX / Fasting Glucose / HbA1c**, BUN/Cr, Electrolytes, Coagulogram (เตรียม OR), **Hemoculture × 2 ขวด** (และส่ง Pus Gram stain + Aerobic/Anaerobic culture เมื่อได้หนอง — **ห้ามรอผลเพาะเชื้อก่อนเริ่ม IV ATB!**)",
+      "**CT Neck (+ Chest หากสงสัยลามลงทรวงอก) with IV Contrast** (ทำเฉพาะเมื่อ **Airway ปลอดภัยแล้วเท่านั้น!**): แยก Cellulitis vs Ring-enhancing abscess, วัดขนาด Pocket (`<2.5 cm` vs `>=2.5 cm`), ดู Gas-forming, IJV thrombus (Lemierre) และ Mediastinal extension",
+      "Film **Lateral Neck Soft Tissue** (คัดกรองเบื้องต้นหากปลอดภัย): สงสัย Retropharyngeal swelling เมื่อ Prevertebral soft tissue ที่ **C2 > 7 mm** หรือที่ **C7 > 21 mm (ผู้ใหญ่) / > 14 mm (เด็ก)** หรือพบ Loss of cervical lordosis + **CXR** (ดู Widened mediastinum / Pleural effusion)"
+    ],
+    "pediatric_dose_caution": [
+      "ในเด็กเล็ก (<5 ปี) มักพบ **Retropharyngeal Abscess** ตามหลัง URI (ไข้สูง คอแข็ง ปฏิเสธการขยับคอ Drooling หายใจเสียงดัง) — เกณฑ์ Film Lateral neck: **C2 > 7 mm หรือ C7 > 14 mm**; ห้ามรบกวนให้เด็กร้องไห้ (อาจเกิด Complete UAO ทันที!) และประสาน ENT + วิสัญญีเด็ก",
+      "ขนาดยาปฏิชีวนะในเด็ก: **Ampicillin-Sulbactam 50 mg/kg/dose (ampicillin component) IV q6h** (max 3 g/dose) หรือ **Ceftriaxone 50–75 mg/kg/day IV + Clindamycin 10 mg/kg/dose IV q8h** (ปรับเพิ่ม Vancomycin หากสงสัย MRSA ตามแนวทางกุมารฯ รพ.)"
+    ],
+    "quick_reference": [
+      "Step 1 (Airway & Resuscitation): นั่งศีรษะสูง + Humidified O2 + ตาม ENT & วิสัญญีประเมิน **Awake Fiberoptic Intubation / Awake Tracheostomy** ทันทีหากมี UAO/Ludwig’s angina",
+      "Step 2 (Empiric IV ATB STAT): คลุม Oral flora (Streptococci + S. aureus + Anaerobes) — **Ampicillin-Sulbactam 3 g IV q6h** หรือ **Ceftriaxone 2 g IV q24h + Clindamycin 600–900 mg IV q8h (หรือ Metronidazole 500 mg IV q8h)** (กรณี DM/Sepsis/Immunocompromised พิจารณาคลุม Gram-negative/*Klebsiella*/MRSA ตามแนวทาง รพ.)",
+      "Step 3 (Medical Trial vs Surgical Drainage): รักษาด้วยยาอย่างเดียวได้ (~60% success) เฉพาะรายที่ **เสถียร + Abscess < 2.5 cm** และประเมินซ้ำใน **48–72 ชม.** (ให้ยาครบ **7–14 วัน IV→PO**); **ผ่าตัดระบายหนอง (External/Intraoral I&D) ทันที** หาก Airway compromised, Abscess >=2.5 cm, มี Air-fluid level / Gas-forming, ไม่ดีขึ้นใน 48–72 ชม. หรือมีภาวะแทรกซ้อน!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Empiric IV Antibiotic** ของแผนก ENT & ID รพ. โดยเฉพาะในผู้ป่วย **เบาหวาน (DM) / Immunocompromised / Severe Sepsis** ในไทยที่อาจต้องปรับสูตรคลุม *Klebsiella pneumoniae*, *Pseudomonas* (เช่น **Ceftazidime + Clindamycin/Metronidazole** หรือ **Piperacillin-Tazobactam / Meropenem**) และเพิ่ม **Vancomycin** หากสงสัย MRSA!",
+      "ตรวจสอบแนวทางการให้ **IV Dexamethasone** ลดบวมทางเดินหายใจระยะสั้น (ระวังน้ำตาลพุ่งในผู้ป่วย DM) และการปรึกษา **ทันตแพทย์ (Dental/OMFS)** เพื่อถอนฟันต้นเหตุร่วมด้วยหลังควบคุมการติดเชื้อ"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous Pulse Oximetry, V/S, RR, Work of breathing, Stridor, Trismus, ขนาดก้อนบวมที่คอ/พื้นช่องปาก และ Neuro/CN IX–XII signs ทุก 1–2 ชม. (q15–30min หากมี Impending UAO)",
+        "จัดท่านั่งศีรษะสูง (Upright) เตรียม **Difficult Airway / Emergency Tracheostomy set** ไว้ข้างเตียงตลอดเวลา และติดตามระดับน้ำตาลปลายนิ้ว (DTX q4–6h ในผู้ป่วย DM) + Strict I/O"
+      ],
+      "investigations": [
+        "CBC, DTX/HbA1c, BUN/Cr, Electrolytes, Coagulogram, Hemoculture × 2 ขวด (ส่งก่อนให้ยาถ้าไม่ล่าช้า)",
+        "CT Neck with IV Contrast (+ CT Chest หากปวดหน้าอก/Tachycardia/สงสัย Descending mediastinitis) **เฉพาะเมื่อ Airway มั่นคงแล้ว!** + CXR",
+        "ส่งหนองจากหัตถการ I&D ย้อม Gram stain + Aerobic/Anaerobic culture ± AFB/Actinomyces หากสงสัย Atypical infection",
+        "Consult **ENT STAT!** (± Anesthesiology สำหรับ Awake airway, ± Dental/OMFS กำจัดฟันผุต้นเหตุ, ± CVT Surgery หากสงสัย Mediastinitis)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียม Secure Airway หรือผ่าตัดระบายหนองฉุกเฉิน (External / Intraoral I&D)",
+        "IV Fluid Resuscitation / Maintenance (0.9% NSS / Acetar) แก้ภาวะขาดน้ำจากการกลืนลำบาก + ควบคุมระดับน้ำตาลในเลือด (Insulin protocol หาก DM)"
+      ],
+      "medications": [
+        "**Start Empiric IV Antibiotic ทันทีที่วินิจฉัย** (ไม่ต้องรอผลเพาะเชื้อ!): **Ampicillin-Sulbactam 3 g IV q6h** หรือ **Ceftriaxone 2 g IV q24h + Clindamycin 600–900 mg IV q8h (หรือ Metronidazole 500 mg IV q8h)** — ต่อเนื่อง 7–14 วัน (IV แล้วสลับเป็น PO เมื่อไข้ลงและอาการดีขึ้นชัด)",
+        "กรณี **DM / Immunocompromised / Severe Sepsis / Necrotizing fasciitis**: พิจารณาขยายขอบเขตคลุม Gram-negative (*Klebsiella*/ESBL) และ MRSA (เช่น Piperacillin-Tazobactam หรือ Ceftazidime + Clindamycin + Vancomycin ตามแนวทาง ID/ENT รพ.)",
+        "พิจารณา **IV Dexamethasone** ระยะสั้นลดบวมทางเดินหายใจ (เช่น 4–10 mg IV q8h ตามดุลพินิจ ENT — ระวังน้ำตาลสูงใน DM!) + IV Analgesia (หลีกเลี่ยง Opioid เกินขนาดที่กดการหายใจ!)",
+        "กรณี **Parotid Space Infection** (Suppurative parotitis — หนองออก Stensen’s duct): เน้นคลุม *S. aureus* + Hydration + Warm compression + Gentle massage + Sialogogue (External I&D หากไม่ดีขึ้น)"
+      ],
+      "red_flags": [
+        "Stridor, Drooling, พื้นช่องปากบวมแข็งดันลิ้นยก (**Ludwig’s angina**), Cyanosis -> **Impending Complete UAO!** ห้ามส่งไปทำ CT Scan! ประสาน ENT + วิสัญญีทำ **Awake Fiberoptic Intubation / Awake Tracheostomy STAT!**",
+        "ไข้สูงสั่น + กดเจ็บข้างลำคอ + CT พบ Filling defect ใน IJV (**Lemierre syndrome** — *Fusobacterium necrophorum*) หรือ ตาโปน/EOM จำกัด/ปวดเบ้าตา (**Cavernous sinus thrombosis**) -> IV Broad-spectrum ATB + ประเมิน Anticoagulation!",
+        "เจ็บร้าวหน้าอก/Tachycardia/CXR พบ Widened mediastinum (**Descending Mediastinitis**), ก้อนเต้นตามชีพจร/เลือดแดงสดออกปาก-จมูก (**Carotid Pseudoaneurysm/Blowout**), หรือผิวหนังบวมแข็งส้ม+มีแก๊สใน CT (**Necrotizing Cervical Fasciitis**) -> **Life-Threatening Surgical Emergency!**"
+      ]
+    }
   }
 ]

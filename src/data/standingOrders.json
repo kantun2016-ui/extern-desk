@@ -917,5 +917,112 @@
         "สำลัก ไอเวลาดื่มน้ำ หรือเสียงเปลี่ยนหลังกลืน -> **ห้ามให้กินทางปากเด็ดขาด!** ใส่ NG tube และส่งประเมินการกลืน (Prevent Aspiration Pneumonia!)"
       ]
     }
+  },
+  {
+    "id": "atrial-fibrillation-ward",
+    "setting": "MED",
+    "title": "Atrial Fibrillation — AF-CARE, Rate/Rhythm & Anticoagulation (Thai 2025 / ESC 2024)",
+    "subtitle": "AF-CARE (\"ไม่เอา 3 อ.\"), CHA2DS2-VA, DOAC 1st-Line, 24-Hr Cardioversion Rule & Rate Control ตาม LVEF",
+    "evidence_basis": "2025 Thai Guideline for the Diagnosis and Management of Atrial Fibrillation (Heart Association of Thailand), 2024 ESC Guidelines for AF & 2023 ACC/AHA AF Guideline",
+    "source_note": "Y5/TheHeart/Atrial fibrillation.pdf (Topic presentation Aug 2026 — Thai 2025 / ESC 2024 / ACC-AHA 2023)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ยืนยันการวินิจฉัยด้วยคลื่นไฟฟ้าหัวใจเสมอ**: Clinical AF ต้องยืนยันด้วย **12-lead ECG (10 วินาที)** หรือ Single/Multi-lead ECG tracing นาน **>=30 วินาที** (Smartwatch/PPG หรือการคลำชีพจรใช้คัดกรองเท่านั้น ไม่พอวินิจฉัย!)",
+      "**ประเมิน Hemodynamic Stability ทันที**: หาก Unstable (BP ตก, เจ็บหน้าอก Ischemia, Acute pulmonary edema, ซึม) → **Synchronized Electrical Cardioversion STAT!** (ดูโปรโตคอล ACLS Tachyarrhythmia); หาก Stable ให้ใช้กรอบ **AF-CARE (\"ไม่เอา 3 อ.\")**: [C] Comorbidity, [A] Avoid stroke, [R] Rate/Rhythm control, [E] Evaluation & dynamic reassessment",
+      "**ประเมิน CHA2DS2-VA Score (ตัดเกณฑ์เพศหญิงออกแล้วตาม 2024 ESC & 2025 Thai Guideline!)**: คะแนน **>=2 แนะนำให้ OAC** (Class I), คะแนน **=1 พิจารณาให้ OAC** (Class IIa) — **ห้ามใช้ Antiplatelet เดี่ยว (ASA ± Clopidogrel) เพื่อป้องกัน Stroke ใน AF!**",
+      "**24-Hour Cardioversion Rule (อัปเดต ESC 2024 จากเดิม 48 ชม.!)**: หาก AF นาน **>24 ชม.** หรือไม่ทราบเวลาเริ่ม **ห้ามทำ Early cardioversion** โดยไม่ได้ให้ Therapeutic OAC อย่างน้อย **>=3 สัปดาห์** หรือทำ **TEE/TOE** ยืนยันว่าไม่มีลิ่มเลือดใน LAA ก่อน (ในรายเสถียร <48 ชม. พิจารณา Wait-and-see รอเปลี่ยนกลับเองได้)"
+    ],
+    "key_labs": [
+      "12-lead ECG STAT (ยืนยัน AF / หา Pre-excitation WPW, QTc, LVH, Ischemia) + CXR",
+      "Initial New-Onset AF Workup (ESC 2024): **CBC, Coagulogram, BUN/Cr (คำนวณ CrCl Cockcroft-Gault เพื่อปรับขนาด DOAC!), Electrolytes (K+, Mg2+), LFT, HbA1c และ Thyroid Function Test (TSH, FT4)**",
+      "**Transthoracic Echocardiogram (TTE)**: ประเมินขนาดและการทำงานของ Left Atrium (LA), ความผิดปกติของลิ้นหัวใจ (คัดกรอง Moderate-to-Severe Rheumatic MS) และค่า **LVEF** (สำคัญมากในการเลือกยาคุมอัตราการเต้นหัวใจ!)"
+    ],
+    "review_highlights": [
+      "อัปเดตสำคัญจาก **2024 ESC & 2025 Thai AF Guideline**: เปลี่ยนจาก CHA2DS2-VASc เป็น **CHA2DS2-VA** (ตัดคะแนนเพศหญิงออก) และปรับเกณฑ์ Early Cardioversion จาก 48 ชม. ลงเป็น **24 ชม.** — ตรวจสอบแนวทางแผนกอายุรกรรมโรคหัวใจ รพ. และขนาดยา **DOAC (Apixaban / Rivaroxaban / Dabigatran / Edoxaban)** ตามค่า CrCl, อายุ และน้ำหนักจริงของผู้ป่วย!",
+      "ตรวจสอบสูตรยาในผู้ป่วย **AF + CAD/PCI**: จำกัด Triple therapy (OAC + DAPT) ให้สั้น **<=1 สัปดาห์** แล้วหยุด Aspirin เหลือ **OAC + Clopidogrel** ต่อจนครบ 6–12 เดือน และหยุด Antiplatelet เมื่อพ้น 12 เดือนใน Stable CAD!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG / Telemetry monitoring (กรณี AF with RVR / เริ่มยา Antiarrhythmic / หลัง Cardioversion) + Record V/S, HR, BP, SpO2 q1–4h",
+        "ติดตามอาการใจสั่น เหนื่อยหอบ เจ็บหน้าอก อาการทางระบบประสาท (Stroke/TIA) และอาการเลือดออก (Bleeding) ระหว่างได้ Anticoagulant + ประเมิน HR เป้าหมายขณะพัก **<110 bpm** (Lenient rate control)"
+      ],
+      "investigations": [
+        "12-lead ECG STAT (และซ้ำหลังคุม HR หรือหลัง Cardioversion เพื่อตรวจดู QTc / PR interval / Pause)",
+        "CBC, Coagulogram (PT/INR, aPTT), BUN/Cr + คำนวณ CrCl (Cockcroft-Gault), Electrolytes (K+, Mg2+), LFT, HbA1c และ Thyroid Function Test (TSH, FT4)",
+        "CXR และนัดตรวจ **Transthoracic Echocardiogram (TTE)** เพื่อประเมิน LVEF, LA size และ Valvular heart disease (± TEE ก่อน Cardioversion หาก AF >24 ชม.และยังได้ OAC ไม่ครบ 3 สัปดาห์)",
+        "Consult **Cardiology** หากสงสัย Pre-excited AF (WPW), Tachycardiomyopathy/HFrEF, พิจารณา Rhythm control / Catheter ablation หรือ AF ร่วมกับ ACS/PCI"
+      ],
+      "fluids_diet": [
+        "อาหารลดเค็ม/ควบคุมปัจจัยเสี่ยงหัวใจและหลอดเลือด (NPO เฉพาะกรณีเตรียม Electrical Cardioversion หรือทำ TEE)",
+        "หลีกเลี่ยงภาวะขาดน้ำและแก้ Electrolytes (รักษาระดับ K+ >=4.0 และ Mg2+ >=2.0 mEq/L); จำกัดสารน้ำหากมีภาวะ Heart Failure ร่วมด้วย",
+        "แนะนำปรับพฤติกรรมตาม **AF-CARE**: **งดแอลกอฮอล์**, คุม BP 120–129/70–79 mmHg, ลดน้ำหนัก >=10% (หาก BMI >=27), ออกกำลังกายแอโรบิก 150–300 นาที/สัปดาห์ และคัดกรอง **OSA**"
+      ],
+      "medications": [
+        "Rate Control (เป้าหมาย resting HR **<110 bpm**) — **หาก LVEF >40%**: เลือก **Beta-blocker** (เช่น Metoprolol / Bisoprolol), **Non-DHP CCB** (Diltiazem / Verapamil) หรือ Digoxin (ตรวจสอบขนาดยา รพ.)",
+        "Rate Control — **หาก LVEF <=40% (HFrEF)**: ใช้ **Beta-blocker** (เมื่อไม่มีภาวะน้ำท่วมปอดเฉียบพลัน) และ/หรือ **Digoxin** เท่านั้น — **ห้ามให้ Non-DHP CCB (Diltiazem / Verapamil) เด็ดขาด!** (ลดแรงบีบหัวใจทำให้ HF แย่ลง!)",
+        "Stroke Prevention (**CHA2DS2-VA >=2** แนะนำให้, **=1** พิจารณาให้): เลือก **DOAC เป็น First-line** (ปรับขนาดตาม CrCl/อายุ/น้ำหนัก) — ใช้ **Warfarin (target INR 2.0–3.0)** เฉพาะผู้ป่วย **Mechanical heart valve** หรือ **Moderate-to-Severe Rheumatic Mitral Stenosis**!",
+        "Rhythm Control / Antiarrhythmic (ตามแผนกโรคหัวใจ): **Class IC (Flecainide/Propafenone)** เฉพาะหัวใจโครงสร้างปกติ (ห้ามใช้ใน CAD/HF!), **Amiodarone** ใน Severe HFrEF/Structural heart disease — กรณี Cardioversion ต้องให้ OAC ต่อเนื่องอย่างน้อย **>=4 สัปดาห์** หลังทำ และให้ยาวตลอดหาก CHA2DS2-VA สูง",
+        "รักษาโรคร่วมและปัจจัยกระตุ้น (Trigger-induced AF): รักษา Sepsis/Hyperthyroidism/Electrolyte imbalance, พิจารณา **SGLT2i** ใน HF/DM2 และ ACEi/ARB ใน HTN"
+      ],
+      "red_flags": [
+        "AF with RVR ร่วมกับ **Hypotension, Acute Pulmonary Edema, Ischemic Chest Pain หรือ Altered Mental Status** -> **Unstable AF!** ทำ **Synchronized Electrical Cardioversion STAT!**",
+        "AF ร่วมกับ **Wide, Irregular QRS (อัตราเร็วมาก >200 bpm — สงสัย Pre-excited AF / WPW)** -> **ห้ามให้ AV nodal blockers เด็ดขาด!** (ห้าม Adenosine, Beta-blocker, Diltiazem, Verapamil, Digoxin, Amiodarone เพราะกระตุ้น VF!) → Synchronized Cardioversion หรือ IV Procainamide!",
+        "Major Bleeding ระหว่างได้ OAC -> หยุด OAC ทันที! ให้ Specific antidote / 4-factor PCC สำหรับ DOAC หรือ **4-factor PCC + IV Vitamin K** สำหรับ Warfarin reversal ตามแนวทาง รพ."
+      ]
+    }
+  },
+  {
+    "id": "hypokalemia-ward",
+    "setting": "MED",
+    "title": "Severe & Symptomatic Hypokalemia (Dyskalemia Workup & KCl Replacement)",
+    "subtitle": "แยก Shift (TPP!) vs Renal Loss (Urine K/Cl, BP, Acid-Base) • แก้ Mg2+ ร่วม • กฎให้ IV KCl อย่างปลอดภัย",
+    "evidence_basis": "KDIGO Controversies Conference on Potassium (Kidney Int 2020), AJKD Core Curriculum in Dyskalemia (2012/2019) & Textbook of Critical Care 6e",
+    "source_note": "Y4/MED/Lecture/-DYSKALEMIA.pdf (Kamolwan Pakchotanon, MD — BAH Nephrology)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมินความรุนแรงและภาวะคุกคามชีวิตทันที**: Severe hypokalemia (**K+ < 2.5 mEq/L**) หรือมีอาการ **หัวใจเต้นผิดจังหวะ (Arrhythmia/ECG change), กล้ามเนื้อแขนขาอ่อนแรง (Proximal muscle weakness), หายใจลำบาก (Respiratory muscle weakness), Ileus, Rhabdomyolysis หรือกำลังใช้ Digoxin** → ต้องให้ **IV KCl ผ่าน Infusion pump + Continuous ECG monitor**!",
+      "**ตรวจหา Transcellular Shift ก่อนเติม K+ ปริมาณมาก (ระวัง Rebound Hyperkalemia!)**: โดยเฉพาะ **Thyrotoxic Periodic Paralysis (TPP)** (ชายเอเชีย กล้ามเนื้ออ่อนแรงฉับพลันหลังมื้อแป้งเยอะ/พักหลังออกกำลังกาย + กรดด่างปกติ) → ต้องเจาะ **TFT** และเติม K+ อย่างระมัดระวังร่วมกับ Non-selective Beta-blocker (Propranolol)!",
+      "**ประเมิน Deficit & ต้องตรวจ Magnesium เสมอ**: โดยทั่วไป Serum K+ ที่ลดลงทุก **0.3 mEq/L** เทียบเท่า Total body K+ deficit ประมาณ **~100 mEq** (ยกเว้นกรณี Shift!) และ **Hypomagnesemia** ทำให้ไตเสีย K+ ต่อเนื่องและแก้ K+ ไม่ขึ้น (Refractory hypokalemia) → ต้องเจาะและแก้ Mg2+ ควบคู่เสมอ!"
+    ],
+    "key_labs": [
+      "12-lead ECG STAT (หา Flattened/inverted T wave, ST depression, **Prominent U wave**, Prolonged QU/QT interval, PVC/Torsades de pointes)",
+      "Serum **Electrolytes (ซ้ำยืนยันเพื่อคัดกรอง Spurious hypokalemia ใน Marked leukocytosis/AML), Mg2+, Ca2+, PO4, BUN/Cr, VBG/ABG** (แยก Metabolic acidosis [RTA/DKA] vs Alkalosis) และ **TFT** (หากสงสัย TPP) ± CPK (หากสงสัย Rhabdomyolysis)",
+      "Etiology Workup (**ส่ง Spot Urine ก่อนให้ยาขับปัสสาวะ/เติม K+ มาก**): **Spot Urine K+ (>20 mEq/L), UK/UCr (>15 mEq/g Cr หรือ >1.5 mmol/mmol), FEK (>5%)** เพื่อแยก Renal loss vs Extra-renal/Shift + **Spot Urine Cl- & Na+** (ใน Metabolic alkalosis: UCl <10 = อาเจียน/Diuretic เดิม, UCl >20 = Active diuretic/Bartter/Gitelman/HypoMg) + **PRA/PAC** (หากมี High BP)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **High-Alert Drug Policy (IV KCl)** ของ รพ. ก่อนสั่งเสมอ!: สไลด์/Textbook of Critical Care ระบุความเข้มข้น Peripheral vein สูงสุดได้ถึง 60 mEq/L (rate <20 mEq/hr) แต่ **รพ.ไทยส่วนใหญ่จำกัด Peripheral IV KCl <=40 mEq/L และอัตรา <=10 mEq/hr** (ถ้าต้องการความเข้มข้นสูงกว่านี้หรืออัตรา 20–40 mEq/hr ต้องให้ทาง **Central venous line [เช่น Femoral]** + Infusion pump + Continuous ECG monitoring! **ห้าม IV Push KCl เด็ดขาด!**)",
+      "ในผู้ป่วย **Thyrotoxic Periodic Paralysis (TPP)** ระวัง Rebound Hyperkalemia อย่างรุนแรง (>50% ของรายที่เติม K+ เร็วเกินไป!) — ตรวจสอบแนวทางขนาด Oral/IV KCl และ Propranolol กับแพทย์ผู้ควบคุม!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG monitoring + Pulse oximetry (บังคับใน Severe hypokalemia K+ <2.5 mEq/L, มี ECG change, กำลังใช้ Digoxin หรือให้ IV KCl อัตรา >10 mEq/hr)",
+        "ตรวจติดตาม **Motor power (แขนขา/การกลืน/การหายใจ — Peak flow/NIF)**, Bowel sound, **Strict I/O** (ต้องมั่นใจว่ามีปัสสาวะออกก่อนเติม K+ ปริมาณมาก!) และตรวจตำแหน่ง IV line บ่อยๆ ระวัง Phlebitis/Extravasation",
+        "เจาะ **Follow-up Serum K+ ทุก 2–4 ชม.** ในช่วงให้ IV KCl เข้มข้น (หรือทุก 1–2 ชม. ในรายรุนแรง/TPP/กำลังให้ Insulin)"
+      ],
+      "investigations": [
+        "12-lead ECG STAT และซ้ำหลังเติม K+ จนกว่า U wave / QT prolongation จะหายไป",
+        "Serum Electrolytes, **Mg2+, PO4, Ca2+**, BUN/Cr, VBG/ABG, CBC (คัดกรอง Marked leukocytosis) ± TFT (หากสงสัย TPP) ± CPK (หากอ่อนแรงมาก/ปัสสาวะสีเข้ม)",
+        "Spot Urine K+, Urine Cr (คำนวณ UK/UCr), Spot Urine Na+, Spot Urine Cl- (เพื่อแยก Renal loss, อาเจียน, Diuretic, RTA, Bartter/Gitelman)",
+        "กรณี Hypokalemia + Hypertension: พิจารณาตรวจ **Plasma Renin Activity (PRA) & Plasma Aldosterone Concentration (PAC)** เพื่อคัดกรอง Primary Hyperaldosteronism / RAS"
+      ],
+      "fluids_diet": [
+        "ใช้ **Dextrose-free IV fluid (0.9% NaCl)** เป็นสารละลายผสม IV KCl เสมอ! (ห้ามผสมใน D5W เพราะ Dextrose กระตุ้น Insulin ดึง K+ เข้าเซลล์ทำให้ K+ ตกหนักกว่าเดิม!)",
+        "หากรับประทานได้และ K+ >2.5 mEq/L ไม่มีอาการรุนแรง: เน้น **Oral KCl supplementation** (ปลอดภัยกว่าและลดโอกาส Rebound hyperkalemia) ร่วมกับอาหารที่มีโพแทสเซียมสูง (ยกเว้นใน CKD ขั้นสูง)",
+        "หยุด/ทบทวนยาที่เป็นสาเหตุ (เช่น Loop/Thiazide diuretics, Laxatives, Beta-2 agonists, Amphotericin B, ยาหม้อ/สมุนไพรที่มี Licorice)"
+      ],
+      "medications": [
+        "Mild–Moderate Hypokalemia (K+ 2.5–3.4 mEq/L, รับประทานได้, ไม่มี ECG change/อ่อนแรงรุนแรง): **Oral KCl 40–120 mEq/day** แบ่งให้ 2–4 ครั้งหลังอาหาร (เช่น Elixir KCl หรือ KCl tablet ตามสูตร รพ.)",
+        "Severe / Symptomatic Hypokalemia (K+ <2.5 mEq/L, NPO, Arrhythmia หรืออ่อนแรงมาก): **IV KCl ผสมใน 0.9% NaCl (Dextrose-free)** ความเข้มข้นมาตรฐาน Peripheral **20–40 mEq/L** อัตรา **10 mEq/hr** ผ่าน **Infusion pump** (กรณีวิกฤต/Fluid overload ต้องการอัตรา **20–40 mEq/hr** ให้ผ่าน **Central line + Continuous ECG monitor** เท่านั้น!)",
+        "แก้ไข **Hypomagnesemia** ร่วมด้วยเสมอ (เช่น **50% MgSO4 2 g IV drip ช้าๆ ใน 1–2 ชม.** หาก Mg <1.8–2.0 mg/dL และไตทำงานปกติ) หรือใช้ Potassium Phosphate หากมี Hypophosphatemia ร่วมด้วย",
+        "กรณี **Thyrotoxic Periodic Paralysis (TPP)**: ให้ **Propranolol** (Non-selective beta-blocker) + รักษา Hyperthyroidism + เติม KCl อย่างระมัดระวัง (ขนาดต่ำกว่าปกติและติดตาม K+ ถี่เพื่อป้องกัน Rebound hyperkalemia!)"
+      ],
+      "red_flags": [
+        "พบ **U wave เด่น, QT/QU ยาวขึ้น, PVC/Torsades de pointes หรือ Digitalis toxicity** -> **Cardiac Emergency!** ให้ IV KCl ผ่าน Infusion pump + **IV MgSO4 2 g** + Continuous ECG monitor STAT!",
+        "กล้ามเนื้ออ่อนแรงลุกลามขึ้นด้านบน (Ascending paralysis), พูดไม่ชัด, กลืนลำบาก หรือ **หายใจตื้น/เหนื่อย (Impending Respiratory Failure)** -> เตรียม Intubation + ICU monitoring ทันที!",
+        "ผู้ป่วย **Oliguria/Anuria/AKI** หรือ **TPP** -> เสี่ยง **Life-threatening Rebound Hyperkalemia!** ห้ามสั่ง KCl ต่อเนื่องแบบไม่เช็ก Urine output และ Serial K+!"
+      ]
+    }
   }
 ]

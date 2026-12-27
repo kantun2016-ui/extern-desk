@@ -18,7 +18,7 @@ export const DEFAULT_PROTOCOL_ID = erOrdersData[0].id;
 
 export const SETTING_TABS = [
   { id: 'ER', label: `ER (${erOrdersData.length})`, icon: Siren, activeCls: 'bg-rose-600 text-white' },
-  { id: 'ACLS', label: `ACLS 2025 (${ACLS_PROTOCOL_IDS.length})`, icon: HeartPulse, activeCls: 'bg-red-600 text-white' },
+  { id: 'ACLS', label: `ACLS/NRP 2025 (${ACLS_PROTOCOL_IDS.length})`, icon: HeartPulse, activeCls: 'bg-red-600 text-white' },
   { id: 'EYE_ENT', label: `Eye/ENT (${specialtyOrdersData.length})`, icon: Eye, activeCls: 'bg-violet-600 text-white' },
   { id: 'PED', label: `กุมาร (${pedOrdersData.length})`, icon: Baby, activeCls: 'bg-sky-600 text-white' },
   { id: 'OBGYN', label: `สูติฯ (${obgynOrdersData.length})`, icon: HeartHandshake, activeCls: 'bg-fuchsia-600 text-white' },

@@ -4,9 +4,11 @@ import { HeartPulse, Maximize2, X, ZoomIn, ZoomOut, ExternalLink } from 'lucide-
 export const ACLS_ALGORITHMS = [
   {
     id: 'er-cardiac-arrest',
+    badge: 'ACLS 2025',
     shortLabel: 'Cardiac Arrest (VF/pVT • PEA/Asystole)',
     title: 'AHA 2025 Adult Cardiac Arrest Algorithm (VF/pVT & Asystole/PEA)',
     src: '/acls/acls-2025-arrest.webp',
+    sourceRef: '2025 AHA Guidelines for CPR & ECC (Y5/TheHeart/CPG/ACLS AHA 2025.pdf)',
     highlights: [
       'IV access first-line (IO alternative) • ตัด Endotracheal (ET) drug route ออกจาก 2025 Guideline',
       'Biphasic start 200 J (200→300→360 J) • Epinephrine 1 mg IV q3–5min (Asystole/PEA ให้ ASAP)',
@@ -15,9 +17,11 @@ export const ACLS_ALGORITHMS = [
   },
   {
     id: 'er-tachyarrhythmia',
+    badge: 'ACLS 2025',
     shortLabel: 'Tachycardia w/ Pulse',
     title: 'AHA 2025 Adult Tachycardia With a Pulse Algorithm',
     src: '/acls/acls-2025-tachycardia.webp',
+    sourceRef: '2025 AHA Guidelines for CPR & ECC (Y5/TheHeart/CPG/ACLS AHA 2025.pdf)',
     highlights: [
       'Unstable → Synchronized Cardioversion ทันที: AF/AFlutter 200 J • Narrow-complex / Monomorphic VT 100 J',
       'Polymorphic VT → Unsynchronized High-Energy Defibrillation ทันที (Long QT: IV MgSO4 + แก้ Hypo-K)',
@@ -26,13 +30,28 @@ export const ACLS_ALGORITHMS = [
   },
   {
     id: 'er-bradycardia',
+    badge: 'ACLS 2025',
     shortLabel: 'Bradycardia w/ Pulse',
     title: 'AHA 2025 Adult Bradycardia With a Pulse Algorithm',
     src: '/acls/acls-2025-bradycardia.webp',
+    sourceRef: '2025 AHA Guidelines for CPR & ECC (Y5/TheHeart/CPG/ACLS AHA 2025.pdf)',
     highlights: [
       'Atropine 1 mg IV bolus q3–5min (max 3 mg) — หากไม่ตอบสนอง / High-degree AV block → TCP หรือ Infusion',
       'Transcutaneous Pacing (TCP): ตั้ง HR 60–80/min, ไต่ Output จน Capture + เพิ่ม 10% (เช็กทั้ง Electrical & Mechanical capture!)',
       'Infusion: Dopamine 5–20 mcg/kg/min หรือ Epinephrine 2–10 mcg/min + ประสาน Transvenous Pacing เมื่อเสถียร',
+    ],
+  },
+  {
+    id: 'ped-nrp-2025',
+    badge: 'NRP 2025',
+    shortLabel: 'Neonatal Resus (NRP 2025)',
+    title: 'AHA/AAP 2025 Neonatal Resuscitation Algorithm (NRP)',
+    src: '/acls/nrp-2025-algorithm.webp',
+    sourceRef: '2025 AHA/AAP Guidelines for Neonatal Resuscitation (Y5/TheHeart/2025 Neonnatal resus.pdf)',
+    highlights: [
+      'Golden Minute (1 min): ประเมิน Term / Tone / Breathing → ถ้าไม่ดี: Warm, Dry, Position, Stimulate/Clear airway → Apnea/Gasping หรือ HR <100 ให้ PPV + Preductal SpO2',
+      'HR ยัง <100 → Ventilation corrective steps (MR. SOPA) + พิจารณา ETT หรือ Laryngeal Mask (LMA) + Cardiac monitor',
+      'HR <60 → Intubate/LMA + กดหน้าอก 3:1 (2 thumb-encircling) + 100% O2 + เปิด UVC/IO → ยัง <60 ให้ UVC/IO Epinephrine 0.01–0.03 mg/kg (+ 3 mL flush) q3–5min & หา Hypovolemia/Pneumothorax',
     ],
   },
 ];
@@ -51,6 +70,7 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
   }, [activeProtocolId]);
 
   const current = ACLS_ALGORITHMS.find((a) => a.id === selectedId) || ACLS_ALGORITHMS[0];
+  const isNrp = current.id === 'ped-nrp-2025';
 
   const handlePick = (id) => {
     setSelectedId(id);
@@ -58,11 +78,11 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
   };
 
   return (
-    <div className="rounded-2xl border border-red-200 bg-white overflow-hidden shadow-xs">
-      <div className="px-4 py-3 bg-gradient-to-r from-red-600 to-rose-600 text-white flex flex-wrap items-center justify-between gap-2">
+    <div className={`rounded-2xl border ${isNrp ? 'border-sky-200' : 'border-red-200'} bg-white overflow-hidden shadow-xs`}>
+      <div className={`px-4 py-3 bg-gradient-to-r ${isNrp ? 'from-sky-600 to-teal-600' : 'from-red-600 to-rose-600'} text-white flex flex-wrap items-center justify-between gap-2`}>
         <div className="flex items-center gap-2 text-xs font-bold">
           <HeartPulse className="w-4 h-4 shrink-0" />
-          <span>AHA 2025 ACLS Official Algorithms (CPR &amp; ECC Guidelines)</span>
+          <span>{isNrp ? 'AHA/AAP 2025 Neonatal Resuscitation Official Algorithm' : 'AHA 2025 ACLS & NRP Official Algorithms (CPR & ECC)'}</span>
         </div>
         <div className="flex items-center gap-1.5">
           <button
@@ -83,7 +103,7 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
         </div>
       </div>
 
-      <div className="p-3 bg-rose-50/60 border-b border-red-100 flex flex-wrap gap-1.5">
+      <div className="p-3 bg-rose-50/50 border-b border-slate-200 flex flex-wrap gap-1.5">
         {ACLS_ALGORITHMS.map((alg) => (
           <button
             key={alg.id}
@@ -91,8 +111,8 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
             onClick={() => handlePick(alg.id)}
             className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors ${
               alg.id === current.id
-                ? 'bg-red-600 text-white border-red-600 shadow-2xs'
-                : 'bg-white text-slate-700 border-slate-200 hover:bg-red-50'
+                ? (alg.id === 'ped-nrp-2025' ? 'bg-sky-600 text-white border-sky-600 shadow-2xs' : 'bg-red-600 text-white border-red-600 shadow-2xs')
+                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
             }`}
           >
             {alg.shortLabel}
@@ -101,7 +121,7 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
       </div>
 
       <div className="px-4 py-2.5 bg-amber-50/70 border-b border-amber-200/80 space-y-1 text-[11px] text-amber-950">
-        <div className="font-bold text-red-900">{current.title}</div>
+        <div className={`font-bold ${isNrp ? 'text-sky-900' : 'text-red-900'}`}>{current.title}</div>
         {current.highlights.map((h, i) => (
           <div key={i} className="leading-snug">• {h}</div>
         ))}
@@ -125,7 +145,7 @@ export default function AclsAlgorithmPanel({ activeProtocolId, onSelectProtocol 
           </span>
         </button>
         <p className="mt-2 text-[11px] text-slate-500 text-center">
-          แหล่งอ้างอิง: 2025 AHA Guidelines for CPR &amp; ECC (Y5/TheHeart/CPG/ACLS AHA 2025.pdf) • รองรับการเปิดดูแบบ Offline
+          แหล่งอ้างอิง: {current.sourceRef} • รองรับการเปิดดูแบบ Offline
         </p>
       </div>
 

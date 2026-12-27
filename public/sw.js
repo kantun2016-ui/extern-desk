@@ -1,4 +1,4 @@
-const CACHE_NAME = 'extern-desk-v3';
+const CACHE_NAME = 'extern-desk-v4';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   '/acls/acls-2025-arrest.webp',
   '/acls/acls-2025-tachycardia.webp',
   '/acls/acls-2025-bradycardia.webp',
+  '/acls/nrp-2025-algorithm.webp',
 ];
 
 self.addEventListener('install', (event) => {

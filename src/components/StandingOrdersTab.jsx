@@ -97,8 +97,8 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS 2025 • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
-          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS Algorithms, Pediatric Caution, แจ้งเตือนแพ้ยา &amp; CrCl</p>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • สูติฯ • Ward)</h1>
+          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS &amp; NRP Algorithms, Pediatric Caution, แจ้งเตือนแพ้ยา &amp; CrCl</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
           {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
@@ -112,13 +112,13 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Arrest, Tachyarrhythmia, Bradycardia, Gustilo, Glaucoma, SSNHL, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Arrest, NRP, Tachyarrhythmia, Bradycardia, Gustilo, Glaucoma, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); if (!ACLS_PROTOCOL_IDS.includes(p.id)) setAclsView('order'); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
               {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting}]</span>}
-              {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[ACLS 2025]</span>}
+              {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[{p.id === 'ped-nrp-2025' ? 'NRP 2025' : 'ACLS 2025'}]</span>}
               {p.title}
             </button>
           ))}
@@ -126,18 +126,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       </div>
 
       {isAclsProtocol && (
-        <div className="inline-flex rounded-xl bg-white border border-red-200 p-1 shadow-2xs gap-1">
+        <div className={`inline-flex rounded-xl bg-white border ${protocol.id === 'ped-nrp-2025' ? 'border-sky-200' : 'border-red-200'} p-1 shadow-2xs gap-1`}>
           <button type="button" id="acls-tab-order" onClick={() => setAclsView('order')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${aclsView === 'order' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100'}`}>
             <ClipboardList className="w-3.5 h-3.5" /> Standing Order &amp; Checklist
           </button>
-          <button type="button" id="acls-tab-algorithm" onClick={() => setAclsView('algorithm')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${aclsView === 'algorithm' ? 'bg-red-600 text-white shadow-2xs' : 'text-red-700 hover:bg-red-50'}`}>
-            <HeartPulse className="w-3.5 h-3.5" /> รูป ACLS 2025 Algorithm (AHA ล่าสุด)
+          <button type="button" id="acls-tab-algorithm" onClick={() => setAclsView('algorithm')} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${aclsView === 'algorithm' ? (protocol.id === 'ped-nrp-2025' ? 'bg-sky-600 text-white shadow-2xs' : 'bg-red-600 text-white shadow-2xs') : (protocol.id === 'ped-nrp-2025' ? 'text-sky-700 hover:bg-sky-50' : 'text-red-700 hover:bg-red-50')}`}>
+            <HeartPulse className="w-3.5 h-3.5" /> {protocol.id === 'ped-nrp-2025' ? 'รูป NRP 2025 Algorithm (AHA/AAP ล่าสุด)' : 'รูป ACLS 2025 Algorithm (AHA ล่าสุด)'}
           </button>
         </div>
       )}
 
       {isAclsProtocol && aclsView === 'algorithm' ? (
-        <AclsAlgorithmPanel activeProtocolId={protocol.id} onSelectProtocol={(id) => { setSelectedId(id); setPendingAllergyConfirm(null); }} />
+        <AclsAlgorithmPanel activeProtocolId={protocol.id} onSelectProtocol={(id) => { if (!visibleProtocols.some((p) => p.id === id)) setSettingFilter('ACLS'); setSelectedId(id); setPendingAllergyConfirm(null); }} />
       ) : (
         <>
           <ErQuickWorkupBanner protocol={protocol} />

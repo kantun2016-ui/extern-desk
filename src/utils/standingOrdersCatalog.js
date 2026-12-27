@@ -1,4 +1,4 @@
-import { Siren, HeartPulse, Eye, Baby, Milk, HeartHandshake, BedDouble } from 'lucide-react';
+import { Siren, HeartPulse, Eye, Baby, Milk, HeartHandshake, Stethoscope, Scissors } from 'lucide-react';
 import wardOrdersData from '../data/standingOrders.json';
 import erOrdersData from '../data/erStandingOrders.json';
 import pedOrdersData from '../data/pedStandingOrders.json';
@@ -7,9 +7,14 @@ import specialtyOrdersData from '../data/specialtyStandingOrders.json';
 import { ACLS_PROTOCOL_IDS } from '../components/AclsAlgorithmPanel';
 import { NEONATE_PROTOCOL_IDS } from './neonateCalc';
 
+const SURG_WARD_IDS = new Set(['acute-biliary-tg18', 'acute-pancreatitis', 'acute-sbo']);
 const isNeonateOrder = (p) => p.setting === 'NEONATE' || NEONATE_PROTOCOL_IDS.includes(p.id);
+const isSurgOrder = (p) => p.setting === 'SURG' || SURG_WARD_IDS.has(p.id);
+
 const pedGeneralOrders = pedOrdersData.filter((p) => !isNeonateOrder(p)).map((p) => ({ ...p, setting: 'PED' }));
 const neonateOrders = pedOrdersData.filter((p) => isNeonateOrder(p)).map((p) => ({ ...p, setting: 'NEONATE' }));
+const medOrders = wardOrdersData.filter((p) => !isSurgOrder(p)).map((p) => ({ ...p, setting: 'MED' }));
+const surgOrders = wardOrdersData.filter((p) => isSurgOrder(p)).map((p) => ({ ...p, setting: 'SURG' }));
 
 export const ALL_PROTOCOLS = [
   ...erOrdersData.map((p) => ({ ...p, setting: 'ER' })),
@@ -17,7 +22,8 @@ export const ALL_PROTOCOLS = [
   ...pedGeneralOrders,
   ...neonateOrders,
   ...obgynOrdersData.map((p) => ({ ...p, setting: 'OBGYN' })),
-  ...wardOrdersData.map((p) => ({ ...p, setting: 'WARD' })),
+  ...medOrders,
+  ...surgOrders,
 ];
 
 export const DEFAULT_PROTOCOL_ID = erOrdersData[0].id;
@@ -29,7 +35,8 @@ export const SETTING_TABS = [
   { id: 'PED', label: `กุมาร (${pedGeneralOrders.length})`, icon: Baby, activeCls: 'bg-sky-600 text-white' },
   { id: 'NEONATE', label: `Neonate (${neonateOrders.length})`, icon: Milk, activeCls: 'bg-cyan-600 text-white' },
   { id: 'OBGYN', label: `สูติฯ (${obgynOrdersData.length})`, icon: HeartHandshake, activeCls: 'bg-fuchsia-600 text-white' },
-  { id: 'WARD', label: `Ward (${wardOrdersData.length})`, icon: BedDouble, activeCls: 'bg-teal-600 text-white' },
+  { id: 'MED', label: `อายุรกรรม (${medOrders.length})`, icon: Stethoscope, activeCls: 'bg-teal-600 text-white' },
+  { id: 'SURG', label: `ศัลยกรรม (${surgOrders.length})`, icon: Scissors, activeCls: 'bg-amber-600 text-white' },
   { id: 'ALL', label: `ทั้งหมด (${ALL_PROTOCOLS.length})`, icon: null, activeCls: 'bg-slate-800 text-white' },
 ];
 
@@ -39,5 +46,6 @@ export const PILL_ACTIVE_CLS = {
   PED: 'bg-sky-600 text-white border-sky-600',
   NEONATE: 'bg-cyan-600 text-white border-cyan-600',
   OBGYN: 'bg-fuchsia-600 text-white border-fuchsia-600',
-  WARD: 'bg-teal-600 text-white border-teal-600',
+  MED: 'bg-teal-600 text-white border-teal-600',
+  SURG: 'bg-amber-600 text-white border-amber-600',
 };

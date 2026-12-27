@@ -104,7 +104,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • Neonate • สูติฯ • Ward)</h1>
+          <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • Neonate • สูติฯ • อายุรกรรม • ศัลยกรรม)</h1>
           <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อมรูป AHA 2025 ACLS &amp; NRP Algorithms, เครื่องมือคำนวณนม/GIR (ฝั่ง Neonate), แจ้งเตือนแพ้ยา &amp; CrCl</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
@@ -119,12 +119,12 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Arrest, NRP, Tachyarrhythmia, Bradycardia, Gustilo, Glaucoma, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Arrest, NRP, Cholecystitis, SBO, Gustilo, Glaucoma, Dog bite..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); if (!ACLS_PROTOCOL_IDS.includes(p.id)) setAclsView('order'); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === protocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
-              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{p.setting === 'EYE_ENT' ? 'Eye/ENT' : p.setting === 'NEONATE' ? 'Neonate' : p.setting}]</span>}
+              {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{({ EYE_ENT: 'Eye/ENT', NEONATE: 'Neonate', MED: 'อายุรกรรม', SURG: 'ศัลยกรรม' }[p.setting] || p.setting)}]</span>}
               {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[{p.id === 'ped-nrp-2025' ? 'NRP 2025' : 'ACLS 2025'}]</span>}
               {p.title}
             </button>

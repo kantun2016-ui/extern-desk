@@ -44,7 +44,8 @@
     ],
     "review_highlights": [
       "ตรวจสอบสูตร Empiric IV Beta-lactam + Macrolide (หรือ Respiratory Fluoroquinolone กรณีแพ้ Penicillin) ตาม Antibiogram ของ รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "cuti",
@@ -91,7 +92,8 @@
     ],
     "review_highlights": [
       "ตรวจสอบปัจจัยเสี่ยงเชื้อ ESBL (เคยนอน รพ./ใส่สายสวน/ได้ ATB ใน 3 เดือน) เพื่อเลือก Ceftriaxone vs Carbapenem/Pip-Tazo ตาม Antibiogram รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "adhf",
@@ -138,7 +140,8 @@
     ],
     "review_highlights": [
       "ตรวจสอบขนาดเริ่มต้น IV Furosemide (1–2.5 เท่าของขนาดยา PO เดิมต่อวัน) และเกณฑ์ติดตาม Spot urine Na / Urine output หลังฉีดยาตามโปรโตคอล Cardio รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "asthma-copd",
@@ -183,7 +186,8 @@
     ],
     "review_highlights": [
       "GOLD 2026 แนะนำ Systemic Steroid สั้นๆ (Prednisolone 40 mg/day นาน 5 วันใน COPD Exacerbation) — ตรวจสอบเกณฑ์ให้ Antibiotic (Anthonisen criteria) และสูตรพ่นยาของ รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "dka",
@@ -232,7 +236,8 @@
     ],
     "review_highlights": [
       "ตรวจสอบสูตร Regular Insulin IV (0.1 unit/kg/hr +/- bolus) และเกณฑ์ Transition เป็น SC Insulin (overlap 1–2 ชม. ก่อนปิด IV เมื่อ AG ปิดและกินได้) ตามโปรโตคอล DKA ของ รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "ugib",
@@ -278,7 +283,8 @@
     ],
     "review_highlights": [
       "ยืนยันสูตร High-dose IV PPI (Bolus + Continuous infusion vs Intermittent q12h) และชนิด Vasoactive drug (Octreotide vs Terlipressin) ในผู้ป่วยตับแข็งของ รพ."
-    ]
+    ],
+    "setting": "MED"
   },
   {
     "id": "alcohol-withdrawal",
@@ -323,7 +329,8 @@
         "สับสนเพ้อรุนแรงร่วมกับไข้สูง HR >120 BP พุ่ง (Delirium Tremens) หรือ Withdrawal seizure ต่อเนื่อง -> ยกระดับ IV Benzodiazepine / ปรึกษา ICU ทันที!",
         "ตากระตุก กล้ามเนื้อตาอัมพาต เดินเซ สับสน (Wernicke Encephalopathy) -> ให้ High-dose IV Thiamine ทันที!"
       ]
-    }
+    },
+    "setting": "MED"
   },
   {
     "id": "acute-delirium",
@@ -365,7 +372,8 @@
       "red_flags": [
         "Hypoxia, Hypoglycemia, ไข้สูงคอแข็ง, Focal weakness/Pupil ไม่เท่ากัน (Stroke/ICH), หรือ QTc >500 ms -> แจ้งแพทย์เวรและแก้ไขสาเหตุฉุกเฉินทันที!"
       ]
-    }
+    },
+    "setting": "MED"
   },
   {
     "id": "aki-kdigo",
@@ -429,7 +437,8 @@
         "สงสัย RPGN (Hematuria + RBC casts + Cr ขึ้นเร็ว) หรือ TMA (Hemolysis + Thrombocytopenia + AKI) → Consult Nephrology ด่วนเพื่อ Renal Biopsy / Immunosuppression / Plasmapheresis",
         "ตรวจพบ Hydronephrosis / ปัสสาวะคั่งมาก → ใส่ Foley catheter (หรือ Consult Urology ทำ PCN/DJ stent) และเฝ้าระวัง Post-obstructive diuresis!"
       ]
-    }
+    },
+    "setting": "MED"
   },
   {
     "id": "acute-pancreatitis",
@@ -488,7 +497,8 @@
         "สงสัย Concurrent Acute Cholangitis (ไข้สูง หนาวสั่น ดีซ่าน ท่อน้ำดีโต) → ให้ IV ATB ทันที + Urgent ERCP ภายใน 24 ชม.",
         "สงสัย Infected Pancreatic Necrosis (ไข้/WBC พุ่งหลังสัปดาห์ที่ 1–2, ก๊าซในเนื้อตายบน CT) → IV Broad-spectrum ATB + ปรึกษาศัลย์/GI ทำ Step-up approach (PCD/Endoscopic drainage)"
       ]
-    }
+    },
+    "setting": "SURG"
   },
   {
     "id": "acute-biliary-tg18",
@@ -548,7 +558,8 @@
         "Emphysematous cholecystitis, Gangrenous/Perforated GB (ปวดทั่วท้อง/Peritonitis) → Emergency Surgery / PTGBD ทันที!",
         "หลังทำ ERCP แล้วปวดท้องรุนแรงมาก ท้องแข็ง ไข้พุ่ง หรืออาเจียนเป็นเลือด → คัดกรอง Post-ERCP Pancreatitis / Perforation / Hemorrhage ทันที"
       ]
-    }
+    },
+    "setting": "SURG"
   },
   {
     "id": "hyponatremia-dysnatremia",
@@ -611,7 +622,8 @@
         "Urine output พุ่ง >100–150 mL/hr และใสมาก (Water diuresis) → สัญญาณเตือน Overcorrection กำลังจะเกิด! รีบตรวจ Serum Na และเตรียม D5W + DDAVP!",
         "ผู้ป่วยมีอาการสับสน/กลืนลำบาก/อ่อนแรงทั้ง 4 ข้างหลังแก้ Na ผ่านไป 2–6 วัน → สงสัย Osmotic Demyelination Syndrome (ODS / CPM) ส่ง MRI Brain และปรึกษา Neurologist ทันที!"
       ]
-    }
+    },
+    "setting": "MED"
   },
   {
     "id": "acute-cns-infection",
@@ -659,7 +671,8 @@
         "Petechial / Purpuric rash ลามเร็ว + Shock -> สงสัย **Meningococcemia / Waterhouse-Friderichsen**! Resuscitate + Droplet isolation + แจ้งควบคุมโรคเพื่อให้ Chemoprophylaxis ผู้สัมผัสใกล้ชิด!",
         "ไม่ตอบสนองทางคลินิกหลังได้ยาครบ 48 ชม. -> พิจารณา Repeat LP (เช็กเชื้อดื้อยา/TBM/Fungus) และ MRI Brain หา Brain abscess / Subdural empyema"
       ]
-    }
+    },
+    "setting": "MED"
   },
   {
     "id": "acute-sbo",
@@ -708,6 +721,7 @@
         "CT พบ **Closed-loop obstruction, Pneumatosis intestinalis, Mesenteric venous gas, Free air** หรือคลำพบ **Incarcerated/Strangulated Hernia** -> ห้ามรอดูอาการ! Emergency Surgery STAT!",
         "Non-operative management ไม่ดีขึ้นภายใน 48–72 ชม. หรือ NG output สูงต่อเนื่อง -> ประเมินผ่าตัดกับศัลยแพทย์"
       ]
-    }
+    },
+    "setting": "SURG"
   }
 ]

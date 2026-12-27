@@ -1,4 +1,4 @@
-import { Siren, Baby, HeartHandshake, BedDouble, Eye, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
+import { Siren, Baby, HeartHandshake, BedDouble, Eye, Stethoscope, Scissors, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
 
 const THEME = {
   ER: {
@@ -40,6 +40,22 @@ const THEME = {
     icon: Eye,
     title: 'Eye / ENT Emergency & Rapid Workup — สิ่งที่ต้องดู, Workup สำคัญ & Pediatric Caution',
     cautionTitle: 'Pediatric & Specialty Caution (ข้อควรระวังในเด็กและหัตถการเฉพาะทาง)',
+  },
+  MED: {
+    border: 'border-teal-200',
+    headerBg: 'bg-teal-50 border-teal-200 text-teal-900',
+    badgeBg: 'bg-teal-600 text-white',
+    icon: Stethoscope,
+    title: 'อายุรกรรม (Internal Medicine Ward) — แนวทางอ้างอิง & จุดสำคัญที่ต้องประเมิน',
+    cautionTitle: 'Special Population / Clinical Caution',
+  },
+  SURG: {
+    border: 'border-amber-200',
+    headerBg: 'bg-amber-50 border-amber-200 text-amber-950',
+    badgeBg: 'bg-amber-600 text-white',
+    icon: Scissors,
+    title: 'ศัลยกรรม (Surgery Ward) — แนวทางอ้างอิง, Pre-op & จุดสำคัญที่ต้องประเมิน',
+    cautionTitle: 'Surgical & Perioperative Caution',
   },
   WARD: {
     border: 'border-teal-200',

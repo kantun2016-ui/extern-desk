@@ -1612,5 +1612,60 @@
         "Blood at urethral meatus / Perineal hematoma / High-riding prostate -> **ห้ามใส่ Foley catheter!** ทำ RUG ก่อนและปรึกษา Urology; พบเลือดออกทาง Rectum/Vagina -> **Open Pelvic Fracture** (อัตราตายสูงมาก ต้อง Diverting colostomy/OR + IV ATB ทันที!)"
       ]
     }
+  },
+  {
+    "id": "er-acute-limb-ischemia",
+    "setting": "ER",
+    "triage_hint": "Vascular Emergency • 6Ps, Rutherford I–III & IV Heparin (<6 hr)",
+    "title": "Acute Limb Ischemia (ALI — 6Ps, Rutherford & Systemic Heparin)",
+    "subtitle": "Handheld Doppler, IV UFH ทันที, Revascularization <6 ชม. ใน Class IIb & Reperfusion Watch",
+    "evidence_basis": "ESVS 2020 Clinical Practice Guidelines on Acute Limb Ischemia, AHA/ACC PAD Guidelines & Schwartz’s Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน **6Ps** ทันที: **Pain, Pallor, Poikilothermia (เย็น), Pulselessness, Paresthesia (ชา), Paralysis (อ่อนแรง)** และซักประวัติหาสาเหตุ: **Embolism (>80% — AF, MI, Valvular heart disease, อาการเฉียบพลัน)** vs **Thrombosis (มีประวัติ Claudication / PAD เดิม)** vs Trauma / Aortic dissection / Phlegmasia cerulea dolens",
+      "แบ่งระดับความรุนแรงด้วย **Rutherford Classification** โดยใช้ **Handheld Doppler (ตรวจทั้ง Arterial & Venous signals!)** + Sensory/Motor exam: **Class I** (Viable — ไม่มีชา/อ่อนแรง, Arterial+Venous+) | **Class IIa** (Marginally threatened — ชาปลายนิ้ว, Arterial-, Venous+) | **Class IIb** (Immediately threatened — **มี Motor weakness**, Arterial-, Venous+ → **Emergency OR <6 ชม.!**) | **Class III** (Irreversible — อัมพาต/Rigor/Fixed mottling, Arterial-, Venous-)",
+      "**เริ่ม Systemic IV Unfractionated Heparin (UFH) ทันทีในทุกรายที่ไม่มีข้อห้ามเลือดออก!** เพื่อป้องกันลิ่มเลือดลุกลาม (Thrombus propagation) ระหว่างรอ Vascular Surgery / CTA — และ **อย่ารอ CTA ใน Class IIb** หากพร้อมเข้า OR Embolectomy!"
+    ],
+    "key_labs": [
+      "Bedside **Handheld Doppler (Arterial & Venous)** + ABI เทียบ 2 ข้าง + **12-lead EKG** (คัดกรอง AF / Acute MI ที่เป็นแหล่ง Embolus!)",
+      "CBC, **Coagulogram (Baseline aPTT/PT/INR ก่อนให้ Heparin!)**, BUN/Cr (เช็ก CrCl ก่อน CTA!), **Electrolytes (K+ สูงจาก Muscle necrosis!)**, **CPK**, UA (Myoglobinuria), VBG/Lactate, Type & Crossmatch",
+      "Imaging: **CTA Lower/Upper Extremity** (เฉพาะ Class I / IIa ที่รอได้และไตปลอดภัย — ห้ามถ่วงเวลาใน Class IIb!) และ **Echocardiography** หลังเสถียรเพื่อหา Cardiac thrombus/myxoma"
+    ],
+    "pediatric_dose_caution": [
+      "ALI ในเด็กและทารกมักเกิดจาก **Iatrogenic arterial catheterization (Femoral/Umbilical line)**, Trauma หรือ Cardiac embolism — ประเมินชีพจร/สี/อุณหภูมิเทียบ 2 ข้างด้วย Handheld Doppler และถอดสายสวนที่สงสัยทันทีหากเป็นสาเหตุ",
+      "Systemic UFH ในเด็กต้องปรึกษา Pediatric Hematology / Vascular Surgery ก่อนทุกครั้ง (แนวทางทั่วไป: Loading **75 units/kg IV** ใน 10 นาที แล้วต่อ Maintenance **20–28 units/kg/hr** ตามกลุ่มอายุ, ติดตาม Anti-Xa 0.35–0.7 หรือ aPTT ตาม รพ. — ระวัง Vasospasm ในทารกซึ่งอาจตอบสนองต่อการให้ความอบอุ่น/Topical nitroglycerin มากกว่าผ่าตัด!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร IV Unfractionated Heparin ของ รพ. (Bolus 80 units/kg หรือ 5,000 units IV stat ตามด้วย 18 units/kg/hr ปรับตาม aPTT nomogram q6h) และเกณฑ์ตัด Aortic Dissection ออกก่อนให้ Heparin ในรายที่ปวดหลัง/อกฉีกขาดร่วมกับชีพจรขาหาย!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Continuous EKG (เฝ้าระวัง AF / Arrhythmia จาก Hyperkalemia!) + Serial Neurovascular exam (6Ps & Handheld Doppler) ทุก 1–2 ชม.",
+        "Record Strict I/O (Keep Urine output >= 1–2 mL/kg/hr หากมี Rhabdomyolysis/Myoglobinuria!) และติดตามอาการ **Compartment syndrome** หลัง Revascularization"
+      ],
+      "investigations": [
+        "Bedside Handheld Doppler (Arterial & Venous signals) + 12-lead EKG STAT (หา AF/MI)",
+        "CBC, Baseline Coagulogram (PT/INR/aPTT), BUN/Cr, Electrolytes (K+, HCO3-), CPK, UA (Myoglobin), Lactate, Type & Crossmatch",
+        "Consult **Vascular Surgery STAT!** (Class IIb ต้องเข้า OR Revascularization/Fogarty Embolectomy ภายใน <6 ชม.)",
+        "CTA Extremity (เฉพาะ Class I / IIa เมื่อพร้อม — ห้ามชะลอ OR ใน Class IIb!) และ Transthoracic Echocardiogram เพื่อหาแหล่ง Embolus"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมเข้าห้องผ่าตัด (Embolectomy / Bypass / Catheter-directed thrombolysis / Fasciotomy)",
+        "เปิด IV access 2 เส้น + ให้ Balanced Crystalloid (0.9% NaCl / LRS) แก้ Dehydration และป้องกัน Myoglobin-induced AKI",
+        "จัดท่ารยางค์วางราบหรือห้อยต่ำเล็กน้อย (Slightly dependent) และกันกระแทก — **ห้ามยกขาสูง และห้ามประคบร้อนหรือเย็นจัด!**"
+      ],
+      "medications": [
+        "Systemic **Unfractionated Heparin (UFH)** ทันที (หลังตัด Active bleeding / Aortic dissection ออกแล้ว): **80 units/kg (หรือ 5,000 units) IV bolus** ตามด้วย **18 units/kg/hr IV infusion** (ติดตาม aPTT q6h เป้าหมาย 2–2.5x control)",
+        "IV Analgesia (เช่น Morphine / Fentanyl IV titrate — คุมปวดรุนแรงจาก Ischemic pain)",
+        "แก้ไขภาวะแทรกซ้อนจาก Ischemia/Reperfusion: รักษา **Hyperkalemia** (Calcium gluconate, Insulin+D50W), แก้ Severe Metabolic Acidosis และคุมอัตราหัวใจหากมี AF with RVR"
+      ],
+      "red_flags": [
+        "**Rutherford Class IIb** (มี Sensory loss ลามเหนือปลายนิ้ว + **Motor weakness**) -> **Emergency Revascularization <6 ชม.!** อย่ารอ CTA หากทำได้ให้เข้า OR Fogarty Embolectomy ทันที!",
+        "**Rutherford Class III** (Fixed skin mottling, Muscle rigor, Paralysis สมบูรณ์, ไม่มีทั้ง Arterial & Venous Doppler) -> ห้ามเปิดเลือดกลับ (เสี่ยง **Lethal Reperfusion Syndrome: Hyperkalemia/Arrest/Shock**!) เตรียม Primary Amputation!",
+        "ปวดน่องตึงรุนแรงขึ้นหลังผ่าตัดเปิดหลอดเลือด (Pain out of proportion / Pain on passive stretch) -> **Reperfusion Compartment Syndrome!** แจ้ง Vascular Surgery ทำ **4-Compartment Fasciotomy** ทันที!"
+      ]
+    }
   }
 ]

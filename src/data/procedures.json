@@ -692,5 +692,34 @@
     "review_highlights": [
       "ตรวจสอบแนวทาง ENT รพ. เรื่องเกณฑ์ส่ง Film (X-ray Nose/Neck/CXR เพื่อแยก Radio-opaque FB โดยเฉพาะ Double-ring/Halo sign ของถ่านกระดุมเทียบเหรียญ) และการให้ยาหยอดหู/ยาปฏิชีวนะหลังคีบกรณีมี External ear canal laceration หรือ Nasal vestibulitis"
     ]
+  },
+  {
+    "id": "mdcu-ent-tracheostomy-care",
+    "dept": "EYE_ENT",
+    "title": "Tracheostomy Care, Suctioning & Emergency Obstruction / Dislodgement",
+    "category": "ENT / ER / Ward • Airway Care & Emergency Troubleshooting",
+    "duration": "10–15 นาที (ฉุกเฉิน < 2 นาที)",
+    "source_note": "Y5/ENT/Lecture/UAO -.pdf (MDCU ENT) & UK NTSP / AAO-HNS Tracheostomy Safety Guidelines",
+    "equipment": [
+      "ชุดสำรองข้างเตียงที่ต้องมีครบทุกเคส (Bedside Safety Kit): ท่อ Tracheostomy สำรอง **ขนาดเดิม 1 อัน + เล็กกว่า 1 เบอร์ 1 อัน** พร้อม Obturator, **Tracheal dilator** และ Syringe 10 mL (สำหรับดูดลม Cuff)",
+      "อุปกรณ์ดูดเสมหะและทำความสะอาด: Suction catheter (ขนาด <= 50% ของ Inner diameter ท่อ), Sterile NSS, ผ้าก๊อซ Y-gauze, สายผูกคอ (Umbilical tape / Tracheostomy tie)",
+      "อุปกรณ์วัดและช่วยหายใจ: Cuff pressure manometer (เป้าหมาย `<20–25 mmHg`), Humidified O2 mask สำหรับ Stoma และชุด Bag-Valve-Mask (BVM) + อุปกรณ์ใส่ท่อช่วยหายใจทางปาก (Oral ETT)"
+    ],
+    "steps": [
+      "**ตรวจสอบป้ายข้อมูลท่อข้างเตียงก่อนเสมอ**: ทราบชนิดท่อ (Cuffed/Uncuffed, Fenestrated/Non-fenestrated, มี Inner cannula หรือไม่), ขนาดท่อ, วันที่เจาะคอ (**Fresh tract <7 วัน** vs **Mature tract >=7–14 วัน**) และแยกให้ชัดว่าผู้ป่วยเป็น **Tracheostomy** (ยังมีทางเดินหายใจส่วนบนเชื่อมต่อปาก/จมูก) หรือ **Total Laryngectomy** (หายใจได้ทาง Stoma เท่านั้น — ห้ามใส่ Oral ETT!)",
+      "**การดูแลท่อประจำวัน (Routine Tracheostomy Care)**: ให้ออกซิเจนที่มีความชื้น (Humidification) เสมอเพื่อป้องกันเสมหะแห้งอุดตัน, ถอดล้าง **Inner cannula** เป็นประจำด้วย NSS/น้ำสะอาดแล้วใส่กลับทันที, เช็ก **Cuff pressure `<20 mmHg`** (ป้องกัน Tracheal mucosa ischemia/stenosis) และผูกสายรัดคอให้ตึงพอดี (สอดนิ้วได้ 1–2 นิ้ว)",
+      "**การดูดเสมหะอย่างปลอดภัย (Atraumatic Suctioning)**: Pre-oxygenate ก่อนดูด, สอดสายดูดเสมหะลงไปโดย **ยังไม่กดดูด** จนสุดความยาวท่อ (ไม่ดันลึกกระแทก Carina!) แล้วจึงกดแรงดูด (80–120 mmHg) พร้อมหมุนถอนออกภายใน **<10–15 วินาที**",
+      "**ภาวะฉุกเฉิน 1 — ท่ออุดตัน (Tube Obstruction: หอบ, SpO2 ตก, เสียงลมหาย, สอดสาย Suction ไม่ผ่าน)**: (1) ขอความช่วยเหลือ + ให้ High-flow O2 ทั้งที่ Stoma และใบหน้า (2) **ถอด Inner cannula ออกมาดูทันที!** (ส่วนใหญ่เสมหะอุดตันอยู่ที่ Inner cannula — พอถอดออกมักหายใจโล่งทันที) (3) หากยังสอดสาย Suction ไม่ผ่านให้ **Deflate cuff** เพื่อเปิดทางให้ลมผ่านทางปาก/จมูก (4) หากยังอุดตันสมบูรณ์และ SpO2 ตก → **ถอดท่อ Tracheostomy ที่ตันออก** แล้วช่วยหายใจด้วย BVM ทางปาก/จมูก (ปิด Stoma ด้วยก๊อซ) หรือทาง Stoma!",
+      "**ภาวะฉุกเฉิน 2 — ท่อหลุด (Accidental Decannulation)**: เช็กอายุแผลเจาะคอทันที! (ก) **Fresh Tract (<7 วัน, โดยเฉพาะ 48 ชม.แรก!)**: **ห้ามฝืนดันท่อกลับเข้า Stoma เองแรงๆ** (เสี่ยงสร้าง False passage เข้า Mediastinum ตายได้!) ให้เปิดทางเดินหายใจทางปาก/BVM และทำ **Oral Endotracheal Intubation** แล้วเรียก ENT/ศัลย์ STAT! (ข) **Mature Tract (>=7–14 วัน)**: จัดท่าแหงนคอเล็กน้อย, หล่อลื่นท่อสำรองขนาดเดิม (หรือเล็กกว่า 1 เบอร์) ที่มี Obturator สอดตามแนวโค้งเข้า Stoma เบาๆ → ดึง Obturator ออกทันที → ยืนยันตำแหน่งด้วย EtCO2 / เสียงลมหายใจทั้ง 2 ข้าง!",
+      "**ภาวะฉุกเฉิน 3 — เลือดออกพุ่งจาก Stoma / ท่อเต้นตามชีพจร (Tracheo-Innominate Artery Fistula — TIF)**: มักเกิดวันที่ 3–21 หลังเจาะคอ (อาจมี Sentinel bleed นำมาก่อน!) → **Over-inflate cuff ทันที** (อัดลมเพิ่ม 20–50 mL) เพื่อกดผนังหลอดเลือด หรือถอดท่อแล้วสอดนิ้วเข้า Stoma กดหลอดเลือดชิดหลังกระดูก Sternum (**Utley maneuver**) พร้อม Activate MTP & Emergency OR ทันที!"
+    ],
+    "contraindications_red_flags": [
+      "**ห้ามฝืนดันท่อ Tracheostomy กลับเข้า Fresh Tract (<7 วัน, โดยเฉพาะ 48 ชม.แรก)!** เสี่ยงเกิด False passage ลมรั่วเข้าช่องอก (Pneumomediastinum / Subcutaneous emphysema) → ให้ทำ **Oral ETT Intubation** แทนและเรียก ENT STAT (ยกเว้นผู้ป่วย Total Laryngectomy ที่ต้องใส่ทาง Stoma เท่านั้น)",
+      "**Tracheo-Innominate Fistula (TIF)**: เลือดแดงสดออกรอบ Stoma (แม้ปริมาณน้อย = Sentinel bleed!) หรือท่อเต้นตามจังหวะชีพจร → ห้ามถอดท่อเฉยๆ โดยไม่เตรียม OR! ให้ **Over-inflate cuff / Utley maneuver** และเข้า OR ทันที",
+      "**ห้ามอัด Cuff แน่นเกิน `20–25 mmHg`** (เสี่ยง Tracheal necrosis, Tracheo-esophageal fistula [TEF] และ Subglottic/Tracheal stenosis) และระวัง **ห้ามใส่ Speaking valve ขณะที่ Cuff ยังพองอยู่เด็ดขาด!** (ผู้ป่วยจะหายใจออกไม่ได้ทันที!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบป้าย Bedside Tracheostomy Sign ของ รพ. (สีเขียว = Tracheostomy มี Upper airway, สีแดง = Laryngectomy ไม่มี Upper airway) และโปรโตคอลการเปลี่ยนท่อครั้งแรกโดยทีม ENT/ศัลย์ (ปกติหลังผ่าตัด >=7 วัน)"
+    ]
   }
 ]

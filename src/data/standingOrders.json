@@ -612,5 +612,53 @@
         "ผู้ป่วยมีอาการสับสน/กลืนลำบาก/อ่อนแรงทั้ง 4 ข้างหลังแก้ Na ผ่านไป 2–6 วัน → สงสัย Osmotic Demyelination Syndrome (ODS / CPM) ส่ง MRI Brain และปรึกษา Neurologist ทันที!"
       ]
     }
+  },
+  {
+    "id": "acute-cns-infection",
+    "title": "Acute Bacterial Meningitis & HSV Encephalitis (IDSA / ESCMID)",
+    "subtitle": "Dexamethasone ก่อน/พร้อม ATB เข็มแรก, เกณฑ์ CT ก่อน LP, Empiric ATB + Acyclovir & S. suis",
+    "evidence_basis": "IDSA Practice Guidelines for Bacterial Meningitis & Encephalitis, ESCMID 2016 & NEJM",
+    "source_note": "Y4/MED/Lecture/-CNS INFECTION.pdf (Kanchana Piyatanont, MD — BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "อย่ารอ Classic triad (ไข้ + คอแข็ง + ซึม — Sensitivity เพียง 44%)! หากมี **>=2 ใน 4 ข้อ** (ไข้, ปวดศีรษะ, คอแข็ง, ซึม/GCS <14) ต้องสงสัย Acute CNS Infection ทันที",
+      "**เกณฑ์ต้องทำ CT Brain ก่อนเจาะหลัง (LP)**: (1) New-onset seizure (2) Immunocompromised state (3) Focal neuro deficit / Papilledema / สงสัย Space-occupying lesion (4) Moderate-to-severe altered consciousness — **ห้ามรอ CT/LP จนทำให้ให้ยาช้ากว่า 1 ชม.!** ให้เจาะ Hemoculture x 2 + ฉีด Dexamethasone + Empiric IV ATB ทันทีก่อนส่ง CT!",
+      "ซักประวัติความเสี่ยงเฉพาะในไทย: กินหมูดิบ/ลาบดิบ (**Streptococcus suis** — เสี่ยงหูหนวกถาวร!), สัมผัสผู้ป่วย/ค่ายทหาร (**Neisseria meningitidis** — ต้อง Droplet isolation 24 ชม. + Chemoprophylaxis ผู้สัมผัส!), อาการจิตเวช/พฤติกรรมเปลี่ยน/ชัก (**HSV Encephalitis** → เริ่ม IV Acyclovir ทันที!)"
+    ],
+    "key_labs": [
+      "Hemoculture x 2 sites ก่อนให้ยาปฏิชีวนะ + CBC, BUN/Cr (เช็ก CrCl ก่อนให้ Vancomycin/Acyclovir!), Electrolytes (ระวัง SIADH/Hyponatremia!), Coag, **Simultaneous Blood Glucose** (เทียบ CSF glucose!)",
+      "Lumbar Puncture (เมื่อปลอดภัย): **Opening pressure**, Cell count & diff, Protein, Glucose (CSF/Serum <0.4 = แบคทีเรีย/TB), Gram stain (Spec >=97%), Bacterial C/S, ± **HSV-1/2 PCR**, AFB/GeneXpert TB, India ink / Cryptococcal Ag (กรณี Subacute/HIV)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดยา Ceftriaxone (Meningitic dose 2 g IV q12h), Vancomycin loading/trough (15–20 mcg/mL หรือ AUC/MIC ตาม รพ.), การปรับ Acyclovir ตาม CrCl และแนวทางหยุด Dexamethasone หากผลเพาะเชื้อไม่ใช่ S. pneumoniae / H. influenzae / S. suis"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Neuro signs (GCS, Pupils, Motor, อาการชัก/คอแข็ง) q1–4h และประเมินภาวะ ICP สูง (Cushing triad: BP สูง, HR ช้า, หายใจผิดปกติ)",
+        "Record Strict I/O q8h (เฝ้าระวัง SIADH/Hyponatremia และป้องกัน Acyclovir-induced crystal nephropathy) + Droplet Isolation 24 ชม.แรกหากสงสัย Meningococcemia"
+      ],
+      "investigations": [
+        "Hemoculture x 2 sites STAT (ก่อนเริ่มยาปฏิชีวนะ!), CBC, BUN/Cr, Electrolytes, Coag, LFT, Simultaneous Blood Glucose / DTX",
+        "CT Brain non-contrast STAT ก่อนทำ LP เฉพาะรายที่มีข้อบ่งชี้ (New seizure, Immunocompromised, Focal deficit/Papilledema, GCS drop/AMS) — **ห้ามรอผล CT ก่อนให้ IV ATB!**",
+        "Lumbar Puncture: Opening/Closing pressure, Cell count & diff, Protein, Glucose, Gram stain, C/S ± HSV-1/2 PCR, AFB/TB PCR, Cryptococcal Ag (ตามบริบท) และ MRI Brain หากสงสัย HSV Encephalitis (Temporal lobe)"
+      ],
+      "fluids_diet": [
+        "NPO หากซึม/GCS ลดลง/ชัก หรือ Soft diet หากรู้ตัวดีและกลืนปลอดภัย; ยกหัวเตียงสูง 30°",
+        "IV Fluid (0.9% NaCl) รักษา Euvolemia (ให้สารน้ำเพียงพอระหว่างให้ IV Acyclovir เพื่อป้องกัน Crystalluria/AKI และหลีกเลี่ยง Hypotonic fluid)"
+      ],
+      "medications": [
+        "Adjunctive **Dexamethasone 10 mg IV** ฉีด **ก่อนหรือพร้อม** Antibiotic เข็มแรก แล้วให้ต่อ 10 mg IV q6h นาน 4 วัน (สำคัญมากใน S. pneumoniae และ S. suis)",
+        "Empiric IV Antibiotics ทันที (<1 ชม.): **Ceftriaxone 2 g IV q12h** + **Vancomycin 15–20 mg/kg IV q8–12h** (เช็ก CrCl และระดับยา!)",
+        "กรณีอายุ **>50 ปี, ตั้งครรภ์, ติดสุรา หรือ Immunocompromised**: เพิ่ม **Ampicillin 2 g IV q4h** ครอบคลุม *Listeria monocytogenes*",
+        "หากสงสัย **HSV Encephalitis** (ไข้ + สับสน/พฤติกรรมเปลี่ยน/ชัก/CSF mononuclear หรือ RBC สูง): เริ่ม **Acyclovir 10 mg/kg IV q8h** (drip ช้าๆ >=1 ชม. + ปรับตาม CrCl!) นาน 14–21 วันโดยไม่ต้องรอผล PCR",
+        "Paracetamol prn for fever/headache + Anticonvulsant (เช่น Levetiracetam / Phenytoin) เฉพาะกรณีมีอาการชัก (ไม่ให้ Prophylaxis ทุกราย)"
+      ],
+      "red_flags": [
+        "GCS ลดลงเร็ว, รูม่านตาไม่เท่ากัน (Anisocoria), Cushing triad (HTN + Bradycardia) -> สงสัย **Brain Herniation / Raised ICP!** ยกหัว 30°, ให้ 3% NaCl หรือ Mannitol + Consult Neuro/Neurosurgery STAT!",
+        "Petechial / Purpuric rash ลามเร็ว + Shock -> สงสัย **Meningococcemia / Waterhouse-Friderichsen**! Resuscitate + Droplet isolation + แจ้งควบคุมโรคเพื่อให้ Chemoprophylaxis ผู้สัมผัสใกล้ชิด!",
+        "ไม่ตอบสนองทางคลินิกหลังได้ยาครบ 48 ชม. -> พิจารณา Repeat LP (เช็กเชื้อดื้อยา/TBM/Fungus) และ MRI Brain หา Brain abscess / Subdural empyema"
+      ]
+    }
   }
 ]

@@ -989,5 +989,104 @@
         "กลืนกรด-ด่าง (Corrosive) ร่วมกับ **Stridor, Drooling, เสียงแหบ หรือเจ็บอก/ท้องแข็ง** -> เสี่ยง Airway edema / Esophageal perforation ห้ามทำให้อาเจียนหรือใส่ NG tube!"
       ]
     }
+  },
+  {
+    "id": "ped-intussusception",
+    "setting": "PED",
+    "title": "Pediatric Ileocolic Intussusception (Wyllie 6e / Nelson / Pediatric Surgery)",
+    "subtitle": "US Target Sign, Resuscitation + Pediatric Sx Standby → Pneumatic/Hydrostatic Enema Reduction & ข้อห้ามทำ Enema!",
+    "evidence_basis": "Wyllie Pediatric Gastrointestinal and Liver Disease 6e, Nelson Essentials of Pediatrics & APSA Pediatric Surgery Principles",
+    "source_note": "Y4/PED/LECTURE/GI/-Common GI ped.pdf (Korppong Plubjang, MD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**สงสัยในเด็กอายุ 6–36 เดือนที่มีอาการปวดท้องบีบเป็นพักๆ (Intermittent colicky pain ร้องไห้งอขาเข้าท้องทุก 15–20 นาที) สลับอาการซึมผิดปกติ (Lethargy!)**: *อย่าคอยจนถ่ายมูกเลือดคล้ายแยมลูกเกด (\"Currant jelly stool\")* เพราะเป็นอาการระยะท้ายที่ลำไส้เริ่มขาดเลือดแล้ว!",
+      "**ตรวจร่างกาย & ยืนยันด้วย Ultrasound ช่องท้อง STAT**: คลำได้ก้อนคล้ายไส้กรอกบริเวณ RUQ (Sausage-shaped mass) + RLQ ว่าง (Dance's sign) → Ultrasound พบ **\"Target / Doughnut sign\"** (Sensitivity & Specificity > 98%!) หากเด็กอายุ > 3 ปีหรือเป็นซ้ำหลายครั้งให้หา **Pathologic Lead Point** (เช่น Meckel's diverticulum, HSP, Polyp, Lymphoma!)",
+      "**ข้อห้ามเด็ดขาดในการทำ Non-Operative Enema Reduction (ต้องเข้าห้องผ่าตัด OR ทันที!)**: 1) **Peritonitis** (Guarding/Rebound tenderness), 2) **Free air / Perforation** บน Abdominal X-ray, 3) **Hemodynamic instability / Septic shock** ที่ไม่ตอบสนองต่อสารน้ำ!"
+    ],
+    "key_labs": [
+      "Ultrasound Abdomen STAT (ยืนยัน Target/Doughnut sign และตรวจหา Free fluid / Trapped fluid / Absent Doppler flow ที่ชี้บ่ง Bowel ischemia)",
+      "Plain Abdominal X-ray (ทำหากสงสัย Perforation / Bowel obstruction เพื่อตัด Free air ก่อนส่งทำ Enema!)",
+      "CBC, BUN/Cr, Electrolytes, VBG/Lactate, Coagulogram และ Type & Screen (เตรียมพร้อมเข้า OR เสมอหาก Enema ล้มเหลวหรือลำไส้ทะลุ!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **Non-Operative Reduction (Pneumatic air enema vs Hydrostatic saline/contrast enema)** และเกณฑ์แรงดันสูงสุด (เช่น Air enema `<= 120 mmHg` และทำซ้ำไม่เกิน 3 ครั้ง — Rule of 3s) ร่วมกับรังสีแพทย์และศัลยแพทย์เด็กของ รพ.",
+      "ตรวจสอบเกณฑ์ให้ **Pre-procedural IV Antibiotic** (บาง รพ. ให้เฉพาะรายสงสัยขาดเลือด/เตรียมผ่าตัด เช่น Ceftriaxone + Metronidazole หรือ Ampicillin + Gentamicin + Metronidazole) และสังเกตอาการใน รพ. อย่างน้อย **24 ชม.หลังคลายตัวสำเร็จ** (โอกาสกลับเป็นซ้ำ ~10% โดยเฉพาะใน 24–48 ชม.แรก!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, HR, BP, CRT, SpO2 และตรวจหน้าท้อง (Distension, Guarding, Rebound) ทุก 1–2 ชม. ก่อนและหลังทำ Enema reduction",
+        "หลังทำ Enema reduction สำเร็จ: **Admit Observe อย่างน้อย 24 ชม.** เฝ้าระวังอาการปวดท้องกลับเป็นซ้ำ (Recurrence ~10%), ไข้ และอาการลำไส้ทะลุล่าช้า + Record Strict I/O"
+      ],
+      "investigations": [
+        "Ultrasound Abdomen STAT (Target sign / Pseudokidney sign / Vascularity)",
+        "Abdominal X-ray (R/O Free air / Pneumoperitoneum ก่อนทำ Enema)",
+        "CBC, BUN/Cr, Electrolytes, VBG/Lactate, Type & Screen",
+        "Consult **Pediatric Surgery + Pediatric Radiology STAT!** (ต้องมีศัลยแพทย์เด็ก Standby พร้อมห้องผ่าตัดเสมอขณะทำ Enema reduction!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** + พิจารณาใส่ **NG Tube Decompression** หากมีอาเจียนมากหรือท้องอืดจากลำไส้อุดตัน",
+        "เปิด IV access + **Resuscitate ด้วย 0.9% NaCl / LRS 20 mL/kg bolus** หากมีภาวะขาดน้ำหรือ Shock แล้วต่อด้วย Maintenance IV fluid (D5 1/2NSS หรือ D5NSS ตามอายุ/เกลือแร่)",
+        "หลังทำ Enema สำเร็จและเด็กตื่นดี ไม่มีปวดท้อง/อาเจียน: เริ่มจิบน้ำใส (Clear fluid) ใน 4–6 ชม.แล้วค่อยขยับอาหารตามคำสั่งศัลยแพทย์เด็ก"
+      ],
+      "medications": [
+        "Pre-op / High-Risk IV Antibiotics (กรณีสงสัย Bowel ischemia, ไข้สูง, Peritonitis หรือเตรียมผ่าตัด OR): เช่น **Ceftriaxone 50–75 mg/kg/day IV + Metronidazole 30 mg/kg/day IV แบ่ง q8h** (หรือสูตรศัลยกรรมเด็ก รพ. — เช็กประวัติแพ้ยา!)",
+        "IV Analgesia / Mild Sedation ตามคำสั่งกุมารแพทย์/วิสัญญี (ระวังไม่ให้ยากดการหายใจหรือบดบังอาการ Peritonitis!)"
+      ],
+      "red_flags": [
+        "ท้องแข็ง กดเจ็บทั่วท้อง (Peritonitis), ไข้สูง, Shock หรือพบ **Free air** -> **ห้ามทำ Enema เด็ดขาด!** นำเข้า **Emergency OR** (Manual reduction / Bowel resection)!",
+        "ระหว่างทำ Enema เด็กท้องตึงแข็งทันทีหรือความดันตก -> **Tension Pneumoperitoneum จาก Bowel perforation!** หยุด Enema + Needle decompression ช่องท้อง + Emergency OR STAT!",
+        "เด็กซึมมากผิดปกติโดยยังไม่ถ่ายเป็นเลือด -> อย่าลืมนึกถึง Intussusception ในการวินิจฉัยแยกโรคของเด็กซึม (Altered mental status) อายุ 6–36 เดือน!"
+      ]
+    }
+  },
+  {
+    "id": "ped-pyloric-stenosis",
+    "setting": "PED",
+    "title": "Infantile Hypertrophic Pyloric Stenosis (IHPS — Metabolic Resuscitation First)",
+    "subtitle": "อาเจียนพุ่งไม่ปนน้ำดี (3–6 wk), US >=3 mm / >=15 mm, แก้ Hypochloremic Alkalosis ให้หายขาดก่อนผ่าตัด Pyloromyotomy!",
+    "evidence_basis": "Wyllie Pediatric Gastrointestinal and Liver Disease 6e, Nelson Essentials of Pediatrics & Pediatric Surgery Guidelines",
+    "source_note": "Y4/PED/LECTURE/GI/-Common GI ped.pdf (Korppong Plubjang, MD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**IHPS เป็น MEDICAL EMERGENCY ก่อน ไม่ใช่ SURGICAL EMERGENCY!** ห้ามรีบส่งเข้าห้องผ่าตัดทั้งที่ยังมีภาวะขาดน้ำและ Metabolic alkalosis เด็ดขาด! เพราะ Metabolic alkalosis กดศูนย์หายใจทำให้เกิด **Post-operative Apnea** หลังดมยาสลบได้! ต้อง Resuscitate สารน้ำ + แก้ **Cl-, K+ และ HCO3-** ให้เข้าใกล้ปกติก่อนเสมอ (มักใช้เวลา 24–48 ชม.)",
+      "**ลักษณะทางคลินิกคลาสสิก**: ทารกอายุ **3–6 สัปดาห์** (ชาย > หญิง ~4:1, ลูกคนแรก, ประวัติได้ Macrolide/Erythromycin) มี **อาเจียนพุ่งรุนแรงไม่ปนน้ำดี (Non-bilious projectile vomiting)** หลังกินนมและยังหิวนมตลอด (\"Hungry vomiter\") + คลำได้ก้อนแข็งรูปผลมะกอก (**Olive-shaped mass**) ที่ Epigastrium/RUQ และเห็น Gastric peristaltic waves",
+      "**ความผิดปกติของเกลือแร่จำเพาะ**: **Hypochloremic, Hypokalemic Metabolic Alkalosis** ร่วมกับ **Paradoxical Aciduria** (ไตยอมเสีย H+ เพื่อดูดกลับ Na+ เพราะขาด Cl-/น้ำ) — ยืนยันด้วย **Ultrasound Pylorus: กล้ามเนื้อหนา >= 3 mm หรือช่อง Pylorus ยาว >= 15 mm**!"
+    ],
+    "key_labs": [
+      "Ultrasound Abdomen (Pylorus — Sensitivity 100%, Specificity 99%): **Muscle thickness >= 3 mm** หรือ **Pyloric channel length >= 15 mm** (ไม่จำเป็นต้องทำ Upper GI series ยกเว้นสงสัย Malrotation/Volvulus!)",
+      "Serum **Electrolytes (Na+, K+, Cl-, HCO3-)** + **BUN/Cr** + **VBG** + **DTX** (เจาะซ้ำทุก 6–12 ชม. จนกว่า Cl-, K+ และ HCO3- จะเข้าเกณฑ์พร้อมผ่าตัด!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **เกณฑ์พร้อมผ่าตัด (Pre-op Electrolyte Targets)** ของแผนกศัลยกรรมเด็ก & วิสัญญี รพ. ก่อนส่งทำ **Ramstedt Pyloromyotomy**: โดยทั่วไปตั้งเป้า **Serum Cl- >= 100 mEq/L**, **Serum K+ >= 3.5 mEq/L**, **HCO3- < 26–28 mEq/L** และมี Urine output >= 1–2 mL/kg/hr!",
+      "ข้อควรระวังจากสไลด์: **หลีกเลี่ยงการคา NG tube continuous suction แบบ routine** เพราะจะยิ่งดูดเอากรด HCl ออกจากกระเพาะทำให้ Hypochloremic metabolic alkalosis แย่ลง (ดูดลม/นมค้างเฉพาะก่อนดมยาสลบตามวิสัญญี!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, น้ำหนักตัวประจำวัน, Skin turgor/Fontanelle และ **Strict I/O** (เป้า Urine output **>= 1–2 mL/kg/hr** — ยืนยันว่าไตทำงานดีและมีปัสสาวะออกก่อนเติม KCl!)",
+        "เจาะ **Serial Electrolytes + DTX q6–12h** ระหว่างแก้สารน้ำจนถึงเป้าหมายผ่าตัด และหลังผ่าตัดติดตามอาการ Apnea / Hypoglycemia / อาเจียนซ้ำ"
+      ],
+      "investigations": [
+        "Ultrasound Pylorus (วัด Muscle thickness >= 3 mm และ Pyloric length >= 15 mm)",
+        "Serum Electrolytes (Na, K, Cl, HCO3), BUN/Cr, VBG, DTX, CBC",
+        "Consult **Pediatric Surgery** วางแผนผ่าตัด **Laparoscopic / Open Ramstedt Pyloromyotomy** (เฉพาะเมื่อแก้สารน้ำและเกลือแร่เข้าเกณฑ์ปกติแล้ว!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** (งดนมทางปากทั้งหมด — **หลีกเลี่ยงการใส่ NG tube continuous suction** เพื่อไม่ให้เสีย HCl เพิ่ม!)",
+        "Fluid Resuscitation: หากขาดน้ำรุนแรงให้ **0.9% NaCl 20 mL/kg IV bolus** ซ้ำได้จน Perfusion ดี จากนั้นให้ **D5 1/2NSS หรือ D5NSS** ที่อัตรา **1.5× Maintenance** (ต้องมี **NaCl และ Dextrose** เพียงพอเพื่อแก้ Chloride deficit และป้องกัน Hypoglycemia!)",
+        "เมื่อมีปัสสาวะออกดีแล้ว (Voiding confirmed): **เติม KCl 20–40 mEq/L** ลงในสารน้ำ IV (ห้ามเติม KCl ก่อนมั่นใจว่าทารกปัสสาวะออกดี!)",
+        "หลังผ่าตัด Pyloromyotomy: เริ่มป้อนนมปริมาณน้อยๆ และค่อยๆ เพิ่มระดับตามโปรโตคอลศัลยกรรมเด็ก (มักเริ่มภายใน 4–6 ชม.หลังผ่าตัด)"
+      ],
+      "medications": [
+        "ไม่มียารักษาให้หายขาด — การรักษาหลักคือ **IV Fluid & Electrolyte Correction** (0.9% NaCl / D5 1/2NSS + KCl) ตามด้วย **Ramstedt Pyloromyotomy**",
+        "Pre-op / Post-op Analgesia ตามอายุ-น้ำหนัก (เช่น Paracetamol 10–15 mg/kg/dose + Local anesthetic infiltration ที่แผลผ่าตัดโดยศัลยแพทย์ — หลีกเลี่ยง Opioid เกินขนาดเพราะเสี่ยง Apnea ในทารก!)"
+      ],
+      "red_flags": [
+        "อาเจียนมี **สีเขียวปนน้ำดี (Bilious vomiting)** -> **ไม่ใช่ IHPS!** สงสัย **Intestinal Malrotation with Midgut Volvulus!** ต้องรีบทำ Emergency Upper GI Series + Surgery STAT!",
+        "ส่งเข้าห้องผ่าตัดขณะที่ยัง **HCO3- สูง / Cl- ต่ำ / K+ ต่ำ** -> เสี่ยง **Life-threatening Post-operative Apnea & Arrhythmia!** ห้ามรีบผ่าก่อนแก้เกลือแร่!",
+        "ทารกซึม ชัก หรือตัวเย็น -> เจาะ **Stat DTX** ทันที! ทารกที่อาเจียนเรื้อรังมี Glycogen ต่ำเสี่ยง **Severe Hypoglycemia**!"
+      ]
+    }
   }
 ]

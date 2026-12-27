@@ -336,5 +336,57 @@
       "Cut-off AV Block: 1st-degree = PR > 200 ms ทุกตัว | Mobitz I = PR ยาวขึ้นเรื่อยๆ แล้ว drop | Mobitz II = PR คงที่แล้ว drop กะทันหัน (Infra-nodal >80%, เสี่ยงเป็น CHB → ข้อบ่งชี้ Permanent Pacemaker!)"
     ],
     "source_note": "Y5/TheHeart/Bradycardia_jarusit.pdf.pdf (Jarusit Jangsawang, MD — BAH)"
+  },
+  {
+    "id": "ped-intussusception-us",
+    "ward": "PED",
+    "modality": "Ultrasound RUQ + Pneumatic/Contrast Enema",
+    "diagnosis": "Ileocolic Intussusception (\"Target / Doughnut Sign\")",
+    "image": "/radiology/ped-intussusception-us.webp",
+    "findings": [
+      "ภาพซ้าย (RUQ Transverse Ultrasound — Modality แรกที่แม่นยำ > 98%): พบ \"Target sign\" / \"Doughnut sign\" (วงซ้อนกันของชั้นผนังลำไส้ Intussusceptum ใน Intussuscipiens; Longitudinal view เห็นเป็น \"Pseudokidney sign\")",
+      "ภาพขวา (A → B): Pneumatic / Hydrostatic Enema Reduction เห็นก้อนลำไส้กลืนกันที่บริเวณตับ/ลำไส้ใหญ่ (ลูกศร A) และลมไหลผ่านเข้าลำไส้เล็กส่วนปลายเมื่อคลายตัวสำเร็จ (B)",
+      "พบบ่อยที่สุดในเด็กอายุ 6–36 เดือน (ปวดท้องบีบเป็นพักๆ ยกขางอ ซึม อุจจาระคล้ายแยมลูกเกดเป็นอาการระยะท้าย!) — ห้ามทำ Enema หากมี Peritonitis, Free air หรือ Shock!"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-Common GI ped.pdf (Wyllie Pediatric GI & Liver Disease 6e Fig. 51.1)"
+  },
+  {
+    "id": "ped-pyloric-stenosis-us",
+    "ward": "PED",
+    "modality": "Abdominal Ultrasound (Pylorus)",
+    "diagnosis": "Infantile Hypertrophic Pyloric Stenosis (IHPS)",
+    "image": "/radiology/ped-pyloric-stenosis-us.webp",
+    "findings": [
+      "Cut-off Ultrasound (Sensitivity 100%, Specificity 99%): ความหนาชั้นกล้ามเนื้อหูรูดกระเพาะ (Pyloric muscle thickness — ลูกศรสองหัว) >= 3 mm หรือความยาวช่อง Pyloric canal >= 15 mm (หลายตำราใช้ >= 15–17 mm)",
+      "ภาพ A (Transverse): ลักษณะ \"Doughnut / Target sign\" ของกล้ามเนื้อ Pylorus ที่หนาและเป็นวงสีดำ (Hypoechoic) รอบรูแคบ (pc) | ภาพ B (Longitudinal): \"Cervix sign\" รู Pylorus ยาวแคบและไม่เปิดให้สารอาหารผ่าน",
+      "พบในทารกอายุ 3–6 สัปดาห์ที่มีอาเจียนพุ่งไม่ปนน้ำดี (Non-bilious projectile vomiting) + หิวนมตลอด + Hypochloremic hypokalemic metabolic alkalosis → ต้องแก้สารน้ำและเกลือแร่ให้ปกติก่อนผ่าตัด Ramstedt pyloromyotomy!"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-Common GI ped.pdf (Wyllie Pediatric GI & Liver Disease 6e)"
+  },
+  {
+    "id": "ortho-osteosarcoma-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Long Bone (Distal Femur)",
+    "diagnosis": "Osteosarcoma (\"Sunburst\" Periosteal Reaction & Codman's Triangle)",
+    "image": "/radiology/ortho-osteosarcoma-xray.webp",
+    "findings": [
+      "Mixed osteoblastic และ osteolytic aggressive lesion บริเวณ Metaphysis ของกระดูกยาว (พบบ่อยสุดที่ Distal femur > Proximal tibia > Proximal humerus) มีขอบเขตไม่ชัด (Wide zone of transition)",
+      "Aggressive Periosteal Reaction: พบ \"Sunburst / Sunray\" spiculated periosteal reaction (กระดูกงอกตั้งฉากคล้ายรัศมีดวงอาทิตย์) และ \"Codman's triangle\" (มุมยกตัวของเยื่อหุ้มกระดูกที่ถูกก้อนมะเร็งดันทะลุ)",
+      "เป็น Primary malignant bone tumor ที่พบบ่อยที่สุดในเด็กและวัยรุ่น (ปวดกระดูกเรื้อรังโดยเฉพาะตอนกลางคืน) — ห้าม Biopsy นอกแผนก Ortho Oncology! ส่ง MRI whole bone + CT Chest staging"
+    ],
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/6. Onco/Neoplasm of bone.pdf"
+  },
+  {
+    "id": "med-aortic-imh-cta",
+    "ward": "MED",
+    "modality": "CT / CTA Chest Aorta (Vascular Study)",
+    "diagnosis": "Acute Aortic Syndrome — Intramural Hematoma (Type A IMH)",
+    "image": "/radiology/med-aortic-imh-cta.webp",
+    "findings": [
+      "Cut-off CT / CTA (2022 ACC/AHA Aortic Guideline): ผนังหลอดเลือดแดงใหญ่ Aorta หนาตัวรูปพระจันทร์เสี้ยว (Crescentic/Circular thickening) >= 5 mm ที่มีค่าความทึบแสงสูงบน Non-contrast CT (ภาพ A — ลูกศร) จากเลือดออกในชั้น Media (Vasa vasorum rupture)",
+      "ภาพ B (CTA with Contrast): พบ Non-enhancing hematoma ในผนัง Ascending aorta (*) โดยไม่พบ Intimal flap หรือ False lumen ที่ฉีดสีเข้าชัดเจน (ต่างจาก Classic Aortic Dissection)",
+      "High-Risk Features: Type A (Ascending aorta) เสี่ยงแตก/เป็น Dissection สูงมาก → คุม HR < 60 bpm + SBP 100–120 mmHg ด้วย IV Beta-blocker และ Consult CVT Surgery ฉุกเฉิน!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline)"
   }
 ]

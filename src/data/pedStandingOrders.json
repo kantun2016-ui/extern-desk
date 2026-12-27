@@ -668,5 +668,61 @@
       ]
     },
     "setting": "PED"
+  },
+  {
+    "id": "ped-neonatal-rd",
+    "setting": "NEONATE",
+    "triage_hint": "Neonatology • TTNB vs RDS vs MAS vs PPHN vs Air Leak / CDH",
+    "title": "Neonatal Respiratory Distress (TTNB / RDS / MAS / PPHN)",
+    "subtitle": "Pre/Post-ductal SpO2, CPAP/Surfactant, Rule-out Sepsis, Air Leak & CDH",
+    "evidence_basis": "European Consensus Guidelines on RDS (2022), AAP Neonatal Guidelines & Avery’s Diseases of the Newborn 11e (2024)",
+    "source_note": "Y4/PED/LECTURE/NB/Respiratory distress in newborn.pdf & Y4/PED/Material/PPHN AOP NEC.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน **Work of breathing** (Tachypnea RR >60/min นับเต็ม 1 นาที, Nasal flaring, Subcostal/Intercostal/Suprasternal retraction, Grunting, Central cyanosis) และตรวจวัด **Pre-ductal SpO2 (มือขวา) เทียบ Post-ductal SpO2 (เท้า)** — หากต่างกัน **>10%** ให้สงสัย **PPHN** หรือ Ductal-dependent CCHD!",
+      "แยกสาเหตุพบบ่อยจากประวัติ + CXR: **TTNB** (Term/C-section, Hyperaeration + Fluid in minor fissure) | **RDS** (Preterm/IDM/ไม่ได้ Antenatal steroid, Reticulogranular/Ground-glass + Air bronchogram) | **MAS** (Term/Post-term มีขี้เทา, Patchy infiltrates + เสี่ยง Air leak/PPHN) | **CDH** (ท้องแฟบ Scaphoid abdomen + เสียงลำไส้ในอก)",
+      "ตรวจหา **Non-respiratory causes** เสมอ: Stat **DTX** (Hypoglycemia!), อุณหภูมิกาย (36.5–37.5°C), Hct (Anemia/Polycythemia), Heart murmur / Hyperoxia test และปัจจัยเสี่ยง **Early-Onset Sepsis (PROM/GBS/Chorioamnionitis)**"
+    ],
+    "key_labs": [
+      "CXR (AP supine) + Bedside Lung Ultrasound หากพร้อม (ช่วยแยก TTNB / RDS / Pneumothorax: Barcode sign, absent lung sliding)",
+      "Stat DTX, VBG/ABG (ดู pH, PaCO2, Lactate), CBC (ดู Hct, WBC/I:T ratio), Hemoculture (>=1 mL) ก่อนเริ่ม ATB หากตัด Sepsis ออกไม่ได้",
+      "Echocardiogram STAT หากมี Labile hypoxia, Pre/Post-ductal SpO2 ต่าง >10%, หรือไม่ตอบสนองต่อ O2 (แยก PPHN vs Critical CHD!)"
+    ],
+    "pediatric_dose_caution": [
+      "ตั้งเป้าหมาย SpO2 อย่างระมัดระวัง: ทารก **Preterm** เป้าหมาย **90–94%** (หลีกเลี่ยง Hyperoxia เพื่อลดความเสี่ยง ROP & BPD!) | ทารก **Term / PPHN** เป้าหมาย Pre-ductal SpO2 **91–95%** (ไม่ให้ต่ำกว่า 90% เพื่อลด Pulmonary vasoconstriction)",
+      "หากสงสัย **Congenital Diaphragmatic Hernia (CDH)** (ท้องแฟบ/พบจาก ANC): **ห้ามช่วยหายใจด้วย Bag-Mask PPV เด็ดขาด!** (ลมจะเข้าลำไส้ในช่องอกกดปอด) ให้ใส่ **ETT ทันที + ใส่ OG tube ดูดลมออก!**",
+      "ใช้เครื่องมือคำนวณ **Milk/TFI & GIR** ด้านบนของแท็บ Neonate เพื่อคำนวณ IV D10W (มักเริ่ม TFI 60–80 mL/kg/day, GIR 4–6 mg/kg/min) และปรับตาม GA/Day of life (ห้ามใช้ >12.5% DW ทาง Peripheral IV!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง NICU รพ. สำหรับค่าเริ่มต้น Nasal CPAP (มักเริ่ม PEEP 5–6 cmH2O), เกณฑ์ให้ Exogenous Surfactant (เช่น FiO2 >0.30 บน CPAP >=6 cmH2O ด้วยวิธี LISA/INSURE) และขนาดยา Empiric Ampicillin + Gentamicin ตาม Postmenstrual age (PMA)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Keep Radiant warmer / Incubator คุมอุณหภูมิกาย 36.5–37.5°C (Neutral thermal environment)",
+        "Continuous Cardiorespiratory monitor + Pre-ductal (มือขวา) และ Post-ductal (เท้า) SpO2 monitoring + บันทึก Silverman-Andersen / Downes score ทุก 1–2 ชม.",
+        "Record Strict I/O, ชั่งน้ำหนักทุกวัน และเจาะ DTX ติดตามตามเกณฑ์กลุ่มเสี่ยง (โดยเฉพาะ Preterm / IDM / Asphyxia)"
+      ],
+      "investigations": [
+        "CXR (AP supine) STAT เพื่อแยก TTNB, RDS, MAS, Congenital pneumonia, Air leak (Pneumothorax) และ CDH",
+        "Stat DTX, VBG/ABG + Lactate, CBC, +/- Hemoculture (>=1 mL) ก่อนให้ยาปฏิชีวนะหากไม่สามารถตัด Sepsis ออกได้",
+        "พิจารณา Transillumination test ข้างเตียงหากทรุดเฉียบพลันสงสัย Tension pneumothorax และส่ง Echocardiogram หากสงสัย PPHN/CCHD"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวเมื่อ RR >60–70/min หรือมี Moderate-to-Severe retraction (ใส่ OG tube ระบายลมหากใช้ CPAP หรือท้องอืด)",
+        "เปิด Peripheral IV / UVC และเริ่ม 10% DW IV infusion ตาม TFI อายุและ GA (เป้าหมาย GIR 4–6 mg/kg/min — คำนวณจากกล่อง Milk/TFI & GIR ด้านบน)",
+        "ให้ Respiratory Support ตามความรุนแรง: O2 hood/cannula → Early **Nasal CPAP 5–6 cmH2O** → Intubation + Mechanical ventilation หาก Apnea, Severe distress หรือ Respiratory acidosis"
+      ],
+      "medications": [
+        "RDS (Preterm ที่มีอาการรุนแรง / ต้องการ FiO2 >0.30 บน CPAP): พิจารณา **Exogenous Surfactant** (เช่น Poractant alfa 200 mg/kg หรือ Beractant 100 mg/kg ทางท่อ/LISA ตามแนวทาง NICU รพ.)",
+        "หากไม่สามารถตัด Early-Onset Sepsis / Congenital Pneumonia ออกได้: เริ่ม Empiric **IV Ampicillin + IV Gentamicin** หลังเจาะ Hemoculture (ปรับขนาด/ระยะห่างตาม GA & น้ำหนัก — หยุดยาที่ 36–48 ชม. หาก H/C ลบและอาการดีขึ้น)",
+        "Severe PPHN / Refractory Hypoxemia (ปรึกษา Neonatologist): ปรับ Ventilation, แก้ Acidosis/Hypotension และพิจารณา **Inhaled Nitric Oxide (iNO)** / Sildenafil / ECMO ในศูนย์ตติยภูมิ"
+      ],
+      "red_flags": [
+        "SpO2 ตกฉับพลัน + เสียงปอดเบาข้างเดียว + หัวใจเบี่ยง + BP ตก -> สงสัย **Tension Pneumothorax!** ทำ Transillumination + Needle Thoracocentesis และใส่ ICD ทันที!",
+        "ท้องแฟบ (Scaphoid abdomen) + เสียงลำไส้ในช่องอก -> **CDH!** ห้าม Bag-Mask PPV ให้ใส่ ETT + OG tube decompression และแจ้งกุมารศัลยศาสตร์ทันที!",
+        "Labile hypoxia + Pre/Post-ductal SpO2 ต่าง >10% ไม่ตอบสนองต่อ O2 -> สงสัย **PPHN หรือ Critical CCHD** (เตรียม Echo + ปรึกษา Neonatology/Ped Cardio STAT)"
+      ]
+    }
   }
 ]

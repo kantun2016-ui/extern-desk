@@ -33,6 +33,7 @@ export const NEONATE_PROTOCOL_IDS = [
   'ped-nrp-2025',
   'ped-neonatal-jaundice',
   'ped-neonatal-sepsis',
+  'ped-neonatal-rd',
 ];
 
 const round1 = (n) => Math.round(n * 10) / 10;

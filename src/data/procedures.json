@@ -660,5 +660,37 @@
     "review_highlights": [
       "ตรวจสอบแนวทาง รพ. เกี่ยวกับการเจาะข้อในผู้ป่วยที่รับประทาน Anticoagulant (Warfarin/DOAC) — โดยทั่วไปแนวทางปัจจุบันถือว่า Arthrocentesis เป็น Low-bleeding-risk procedure สามารถทำได้เมื่อ INR อยู่ในช่วงรักษาโดยไม่ต้องหยุดยา ยกเว้น INR สูงเกินเกณฑ์มาก"
     ]
+  },
+  {
+    "id": "mdcu-ent-fb-removal",
+    "dept": "EYE_ENT",
+    "title": "Ear, Nose & Pharynx Foreign Body Removal (การคีบสิ่งแปลกปลอม หู-จมูก-คอ)",
+    "category": "ENT / ER • Bedside Foreign Body Extraction",
+    "duration": "10–20 นาที",
+    "source_note": "Y5/ENT/Lecture/FB -.pdf (R1 Krongkarn Bunkhrong, MDCU ENT) & Rosen's Emergency Medicine 10e",
+    "equipment": [
+      "แหล่งแสงสว่างชัดเจน: Headlight (โคมไฟส่องศีรษะ) หรือ Otoscope พร้อม Operating head / Nasal speculum",
+      "ยาชาและยาลดบวมเฉพาะที่ (สำหรับจมูก): **0.5%–1% Lidocaine + Topical decongestant** (เช่น Oxymetazoline / Ephedrine พ่นหรือชุบสำลีก่อนคีบ)",
+      "อุปกรณ์คีบและดูด: **Alligator forceps**, **Hartman nasal forceps**, **Blunt right-angle hook** (สำคัญมากสำหรับวัตถุกลม/เม็ดลูกปัด!), **Cerumen loop**, **Frazier suction**",
+      "กรณีแมลงมีชีวิตในรูหู: **Mineral oil หรือ 1–2% Lidocaine (non-ototoxic)** สำหรับทำให้แมลงตายก่อนคีบออก",
+      "กรณีสิ่งแปลกปลอมในคอ (เช่น ก้างปลา): ไม้กดลิ้น + Indirect laryngoscopy mirror / Transnasal flexible endoscope + Alligator / Magill forceps"
+    ],
+    "steps": [
+      "**ประเมินความปลอดภัยและชนิดสิ่งแปลกปลอมก่อนเสมอ (ห้ามทำ Blind attempt!)**: คัดกรองภาวะฉุกเฉินสูงสุดคือ **ถ่านกระดุม (Button Battery)** ในจมูก/หู/หลอดอาหาร (เกิด Liquefaction necrosis ภายใน 2–4 ชม.!) และ **Airway compromise** (Stridor/Drooling)",
+      "**สิ่งแปลกปลอมในรูหู (Ear FB)**: ต้องให้ผู้ป่วยนิ่งและร่วมมือเต็มที่ (ในเด็กเล็กให้ผู้ปกครองช่วยกอดล็อกศีรษะมั่นคง) → หากเป็น **แมลงมีชีวิต** ให้หยอด Mineral oil หรือ Lidocaine ให้แมลงหยุดดิ้นก่อนแล้วค่อยคีบด้วย Alligator forceps / Suction; หากเป็น **วัตถุกลม/แข็ง** ให้ใช้ **Right-angle hook** สอดข้ามไปด้านหลังแล้วเกี่ยวออกมา (หลีกเลี่ยงการคีบตรงๆ เพราะจะดันลึกจนทะลุแก้วหู!)",
+      "**สิ่งแปลกปลอมในจมูก (Nasal FB — พบบ่อยในเด็ก 2–5 ปี มาด้วยน้ำมูกเหม็นข้างเดียว)**: พ่น/วางสำลีชุบ **0.5%–1% Lidocaine + Decongestant** รอ 5–10 นาทีเพื่อให้เยื่อบุยุบบวมและเห็นขอบชัด → ใช้วิธี **Right-angle blunt hook / Cerumen loop** เกี่ยวจากด้านหลัง (หรือ Alligator/Hartman forceps สำหรับวัตถุนิ่มจับได้ เช่น ฟองน้ำ/กระดาษ) หรือ **Frazier suction** ระวังไม่ดันตกไปทาง Nasopharynx/ทางเดินหายใจ!",
+      "**สิ่งแปลกปลอมในคอหอย (Pharynx FB — เช่น ก้างปลา)**: ตรวจบริเวณ **Tonsillar pillar, Base of tongue, Vallecula** ด้วยไฟส่องชัด + ไม้กดลิ้น (หรือ Indirect laryngoscopy / Flexible scope) → พ่นยาชา Topical lidocaine ลด Gag reflex แล้วคีบออกด้วย Alligator/Hartman forceps ภายใต้การมองเห็นชัดเจนเท่านั้น",
+      "**ตรวจซ้ำหลังเอาออกทุกครั้ง (Second Look!)**: ส่องตรวจเยื่อแก้วหู (TM), ผนังกั้นจมูก (Nasal septum) ว่ามีแผลฉีกขาด/เลือดออก/เนื้อตายหรือไม่ — และในเด็ก **ต้องส่องตรวจรูหูอีกข้างและรูจมูกทั้ง 2 ข้างเสมอ** เพราะพบสิ่งแปลกปลอมหลายตำแหน่งได้บ่อย!",
+      "**เกณฑ์ส่งต่อ ENT เพื่อเอาออกภายใต้ดมยาสลบ (GA)**: มองเห็นสิ่งแปลกปลอมไม่ชัด, วัตถุแหลมคม/ใหญ่/ติดแน่น, **พยายามเอาออกไม่สำเร็จ 1–2 ครั้ง** (อย่าฝืนทำซ้ำเพราะเยื่อบุจะบวม/เลือดออกและเสี่ยงอันตราย), หรือสงสัย **Button battery** ที่ต้องล้างแผล/ตรวจเนื้อตายละเอียด"
+    ],
+    "contraindications_red_flags": [
+      "**BUTTON BATTERY (ถ่านกระดุม) = ภาวะฉุกเฉินสูงสุด!** เกิด Electrical burn & Liquefaction necrosis ใน 2–4 ชม. และ Septal/TM/Esophageal perforation ใน 8–12 ชม. → **ห้ามหยอดน้ำ/ยาหยอดหู** (จะเร่งกระแสไฟฟ้า!) รีบเอาออกฉุกเฉิน + Consult ENT STAT (หากกลืนติดหลอดอาหารต้อง Rigid esophagoscopy ฉุกเฉิน!)",
+      "**ห้ามล้างรูหู (Irrigation)** เมื่อสงสัย: (1) **Button battery**, (2) **วัตถุอินทรีย์/เมล็ดพืช/ถั่ว** (จะดูดน้ำพองโตติดแน่นขึ้น!), หรือ (3) **สงสัยแก้วหูทะลุ (TM perforation)**",
+      "**ห้ามคีบวัตถุกลมผิวเรียบด้วย Forceps ตรงๆ** ในหูหรือจมูกเพราะจะลื่นหลุดลึกเข้าไปทำลายแก้วหูหรือตกเข้าหลอดลม — ใช้ Blunt right-angle hook เกี่ยวจากด้านหลังหรือส่ง ENT",
+      "หลังเอาสิ่งแปลกปลอมหลอดอาหารออก หากมีไข้, ชีพจรเร็ว, เจ็บหน้าอก/คอ หรือ Subcutaneous emphysema -> สงสัย **Esophageal perforation / Mediastinitis** ให้ NPO + IV ATB + CT & Consult ENT/Surg STAT!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง ENT รพ. เรื่องเกณฑ์ส่ง Film (X-ray Nose/Neck/CXR เพื่อแยก Radio-opaque FB โดยเฉพาะ Double-ring/Halo sign ของถ่านกระดุมเทียบเหรียญ) และการให้ยาหยอดหู/ยาปฏิชีวนะหลังคีบกรณีมี External ear canal laceration หรือ Nasal vestibulitis"
+    ]
   }
 ]

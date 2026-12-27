@@ -1556,5 +1556,61 @@
         "ผู้ป่วยอายุ ≥ 40 ปีที่มาด้วย Appendiceal phlegmon/abscess หรือไส้ติ่งอักเสบไม่ชัดเจน → อย่าลืมคัดกรอง CA Cecum / Appendiceal neoplasm ด้วย CT และ Colonoscopy หลังหายอักเสบ!"
       ]
     }
+  },
+  {
+    "id": "er-pelvic-trauma",
+    "setting": "ER",
+    "triage_hint": "Trauma • X-ABCDE, Pelvic Binder, eFAST & MTP (ATLS 11e)",
+    "title": "Pelvic Fracture & Unstable Pelvic Trauma (ATLS 11e / WSES)",
+    "subtitle": "Pelvic Binder ระดับ Greater Trochanter, ห้ามโยกเชิงกรานซ้ำ, eFAST, MTP & PPP/Angio",
+    "evidence_basis": "ATLS 11th Edition (2025) & WSES Guidelines on Pelvic Trauma",
+    "source_note": "Y5/Trauma/Pelvic trauma.pdf (Setthasiri P., MD — BAH) & Y5/Trauma/Advanced Trauma Life Support (11th ed).pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ทำ **Primary Survey (X-ABCDE)** ทันที: ห้ามเลือดภายนอก + ประเมิน Hemodynamic instability (SBP <90 / HR >120 / Shock) ในผู้ป่วย High-energy blunt trauma",
+      "**ห้ามโยกหรือกดกระดูกเชิงกรานซ้ำๆ (Avoid repeated pelvic rocking!)** เพราะจะทำให้ลิ่มเลือดที่หยุดอยู่แล้ว (Pelvic venous plexus / Corona mortis) หลุดและเสียเลือดรุนแรงขึ้น! ตรวจ Gentle palpation ครั้งเดียวและรีบคาด **Pelvic Binder / Sheet Wrap ระดับ Greater Trochanters** (ไม่ใช่ Iliac crest!) + ผูกเข่า/เท้าหมุนเข้าใน (Internal rotation)",
+      "ทำ **eFAST** เพื่อแยกเลือดออกในช่องท้อง (Intra-abdominal hemorrhage) ออกจาก Retroperitoneal pelvic bleeding และตรวจ **Perineum, Urethral meatus, Scrotum/Labia และ PR/PV** เพื่อคัดกรอง **Urethral injury** และ **Open pelvic fracture**!"
+    ],
+    "key_labs": [
+      "Bedside **eFAST** (Adjunct to Primary Survey — กำหนดทิศทางเข้า OR Laparotomy vs Preperitoneal Pelvic Packing / Angioembolization) + **AP Pelvic X-ray** + CXR",
+      "Type & Crossmatch (เตรียม PRC/FFP/Plt 1:1:1 — Activate Massive Transfusion Protocol หาก Unstable!), CBC, VBG/ABG + Lactate, Coagulogram + Fibrinogen, BUN/Cr, Electrolytes, UPT (หญิงวัยเจริญพันธุ์)",
+      "หากพบ Blood at urethral meatus / Perineal hematoma / High-riding prostate: **ห้ามใส่ Foley catheter!** ให้ส่ง **Retrograde Urethrogram (RUG)** ก่อน; หากเสถียรทำ **CT Abdomen & Pelvis with IV contrast** (ดู Active contrast extravasation / Arterial blush & CT Cystogram หากสงสัย Bladder rupture)"
+    ],
+    "pediatric_dose_caution": [
+      "กระดูกเชิงกรานเด็กมีความยืดหยุ่นสูงมาก การเกิด Pelvic fracture ในเด็กบ่งชี้แรงกระแทกสูงมากและมักพบร่วมกับ **Intra-abdominal / Head injury** — ให้ใช้ **Pediatric Pelvic Binder / Sheet wrap ระดับ Greater trochanter** และประเมิน eFAST/Head อย่างละเอียด",
+      "Fluid & Blood Resuscitation ในเด็ก: Warmed isotonic crystalloid **20 mL/kg IV bolus** (ซ้ำได้ไม่เกิน 1 ครั้ง หากยัง Unstable ให้รีบเปลี่ยนเป็น **Warmed pRBC 10 mL/kg** + Balanced MTP ทันที! หลีกเลี่ยงการโหลด Crystalloid เกินขนาด)",
+      "Tranexamic Acid (TXA) ในเด็กบาดเจ็บรุนแรงภายใน 3 ชม.: **15 mg/kg IV (max 1 g)** ใน 10 นาที (ตรวจสอบเกณฑ์อายุและนโยบาย Trauma Center ของ รพ. ก่อนสั่ง)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบลำดับขั้นการห้ามเลือดเชิงกรานของ Trauma Center รพ. (Preperitoneal Pelvic Packing [PPP] vs External Fixator / C-clamp vs Angiographic Embolization vs REBOA Zone 3) และระยะเวลาถอด/คลาย Pelvic Binder (ปกติไม่ควรคาเกิน 24–48 ชม. เพื่อป้องกันแผลกดทับบริเวณ Greater trochanter)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, BP q5–15min + วัด Lactate/Base deficit ซ้ำทุก 2–4 ชม. ประเมินการตอบสนองต่อการให้เลือด",
+        "ประเมิน Distal neurovascular status ของขาทั้ง 2 ข้าง, สภาพผิวหนังใต้ Pelvic binder และปริมาณปัสสาวะ (Strict I/O เมื่อปลอดภัยในการใส่สายสวน)"
+      ],
+      "investigations": [
+        "Adjunct to Primary Survey: **eFAST**, **Pelvis AP X-ray**, CXR และ 12-lead EKG",
+        "Type & Crossmatch (Activate MTP หาก Unstable), CBC, Coagulogram + Fibrinogen, VBG/ABG + Lactate, BUN/Cr, Elyte, UPT (หญิงวัยเจริญพันธุ์)",
+        "Consult Trauma Surgery + Orthopedics STAT (± Interventional Radiology สำหรับ Angioembolization / Urology หากสงสัย Urethral-Bladder injury)",
+        "CT Abdomen & Pelvis with IV contrast (เฉพาะเมื่อ Hemodynamically stable / Responder) ± RUG ก่อนใส่ Foley หากมีสัญญาณเตือน Urethral injury"
+      ],
+      "fluids_diet": [
+        "NPO ทันทีเตรียมเข้าห้องผ่าตัด / Interventional Radiology",
+        "คาด **Pelvic Binder / Bed sheet wrap ระดับ Greater Trochanters** ทันที (ห้ามคาดสูงที่ Iliac crest!) + จัดขาให้อยู่ในท่า Internal rotation และผูกข้อเท้าหลวมๆ",
+        "เปิด Large-bore IV 2 เส้น (No. 14–16G) + Activate **Massive Transfusion Protocol (PRC:FFP:Plt = 1:1:1)** จำกัด Crystalloid ไม่ให้เกิด Dilutional coagulopathy และให้ความอบอุ่นร่างกาย (Prevent lethal triad)"
+      ],
+      "medications": [
+        "Tranexamic Acid (TXA) **1 g IV** ใน 10 นาที (ต้องให้ภายใน 3 ชม.หลังบาดเจ็บ!) ตามด้วย 1 g IV drip ใน 8 ชม. (ตรวจสอบแนวทาง Trauma รพ.)",
+        "IV Analgesia (เช่น Fentanyl IV titrate — ระวัง BP ตก) + แก้ Hypocalcemia จากการให้เลือดปริมาณมาก (10% Calcium Gluconate IV ตาม Ionized Ca)",
+        "กรณี **Open Pelvic Fracture** (แผลฉีกขาดทะลุ Perineum / Rectum / Vagina): เริ่ม Broad-spectrum IV Antibiotic (เช่น Cefazolin + Gentamicin + Metronidazole หรือ Pip-Tazo ตามแนวทาง รพ.) + Tetanus Prophylaxis (dT ± TIG) ภายใน 1 ชม.!"
+      ],
+      "red_flags": [
+        "Unstable + **eFAST Positive** (เลือดออกมากในช่องท้อง) -> Emergency Laparotomy + Preperitoneal Pelvic Packing (PPP) / External Fixation ทันที!",
+        "Unstable + **eFAST Negative** (เลือดออกใน Retroperitoneum/Pelvis ไม่หยุดหลังคาด Binder + MTP) -> เตรียม **Preperitoneal Pelvic Packing (PPP) / C-clamp / Angioembolization (± REBOA Zone 3)** ทันที!",
+        "Blood at urethral meatus / Perineal hematoma / High-riding prostate -> **ห้ามใส่ Foley catheter!** ทำ RUG ก่อนและปรึกษา Urology; พบเลือดออกทาง Rectum/Vagina -> **Open Pelvic Fracture** (อัตราตายสูงมาก ต้อง Diverting colostomy/OR + IV ATB ทันที!)"
+      ]
+    }
   }
 ]

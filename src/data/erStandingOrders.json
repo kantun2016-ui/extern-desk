@@ -2296,61 +2296,119 @@
     "evidence_basis": "GINA 2026 Summary Guide (Fig. 9: Acute Asthma)"
   },
   {
-    "id": "er-pregnancy-ped-trauma",
+    "id": "er-pregnancy-trauma",
     "setting": "ER",
     "triage_hint": "ATLS 11e • LUD 15–30° • Anti-D • Perimortem CS 4–5m!",
-    "title": "[ER/Trauma] Trauma in Pregnancy & Pediatric Trauma (ATLS 11th Ed)",
-    "subtitle": "Resuscitate Mother First • Left Uterine Displacement 15–30° • RhIG (Anti-D) • Resuscitative Hysterotomy 4–5 min • PECARN Ped Head CT",
-    "evidence_basis": "ATLS 11th Edition (2025), ACOG Practice Bulletin on Trauma in Pregnancy, EAST Guideline & PECARN Pediatric Head Injury Rules",
+    "title": "[ER/Trauma] Trauma in Pregnancy (ATLS 11th Ed / ACOG)",
+    "subtitle": "กู้ชีพมารดาก่อนเสมอ • Left Uterine Displacement 15–30° • Fibrinogen <200 = DIC • Anti-D (RhIG) • Perimortem CS 4–5 นาที",
+    "evidence_basis": "ATLS 11th Edition (2025), ACOG Practice Bulletin: Trauma During Pregnancy & EAST Guideline",
     "source_note": "Y5/Trauma/-Pregnancy And Ped Trauma.pdf & Advanced Trauma Life Support (11th ed).pdf",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
-      "**กฎทอง Trauma in Pregnancy (ATLS 11e): กู้ชีพมารดาให้ดีที่สุด = กู้ชีพทารกได้ดีที่สุด!** (สาเหตุการตายของทารกอันดับ 1 คือ Maternal shock/death และอันดับ 2 คือ **Placental abruption**!) — **ห้ามงดส่ง X-ray/CT ที่จำเป็นต่อชีวิตมารดา!** (รังสีจาก CXR/Pelvis/CT เดี่ยว < 5 rad / 50 mGy ปลอดภัยกว่าการพลาดบาดเจ็บร้ายแรงของมารดามาก!)",
-      "**Left Uterine Displacement (LUD) ทันทีเมื่อ GA >= 20 สัปดาห์ (มดลูกสูงระดับสะดือขึ้นไป)**: **ดันมดลูกไปทางซ้ายด้วยมือ (Manual LUD)** หรือเอียง Spine board ไปด้านซ้าย **15–30°** เพื่อคลายการกดทับ IVC (Aortocaval compression ลด Venous return ได้ถึง 30%!)",
-      "**สรีรวิทยามารดาที่หลอกตาใน Trauma**: ปริมาตรเลือดเพิ่ม 40–50% ทำให้ **เสียเลือดได้ถึง 30–35% (~1.5–2 L) ก่อนที่ BP มารดาจะเริ่มตก!** (ระหว่างนั้นเลือดไปมดลูกลดลงจนเกิด Fetal distress แล้ว!) + **Fibrinogen ปกติในหญิงตั้งครรภ์ต้องสูง (~400–600 mg/dL)** ดังนั้น **Fibrinogen < 200 mg/dL = เสี่ยง DIC / Placental abruption รุนแรง!**",
-      "**Resuscitative Hysterotomy (Perimortem C-Section — GA >= 20–24 wk)**: หากมารดา **Cardiac Arrest และไม่ ROSC** → เตรียมทำ **Resuscitative Hysterotomy เริ่มผ่าภายใน 4 นาที (คลอดภายใน 5 นาที!)** เพื่อช่วยทั้งคืน Venous return ให้มารดาและเพิ่มโอกาสรอดของทารก!",
-      "**Pediatric Trauma Key Pitfalls (ATLS 11e)**: **Hypotension เป็น Late Sign ในเด็ก!** (เด็กชดเชยด้วย Tachycardia & Vasoconstriction จนเสียเลือด > 30–40% แล้ว BP จึงตกฮวบ!) ใช้ **Broselow Tape** คำนวณขนาดท่อ/ยา/Fluid, ระวัง **Hypothermia & Hypoglycemia** และใช้ **PECARN Rules** คัดกรองส่ง CT Brain!"
+      "**กฎทอง Trauma in Pregnancy (ATLS 11e): กู้ชีพมารดาให้ดีที่สุด = กู้ชีพทารกได้ดีที่สุด!** (สาเหตุการตายของทารกอันดับ 1 คือ Maternal shock/death และอันดับ 2 คือ **Placental abruption**!) — **ห้ามงดหรือชะลอ X-ray / CT ที่จำเป็นต่อชีวิตมารดา!** (รังสีจาก CXR/Pelvis/CT เดี่ยว < 5 rad / 50 mGy ปลอดภัยกว่าการพลาดบาดเจ็บร้ายแรงของมารดามาก!)",
+      "**Left Uterine Displacement (LUD) ทันทีเมื่อ GA >= 20 สัปดาห์ (ยอดมดลูกระดับสะดือขึ้นไป)**: **ดันมดลูกไปทางซ้ายด้วยมือ (Manual LUD)** หรือเอียง Spine board ไปด้านซ้าย **15–30°** เพื่อคลายการกดทับ IVC (Aortocaval compression ลด Venous return ได้ถึง 30%!)",
+      "**สรีรวิทยาหญิงตั้งครรภ์ที่หลอกตาใน Trauma**: ปริมาตรเลือดเพิ่ม 40–50% ทำให้ **เสียเลือดได้ถึง 30–35% (~1.5–2 L) ก่อนที่ BP มารดาจะเริ่มตก!** (ระหว่างนั้นเลือดไปมดลูกลดลงจนเกิด Fetal distress แล้ว!) + **Fibrinogen ปกติในหญิงตั้งครรภ์ต้องสูง (~400–600 mg/dL)** ดังนั้น **Fibrinogen < 200 mg/dL = ผิดปกติรุนแรง (DIC / Placental abruption)!**",
+      "**Resuscitative Hysterotomy (Perimortem C-Section — GA >= 20–24 wk)**: หากมารดา **Cardiac Arrest และไม่ ROSC** → ทำ **Resuscitative Hysterotomy เริ่มผ่าภายใน 4 นาที (คลอดภายใน 5 นาที!)** พร้อม CPR + Manual LUD ต่อเนื่อง เพื่อคืน Venous return ให้มารดาและเพิ่มโอกาสรอดของทารก!",
+      "**ห้ามตรวจภายในด้วยนิ้ว (No Digital PV)** ในรายที่มีเลือดออกช่องคลอดจนกว่าจะ R/O **Placenta Previa** ด้วย Ultrasound แล้ว — ใช้ **Sterile Speculum Exam** ประเมินเลือดออก/น้ำเดิน (Nitrazine/Ferning) แทน!"
     ],
     "key_labs": [
-      "**Pregnancy Trauma Labs STAT**: **Blood Group & Rh (สำคัญมาก!)**, **Type & Crossmatch PRC**, CBC, **Coagulogram + Fibrinogen (ถ้า < 200 mg/dL = ผิดปกติในคนท้อง!)**, **Kleihauer-Betke (KB) Test** (ใน Rh-negative เพื่อคำนวณขนาด Anti-D เพิ่มเติม), VBG/Lactate, UA + **eFAST (ตรวจ Morison's pouch + Fetal Heart Rate!)**",
-      "**Fetal Monitoring (GA >= 20–24 wk)**: **Continuous Electronic Fetal Monitoring (EFM) & Tocodynamometry อย่างน้อย 4–6 ชม.** (ขยายเป็น **>= 24 ชม.** หากมี Uterine contractions >= 4–6 ครั้ง/ชม., เลือดออกช่องคลอด, ปวดท้อง/กดเจ็บมดลูก, น้ำเดิน, Non-reassuring FHR, หรือ Fibrinogen < 200!)",
-      "**Pediatric Trauma Workup**: eFAST (ช่วย rule-in แต่ negative ไม่ตัด solid organ injury ออก!), CBC, Type & Crossmatch, **Bedside DTX STAT**, VBG/Lactate, UA (Gross hematuria → CT Abdomen/Pelvis) และใช้ **PECARN Head CT Algorithm**!"
+      "**Pregnancy Trauma Labs STAT**: **Blood Group & Rh (สำคัญมาก!)**, **Type & Crossmatch PRC**, CBC, **Coagulogram + Fibrinogen (หาก < 200 mg/dL = เสี่ยง DIC / Abruption!)**, **Kleihauer-Betke (KB) Test** (ใน Rh-negative เพื่อคำนวณขนาด Anti-D เพิ่มเติม), VBG/Lactate, UA + **eFAST (ตรวจ Morison's pouch + Fetal Heart Rate!)**",
+      "**Fetal Monitoring (GA >= 20–24 wk)**: **Continuous Electronic Fetal Monitoring (EFM) & Tocodynamometry อย่างน้อย 4–6 ชม.** (ขยายเป็น **>= 24 ชม.** หากมี Uterine contractions >= 4–6 ครั้ง/ชม., เลือดออกช่องคลอด, ปวดท้อง/กดเจ็บมดลูก, น้ำเดิน, Non-reassuring FHR, หรือ Fibrinogen < 200!)"
     ],
     "pediatric_dose_caution": [
-      "**Pediatric Trauma Fluid & Blood Resuscitation (ATLS 11e)**: เริ่มด้วย **Warmed Isotonic Crystalloid 20 mL/kg IV/IO bolus** (หากไม่ดีขึ้นหลัง 1–2 bolus [20–40 mL/kg] ให้เปลี่ยนเป็น **Warmed PRC 10 mL/kg** + Balanced MTP `PRC:FFP:Plt 1:1:1` เร็ว — อย่าให้ Crystalloid เกิน 40 mL/kg!)",
-      "**Pediatric Airway & Equipment (Broselow Tape)**: **Cuffed ETT size = (Age/4) + 3.5** (Uncuffed = Age/4 + 4), **Depth = 3 × ETT size** | **ICD size**: ทารก 10–12 Fr, เด็กเล็ก 16–20 Fr, เด็กโต 24–32 Fr (ใส่สูงขึ้นเล็กน้อยระดับ 4th–5th ICS) | **NG/OG decompression** สำคัญมากในเด็กเพราะกลืนลมเข้ากระเพาะทำให้หายใจลำบาก!",
-      "**Pediatric Normal Vital Signs & Minimum SBP**: `Minimum SBP (5th percentile) = 70 + (2 × Age in years)` (สำหรับอายุ 1–10 ปี; ทารก `>= 60–70`, >10 ปี `>= 90 mmHg`) | เป้า Urine output: **ทารก 2 mL/kg/hr**, **เด็ก 1 mL/kg/hr**, **วัยรุ่น 0.5 mL/kg/hr**!",
-      "**Pediatric Head Injury (PECARN High-Risk — ส่ง CT Brain ทันที)**: GCS <= 14, Altered mental status, หรือ Palpable skull fracture (< 2 yr) / Signs of basilar skull fracture (>= 2 yr)!"
+      "**Adolescent Pregnancy & Neonatal Standby (Perimortem C-Section)**: กรณีผู้ป่วยเป็น **วัยรุ่นตั้งครรภ์** ใช้น้ำหนักจริงคำนวณขนาดยา (ไม่เกินขนาดผู้ใหญ่) และทุกเคส GA >= 22–24 wk ที่มารดา Unstable / Arrest ต้องตาม **ทีมกุมารแพทย์ / NICU เตรียมอุปกรณ์ Neonatal Resuscitation (NRP 2025)** รอรับทารกทันที!",
+      "**Fetal Drug Safety in Maternal Trauma**: **หลีกเลี่ยง NSAIDs** ในไตรมาส 3 (เสี่ยง Premature closure of ductus arteriosus & Oligohydramnios); **Tdap/Td และ IV Fentanyl/Morphine titrate** ใช้ได้อย่างปลอดภัยเมื่อมีข้อบ่งชี้ (เฝ้าระวัง Neonatal respiratory depression หากคลอดทันทีหลังได้ Opioid!)"
     ],
     "review_highlights": [
-      "ตรวจสอบแนวทางให้ **Rho(D) Immune Globulin (Anti-D / RhIG) 300 mcg IM ภายใน 72 ชม.** ในมารดา **Rh-negative ทุกราย** ที่ได้รับอุบัติเหตุช่องท้อง/อุ้งเชิงกราน (แม้เล็กน้อย!) และปรับเพิ่มขนาดตามผล **Kleihauer-Betke Test** (300 mcg ครอบคลุมเลือดทารก 30 mL!)",
-      "ตรวจสอบเกณฑ์ให้ **Tranexamic Acid (TXA)** ในเด็กบาดเจ็บรุนแรง (`15 mg/kg IV loading` max 1 g ใน 3 ชม. ตามด้วย `2 mg/kg/hr`) และแนวทาง **Resuscitative Hysterotomy Tray** ของ ER/OB รพ.!"
+      "ตรวจสอบแนวทางให้ **Rho(D) Immune Globulin (Anti-D / RhIG) 300 mcg IM ภายใน 72 ชม.** ในมารดา **Rh-negative ทุกราย** ที่ได้รับอุบัติเหตุช่องท้อง/อุ้งเชิงกราน (แม้บาดเจ็บเล็กน้อย!) และปรับเพิ่มตามผล **Kleihauer-Betke Test** (300 mcg ครอบคลุมเลือดทารก 30 mL!)",
+      "ตรวจสอบความพร้อมของ **Resuscitative Hysterotomy Tray** และแนวทาง Activate ทีม **OB-GYN + Trauma + NICU** พร้อมกันใน ER ของโรงพยาบาล!"
     ],
     "categories": {
       "monitoring": [
-        "**Pregnancy (GA >= 20–24 wk)**: **Manual Left Uterine Displacement (LUD) / เอียงซ้าย 15–30°** ตลอดเวลา + **Continuous EFM & Tocodynamometry >= 4–6 ชม.** (หรือ **>= 24 ชม.** หากมี Contraction/เลือดออก/ปวดท้อง/Abruption risk!)",
-        "**Pediatric Trauma**: Continuous ECG, SpO2, NIBP, **อุณหภูมิกาย (ป้องกัน Hypothermia!)**, Strict I/O (เป้า UOP ทารก 2 / เด็ก 1 / วัยรุ่น 0.5 mL/kg/hr) และ Serial Neuro/GCS checks"
+        "**Manual Left Uterine Displacement (LUD)** หรือเอียงซ้าย **15–30°** ตลอดเวลาเมื่อ GA >= 20 wk",
+        "**Continuous EFM & Tocodynamometry >= 4–6 ชม.** (ขยายเป็น **>= 24 ชม.** หากมี Contraction >= 4–6/hr, เลือดออกช่องคลอด, ปวดท้อง/กดเจ็บมดลูก, น้ำเดิน หรือ Non-reassuring FHR!)",
+        "Record V/S, SpO2 (เป้า **>= 95%** เพื่อป้องกัน Fetal hypoxia!), Strict I/O และตรวจวัด **Fundal height + Uterine tenderness** เป็นระยะ"
       ],
       "investigations": [
-        "**eFAST STAT** (ตรวจ Free fluid ในช่องท้องมารดา/เด็ก + วัด **Fetal Heart Rate** ในมารดาตั้งครรภ์) + **CXR / Pelvis X-ray / CT** ตามข้อบ่งชี้ Trauma (ห้ามชะลอเพราะกลัวรังสีในคนท้อง!)",
-        "**Pregnancy**: Blood Group & **Rh**, Type & Crossmatch, CBC, Coagulogram + **Fibrinogen**, **Kleihauer-Betke Test** (ใน Rh-negative), VBG/Lactate, **Sterile Speculum Exam** (ตรวจเลือดออก/น้ำเดิน — *ห้าม PV ก่อน R/O Placenta Previa!*)",
-        "**Consult OB-GYN + Trauma Surgery + Neonatology/Pediatrics STAT!** (กรณี GA >= 24 wk หรือ Pediatric Major Trauma)"
+        "**eFAST STAT** (ตรวจ Free fluid ในช่องท้องมารดา + ตรวจ **Fetal Heart Rate & Gestational Age** ด้วย Ultrasound ข้างเตียง) + **CXR / Pelvis / CT** ตามข้อบ่งชี้ Trauma (ห้ามชะลอเพราะกลัวรังสี!)",
+        "**Blood Group & Rh**, Type & Crossmatch, CBC, Coagulogram + **Fibrinogen**, **Kleihauer-Betke Test** (ใน Rh-negative), VBG/Lactate, UA",
+        "**Sterile Speculum Exam** ประเมินเลือดออกช่องคลอด/น้ำเดิน (*ห้าม Digital PV ก่อน R/O Placenta Previa!*)",
+        "**Consult OB-GYN + Trauma Surgery (+ NICU หาก GA >= 24 wk) STAT!**"
       ],
       "fluids_diet": [
-        "**NPO** + **High-flow Supplemental Oxygen** (SpO2 เป้าหมาย >= 95% ในหญิงตั้งครรภ์เพราะทารกไวต่อ Hypoxia มาก!)",
-        "เปิด Large-bore IV 2 เส้น (ในเด็กเปิด IV ไม่ได้ใน 90 วิให้แทง **IO ทันที!**) + **Warmed Isotonic Crystalloid** (เด็ก: **20 mL/kg bolus** → หากไม่ตอบสนองให้ **PRC 10 mL/kg**; หญิงตั้งครรภ์: ใช้ **O-negative PRC** หากต้องการเลือดฉุกเฉินก่อน Crossmatch!)",
-        "ให้ความอบอุ่นร่างกาย (Warm blanket + Warmed fluids) และใส่ **OG/NG tube** ในเด็กที่มี Gastric distension"
+        "**NPO** + **High-flow Supplemental Oxygen** (คง SpO2 >= 95% เสมอ!)",
+        "เปิด **Large-bore IV 2 เส้น (เหนือกระบังลม / Upper extremities!)** — หลีกเลี่ยงเส้นเลือดขาเพราะถูกมดลูกกดทับ IVC! + ให้ **Warmed Isotonic Crystalloid** (หากต้องให้เลือดฉุกเฉินก่อน Crossmatch ใช้ **O-negative PRC** เพื่อป้องกัน Rh sensitization!)",
+        "กรณีต้องใส่ **ICD (Chest Tube)** ในหญิงตั้งครรภ์ไตรมาส 3: ใส่สูงขึ้น **1–2 ช่องซี่โครง (ระดับ 3rd–4th ICS)** เพราะมดลูกดันกระบังลมยกสูงขึ้น!"
       ],
       "medications": [
         "**มารดา Rh-negative ทุกรายที่มี Abdominal/Pelvic Trauma**: **Rho(D) Immune Globulin (Anti-D) 300 mcg IM ภายใน 72 ชม.** (ปรับเพิ่มตามผล Kleihauer-Betke Test)",
-        "**Tetanus Prophylaxis (Tdap / Td)**: **ปลอดภัยในหญิงตั้งครรภ์!** ให้ตามประวัติวัคซีนและลักษณะแผล + **TXA** (ผู้ใหญ่/ตั้งครรภ์ 1 g IV ภายใน 3 ชม. หาก Hemorrhagic shock; เด็ก 15 mg/kg IV max 1 g ตามแนวทาง Trauma รพ.)",
-        "**Analgesia ที่ปลอดภัย**: **IV Fentanyl** (เด็ก 1 mcg/kg IV; หญิงตั้งครรภ์ titrate ขนาดต่ำ) หรือ Paracetamol — หลีกเลี่ยง NSAIDs ในไตรมาส 3 ของการตั้งครรภ์!"
+        "**Tetanus Prophylaxis (Tdap / Td)**: ปลอดภัยในหญิงตั้งครรภ์ ให้ตามประวัติวัคซีนและลักษณะแผล",
+        "**Tranexamic Acid (TXA) 1 g IV** ใน 10 นาที (ภายใน 3 ชม.หลังบาดเจ็บ) หากมี Hemorrhagic shock / Major bleeding + **IV Fentanyl** titrate ขนาดต่ำสำหรับลดปวด (*หลีกเลี่ยง NSAIDs ในไตรมาส 3!*)"
       ],
       "red_flags": [
-        "**มารดาตั้งครรภ์ >= 20–24 wk เกิด Cardiac Arrest ไม่ ROSC** -> ทำ **Resuscitative Hysterotomy (Perimortem C-Section) เริ่มภายใน 4 นาที (คลอดใน 5 นาที!)** พร้อมทำ CPR + Manual LUD ต่อเนื่อง!",
-        "**ปวดท้องตึงแข็ง (Tetanic uterus) + เลือดออกช่องคลอด + Fetal distress + Fibrinogen < 200 mg/dL** -> **Placental Abruption & DIC!** Activate MTP + Consult OB ผ่าตัดฉุกเฉิน STAT!",
-        "**เด็ก Tachycardia สูง + ปลายมือเท้าเย็น/CRT > 3 sec + ซึมลง แม้ BP ยังปกติ** -> **Decompensating Pediatric Hemorrhagic Shock!** ให้ Warmed Crystalloid 20 mL/kg → **PRC 10 mL/kg STAT!**"
+        "**มารดาตั้งครรภ์ GA >= 20–24 wk เกิด Cardiac Arrest ไม่ ROSC** -> ทำ **Resuscitative Hysterotomy (Perimortem C-Section) เริ่มภายใน 4 นาที (คลอดใน 5 นาที!)** พร้อมทำ CPR + Manual LUD ต่อเนื่อง!",
+        "**ปวดท้องตึงแข็งเหมือนกระดาน (Tetanic uterus) + เลือดออกช่องคลอด + Fetal distress + Fibrinogen < 200 mg/dL** -> **Placental Abruption & DIC!** Activate MTP + Consult OB ผ่าตัดฉุกเฉิน STAT!",
+        "**คลำส่วนทารกได้ชัดใต้ผิวหนังหน้าท้อง + เสียแนวรูปมดลูก + ช็อกรุนแรง** -> **Uterine Rupture!** เข้า OR Emergency Laparotomy STAT!"
+      ]
+    }
+  },
+  {
+    "id": "er-pediatric-trauma",
+    "setting": "ER",
+    "triage_hint": "ATLS 11e • Warmed 20 mL/kg → PRC 10 mL/kg • PECARN!",
+    "title": "[ER/Trauma] Pediatric Trauma (ATLS 11th Ed / PECARN / PALS)",
+    "subtitle": "Hypotension = Late Sign! • Broselow Tape • Warmed Crystalloid 20 mL/kg → PRC 10 mL/kg • OG Decompression • PECARN CT & SCIWORA",
+    "evidence_basis": "ATLS 11th Edition (2025), PECARN Pediatric Head Injury Algorithm, PALS 2025 & EAST Pediatric Trauma Guidelines",
+    "source_note": "Y5/Trauma/-Pregnancy And Ped Trauma.pdf & Advanced Trauma Life Support (11th ed).pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**Hypotension เป็น Late Sign ในเด็ก (อย่าหลงเชื่อว่า BP ปกติ = ไม่ช็อก!)**: เด็กชดเชยด้วย **Tachycardia & Vasoconstriction** จนเสียเลือดไปมากถึง **30–40% ของปริมาตรเลือด** แล้วความดันจึงตกฮวบและ Arrest! — มองหา **Tachycardia, CRT > 2–3 sec, ผิวลาย (Mottling), ปลายมือเท้าเย็น, ซึม/กระสับกระส่าย** ตั้งแต่นาทีแรก!",
+      "**ใช้ Broselow Tape วัดความยาวตัวเด็กทันที** เพื่อประเมินน้ำหนัก (kg) และเลือกขนาด **ETT, Laryngoscope, ICD, Foley และขนาดยา/สารน้ำ** โดยไม่ผิดพลาด — สูตร **Minimum SBP (5th percentile)** สำหรับเด็ก 1–10 ปี = **`70 + (2 × อายุเป็นปี)` mmHg**!",
+      "**ลักษณะเฉพาะทางกายวิภาคเด็กที่ต้องระวัง (ATLS 11e)**: 1) **ศีรษะและ Occiput ใหญ่** (ต้องรองแผ่นใต้ไหล่-ลำตัว 1–2 cm ในเด็กเล็กเพื่อให้ Neutral sniffing position ไม่งอคอทับทางเดินหายใจ!), 2) **ซี่โครงยืดหยุ่นมาก** (เกิด **Pulmonary contusion รุนแรงได้โดยไม่มี Rib fracture!**), 3) **กลืนลมเข้ากระเพาะง่าย (Aerophagia)** → รีบใส่ **OG/NG tube decompress** ลดการดันกระบังลม!, 4) **ผิวต่อน้ำหนักมาก** → เสี่ยง **Hypothermia & Hypoglycemia** สูงมาก!",
+      "**PECARN Pediatric Head CT Rules (ลดรังสีที่ไม่จำเป็น แต่ไม่พลาด ICH!)**: **High-Risk (ส่ง CT Brain ทันที)**: GCS <= 14, Altered mental status, หรือ Palpable skull fx (< 2 ปี) / Signs of basilar skull fx (>= 2 ปี) | **SCIWORA**: เด็กเกิดอาการบาดเจ็บไขสันหลังได้แม้ X-ray/CT ปกติ → ใส่ C-collar และส่ง MRI หากมีอาการระบบประสาท!",
+      "**คัดกรอง Non-Accidental Trauma (NAT / Child Abuse) เสมอ**: ประวัติไม่สอดคล้องกับบาดแผล, พามา รพ.ช้า, รอยฟกช้ำหลายระยะ/บริเวณ **TEN-4-FACESp** (Torso, Ear, Neck ในเด็ก <= 4 ปี หรือรอยช้ำใดๆ ในทารก <= 4 เดือน), หรือ Posterior rib / Metaphyseal corner fracture!"
+    ],
+    "key_labs": [
+      "**Pediatric Trauma Panel STAT**: **Bedside DTX (ตรวจ Hypoglycemia ทันที!)**, **Type & Crossmatch PRC**, CBC, Coagulogram, VBG/Lactate, Electrolytes, BUN/Cr, **LFT (AST > 200 หรือ ALT > 125 U/L → สงสัย Liver/Intra-abdominal injury ส่ง CT Abdomen!)**, Amylase/Lipase, และ **UA (Gross hematuria หรือ > 50 RBC/HPF → CT Abdomen/Pelvis!)**",
+      "**Imaging**: **eFAST** (ช่วย rule-in free fluid แต่ negative ไม่ตัด solid organ injury ออกในเด็ก!), **CXR / Pelvis X-ray**, **CT Brain** (ตามเกณฑ์ **PECARN**) และ **CT Abdomen/Pelvis with IV contrast** (เมื่อ Hemodynamically stable แต่มี Abdominal tenderness, Seat-belt sign, AST/ALT สูง หรือ Gross hematuria!)"
+    ],
+    "pediatric_dose_caution": [
+      "**Fluid & Blood Resuscitation (ATLS 11e)**: เริ่ม **Warmed Isotonic Crystalloid 20 mL/kg IV/IO bolus** — หากไม่ดีขึ้นหลัง 1–2 bolus (**20–40 mL/kg**) ให้เปลี่ยนเป็น **Warmed PRC 10 mL/kg** + **Balanced MTP (PRC : FFP : Plt = 1 : 1 : 1)** ทันที (*ห้ามให้ Crystalloid เกิน 40 mL/kg เพราะเสี่ยง Dilutional coagulopathy & Hypothermia!*)",
+      "**Airway & Tube Sizing (Broselow Tape)**: **Cuffed ETT = (Age / 4) + 3.5** (Uncuffed = Age/4 + 4), **Depth = 3 × ETT ID** | **ICD Size**: ทารก `10–12 Fr`, เด็กเล็ก `16–20 Fr`, เด็กโต `24–32 Fr` | **Foley Size**: `2 × ETT size` (เช่น 8–10 Fr ในเด็กเล็ก)",
+      "**Hypoglycemia & Analgesia Dosing**: หาก DTX `< 60 mg/dL` ให้ **10% Dextrose 2 mL/kg IV push** | ลดปวด: **IV Fentanyl 1 mcg/kg/dose** (max 50–100 mcg) หรือ **IV Morphine 0.05–0.1 mg/kg** | **RSI Induction ใน Trauma Shock**: **Ketamine 1–2 mg/kg IV** + **Rocuronium 1 mg/kg IV**",
+      "**Target Urine Output ตามวัย**: ทารก (< 1 ปี) **2 mL/kg/hr**, เด็ก **1 mL/kg/hr**, วัยรุ่น **0.5 mL/kg/hr**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ให้ **Pediatric Tranexamic Acid (TXA)** ในเด็กบาดเจ็บรุนแรงที่มี Hemorrhagic shock (**15 mg/kg IV loading** max 1 g ใน 10 นาที ภายใน 3 ชม.หลังบาดเจ็บ ตามด้วย **2 mg/kg/hr** นาน 8 ชม.) ตามแนวทาง Trauma / PICU ของโรงพยาบาล!",
+      "ตรวจสอบแนวทาง **Non-Operative Management (NOM)** สำหรับ Solid Organ Injury (Spleen/Liver) ในเด็กที่ Hemodynamically stable (อัตราสำเร็จ > 90% ในเด็ก — ต้อง Admit เฝ้าระวังใกล้ชิดใน PICU/Ped Surg!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG, SpO2, RR, NIBP (เทียบเกณฑ์ **Minimum SBP = 70 + 2×Age**), **CRT, ปลายมือ-เท้า และอุณหภูมิกาย (ป้องกัน Hypothermia ตลอดเวลา!)**",
+        "Strict I/O (เป้า UOP: **ทารก 2 / เด็ก 1 / วัยรุ่น 0.5 mL/kg/hr**), Serial **GCS / Pediatric GCS** และตรวจช่องท้องซ้ำเป็นระยะ (Serial Abdominal Exam)"
+      ],
+      "investigations": [
+        "**Bedside DTX STAT**, Type & Crossmatch PRC, CBC (Serial Hct), Coagulogram, VBG/Lactate, Electrolytes, BUN/Cr, **LFT (AST/ALT)**, UA",
+        "**eFAST** + **CXR** + **CT Brain** (ตามเกณฑ์ **PECARN**) ± **CT Abdomen/Pelvis with IV contrast** (หากมี Abdominal tenderness, Lap-belt sign, AST > 200 / ALT > 125 หรือ Gross hematuria)",
+        "**Consult Pediatric Surgery / Trauma Surgery (+ Pediatric Neurosurgery / PICU) STAT!** (และประสานทีม OSCC/สังคมสงเคราะห์ทันทีหากสงสัย Child Abuse / NAT!)"
+      ],
+      "fluids_diet": [
+        "**NPO** + **Supplemental O2** + **Immobilize C-spine** (รองแผ่นใต้ลำตัว-ไหล่ 1–2 cm ในเด็กเล็กเพื่อให้ทางเดินหายใจเปิดตรง!)",
+        "เปิด Large-bore IV 2 เส้น (**แทง Intraosseous [IO] ที่ Proximal tibia ทันที**หากเปิด IV ไม่ได้ภายใน 90 วินาที หรือ 2–3 ครั้ง!) + **Warmed Isotonic Crystalloid 20 mL/kg bolus** → หากไม่ตอบสนองต่อ 1–2 bolus ให้ **Warmed PRC 10 mL/kg** + Balanced MTP!",
+        "**ใส่ OG/NG Tube Decompression** (ใช้ **OG tube** หากสงสัย Basilar skull / Midface fx!) + **Active Warming** (ห่มผ้าอุ่น / Radiant warmer / น้ำเกลืออุ่น!)"
+      ],
+      "medications": [
+        "แก้ **Hypoglycemia ทันที** หาก DTX `< 60 mg/dL`: **10% Dextrose 2 mL/kg IV push**",
+        "Analgesia ตามน้ำหนัก: **IV Fentanyl 1 mcg/kg/dose** (หรือ Morphine 0.05–0.1 mg/kg IV — เฝ้าระวัง SpO2 & BP) ± **Paracetamol 15 mg/kg/dose**",
+        "**Pediatric TXA** (เฉพาะ Hemorrhagic shock ภายใน 3 ชม.): **15 mg/kg IV** (max 1 g) ตามด้วย 2 mg/kg/hr x 8 ชม. (ตรวจสอบแนวทาง Trauma รพ.) + **Tetanus Prophylaxis** ตามประวัติวัคซีนเด็ก"
+      ],
+      "red_flags": [
+        "**Tachycardia สูง + CRT > 3 sec + มือเท้าเย็น/ผิวลาย + ซึมลง แม้ BP ยังปกติ** -> **Decompensating Pediatric Shock (เสียเลือดแล้ว > 30%)!** ให้ Warmed Crystalloid 20 mL/kg → **Warmed PRC 10 mL/kg STAT!**",
+        "**GCS <= 14 / ซึมลง / อาเจียนพุ่ง / กระหม่อมโป่ง / กะโหลกยุบ / Battle's or Raccoon sign** -> **PECARN High-Risk TBI!** ส่ง **CT Brain STAT** + ป้องกัน Secondary brain injury (ห้าม Hypoxia/Hypotension!)",
+        "**แขนขาชาหรืออ่อนแรงหลังอุบัติเหตุแม้ X-ray/CT C-spine ปกติ** -> **SCIWORA!** คง C-collar ตลอดเวลา + ส่ง **MRI Spine** + Consult Neurosurgery!",
+        "**รอยช้ำ TEN-4-FACESp (เด็ก <= 4 ปีช้ำลำตัว/หู/คอ หรือทารก <= 4 เดือนมีรอยช้ำใดๆ) / ประวัติขัดแย้งบาดแผล** -> **Suspected Child Abuse (NAT)!** Admit เพื่อความปลอดภัย + Skeletal survey + แจ้งทีมสหวิชาชีพ!"
       ]
     }
   }

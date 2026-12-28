@@ -988,5 +988,68 @@
         "src": "/radiology/ped-neuroblastoma-axial-ct.webp"
       }
     ]
+  },
+  {
+    "id": "obgyn-fetal-biometry-1st-2nd-tri-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound — 1st-Trimester Embryo + 2nd-Trimester AC & FL (3 Views)",
+    "diagnosis": "Fetal Biometry & 1st-Trimester Landmarks (Embryo/Yolk Sac, Abdominal Circumference & Femur Length)",
+    "image": "/radiology/obgyn-1st-tri-embryo-us.webp",
+    "findings": [
+      "1st-Trimester TVS Milestones & Cutoffs (ภาพที่ 1 — Embryo 1.8 mm ใน Gestational Sac): เห็น **IUP ที่ GA 5 wk**, เห็น **Embryo + Cardiac activity ที่ GA 6 wk** (หัวใจเต้นชัดเจนเมื่อความยาวตัวอ่อน >= 2 mm) | **Diagnostic Cutoff ของ Early Fetal Demise**: ไม่พบการเต้นของหัวใจเมื่อ CRL **>= 7 mm** (SRU/ACOG; สไลด์ BAH ระบุ >= 10 mm — หาก < 7 mm และยังไม่เห็นหัวใจเต้นให้นัดตรวจซ้ำใน 1 สัปดาห์!)",
+      "**Abdominal Circumference (AC — ภาพที่ 2, เกณฑ์ ISUOG)**: ต้องตัดภาพภาคตัดขวางช่องท้องทารกให้ **กลมที่สุด (True Transverse Circular Plane)** โดยต้องเห็นโครงสร้างสำคัญครบ 3 อย่าง ได้แก่ **Spine**, **Stomach bubble** และ **Umbilical vein ระดับ Portal sinus** (**ต้องไม่เห็นไต/Kidneys!**) และวาง Caliper แบบวงรีตามขอบนอกผิวหนัง (Outer skin line) — ใช้ประเมินน้ำหนักทารก (EFW) และคัดกรอง **FGR / Macrosomia**!",
+      "**Femur Length (FL — ภาพที่ 3, เกณฑ์ ISUOG)**: ต้องเห็นปลายทั้งสองข้างของ **Ossified Diaphysis** ชัดเจน โดยจัดมุมระหว่างกระดูกต้นขากับลำคลื่นอัลตราซาวนด์ใกล้เคียง **90°** (45°–90°) และวาง Caliper ที่ปลายสุดของ Ossified diaphysis ทั้งสองข้าง (**ห้ามรวม Distal femoral epiphysis หรือ Spur artifact!**)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Basic US in OBGYN.pdf (Natrada Ounphamornlah, MD — BAH; ISUOG Practice Guidelines, p.4–5, 12–13)",
+    "images": [
+      {
+        "view": "1st-Trimester TVS (Early Embryo in Gestational Sac)",
+        "src": "/radiology/obgyn-1st-tri-embryo-us.webp"
+      },
+      {
+        "view": "2nd-Trimester Abdominal Circumference (AC — Spine, Stomach, UV)",
+        "src": "/radiology/obgyn-fetal-ac-us.webp"
+      },
+      {
+        "view": "2nd-Trimester Femur Length (FL — Ossified Diaphysis)",
+        "src": "/radiology/obgyn-fetal-fl-us.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-cerebral-toxoplasmosis-mri",
+    "ward": "MED",
+    "modality": "MRI Brain Coronal (Post-Contrast T1W + T2W — 2 Views)",
+    "diagnosis": "Cerebral Toxoplasmosis (HIV, CD4 < 100) — Eccentric Target Sign & Vasogenic Edema",
+    "image": "/radiology/med-toxoplasmosis-t1c-mri.webp",
+    "findings": [
+      "**Eccentric Target Sign (ภาพที่ 1 — Post-Contrast T1W Coronal MRI, ลูกศรสีขาว)**: พบ Ring-enhancing lesion ที่มีก้อนเนื้อ (Enhancing nodule) ยื่นติดขอบด้านในแบบเยื้องศูนย์ (**Pathognomonic ของ Cerebral Toxoplasmosis!**) — 2 ใน 3 ของผู้ป่วยมี **Multiple lesions** และ 90% มี Ring enhancement ตำแหน่งพบบ่อยคือ **Corticomedullary junction, White matter และ Basal ganglia** (MRI ไวกว่า CT ชัดเจน!)",
+      "**Extensive Vasogenic Edema & Mass Effect (ภาพที่ 2 — Coronal T2W MRI, ลูกศรสีดำ)**: พบสัญญาณสว่าง (T2 hyperintense) ของ Vasogenic edema แผ่กว้างรอบรอยโรคพร้อม Mass effect กดเบียด Ventricle (ข้อควรระวัง: **ต้องทำ CT/MRI Brain ก่อนเจาะ LP เสมอ**ในผู้ป่วย HIV ที่มี Focal neuro deficit / ซึม / ชัก!)",
+      "บริบทคลินิกและการติดตามผล (Thai Guideline 2022 / DHHS 2025): 75% พบเมื่อ **CD4 < 100 cells/µL** — เริ่ม Empiric **TMP-SMX (TMP 5–10 mg/kg/day)** หรือ Pyrimethamine + Sulfadiazine + Folinic acid แล้วประเมินอาการและ Imaging ซ้ำที่ **10–14 วัน** (หากไม่ยุบลงต้องคิดถึง **Primary CNS Lymphoma**!)"
+    ],
+    "source_note": "Y4/MED/Lecture/-ID Hit to the Point.pdf (Chris Fujitnirun, MD — ID BAH, May 2025; p.62–63, Kumar et al. J Magn Reson Imaging 2010)",
+    "images": [
+      {
+        "view": "Coronal T1W + Contrast (Pathognomonic Eccentric Target Sign)",
+        "src": "/radiology/med-toxoplasmosis-t1c-mri.webp"
+      },
+      {
+        "view": "Coronal T2W MRI (Marked Perilesional Vasogenic Edema)",
+        "src": "/radiology/med-toxoplasmosis-t2-mri.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-pcp-pneumonia-cxr",
+    "ward": "MED",
+    "modality": "Chest X-ray (PA Upright)",
+    "diagnosis": "Pneumocystis jirovecii Pneumonia (PCP) — Bilateral Diffuse Perihilar Interstitial / Ground-Glass Infiltrates",
+    "image": "/radiology/med-pcp-bilateral-ggo-cxr.webp",
+    "findings": [
+      "**Classic PCP Radiographic Pattern**: พบ **Bilateral Diffuse Interstitial / Ground-Glass Infiltrates (GGO)** แผ่กระจายสมมาตรจากบริเวณขั้วปอด (**Perihilar / Bat-wing distribution**) และอาจเห็น Confluent alveolar shadowing ร่วมกับ **Sparing of the Costophrenic Angles** (มักไม่มี Pleural effusion หรือ Hilar lymphadenopathy!)",
+      "**Atypical Findings & Important Pitfall**: 10–15% ของผู้ป่วย PCP ระยะแรกอาจมี **CXR ปกติ** (ต้องใช้ HRCT Chest ซึ่งเห็น Diffuse GGO ชัดกว่ามาก!) และอาจพบ **Pneumatoceles / Cystic air spaces** ซึ่งเสี่ยงต่อ **Spontaneous Pneumothorax**!",
+      "**Diagnostic & Treatment Cutoff (DHHS 2025)**: เมื่อสงสัย PCP ในผู้ป่วย HIV (CD4 < 200) ต้องส่ง **ABG Room Air** ทันที — หาก **`PaO2 < 70 mmHg` หรือ `A-a O2 gradient >= 35 mmHg`** ต้องเริ่ม **Adjunctive Corticosteroids (Prednisone 40 mg BID Day 1–5)** ภายใน 72 ชม. ควบคู่กับ **TMP-SMX (TMP 15–20 mg/kg/day x 21 วัน)** และอย่าลืม Rule out Pulmonary TB ร่วมด้วยเสมอ!"
+    ],
+    "source_note": "Y4/MED/Lecture/-ID Hit to the Point.pdf (Chris Fujitnirun, MD — ID BAH, May 2025; p.86, Walzer et al. Mandell’s Principles & Practice of Infectious Diseases 2015)"
   }
 ]

@@ -916,5 +916,58 @@
         "**Face Presentation ชนิด Mentum Posterior ที่ไม่หมุน หรือ Persistent Brow Presentation** -> **ไม่สามารถคลอดทางช่องคลอดได้!** ห้ามทำ Vacuum/Forceps และเตรียม **Cesarean Section**!"
       ]
     }
+  },
+  {
+    "id": "ob-hiv-pmtct",
+    "setting": "OBGYN",
+    "triage_hint": "OBGYN (ANC / LR / Postpartum) — HIV in Pregnancy & Perinatal MTCT Prevention",
+    "title": "HIV in Pregnancy & Perinatal MTCT Prevention (PMTCT)",
+    "subtitle": "แนวทางป้องกันการถ่ายทอดเชื้อ HIV จากแม่สู่ลูก (4 Scenarios): สูตร TDF+3TC/FTC+DTG, เกณฑ์ Viral Load เลือกวิธีคลอด, หลีกเลี่ยง Methergine กับ PI และ Neonatal ARV ภายใน 6 ชม.",
+    "evidence_basis": "Thailand National Guidelines on HIV/AIDS Treatment & Prevention (PMTCT) + WHO 4-Pronged PMTCT Framework + DHHS Perinatal HIV Guidelines",
+    "source_note": "Y4/OB GYN/Lecture/OB/HIV MTCT Prevention.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ระบุ Scenario ของมารดา (4 กลุ่มหลัก)**: (1) กิน HAART ก่อนตั้งครรภ์และคุมเชื้อได้ดี -> กินสูตรเดิมต่อได้ (แม้มี EFV เพราะ Neural tube ปิดแล้วหลัง GA 6 wk — ให้คำปรึกษาและทำ Anomaly US), (2) Naïve HIV -> เริ่ม `TDF + 3TC (หรือ FTC) + DTG` ทันที (Same-day/Rapid ART), (3) Late booking ANC (> 32 wk) -> เริ่มหรือเพิ่ม Integrase Inhibitor (`DTG` หรือ `Raltegravir`) เพื่อให้ VL ลดเร็วที่สุดไม่เกิน 36 wk, (4) No ANC เจ็บครรภ์คลอด -> ให้ `TDF + 3TC/FTC + DTG` PO stat + `AZT 600 mg` PO ทันที!",
+      "**เช็กผล HIV Viral Load (VL) ล่าสุดที่ GA 32–36 สัปดาห์ เพื่อกำหนดวิธีคลอด (Mode of Delivery)**: `VL < 50 copies/mL` คลอดทางช่องคลอดได้ | `VL > 1,000 copies/mL` หรือไม่ทราบผล / No ANC -> **นัดผ่าตัดคลอด Elective C-Section ที่ GA 38 สัปดาห์** พร้อมกิน **`AZT 600 mg` PO ก่อนผ่าตัด 3–4 ชม.**!",
+      "**ห้ามสั่ง Methergine (Methylergonovine) ในมารดาที่ได้ Protease Inhibitors (PIs / Ritonavir / CYP3A4 inhibitors)!** เสี่ยง Vasoconstriction รุนแรง / Hypertensive crisis — ใช้ Oxytocin หรือ Misoprostol แทน!"
+    ],
+    "key_labs": [
+      "Baseline Maternal Labs: Anti-HIV (ยืนยันผล + ตรวจคู่ครอง Couple counseling), **HIV Viral Load (VL)** ที่ตั้งต้นและซ้ำที่ **GA 32–36 สัปดาห์**, CD4 count, CBC, BUN/Cr (ก่อนเริ่ม TDF), LFT, HBsAg, Syphilis (VDRL/RPR), Thalassemia screening",
+      "Couple Serodiscordant (มารดา HIV- / คู่ HIV+): ประเมิน Acute retroviral syndrome & VL คู่ครอง, ตรวจ Anti-HIV ซ้ำที่ GA 28–32 wk, Peripartum และทุก 6 เดือน + พิจารณา **PrEP (`TDF + 3TC`)** ในกลุ่มเสี่ยงสูง",
+      "Infant HIV DNA PCR Schedule: **Low-risk infant** ตรวจที่ **1 เดือน และ 2–4 เดือน** | **High-risk infant** ตรวจที่ **0 (แรกเกิด), 1, 2 และ 4 เดือน**!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตรยาต้านไวรัสและขนาด **Neonatal ARV Prophylaxis (Low-risk `AZT 4 mg/kg/dose` vs High-risk `AZT + 3TC + NVP` 4 สัปดาห์ — หรือสูตรตาม Thai National HIV/PMTCT Guideline ปีล่าสุดของรพ.)** และเกณฑ์การเริ่ม/ปรับยาตามน้ำหนักแรกเกิดและ GA (Preterm) กับกุมารแพทย์/ID ก่อนสั่งจริง!",
+      "ตรวจสอบนโยบาย **มารดา No ANC หลังคลอด**: ปัจจุบันแนวทางแห่งชาติไทยสนับสนุนให้คำปรึกษาเพื่อกิน ART ต่อเนื่องตลอดชีวิต (Test & Treat) — ปรึกษาอายุรแพทย์โรคติดเชื้อ (ID) ก่อนจำหน่ายเสมอ!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Intrapartum Monitoring: ติดตาม FHR ด้วย External EFM (หลีกเลี่ยง Fetal scalp electrode / Scalp sampling!), ติดตามความก้าวหน้าการคลอดและระยะเวลาหลังถุงน้ำคร่ำแตก (พยายามคลอดให้เสร็จภายใน **< 4 ชม.** หลัง ROM!)",
+        "ประเมินความเสี่ยงทารกแรกเกิดทันที (**High-risk Infant Criteria**): มารดา **VL ยังไม่ Suppress ที่ GA 36 wk**, รับประทานยาไม่สม่ำเสมอ (Poor adherence), ได้รับ **ART < 12 สัปดาห์** ก่อนคลอด หรือ **No ANC**",
+        "Postpartum & Infant Follow-up: เฝ้าระวัง PPH (ใช้ Oxytocin/Misoprostol แทน Methergine หากได้ PI), ตรวจติดตาม Maternal VL/ART adherence และติดตามผล **Infant HIV DNA PCR** จนครบกำหนด (หากผลเป็นบวกให้เริ่ม `AZT + 3TC + LPV/r` + ส่งตรวจ PCR ยืนยันครั้งที่ 2 และรักษาตลอดชีวิต!)"
+      ],
+      "investigations": [
+        "ANC: ส่ง CD4, **HIV Viral Load** (ตั้งต้นและซ้ำที่ GA 32–36 wk; หาก Late booking > 32 wk ให้ตรวจซ้ำหลังเริ่มยา 4 wk), CBC, Cr/eGFR, LFT, HBsAg, Syphilis และ Anomaly Ultrasound (โดยเฉพาะหากได้ EFV ช่วงต้น)",
+        "Labor Room (กรณี No ANC / ไม่ทราบผล): ส่ง **Rapid Anti-HIV STAT** (และ Viral Load / CD4), CBC, Type & Screen/Crossmatch",
+        "Postpartum Consults: แจ้ง **กุมารแพทย์ (Pediatrician)** เตรียมเริ่ม **Neonatal ARV ภายใน 6 ชม.หลังคลอด** และปรึกษา **ID Clinic** วางแผนรับยา ART ต่อเนื่อง"
+      ],
+      "fluids_diet": [
+        "**Intrapartum Precautions (Vaginal Delivery เมื่อ VL < 50)**: **ห้ามเจาะถุงน้ำคร่ำโดยไม่จำเป็น (No ARM)**, หลีกเลี่ยงหัตถการที่ก่อให้เกิดบาดแผลต่อทารก (**งด Vacuum / Forceps / Fetal scalp electrode / Routine episiotomy**) และพยายามคลอดภายใน < 4 ชม. หลังถุงน้ำแตก",
+        "**Infant Feeding (Postpartum)**: **งดให้นมแม่เด็ดขาด (Avoid Breastfeeding)** — แม้ VL < 50 ยังมีความเสี่ยงถ่ายทอดเชื้อ ~0.4% (Shapiro NEJM); ให้ **นมผงดัดแปลงสำหรับทารก (Formula milk)** พร้อมแนะนำห้ามเคี้ยวอาหารป้อนทารก (Avoid pre-chewing food)",
+        "**Postpartum Contraception Counseling**: ยาฉีด **DMPA / NET-EN** ไม่มีผลลดประสิทธิภาพจาก ARV | ยาฝังคุมกำเนิด (Implant) ประสิทธิภาพลดลงหากใช้ร่วมกับ EFV | ยาเม็ดคุมกำเนิด (OCP) ใช้ `EE >= 30 mcg` + ถุงยางอนามัย (ระวังปฏิกิริยากับ PI/EFV)"
+      ],
+      "medications": [
+        "**First-Line Maternal ART (Naïve / Late Booking ANC)**: **`TDF + 3TC (หรือ FTC) + DTG` PO OD** (Same-day initiation; หากเคยได้ ARV อื่นมาก่อนและฝากครรภ์ช้า > 32 wk โดยยังไม่มียากลุ่ม Integrase ให้เพิ่ม/ปรับเป็น **DTG หรือ Raltegravir** เพื่อกด VL อย่างรวดเร็ว!)",
+        "**Intrapartum Maternal ARV (ห้องคลอด / ก่อนผ่าตัดคลอด)**: คงสูตร HAART เดิมต่อเนื่อง | **เพิ่ม `AZT 600 mg` PO ครั้งเดียว** ในราย (1) **Elective C-Section (VL > 1,000 หรือไม่ทราบผล)** กินก่อนผ่าตัด **3–4 ชม.**, (2) **Naïve HIV** ที่เพิ่งเริ่มยาขณะตั้งครรภ์เมื่อเข้าสู่ระยะเจ็บครรภ์คลอด, หรือ (3) **No ANC** ให้คู่กับ `TDF + 3TC/FTC + DTG` PO stat!",
+        "**Neonatal ARV Prophylaxis (ต้องเริ่มภายใน 6 ชม. หลังคลอด! — ยืนยันขนาดกับกุมารแพทย์)**: **Low-risk infant** -> **`AZT 4 mg/kg/dose` PO q12h นาน 4 สัปดาห์** | **High-risk infant** (VL ไม่ suppress ที่ 36 wk / Poor adherence / ART < 12 wk / No ANC) -> **`AZT + 3TC + NVP` นาน 4 สัปดาห์** (หยุดยาพร้อมกันตามแนวทาง)",
+        "**PPH Prophylaxis**: **Oxytocin 10 units IM / 20 units ใน LRS 1,000 mL IV drip** (± Misoprostol PR; **ห้ามใช้ Methergine ในผู้ป่วยที่ได้ Protease Inhibitors!**)"
+      ],
+      "red_flags": [
+        "**มารดาที่ได้ Protease Inhibitor (LPV/r, ATV/r, DRV/r) ได้รับ Methergine** -> เสี่ยง **Severe Vasoconstriction / Hypertensive Emergency / Stroke!** ห้ามสั่งร่วมกันเด็ดขาด!",
+        "**มารดา No ANC หรือ VL > 1,000 copies/mL มาถึงห้องคลอดพร้อมเจ็บครรภ์/น้ำเดิน** -> ห้ามรอผลแล็บครบจึงค่อยให้ยา! สั่ง **`TDF + 3TC/FTC + DTG` + `AZT 600 mg` PO STAT**, แจ้งสูติแพทย์ประเมิน C-section และแจ้งกุมารแพทย์เตรียม **High-risk Triple Neonatal ARV (`AZT+3TC+NVP`) ภายใน 6 ชม.!**",
+        "**เผลอทำ ARM / Vacuum / Forceps ในมารดาที่มี VL สูงหรือไม่ทราบผล** -> เพิ่มความเสี่ยง Vertical transmission สูงมาก! ต้องบันทึกรายงานและยกระดับทารกเป็น **High-risk Neonatal ARV + ตรวจ HIV DNA PCR แรกเกิด (Day 0)!**"
+      ]
+    }
   }
 ]

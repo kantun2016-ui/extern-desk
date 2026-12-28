@@ -1678,5 +1678,59 @@
         "**ให้ IV Calcium Gluconate เร็วเกินไปในผู้ป่วยที่กิน Digoxin** -> เสี่ยง **Digoxin Toxicity & Fatal Arrhythmia!** ต้องดริปช้าๆ ภายใต้ Continuous ECG monitoring!"
       ]
     }
+  },
+  {
+    "id": "hiv-opportunistic-infections-ward",
+    "setting": "MED",
+    "triage_hint": "Ward (MED / ID) — Advanced HIV Opportunistic Infections (CD4 < 200)",
+    "title": "HIV Opportunistic Infections (Cryptococcal Meningitis, PCP, Toxoplasmosis & Talaromycosis)",
+    "subtitle": "แนวทางรักษาโรคติดเชื้อฉวยโอกาสสำคัญในผู้ป่วย HIV (CD4 < 200): สูตร Induction/Consolidation, การลด CSF Opening Pressure, Adjunctive Steroid ใน PCP (PaO2 < 70 / A-a >= 35) และจังหวะเริ่ม ART",
+    "evidence_basis": "DHHS Opportunistic Infections Guidelines (2025) + Thailand National HIV/AIDS Guidelines (2022–2025) + WHO Cryptococcal Meningitis Guideline",
+    "source_note": "Y4/MED/Lecture/-ID Hit to the Point.pdf (Chris Fujitnirun, MD — ID BAH, May 2025)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมินระดับ CD4 และแยกกลุ่มอาการเด่น**: **CNS (CD4 < 100)** -> ปวดศีรษะ/คอแข็ง/ความดันในกะโหลกสูง (**Cryptococcal Meningitis** — ต้องวัด CSF Opening Pressure เสมอหลัง Rule out Mass lesion ด้วย CT Brain!) vs อ่อนแรงครึ่งซีก/ชัก/Ring-enhancing (**Cerebral Toxoplasmosis**) | **Lung (CD4 < 200)** -> ไข้ ไอแห้ง เหนื่อยง่าย Exercise desaturation + Bilateral GGO (**PCP** — ส่ง ABG คิด PaO2 & A-a gradient STAT!) | **Disseminated (CD4 < 100)** -> ไข้เรื้อรัง ตับม้ามโต ตุ่มเนื้อบุ๋มกลาง Umbilicated papules (**Talaromyces marneffei / Histoplasmosis**)",
+      "**เกณฑ์ให้ Adjunctive Corticosteroids ใน Moderate-to-Severe PCP (AI — เริ่มให้เร็วที่สุดภายใน 72 ชม.!)**: เมื่อ **`PaO2 < 70 mmHg` (Room Air) หรือ `A-a O2 gradient >= 35 mmHg`** -> สั่ง **Prednisone 40 mg PO BID (Day 1–5)** ทันทีคู่กับ TMP-SMX!",
+      "**ระวังภาวะ CSF Opening Pressure สูงใน Cryptococcal Meningitis (`>= 25 cmH2O`)**: การเจาะระบาย CSF ลดความดันช่วยเพิ่มอัตราการรอดชีวิตชัดเจน — ลดลง 50% หรือให้ `<= 20 cmH2O` และทำ **Daily LP** จนความดันและอาการคงที่ `> 2 วัน`!"
+    ],
+    "key_labs": [
+      "Baseline HIV & Safety Labs: **CD4 count**, HIV VL, CBC (เฝ้าระวัง Cytopenia จาก 5FC/TMP-SMX), **BUN/Cr & Elyte (K, Mg, HCO3 — สำคัญมากสำหรับ AmB & TMP-SMX!)**, LFT, **G6PD level** (ก่อนให้ Primaquine/Dapsone!), HBsAg, Anti-HCV, **Serum CrAg (LFA)** (ในผู้ป่วย CD4 < 200 ทุกราย!)",
+      "CNS Workup: **CT Brain (ก่อน LP เสมอหากมี Focal neuro / Papilledema / ซึม / ชัก!)** ± MRI Brain with contrast (**Eccentric target sign** จำเพาะต่อ Toxoplasmosis), **LP (Opening Pressure!)** ส่ง CSF Cell/Diff, Protein/Glucose, Gram/AFB/India ink, **CSF CrAg (ขอ Sample dilution หากสงสัย Prozone false-negative!)**, Fungal/TB C/S, CSF PCR (*T. gondii* / TB), Serum *Toxoplasma* IgG",
+      "Pulmonary & Disseminated Workup: **ABG (Room Air — คิด PaO2 & A-a gradient!)**, CXR ± HRCT Chest, Sputum AFB/GeneXpert MTB/RIF + Sputum/BAL IFA/PCR for *P. jirovecii*, **Hemoculture (2 sets — แจ้งห้องแล็บสงสัย Fungus/Talaromyces)**, **Urine LAM** (ถ้า CD4 < 100), Wright/Giemsa stain จากตุ่มผิวหนัง/ไขกระดูก (พบ Elongated fission yeast มี Central transverse septum ใน *T. marneffei*!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **จังหวะการเริ่มยาต้านไวรัส (ART Timing)** เพื่อป้องกัน CNS IRIS ที่อาจถึงแก่ชีวิต: **Cryptococcal Meningitis ให้ชะลอ ART ออกไป 4–6 สัปดาห์** หลังเริ่มยาต้านเชื้อรา (ต่างจาก PCP/Toxoplasmosis/Talaromycosis ที่มักเริ่ม ART ภายใน 2 สัปดาห์) — ปรึกษาอายุรแพทย์โรคติดเชื้อ (ID) ก่อนเริ่ม ART ทุกราย!",
+      "ตรวจสอบ **ความพร้อมของยา Liposomal Amphotericin B (LAmB) & Flucytosine (5FC)** ในรพ. และปรับขนาด **TMP-SMX / Fluconazole / 5FC ตามค่า CrCl** พร้อมเช็กภาวะตั้งครรภ์ (Fluconazole, Itraconazole และ 5FC มี Teratogenic effect ในไตรมาสแรก — ห้ามใช้!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Neuro & ICP Monitoring (Cryptococcal Meningitis / Toxoplasmosis): ประเมิน GCS, ปวดศีรษะ, การมองเห็น, CN VI palsy และทำ **Repeat LP Day 7 & Day 14** (หรือ **Daily LP** หาก `OP >= 25 cmH2O` จนคงที่ > 2 วัน; Toxoplasmosis ประเมินอาการและ Imaging ซ้ำที่ **10–14 วัน** หากไม่ดีขึ้นให้สงสัย CNS Lymphoma!)",
+        "Respiratory Monitoring (PCP): Monitor SpO2 ต่อเนื่อง (เฝ้าระวัง Desaturation เมื่อออกแรง และ Paradoxical worsening ในช่วง 3–5 วันแรกหลังเริ่ม TMP-SMX หากไม่ได้ Steroid!)",
+        "Drug Toxicity Monitoring: **AmBd** -> ตรวจ **Cr, K, Mg ทุกวัน/วันเว้นวัน** (ระวัง Nephrotoxicity, Hypokalemia, Hypomagnesemia, Infusion rigor) | **TMP-SMX** -> ตรวจ **CBC, K, Cr, LFT** และเฝ้าระวังผื่น **SJS/TEN (พบผื่น 30–55%)**, Hyperkalemia, Leukopenia | **5FC** -> ตรวจ CBC (Bone marrow suppression)"
+      ],
+      "investigations": [
+        "STAT Labs ตามกลุ่มอาการ: CBC, BUN/Cr, Elyte (K, Mg), LFT, CD4, Serum CrAg + ABG Room Air & CXR (หากมีอาการปอด) + CT/MRI Brain (หากมีอาการ CNS)",
+        "Lumbar Puncture (หลังปลอดภัยจาก CT Brain): **วัด Opening Pressure เสมอ** + ส่ง CSF India ink, **CSF CrAg**, Fungal C/S, AFB/TB PCR, Cell/Protein/Glucose",
+        "Consult **Infectious Disease (ID)** ทุกรายเพื่อยืนยันสูตรยาต้านเชื้อ วางแผน Repeat LP / Neuroimaging และกำหนดเวลาเริ่ม ART + Secondary Prophylaxis"
+      ],
+      "fluids_diet": [
+        "**Amphotericin B Deoxycholate (AmBd) Pre-hydration & K/Mg Replacement**: ให้ **0.9% NaCl 500–1,000 mL IV** ก่อนและหลังหยด AmBd (ลด Nephrotoxicity!), ผสม AmBd ใน **D5W เท่านั้น** (ห้ามผสมใน NSS เพราะตกตะกอน!) หยดช้าๆ 4–6 ชม. และเติม KCl/MgSO4 ตามผลแล็บ!",
+        "**Therapeutic CSF Drainage (Cryptococcal Meningitis)**: หาก `OP >= 25 cmH2O` ร่วมกับอาการความดันในกะโหลกสูง ให้ระบาย CSF ช้าๆ ลด OP ลง 50% หรือเหลือ `<= 20 cmH2O` (ปรึกษา Neurosurg ใส่ Ventriculostomy/Lumbar drain หากไม่คุม!)",
+        "**Oxygen Support (PCP)**: ให้ O2 Cannula / Mask / HFNC เพื่อรักษา SpO2 >= 92–94% + Airborne isolation จนกว่าจะ Rule out Pulmonary TB (มักพบร่วมกันได้บ่อยในไทย!)"
+      ],
+      "medications": [
+        "**1. Cryptococcal Meningitis (Induction 2 wk — นอนรพ. >= 7–14 วัน)**: **Thai 2022 Preferred**: `AmBd 1 mg/kg/day IV + 5FC 100 mg/kg/day PO (25 mg/kg QID) x 1 wk` ตามด้วย `Fluconazole 1,200 mg PO OD x 1 wk` **หรือ** `AmBd 0.7–1 mg/kg/day IV + Fluconazole 800–1,200 mg PO OD x 2 wk` | **DHHS 2025 / WHO (หากมี LAmB)**: `LAmB 3–4 mg/kg IV OD + 5FC 25 mg/kg PO QID x 2 wk` (หรือ WHO Single-dose `LAmB 10 mg/kg IV Day 1 + 5FC + FLC 1,200 mg x 2 wk`) -> **Consolidation (>= 8–10 wk หลัง CSF sterile)**: `Fluconazole 400–800 mg PO OD` -> **Maintenance (>= 1 yr)**: `Fluconazole 200 mg PO OD` (หยุดได้เมื่อ >= 1 ปี + อาการดี + ART + VL suppressed + `CD4 >= 100`)",
+        "**2. Pneumocystis jirovecii Pneumonia — PCP (Duration 21 วัน — DHHS 2025)**: **Preferred**: **`TMP-SMX` (`TMP 15–20 mg/kg/day` + `SMX 75–100 mg/kg/day`)** IV q6–8h (Mod–Severe; เปลี่ยนเป็น PO เมื่อดีขึ้น) หรือ PO แบ่ง 3 มื้อ / DS 2 เม็ด TID (Mild–Mod) | **Alternative (แพ้ Sulfa)**: `IV Pentamidine 4 mg/kg OD` (>= 60 min) หรือ `Primaquine 30 mg base PO OD + Clindamycin` (IV 600 q6h/900 q8h หรือ PO 450 q6h/600 q8h — **เช็ก G6PD ก่อน!**)",
+        "**2B. Adjunctive Corticosteroids สำหรับ Moderate-to-Severe PCP (`PaO2 < 70` หรือ `A-a >= 35 mmHg` — เริ่มภายใน 72 ชม.!)**: **`Prednisone 40 mg PO BID (Days 1–5)` -> `40 mg PO OD (Days 6–10)` -> `20 mg PO OD (Days 11–21)`** (หากกินไม่ได้ให้ **IV Methylprednisolone ในขนาด 75% ของ Prednisone**!)",
+        "**3. Cerebral Toxoplasmosis (อย่างน้อย 6 สัปดาห์ — Thai 2022)**: **Preferred**: **`TMP-SMX` (`TMP 5–10 mg/kg/day` / `SMX 25–50 mg/kg/day`) IV หรือ PO แบ่งวันละ 2 ครั้ง** **หรือ** `Pyrimethamine 200 mg load -> 50 mg (<= 60 kg) / 75 mg (> 60 kg) OD + Sulfadiazine 1,000–1,500 mg QID + Folinic acid 10–25 mg/day` (Alt: Pyrimethamine + Clindamycin 600 mg q6h) -> Secondary prophylaxis จนกว่า `CD4 > 200` นาน 6 เดือน",
+        "**4. Disseminated Talaromycosis (*T. marneffei*) & Histoplasmosis (Thai 2022)**: **Induction**: `AmBd 0.7–1 mg/kg/day IV x 7–14 วัน` (Alt mild: `Itraconazole 200 mg PO TID x 3 วัน -> 200 mg BID x 14 วัน`) -> **Consolidation**: `Itraconazole 200 mg PO BID x 10–12 สัปดาห์` -> **Maintenance**: `Itraconazole 200 mg PO OD` (หยุดเมื่อ `CD4 > 100` [Talaromycosis] / `> 150` [Histoplasmosis] นาน >= 6 เดือน + suppressed VL!)"
+      ],
+      "red_flags": [
+        "**Cryptococcal Meningitis ปวดหัวรุนแรง ตาพร่ามัว/เห็นภาพซ้อน ซึมลง หรือ Bradycardia** -> **Elevated ICP / Brain Herniation!** รีบวัดและเจาะระบาย CSF ลด OP ทันที (ห้ามใช้ Acetazolamide หรือ Mannitol แทนการทำ Therapeutic LP — มีหลักฐานว่าเป็นอันตราย!)",
+        "**PCP ที่มี `PaO2 < 70 mmHg` หรือ `A-a >= 35 mmHg` แต่ไม่ได้เริ่ม Steroid ภายใน 72 ชม.** -> เสี่ยง **Respiratory Failure / ARDS รุนแรงหลังเริ่ม TMP-SMX!** ต้องสั่ง Prednisone/IV Methylprednisolone ทันที!",
+        "**ผื่นแดงลอก มีตุ่มน้ำหรือแผลในปาก/ตาหลังได้ TMP-SMX หรือไข้สูง/อาการทางสมองทรุดหลังรีบเริ่ม ART ใน Cryptococcal Meningitis** -> สงสัย **SJS/TEN** (หยุด TMP-SMX ทันทีและเปลี่ยนเป็น Clindamycin+Primaquine / Pentamidine!) หรือ **CNS IRIS** (ปรึกษา ID STAT!)"
+      ]
+    }
   }
 ]

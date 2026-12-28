@@ -326,6 +326,20 @@
     ],
     "review_highlights": [
       "ขนาดและชนิดยา RSI (Etomidate/Ketamine/Propofol + Succinylcholine/Rocuronium) ตรวจสอบข้อห้าม (เช่น Hyperkalemia/Burn ห้าม Succinylcholine!) และสูตรของแผนก ER/Anes รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/proc-airway-chin-lift-jaw-thrust.webp",
+        "caption": "Manual Airway Opening Maneuvers: (ซ้าย) Head-Tilt / Chin-Lift Maneuver สำหรับผู้ป่วย Non-trauma เพื่อยกโคนลิ้นพ้นผนังคอหอย และ (ขวา) Jaw-Thrust Maneuver โดยดันมุมขากรรไกรล่างขึ้นหน้าโดยไม่แหงนคอ สำหรับผู้ป่วย Trauma ที่ต้องทำ C-Spine Stabilization (Y5/ENT — Upper Airway Obstruction)"
+      },
+      {
+        "src": "/procedures/proc-airway-npa.webp",
+        "caption": "Nasopharyngeal Airway (NPA / Nasal Trumpet): แสดงแนวการสอดผ่าน Nasal cavity ขนานพื้นโพรงจมูกไปยัง Posterior oropharynx หลังโคนลิ้น (ใช้ได้ในผู้ป่วยที่ยังพอมีสติ/มี Gag reflex — ห้ามใช้หากสงสัย Cribriform plate / Basilar skull fracture!) (Y5/ENT — Upper Airway Obstruction)"
+      },
+      {
+        "src": "/procedures/proc-airway-ett-ao.webp",
+        "caption": "Endotracheal Intubation (Definitive Airway — AO Diagram): แสดงตำแหน่งปลายท่อช่วยหายใจ (ETT) ผ่านสายเสียงเข้าสู่หลอดลม (Trachea) โดยมี Cuff เป่าลมปิดผนึกอยู่ใต้ระดับ Vocal cords เพื่อป้องกันการสำลักและช่วยหายใจด้วยแรงดันบวกได้อย่างปลอดภัย (Y5/ENT — Upper Airway Obstruction)"
+      }
     ]
   },
   {
@@ -826,6 +840,16 @@
     ],
     "review_highlights": [
       "ตรวจสอบป้าย Bedside Tracheostomy Sign ของ รพ. (สีเขียว = Tracheostomy มี Upper airway, สีแดง = Laryngectomy ไม่มี Upper airway) และโปรโตคอลการเปลี่ยนท่อครั้งแรกโดยทีม ENT/ศัลย์ (ปกติหลังผ่าตัด >=7 วัน)"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/proc-tracheostomy-anatomy.webp",
+        "caption": "Tracheostomy Anatomy & Cuff Placement: แสดงตำแหน่งการเจาะคอและวาง Tracheostomy tube ชนิดมี Cuff ที่ระดับ Tracheal ring ที่ 2–3 (ดูแล Cuff pressure < 20–25 mmHg, ยึดสายด้วย Umbilical tape, ทำความสะอาด Inner tube สม่ำเสมอ และเฝ้าระวัง Tracheo-innominate fistula หากใส่ต่ำเกินไป!) (Y5/ENT — Upper Airway Obstruction)"
+      },
+      {
+        "src": "/procedures/proc-cricothyroidotomy-anatomy.webp",
+        "caption": "Emergency Surgical Airway Landmark — Cricothyroidotomy: แสดงตำแหน่ง Median cricothyroid ligament (Cricothyroid membrane) อยู่ระหว่างขอบล่าง Thyroid cartilage กับขอบบน Cricoid cartilage (ทางออกสุดท้ายในภาวะ Cannot Intubate, Cannot Oxygenate — ไม่แนะนำในเด็ก < 12 ปี และต้องเปลี่ยนเป็น Tracheostomy หลังผู้ป่วยคงที่) (Y5/ENT — Upper Airway Obstruction)"
+      }
     ]
   },
   {

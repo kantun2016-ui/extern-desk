@@ -1,4 +1,5 @@
-import { Siren, Baby, HeartHandshake, BedDouble, Eye, Stethoscope, Scissors, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
+import { Siren, Baby, HeartHandshake, BedDouble, Eye, Stethoscope, Scissors, Bone, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
+import OrthoSurgicalGuidePanel from './OrthoSurgicalGuidePanel';
 
 const THEME = {
   ER: {
@@ -56,6 +57,14 @@ const THEME = {
     icon: Scissors,
     title: 'ศัลยกรรม (Surgery Ward) — แนวทางอ้างอิง, Pre-op & จุดสำคัญที่ต้องประเมิน',
     cautionTitle: 'Surgical & Perioperative Caution',
+  },
+  ORTHO: {
+    border: 'border-indigo-200',
+    headerBg: 'bg-indigo-50 border-indigo-200 text-indigo-950',
+    badgeBg: 'bg-indigo-600 text-white',
+    icon: Bone,
+    title: 'ออโธปิดิกส์ (Orthopedics) — ท่า Film, Classification, เกณฑ์ผ่าตัด & วิธีวัดมุม/ระยะ',
+    cautionTitle: 'Pediatric & Orthopedic Caution (ข้อควรระวังในเด็กและกระดูก)',
   },
   WARD: {
     border: 'border-teal-200',
@@ -133,6 +142,8 @@ export default function ErQuickWorkupBanner({ protocol }) {
           )}
         </div>
       )}
+
+      {protocol.ortho_guide && <OrthoSurgicalGuidePanel guide={protocol.ortho_guide} />}
 
       {Array.isArray(protocol.pediatric_dose_caution) && protocol.pediatric_dose_caution.length > 0 && (
         <div className="px-4 py-3 bg-amber-50/90 border-t border-amber-200 space-y-1 text-xs">

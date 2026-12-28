@@ -47,6 +47,56 @@
         "Medial malleolus หักเดี่ยว หรือ Medial clear space กว้าง `> 4 mm` โดยไม่มี Fibula หักที่ข้อเท้า -> **คลำ Proximal Fibula และส่ง Film Tibia-Fibula ทันที!** (ห้ามพลาด **Maisonneuve Fracture**!)",
         "พบ Fracture blisters ตึงใส/เลือดคั่งรอบข้อเท้า (มักใน Pilon/Severe ankle fx) -> ห้ามเจาะถุงน้ำและมักต้องใส่ External fixator / รอผิวหนังยุบบวมมี Wrinkle sign ก่อนผ่า ORIF!"
       ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Danis-Weber (ระดับรอยหัก Fibula เทียบ Syndesmosis)",
+          "details": [
+            "Type A (Infrasyndesmotic): รอยหักต่ำกว่าแนวข้อ Tibiotalar — Syndesmosis ปกติ มัก Stable หากไม่มี Medial injury",
+            "Type B (Transsyndesmotic): รอยหักระดับแนวข้อ (พบบ่อยสุด ~60%) — Syndesmosis บาดเจ็บ ~50% ต้องเช็ก MCS / Stress view แยก Stable vs Unstable!",
+            "Type C (Suprasyndesmotic): รอยหักเหนือแนวข้อ (รวม Maisonneuve ที่ Proximal fibula) — Syndesmosis ฉีกขาดเกือบทุกราย = Unstable!"
+          ]
+        },
+        {
+          "name": "Lauge-Hansen (กลไกการบาดเจ็บ — ท่าเท้า + แรงบิด)",
+          "details": [
+            "SER (Supination-External Rotation, พบบ่อยสุด ~40–75%): Stage I (AITFL) -> II (Oblique fibula fx) -> III (PITFL/Post. malleolus) -> IV (Medial malleolus หรือ Deep deltoid tear = Unstable!)",
+            "SAD (Supination-Adduction): Transverse distal fibula -> Vertical medial malleolus fx",
+            "PER (Pronation-External Rotation): Medial injury -> AITFL -> High fibula fx (Weber C / Maisonneuve) -> PITFL",
+            "PAB (Pronation-Abduction): Medial injury -> Syndesmosis -> Comminuted lateral bending fibula fx"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Talar Shift / Mortise Instability: Medial Clear Space (MCS) > 4 mm (หรือกว้างกว่า Superior clear space > 1 mm) หรือ Talar tilt > 2° (ชี้บ่ง Deep deltoid tear / Unstable SER IV)",
+        "Lateral Malleolus Displacement > 2 mm, Fibular shortening (Talocrural angle ต่างข้างปกติ > 2–5°) หรือ Malrotation",
+        "Syndesmotic Instability: Weber Type C / Maisonneuve, Tibiofibular Clear Space > 6 mm, หรือ Tibiofibular Overlap < 1 mm (Mortise) / < 6 mm (AP)",
+        "Bimalleolar / Trimalleolar / Bimalleolar-Equivalent Fracture และ Posterior Malleolus กินผิวข้อ > 25% หรือ Articular step-off > 2 mm หรือมี Posterior talar subluxation",
+        "Open Fracture, Fracture-Dislocation, หรือ Pilon (Tibial Plafond) Fracture ที่มี Articular step-off > 2 mm"
+      ],
+      "measurements": [
+        {
+          "metric": "Medial Clear Space (MCS)",
+          "normal_cutoff": "ปกติ <= 4 mm (และ <= Superior clear space)",
+          "how_to_measure": "บนท่า Mortise (15–20° IR) วัดระยะแนวนอนจากขอบนอกของ Medial malleolus ไปยังขอบในของ Talus ที่ระดับมุมบนของ Talar dome แล้วเทียบกับ Superior tibiotalar clear space (ถ้า MCS > 4 mm หรือกว้างกว่าด้านบน = Deep deltoid tear!)"
+        },
+        {
+          "metric": "Tibiofibular Clear Space (TFCS)",
+          "normal_cutoff": "ปกติ < 6 mm (ทั้ง AP และ Mortise)",
+          "how_to_measure": "วัดระยะแนวนอนที่ความสูง 1 cm เหนือแนวผิวข้อ Tibial plafond จากขอบในของ Fibula ไปยังขอบด้านหลังของร่อง Tibial incisura (แม่นยำสุดในการดู Syndesmosis เพราะเปลี่ยนน้อยตามการหมุนขา)"
+        },
+        {
+          "metric": "Tibiofibular Overlap (TFO)",
+          "normal_cutoff": "AP >= 6 mm | Mortise >= 1 mm",
+          "how_to_measure": "วัดความกว้างส่วนที่ขอบในของ Fibula ซ้อนทับกับขอบนอกของ Anterior tibial tubercle ที่ความสูง 1 cm เหนือแนวผิวข้อ Tibial plafond (ถ้าน้อยกว่าเกณฑ์ = Syndesmotic diastasis!)"
+        },
+        {
+          "metric": "Talocrural Angle & Talar Tilt",
+          "normal_cutoff": "Talocrural 83° ± 4° | Talar tilt < 2°",
+          "how_to_measure": "Talocrural angle: วัดมุมระหว่างเส้นขนาน Tibial plafond กับเส้นเชื่อมปลาย Medial–Lateral malleoli (ต่างจากข้างปกติ > 2–5° = Fibular shortening) | Talar tilt: วัดมุมระหว่างขอบบน Talar dome กับ Tibial plafond บน Mortise (ปกติขนานกัน < 2°)"
+        }
+      ]
     }
   },
   {
@@ -96,6 +146,55 @@
         "กดเจ็บ Anatomical snuffbox แต่ X-ray แรกปกติแล้วไม่ใส่เฝือก -> เสี่ยง **Missed Scaphoid Fracture → AVN / Nonunion / SNAC Wrist!** ต้องใส่ Thumb Spica + นัด Repeat X-ray 10–14 วันหรือทำ MRI!",
         "Volar-displaced fracture (Smith / Volar Barton) หรือ Loss of reduction ที่ 1–2 สัปดาห์ -> ไม่เสถียรในเฝือก ต้องส่ง Ortho พิจารณา ORIF!"
       ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Distal Radius (Eponyms & AO/OTA 23)",
+          "details": [
+            "Colles: Extra-articular + Dorsal tilt/displacement (Dinner fork deformity) | Smith: Volar tilt/displacement (Garden spade — มัก Unstable!)",
+            "Barton (Dorsal / Volar): Intra-articular shear fracture + Radiocarpal subluxation (Unstable ต้อง ORIF!) | Chauffeur: Radial styloid fx",
+            "AO/OTA 23: Type A (Extra-articular), Type B (Partial articular — Barton/Chauffeur), Type C (Complete articular)"
+          ]
+        },
+        {
+          "name": "Scaphoid Fracture (Location & Herbert)",
+          "details": [
+            "Distal Tubercle (~10–20%): เลือดเลี้ยงดี ติดง่าย | Waist (~65–70%): พบบ่อยสุด เสี่ยง Nonunion หากเคลื่อน > 1 mm",
+            "Proximal Pole (~15–20%): เสี่ยง AVN สูงสุด! (เลือดจาก Dorsal carpal branch ของ Radial artery เข้าทาง Distal แบบ Retrograde)",
+            "Herbert: Type A (Stable — Tubercle / Incomplete waist), Type B (Unstable — Distal oblique, Complete waist, Proximal pole, Perilunate)"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Distal Radius — Unacceptable Alignment หลัง Closed Reduction (AAOS / Rockwood): Radial shortening > 3 mm (หรือ Positive ulnar variance เพิ่ม > 2–3 mm)",
+        "Distal Radius — Dorsal tilt > 10° (จากแนว 0°), Intra-articular step-off หรือ gap > 2 mm, หรือ Radial inclination < 15°",
+        "Distal Radius — Unstable Patterns: Volar-displaced (Smith / Volar Barton), Dorsal comminution > 50% width, Loss of reduction ที่ 1–2 สัปดาห์, หรือมี Acute Carpal Tunnel Syndrome",
+        "Scaphoid — Fracture gap / step-off > 1 mm, Proximal pole fracture (แม้เคลื่อนน้อยก็นิยม Headless screw เร็วลดเสี่ยง AVN), หรือ Trans-scaphoid perilunate dislocation",
+        "Scaphoid — Carpal Instability / Humpback: Lateral intrascaphoid angle > 45° หรือ DISI deformity (Scapholunate angle > 60°, Radiolunate angle > 15°)"
+      ],
+      "measurements": [
+        {
+          "metric": "Radial Inclination (PA Wrist)",
+          "normal_cutoff": "ปกติ 22–23° (ยอมรับ >= 15°)",
+          "how_to_measure": "บนท่า PA Wrist ลาก 1) เส้นตั้งฉากกับแกนยาวของ Radius ที่ระดับ Ulnar corner ของ Lunate fossa และ 2) เส้นเชื่อมปลาย Radial styloid มายัง Ulnar corner ของ Distal radius แล้ววัดมุมที่ตัดกัน"
+        },
+        {
+          "metric": "Volar / Palmar Tilt (True Lateral)",
+          "normal_cutoff": "ปกติ 11° volar (ผ่าตัดถ้า Dorsal tilt > 10°)",
+          "how_to_measure": "บนท่า True Lateral Wrist ลาก 1) เส้นตั้งฉากกับแกนยาวของ Radius และ 2) เส้นเชื่อมขอบ Dorsal lip กับ Volar lip ของผิวข้อ Distal radius แล้ววัดมุมเอียงไปฝั่งฝ่ามือ (เอียงไปหลังมือ = Dorsal tilt)"
+        },
+        {
+          "metric": "Radial Height & Ulnar Variance (PA Wrist)",
+          "normal_cutoff": "Height 11–12 mm (สั้นได้ <= 3 mm) | UV 0 ± 2 mm",
+          "how_to_measure": "Radial height: วัดระยะห่างระหว่างเส้นตั้งฉากแกน Radius 2 เส้นที่ระดับปลาย Radial styloid กับระดับ Ulnar corner | Ulnar variance: วัดความสูงต่างระหว่างผิวข้อ Lunate fossa ของ Radius กับผิวข้อหัว Ulna"
+        },
+        {
+          "metric": "Scapholunate (SL) Angle & Gap",
+          "normal_cutoff": "SL angle 30–60° (DISI > 60°) | SL gap <= 3 mm",
+          "how_to_measure": "SL angle (True Lateral): วัดมุมระหว่างแกน Scaphoid (เส้นเชื่อมขอบ Volar proximal–distal pole) กับแกน Lunate (เส้นตั้งฉากกับเส้นเชื่อมปลาย Horn ทั้ง 2 ข้าง) | SL gap (Clenched-fist PA): วัดช่องว่าง Scaphoid–Lunate (> 3 mm = Terry Thomas sign!)"
+        }
+      ]
     }
   },
   {
@@ -144,6 +243,55 @@
         "พบ **Surgical Neck Fracture ร่วมกับ Shoulder Dislocation** -> **ห้ามพยายามดึงปิดเองที่ ER!** เสี่ยงกระชากหัวกระดูกหลุด/บาดเจ็บ Axillary artery → ปรึกษาออโธฯ เข้า OR!",
         "ไหล่หลุดในผู้ป่วยอายุ `> 40 ปี` ที่ยังยกแขนไม่ได้หลังดึงเข้า -> สงสัย **Rotator Cuff Tear** หรือ **Axillary Nerve Injury** (นัด Ortho follow-up 1–2 สัปดาห์ + ประเมิน US/MRI!)"
       ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Proximal Humerus — Neer Classification (1–4 Parts)",
+          "details": [
+            "4 ส่วนทางกายวิภาค: Humeral head (Anatomical neck), Greater tuberosity, Lesser tuberosity, และ Shaft (Surgical neck)",
+            "นับเป็น Part ที่แยกออกเมื่อเคลื่อน > 1 cm หรือเอียง > 45° (ถ้าไม่ถึงเกณฑ์ทั้งหมด = 1-Part ~80% รักษาด้วย Sling!)",
+            "2-Part / 3-Part / 4-Part และ Fracture-Dislocation หรือ Head-Splitting (3–4 part & Anatomical neck เสี่ยง AVN สูง!)"
+          ]
+        },
+        {
+          "name": "AC Joint (Rockwood I–VI) & Clavicle (Allman)",
+          "details": [
+            "Rockwood I (AC sprain ปกติ) | II (AC tear, CC เพิ่ม < 25%) | III (AC+CC tear, CC distance เพิ่ม 25–100%)",
+            "Rockwood IV (Clavicle หลุดไปด้านหลังเข้า Trapezius) | V (CC distance เพิ่ม > 100–300%) | VI (หลุดลงใต้ Coracoid)",
+            "Clavicle Allman: Middle 1/3 (~80%), Distal 1/3 (Neer Type II = CC ligament หลุดจาก Medial fragment = Unstable!), Medial 1/3"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Proximal Humerus: Neer 2-, 3-, 4-Part (เคลื่อน > 1 cm หรือเอียง > 45°), Varus neck-shaft angle < 110–120°, Fracture-Dislocation, หรือ Head-splitting (ผู้สูงอายุ 3–4 part พิจารณา Reverse TSA)",
+        "Greater Tuberosity Fracture: เคลื่อนขึ้นบนหรือไปด้านหลัง > 5 mm (ในคนใช้งานแขนเหนือศีรษะ/นักกีฬาพิจารณาที่ > 3–5 mm เพื่อป้องกัน Subacromial impingement!)",
+        "Shoulder Dislocation: Irreducible, Glenoid Bony Bankart > 20–25% ของความกว้างเบ้า, Engaging/Off-track Hill-Sachs lesion, หรือ Recurrent instability",
+        "Clavicle Fracture: Open fracture / Skin tenting, Neurovascular injury, Floating shoulder, Shortening > 1.5–2 cm หรือ > 100% displacement (ไม่มี cortical contact ในวัยทำงาน), หรือ Distal clavicle Neer Type II",
+        "AC Joint Separation: Rockwood Type IV, V, VI (ส่วน Type III พิจารณาเป็นรายๆ ในผู้ป่วยวัยทำงาน/นักกีฬาที่ใช้แขนเหนือศีรษะ)"
+      ],
+      "measurements": [
+        {
+          "metric": "Neer Displacement & Greater Tuberosity Elevation",
+          "normal_cutoff": "Neer Part: > 1 cm หรือ > 45° | GT > 5 mm",
+          "how_to_measure": "บน True AP (Grashey) + Scapular Y/Axillary วัดระยะห่างระหว่างขอบชิ้นกระดูกที่แยก (mm) และมุมระหว่างแกน Head กับ Shaft; สำหรับ Greater tuberosity วัดระยะที่ยกขึ้นเหนือ/ชิดยอด Humeral head (> 5 mm จะติด Acromion)"
+        },
+        {
+          "metric": "Humeral Neck-Shaft Angle (NSA)",
+          "normal_cutoff": "ปกติ ~130–140° (Varus < 120° = ผิดปกติ)",
+          "how_to_measure": "บน True AP (Grashey) ลาก 1) เส้นตั้งฉากกับแนว Anatomical neck (เส้นเชื่อมขอบบน-ล่างผิวข้อหัวกระดูก) และ 2) เส้นแกนกลาง Humeral shaft แล้ววัดมุมด้านใน (หากล้ม Varus < 110–120° เสี่ยงยกแขนไม่ขึ้นและสกรูทะลุ)"
+        },
+        {
+          "metric": "Coracoclavicular (CC) Distance",
+          "normal_cutoff": "ปกติ 11–13 mm (Type III: +25–100% | Type V: > 100%)",
+          "how_to_measure": "บน Bilateral Clavicle AP / Zanca View (10–15° cephalic tilt) วัดระยะแนวดิ่งจากขอบบนของ Coracoid process ถึงขอบล่างของ Distal clavicle แล้วเทียบเป็นเปอร์เซ็นต์กับไหล่ข้างปกติ!"
+        },
+        {
+          "metric": "Clavicle Shortening & Displacement",
+          "normal_cutoff": "เกณฑ์ผ่าตัด: Shortening > 1.5–2.0 cm หรือ > 100% displacement",
+          "how_to_measure": "วัดความยาวส่วนซ้อนทับ (Overlap) ของปลายกระดูกที่หัก หรือวัดความยาวรวมจาก SC joint ถึง AC joint บน Bilateral AP Clavicle เทียบกับข้างปกติ"
+        }
+      ]
     }
   },
   {
@@ -191,6 +339,57 @@
         "**มือซีด เย็น แข็ง CRT > 3 วินาที และคลำชีพจรไม่ได้ (Pale / Cold Pulseless Hand)** -> **Vascular Emergency!** ปรึกษา **Ortho + Vascular Surgery เข้า OR ทันที!** (ห้ามรอฟิล์มซ้ำหรือรอ CTA!)",
         "พบ **Anterior Antecubital Ecchymosis / Skin Puckering (\"Brachialis Sign\")** -> ปลายกระดูกแทงทะลุกล้ามเนื้อ Brachialis เสี่ยงบาดเจ็บ Brachial artery & Median nerve สูงมาก!",
         "เด็กปวดแขนมากขึ้นเรื่อยๆ ขอยาแก้ปวดถี่ขึ้น (**Increasing analgesic requirement** = 3A's ในเด็ก: Anxiety, Agitation, Analgesic need!) + ปวดเมื่อยืดนิ้ว -> **Forearm Compartment Syndrome!** คลายเฝือกทันทีและเข้า OR Fasciotomy!"
+      ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Pediatric Supracondylar Humerus — Modified Gartland (Extension-type)",
+          "details": [
+            "Type I: Non-displaced (อาจเห็นเพียง Posterior fat pad sign) — ใส่ Long-arm posterior slab/cast 3 สัปดาห์",
+            "Type II: Displaced + Posterior angulation แต่ Posterior cortex ยังติดกัน (IIA ไม่หมุน / IIB มี Rotation หรือ Medial comminution)",
+            "Type III: Completely displaced ไม่มี cortical contact (เสี่ยง AIN & Brachial artery injury สูงมาก!)",
+            "Type IV: Multidirectional instability (Periosteum ฉีกทั้งหน้า-หลัง มักพบขณะจัดกระดูกใน OR)"
+          ]
+        },
+        {
+          "name": "Adult Radial Head — Mason Classification (Type I–IV)",
+          "details": [
+            "Type I: Non-displaced หรือเคลื่อน < 2 mm และไม่มี Mechanical block — รักษาแบบ Conservative + Early ROM",
+            "Type II: Partial articular เคลื่อน >= 2 mm หรือมี Mechanical block ต่อการคว่ำ-หงายแขน (Pronation/Supination)",
+            "Type III: Comminuted entire radial head (ไม่เหมาะยึดสกรู — พิจารณา Arthroplasty/Excision)",
+            "Type IV: Radial head fracture ร่วมกับ Elbow dislocation (เช็ก Terrible Triad!)"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Pediatric Supracondylar: Gartland Type II (โดยเฉพาะ IIB / Anterior humeral line ไม่ผ่าน Capitellum / Varus malalignment), Type III, Type IV, และ Flexion-type → CRPP (Closed Reduction & Percutaneous K-wire Pinning)",
+        "Vascular / Open / Compartment Emergency: Pale/Cold Pulseless Hand (OR + Vascular STAT), Open fracture, หรือ Forearm Compartment Syndrome",
+        "Pediatric Lateral Condyle Fx (Salter-Harris IV): เคลื่อน > 2 mm → ORIF (ป้องกัน Nonunion และ Cubitus valgus + Tardy ulnar nerve palsy!)",
+        "Adult Radial Head: Mason Type II ที่เคลื่อน >= 2 mm หรือกินผิวข้อ > 30% หรือมี Mechanical block (หลังเจาะเลือดและฉีดยาชาเข้าข้อ), Mason Type III–IV, และ Terrible Triad",
+        "Olecranon Fracture: Intra-articular step-off / gap > 2 mm หรือ Loss of active elbow extension (เหยียดศอกต้านแรงโน้มถ่วงไม่ได้)"
+      ],
+      "measurements": [
+        {
+          "metric": "Anterior Humeral Line (True Lateral Elbow)",
+          "normal_cutoff": "ปกติ: ลากผ่าน Middle 1/3 ของ Capitellum",
+          "how_to_measure": "บน True Lateral (งอศอก 90° นิ้วโป้งชี้ขึ้น) ลากเส้นตรงแนบตามขอบหน้า (Anterior cortex) ของ Distal humerus ลงไปตัด Capitellum — หากเส้นผ่านเพียง Anterior 1/3 หรือไม่โดน Capitellum เลย = Extension-type Supracondylar fx!"
+        },
+        {
+          "metric": "Radiocapitellar Line (ทุกท่า: AP, Lat, Oblique)",
+          "normal_cutoff": "ปกติ: ผ่ากลางจุดศูนย์กลาง Capitellum ทุก View!",
+          "how_to_measure": "ลากเส้นตรงตามแกนกลางของ Radial neck & shaft ยืดออกไปด้านหัวไหล่ — ต้องพุ่งเข้าตรงกลาง Capitellum เสมอในทุกท่า (หากเบี่ยงออก = Radial Head Dislocation / Monteggia Fracture!)"
+        },
+        {
+          "metric": "Baumann Angle (AP Elbow — เด็ก)",
+          "normal_cutoff": "ปกติ 64–81° (ต่างจากข้างปกติ < 5°)",
+          "how_to_measure": "บน True AP Elbow ลาก 1) เส้นตามแกนยาวของ Humeral shaft (หรือเส้นตั้งฉากกับแกนนี้) และ 2) เส้นตามแนว Capitellar growth plate (Lateral condylar physis) วัดมุมตัดกัน — ถ้ามุมเพิ่ม > 81° (หรือเพิ่มขึ้นเทียบข้างปกติ) = Cubitus Varus ต้องแก้ก่อนปัก K-wire!"
+        },
+        {
+          "metric": "Carrying Angle (AP Elbow เหยียดตรง)",
+          "normal_cutoff": "ปกติ Valgus 5–15° (ชาย ~5–10°, หญิง ~10–15°)",
+          "how_to_measure": "บน AP Elbow ท่าเหยียดศอกตรงหงายมือ วัดมุมระหว่างแกนยาวของ Humerus กับแกนยาวของ Ulna — ใช้ประเมินและติดตามภาวะ Cubitus Varus (Gunstock deformity) หลังกระดูกติด"
+        }
       ]
     }
   },
@@ -242,6 +441,54 @@
         "**Knee Dislocation** (เข่าหลุดหรือเอ็นฉีกขาดหลายเส้น) -> เสี่ยง **Popliteal Artery Injury สูงถึง 20–40%!** ต้องตรวจ ABI + CTA STAT!",
         "ปัสสาวะสีดำ/โค้ก, **CPK พุ่งสูงมาก**, K+ สูง -> **Rhabdomyolysis + Hyperkalemia + AKI!** ให้ Aggressive 0.9% NaCl + ECG monitor STAT!"
       ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Tibial Plateau — Schatzker Classification (Type I–VI)",
+          "details": [
+            "Type I: Pure lateral split (อายุน้อย) | Type II: Lateral split + Depression (พบบ่อยสุด!) | Type III: Pure central lateral depression (ผู้สูงอายุกระดูกพรุน)",
+            "Type IV: Medial plateau fx (High-energy, เสี่ยง Popliteal artery & Peroneal nerve — Fracture-dislocation equivalent!)",
+            "Type V: Bicondylar (ทั้ง Lateral + Medial) | Type VI: Bicondylar + Metaphyseal-diaphyseal dissociation (เสี่ยง ACS สูงมาก!)"
+          ]
+        },
+        {
+          "name": "Soft-Tissue Injury (Tscherne Closed) & Open (Gustilo-Anderson)",
+          "details": [
+            "Tscherne C0 (ไม่ช้ำ), C1 (ถลอกตื้น), C2 (ถลอกลึก/บวมตึง/Fracture blisters — เสี่ยง ACS สูง!), C3 (บดขยี้รุนแรง/Degloving/Vascular injury หรือ ACS แล้ว!)",
+            "Gustilo: I (< 1 cm สะอาด), II (1–10 cm), IIIA (> 10 cm / High-energy ปิดเนื้อเยื่อได้), IIIB (ต้อง Flap), IIIC (Arterial injury ต้องซ่อมหลอดเลือด!)"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Acute Compartment Syndrome (ACS): คลินิกชัดเจน (Pain out of proportion + Pain on passive stretch + Tense compartment) หรือ ΔP <= 30 mmHg → Emergency 4-Compartment Fasciotomy STAT (< 6 ชม.)!",
+        "Tibial Shaft Fracture — Unacceptable Alignment (Rockwood / Sarmiento): Varus / Valgus > 5° (AP), Anterior / Posterior angulation > 10° (Lateral), Shortening > 1–1.5 cm, Malrotation > 5–10°, หรือ Cortical apposition < 50% → IMN / Ex-Fix",
+        "Tibial Shaft — Open fracture, Segmental / Unstable comminuted fracture, Floating knee, หรือไม่สามารถคุมแนวกระดูกในเฝือกได้",
+        "Tibial Plateau Fracture: Articular step-off / Joint depression > 2–3 mm (หรือ > 3–5 mm ตามตำแหน่งรับน้ำหนัก), Condylar widening > 5 mm, Varus/Valgus instability > 10° ในท่าเหยียดเข่า, หรือ Schatzker IV, V, VI (มักใส่ Spanning Ex-Fix รอยุบบวมก่อน ORIF)",
+        "Patella Fracture: Articular step-off > 2 mm, Fracture gap > 3 mm, หรือ Loss of active knee extension (ยกขาตรงไม่ขึ้น)"
+      ],
+      "measurements": [
+        {
+          "metric": "Compartment Delta Pressure (ΔP)",
+          "normal_cutoff": "เกณฑ์ Fasciotomy STAT: ΔP <= 30 mmHg",
+          "how_to_measure": "คำนวณ ΔP = Diastolic BP (DBP) − Intramuscular Compartment Pressure โดยใช้เข็มวัดความดัน (Stryker / Slit catheter) เจาะภายใน 5 cm จากแนวกระดูกหัก ตรวจครบทุกช่อง (ที่น่องมี 4 ช่อง: Anterior, Lateral, Superficial & Deep Posterior — Anterior พบบ่อยสุด!)"
+        },
+        {
+          "metric": "Tibial Shaft Angulation (AP & Lateral)",
+          "normal_cutoff": "AP (Varus/Valgus) <= 5° | Lat <= 10° | สั้น <= 1–1.5 cm",
+          "how_to_measure": "บน Full-Length Tibia AP และ Lateral ลากเส้นแกนกลาง (Mid-diaphyseal axis) ของท่อนบนและท่อนล่างให้ตัดกัน แล้ววัดมุมเอียง Varus/Valgus (บน AP) และ Apex anterior/posterior (บน Lateral) พร้อมวัดระยะซ้อนทับ (Shortening)"
+        },
+        {
+          "metric": "Tibial Plateau Depression & Condylar Widening",
+          "normal_cutoff": "Depression <= 2–3 mm | Widening <= 5 mm",
+          "how_to_measure": "Joint depression: ลากเส้นระดับผิวข้อปกติของ Plateau แล้ววัดแนวดิ่งลงไปยังจุดที่ยุบตัวลึกที่สุด (แม่นยำสุดบน CT Coronal/Sagittal!) | Condylar widening: วัดระยะที่ขอบนอก Tibial plateau ยื่นออกเกินขอบนอก Lateral femoral condyle (> 5 mm = ผ่าตัด!)"
+        },
+        {
+          "metric": "Posterior Tibial Slope (True Lateral Knee)",
+          "normal_cutoff": "ปกติ ~7–10° (range 5–12°)",
+          "how_to_measure": "บน True Lateral Knee ลาก 1) เส้นตั้งฉากกับแกนยาว Proximal tibial shaft และ 2) เส้นระนาบผิวข้อ Tibial plateau วัดมุมที่ลาดเอียงไปด้านหลัง — ใช้ประเมินการยุบตัวด้านหลังและเช็ก Post-op reduction"
+        }
+      ]
     }
   },
   {
@@ -292,6 +539,54 @@
         "ซึมลง สับสน กระสับกระส่ายเฉียบพลัน หรือ **SpO2 ตก + หายใจเร็ว + ผื่นจุดเลือดออก (Petechiae)** -> คัดกรอง **Delirium**, **Pulmonary Embolism (PE)** และ **Fat Embolism Syndrome (FES)** ทันที!",
         "Hct ลดลงมาก > 2–3 g/dL หรือ Hypotension ใน Intertrochanteric/Subtrochanteric fracture -> **Hidden Blood Loss ปริมาณมาก!** Resuscitate + จองเลือด STAT!",
         "ผู้สูงอายุหกล้มปวดสะโพกเดินลงน้ำหนักไม่ได้ แต่ X-ray แรกดูปกติ -> **ห้ามปล่อยกลับโดยไม่ประเมินซ้ำ!** สงสัย **Occult Femoral Neck Fracture** ส่ง **MRI Hip**!"
+      ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Femoral Neck (Intracapsular) — Garden & Pauwels",
+          "details": [
+            "Garden I (Incomplete / Valgus impacted), Garden II (Complete nondisplaced — Trabeculae ตรง)",
+            "Garden III (Complete, Partially displaced / Varus), Garden IV (Completely displaced — เสี่ยง AVN สูงสุด!)",
+            "Pauwels (มุมความชันแนวหักเทียบแนวราบ — ชี้บ่ง Shear force): Type I (< 30°), Type II (30–50°), Type III (> 50° — แรงเฉือนสูงมาก เสี่ยง Nonunion!)"
+          ]
+        },
+        {
+          "name": "Intertrochanteric (Extracapsular) — AO/OTA 31A / Evans",
+          "details": [
+            "Stable (31A1): รอยหัก 2 ชิ้น Posteromedial cortex (Lesser trochanter) และ Lateral wall แข็งแรงดี",
+            "Unstable (31A2–A3): Posteromedial comminution, Lateral wall thickness < 20.5 mm, Reverse obliquity (31A3), หรือ Subtrochanteric extension!"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "ผู้ใหญ่เกือบทุกรายเป็น Surgical Indication (เป้าหมายผ่าตัดภายใน 24–48 ชม. — AAOS Strong Recommendation) เพื่อลดอัตราตายและให้ลงน้ำหนักเดินทันที!",
+        "Femoral Neck — Nondisplaced (Garden I–II): In-situ Cannulated Screws / DHS (แต่ในผู้สูงอายุ > 70–75 ปี ที่ Posterior tilt > 20° หรือกระดูกพรุนมาก พิจารณา Hemiarthroplasty เลยเพื่อลด Reoperation!)",
+        "Femoral Neck — Displaced (Garden III–IV): ผู้สูงอายุ (>= 65 ปี) → Hemiarthroplasty (Bipolar) หรือ Total Hip Arthroplasty (THA ในราย Active ดี ไม่มี Dementia) | อายุน้อย (< 60 ปี) → Urgent Anatomic ORIF/CRIF (Pauwels Type III > 50° เลือก Fixed-angle เช่น DHS/FNS ต้านแรงเฉือน!)",
+        "Intertrochanteric Fracture: Stable (31A1) → DHS หรือ Cephalomedullary Nail (PFNA) | Unstable (31A2–A3, Reverse oblique, Lateral wall < 20.5 mm, Subtrochanteric) → Cephalomedullary Nail (PFNA / Gamma Nail) เท่านั้น!",
+        "Post-op Reduction & Fixation Target: Tip-Apex Distance (TAD) < 25 mm และไม่ยอมรับ Varus malreduction (Neck-shaft angle ต้องไม่ตกต่ำกว่าข้างปกติ)"
+      ],
+      "measurements": [
+        {
+          "metric": "Shenton's Line (Pelvis AP 15° IR)",
+          "normal_cutoff": "ปกติ: เส้นโค้งต่อเนื่องเรียบเนียน (Smooth continuous arc)",
+          "how_to_measure": "บน Pelvis AP (หมุนเท้าเข้าใน 15° IR) ลากเส้นโค้งตามขอบบนของ Obturator foramen ต่อเนื่องไปยังขอบล่างของ Femoral neck — หากเส้นหักขั้นบันไดหรือขาดช่วง = Femoral neck fracture หรือ Hip dislocation!"
+        },
+        {
+          "metric": "Neck-Shaft Angle (NSA) (Pelvis AP 15° IR)",
+          "normal_cutoff": "ปกติ 125–135° (Varus < 120° | Valgus > 140°)",
+          "how_to_measure": "บน Pelvis AP (15° IR เพื่อแก้ Anteversion) ลากเส้นแกนกลางของ Femoral neck ตัดกับเส้นแกนกลางของ Femoral shaft แล้ววัดมุมด้านใน เทียบกับสะโพกข้างปกติ (Varus collapse = Displaced!)"
+        },
+        {
+          "metric": "Pauwels Angle (Pelvis AP — Femoral Neck Fx)",
+          "normal_cutoff": "Type I < 30° | Type II 30–50° | Type III > 50°",
+          "how_to_measure": "ลาก 1) เส้นแนวระดับ (Horizontal line) เชื่อมขอบล่างของ Ischial tuberosities หรือ Teardrops ทั้งสองข้าง และ 2) เส้นตามแนวรอยหักของ Femoral neck แล้ววัดมุมที่ตัดกัน (มุม > 50° = Shear force สูง ต้องใช้ Fixed-angle fixation!)"
+        },
+        {
+          "metric": "Garden Alignment Index & Tip-Apex Distance (TAD)",
+          "normal_cutoff": "Garden AP 160° / Lat 180° | Post-op TAD < 25 mm",
+          "how_to_measure": "Garden Index: วัดมุมแนว Primary compressive trabeculae กับขอบ Medial femoral cortex (ปกติ 160° AP / 180° Lat; ยอมรับ 155–180°) | TAD (ฟิล์ม Post-op DHS/PFNA): บวกระยะจากปลาย Screw/Blade ถึงจุดกึ่งกลาง Apex ของหัวกระดูกบนท่า AP + Lateral ต้อง < 25 mm เพื่อป้องกัน Cut-out!"
+        }
       ]
     }
   }

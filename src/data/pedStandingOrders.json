@@ -1212,5 +1212,57 @@
         "**Catecholamine-Resistant Shock** -> คัดกรองภาวะแก้ได้ทันที (**Pericardial effusion/Tamponade, Tension pneumothorax, Intra-abdominal hypertension, Hypocalcemia, Hypoglycemia, Adrenal insufficiency**) และพิจารณา **ECMO/PICU**!"
       ]
     }
+  },
+  {
+    "id": "ped-neonatal-hie",
+    "setting": "NEONATE",
+    "triage_hint": "NEONATE (NICU) — Birth Asphyxia / HIE (< 6 hr Cooling Window!)",
+    "title": "Birth Asphyxia, Neonatal HIE & Therapeutic Hypothermia",
+    "subtitle": "ภาวะขาดออกซิเจนแรกเกิดและสมองขาดเลือด (HIE): ประเมิน Modified Sarnat, เกณฑ์ลดอุณหภูมิ (Cooling < 6 ชม.), จำกัดสารน้ำ 40–60 mL/kg/d และคุมชัก",
+    "evidence_basis": "AAP / ILCOR Therapeutic Hypothermia & Neonatal HIE Guidelines + Avery’s Diseases of the Newborn 11e (2024) + Fanaroff & Martin’s Neonatal-Perinatal Medicine",
+    "source_note": "Y4/PED/LECTURE/NB/-L asphyxia.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เกณฑ์สงสัย Perinatal Asphyxia: **Apgar <= 6 ที่ 5 นาที**, **Cord/Arterial Blood Gas pH < 7.0** หรือ **Base Deficit >= 12–16 mmol/L** (ต้องทำ Neurologic exam ประเมิน **Modified Sarnat Staging** ทันที!)",
+      "**Golden Window < 6 ชั่วโมงหลังเกิด!** หากเข้าเกณฑ์ **Moderate-to-Severe HIE** ต้องตัดสินใจเริ่ม **Therapeutic Hypothermia (Whole-body cooling 33.5°C)** หรือรีบส่งต่อ NICU ที่มีเครื่อง Cooling โดยปิด Radiant warmer ระหว่างประสานงาน (**ห้ามปล่อยให้ Hyperthermia เด็ดขาด!**)",
+      "คัดกรอง **Multiorgan Dysfunction** ที่พบร่วมเสมอ: ATN/SIADH (Oliguria/Hyponatremia), Myocardial ischemia/Hypotension, Coagulopathy/Thrombocytopenia, Elevated LFT และเสี่ยง NEC (ต้อง NPO!)"
+    ],
+    "key_labs": [
+      "Cord / Neonatal Arterial Blood Gas + Lactate (ภายใน 1 ชม. แรก), DTX q1–2h (ป้องกัน Hypoglycemia < 45–50 mg/dL และ Hyperglycemia!)",
+      "CBC, Coagulogram (PT/PTT/INR, Fibrinogen), BUN/Cr, Elyte, Ca/Mg, LFT (AST/ALT), Troponin/CK-MB (หากมี Shock/Myocardial injury)",
+      "aEEG / Continuous EEG Monitoring (คัดกรอง Subclinical seizures!), Cranial Ultrasound (ดู Cerebral edema / Slit-like ventricles) และ **MRI Brain + MRS** (วันที่ 4–10 หลังเกิดเพื่อพยากรณ์โรค)"
+    ],
+    "review_highlights": [
+      "ข้อแตกต่างเกณฑ์อายุครรภ์ทำ **Therapeutic Hypothermia**: แนวทางมาตรฐาน **AAP / NICHD** กำหนด **GA >= 36 สัปดาห์** (และ BW >= 1,800–2,000 g, อายุ <= 6 ชม.) ขณะที่สไลด์สอนบางแห่งระบุ **GA >= 34 สัปดาห์ (Late preterm)** — ให้ตรวจสอบ Protocol ของ NICU โรงพยาบาลและปรึกษา Neonatologist ทันที!",
+      "ตรวจสอบสูตร **First-line & Second-line Anticonvulsant** ใน Neonatal Seizures (Phenobarbital 20 mg/kg IV loading เป็น First-line มาตรฐาน vs Levetiracetam/Phenytoin ตามความพร้อมของ รพ.) และแนวทาง **Fluid Restriction (40–60 mL/kg/day)**!"
+    ],
+    "categories": {
+      "monitoring": [
+        "ประเมินและบันทึก **Modified Sarnat Staging** (Level of consciousness, Activity, Posture, Tone, Primitive reflexes, Autonomic) ซ้ำทุก 1–2 ชม. ใน 6 ชม. แรก",
+        "Continuous ECG, SpO2 (หลีกเลี่ยง Hyperoxia! เป้า PaO2 50–100 mmHg), NIBP/A-line, Core Rectal/Esophageal Temp (เป้า **33.5°C [33–34°C] นาน 72 ชม.** หาก Cooling แล้วค่อยๆ Rewarm **0.2–0.5°C/hr** จนถึง 36.5°C!)",
+        "Strict I/O (เฝ้าระวัง Oliguria < 1 mL/kg/hr จาก ATN/SIADH) + Continuous aEEG/EEG เฝ้าระวังชัก (ทั้ง Clinical & Electrographic seizures!)"
+      ],
+      "investigations": [
+        "STAT Blood Gas + Lactate (within 1 hr), DTX, CBC, Coagulogram, BUN/Cr, Elyte, Ca/Mg, LFT",
+        "Hemoculture x 1–2 (หากสงสัย Sepsis ร่วมด้วยก่อนให้ Empirical ATB) + Echocardiography (ประเมิน Myocardial dysfunction / PPHN ในราย Hypotension)",
+        "Cranial Ultrasound (Bedside day 1–2 เพื่อแยก Intracranial hemorrhage) + **MRI/MRS Brain** หลังจบ Cooling (วันที่ 4–10) + Consult Neonatologist STAT"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** (ลดความเสี่ยง NEC จาก Mesenteric hypoperfusion — ค่อยๆ เริ่ม Trophic feeding เมื่อ Hemodynamics & GI ปกติหรือหลังจบ Cooling ตามดุลยพินิจแพทย์)",
+        "**จำกัดสารน้ำ (Fluid Restriction) เริ่ม 40–60 mL/kg/day** ด้วย **10% Dextrose in Water** (ปรับ GIR 4–6 mg/kg/min รักษาระดับน้ำตาล 50–120 mg/dL; หลีกเลี่ยง KCl จนกว่าจะมีปัสสาวะออกดีและ Cr ปกติ!)",
+        "**Ventilation Strategy**: รักษา Normocapnia (**PaCO2 35–45 mmHg** — ห้าม Hyperventilate เพราะทำให้ Cerebral vasoconstriction สมองขาดเลือดเพิ่ม!) และหลีกเลี่ยง Hyperoxia (PaO2 50–100 mmHg)"
+      ],
+      "medications": [
+        "**Neonatal Seizure Control (First-line)**: **Phenobarbital 20 mg/kg IV** ช้าๆ ใน 15–20 นาที (ให้ซ้ำได้อีก 10–20 mg/kg หากยังไม่หยุดชัก รวม max 40 mg/kg; Maintenance 3–5 mg/kg/day) | Second-line: **Levetiracetam 40–60 mg/kg IV** หรือ **Phenytoin 20 mg/kg IV** ช้าๆ ภายใต้ ECG monitor",
+        "**Hemodynamic Support (หาก Hypotension)**: ประเมิน Volume depletion vs Myocardial dysfunction — ให้ **0.9% NaCl 10 mL/kg IV** (หรือ PRC 10–15 mL/kg หากเสียเลือด/Anemia) ± Inotrope (**Dopamine / Dobutamine / Epinephrine** ตามผล Echo)",
+        "**Sedation ระหว่าง Therapeutic Hypothermia**: พิจารณา Low-dose **Morphine / Fentanyl** ตาม NICU protocol เพื่อลด Shivering และ Stress response | **Empirical ATB** (Ampicillin + Gentamicin ปรับช่วงเวลาในราย AKI!) เฉพาะเมื่อแยก Early-onset sepsis ไม่ได้"
+      ],
+      "red_flags": [
+        "**Moderate-to-Severe HIE ภายใน 6 ชม. แรก** -> ทุกนาทีมีค่าต่อเซลล์สมอง! **ห้ามปล่อยให้ทารกตัวร้อน (Hyperthermia)** ปิด Radiant warmer และรีบประสานส่งต่อ/เริ่ม Therapeutic Hypothermia ทันที!",
+        "**Hyperventilation (PaCO2 < 30–35 mmHg) หรือ Hypoglycemia (< 45 mg/dL)** -> ซ้ำเติม Secondary Brain Injury อย่างรุนแรง ต้องเช็ก Blood gas และ DTX สม่ำเสมอ!",
+        "**Oliguria / Anuria + Hyponatremia (Na < 130)** -> สงสัย **ATN หรือ SIADH** ต้องจำกัดน้ำเคร่งครัด งดเติม K+ และปรับขนาดยาที่ขับทางไต (เช่น Gentamicin) ทันที!"
+      ]
+    }
   }
 ]

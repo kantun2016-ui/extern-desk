@@ -556,6 +556,20 @@
     ],
     "review_highlights": [
       "AAO-HNS 2020 แนะนำพิจารณา Absorbable packing ในผู้ป่วยที่มี Bleeding disorder/กิน Anticoagulant และเน้นให้ชั่งน้ำหนักความเสี่ยงเรื่อง Prophylactic ATB — ยืนยันสูตรยาปฏิชีวนะกัน TSS (เช่น Amox-Clav / Cephalexin) และระยะเวลาเอา Pack ออก (48 ชม. vs 72 ชม.) ของแผนก ENT รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-ent-epistaxis-compression.webp",
+        "caption": "การกดห้ามเลือดเบื้องต้น (Digital Compression): กดบีบบริเวณส่วนล่าง 1/3 ของจมูก (ส่วนกระดูกอ่อน/ปีกจมูกเหนือ Kiesselbach plexus) แน่นต่อเนื่องอย่างน้อย 5–15 นาที พร้อมให้ผู้ป่วยก้มศีรษะมาด้านหน้าเล็กน้อยเพื่อป้องกันเลือดไหลลงคอ (AAO-HNS Epistaxis CPG / Y5/ENT 2026)"
+      },
+      {
+        "src": "/procedures/mdcu-ent-anterior-packing.webp",
+        "caption": "เทคนิค Anterior Nasal Packing ด้วย Roll Gauze (หรือ Finger Cot / PVA Sponge): ใช้ Bayonet forceps จับผ้าก๊อซชุบ Antibiotic ointment พับเรียงเป็นชั้นๆ จากพื้นจมูก (Nasal floor) ด้านหลังมาด้านหน้าแบบหีบเพลง (Accordion layers) จนแน่นเต็มโพรงจมูก และตรวจ Oropharynx ยืนยันว่าไม่มีเลือดไหลลงคอต่อ"
+      },
+      {
+        "src": "/procedures/mdcu-ent-posterior-balloon.webp",
+        "caption": "อุปกรณ์ Posterior Nasal Packing แบบ Low-Pressure Double Nasal Balloon Catheter (มีบอลลูนหลังสำหรับ Nasopharynx 10–30 mL และบอลลูนหน้าสำหรับโพรงจมูก): ลดการบาดเจ็บของเยื่อบุจมูกเมื่อเทียบกับ Classic gauze packing — หลังใส่ Posterior packing ต้อง Admit ทุกราย, หนุนหัวสูง 30–45°, เฝ้าระวัง Hypoxia และให้ ATB ป้องกัน Toxic Shock Syndrome"
+      }
     ]
   },
   {

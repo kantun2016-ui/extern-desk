@@ -793,5 +793,32 @@
         "src": "/radiology/surg-simple-pneumothorax-cxr.webp"
       }
     ]
+  },
+  {
+    "id": "surg-urolithiasis-kub-ct-us",
+    "ward": "SURG",
+    "modality": "Non-Contrast CT KUB + IVP + Renal Ultrasound (3 Views)",
+    "diagnosis": "Urolithiasis & Obstructive Hydroureteronephrosis (CT KUB / IVP / Renal US)",
+    "image": "/radiology/surg-urolithiasis-ct-kub.webp",
+    "findings": [
+      "Non-Contrast CT KUB (ภาพที่ 1 — **Gold Standard**, Sensitivity/Specificity > 95%): เห็นก้อนนิ่วทึบขาวชัด (High attenuation — เห็นได้ทั้ง Calcium และ Uric acid stone ที่โปร่งรังสีบนฟิล์มธรรมดา!) ทั้งใน Renal calyx (Coronal, ลูกศร) และ Proximal ureter (Axial) พร้อมดูขนาด (Cutoffs: <= 4–5 mm โอกาสหลุดเองสูง, Distal ureter > 5 mm พิจารณา MET Tamsulosin, > 10 mm มักต้องผ่าตัด URS/ESWL) และ Perinephric fat stranding",
+      "IVP / Excretory Urography (ภาพที่ 2): เห็นก้อนนิ่วอุดกั้นที่ Left mid-ureter ระดับ L4–L5 (ลูกศรขาว) ทำให้เกิด Delayed excretion และ **Left Hydroureteronephrosis** เหนือจุดอุดกั้น (ท่อไตและกรวยไตซ้ายขยายพองชัดเจนเทียบกับข้างขวาปกติ)",
+      "Renal Ultrasound (ภาพที่ 3 — **First-line ในหญิงตั้งครรภ์และเด็ก!**): พบ **Hydronephrosis** (กรวยไตและ Calyces ขยายเป็นโพรงสีดำ Anechoic เชื่อมต่อกัน) ± Acoustic shadowing ของก้อนนิ่วที่ไตหรือ UVJ — หากพบร่วมกับไข้สูง/หนาวสั่น = **Obstructed Pyelonephritis ต้องใส่ DJ Stent / PCN STAT!**"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-Stone.pdf (Dr. Supawit Luangphattarawong, MD; p.26 CT KUB, p.38 IVP, p.39 Renal US)",
+    "images": [
+      {
+        "view": "Non-Contrast CT KUB (Coronal + Axial)",
+        "src": "/radiology/surg-urolithiasis-ct-kub.webp"
+      },
+      {
+        "view": "IVP (Left Ureteric Stone + Hydroureteronephrosis)",
+        "src": "/radiology/surg-urolithiasis-plain-kub.webp"
+      },
+      {
+        "view": "Renal Ultrasound (Hydronephrosis)",
+        "src": "/radiology/surg-urolithiasis-us-hydro.webp"
+      }
+    ]
   }
 ]

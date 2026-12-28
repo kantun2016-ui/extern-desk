@@ -1469,5 +1469,57 @@
         "**ไอเป็นเลือด + เจ็บหน้าอกแบบ Pleuritic chest pain + ไข้ไม่ลงใน Prolonged Neutropenia** -> **Invasive Pulmonary Aspergillosis (IPA — Halo sign บน HRCT)!** ส่ง HRCT Chest + Galactomannan และ Consult ID ทันที!"
       ]
     }
+  },
+  {
+    "id": "urolithiasis-obstructive-uropathy",
+    "setting": "SURG",
+    "triage_hint": "Ward (SURG / Uro) — Renal Colic & Obstructive Pyelonephritis",
+    "title": "Acute Urolithiasis (Renal/Ureteric Colic) & Obstructed Infected Stone",
+    "subtitle": "นิ่วทางเดินปัสสาวะเฉียบพลัน: Non-contrast CT KUB, NSAIDs คุมปวด, MET (Tamsulosin) และเกณฑ์ระบายด่วน (DJ Stent / PCN STAT!)",
+    "evidence_basis": "EAU Guidelines on Urolithiasis (2023–2025) & AUA Surgical/Medical Management of Stones + Schwartz’s Principles of Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-Stone.pdf (Dr. Supawit Luangphattarawong, MD)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คัดกรอง **Urologic Emergency (Obstructed Infected Stone / Urosepsis)** ก่อนเสมอ: **ไข้สูง หนาวสั่น + ปวดเอว/CVA tenderness + นิ่วอุดกั้น** -> ต้องให้ **IV ATB + Urgent Urinary Diversion (Double-J Stent หรือ PCN) STAT!** (ห้ามรอทำ Lithotripsy ขณะติดเชื้อ!)",
+      "เช็ก **ค่าไต (Cr/eGFR), Solitary Kidney, Bilateral Obstruction** และแยก **AAA (Abdominal Aortic Aneurysm)** ในผู้ป่วยสูงอายุ (> 50–60 ปี) ที่มาด้วย Flank pain ครั้งแรก + แยก **Ectopic Pregnancy / Ovarian Torsion** ในหญิงวัยเจริญพันธุ์ (ส่ง UPT!)",
+      "ตรวจ **CrCl / ประวัติ GI bleed / การตั้งครรภ์** ก่อนสั่ง NSAIDs (Diclofenac/Ketorolac) ซึ่งเป็น First-line ลดปวด Ureteric colic!"
+    ],
+    "key_labs": [
+      "UA + Urine Culture (หากมี Pyuria/Bacteriuria/ไข้), CBC, BUN/Cr (เช็ก Obstructive AKI!), Elyte, Serum Ca, Uric acid, UPT (หญิงวัยเจริญพันธุ์), Hemoculture x 2 (หากมีไข้/Sepsis)",
+      "**Non-Contrast CT KUB** (Gold standard — เห็นทั้งนิ่วทึบรังสีและนิ่วโปร่งรังสีอย่าง Uric acid รวมถึงขนาด ตำแหน่ง และระดับ Hydronephrosis)",
+      "**Ultrasound KUB + Plain KUB** (ทางเลือกแรกในหญิงตั้งครรภ์และเด็กเพื่อเลี่ยงรังสี!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Empirical IV Antibiotic** สำหรับ **Obstructive Pyelonephritis / Urosepsis** ตาม Antibiogram โรงพยาบาล (เช่น Ceftriaxone 2 g IV OD หรือ Piperacillin-Tazobactam / Meropenem หากมีประวัติ ESBL / Septic shock) และเกณฑ์ Off-label ใช้ **Tamsulosin (MET)** ในนิ่วท่อไตส่วนปลาย > 5 mm กับศัลยแพทย์ระบบปัสสาวะ!",
+      "ตรวจสอบข้อห้ามการให้ **NSAIDs** เมื่อผู้ป่วยมี **AKI / CKD (eGFR < 30–60)** — ให้เปลี่ยนเป็น **IV Paracetamol / Opioids** แทน!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S q4h (หรือ q1h หากมีไข้/สงสัย Urosepsis) + Pain score และ Strict I/O (เฝ้าระวัง Anuria/Oliguria และ Post-obstructive diuresis หลังใส่ DJ Stent/PCN!)",
+        "กรองปัสสาวะเก็บก้อนนิ่ว (Strain urine) ส่งตรวจ **Stone Analysis (Infrared spectroscopy)** เพื่อวางแผนป้องกันการเป็นซ้ำ",
+        "ติดตาม BUN/Cr และอาการปวด (หากปวดไม่ทุเลา / ไข้ขึ้น / Cr สูงขึ้น -> แจ้ง Urology ทำ Decompression ทันที!)"
+      ],
+      "investigations": [
+        "**Non-Contrast CT KUB** (Gold standard วินิจฉัยขนาด ตำแหน่ง และค่า HU ของนิ่ว) หรือ **US KUB + Plain KUB** (ในหญิงตั้งครรภ์/เด็ก)",
+        "CBC, BUN/Cr, Elyte, Ca, Uric acid, UA, Urine C/S ± Hemoculture x 2 (หากมีไข้) + UPT (หญิงวัยเจริญพันธุ์)",
+        "**Consult Urology STAT** เมื่อมี: 1) Obstructed Infected Stone / Urosepsis, 2) Obstructive AKI / Bilateral obstruction, 3) Solitary/Transplanted kidney, 4) Intractable pain/vomiting หรือ 5) นิ่วขนาด > 10 mm (โอกาสหลุดเองต่ำมาก!)"
+      ],
+      "fluids_diet": [
+        "กรณีต้องเข้าทำหัตถการเร่งด่วน (**DJ Stent / PCN / URS**): **NPO ทันที** + เปิด IV Crystalloid (0.9% NaCl / LRS) หลีกเลี่ยง Forced over-hydration ขณะปวดรุนแรงเพราะเพิ่มแรงดันกรวยไตทำให้ปวดมากขึ้น!",
+        "กรณีรักษาแบบประคับประคอง (Conservative / MET — ไม่มีไข้, ไตปกติ, ปวดคุมได้): ดื่มน้ำให้ได้ **Urine output 2–2.5 L/day**, จำกัดโซเดียมและโปรตีนจากสัตว์, **ไม่จำกัดแคลเซียมจากอาหาร** (ให้รับประทานพอเหมาะเพื่อจับ Oxalate ในลำไส้!), เลี่ยงอาหาร Oxalate สูง (ผักโขม ช็อกโกแลต ถั่ว ชา) และเพิ่มน้ำผลไม้ตระกูลส้ม/มะนาว (Citrate)",
+        "นิ่วกรดยูริก (Uric acid stone — Radiolucent บน Plain KUB): พิจารณา **Urine Alkalinization** ด้วย Potassium Citrate ให้ Urine pH > 5.5 (เป้า 6.2–6.8)"
+      ],
+      "medications": [
+        "**First-line Analgesia (EAU 2023 — ลด Prostaglandin-mediated ureteral spasm)**: **Diclofenac 75 mg IM/IV** หรือ **Ketorolac 15–30 mg IV q6–8h** (*งด/เลี่ยงในผู้ป่วย AKI, CKD, GI bleed, ตั้งครรภ์!*), เสริมด้วย **Paracetamol 1 g IV/PO q6h** หรือ **IV Morphine 2–4 mg / Tramadol 50 mg IV** หากปวดรุนแรงหรือห้ามใช้ NSAIDs ± **Ondansetron 4 mg IV** แก้คลื่นไส้อาเจียน",
+        "**Medical Expulsive Therapy (MET — EAU 2023)**: **Tamsulosin 0.4 mg PO OD hs** (นานสูงสุด 4 สัปดาห์) สำหรับ **Distal ureteral stones > 5 mm (ถึง ~10 mm)** ที่ไม่มีภาวะแทรกซ้อนเพื่อเพิ่มอัตราการหลุดของนิ่วเอง (ระวัง Orthostatic hypotension!)",
+        "**Obstructed Infected Stone / Urosepsis (STAT IV ATB ครอบคลุม Gram-negative + Urgent Decompression!)**: **Ceftriaxone 2 g IV OD** (Uncomplicated community) หรือ **Piperacillin-Tazobactam 4.5 g IV q6h / Meropenem 1 g IV q8h** (หาก Septic shock หรือเสี่ยง ESBL) ร่วมกับ **DJ Stent หรือ PCN ด่วน!**"
+      ],
+      "red_flags": [
+        "**ไข้สูง/หนาวสั่น + นิ่วอุดกั้นท่อไต (Obstructed Pyelonephritis / Pyonephrosis)** -> **Urologic Surgical Emergency!** ยาปฏิชีวนะอย่างเดียวซึมเข้าไตที่อุดตันไม่ได้ ต้อง **Consult Urology ใส่ DJ Stent หรือทำ PCN STAT!**",
+        "**Solitary Kidney / Bilateral Obstruction / Cr พุ่งสูง (Obstructive AKI) / Anuria** -> ข้อห้ามการรักษาแบบประคับประคอง! ต้อง Admit และระบายปัสสาวะด่วน!",
+        "**ผู้ป่วยอายุ > 50–60 ปี ปวดเอวเฉียบพลันครั้งแรก + BP ต่ำ/ซีด/คลำได้ก้อนเต้นในท้อง** -> **Ruptured AAA Mimic!** ห้ามวินิจฉัยว่าเป็นนิ่วจนกว่าจะ Rule out AAA ด้วย Bedside US / CT!"
+      ]
+    }
   }
 ]

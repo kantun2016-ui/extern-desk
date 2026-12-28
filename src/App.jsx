@@ -14,12 +14,15 @@ import Toast from './components/Toast';
 import WardBoardTab from './components/WardBoardTab';
 import HandoverTab from './components/HandoverTab';
 import StandingOrdersTab from './components/StandingOrdersTab';
+import AlgorithmsTab from './components/AlgorithmsTab';
 import ShiftRosterTab from './components/ShiftRosterTab';
 import ProceduresLogTab from './components/ProceduresLogTab';
 import RadiographicLibraryTab from './components/RadiographicLibraryTab';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('ward');
+  const [algoTarget, setAlgoTarget] = useState(null);
+  const [orderTarget, setOrderTarget] = useState(null);
   const [privacyMask, setPrivacyMask] = useLocalStorage(STORAGE_KEYS.PRIVACY_MASK, true);
   const [cases, setCases] = useLocalStorage(STORAGE_KEYS.CASES, INITIAL_CASES);
   const [shifts, setShifts] = useLocalStorage(STORAGE_KEYS.SHIFTS, INITIAL_SHIFTS);
@@ -30,6 +33,16 @@ export default function App() {
     setToast({ message, type });
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(() => setToast(null), 3500);
+  }, []);
+
+  const handleOpenAlgorithm = useCallback((disease, section) => {
+    setAlgoTarget({ disease, section, ts: Date.now() });
+    setActiveTab('algorithms');
+  }, []);
+
+  const handleOpenStandingOrder = useCallback((setting, protocolId) => {
+    setOrderTarget({ setting, protocolId, ts: Date.now() });
+    setActiveTab('orders');
   }, []);
 
   useEffect(() => {
@@ -154,7 +167,17 @@ export default function App() {
             <HandoverTab cases={cases} onToggleTask={handleToggleCaseTask} privacyMask={privacyMask} showToast={showToast} />
           )}
           {activeTab === 'orders' && (
-            <StandingOrdersTab cases={cases} onSendToCase={handleSendOrdersToCase} privacyMask={privacyMask} showToast={showToast} />
+            <StandingOrdersTab
+              cases={cases}
+              onSendToCase={handleSendOrdersToCase}
+              privacyMask={privacyMask}
+              showToast={showToast}
+              initialTarget={orderTarget}
+              onOpenAlgorithm={handleOpenAlgorithm}
+            />
+          )}
+          {activeTab === 'algorithms' && (
+            <AlgorithmsTab initialTarget={algoTarget} onOpenStandingOrder={handleOpenStandingOrder} />
           )}
           {activeTab === 'radiology' && <RadiographicLibraryTab />}
           {activeTab === 'shifts' && (

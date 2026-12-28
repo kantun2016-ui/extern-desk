@@ -49,49 +49,61 @@
   {
     "id": "ped-asthma",
     "setting": "PED",
-    "triage_hint": "Pediatrics • Bronchospasm",
-    "title": "Acute Pediatric Asthma Exacerbation",
-    "subtitle": "SABA +/- Ipratropium, Systemic Steroid & IV MgSO4",
+    "triage_hint": "Pediatrics • GINA 2026 (PRAM & SpO2 92–95%)",
+    "title": "Acute Pediatric Asthma Exacerbation (GINA 2026)",
+    "subtitle": "PRAM Score, pMDI+Spacer SABA/Ipratropium, OCS 3–5d & Step 4 Discharge",
+    "source_note": "GINA 2026 Summary Guide (Children 6–11y: Fig. 8, Fig. 9, Table 4 & 7)",
+    "cpg_verified_date": "2026-12-27",
+    "algorithm_link": {
+      "disease": "asthma",
+      "section": "children"
+    },
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
     "must_check_first": [
-      "ประเมินความรุนแรง (พูดเป็นคำๆ, RR ตามอายุ, Accessory muscle use, Wheezing/Silent chest, SpO2 <92%, HR, PRAM/Pulmonary score)",
-      "ซักประวัติเคยนอน ICU/ใส่ท่อช่วยหายใจ, การใช้ยาพ่นประจำ (ICS) และปัจจัยกระตุ้น (การติดเชื้อไวรัส)"
+      "คัดกรอง Anaphylaxis ร่วมกับ Asthma ก่อนเสมอ — หากมีให้ฉีด Epinephrine IM ทันที!",
+      "ประเมินความรุนแรงด้วย PRAM Score (<18 ปี) ตาม GINA 2026 Fig. 9: Mild (PRAM 1–3, พูดเป็นประโยค, RA SpO2 >=94%, PEF >70%) | Moderate (PRAM 4–7, พูดเป็นวลี, RA SpO2 >=92%, PEF 50–70%) | Severe (PRAM 8–12, พูด/ดื่มไม่ได้, RR >30, RA SpO2 <92%, Silent chest, PEF <50%) | Acutely Life-Threatening (PRAM 11–12, ซึม สับสน เขียว)",
+      "ซักประวัติเคยนอน PICU/ใส่ท่อ, การใช้ยาพ่น ICS ประจำ (ห้ามรักษาด้วย SABA เดี่ยว!), แพ้อาหารยืนยัน และตัวกระตุ้นไวรัส"
     ],
     "key_labs": [
-      "Mild–Moderate: ไม่ต้องส่ง Lab/CXR ทุกราย",
-      "Severe / ไม่ตอบสนอง / มีไข้สูง / เสียงปอดไม่เท่ากัน: CXR (คัดกรอง Pneumonia/Pneumothorax), VBG/Electrolytes (ระวัง Hypokalemia จากพ่น SABA ถี่)"
+      "GINA 2026: ไม่ต้องส่ง CXR หรือ ABG เป็นประจำทุกราย และไม่จ่าย Antibiotic โดยไม่มีข้อบ่งชี้",
+      "Severe / ไม่ตอบสนอง / ไข้สูง / เสียงปอดไม่เท่ากัน: ส่ง CXR (คัดกรอง Pneumonia/Pneumothorax), VBG/Electrolytes (ระวัง Hypokalemia จาก SABA ถี่)"
     ],
     "pediatric_dose_caution": [
-      "Salbutamol Nebulizer: 0.15 mg/kg/dose (min 2.5 mg, max 5 mg) หรือ MDI + Spacer 4–8 puffs พ่น q20min x 3 doses ใน ชม.แรก",
-      "Ipratropium bromide (Moderate–Severe): 250 mcg (<20 kg) หรือ 500 mcg (>=20 kg) พ่นร่วมกับ SABA x 3 doses",
-      "Prednisolone PO 1–2 mg/kg/day (max 40–60 mg/day) นาน 3–5 วัน (หรือ IV Hydrocortisone 4–5 mg/kg q6h / Methylprednisolone 1–2 mg/kg หากกินไม่ได้/อาเจียน)"
+      "GINA 2026 pMDI + Spacer (แนะนำเป็นอันดับแรก ทีละ 1 puff เขย่าก่อนพ่น): Salbutamol 100 mcg/puff — Mild: 4 puffs | Moderate: 4–6 puffs (หรือ 2.5 mg Neb) q20–30 min สูงสุด 3 ครั้ง | Severe: 6–10 puffs (หรือ 5 mg Neb) q20–30 min (เด็กเล็ก <20 kg ใช้ 0.15 mg/kg min 2.5 mg ตามสูตร รพ.)",
+      "Ipratropium bromide (Moderate–Severe): 4 puffs (20 mcg/puff) ผ่าน Spacer ร่วมกับ Salbutamol สูงสุด 3 ครั้ง (หรือ Neb 250 mcg <20 kg / 500 mcg >=20 kg)",
+      "Systemic Steroid (GINA 2026 p.34–35): Prednisolone 1–2 mg/kg/day (max 40 mg/day) กินตอนเช้า นาน 3–5 วัน (ไม่ต้อง taper; ใช้ IV Hydrocortisone 4–5 mg/kg q6h หรือ Methylprednisolone 1–2 mg/kg หากทานไม่ได้/อาเจียน)",
+      "Discharge Controller (6–11 ปี, GINA 2026 Table 4 & 7): ห้ามกลับบ้านด้วย SABA เดี่ยว! ให้ Step 4 เช่น Medium-dose ICS-LABA + Reliever หรือ Low-dose ICS-formoterol MART (Budesonide-formoterol 80/4.5 mcg 1 puff BID + 1 puff PRN, max 8 puffs/24h); นัด F/U 2–5 วัน"
+    ],
+    "quick_reference": [
+      "Target SpO2 = 92–95% (GINA 2026); ทบทวนอาการซ้ำที่ 1 ชม. หลังพ่นยา (PRAM, SpO2, Air entry)",
+      "เกณฑ์จำหน่าย: อาการเข้าเกณฑ์ Mild นาน >=1–2 ชม. หลัง SABA ล่าสุด, RA SpO2 >=92%, PEF >70%, ผู้ปกครองดูแลได้และมี Written Asthma Action Plan"
+    ],
+    "review_highlights": [
+      "ยืนยันขนาดยา Nebulized Salbutamol/Ipratropium สำหรับเด็กเล็ก <6 ปี และเกณฑ์ IV MgSO4 กับแผนกกุมารเวชกรรม รพ. (GINA 2026 Summary Guide ครอบคลุมเด็ก 6–11 ปีและวัยรุ่น/ผู้ใหญ่)"
     ],
     "categories": {
       "monitoring": [
-        "V/S, SpO2 (keep >=94%), Work of breathing และฟังเสียงปอดก่อน-หลังพ่นยาทุกครั้ง"
+        "V/S, SpO2 (Titrate O2 เป้าหมาย 92–95% ตาม GINA 2026), PRAM score, Work of breathing และฟังเสียงปอดก่อน-หลังพ่นยาทุกครั้ง (ประเมินซ้ำที่ 1 ชม.)"
       ],
       "investigations": [
-        "CXR เฉพาะกรณีสงสัย Pneumonia, Pneumothorax, ไข้สูง หรือไม่ตอบสนองต่อการรักษา; VBG/K+ ใน Severe asthma"
+        "ไม่ส่ง CXR/ABG ทุกราย; ส่ง CXR เฉพาะสงสัย Pneumonia/Pneumothorax/ไม่ตอบสนอง และ VBG/K+ ใน Severe asthma"
       ],
       "fluids_diet": [
         "NPO ชั่วคราวหากเหนื่อยมาก; IV maintenance fluid (ระวัง SIADH / Fluid overload ใน Severe asthma)"
       ],
       "medications": [
-        "Salbutamol Nebulizer (0.15 mg/kg, 2.5–5 mg) หรือ MDI+Spacer q20min x 3 doses ใน ชม.แรก",
-        "เพิ่ม Ipratropium bromide พ่นร่วมกันใน Moderate–Severe exacerbation",
-        "Systemic Steroid เร็วที่สุด (ภายใน 1 ชม.): Prednisolone 1–2 mg/kg PO หรือ IV Hydrocortisone/Methylprednisolone",
-        "Severe Refractory Asthma: พิจารณา IV Magnesium Sulfate 25–50 mg/kg (max 2 g) IV drip ใน 20–30 นาที (monitor BP!)"
+        "Salbutamol ผ่าน pMDI + Spacer (Mild 4 puffs | Mod 4–6 puffs | Severe 6–10 puffs; หรือ Neb 2.5–5 mg) ทุก 20–30 นาที สูงสุด 3 ครั้งใน ชม.แรก",
+        "Moderate–Severe: เพิ่ม Ipratropium bromide 4 puffs (20 mcg/puff) ผ่าน Spacer (หรือ Neb 250–500 mcg) ร่วมกับ Salbutamol สูงสุด 3 ครั้ง",
+        "Systemic Steroid (ภายใน 1 ชม. ใน Moderate–Severe): Prednisolone 1–2 mg/kg/day (max 40 mg/day) PO ตอนเช้า นาน 3–5 วัน (หรือ IV หากทานไม่ได้)",
+        "Severe Refractory Asthma: พิจารณา IV Magnesium Sulfate 25–50 mg/kg (max 2 g) IV drip 20–30 นาที (monitor BP! — ยืนยันกับแพทย์)",
+        "ห้ามให้ Sedatives, Oral salbutamol, Theophylline หรือ Fenoterol; ก่อนจำหน่ายเริ่ม/ปรับ ICS controller (Step 4) + Action Plan + นัด F/U ใน 2–5 วัน"
       ],
       "red_flags": [
-        "Silent chest, ซึม/สับสน, หมดแรงหายใจ, SpO2 <90% แม้ได้ O2 และพ่นยา -> เตรียม PICU / HFNC / Intubation ทันที"
+        "PRAM 11–12, Silent chest, ซึม/สับสน/เขียว, หมดแรงหายใจ, SpO2 <92% ไม่ดีขึ้นหลังพ่นยาและ O2 -> ย้าย PICU / HFNC / Intubation ทันที"
       ]
     },
-    "evidence_basis": "Thai Pediatric Asthma CPG 2021 (AAIAT/TPRC) & GINA",
-    "source_note": "Y4/PED/Material/Final-Thai-Pediatric-Asthma-Guideline-2021 & ASTHMA CHILDREN.pdf",
-    "review_highlights": [
-      "ตรวจสอบเกณฑ์เลือก MDI+Spacer vs Nebulizer และขนาด IV MgSO4 (25–50 mg/kg max 2 g) ตามโปรโตคอลกุมารเวชกรรม รพ."
-    ]
+    "evidence_basis": "GINA 2026 Summary Guide (Children 6–11y) & Thai Pediatric Asthma CPG"
   },
   {
     "id": "ped-febrile-seizure",

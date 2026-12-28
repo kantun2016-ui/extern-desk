@@ -114,22 +114,174 @@
   {
     "id": "er-acs",
     "setting": "ER",
-    "triage_hint": "ESI 1–2 (Door-to-EKG <=10m)",
+    "triage_hint": "ESI 1–2 (Door-to-EKG <=10m • Time-Dependent)",
     "title": "Acute Coronary Syndrome (STEMI / NSTEMI)",
-    "subtitle": "EKG <=10 min, Reperfusion & Antithrombotic Draft",
+    "subtitle": "EKG <=10 min, Time-Dependent Reperfusion (<2 hr / <=12 hr / 12–24 hr) & 2025 AHA/ACC",
+    "source_note": "2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS Guideline (MDCU Guidelines/HEART/ACS)",
+    "cpg_verified_date": "2026-12-27",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
+    "onset_prompt": "ติ๊กเลือกกลุ่มอาการและช่วงเวลา Onset / Reperfusion (ACS — 2025 AHA/ACC)",
     "must_check_first": [
-      "ทำ 12-lead EKG ภายใน 10 นาที (+ V3R–V4R, V7–V9 หากเป็น Inferior STEMI)",
-      "ซักเวลาเริ่มเจ็บอก, Killip class และคัดกรองข้อห้ามของ Nitrate / Anticoagulant / Fibrinolysis"
+      "ทำ 12-lead EKG ภายใน 10 นาที (+ V3R–V4R, V7–V9 หากเป็น Inferior STEMI) และซักเวลาเริ่มเจ็บอก (Symptom Onset) ชัดเจน",
+      "ประเมิน Killip class, Hemodynamic/Electrical stability และคัดกรองข้อห้าม Nitrate / Anticoagulant / Fibrinolysis (ห้ามใช้ Prasugrel หากมีประวัติ Stroke/TIA!)",
+      "แต่ละ 30 นาทีที่ Primary PCI ล่าช้าใน STEMI เพิ่มความเสี่ยงการเสียชีวิตที่ 1 ปีถึง 7.5% — ห้ามรอผล Troponin หรือ CXR จน Reperfusion ล่าช้า!"
     ],
     "key_labs": [
-      "12-lead EKG stat & serial + High-sensitivity Troponin (0 & 1–3 hr)",
-      "CBC, BUN, Cr, Electrolytes (K+, Mg2+), Coagulogram, DTX, Portable CXR (ห้ามรอ CXR จน PCI ล่าช้า)"
+      "12-lead EKG stat & serial + High-sensitivity Troponin (0 & 1–3 hr — ห้ามรอผล Troponin ใน STEMI!)",
+      "CBC, BUN, Cr, Electrolytes (K+, Mg2+), Coagulogram, DTX, Lipid profile, Portable CXR (ไม่ทำให้ PCI ล่าช้า)"
     ],
     "pediatric_dose_caution": [
       "ภาวะ ACS พบได้น้อยมากในเด็ก — หากเด็กเจ็บอก/EKG ผิดปกติ ให้คิดถึง Myocarditis, Kawasaki coronary aneurysm หรือ Anomalous coronary artery",
       "ห้ามให้ยาละลายลิ่มเลือดหรือขนาดยาผู้ใหญ่โดยไม่ปรึกษากุมารแพทย์โรคหัวใจ; ระวัง Reye syndrome หากให้ Aspirin ในเด็กที่ติดเชื้อไวรัส"
+    ],
+    "review_highlights": [
+      "ยืนยันสูตร P2Y12 loading (Ticagrelor / Prasugrel / Clopidogrel) และ Fibrinolytic (Tenecteplase / Alteplase / Streptokinase) + ขนาด IV UFH/Enoxaparin ตามบัญชียาและ STEMI Fast Track ของ รพ."
+    ],
+    "onset_windows": [
+      {
+        "id": "acs-stemi-pci-lt2h",
+        "label": "STEMI <= 12 ชม. (ถึง PCI < 2 ชม.)",
+        "badge": "Primary PCI ทันที (Class 1)",
+        "tone": "rose",
+        "target_time": "FMC-to-Device < 90m (ส่งต่อ < 120m / < 2 ชม.)",
+        "strategy": "Activate STEMI Fast Track -> Primary PCI ทันที (Radial access preferred)",
+        "bp_or_goal": "DAPT: ASA + Prasugrel/Ticagrelor | IV UFH",
+        "key_points": [
+          "ที่ รพ.ทำ PCI ได้: เป้าหมาย FMC-to-Device < 90 นาที | หากต้องส่งต่อ: FMC-to-Device < 120 นาที (< 2 ชม.) (Class 1)",
+          "P2Y12 (PPCI): แนะนำ Prasugrel หรือ Ticagrelor (Class 1) — ห้าม Prasugrel หากมีประวัติ Stroke/TIA! (ใช้ Clopidogrel หากไม่มี/ใช้ไม่ได้)",
+          "Anticoagulation สำหรับ PCI: IV UFH (Class 1) หรือ Bivalirudin (Class 1) — ห้ามใช้ Fondaparinux รองรับ PCI (Class 3: Harm เสี่ยง Catheter thrombosis!)"
+        ],
+        "categories": {
+          "monitoring": [
+            "Continuous EKG + Defibrillator pads พร้อมข้างเตียง; V/S + SpO2 q5–15min; ให้ O2 เฉพาะเมื่อ SpO2 <90%"
+          ],
+          "investigations": [
+            "12-lead EKG ภายใน 10 นาที (+ V3R–V4R/V7–V9), เจาะ hs-Troponin, CBC, BUN, Cr, Electrolytes, Coag, DTX (ห้ามรอผล Lab/CXR ก่อนส่ง Cath Lab!)"
+          ],
+          "fluids_diet": [
+            "NPO ทันทีเตรียม Primary PCI; เปิด IV access 2 เส้น (หลีกเลี่ยงเจาะเส้นข้อมือขวาหากทำ Radial PCI)"
+          ],
+          "medications": [
+            "Activate STEMI Fast Track -> Primary PCI (FMC-to-Device <90 นาที หรือ <120 นาที [<2 ชม.] กรณีส่งต่อ)",
+            "Aspirin loading เคี้ยวกลืน (162–325 mg) ทันทีหากไม่มีข้อห้าม",
+            "Oral P2Y12 สำหรับ PPCI (2025 AHA/ACC Class 1): Prasugrel หรือ Ticagrelor (ห้าม Prasugrel หากมีประวัติ Stroke/TIA!; ใช้ Clopidogrel หากไม่มี/ข้อห้าม) — เช็ก protocol Cath Lab รพ.",
+            "Parenteral Anticoagulation สำหรับ PCI: IV UFH (Class 1) ตามน้ำหนัก/protocol รพ. (ห้ามใช้ Fondaparinux ใน PCI เด็ดขาด!)",
+            "Nitroglycerin SL 0.4 mg q5min (สูงสุด 3 ครั้ง) หากเจ็บอก (ห้ามใช้เมื่อ SBP <90, RV infarct, หรือใช้ PDE-5 inhibitor 24–48 ชม.) + High-intensity Statin"
+          ],
+          "red_flags": [
+            "VT/VF, Complete Heart Block, หรือ Cardiogenic shock -> ACLS / Emergency Culprit Revascularization ทันที!",
+            "หากคาดว่าส่งต่อถึง PCI ไม่ทัน 120 นาที (<2 ชม.) -> สลับไปเลือกช่อง 'ส่ง PCI > 2 ชม. (Fibrinolysis)' ทันที!"
+          ]
+        }
+      },
+      {
+        "id": "acs-stemi-lytic-gt2h",
+        "label": "STEMI <= 12 ชม. (ส่ง PCI > 2 ชม.)",
+        "badge": "Fibrinolysis <= 30m + ส่งต่อ (Class 1)",
+        "tone": "amber",
+        "target_time": "Door-to-Needle <= 30 นาที -> Transfer ทันที",
+        "strategy": "Pharmaco-Invasive: Fibrinolytic ทันที + ส่งต่อ PCI Center (Early Angio 2–24 ชม.)",
+        "bp_or_goal": "DAPT: ASA + Clopidogrel | Enoxaparin",
+        "key_points": [
+          "Non-PCI hospital ที่ส่งต่อช้ากว่า 120 นาที (> 2 ชม.) และไม่มีข้อห้าม -> ให้ Fibrinolytic ทันที (Class 1)",
+          "P2Y12 คู่กับ Fibrinolysis: ใช้ Clopidogrel เท่านั้น (Class 1) — ไม่ใช้ Prasugrel/Ticagrelor คู่ยาละลายลิ่มเลือด!",
+          "Anticoagulation: Enoxaparin (Class 1) หรือ UFH/Fondaparinux ต่อเนื่องจนกว่าจะ Revascularization (สูงสุด 8 วัน) และส่งต่อ PCI-capable center ทันทีหลังให้ยา (Class 1)",
+          "ประเมิน Failed Reperfusion ที่ 60–90 นาที (เจ็บอกไม่หาย, ST ลด <50% anterior หรือ <70% inferior, unstable) -> Immediate Rescue PCI (Class 1)"
+        ],
+        "categories": {
+          "monitoring": [
+            "Continuous EKG + Defibrillator พร้อมข้างเตียง; ตรวจ Neuro signs + จุดเลือดออก และทำ 12-lead EKG ซ้ำที่ 60–90 นาทีหลังให้ Fibrinolytic เพื่อประเมิน ST resolution"
+          ],
+          "investigations": [
+            "12-lead EKG stat & ซ้ำที่ 60–90 นาที (เช็ก ST resolution >=50% anterior / >=70% inferior), CBC, Coag, BUN, Cr, Electrolytes, hs-Troponin, DTX"
+          ],
+          "fluids_diet": [
+            "NPO เตรียมส่งต่อไป PCI center; เปิด IV access 2 เส้น (หลีกเลี่ยงการเจาะเลือด/แทงเส้นซ้ำโดยไม่จำเป็นหลังให้ Fibrinolytic)"
+          ],
+          "medications": [
+            "คัดกรอง Absolute & Relative Contraindications ของ Fibrinolytic อย่างเคร่งครัด! (หากมีข้อห้าม -> ส่งต่อทำ Primary PCI แทนแม้ >120 นาที)",
+            "Fibrinolytic therapy (Door-to-Needle <=30 นาที ตามสูตร รพ. เช่น Tenecteplase / Alteplase / Streptokinase)",
+            "Aspirin loading เคี้ยวกลืน (162–325 mg) + Clopidogrel loading (Class 1 คู่ Fibrinolysis — ยืนยันขนาด 300 mg vs 75 mg ในอายุ >75 ปีตาม protocol รพ.)",
+            "Anticoagulation คู่ Fibrinolysis (2025 AHA/ACC Class 1): Enoxaparin (ปรับขนาดในอายุ >=75 ปี และ CrCl <30!) หรือ IV UFH ตามสูตร รพ.",
+            "ประสานส่งต่อ PCI-capable center ทันทีหลังให้ยา (Early Angiography 2–24 ชม. หากสำเร็จ หรือ Immediate Rescue PCI หากล้มเหลว)"
+          ],
+          "red_flags": [
+            "สงสัย Intracranial hemorrhage (ปวดศีรษะรุนแรง, ซึม, อาเจียน, แขนขาอ่อนแรง) หรือเลือดออกรุนแรง -> หยุด Fibrinolytic/Anticoagulant ทันที + Stat CT Brain!",
+            "Failed Reperfusion ที่ 60–90 นาที (เจ็บอกต่อ, ST ไม่ลง, ช็อก/VT-VF) -> Immediate Rescue PCI ด่วน!"
+          ]
+        }
+      },
+      {
+        "id": "acs-stemi-12-24h",
+        "label": "STEMI 12 – 24 ชม. / > 24 ชม.",
+        "badge": "Late STEMI (ดูอาการ/เสถียรภาพ)",
+        "tone": "indigo",
+        "target_time": "12–24 ชม.: PCI (Class 2a) | >24 ชม. คงที่: งด PCI",
+        "strategy": "ประเมินอาการขาดเลือด/HF/Arrhythmia — งด Fibrinolysis ในรายมาช้าคงที่",
+        "bp_or_goal": "Shock/Unstable -> Emergency PCI (Class 1)",
+        "key_points": [
+          "Cardiogenic shock หรือ Hemodynamic instability (ไม่ว่า Onset กี่ ชม.) -> Emergency Revascularization PCI/CABG ทันที (Class 1)",
+          "STEMI 12–24 ชม.: Primary PCI ยังทำได้ (Class 2a) โดยเฉพาะหากมี Ongoing ischemia, Severe HF, หรือ Life-threatening arrhythmia — ไม่แนะนำให้ Fibrinolysis",
+          "STEMI > 24 ชม. ที่ไม่มีอาการเจ็บอกแล้ว, ไม่มี HF รุนแรง และไม่มี Arrhythmia -> ไม่ทำ Primary PCI ในหลอดเลือดที่อุดตันสนิท (Class 3: No Benefit) ให้ Optimal Medical Therapy + ประเมิน Viability/Echo"
+        ],
+        "categories": {
+          "monitoring": [
+            "Continuous EKG + V/S q15–30min เฝ้าระวัง Late mechanical complications (Papillary muscle rupture, VSR, Free wall rupture) และ Arrhythmia"
+          ],
+          "investigations": [
+            "12-lead EKG (ดู Q wave / Persistent ST elevation), Serial hs-Troponin, CBC, BUN, Cr, Electrolytes, Lipid, HbA1c, Bedside Echocardiogram (ประเมิน LVEF & Mechanical complications)"
+          ],
+          "fluids_diet": [
+            "NPO หากมีแผนทำ PCI ด่วน (Shock / Ongoing ischemia / 12–24 ชม.); Soft low-salt diet หากคงที่ >24 ชม."
+          ],
+          "medications": [
+            "หากมี Cardiogenic shock, Ongoing ischemia, Severe HF หรือ VT/VF -> ปรึกษา Cardio ทำ Emergency/Urgent PCI ทันที!",
+            "หาก >24 ชม. และอาการสงบคงที่ -> งด Fibrinolysis และงด Routine Primary PCI (Class 3: No Benefit); ให้ Optimal Medical Therapy",
+            "DAPT (Aspirin + P2Y12) + Parenteral Anticoagulation (UFH/Enoxaparin ตามแผน Cardio) + High-intensity Statin",
+            "Early Oral Beta-blocker (<24 ชม. หากไม่มี Acute HF, Shock, AV block, Bradycardia, Bronchospasm) + ACEi/ARB (โดยเฉพาะ LVEF <=40%, Anterior MI, HTN, DM)"
+          ],
+          "red_flags": [
+            "เสียง Murmur ใหม่เฉียบพลัน, ช็อกไม่ทราบสาเหตุ, หรือ Pulmonary edema ฉับพลัน -> สงสัย Mechanical complication ทำ Bedside Echo + ปรึกษา Cardio/CVT ทันที!"
+          ]
+        }
+      },
+      {
+        "id": "acs-nsteacs",
+        "label": "NSTE-ACS (Very High <2h / High <24h)",
+        "badge": "Risk-Based Invasive Timing",
+        "tone": "slate",
+        "target_time": "Very High < 2 ชม. | High < 24 ชม. | Int < 72 ชม.",
+        "strategy": "ไม่ให้ Fibrinolysis! แบ่งกลุ่มเสี่ยงกำหนดเวลา CAG (<2 ชม. vs <24 ชม. vs <72 ชม.)",
+        "bp_or_goal": "ห้าม Fibrinolysis (Harm) | คำนวณ GRACE/TIMI",
+        "key_points": [
+          "Very High-Risk -> Immediate Invasive (< 2 ชม., Class 1): Cardiogenic shock, Acute HF/Pulmonary edema/New MR, Refractory angina, Sustained VT/VF หรือ Hemodynamic instability",
+          "High-Risk -> Early Invasive (< 24 ชม., Class 2a): GRACE > 140, Serial hs-Troponin พุ่งขึ้นชัดเจน, หรือ Dynamic ST changes",
+          "P2Y12 (2025 AHA/ACC p.10): Ticagrelor หรือ Prasugrel หากทำ PCI (Ticagrelor หากไม่ทำ invasive; Clopidogrel หากไม่มี/ข้อห้าม) + Anticoagulation (IV UFH หากทำ PCI; Enoxaparin/Fondaparinux หากไม่ทำ Early invasive)"
+        ],
+        "categories": {
+          "monitoring": [
+            "Continuous EKG + V/S + อาการเจ็บอก q15–30min (หากเจ็บอกไม่ทุเลาหรือมี VT/VF/Pulmonary edema -> ยกระดับเป็น Immediate Invasive <2 ชม.!)"
+          ],
+          "investigations": [
+            "Serial 12-lead EKG (ซ้ำทุก 15–30 นาทีหากยังเจ็บอก) + Serial hs-Troponin (0 & 1–3 ชม.) + คำนวณ GRACE / TIMI score",
+            "CBC, BUN, Cr (คำนวณ CrCl ปรับขนาด Enoxaparin!), Electrolytes, Coag, DTX, Lipid, CXR +/- Echocardiogram"
+          ],
+          "fluids_diet": [
+            "NPO หากเข้าเกณฑ์ Very High-Risk (<2 ชม.) หรือวางแผน CAG เร็ว; Low-salt cardiac diet หากคงที่รอตรวจ"
+          ],
+          "medications": [
+            "ห้ามให้ Fibrinolytic therapy ใน NSTE-ACS เด็ดขาด! (เพิ่มเลือดออกและไม่ช่วยลดอัตราตาย)",
+            "Aspirin loading เคี้ยวกลืน (162–325 mg) ตามด้วย Maintenance 81 mg/day",
+            "Oral P2Y12 (2025 AHA/ACC Class 1): Ticagrelor/Prasugrel เมื่อทำ PCI หรือ Ticagrelor ในกลุ่มไม่ทำ invasive (Clopidogrel หากไม่มี/ข้อห้าม) — ยืนยันเวลาให้ P2Y12 กับทีม Cardio",
+            "Parenteral Anticoagulation: IV UFH (Class 1 หากวางแผน PCI) หรือ Enoxaparin / Fondaparinux (Class 1 หากไม่ทำ Early invasive — ห้ามใช้ Fondaparinux เดี่ยวตอนทำ PCI!)",
+            "Nitroglycerin SL/IV ลดปวด (เช็กข้อห้าม) + High-intensity Statin + Early Oral Beta-blocker (<24 ชม. หากไม่มีข้อห้าม) + ACEi/ARB หาก LVEF <=40%/HTN/DM"
+          ],
+          "red_flags": [
+            "Refractory angina แม้ให้ IV Nitroglycerin เต็มที่, Acute Pulmonary Edema, Cardiogenic shock หรือ Sustained VT/VF -> ปรึกษา Cardio ทำ Immediate Invasive CAG (< 2 ชม.) ทันที!"
+          ]
+        }
+      }
     ],
     "categories": {
       "monitoring": [
@@ -151,31 +303,182 @@
         "VT/VF, Complete Heart Block, หรือ Cardiogenic shock -> ACLS / ปรึกษา Cardio ด่วน"
       ]
     },
-    "evidence_basis": "AHA/ACC 2025 ACS CPG & Rosen’s Emergency Medicine 10e",
-    "source_note": "Y5/TheHeart/CPG/ACS 2025.pdf & Y5/ER/Textbook/Rosen’s 10e",
-    "review_highlights": [
-      "ตรวจสอบสูตร P2Y12 loading (Ticagrelor vs Clopidogrel) และเกณฑ์ Door-to-Balloon vs Fibrinolysis (Streptokinase/Tenecteplase) ตามเครือข่าย STEMI Fast Track ของ รพ."
-    ]
+    "evidence_basis": "2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS Guideline"
   },
   {
     "id": "er-acute-stroke",
     "setting": "ER",
-    "triage_hint": "ESI 1–2 (Stroke Fast Track)",
+    "triage_hint": "ESI 1–2 (Stroke Fast Track • Time-Dependent)",
     "title": "Acute Stroke (Fast Track)",
-    "subtitle": "LKW, Stat DTX, CT Brain <=25 min & rt-PA / EVT",
+    "subtitle": "LKW Onset (<=3h / 3–4.5h / 4.5–24h / >24h), Stat DTX, CT <=25m & rt-PA / EVT",
+    "source_note": "Siriraj Acute Stroke Fast Track & AHA/ASA Stroke Guidelines (MDCU Guidelines/STROKE)",
+    "cpg_verified_date": "2026-12-27",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
+    "onset_prompt": "ติ๊กเลือกช่วงเวลา Last Known Well (LKW / Onset) — เป้าหมาย BP และแผน Reperfusion จะปรับอัตโนมัติ",
     "must_check_first": [
-      "ยืนยันเวลา Last Known Well (LKW) และเจาะ Stat DTX ทันทีเพื่อตัด Hypoglycemia",
-      "ประเมิน Airway/GCS, NIHSS และคัดกรองข้อห้ามของ rt-PA"
+      "ยืนยันเวลา Last Known Well (LKW) ที่แม่นยำที่สุด (ถ้าตื่นมาเป็นให้นับเวลาสุดท้ายที่ยังปกติดีก่อนนอน!) และเจาะ Stat DTX ทันทีเพื่อตัด Hypoglycemia",
+      "ประเมิน Airway/GCS, คะแนน NIHSS (0–4 Minor | 5–15 Moderate | 16–20 Mod-Sev | 21–42 Severe; NIHSS >=10 สัมพันธ์กับ Large Vessel Occlusion สูง!)",
+      "ส่ง Stat Non-contrast CT Brain ภายใน 25 นาที (ห้ามรอผล Lab อื่นก่อนส่ง CT ยกเว้น DTX!) และคัดกรองข้อห้าม IV rt-PA / EVT"
     ],
     "key_labs": [
-      "Stat DTX + Stat Non-contrast CT Brain (<=25 นาที ห้ามรอผล Lab อื่นก่อนส่ง CT!)",
-      "CBC (Plt), PT/INR, aPTT, BUN, Cr, Electrolytes, 12-lead EKG +/- CTA Brain/Neck"
+      "Stat DTX + Stat Non-contrast CT Brain (<=25 นาที ประเมิน ICH & ASPECTS score)",
+      "CBC (Plt), PT/INR, aPTT, BUN, Cr, Electrolytes, 12-lead EKG +/- CTA Brain & Neck / CT Perfusion (ห้ามรอผล Cr จนทำให้ CTA/rt-PA ล่าช้าในรายไม่มีประวัติไตวาย!)"
     ],
     "pediatric_dose_caution": [
       "Acute Stroke ในเด็กต้องปรึกษากุมารแพทย์ระบบประสาททันที (สาเหตุต่างจากผู้ใหญ่ เช่น Moyamoya, Congenital heart, Coagulopathy, Infection)",
       "เกณฑ์ IV rt-PA ในเด็กจำกัดมาก (มักพิจารณาเฉพาะอายุ >=2 ปีภายใต้กุมารแพทย์เฉพาะทาง) และห้ามลด BP กะทันหัน"
+    ],
+    "review_highlights": [
+      "ยืนยันชนิดยา Thrombolytic ของ รพ. (Alteplase 0.9 mg/kg max 90 mg หรือ Tenecteplase 0.25 mg/kg max 25 mg) และเกณฑ์เวลา EVT (6–8 ชม. vs 6–24 ชม. ด้วย CTP) กับทีม Neuro-Med/Neuro-Intervention"
+    ],
+    "onset_windows": [
+      {
+        "id": "stroke-lt3h",
+        "label": "Onset <= 3 ชม. (< 4.5 ชม. • มาตรฐาน)",
+        "badge": "IV rt-PA / TNK + ประเมิน EVT",
+        "tone": "rose",
+        "target_time": "Door-to-CT <= 25m • Door-to-Needle <= 60m",
+        "strategy": "Activate Stroke Fast Track เต็มรูปแบบ -> IV Thrombolysis (Alteplase/TNK) + คัดกรอง LVO เพื่อ Bridging EVT",
+        "bp_or_goal": "BP ก่อน rt-PA < 185/110 | หลังยา < 180/105",
+        "key_points": [
+          "Alteplase (rt-PA) 0.9 mg/kg (max 90 mg): 10% IV bolus ใน 1 นาที + 90% IV drip ใน 60 นาที (Class I, LOE A) — ยืนยันสูตร/น้ำหนักตัวจริงกับ Neuro-Med",
+          "ต้องลด BP ให้ < 185/110 mmHg ก่อนเริ่มยา และคุม < 180/105 mmHg ตลอด 24 ชม. หลังให้ยา (ใช้ IV Nicardipine หรือ IV Labetalol)",
+          "ห้ามให้ Aspirin / Antiplatelet / Anticoagulant ภายใน 24 ชม. หลังได้ IV rt-PA! (ต้องทำ CT ซ้ำที่ 24 ชม. ก่อน)",
+          "ส่ง CTA Brain & Neck คู่กันเพื่อหา Large Vessel Occlusion (ICA/M1) สำหรับ Bridging Mechanical Thrombectomy (ห้ามทำให้การให้ rt-PA ล่าช้า!)"
+        ],
+        "categories": {
+          "monitoring": [
+            "หลังได้ IV rt-PA: Record BP + Neuro signs (GCS, Pupils, NIHSS) q15min x 2 ชม. -> q30min x 6 ชม. -> q1h x 16 ชม. (คุม BP <180/105 ตลอด 24 ชม.)",
+            "Keep SpO2 >=94%, Head up 30°, คุมอุณหภูมิ <37.6°C, คุม DTX 140–180 mg/dL, Continuous EKG >=24 ชม. และเฝ้าระวัง Orolingual angioedema (โดยเฉพาะผู้ที่ใช้ ACEi)"
+          ],
+          "investigations": [
+            "Stat DTX ทันที + Stat Non-contrast CT Brain (<=25 นาที ตัด ICH & อ่าน ASPECTS) + CTA Brain & Neck (คัดกรอง LVO)",
+            "CBC (Plt >=100,000), PT/INR (<=1.7), aPTT, BUN, Cr, Electrolytes, 12-lead EKG (ไม่ต้องรอผล Lab ก่อนให้ rt-PA เว้นแต่สงสัย Coagulopathy/ใช้ Anticoagulant)"
+          ],
+          "fluids_diet": [
+            "NPO เด็ดขาด (ห้ามใส่ NG tube / Foley catheter โดยไม่จำเป็นภายใน 24 ชม. หลัง rt-PA!); เปิด IV access 2 เส้น ด้วย 0.9% NaCl (หลีกเลี่ยง Dextrose/Hypotonic)"
+          ],
+          "medications": [
+            "Activate Stroke Fast Track -> ปรึกษา Neuro-Med ประเมินข้อบ่งชี้/ข้อห้าม IV Thrombolysis (Alteplase 0.9 mg/kg max 90 mg: 10% bolus 1 min + 90% drip 60 min หรือ TNK ตาม protocol รพ.)",
+            "BP Control ก่อน rt-PA: ลดให้ <185/110 mmHg ด้วย IV Nicardipine หรือ IV Labetalol (หลังให้ยาคุม <180/105 mmHg นาน 24 ชม.)",
+            "หาก DTX <60 mg/dL -> แก้ด้วย 50% Glucose IV ทันที; ห้ามให้ Aspirin หรือ Anticoagulant ภายใน 24 ชม. หลังได้ rt-PA!",
+            "หากพบ LVO (ICA/M1) บน CTA -> ประสาน Neuro-Intervention ทำ Bridging Mechanical Thrombectomy ต่อทันที"
+          ],
+          "red_flags": [
+            "ปวดศีรษะรุนแรงฉับพลัน, BP พุ่ง, อาเจียน, GCS drop >=2 หรือ Neuro deficit แย่ลงระหว่าง/หลังให้ rt-PA -> หยุด rt-PA ทันที! ส่ง Stat CT Brain + เจาะ Coag/Fibrinogen + ปรึกษา Neurosurg (สงสัย sICH!)",
+            "ลิ้น/ริมฝีปากบวม (Orolingual angioedema) -> หยุด rt-PA, ประเมิน Airway ทันที + IV Diphenhydramine / Methylprednisolone"
+          ]
+        }
+      },
+      {
+        "id": "stroke-3-4.5h",
+        "label": "Onset 3 – 4.5 ชม. (< 4.5 ชม. • เกณฑ์เสริม)",
+        "badge": "Extended rt-PA (ECASS III) + EVT",
+        "tone": "amber",
+        "target_time": "Door-to-Needle <= 60m (เช็กเกณฑ์เสริม 3–4.5h)",
+        "strategy": "ยังให้ IV rt-PA ได้ตาม ECASS III แต่ต้องทบทวน Relative C/I เพิ่มเติม + คัดกรอง LVO เพื่อ EVT",
+        "bp_or_goal": "ให้ rt-PA: <185/110 | ไม่ให้: <220/120",
+        "key_points": [
+          "เกณฑ์คัดกรองเพิ่มเติมช่วง 3–4.5 ชม. (Relative C/I ต้องปรึกษา Neuro-Med รายบุคคล): อายุ > 80 ปี, NIHSS > 25, กำลังใช้ Oral Anticoagulants (ไม่ว่า INR เท่าใด), และประวัติเคยเป็น Stroke ร่วมกับ DM",
+          "หากผ่านเกณฑ์ให้ IV rt-PA: ใช้ขนาดยาและเป้าหมาย BP (<185/110 -> <180/105) + งด Aspirin 24 ชม. เช่นเดียวกับช่วง <=3 ชม.",
+          "หากไม่เข้าเกณฑ์ rt-PA (และ CT ไม่มี ICH): ใช้ Permissive HTN (<220/120 mmHg), ส่ง CTA คัดกรอง LVO เพื่อ EVT และพิจารณาให้ Aspirin 160–325 mg PO"
+        ],
+        "categories": {
+          "monitoring": [
+            "Record V/S + Neuro signs (GCS, Pupils, NIHSS) q15min หากได้ rt-PA (หรือ q30–60min หากไม่ได้ rt-PA); Keep SpO2 >=94%, Head up 30°, DTX 140–180 mg/dL"
+          ],
+          "investigations": [
+            "Stat DTX + Stat Non-contrast CT Brain (<=25 นาที, อ่าน ASPECTS) + CTA Brain & Neck (คัดกรอง LVO สำหรับ EVT)",
+            "CBC, PT/INR, aPTT, BUN, Cr, Electrolytes, 12-lead EKG"
+          ],
+          "fluids_diet": [
+            "NPO เด็ดขาดจนกว่าจะผ่าน Swallowing screen; ให้ Isotonic 0.9% NaCl (หลีกเลี่ยงสารน้ำ Hypotonic/Dextrose)"
+          ],
+          "medications": [
+            "คัดกรองเกณฑ์เสริมช่วง 3–4.5 ชม. (อายุ >80, NIHSS >25, ใช้ Oral Anticoagulant, ประวัติ Stroke+DM) ร่วมกับ Neuro-Med เพื่อตัดสินใจให้ IV rt-PA",
+            "หากให้ IV rt-PA: คุม BP <185/110 (ก่อนยา) และ <180/105 (หลังยา 24 ชม.) ด้วย IV Nicardipine/Labetalol และห้ามให้ Aspirin 24 ชม.",
+            "หากไม่ได้ IV rt-PA และ CT ยืนยันไม่มีเลือดออก: ใช้ Permissive HTN (<220/120 mmHg) + เริ่ม Aspirin 160–325 mg PO (หรือ DAPT ช่วงสั้นใน Minor stroke NIHSS <=3 ตามแพทย์สั่ง)",
+            "หากพบ LVO (ICA/M1) บน CTA -> ประสาน Neuro-Intervention ทำ Mechanical Thrombectomy ทันที"
+          ],
+          "red_flags": [
+            "GCS drop >=2, รูม่านตาไม่เท่ากัน, ปวดหัวรุนแรง/อาเจียนหลัง rt-PA -> หยุดยา + Stat CT Brain ทันที!",
+            "อาการอ่อนแรงแย่ลงเร็วหลังลด BP -> หยุดยาลดความดันทันทีและให้ IV Fluid ประคอง perfusion (ระวังลด BP เกินจำเป็นในรายไม่ได้ rt-PA!)"
+          ]
+        }
+      },
+      {
+        "id": "stroke-4.5-24h",
+        "label": "Onset 4.5 – 24 ชม. / Wake-up",
+        "badge": "คัดกรอง EVT (CTA/CTP) • งด rt-PA มาตรฐาน",
+        "tone": "indigo",
+        "target_time": "EVT Window 6–24 ชม. (CTA + CT Perfusion)",
+        "strategy": "พ้นเกณฑ์ IV rt-PA มาตรฐาน -> เร่งทำ CTA/CTP คัดกรอง LVO เพื่อ Mechanical Thrombectomy (EVT)",
+        "bp_or_goal": "Permissive HTN < 220/120 mmHg (ห้ามลด BP เร็ว!)",
+        "key_points": [
+          "พ้นช่วง IV rt-PA มาตรฐาน 4.5 ชม. (ยกเว้น Wake-up stroke ที่ทำ MRI DWI-FLAIR mismatch หรือ CTP ตามศูนย์เฉพาะทาง — ปรึกษา Neuro-Med)",
+          "ช่วง 4.5–6 ชม. (หรือถึง 8 ชม. ตามเกณฑ์ Siriraj ASPECTS >6 / Collateral score >3) และ 6–24 ชม. (ใช้ CT Perfusion ดู Penumbra mismatch): หากพบ LVO (ICA/M1/Basilar) -> Mechanical Thrombectomy (EVT)!",
+          "ห้ามลด BP กะทันหัน! ใช้ Permissive HTN (< 220/120 mmHg ใน 24 ชม.แรก) เพื่อรักษา Collateral flow ไปเลี้ยง Penumbra (ลด BP เฉพาะ >=220/120 โดยลดไม่เกิน 15% ใน 24 ชม.)"
+        ],
+        "categories": {
+          "monitoring": [
+            "Record V/S + Neuro signs (GCS, Pupils, NIHSS) q30–60min; เฝ้าระวัง Neurological deterioration จาก Penumbra collapse หรือ Malignant edema",
+            "Keep SpO2 >=94%, Head up 30°, คุมอุณหภูมิ <37.6°C, DTX 140–180 mg/dL, Continuous EKG >=24 ชม. (คัดกรอง AF)"
+          ],
+          "investigations": [
+            "Stat DTX + Non-contrast CT Brain (ตัด ICH & ประเมิน ASPECTS) + CTA Brain & Neck +/- CT Perfusion (คัดกรอง LVO & Penumbra mismatch สำหรับ EVT)",
+            "CBC, Coagulogram, BUN, Cr, Electrolytes, 12-lead EKG (หาก Wake-up พิจารณา MRI DWI-FLAIR ตามดุลยพินิจ Neuro-Med)"
+          ],
+          "fluids_diet": [
+            "NPO เด็ดขาด (เตรียม EVT และรอ Swallowing screen); Isotonic 0.9% NaCl ป้องกัน Hypovolemia (หลีกเลี่ยง Dextrose/Hypotonic)"
+          ],
+          "medications": [
+            "งด IV rt-PA ตามเกณฑ์มาตรฐาน (>4.5 ชม.); ปรึกษา Neuro-Med / Neuro-Intervention ด่วนหากพบ LVO เพื่อทำ Mechanical Thrombectomy (EVT)",
+            "BP Management: ใช้ Permissive HTN <220/120 mmHg ใน 24 ชม.แรก (ห้ามลด BP หาก <220/120 เว้นแต่มี AMI/Aortic dissection/Acute HF/หลัง EVT ตามเป้าทีม Intervention)",
+            "หลัง CT Brain ยืนยันไม่มีเลือดออก (และไม่ได้ทำ rt-PA): เริ่ม Aspirin 160–325 mg PO ภายใน 24–48 ชม. (หรือ DAPT ช่วงสั้นใน Minor stroke NIHSS <=3 ตามแพทย์สั่ง)",
+            "High-intensity Statin + รักษาไข้ (Paracetamol หาก T >37.6°C) + DVT prophylaxis (IPC)"
+          ],
+          "red_flags": [
+            "Large MCA infarct / ASPECTS ต่ำ ร่วมกับซึมลง รูม่านตาโตขึ้น -> สงสัย Malignant Cerebral Edema แจ้ง Neurosurg ประเมิน Decompressive Craniectomy ทันที!"
+          ]
+        }
+      },
+      {
+        "id": "stroke-gt24h",
+        "label": "Onset > 24 ชม.",
+        "badge": "Conservative • Secondary Prevention",
+        "tone": "slate",
+        "target_time": "Admit Stroke Unit • ป้องกันแทรกซ้อน",
+        "strategy": "พ้นช่วง Acute Reperfusion (rt-PA / EVT) -> ยืนยันชนิด Stroke, ป้องกันภาวะแทรกซ้อน และ Secondary Prevention",
+        "bp_or_goal": "Permissive HTN < 220/120 (ค่อยๆ ปรับเมื่อคงที่)",
+        "key_points": [
+          "พ้นช่วง Acute Reperfusion ทั้ง IV rt-PA และ EVT -> เน้นการดูแลใน Stroke Unit (ลดอัตราตายที่ 30 วันอย่างชัดเจน)",
+          "ยืนยัน CT Brain ไม่มีเลือดออกก่อนเริ่ม Aspirin (ภายใน 48 ชม. ลด Recurrent stroke ใน 14 วัน) และสืบค้นสาเหตุ (AF/Cardioembolic, Carotid stenosis, DM, Dyslipidemia)",
+          "เฝ้าระวัง Cytotoxic / Malignant cerebral edema ซึ่งมักพีคในวันที่ 3–4 หลังเกิดโรค, Aspiration pneumonia (ทำ Swallowing screen ก่อนกินทุกครั้ง!) และ DVT"
+        ],
+        "categories": {
+          "monitoring": [
+            "Record V/S + Neuro signs (GCS, Pupils, Motor power) q2–4h (เฝ้าระวัง Brain edema ช่วงวันที่ 2–4); Continuous EKG >=24 ชม. คัดกรอง AF",
+            "Keep SpO2 >=94%, คุมอุณหภูมิ <37.6°C, DTX 140–180 mg/dL, Record I/O"
+          ],
+          "investigations": [
+            "Non-contrast CT Brain (ยืนยัน Infarct vs ICH), CBC, BUN, Cr, Electrolytes, Coagulogram, Fasting Lipid profile, HbA1c, 12-lead EKG",
+            "วางแผน Workup หา Etiology: Carotid Doppler / CTA, Echocardiogram, Holter monitoring (ตามดุลยพินิจ Neuro-Med)"
+          ],
+          "fluids_diet": [
+            "NPO จนกว่าจะผ่าน Bedside Swallowing Screen (หากกลืนลำบากใส่ NG tube เพื่อป้องกัน Aspiration pneumonia); Isotonic 0.9% NaCl ป้องกันขาดน้ำ"
+          ],
+          "medications": [
+            "หลัง CT Brain ยืนยันไม่มีเลือดออก: เริ่ม Aspirin 160–325 mg PO (หากเป็น Cardioembolic/AF ปรึกษา Neuro-Med เรื่องจังหวะเริ่ม Oral Anticoagulant)",
+            "High-intensity Statin + DVT prophylaxis (Intermittent Pneumatic Compression — IPC)",
+            "BP Management: หลีกเลี่ยงการลด BP เร็วในช่วง 24–48 ชม.แรก (<220/120); เริ่ม/ปรับยาลดความดันเมื่อ Neurologically stable",
+            "Early Rehabilitation / Physical Therapy consultation เมื่ออาการคงที่"
+          ],
+          "red_flags": [
+            "ซึมลงเรื่อยๆ ในวันที่ 2–4, รูม่านตาไม่เท่ากัน, ชีพจรช้า/BP สูง (Cushing triad) -> สงสัย Malignant edema / Hemorrhagic transformation ส่ง CT Brain + ปรึกษา Neurosurg ทันที!"
+          ]
+        }
+      }
     ],
     "categories": {
       "monitoring": [
@@ -195,11 +498,7 @@
         "GCS drop >=2, รูม่านตาไม่เท่ากัน, ชัก -> สงสัย Brain herniation / ICH แจ้ง Neurosurg ทันที"
       ]
     },
-    "evidence_basis": "AHA/ASA Acute Ischemic Stroke CPG & Thai Stroke Fast Track",
-    "source_note": "Y5/Chronic Medicine/Ischemic Stroke.pdf & Y5/ER/Textbook/Rosen’s 10e",
-    "review_highlights": [
-      "ตรวจสอบกรอบเวลา IV Thrombolysis (Alteplase 0.9 mg/kg max 90 mg หรือ Tenecteplase 0.25 mg/kg) และเกณฑ์ส่งต่อ Mechanical Thrombectomy (EVT) ของ รพ."
-    ]
+    "evidence_basis": "AHA/ASA Acute Ischemic Stroke CPG & Siriraj Stroke Fast Track"
   },
   {
     "id": "er-sepsis",
@@ -1880,5 +2179,120 @@
         "ห้ามจำหน่ายผู้ป่วย Syncope ที่มี **New abnormal EKG**, **Unexplained anemia / GI bleed**, **Severe Aortic Stenosis murmur** หรือ **Persistent hypotension** กลับบ้าน!"
       ]
     }
+  },
+  {
+    "id": "er-copd-exacerbation",
+    "setting": "ER",
+    "triage_hint": "ESI 2 • GOLD 2027 (Rome & NIV)",
+    "title": "Acute COPD Exacerbation (GOLD 2027)",
+    "subtitle": "ER Rapid Triage: Rome Severity, Air-driven SABA/SAMA, Steroid 5d, HFNT/NIV & Mimics",
+    "source_note": "GOLD 2027 Report (Ch. 4: Exacerbations, Rome Classification, HFNT/NIV/IMV)",
+    "cpg_verified_date": "2026-12-27",
+    "algorithm_link": {
+      "disease": "copd",
+      "section": "exacerbation"
+    },
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมินความรุนแรงตาม Rome Proposal (GOLD 2027 Fig. 4.2): Mild vs Moderate (>=3/5: Dyspnea VAS >=5, RR >=24, HR >=95, SaO2 <92% RA หรือลด >3%, CRP >=10) vs Severe (ABG PaO2 <=60 และ/หรือ PaCO2 >45 + pH <7.35)",
+      "แยก Respiratory failure (RR >24, HR >95, accessory muscles, รู้สึกตัวดี, ต้องใช้ Venturi >35%, PaCO2 50–60) vs Ventilatory failure (ซึม/สับสน, FiO2 >40%, PaCO2 >60 หรือ pH <7.25 -> เตรียม NIV/ICU)",
+      "คัดกรองภาวะเลียนแบบ/โรคร่วมฉุกเฉิน (Fig. 4.3): Pneumonia, Acute HF, MI/Arrhythmia (ความเสี่ยง MACE สูงช่วงกำเริบ!), PE (พบได้ถึง 5.9% ในราย admit), Pneumothorax"
+    ],
+    "key_labs": [
+      "ABG ทันทีในราย Moderate–Severe / สงสัย CO2 retention (Gold standard สำหรับตัดสินใจ NIV/IMV)",
+      "CXR, 12-lead EKG, Troponin + NT-proBNP/BNP (คัดกรอง MACE/HF ตาม GOLD 2027), CBC (ดู Blood Eos), CRP, BUN, Cr, Electrolytes"
+    ],
+    "pediatric_dose_caution": [
+      "COPD เป็นโรคในผู้ใหญ่ (ไม่มีในเด็ก) — หากพบเด็กหอบมี Wheezing เฉียบพลัน ให้เปิดโปรโตคอล Pediatric Asthma (GINA 2026) หรือ Bronchiolitis / Croup / Foreign body aspiration แทน!"
+    ],
+    "quick_reference": [
+      "NIV (BiPAP) First-line ใน ER: PaCO2 >=45 mmHg & pH <=7.35, หอบมากใช้กล้ามเนื้อช่วยหายใจ/Paradoxical abdomen, หรือ Hypoxemia คงอยู่แม้ได้ O2 (ลด Intubation & Mortality ชัดเจน!)",
+      "HFNT (10–60 L/min): ใช้ใน Acute hypoxemic respiratory failure หรือผู้ป่วยที่ทน NIV ไม่ได้ / มีข้อห้าม NIV",
+      "IMV (Intubation): ล้มเหลว/ทน NIV-HFNT ไม่ได้, Arrest, ซึม/กระสับกระส่ายคุมไม่ได้, สำลัก/อาเจียนรุนแรง, ช็อกไม่ตอบสนอง, Arrhythmia รุนแรง"
+    ],
+    "review_highlights": [
+      "ยืนยันโปรโตคอลตั้งค่า BiPAP/HFNT และเกณฑ์ Admit Ward vs ICU ของห้องฉุกเฉิน รพ. พร้อมตรวจสอบ Empiric ATB ตาม antibiogram รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EKG, SpO2, NIBP, RR, Dyspnea VAS และ Mental status (GCS) ทุก 15–30 นาทีใน ชม.แรก",
+        "Controlled O2 therapy (Venturi 24–35% หรือ Nasal cannula titrate ตาม ABG; พิจารณา HFNT หรือ NIV ทันทีหากเข้าเกณฑ์)"
+      ],
+      "investigations": [
+        "ABG stat (ซ้ำ 1–2 ชม. หลังเริ่ม O2/NIV), CXR, 12-lead EKG, Troponin, BNP/NT-proBNP",
+        "CBC (Blood Eosinophils), CRP, BUN, Cr, Electrolytes +/- CTPA หากสงสัย PE"
+      ],
+      "fluids_diet": [
+        "NPO ระหว่างประเมิน NIV/Intubation และให้สารน้ำ IV อย่างระมัดระวัง (ป้องกัน Volume overload / HF)"
+      ],
+      "medications": [
+        "SABA +/- SAMA พ่นด้วย Air-driven nebulizer (ดีกว่า O2-driven ลดเสี่ยง PaCO2 คั่ง) หรือ pMDI + Spacer 1–2 puffs q1h x 2–3 doses แล้ว q2–4h",
+        "Prednisolone 40 mg PO OD นาน 5 วัน (หรือ IV เทียบเท่าหากทานไม่ได้/ใส่ NIV; ไม่ให้เกิน 5 วัน)",
+        "Antibiotics (5 วัน) เฉพาะรายมีเสมหะข้นเหลือง/เขียวร่วมกับอาการอื่น (หอบ/ไข้/เสมหะเพิ่ม), ผลเพาะเชื้อเดิมบวก, หรือต้องใช้ NIV/IMV",
+        "ห้ามให้ IV Aminophylline / Theophylline (GOLD 2027 ไม่แนะนำ); หากจำหน่ายจาก ER ให้ปรับ Maintenance LABD (LABA+LAMA หรือ Triple หาก Eos สูง) + นัด F/U 1–4 สัปดาห์"
+      ],
+      "red_flags": [
+        "pH <=7.35 ร่วมกับ PaCO2 >=45 mmHg -> เริ่ม NIV ทันที; หากไม่ดีขึ้นใน 1–2 ชม. หรือซึม/ช็อก/Arrest -> Intubation & ICU ทันที!"
+      ]
+    },
+    "evidence_basis": "GOLD 2027 Report (Ch. 4: Exacerbations & NIV)"
+  },
+  {
+    "id": "er-asthma-exacerbation",
+    "setting": "ER",
+    "triage_hint": "ESI 1–2 • GINA 2026 (SpO2 92–95%)",
+    "title": "Acute Asthma Exacerbation (GINA 2026)",
+    "subtitle": "ER Rapid Triage: Mild/Mod/Severe, pMDI+Spacer, Ipratropium, OCS & Discharge MART",
+    "source_note": "GINA 2026 Summary Guide (Fig. 9: Management of Asthma Exacerbations, p.35–37)",
+    "cpg_verified_date": "2026-12-27",
+    "algorithm_link": {
+      "disease": "asthma",
+      "section": "exacerbation"
+    },
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "เช็ก Anaphylaxis ก่อนเสมอ — หากมี Anaphylaxis ร่วมกับหอบหืด ให้ฉีด Epinephrine IM ทันที!",
+      "แบ่งระดับความรุนแรง (GINA 2026 Fig. 9): Mild (พูดเป็นประโยค, RA SpO2 >=94%, PEF >70%) | Moderate (พูดเป็นวลี, RR <=30, RA SpO2 >=92%, PEF 50–70%) | Severe (พูด/ดื่ม/นอนไม่ได้, RR >30, RA SpO2 <92%, Silent chest, PEF <50%) | Acutely Life-Threatening (ซึม สับสน เขียว -> ICU ทันที!)",
+      "ประเมินซ้ำที่ 1 ชั่วโมง (หรือเร็วกว่าหากอาการแย่ลง) และแยกสาเหตุอื่น (Pneumothorax, HF, PE, Upper airway obstruction, Pneumonia)"
+    ],
+    "key_labs": [
+      "GINA 2026: ไม่ต้องส่ง CXR/ABG เป็นประจำในทุกราย และไม่ให้ Antibiotic โดยไม่มีหลักฐานติดเชื้อแบคทีเรีย",
+      "ส่ง CXR เฉพาะสงสัย Pneumothorax/Pneumonia/ไม่ตอบสนอง; เจาะ VBG/ABG และ Serum K+ ในราย Severe/Refractory"
+    ],
+    "pediatric_dose_caution": [
+      "เด็ก <18 ปี ใช้ PRAM Score (Mild 1–3 | Mod 4–7 | Severe 8–12 | Life-threatening 11–12); Target SpO2 = 92–95% เช่นกัน",
+      "เด็ก: Salbutamol pMDI+Spacer (Mod 4–6 puffs | Severe 6–10 puffs; หรือ Neb 0.15 mg/kg 2.5–5 mg) q20–30 min x 3 + Ipratropium 4 puffs (หรือ Neb 250–500 mcg) + Prednisolone 1–2 mg/kg/day (max 40 mg) เช้า x 3–5 วัน; นัด F/U 2–5 วัน"
+    ],
+    "quick_reference": [
+      "Target SpO2 = 92–95% (GINA 2026; ระวัง Pulse oximetry ประเมินสูงเกินจริงในผู้ป่วยผิวคล้ำ)",
+      "Discharge จาก ER: เข้าเกณฑ์ Mild นาน >=1–2 ชม. หลัง SABA ล่าสุด, RA SpO2 >=92%, PEF >70% -> จ่าย Step 4 ICS-formoterol MART (>=12 ปี) หรือ Medium-dose ICS-LABA + Reliever, ห้ามจ่าย SABA เดี่ยว!, มอบ Action Plan + นัด F/U 2–7 วัน (เด็ก 2–5 วัน)"
+    ],
+    "review_highlights": [
+      "ยืนยันขนาด IV Magnesium Sulfate (ผู้ใหญ่ 2 g IV drip 20 นาที / เด็ก 25–50 mg/kg max 2 g) สำหรับ Severe refractory asthma และบัญชียา ICS-formoterol MART ของ รพ."
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous SpO2 (Titrate O2 ให้ได้ 92–95%), RR, HR, Air entry, Accessory muscle use และ Mental status ต่อเนื่องในราย Severe; ประเมินซ้ำที่ 1 ชม."
+      ],
+      "investigations": [
+        "ไม่ส่ง CXR/ABG ทุกราย; ทำ PEF หากปลอดภัย, ส่ง CXR/VBG/ABG/Serum K+ เฉพาะราย Severe หรือไม่ตอบสนอง"
+      ],
+      "fluids_diet": [
+        "NPO ในราย Severe/เหนื่อยมาก; เปิด IV access และให้สารน้ำเท่าที่จำเป็น"
+      ],
+      "medications": [
+        "Mild: Salbutamol 4 puffs pMDI + Spacer (หรือ Budesonide-formoterol 160/4.5 mcg 2 puffs) พ่นซ้ำได้ 1 ครั้งที่ 30–60 นาที",
+        "Moderate: Salbutamol 4–6 puffs pMDI + Spacer (หรือ 2.5 mg Neb) q20–30 min สูงสุด 3 ครั้ง + Ipratropium 4 puffs สูงสุด 3 ครั้ง + Prednisolone 40–50 mg PO (เด็ก 1–2 mg/kg max 40 mg)",
+        "Severe / Life-Threatening: Salbutamol 6–10 puffs pMDI + Spacer (หรือ 5 mg Neb) q20–30 min + Ipratropium 4 puffs ทุกครั้งสูงสุด 3 ครั้ง + O2 target 92–95% + Systemic Corticosteroid ทันที (PO Prednisolone 40–50 mg x 5–7 วัน หรือ IV Hydrocortisone/Methylprednisolone)",
+        "Severe Refractory: พิจารณา IV Magnesium Sulfate ตามแนวทาง รพ. (ยืนยันกับแพทย์ผู้ควบคุม)",
+        "ห้ามให้ Sedatives และหลีกเลี่ยง Nebulizer หากสงสัยติดเชื้อไวรัส/COVID-19 (ใช้ pMDI + Spacer แทน)"
+      ],
+      "red_flags": [
+        "ซึม สับสน เขียว (Cyanosis), Silent chest, หมดแรงหายใจ, PaCO2 ปกติหรือสูงขึ้นในผู้ป่วยที่ยังหอบรุนแรง -> เตรียม ICU / Intubation ด่วน!"
+      ]
+    },
+    "evidence_basis": "GINA 2026 Summary Guide (Fig. 9: Acute Asthma)"
   }
 ]

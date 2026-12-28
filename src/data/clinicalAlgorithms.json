@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "last_verified_date": "2026-12-27",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "disclaimer": "ข้อมูลเพื่อช่วยทบทวน/ฝึกหัดตาม GOLD 2027 Report และ GINA 2026 Summary Guide เท่านั้น ต้องตรวจสอบกับบัญชียา/แนวทางของโรงพยาบาลและแพทย์ผู้ควบคุมก่อนสั่งการรักษาจริงเสมอ"
+  },
+  "copd": {
+    "id": "copd",
+    "name": "COPD — GOLD 2027",
+    "source_label": "GOLD 2027 Report (Gold2027.pdf)",
+    "published_label": "2027 Report",
+    "verified_date": "2026-12-27",
+    "linked_orders": [
+      {
+        "setting": "ER",
+        "id": "er-copd-exacerbation",
+        "label": "ER COPD Exacerbation"
+      },
+      {
+        "setting": "MED",
+        "id": "ward-copd",
+        "label": "อายุรกรรม COPD Exacerbation"
+      }
+    ],
+    "highlights_2027": [
+      "Group E ปรับเกณฑ์เป็น >=1 Moderate หรือ Severe exacerbation ในปีที่ผ่านมา (เดิม >=2 moderate)",
+      "Group A Initial Rx ปรับเป็นเริ่มด้วย LAMA เดี่ยว (แทน 'A bronchodilator'; ใช้ SABD หากไม่มี/เข้าไม่ถึง LAMA)",
+      "Biologics ในกลุ่มยังกำเริบทั้งที่ได้ Triple therapy (Eos >=300): Dupilumab (chronic bronchitis) และ Mepolizumab (ได้ทั้งมี/ไม่มี chronic bronchitis)",
+      "เน้นคัดกรอง CVD/MACE ช่วงกำเริบ (Troponin/BNP/EKG) เพราะความเสี่ยงเหตุการณ์หัวใจและหลอดเลือดสูงนานถึง 1 ปีหลังกำเริบ"
+    ],
+    "spirometry_grades": [
+      {
+        "grade": "GOLD 1 (Mild)",
+        "fev1": "FEV1 >= 80% predicted"
+      },
+      {
+        "grade": "GOLD 2 (Moderate)",
+        "fev1": "50% <= FEV1 < 80% predicted"
+      },
+      {
+        "grade": "GOLD 3 (Severe)",
+        "fev1": "30% <= FEV1 < 50% predicted"
+      },
+      {
+        "grade": "GOLD 4 (Very Severe)",
+        "fev1": "FEV1 < 30% predicted"
+      }
+    ],
+    "followup_dyspnea": [
+      {
+        "step": "1",
+        "title": "หากกำลังใช้ LABA หรือ LAMA เดี่ยว",
+        "action": "ยกระดับเป็น LABA + LAMA (แนะนำ Single inhaler เพื่อความสะดวกและ adherence)"
+      },
+      {
+        "step": "2",
+        "title": "หากยังเหนื่อยอยู่บน LABA + LAMA",
+        "action": "เช็กเทคนิคพ่นยา/Adherence -> พิจารณาเปลี่ยนอุปกรณ์/ตัวยา • เพิ่ม Non-pharm (Pulmonary Rehab) • พิจารณาเพิ่ม Ensifentrine (หากมี) • สืบค้นและรักษาสาเหตุอื่นของอาการเหนื่อย (HF, Anemia, PE, ILD)"
+      }
+    ],
+    "followup_exacerbations": [
+      {
+        "step": "1",
+        "title": "จาก LABA หรือ LAMA เดี่ยว",
+        "branchA": "Blood Eos < 300 -> ปรับเป็น LABA + LAMA",
+        "branchB": "Blood Eos >= 300 -> ปรับเป็น LABA + LAMA + ICS"
+      },
+      {
+        "step": "2",
+        "title": "จาก LABA + LAMA",
+        "branchA": "Blood Eos >= 100 -> ปรับเป็น LABA + LAMA + ICS",
+        "branchB": "Blood Eos < 100 -> พิจารณา Roflumilast (FEV1 <50% + chronic bronchitis) หรือ Azithromycin (อดีตผู้สูบบุหรี่)"
+      },
+      {
+        "step": "3",
+        "title": "ยังกำเริบบน LABA + LAMA + ICS",
+        "branchA": "กำเริบ >=2 mod หรือ >=1 sev และ Blood Eos >= 300 -> พิจารณา Biologic: Dupilumab 300 mg q2w (หากมี chronic bronchitis) หรือ Mepolizumab 100 mg q4w",
+        "branchB": "ทางเลือกอื่น: Roflumilast (FEV1 <50% + chronic bronchitis) หรือ Azithromycin (อดีตผู้สูบบุหรี่); ห้ามถอน ICS หาก Eos >=300 เว้นแต่มีผลข้างเคียง/ปอดอักเสบซ้ำ"
+      }
+    ],
+    "ics_factors": {
+      "strongly_favors": [
+        "ประวัติเคยนอน รพ. จาก COPD exacerbation",
+        ">=2 Moderate exacerbations/ปี",
+        "Blood Eosinophils >= 300 cells/µL",
+        "มีประวัติหรือเป็น Asthma ร่วมด้วย (ต้องมี ICS เสมอ!)"
+      ],
+      "favors": [
+        "1 Moderate exacerbation/ปี",
+        "Blood Eosinophils 100 ถึง <300 cells/µL"
+      ],
+      "against": [
+        "ปอดอักเสบ (Pneumonia) ซ้ำๆ",
+        "Blood Eosinophils < 100 cells/µL",
+        "ประวัติการติดเชื้อ Mycobacterial (เช่น TB / NTM)"
+      ]
+    },
+    "rome_severity": [
+      {
+        "level": "Mild",
+        "tone": "emerald",
+        "criteria": [
+          "Dyspnea VAS < 5",
+          "RR < 24/min",
+          "HR < 95 bpm",
+          "Resting SaO2 >= 92% (RA หรือ O2 เดิม) และลด <= 3%",
+          "CRP < 10 mg/L (หากตรวจได้)"
+        ],
+        "action": "พิจารณาดูแลแบบผู้ป่วยนอก (Ambulatory) หากโรคร่วมน้อย ร่วมมือดี และมีผู้ดูแลที่บ้าน + พ่น SABA +/- SAMA + นัดติดตามใกล้ชิด"
+      },
+      {
+        "level": "Moderate (เข้าเกณฑ์ >=3 ใน 5 ข้อ)",
+        "tone": "amber",
+        "criteria": [
+          "Dyspnea VAS >= 5",
+          "RR >= 24/min",
+          "HR >= 95 bpm",
+          "Resting SaO2 < 92% และ/หรือลด > 3%",
+          "CRP >= 10 mg/L",
+          "(ABG หากเจาะอาจพบ PaO2 70–80 mmHg)"
+        ],
+        "action": "พ่น SABA +/- SAMA (air-driven neb หรือ spacer) + Prednisolone 40 mg/day x 5 วัน + ATB 5 วันเฉพาะรายมีเสมหะข้น/เข้าเกณฑ์ + ประเมินข้อบ่งชี้ Admit (ล้มเหลวต่อการรักษาเดิม, โรคร่วมรุนแรง, ไม่มีผู้ดูแล)"
+      },
+      {
+        "level": "Severe (Acute Respiratory Failure)",
+        "tone": "rose",
+        "criteria": [
+          "อาการแสดงเหมือน Moderate แต่รุนแรงกว่า",
+          "ABG: Hypoxemia (PaO2 <= 60 mmHg) และ/หรือ Hypercapnia + Acidosis (PaCO2 > 45 mmHg & pH < 7.35)"
+        ],
+        "action": "Admit รพ. / Respiratory Care Unit / ICU ทันที • คัดกรอง Mimics (Pneumonia, HF, MI/AF, PE, Pneumothorax) • Controlled O2 / HFNT / NIV (BiPAP first-line หาก pH <=7.35 & PaCO2 >=45) • VTE prophylaxis"
+      }
+    ],
+    "respiratory_support": [
+      {
+        "mode": "HFNT (10–60 L/min) — Fig. 4.8",
+        "tone": "sky",
+        "items": [
+          "Persistent hypoxemia (Acute hypoxemic respiratory failure)",
+          "ทน NIV ไม่ได้ หรือมีข้อห้ามใช้ NIV",
+          "Weaning O2 หลัง NIV หรือป้องกัน Reintubation"
+        ]
+      },
+      {
+        "mode": "NIV / BiPAP (First-line!) — Fig. 4.9",
+        "tone": "amber",
+        "items": [
+          "Respiratory acidosis: PaCO2 >= 45 mmHg (6.0 kPa) และ pH <= 7.35",
+          "หอบรุนแรง + ใช้กล้ามเนื้อช่วยหายใจ / Paradoxical abdomen / Intercostal retraction",
+          "Persistent hypoxemia แม้ให้ Supplemental O2 (ลด Intubation & Mortality 80–85% success)"
+        ]
+      },
+      {
+        "mode": "IMV / Intubation — Fig. 4.10",
+        "tone": "rose",
+        "items": [
+          "Persistent life-threatening hypoxemia แม้ใช้ HFNT/NIV หรือทน NIV/HFNT ไม่ได้",
+          "Respiratory / Cardiac arrest",
+          "ซึมลงหรือกระสับกระส่ายที่คุมด้วยยาไม่ได้, อาเจียน/สำลักรุนแรง, ขับเสมหะไม่ได้",
+          "Hemodynamic instability ไม่ตอบสนองต่อสารน้ำ/Vasopressor หรือ Arrhythmia รุนแรง"
+        ]
+      }
+    ],
+    "discharge_vaccines": {
+      "discharge_steps": [
+        "ทบทวนข้อมูลคลินิก/Lab และประเมินโรคร่วมโดยเฉพาะ CVD (ความเสี่ยง MACE สูงถึง 1 ปี)",
+        "ปรับ Maintenance therapy ก่อนกลับบ้าน (ผู้ป่วยที่มี Blood Eos สูงควรจำหน่ายด้วย LABA+LAMA+ICS)",
+        "ตรวจซ้ำเทคนิคพ่นยา + อธิบายการหยุดยา Acute (Steroid 5 วัน / ATB 5 วัน)",
+        "ประเมินความจำเป็น O2 ที่บ้าน (LTOT: PaO2 <=55 หรือ SaO2 <=88% ยืนยัน 2 ครั้งใน 3 สัปดาห์; หรือ 55–60 ร่วมกับ PHT/CHF/Hct >55%)",
+        "นัด Early follow-up ภายใน 1–4 สัปดาห์ (อาการ, เทคนิคพ่น, Pulm Rehab <4 สัปดาห์) และ 12–16 สัปดาห์ (Spirometry, LTOT reassessment)"
+      ],
+      "vaccines": [
+        "Influenza: ฉีดประจำทุกปี (HD-IIV3 / aIIV3 แนะนำในผู้สูงอายุ)",
+        "Pneumococcal: แนะนำ PCV20 หรือ PCV21 (1 เข็ม) หรือ PCV15 ตามด้วย PPSV23",
+        "RSV: แนะนำในผู้ป่วย COPD อายุ >= 50 ปี (และผู้สูงอายุ >= 75 ปีทุกราย)",
+        "COVID-19 (ตามแนวทางประเทศ), Tdap (ป้องกันไอกรนหากไม่ได้ฉีดช่วงวัยรุ่น) และ Herpes Zoster"
+      ]
+    }
+  },
+  "asthma": {
+    "id": "asthma",
+    "name": "Asthma — GINA 2026",
+    "source_label": "GINA 2026 Summary Guide (GINA 2026.pdf)",
+    "published_label": "Updated Jul 2026 (2026 Report)",
+    "verified_date": "2026-12-27",
+    "linked_orders": [
+      {
+        "setting": "ER",
+        "id": "er-asthma-exacerbation",
+        "label": "ER Acute Asthma"
+      },
+      {
+        "setting": "MED",
+        "id": "ward-asthma",
+        "label": "อายุรกรรม Acute Asthma"
+      },
+      {
+        "setting": "PED",
+        "id": "ped-asthma",
+        "label": "Pediatric Asthma"
+      }
+    ],
+    "highlights_2026": [
+      "ห้ามรักษา Asthma ด้วย SABA เดี่ยวในทุกช่วงอายุ (>=6 ปีขึ้นไป) — ทุกรายต้องได้รับยาที่มี ICS ร่วมด้วย",
+      "Track 1 (Preferred >=12 ปี): ใช้ Low-dose ICS-formoterol เป็น Reliever (AIR/MART) ลดการกำเริบรุนแรงได้ ~65% เทียบ SABA เดี่ยว",
+      "เด็ก 6–11 ปี Step 1: แนะนำ AIR-only (PRN low-dose ICS-formoterol หรือ PRN ICS+SABA)",
+      "Acute Asthma Exacerbation (Fig. 9): Target SpO2 = 92–95% • จำหน่ายด้วย Step 4 ICS-formoterol MART (>=12 ปี) และนัด F/U 2–7 วัน (เด็ก 2–5 วัน)"
+    ],
+    "diagnosis_criteria": [
+      {
+        "title": "1. ประวัติอาการระบบหายใจที่เปลี่ยนแปลงได้ (Variable symptoms)",
+        "detail": "Wheeze, หอบ, แน่นอก, ไอ — มักแย่ลงกลางคืน/ตื่นนอน, หลังออกแรง, โดนสารก่อภูมิแพ้/อากาศเย็น หรือหลังติดเชื้อไวรัส"
+      },
+      {
+        "title": "2. หลักฐาน Variable Expiratory Airflow (Table 1)",
+        "detail": "ผู้ใหญ่: Post-BD FEV1 หรือ FVC เพิ่ม >=12% และ >=200 mL (หรือ PEF >=20% หรือ 2-wk PEF variability >10%) | เด็ก 6–17 ปี: FEV1 เพิ่ม >=12% pred (หรือ PEF >=15% หรือ variability >13%)"
+      },
+      {
+        "title": "3. Type 2 Biomarkers (หากไม่มี Spirometry/ผลลบแต่คลินิกชัด)",
+        "detail": "FeNO สูง (ผู้ใหญ่/วัยรุ่น >50 ppb | เด็ก >35 ppb) หรือ Blood Eosinophils สูงกว่าค่าอ้างอิง ช่วยสนับสนุน Type 2 asthma (แต่ค่าต่ำไม่ตัด Asthma ออก)"
+      },
+      {
+        "title": "4. Asthma + COPD",
+        "detail": "ผู้ป่วยที่มีทั้ง COPD และประวัติ/ลักษณะ Asthma ต้องรักษาด้วย ICS-containing therapy เสมอ (ห้ามให้ Bronchodilator เดี่ยวเพราะเสี่ยง Admit/เสียชีวิตสูงขึ้น)"
+      }
+    ],
+    "adult_track1": [
+      {
+        "step": "Steps 1–2",
+        "badge": "AIR-only",
+        "regimen": "As-needed low-dose ICS-formoterol",
+        "dose": "Budesonide-formoterol 160/4.5 mcg: พ่น 1 puff เมื่อมีอาการ (รวมถึงก่อนออกกำลังกาย)"
+      },
+      {
+        "step": "Step 3",
+        "badge": "Low-dose MART",
+        "regimen": "Maintenance + Reliever ด้วย Low-dose ICS-formoterol",
+        "dose": "1 puff เช้า-เย็น (หรือวันละ 1 ครั้ง) + พ่น 1 puff เมื่อมีอาการ"
+      },
+      {
+        "step": "Step 4",
+        "badge": "Medium-dose MART",
+        "regimen": "Maintenance + Reliever ด้วย Medium-dose ICS-formoterol",
+        "dose": "2 puffs เช้า-เย็น + พ่น 1 puff เมื่อมีอาการ (สูงสุด 12 puffs/24 ชม. = Formoterol 54 mcg delivered)"
+      },
+      {
+        "step": "Step 5",
+        "badge": "Severe Asthma",
+        "regimen": "Add-on LAMA + ส่งต่อประเมิน Phenotype + พิจารณา Biologics",
+        "dose": "ลอง High-dose ICS-formoterol (จำกัด 3–6 เดือน) • Biologics: Anti-IgE (Omalizumab), Anti-IL5/5R (Mepolizumab, Benralizumab, Reslizumab, Depemokimab), Anti-IL4Rα (Dupilumab), Anti-TSLP (Tezepelumab)"
+      }
+    ],
+    "adult_track2": [
+      {
+        "step": "Step 1",
+        "badge": "AIR-only",
+        "regimen": "As-needed low-dose ICS + SABA (หลอดรวม หรือพ่น ICS ทุกครั้งที่พ่น SABA)",
+        "dose": "Budesonide-salbutamol 80/90 mcg (delivered) 2 puffs PRN (สูงสุด 6 ครั้ง/24 ชม.)"
+      },
+      {
+        "step": "Step 2",
+        "badge": "Low ICS",
+        "regimen": "Daily low-dose maintenance ICS",
+        "dose": "Reliever: As-needed low-dose ICS-SABA (แนะนำ) หรือ SABA (เช็ก Adherence ก่อนเสมอ!)"
+      },
+      {
+        "step": "Step 3",
+        "badge": "Low ICS-LABA",
+        "regimen": "Daily low-dose maintenance ICS-LABA",
+        "dose": "ห้ามใช้ ICS-formoterol เป็น Reliever หาก Maintenance ใช้ LABA ตัวอื่นที่ไม่ใช่ Formoterol!"
+      },
+      {
+        "step": "Step 4",
+        "badge": "Med ICS-LABA",
+        "regimen": "Daily medium-dose maintenance ICS-LABA",
+        "dose": "Reliever: As-needed low-dose ICS-SABA หรือ SABA"
+      },
+      {
+        "step": "Step 5",
+        "badge": "Severe Asthma",
+        "regimen": "Add-on LAMA + ส่งต่อประเมิน Phenotype + Biologics",
+        "dose": "พิจารณา High-dose ICS-LABA ระยะสั้น 3–6 เดือน; Maintenance OCS เป็นทางเลือกสุดท้ายเท่านั้น"
+      }
+    ],
+    "initial_selection_adult": [
+      {
+        "presentation": "อาการไม่บ่อย (<=2 วัน/สัปดาห์)",
+        "track1": "PRN low-dose ICS-formoterol (Steps 1–2)",
+        "track2": "PRN low-dose ICS+SABA (รวมหรือแยกหลอด)"
+      },
+      {
+        "presentation": "อาการ <3–5 วัน/สัปดาห์, สมรรถภาพปอดปกติ/ลดเล็กน้อย",
+        "track1": "PRN low-dose ICS-formoterol (Steps 1–2)",
+        "track2": "Daily low-dose ICS + PRN ICS-SABA/SABA"
+      },
+      {
+        "presentation": "อาการเกือบทุกวัน (>=4 วัน/สัปดาห์) หรือตื่นกลางคืน >=1 ครั้ง/สัปดาห์ หรือปอดลดลง",
+        "track1": "Low-dose ICS-formoterol MART (Step 3)",
+        "track2": "Daily low-dose ICS-LABA + PRN ICS-SABA/SABA"
+      },
+      {
+        "presentation": "อาการทุกวัน หรือตื่นกลางคืน >=1 ครั้ง/สัปดาห์ ร่วมกับปอดต่ำ/เพิ่งกำเริบ",
+        "track1": "Medium-dose ICS-formoterol MART (Step 4)",
+        "track2": "Daily medium-dose ICS-LABA + PRN ICS-SABA/SABA"
+      },
+      {
+        "presentation": "มาครั้งแรกด้วย Acute Exacerbation",
+        "track1": "รักษาภาวะกำเริบ (+OCS หากรุนแรง) -> เริ่ม Medium-dose MART (Step 4)",
+        "track2": "รักษาภาวะกำเริบ -> เริ่ม Medium-dose ICS-LABA + PRN ICS-SABA/SABA"
+      }
+    ],
+    "children_steps": [
+      {
+        "step": "Step 1",
+        "preferred": "AIR-only: PRN low-dose ICS-formoterol หรือ PRN low-dose ICS+SABA (หลอดรวมหรือแยก)",
+        "other": "ห้ามรักษาด้วย SABA เดี่ยว"
+      },
+      {
+        "step": "Step 2",
+        "preferred": "Daily low-dose ICS + Reliever PRN",
+        "other": "PRN ICS-formoterol / ICS-SABA หรือ Daily LTRA (ระวังผลข้างเคียงทางจิตเวชของ Montelukast!)"
+      },
+      {
+        "step": "Step 3",
+        "preferred": "Medium-dose ICS หรือ Low-dose ICS-LABA หรือ Low-dose ICS-formoterol MART (80/4.5 mcg 1 puff OD + 1 PRN)",
+        "other": "Low-dose ICS + LTRA"
+      },
+      {
+        "step": "Step 4",
+        "preferred": "Medium-dose ICS-LABA หรือ Low-dose ICS-formoterol MART (80/4.5 mcg 1 puff BID + 1 PRN, max 8/24h) หรือส่งต่อผู้เชี่ยวชาญ",
+        "other": "เพิ่ม Tiotropium หรือ LTRA ใน Step 3 controller"
+      },
+      {
+        "step": "Step 5",
+        "preferred": "ส่งต่อประเมิน Phenotype • พิจารณา Higher-dose ICS-LABA หรือ Add-on (Tiotropium >=6y, Omalizumab >=6y, Mepolizumab >=6y, Dupilumab >=6y)",
+        "other": "ส่งต่อกุมารแพทย์โรคระบบหายใจ"
+      }
+    ],
+    "exacerbation_triage": {
+      "mild": {
+        "label": "Mild Presentation",
+        "tone": "emerald",
+        "features": [
+          "พูดเป็นประโยค นอนราบได้ ไม่กระสับกระส่าย",
+          "RR ปกติหรือเร็วขึ้นเล็กน้อย • ไม่ใช้/ใช้กล้ามเนื้อช่วยหายใจเล็กน้อย",
+          "Wheeze ช่วงหายใจออกเล็กน้อยหรือไม่มี • Air entry ปกติ",
+          "RA SpO2 >= 94% • PEF > 70% personal best/predicted",
+          "เด็ก <18 ปี: PRAM 1–3"
+        ],
+        "actions": [
+          "ให้ Salbutamol 4 puffs ผ่าน pMDI + Spacer (ทีละ 1 puff เขย่าก่อนพ่น) หรือ Budesonide-formoterol 160/4.5 mcg 2 puffs",
+          "ประเมินอาการซ้ำ และพ่นซ้ำได้อีก 1 ครั้งที่ 30–60 นาทีหากจำเป็น",
+          "ทบทวนซ้ำที่ 1 ชม.: หากดีขึ้นเข้าเกณฑ์ Mild ต่อเนื่อง >=1–2 ชม., RA SpO2 >=92%, PEF >70% -> เตรียมจำหน่ายพร้อม Controller + Action Plan"
+        ]
+      },
+      "moderate": {
+        "label": "Moderate Presentation",
+        "tone": "amber",
+        "features": [
+          "พูดเป็นวลี ชอบนั่งเอนมากกว่านอน ไม่กระสับกระส่าย",
+          "RR เร็วขึ้นแต่ <= 30/min • ใช้กล้ามเนื้อช่วยหายใจ",
+          "มี Expiratory wheezing • Air entry ลดลง",
+          "RA SpO2 >= 92% • PEF 50–70% personal best/predicted",
+          "เด็ก <18 ปี: PRAM 4–7"
+        ],
+        "actions": [
+          "ให้ Salbutamol 4–6 puffs ผ่าน pMDI + Spacer (หรือ 2.5 mg Neb) ทุก 20–30 นาที สูงสุด 3 ครั้ง",
+          "เพิ่ม Ipratropium 4 puffs (20 mcg/puff) ร่วมกับ Salbutamol สูงสุด 3 ครั้งหากจำเป็น",
+          "เริ่ม Oral Corticosteroids ทันที: ผู้ใหญ่ Prednisolone 40–50 mg เช้า x 5–7 วัน | เด็ก 1–2 mg/kg/day (max 40 mg) เช้า x 3–5 วัน",
+          "ทบทวนซ้ำที่ 1 ชม. (SpO2, RR, Air entry, PEF/PRAM): หากไม่ดีขึ้น/แย่ลง -> ยกระดับเป็นการรักษาแบบ Severe / ส่งต่อ acute care!"
+        ]
+      },
+      "severe": {
+        "label": "Severe / Life-Threatening",
+        "tone": "rose",
+        "features": [
+          "เข้าเกณฑ์ใดข้อหนึ่ง: พูด/ดื่ม/นอนราบไม่ได้, RA SpO2 < 92%, RR > 30/min, Silent/quiet chest, PEF < 50%",
+          "เด็ก <18 ปี: PRAM 8–12",
+          "ACUTELY LIFE-THREATENING (ส่ง ICU ทันที!): ซึม สับสน เขียว (Cyanosed) [PRAM 11–12]"
+        ],
+        "actions": [
+          "ส่งต่อ Acute care / ED / ICU ทันที และเริ่มการรักษาเดี๋ยวนี้! (หากมี Anaphylaxis ร่วมด้วย -> ฉีด Epinephrine IM/nasal เป็นอันดับแรก!)",
+          "Salbutamol 6–10 puffs ผ่าน pMDI + Spacer (หรือ 5 mg Neb) ซ้ำทุก 20–30 นาที + Ipratropium 4 puffs ทุกครั้งสูงสุด 3 ครั้ง",
+          "ให้ Oxygen โดยตั้งเป้าหมาย SpO2 = 92–95% (ระวัง overestimate ในผิวคล้ำ)",
+          "ให้ Systemic Corticosteroids ทันที (PO หรือ IV หากทานไม่ได้) + Monitor ต่อเนื่อง (ห้ามให้ Sedatives!)"
+        ]
+      }
+    },
+    "discharge_checklist": [
+      "เกณฑ์จำหน่าย: อาการเข้าเกณฑ์ Mild ต่อเนื่อง >=1–2 ชม. หลัง SABA ล่าสุด, RA SpO2 >=92%, PEF ดีขึ้นและ >70%, ที่บ้านดูแลได้",
+      "เริ่มหรือปรับขึ้นยาควบคุมที่มี ICS: แนะนำ Step 4 ICS-formoterol MART (>=12 ปี) หรือ Medium-dose ICS-LABA + Reliever PRN (ห้ามจ่าย SABA เดี่ยว!)",
+      "ย้ำให้ใช้ Reliever เฉพาะเมื่อมีอาการ (As-needed) ไม่พ่นเป็นประจำ",
+      "ตรวจและสอนเทคนิคพ่นยา + ใช้ Spacer หากเป็น pMDI + มอบ Written Asthma Action Plan + ให้ยา OCS ครบกำหนด",
+      "นัดตรวจติดตาม (In-person): ผู้ใหญ่ภายใน 2–7 วัน | เด็กภายใน 2–5 วัน (และส่งต่อผู้เชี่ยวชาญหากต้องใช้ OCS >1 ครั้งในปีที่ผ่านมา)"
+    ]
+  }
+}

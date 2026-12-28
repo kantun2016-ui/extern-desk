@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react';
-import { CheckSquare, Square, AlertOctagon, Search } from 'lucide-react';
+import { CheckSquare, Square, AlertOctagon, Search, ImageIcon } from 'lucide-react';
 import proceduresData from '../data/procedures.json';
+import ProcedureFiguresPanel from './ProcedureFiguresPanel';
 
 const DEPT_TABS = [
   { id: 'ALL', label: `ทั้งหมด (${proceduresData.length})` },
@@ -79,12 +80,13 @@ export default function ProcedureDeck() {
             type="button"
             id={`proc-pill-${p.id}`}
             onClick={() => setSelectedId(p.id)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
+            className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
               p.id === proc.id
                 ? 'bg-slate-900 text-white border-slate-900 shadow-xs'
                 : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
             }`}
           >
+            {Array.isArray(p.figures) && p.figures.length > 0 && <ImageIcon className="w-3 h-3 opacity-80 shrink-0" />}
             {p.title}
           </button>
         ))}
@@ -103,6 +105,8 @@ export default function ProcedureDeck() {
           {proc.category} • เวลาโดยประมาณ {proc.duration}
         </p>
       </div>
+
+      <ProcedureFiguresPanel figures={proc.figures} />
 
       {Array.isArray(proc.review_highlights) && proc.review_highlights.length > 0 && (
         <div className="rounded-2xl bg-yellow-50 border border-yellow-300 p-3.5 space-y-1 text-xs text-yellow-950">

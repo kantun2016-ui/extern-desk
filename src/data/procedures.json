@@ -110,6 +110,12 @@
     ],
     "review_highlights": [
       "ชนิดและขนาดของ Prophylactic Antibiotic หลัง Manual Removal of Placenta ให้ตรวจสอบตามสูตรห้องคลอดของ รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mrp-cleavage-plane.webp",
+        "caption": "เทคนิค Manual Removal of Placenta (ล้วงรก): มือข้างนอกจับประคองยอดมดลูก (Uterine fundus) ทางหน้าท้องให้มั่นคงเพื่อป้องกันมดลูกปลิ้น/ทะลุ ส่วนมือข้างในใส่ถุงมือยาวสอดตามสายสะดือขึ้นไปหาขอบรก แล้วใช้สันมือ (Ulnar edge) ค่อยๆ เลาะตามแนว Cleavage plane ระหว่างรกกับผนังมดลูกจนหลุดครบทั้งก้อน"
+      }
     ]
   },
   {
@@ -134,6 +140,16 @@
     "contraindications_red_flags": [
       "ห้ามทำ ARM หากส่วนนำยังไม่ Engage (เสี่ยง **Umbilical cord prolapse**!), สงสัย Vasa previa / Placenta previa, หรือ Active HSV",
       "หากหลังเจาะพบ FHR drop ทันที -> ตรวจภายในเช็ก Cord prolapse ทันที!"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/arm-amnihook-technique.webp",
+        "caption": "เทคนิคการเจาะถุงน้ำคร่ำ (Amniotomy / ARM): สอดนิ้วชี้และนิ้วกลางตรวจภายในให้แน่ใจว่าศีรษะทารก Engagement แล้วและไม่มีสายสะดือย้อย (Funic presentation) แล้วสอด Amnihook แนบระหว่างนิ้วมือทั้งสองเกี่ยวเปิดถุงน้ำคร่ำอย่างนุ่มนวล จากนั้นคาไว้ให้น้ำคร่ำไหลช้าๆ พร้อมฟัง FHR ทันที"
+      },
+      {
+        "src": "/procedures/arm-cord-prolapse-types.webp",
+        "caption": "ข้อห้ามและภาวะแทรกซ้อนที่ต้องคัดกรองก่อน-หลัง ARM: แยก Occult cord prolapse, Funic presentation (คลำพบสายสะดือเต้นใต้ถุงน้ำ = ห้ามเจาะ!) และ Overt cord prolapse (Emergency! ดันส่วนนำขึ้น + เตรียม Emergency C-section STAT)"
+      }
     ]
   },
   {
@@ -162,6 +178,20 @@
     ],
     "review_highlights": [
       "ตรวจสอบเกณฑ์จำกัดจำนวนครั้งที่ดึง (<=3 pulls), จำนวนครั้งที่ Cup หลุด (<=2–3 pop-offs) และแรงดูดสูงสุดตามแนวทางห้องคลอด รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/vacuum-flexion-point.webp",
+        "caption": "Flexion Point (ตำแหน่งวางกึ่งกลาง Vacuum Cup): อยู่บนแนว Sagittal suture ห่างจาก Posterior fontanelle มาด้านหน้า 3 cm (และห่างจาก Anterior fontanelle 6 cm) โดยให้ขอบ Cup ชิด Posterior fontanelle และหมุน Indicator knob ชี้ไปทาง Posterior fontanelle เพื่อรักษาการก้มของศีรษะทารก"
+      },
+      {
+        "src": "/procedures/vacuum-pudendal-block.webp",
+        "caption": "กายวิภาค Pudendal Nerve Block (Transvaginal approach): ใช้นิ้วชี้และนิ้วกลางคลำ Tip ของ Ischial spine เป็นจุดอ้างอิง แทงเข็มผ่านปลอกป้องกัน (Iowa trumpet) ไปยังด้าน Posteromedial ต่อ Ischial spine ทะลุ Sacrospinous ligament ดูดทดสอบไม่มีเลือดแล้วฉีดยาชา"
+      },
+      {
+        "src": "/procedures/vacuum-equipment.webp",
+        "caption": "ชุดอุปกรณ์ Vacuum Extraction: Malmström metal cup (ขนาด 4, 5, 6 ซม. นิยมเบอร์ 5), Silicone/Soft cup, โซ่ดึง/Traction bar และสายต่อเครื่องดูดสุญญากาศ (ค่อยๆ ลดความดันทีละ 0.2 kg/cm² ทุก 2 นาทีจนถึง -0.8 kg/cm²)"
+      }
     ]
   },
   {
@@ -625,6 +655,12 @@
     ],
     "review_highlights": [
       "ตรวจสอบเกณฑ์หยุดยา Anticoagulant/Antiplatelet และเกณฑ์ INR/Platelet ของโรงพยาบาลก่อนทำหัตถการ (แนวทาง BTS/SIR ปัจจุบันอนุญาตให้ทำด้วย Ultrasound guidance ได้ในบางกรณีที่มีความเสี่ยงต่ำ)"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/thoracentesis-landmark.webp",
+        "caption": "การจัดท่าและตำแหน่งเจาะปอด (Thoracentesis): ให้ผู้ป่วยนั่งเอนตัวไปด้านหน้าวางแขนบนโต๊ะข้างเตียง เจาะต่ำกว่าระดับเคาะทึบ 1–2 ช่องซี่โครง (ห้ามต่ำกว่าขอบซี่โครงที่ 9 เพื่อเลี่ยงตับ/ม้าม/กระบังลม!) และแทงเข็มชิด 'ขอบบนของซี่โครงล่าง' (Superior border of rib) เพื่อหลีกเลี่ยง Intercostal neurovascular bundle"
+      }
     ]
   },
   {

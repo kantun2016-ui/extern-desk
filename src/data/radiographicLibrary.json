@@ -2148,5 +2148,242 @@
       "**LIMB-THREATENING VASCULAR EMERGENCY (ห้ามพลาด!)**: อุบัติการณ์ **Popliteal Artery Injury สูงถึง 15–30%** (แม้เข่าจะหลุดแล้วเด้งเข้าเองก่อนมาถึง ER!) และ **Common Peroneal Nerve Injury (~25%)** -> **Immediate Closed Reduction + ตรวจ Pedal Pulses & ABI ทันที!** หาก **ABI < 0.9** หรือคลำชีพจรไม่ได้ -> **CT Angiography (CTA) + Consult Vascular Surgery STAT (Revascularization ภายใน 6–8 ชม.เพื่อป้องกัน Amputation!)**"
     ],
     "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (p.9–10)"
+  },
+  {
+    "id": "ped-asd-cxr-ekg-echo",
+    "ward": "PED",
+    "modality": "PA/Lateral CXR + 12-Lead EKG + Echocardiogram (3 Views)",
+    "diagnosis": "Atrial Septal Defect (ASD Secundum) — CXR, 'Crochetage Sign' EKG & Echo Closure Cutoff",
+    "image": "/radiology/ped-asd-cxr.webp",
+    "findings": [
+      "**PA & Lateral Chest X-ray (ภาพที่ 1)**: หัวใจโต (**RAE + RVH** — ยอดหัวใจกระดกขึ้น), **Prominent Main Pulmonary Artery (MPA)**, และ **Increased Pulmonary Blood Flow (PBF)** (มักไม่พบ LAE!)",
+      "**12-Lead EKG — Classic 'Crochetage Sign' (ภาพที่ 2)**: **Right Axis Deviation (RAD)**, **rsR' pattern ใน V1** (Incomplete RBBB จาก RV volume overload) และ **'Crochetage Sign'** (รอยหยักใกล้ยอดคลื่น R ใน Lead II, III, aVF — **Specificity 86%!**) — หมายเหตุ: หากเป็น **ASD Primum** จะพบ **Left Superior Axis Deviation!**",
+      "**Echocardiogram & Closure Cutoff (ภาพที่ 3)**: Subcostal 4-chamber view เห็นรอยโหว่ผนังกั้นห้องบน + Color Doppler L-to-R shunt — **Indication for Device/Surgical Closure**: มีอาการ (Symptomatic) หรือ **Large Shunt (Qp:Qs >= 1.5)** ร่วมกับ RV volume overload (ASD Secundum `< 3 mm` ปิดเอง 100%, `> 8 mm` แทบไม่ปิดเอง!)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (Rattawanlop Somanandana, MD — BAH; p.28–34)",
+    "images": [
+      {
+        "view": "PA & Lateral CXR — RAE/RVH, Enlarged MPA & Increased PBF",
+        "src": "/radiology/ped-asd-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — RAD, rsR' (V1) & 'Crochetage Sign' in Inferior Leads",
+        "src": "/radiology/ped-asd-ekg-crochetage.webp"
+      },
+      {
+        "view": "Transthoracic / Contrast Echocardiogram — Atrial Septal Defect Dropout",
+        "src": "/radiology/ped-asd-echo.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-vsd-cxr-ekg-echo",
+    "ward": "PED",
+    "modality": "PA/Lateral CXR + 12-Lead EKG + Color Doppler Echocardiogram (3 Views)",
+    "diagnosis": "Ventricular Septal Defect (VSD) — Cardiomegaly (LAE/LVH), Biventricular EKG & Echo Types",
+    "image": "/radiology/ped-vsd-cxr.webp",
+    "findings": [
+      "**PA & Lateral Chest X-ray (ภาพที่ 1)**: หัวใจโตจาก **LAE + LVH** (Apex ชี้ลงล่าง-ซ้าย ต่างจาก ASD!), **Prominent MPA**, และ **Increased Pulmonary Blood Flow (PBF)**",
+      "**12-Lead EKG (ภาพที่ 2)**: พบ **LAE + LVH / Biventricular Hypertrophy (BVH)** (Katz-Wachtel phenomenon: Equiphasic tall R + deep S `> 50 mm` ใน Mid-precordial leads V2–V4)",
+      "**Color Doppler Echocardiogram & Surgical Cutoff (ภาพที่ 3)**: แยกตำแหน่ง **Perimembranous (พบบ่อยสุด ~80%)**, **Muscular (~20% ปิดเองได้บ่อย ~60%)**, **Outlet/Supracristal** (เสี่ยง **Aortic Valve Prolapse & AR** -> ปิดเลย!), และ **Inlet** — **Closure Indications**: Uncontrolled CHF/FTT, **Large Shunt (Qp:Qs > 2.0)**, **AV prolapse with progressive AR**, หรือประวัติ Infective Endocarditis!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (p.44–48)",
+    "images": [
+      {
+        "view": "PA & Lateral CXR — LAE/LVH Cardiomegaly, Prominent MPA & Increased PBF",
+        "src": "/radiology/ped-vsd-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — LAE & LVH / Biventricular Hypertrophy (V2–V6)",
+        "src": "/radiology/ped-vsd-ekg.webp"
+      },
+      {
+        "view": "2D & Color Doppler Echo + Anatomic VSD Classification Diagram",
+        "src": "/radiology/ped-vsd-echo.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-avsd-cxr-ekg-echo",
+    "ward": "PED",
+    "modality": "PA/Lateral CXR + 12-Lead EKG + Echocardiogram (3 Views)",
+    "diagnosis": "Atrioventricular Septal Defect (AVSD / Endocardial Cushion Defect — Down Syndrome)",
+    "image": "/radiology/ped-avsd-ekg-left-axis.webp",
+    "findings": [
+      "**12-Lead EKG — Pathognomonic Clue! (ภาพที่ 1)**: พบ **Left Superior QRS Axis Deviation (-30° ถึง -150° — คลื่น S ลึกใน Lead II, III, aVF!)** ร่วมกับ **PR Prolongation (1st-degree AV block)** และ Combined Ventricular Hypertrophy — เกิดจาก AV node และ His bundle ถูกเลื่อนไปด้านหลังและล่าง!",
+      "**PA & Lateral Chest X-ray (ภาพที่ 2)**: หัวใจโตทุกห้อง (**RAE + LAE + BVH**) ร่วมกับ **Increased Pulmonary Blood Flow** มาก (เสี่ยงเกิด **PVOD / Eisenmenger เร็วมากภายในอายุ 6 เดือน!**)",
+      "**Echocardiogram (ภาพที่ 3)**: ลิ้น AV ทั้งสองข้างเกาะอยู่ใน **ระนาบเดียวกัน (Common AV Valve)**, ไม่มี AV septum (**'Scooped-out' appearance**), และ LVOT ยืดยาว (**'Goose-Neck Deformity'**) — **~70% ของ Complete AVSD พบใน Down Syndrome (Trisomy 21)!** -> วางแผนผ่าตัดซ่อมแซมเร็วที่อายุ **3–6 เดือน**!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (p.52–53, 60–64)",
+    "images": [
+      {
+        "view": "12-Lead EKG — Pathognomonic Left Superior QRS Axis & PR Prolongation",
+        "src": "/radiology/ped-avsd-ekg-left-axis.webp"
+      },
+      {
+        "view": "PA & Lateral CXR — Massive Cardiomegaly (All Chambers) & Increased PBF",
+        "src": "/radiology/ped-avsd-cxr.webp"
+      },
+      {
+        "view": "Echocardiogram — Common AV Valve Insertion & Primum/Inlet Septal Defect",
+        "src": "/radiology/ped-avsd-echo.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-rheumatic-valvulitis-echo",
+    "ward": "PED",
+    "modality": "2D & Color Doppler Echocardiogram — AHA 2015 Jones Echo Criteria (2 Views)",
+    "diagnosis": "Acute Rheumatic Fever (ARF) & Rheumatic Heart Disease — Pathological MR & AR Echo Cutoffs",
+    "image": "/radiology/ped-rhd-mitral-echo.webp",
+    "findings": [
+      "**Rheumatic Mitral Valvulitis — Pathological MR (ภาพที่ 1 — AHA 2015 Echo Cutoffs ครบ 4 ข้อ!)**: (1) เห็นใน **>= 2 Views**, (2) **Jet Length >= 2.0 cm** อย่างน้อย 1 view, (3) **Peak Velocity > 3.0 m/s**, (4) **Pansystolic jet** อย่างน้อย 1 envelope — ลักษณะโครงสร้างเด่น: **Bileaflet thickening, Fused commissures, 'Hockey-Stick' Anterior Mitral Leaflet & Eccentric Posteriorly Directed MR Jet**!",
+      "**Rheumatic Aortic Valvulitis — Pathological AR (ภาพที่ 2 — AHA 2015 Echo Cutoffs ครบ 4 ข้อ!)**: (1) เห็นใน **>= 2 Views**, (2) **Jet Length >= 1.0 cm** อย่างน้อย 1 view, (3) **Peak Velocity > 3.0 m/s**, (4) **Pandiastolic jet** อย่างน้อย 1 envelope — พบ **Rolled / Thickened Aortic Cusp Edges** (สำคัญ: ประเทศไทยเป็น **Moderate-to-High Risk Population** สำหรับ Revised Jones Criteria 2015 -> **Subclinical Echo Carditis นับเป็น Major Criterion!**)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (AHA 2015 Jones Criteria; p.39–42)",
+    "images": [
+      {
+        "view": "2D & Color Doppler Echo — Rheumatic Mitral Thickening & Pathological MR (>= 2 cm)",
+        "src": "/radiology/ped-rhd-mitral-echo.webp"
+      },
+      {
+        "view": "2D & Color Doppler Echo — Rheumatic Aortic Cusp Thickening & Pathological AR (>= 1 cm)",
+        "src": "/radiology/ped-rhd-aortic-echo.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-round-necrotizing-pneumonia-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray — Pediatric Bacterial Pneumonia Variants (2 Views)",
+    "diagnosis": "Pediatric Round Pneumonia & Lung Abscess vs Necrotizing Pneumonia",
+    "image": "/radiology/ped-round-pneumonia-cxr.webp",
+    "findings": [
+      "**Round Pneumonia in Children (ภาพที่ 1)**: เงาฝ้าขอบคมกลมคล้ายก้อนเนื้องอก (**Well-defined spherical opacity, no air-fluid level**) พบบ่อยในเด็กเล็ก (`< 8 ปี` เนื่องจาก Pores of Kohn ยังพัฒนาไม่สมบูรณ์) เชื้อพบบ่อยสุดคือ ***Streptococcus pneumoniae*** -> **ห้ามรีบส่ง CT Chest ทันที!** ให้รักษาด้วยยาปฏิชีวนะแล้วถ่าย **Follow-up CXR ใน 2–4 สัปดาห์** ก้อนจะยุบหายไป!",
+      "**Lung Abscess vs Necrotizing Pneumonia (ภาพที่ 2 — Lancet 2020)**: **(A) Lung Abscess** = โพรงเดี่ยวผนังหนาขอบไม่เรียบมี **Air-fluid level ชัดเจน**; **(B) Necrotizing Pneumonia** = ปอดทึบทั้งกลีบ/ทั้งข้างร่วมกับ **Multiple small thin-walled necrotic cavities / pneumatoceles** (พบบ่อยจาก *S. pneumoniae* หรือ MRSA/CA-MRSA -> ต้องให้ IV ATB ครอบคลุมนาน + ส่ง Chest CT หากไม่ดีขึ้น!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.18, 41)",
+    "images": [
+      {
+        "view": "PA CXR — Pediatric Round Pneumonia (S. pneumoniae Mimicking Lung Mass)",
+        "src": "/radiology/ped-round-pneumonia-cxr.webp"
+      },
+      {
+        "view": "PA CXR — (A) Lung Abscess (Air-Fluid Level) vs (B) Necrotizing Pneumonia",
+        "src": "/radiology/ped-abscess-necrotizing-pna-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-atelectasis-silhouette-spine-sign-cxr",
+    "ward": "PED",
+    "modality": "PA & Lateral Chest X-ray — Lobar Localization Signs (3 Views)",
+    "diagnosis": "Lobar Atelectasis, RML 'Silhouette Sign' & LLL Lateral 'Spine Sign'",
+    "image": "/radiology/ped-rml-silhouette-sign-cxr.webp",
+    "findings": [
+      "**Right Middle Lobe (RML) 'Silhouette Sign' (ภาพที่ 1)**: เมื่อเนื้อปอดทึบอยู่ชิดกับโครงสร้างความหนาแน่นน้ำจะลบขอบเขตนั้นหายไป — **RML ลบ Right Heart Border**, **Lingula ลบ Left Heart Border**, **RLL/LLL ลบ Hemidiaphragm**!",
+      "**Left Lower Lobe (LLL) Atelectasis — Volume Loss Signs (ภาพที่ 2)**: เงาทึบสามเหลี่ยมหลังเงาหัวใจ (**Retrocardiac sail opacity**) + **ลบ Left Hemidiaphragm** + **Mediastinum/Trachea ดึงเอียงไปฝั่งที่มีพยาธิสภาพ (Ipsilateral shift)** + ยกกะบังลมขึ้น + ซี่โครงชิดกัน!",
+      "**Positive Lateral 'Spine Sign' — LLL Pneumonia (ภาพที่ 3)**: ปกติบน Lateral CXR กระดูกสันหลังทรวงอกจะค่อยๆ **ดำลงเรื่อยๆ** จากบนลงล่าง — หากท่อนล่างกลับ **ขาวทึบขึ้น ('Positive Spine Sign')** แสดงว่ามี **Lower Lobe Pneumonia / Effusion / Mass** ซ่อนอยู่หลังหัวใจ!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.28, 33, 37)",
+    "images": [
+      {
+        "view": "PA CXR — Right Middle Lobe (RML) Silhouette Sign (Obliterated Right Heart Border)",
+        "src": "/radiology/ped-rml-silhouette-sign-cxr.webp"
+      },
+      {
+        "view": "PA & Lateral CXR — Left Lower Lobe (LLL) Atelectasis with Ipsilateral Volume Loss",
+        "src": "/radiology/ped-lll-atelectasis-cxr.webp"
+      },
+      {
+        "view": "PA & Lateral CXR — LLL Pneumonia with Classic Positive Lateral 'Spine Sign'",
+        "src": "/radiology/ped-lll-spine-sign-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-pleural-effusion-lung-us-cxr-ct",
+    "ward": "PED",
+    "modality": "PA/Lateral Decubitus CXR + Contrast Chest CT + Thoracic Ultrasound (3 Views)",
+    "diagnosis": "Pediatric Pleural Effusion & Empyema Thoracis — Decubitus Cutoff, CT & Thoracic US",
+    "image": "/radiology/ped-pleural-effusion-decubitus-cxr.webp",
+    "findings": [
+      "**Upright PA & Lateral Decubitus CXR (ภาพที่ 1 — Cutoff เจาะน้ำ!)**: เห็น **Blunted Costophrenic Angle & Meniscus Sign** — ท่านอนตะแคง **Lateral Decubitus** ยืนยันน้ำไหลอิสระ (Free-flowing) และใช้ **Cutoff ความหนา >= 10 mm (>= 1 cm)** เป็นเกณฑ์ปลอดภัยในการเจาะ **Diagnostic Thoracentesis**!",
+      "**Large Empyema — CXR & Contrast Chest CT (ภาพที่ 2)**: ปอดขาวทึบทั้งข้าง (**White-out Hemithorax**) ร่วมกับ **Contralateral Mediastinal Shift** (ดันหัวใจไปฝั่งตรงข้าม ต่างจาก Atelectasis!) บน CT เห็น **Loculated Fluid + Enhanced Thickened Pleura ('Split Pleura Sign')**",
+      "**Bedside Thoracic Ultrasound (ภาพที่ 3 — Gold Standard แยก Empyema!)**: แยก Simple anechoic effusion ออกจาก **Complex Septated / Fibrinous Empyema** (เห็นเส้น Fibrin strands & Pockets ลอยอยู่รอบปอดที่ Consolidated) และใช้ Guide ตำแหน่งเจาะ/ใส่ ICD หรือพิจารณา Fibrinolytic / VATS!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.39–40, 48)",
+    "images": [
+      {
+        "view": "Upright PA & Lateral Decubitus CXR — Free-Flowing Pleural Fluid (>= 10 mm Cutoff)",
+        "src": "/radiology/ped-pleural-effusion-decubitus-cxr.webp"
+      },
+      {
+        "view": "PA CXR & Contrast Chest CT — Massive Empyema with Contralateral Shift & Split Pleura",
+        "src": "/radiology/ped-pleural-effusion-cxr-ct.webp"
+      },
+      {
+        "view": "Bedside Thoracic Ultrasound — Consolidated Lung Floating in Septated Pleural Effusion",
+        "src": "/radiology/ped-pleural-effusion-lung-us.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-pneumothorax-lung-us-m-mode",
+    "ward": "PED",
+    "modality": "Supine Chest X-ray + Point-of-Care Lung Ultrasound M-Mode (2 Views)",
+    "diagnosis": "Pneumothorax — Supine 'Deep Sulcus Sign' & Lung US 'Seashore vs Barcode Sign'",
+    "image": "/radiology/ped-ptx-lung-us-mmode.webp",
+    "findings": [
+      "**Point-of-Care Lung Ultrasound M-Mode (ภาพที่ 1 — Sensitivity สูงกว่า Supine CXR!)**: **Normal Lung = 'Seashore Sign'** (คลื่นทะเลด้านบน + เม็ดทรายละเอียดด้านล่างจาก Lung sliding) vs **Pneumothorax = 'Barcode / Stratosphere Sign'** (เส้นตรงขนานกันทั้งหมดเนื่องจาก **Absent Lung Sliding!** — หากเห็น **Lung Point** มี Specificity **100%** สำหรับ Pneumothorax!)",
+      "**Supine Chest X-ray — 'Deep Sulcus Sign' (ภาพที่ 2)**: ในผู้ป่วยนอนหงาย (ICU/Trauma/เด็กเล็ก) ลมจะลอยขึ้นด้านหน้าและกดลงมุมล่างสุดทำให้ **Costophrenic Sulcus ลึกและดำผิดปกติ ('Deep Sulcus Sign')** ร่วมกับขอบ Visceral pleura และ **No peripheral lung markings**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.43, 47)",
+    "images": [
+      {
+        "view": "Lung Ultrasound M-Mode — Normal 'Seashore Sign' vs Pneumothorax 'Barcode Sign'",
+        "src": "/radiology/ped-ptx-lung-us-mmode.webp"
+      },
+      {
+        "view": "Supine CXR — Bilateral Pneumothorax with Classic 'Deep Sulcus Sign'",
+        "src": "/radiology/ped-ptx-deep-sulcus-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-upper-airway-fb-lateral-neck-xray",
+    "ward": "PED",
+    "modality": "Lateral Neck Airway X-ray",
+    "diagnosis": "Pediatric Upper Airway / Pharyngeal Foreign Body (Fish Bone) & Prevertebral Cutoffs",
+    "image": "/radiology/ped-upper-airway-fb-neck-xray.webp",
+    "findings": [
+      "**Lateral Neck Soft-Tissue X-ray**: เห็นเงาสิ่งแปลกปลอมทึบรังสี (**Linear Radiopaque Fish Bone**) ปักค้างแนวตั้งบริเวณ Vallecula / หน้า Epiglottis — ข้อควรจำ: ก้างปลาบางชนิดหรือพลาสติกอาจ **Radiolucent** (ฟิล์มปกติไม่ตัดออก! ต้องส่องกล้อง ENT)",
+      "**Prevertebral Soft-Tissue Thickness Cutoffs (กันพลาด Retropharyngeal Abscess!)**: ถ่ายท่าคอเหยียดหายใจเข้า — **ระดับ C2 <= 7 mm** (เด็กและผู้ใหญ่) และ **ระดับ C6 <= 14 mm ในเด็ก** (`<= 22 mm` ในผู้ใหญ่) หรือหนากว่า **> 50% ของความกว้าง Vertebral body ที่ระดับ C2**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (RadioGraphics 2015; p.52)"
+  },
+  {
+    "id": "neonate-normal-thymus-sail-wave-cxr",
+    "ward": "NEONATE",
+    "modality": "Chest X-ray (AP Upright — 3 Classic Normal Infant Thymus Signs)",
+    "diagnosis": "Normal Infant Thymus — 'Sail Sign', 'Wave Sign' & 'Cardiothymic Notch' (Pseudomass!)",
+    "image": "/radiology/neo-normal-thymus-sail-wave-cxr.webp",
+    "findings": [
+      "**3 Classic Normal Thymus Signs (ห้ามวินิจฉัยผิดเป็น Mediastinal Mass หรือ Pneumonia!)**: (1) **Thymic Sail Sign**: เงาสามเหลี่ยมคล้ายใบเรือยื่นออกด้านขวาขอบล่างเรียบคมตรงแนว Minor fissure, (2) **Thymic Wave Sign**: ขอบนอกเป็นคลื่นลูกคลื่นอ่อนโยนจากการถูกกดด้วยปลายซี่โครงหน้า (ยืนยันว่าเป็นเนื้อเยื่ออ่อนนุ่ม!), (3) **Cardiothymic Notch**: รอยหยักชัดเจนตรงรอยต่อเงา Thymus กับขอบหัวใจ!",
+      "**เกณฑ์อายุและจุดแยกจาก Tumor**: พบปกติชัดเจนในทารกแรกเกิดจนถึงอายุ **2–4 ปี** (และอาจฝ่อลงชั่วคราวเมื่อเครียด/ติดเชื้อ/ได้ Steroid) — **จุดสำคัญที่สุดคือ NO Tracheal Deviation / NO Airway Compression** และลักษณะเปลี่ยนรูปได้เมื่อหายใจเข้า-ออก!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.10)"
+  },
+  {
+    "id": "surg-acute-pancreatitis-atlanta-ct",
+    "ward": "SURG",
+    "modality": "Contrast-Enhanced CT Abdomen — Revised Atlanta 4-Type Collection Matrix",
+    "diagnosis": "Acute Pancreatitis — Revised Atlanta CT Classification (APFC, Pseudocyst, ANC & WON)",
+    "image": "/radiology/surg-acute-pancreatitis-atlanta-ct.webp",
+    "findings": [
+      "**Revised Atlanta 4-Type Fluid/Necrotic Collection Cutoffs (จุดตัดเวลาที่ 4 สัปดาห์!)**: แยกตามเนื้อตับอ่อน (Interstitial vs Necrotizing) และระยะเวลา (`< 4 wk` vs `>= 4 wk`): (1) **< 4 wk + Interstitial** = **APFC** (Acute Peripancreatic Fluid Collection — น้ำเนื้อเดียวไม่มีผนัง), (2) **>= 4 wk + Interstitial** = **Pancreatic Pseudocyst** (มีผนังชัดเจน, ไม่มีเนื้อตาย), (3) **< 4 wk + Necrotizing** = **ANC** (Acute Necrotic Collection — ปนเนื้อตาย/ของเหลวไม่เป็นเนื้อเดียว ไม่มีผนัง), (4) **>= 4 wk + Necrotizing** = **Walled-Off Necrosis (WON)** (ก้อนเนื้อตายที่มีผนังหุ้มชัด!)",
+      "**เวลาส่ง Contrast CT & แนวทางรักษา (Step-Up Approach)**: **ห้ามรีบส่ง CT เร็วเกินไป!** เวลาที่แม่นที่สุดในการประเมิน Necrosis คือ **หลังเริ่มป่วย >= 72–96 ชม. (Day 3–4)** (หรือ Day 7 หาก Mild ไม่ดีขึ้น) — หากพบ **Gas Bubbles ภายในก้อน (Infected Necrosis!)** -> ให้ **IV Carbapenem + Delay Drainage จน >= 4 สัปดาห์** (หาก Stable) แล้วทำ **Step-Up Approach (Percutaneous/Endoscopic Drainage -> Necrosectomy)**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/Topic review acute cholang-chole-pan.pdf (R2 Ekapon Panyayuttakan, MD; Revised Atlanta Criteria; p.44–47)"
   }
 ]

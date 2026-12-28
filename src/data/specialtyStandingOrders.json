@@ -541,5 +541,67 @@
         "**ผู้ป่วยเบาหวาน + ไข้ + ตาแดงมัวมี Hypopyon (ไม่เคยผ่าตัดตา)** -> นึกถึง **Endogenous Endophthalmitis จาก *Klebsiella pneumoniae* Liver Abscess!** ส่ง US/CT Abdomen + H/C + IV Ceftriaxone + จักษุแพทย์ด่วน!"
       ]
     }
+  },
+  {
+    "id": "ent-aom-mastoiditis",
+    "title": "[ENT] Acute Otitis Media (AOM), OME & Acute Coalescent Mastoiditis",
+    "subtitle": "หูชั้นกลางอักเสบเฉียบพลันและโพรงกระดูกมาสตอยด์อักเสบ: เกณฑ์ Observation vs Immediate Antibiotics (AAP CPG), High-Dose Amoxicillin และสัญญาณเตือน Mastoiditis!",
+    "triage_hint": "ENT / PED — AOM (AAP CPG) & Acute Mastoiditis Emergency",
+    "evidence_basis": "AAP Clinical Practice Guideline: Diagnosis and Management of Acute Otitis Media (Lieberthal et al.) + Thai Bacteriology Data (Intakorn et al.) + Cummings Otolaryngology",
+    "source_note": "Y5/ENT/Lecture/MiddleEar2026 -.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**เกณฑ์วินิจฉัย AOM ต้องครบ 3 องค์ประกอบ**: (1) อาการเฉียบพลัน (ปวดหู/ดึงหู/ไข้), (2) **Middle Ear Effusion (MEE)** — **Bulging tympanic membrane** (จำเพาะที่สุด!), TM ขยับน้อย/ไม่ขยับ, Air-fluid level หรือ Otorrhea, และ (3) Middle ear inflammation (TM แดงเข้มหรือปวดหูรบกวนการนอน/กิจวัตร — *ระวัง TM แดงอ่อนๆ ในเด็กร้องไห้โดยไม่โป่งไม่ใช่ AOM!*)",
+      "**แยกเกณฑ์ให้ยาปฏิชีวนะทันที (Immediate ATB) vs เฝ้าดูอาการ 48–72 ชม. (Observation + Pain control)**: ให้ **ATB ทันที** ใน: (1) **อายุน้อยกว่า 6 เดือนทุกราย**, (2) **อาการรุนแรง (Severe AOM)**: ปวดหูปานกลาง-มาก, ปวดนาน > 48 ชม. หรือ **ไข้ >= 39°C**, (3) **มีหนองไหลจากหู (Otorrhea)**, หรือ (4) **อายุ 6 เดือน–2 ปี ที่เป็นทั้ง 2 ข้าง (Bilateral AOM)**! (กลุ่ม Non-severe unilateral 6–23 mo หรือ >= 2 yr สามารถเลือก Observation 48–72 ชม. ได้หากติดตามผลได้แน่นอน!)",
+      "**คัดกรอง Acute Mastoiditis & Intracranial Complications ทุกครั้ง!**: ตรวจหลังใบหูว่ามี **บวม แดง กดเจ็บ (Postauricular erythema/fluctuance)**, **ใบหูกางดันไปข้างหน้าและลงล่าง (Protruding pinna)**, Facial palsy, Vertigo, หรือปวดศีรษะ/คอแข็ง/ซึม -> **Admit + IV Broad-spectrum ATB + CT Temporal Bone with Contrast + Consult ENT STAT!**"
+    ],
+    "key_labs": [
+      "**Pneumatic Otoscopy** (ตรวจสี ความโป่ง และ Mobility ของ Tympanic membrane — ตรวจหลังหูและ Cranial nerves CN VII เสมอ!) ± **Tympanometry** (Type B = flat curve ยืนยัน MEE ในเด็ก >= 6 เดือนเมื่อวินิจฉัยไม่ชัดเจน)",
+      "Uncomplicated AOM: ไม่จำเป็นต้องเจาะเลือดหรือส่ง CT! (เพาะเชื้อหนองเฉพาะกรณีมี Otorrhea ที่ไม่ตอบสนองต่อการรักษาหรือ Immunocompromised)",
+      "**Suspected Acute Mastoiditis / Complicated AOM**: CBC, CRP/ESR, Hemoculture, **CT Temporal Bone with IV Contrast** (ดู Opacification + **Coalescence/Bony septa erosion** + **Subperiosteal abscess** ± Brain abscess / Sigmoid sinus thrombosis!)"
+    ],
+    "pediatric_dose_caution": [
+      "**First-Line Pediatric AOM (AAP CPG — ครอบคลุม PRSP / *S. pneumoniae* 47% ในไทย!)**: **High-Dose Amoxicillin `80–90 mg/kg/day` PO div BID** (ระยะเวลา: `< 2 ปี` หรืออาการรุนแรง -> **10 วัน**; `2–5 ปี` ไม่รุนแรง -> **7 วัน**; `>= 6 ปี` ไม่รุนแรง -> **5–7 วัน**)!",
+      "**First-Line เมื่อได้ Beta-lactam ใน 30 วัน / มี Purulent Conjunctivitis (*H. influenzae* 37%) / Recurrent AOM**: **Amoxicillin-Clavulanate `90 mg/kg/day` (ของ Amoxicillin) + `6.4 mg/kg/day` (ของ Clavulanate, อัตราส่วน 14:1) PO div BID**!",
+      "**ห้ามสั่ง Decongestants, Antihistamines หรือ Systemic Steroids ใน AOM!** (ไม่มีประโยชน์ต่อการหายหรือลดภาวะแทรกซ้อน และเพิ่มผลข้างเคียงในเด็ก!)"
+    ],
+    "quick_reference": [
+      "เชื้อก่อโรค AOM ในไทย (*Intakorn et al.*): ***S. pneumoniae* 47%**, ***H. influenzae* 37%**, ***M. catarrhalis* 12%**, *S. pyogenes* 7%",
+      "**Otitis Media with Effusion (OME)**: มีน้ำในหูชั้นกลางโดย **ไม่มีอาการอักเสบเฉียบพลัน** — ส่วนใหญ่หายเองใน 3 เดือน (**ห้ามให้ Antibiotics/Steroids/Decongestants!** หากค้าง **>= 3 เดือน [Chronic OME]** + หูอื้อ/พัฒนาการภาษาล่าช้า -> Consult ENT พิจารณา **Tympanostomy tube**!)",
+      "**Recurrent AOM**: `>= 3 ครั้งใน 6 เดือน` หรือ `>= 4 ครั้งใน 12 เดือน` (อย่างน้อย 1 ครั้งใน 6 เดือนล่าสุด) -> ป้องกันด้วยวัคซีน **PCV + Influenza** และปรึกษา ENT พิจารณา **Myringotomy with Tympanostomy Tube**!"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดยาและสูตร **Amoxicillin-Clavulanate อัตราส่วน 14:1 (ES-600)** ที่มีในโรงพยาบาล (เพื่อไม่ให้ได้ Clavulanate เกินจนท้องเสียรุนแรง!) และเกณฑ์ปรับยาในกลุ่มแพ้ Penicillin (Non-severe: **Cefdinir `14 mg/kg/d`**, **Cefuroxime `30 mg/kg/d` div BID**, หรือ **Ceftriaxone `50 mg/kg` IM/IV OD x 1–3 วัน**)",
+      "ตรวจสอบแนวทาง **Empiric IV Antibiotics สำหรับ Acute Mastoiditis** ของแผนก ENT รพ. (เช่น **IV Ceftriaxone + Vancomycin** หรือ **Ampicillin-Sulbactam + Vancomycin** เพื่อคลุมทั้ง *S. pneumoniae*, *S. pyogenes*, *S. aureus*/MRSA และ *P. aeruginosa* ในราย Chronic ear!) และการทำ **Myringotomy ± Mastoidectomy**!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Uncomplicated AOM (ทั้งกลุ่ม Observation และกลุ่มที่ได้ ATB): นัดประเมินอาการซ้ำภายใน **48–72 ชม.** — หากอาการไม่ดีขึ้นหรือแย่ลง ให้เริ่ม ATB (หากเดิม Observe) หรือปรับเป็น **Second-Line ATB (`Amoxicillin-Clavulanate` หรือ `IM/IV Ceftriaxone 3 วัน`)**!",
+        "Acute Mastoiditis (Admit): ติดตามไข้, อาการบวมแดงหลังใบหู, การเคลื่อนไหวกล้ามเนื้อใบหน้า (**CN VII**), อาการเวียนศีรษะ/Nystagmus (Labyrinthitis), การกลอกตา (**CN VI — Gradenigo syndrome!**) และระดับความรู้สึกตัวทุก 4–6 ชม.",
+        "หลังอาการเฉียบพลันหาย: นัดตรวจดู Tympanic membrane ซ้ำใน 4–12 สัปดาห์ (น้ำในหูชั้นกลาง OME อาจค้างอยู่ได้นานถึง 3 เดือนโดยไม่ต้องให้ยาซ้ำ!)"
+      ],
+      "investigations": [
+        "Pneumatic Otoscopy ตรวจหูทั้งสองข้าง + ตรวจ Mastoid process + CN VI & VII",
+        "หากไม่ตอบสนองหลัง Second-line ATB หรือปวดรุนแรง/Complicated: **Consult ENT** เพื่อทำ **Tympanocentesis / Myringotomy** เก็บหนองส่ง Culture & Sensitivity",
+        "หากสงสัย **Acute Mastoiditis / Intracranial Complication**: **CT Temporal Bone & Brain with IV Contrast STAT**, CBC, CRP, Hemoculture + **Consult ENT STAT!**"
+      ],
+      "fluids_diet": [
+        "**Pain Control คือหัวใจสำคัญใน 24–48 ชม. แรก!** (ทั้งกลุ่ม Observe และกลุ่มได้ ATB — ให้ Paracetamol หรือ Ibuprofen เป็นเวลาสม่ำเสมอ!)",
+        "กรณีแก้วหูทะลุมีหนองไหล (Otorrhea): รักษาความสะอาดช่องหูชั้นนอก, **ระวังน้ำเข้าหูขณะอาบน้ำ/ว่ายน้ำ**, ห้ามแคะหู",
+        "กรณี **Acute Mastoiditis / Subperiosteal Abscess**: **NPO + IV Hydration** เตรียมผ่าตัด **Myringotomy + Cortical Mastoidectomy / I&D Abscess**!"
+      ],
+      "medications": [
+        "**Pain Control (ทุกราย!)**: **Paracetamol `10–15 mg/kg/dose` PO q4–6h** (ผู้ใหญ่ 500–1,000 mg) หรือ **Ibuprofen `10 mg/kg/dose` PO q6–8h** (เฉพาะอายุ >= 6 เดือน!)",
+        "**First-Line Oral ATB (Uncomplicated AOM)**: **Amoxicillin `80–90 mg/kg/day` PO div BID** (ผู้ใหญ่ 500–1,000 mg TID/BID) | **หากได้ Amoxicillin ใน 30 วัน / Purulent conjunctivitis / Recurrent AOM**: **Amoxicillin-Clavulanate `90 mg/kg/day` (Amox component) PO div BID**",
+        "**Non-Severe Penicillin Allergy / Treatment Failure ที่ 48–72 ชม.**: **Cefdinir `14 mg/kg/day`**, **Cefuroxime `30 mg/kg/day` div BID**, หรือ **Ceftriaxone `50 mg/kg/day` IM/IV OD x 3 วัน** (กรณีแพ้รุนแรง/Anaphylaxis: Clindamycin `30–40 mg/kg/day` div TID — พิจารณา Tympanocentesis หากล้มเหลว!)",
+        "**Acute Mastoiditis (Admit — Empiric IV ATB STAT)**: **Ceftriaxone `50–100 mg/kg/day` IV** (ผู้ใหญ่ 2 g IV OD) **+ Vancomycin** (คลุม MRSA/PRSP; เพิ่ม Anti-pseudomonal เช่น Ceftazidime/Cefepime หากมีประวัติหูน้ำหนวกเรื้อรัง CSOM!) + ประสาน ENT ทำ Myringotomy/Mastoidectomy"
+      ],
+      "red_flags": [
+        "**หลังใบหูบวมแดง กดเจ็บ ใบหูกางดันมาด้านหน้าและลงล่าง (Protruding Pinna / Postauricular Fluctuance)** -> **Acute Coalescent Mastoiditis / Subperiosteal Abscess!** ห้ามให้ยากินกลับบ้าน — Admit + IV ATB + CT Temporal Bone + Consult ENT STAT!",
+        "**AOM ร่วมกับ ปากเบี้ยวหลับตาไม่สนิท (CN VII Palsy), เวียนศีรษะบ้านหมุนรุนแรง/Nystagmus (Suppurative Labyrinthitis), หรือเห็นภาพซ้อน+ปวดกระบอกตา (CN VI — Petrous Apicitis / Gradenigo Syndrome)** -> **Intratemporal Complication!** Admit + IV ATB + CT/MRI + ENT STAT!",
+        "**AOM ร่วมกับ ไข้สูงหนาวสั่น (Picket-fence fever), ปวดศีรษะรุนแรง, คอแข็ง, ซึม, ชัก หรือ Papilledema** -> **Intracranial Complication (Meningitis, Brain Abscess, Sigmoid Sinus Thrombosis)!** ส่ง CT/MRI Brain with Contrast + IV Meningitic-dose ATB + ENT/NeuroSx STAT!"
+      ]
+    }
   }
 ]

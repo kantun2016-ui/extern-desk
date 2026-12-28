@@ -1124,5 +1124,55 @@
         "src": "/radiology/surg-ali-iliac-occlusion-angio.webp"
       }
     ]
+  },
+  {
+    "id": "neonate-anorectal-malformation-xray-mcug",
+    "ward": "NEONATE",
+    "modality": "Prone Cross-Table Lateral X-ray + MCUG (2 Views)",
+    "diagnosis": "Anorectal Malformation (Imperforate Anus) — Cross-Table Lateral Pouch Distance & Rectourethral Fistula",
+    "image": "/radiology/neonate-arm-crosstable-lat-xray.webp",
+    "findings": [
+      "**Prone Cross-Table Lateral Radiograph (ภาพที่ 1 — ทำหลังคลอด >= 24 ชม. ให้ลมเดินถึงปลายลำไส้!; ปัจจุบันไม่ทำ Invertogram แล้ว!)**: แปะ Radiopaque skin marker ที่ตำแหน่ง Anal dimple แล้ววัดระยะจาก **ขอบปลายสุดของลมในลำไส้ใหญ่ถึง Skin marker** — เกณฑ์แบ่งระดับ (Cutoff): **`< 1 cm` = Low-type ARM** (มักทำ Primary Anoplasty ได้) vs **`> 1 cm` = High/Intermediate-type ARM** (มักต้องทำ **Diverting Colostomy** ก่อนแล้วค่อยทำ PSARP/Anorectoplasty!)",
+      "**Micturating Cystourethrogram — MCUG (ภาพที่ 2, หัวลูกศรสีขาว)**: ในทารกชายที่ไม่มีรูเปิดฝีเย็บ (~70% มี Fistula เข้าทางเดินปัสสาวะและอาจมีขี้เทาปนปัสสาวะ!) การฉีดสารทึบรังสีในกระเพาะปัสสาวะจะแสดง **Rectourethral / Rectoprostatic Fistula** ที่เชื่อมต่อจากท่อปัสสาวะเข้าไปเคลือบลำไส้ใหญ่ส่วนปลาย พร้อมคัดกรอง **VUR** ร่วมด้วย!",
+      "**Mandatory VACTERL Workup (~60% พบร่วมกับความผิดปกติอื่น!)**: ส่ง **CXR + Spine X-ray** (หา Sacral agenesis — ทำนายการกลั้นอุจจาระไม่ดี! และใส่สาย NG 10Fr ตัด Esophageal atresia), **Echocardiogram**, **Renal & Spinal Ultrasound** (คัดกรอง Tethered cord & GU anomalies — พบบ่อยสุด 30%!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/Anorectal malformation.pdf (Jones’ Clinical Paediatric Surgery 7e, Ch. 11 Fig. 11.5 & 11.6, p.65)",
+    "images": [
+      {
+        "view": "Prone Cross-Table Lateral X-ray (Pouch-to-Marker Distance)",
+        "src": "/radiology/neonate-arm-crosstable-lat-xray.webp"
+      },
+      {
+        "view": "MCUG (Rectourethral Fistula Outlining Distal Colon)",
+        "src": "/radiology/neonate-arm-mcug-fistula.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-choledochal-cyst-caroli-ct-mrcp",
+    "ward": "PED",
+    "modality": "MRCP + CT Cholangiography + Color Doppler Ultrasound (3 Views)",
+    "diagnosis": "Choledochal Cyst (Todani I–V) & Caroli Disease ('Central Dot Sign')",
+    "image": "/radiology/ped-choledochal-cyst-mrcp.webp",
+    "findings": [
+      "**MRCP (ภาพที่ 1 — Gold Standard Non-Invasive Mapping)**: แสดงการโป่งพองแบบ Fusiform / Saccular ของท่อน้ำดีนอกตับ (Common Bile Duct — ลูกศรขาว) และท่อน้ำดีในตับ พร้อมแสดง **Anomalous Pancreaticobiliary Junction (APBJ)** (ลูกศรโค้ง — พบ ~70% ทำให้เอนไซม์ตับอ่อนไหลย้อนทำลายผนังท่อน้ำดี!) — แบ่งตาม **Todani Classification**: Type I (Extrahepatic fusiform/saccular — พบบ่อยสุด!), Type II (Diverticulum), Type III (Choledochocele), Type IV (Intra- & Extrahepatic), Type V (**Caroli Disease** — Intrahepatic saccular dilatation เท่านั้น!)",
+      "**CT Cholangiography (ภาพที่ 2)**: แสดงกายวิภาคของ RHD, LHD, Cystic duct (CD) และ CBD ช่วยวางแผนผ่าตัด **Complete Cyst Excision + Roux-en-Y Hepaticojejunostomy** (ลดความเสี่ยง **Cholangiocarcinoma** & Recurrent cholangitis/pancreatitis!)",
+      "**Caroli Disease — 'Central Dot Sign' บน Color Doppler US (ภาพที่ 3)**: เห็นถุงน้ำของท่อน้ำดีในตับที่ขยายพองขนาดใหญ่ล้อมรอบกิ่งของ Portal Vein ที่มีสัญญาณเลือดไหลผ่านตรงกลาง (**Central Dot Sign — Pathognomonic ของ Caroli Disease / Todani Type V!** มักพบร่วมกับ Autosomal recessive Polycystic Kidney Disease!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/ped biliary.pdf (p.33 CT Cholangiography, p.34 MRCP & p.41 Caroli Disease Central Dot Sign)",
+    "images": [
+      {
+        "view": "MRCP (Choledochal Cyst & APBJ Mapping)",
+        "src": "/radiology/ped-choledochal-cyst-mrcp.webp"
+      },
+      {
+        "view": "CT Cholangiography (Biliary Tree Anatomy)",
+        "src": "/radiology/ped-choledochal-cyst-ct.webp"
+      },
+      {
+        "view": "Color Doppler US — Caroli Disease ('Central Dot Sign')",
+        "src": "/radiology/ped-caroli-central-dot-us.webp"
+      }
+    ]
   }
 ]

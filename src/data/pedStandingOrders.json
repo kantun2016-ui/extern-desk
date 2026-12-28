@@ -1370,5 +1370,111 @@
         "**สงสัย ITP แต่มี ซีด (ไม่สัมพันธ์กับเลือดออก), ตับม้ามโต, ปวดกระดูก หรือ WBC ผิดปกติ** -> **ห้ามเริ่ม Corticosteroids ก่อน Consult Pediatric Hematology ทำ Bone Marrow!** เพราะอาจกด Blast และทำให้จัดกลุ่มเสี่ยง Acute Leukemia คลาดเคลื่อน!"
       ]
     }
+  },
+  {
+    "id": "ped-neonatal-pphn-aop",
+    "setting": "NEONATE",
+    "triage_hint": "NEONATE (NICU) — PPHN (iNO / OI >= 15–25) & Apnea of Prematurity (Caffeine)",
+    "title": "[Neonate] PPHN (Persistent Pulmonary Hypertension) & Apnea of Prematurity (AOP)",
+    "subtitle": "ภาวะความดันหลอดเลือดปอดสูงในทารกแรกเกิด (Pre-Postductal SpO2, iNO 20 ppm & กฎลดยา 60-60-60) และภาวะหยุดหายใจในทารกเกิดก่อนกำหนด (CPAP + Caffeine Citrate)",
+    "evidence_basis": "Royal College of Pediatricians of Thailand (RCPT Intensive Review 2022) + Avery’s Diseases of the Newborn 11e (2024) + AAP Clinical Report: Apnea of Prematurity & CAP Trial",
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (รศ.นพ.อนุชา ธาตรีมนตรีชัย — PSU / ราชวิทยาลัยกุมารแพทย์ฯ 2022)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**PPHN Screening (Preductal vs Postductal SpO2 + Echocardiogram STAT!)**: วัด SpO2 พร้อมกันที่ **มือขวา (Preductal)** กับ **เท้า (Postductal)** — หากต่างกัน **> 5–10%** หรือมี Labile hypoxemia รุนแรง ต้องส่ง **Echocardiogram STAT** เพื่อยืนยัน R-to-L shunt ผ่าน PDA/PFO และ **Rule out Cyanotic CHD (โดยเฉพาะ TAPVR / Ductal-dependent lesions — ห้ามให้ iNO ใน TAPVR หรือ LV dysfunction!)**",
+      "**คำนวณ Oxygenation Index (OI) ในทารก PPHN (`GA > 34 wk`)**: `OI = (MAP × FiO2 × 100) / PaO2` — พิจารณาเริ่ม **Inhaled Nitric Oxide (iNO) 20 ppm** เมื่อ **`OI > 15–25`** (หรือ `> 15` เมื่ออาการ PPHN รุนแรง/Echo ผิดปกติมาก) โดยต้องทำ **Lung Recruitment (8–9 posterior ribs บน CXR)** ก่อนเสมอ!",
+      "**นิยาม Apnea of Prematurity (AOP — ตัดสาเหตุทุติยภูมิออกก่อนเสมอ!)**: หยุดหายใจ **> 15–20 วินาที** หรือสั้นกว่านั้นร่วมกับ **Desaturation (`SpO2 < 80–85%`), Bradycardia (`HR < 100 bpm`) หรือซีดเขียว** — ต้องแยก **Sepsis, Hypoglycemia, NEC, IVH, Anemia, Hypothermia, PDA และ Airway obstruction** ก่อนวินิจฉัย Idiopathic AOP!"
+    ],
+    "key_labs": [
+      "PPHN Workup: **Pre- & Post-ductal SpO2 monitoring**, **ABG (Preductal — คิด OI, เป้า pH 7.30–7.40, PaCO2 45–60, PaO2 55–80, Lactate < 5 mmol/L)**, **CXR** (ดู Lung expansion 8–9 ribs & หา MAS/RDS/Pneumonia/CDH/Pneumothorax), **Echocardiogram STAT**, CBC/H/C, Blood glucose, Ionized Ca/Mg",
+      "iNO Safety Monitoring: **Methemoglobin (MetHb) ที่ 2 ชม. และ 8 ชม. หลังเริ่ม iNO จากนั้นวันละครั้ง** (และตรวจ **NO2** ต่อเนื่องบนเครื่องจ่าย iNO!)",
+      "AOP Secondary Workup (เมื่อเริ่มมี Apnea ใหม่หรือถี่ขึ้น): **DTX (Blood glucose)**, CBC (Hct แยก Anemia), Elyte/Ca, Sepsis workup (H/C, CRP), Cranial Ultrasound (แยก IVH) และตรวจท่าทางคอ/สายอาหาร"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์การเริ่มและลด **iNO (กฎ 60-60-60 ของราชวิทยาลัยกุมารแพทย์ฯ)**: เริ่ม **20 ppm** (ตอบสนองเมื่อ PaO2/FiO2 เพิ่ม > 20 mmHg) -> เริ่มลดเมื่อ **`FiO2 < 0.60 (60%)`** และคง **`Preductal SpO2 >= 90%` หรือ `PaO2 >= 60 mmHg` นาน `60 นาที`** โดยลดจาก `20 -> 15 -> 10 -> 5 ppm` ทุก 2 ชม. และ `5 -> 4 -> 3 -> 2 -> 1 ppm` ทุก 1 ชม. (ตรวจ ABG q2–4h) — ยืนยัน Protocol NICU ของ รพ. และเกณฑ์ส่งต่อ ECMO (`OI > 40`)!",
+      "ตรวจสอบขนาด **Caffeine Citrate** (CAP Trial — ลด BPD และพัฒนาการดีขึ้น!) vs **Aminophylline** (กรณีไม่มี Caffeine) และเกณฑ์ **Apnea-free period (5–7 วัน หรือ PMA >= 34 wk)** ก่อนหยุดยาและจำหน่ายทารกกับกุมารแพทย์ทารกแรกเกิด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "**PPHN Target Oxygenation & Ventilation**: คง **Preductal SpO2 90–95%** (Postductal 70–90% หากปัสสาวะ >= 1 mL/kg/hr โดยเฉพาะ CDH!), **pH > 7.25 (7.30–7.40)**, **PaCO2 45–60 mmHg**, **PaO2 55–80 mmHg**, **Lactate < 5 mmol/L** และคง **MAP > P50 ตาม GA** (หรือสูงกว่า Systolic PAP)",
+        "**iNO Safety Cutoffs (RCPT 2022)**: **MetHb**: `< 2.5%` ปลอดภัย | `2.5–10%` ลด iNO ลง 50% และเจาะซ้ำ | **`> 10%` หยุด iNO ทันที!** | **NO2**: `< 3 ppm` ปลอดภัย | `3–5 ppm` เช็กวงจรเครื่องและลด iNO 50% q15m | **`> 5 ppm` หยุด iNO ทันที!**",
+        "**AOP Monitoring**: Continuous Cardiorespiratory + Pulse Oximetry monitor (บันทึกความถี่ Apnea/Bradycardia/Desaturation และสังเกตอาการแพ้ยา/Tachycardia `HR > 180 bpm`/Feeding intolerance จาก Caffeine!)"
+      ],
+      "investigations": [
+        "PPHN: CXR (ตรวจ Lung volume 8–9 posterior ribs — หาก < 7–8 ribs ให้เพิ่ม MAP; > 10–11 ribs ลด MAP!), Preductal ABG (คำนวณ OI), **Echocardiogram STAT** (แยก TAPVR/CHD + ประเมิน PAP/RV-LV function)",
+        "PPHN + iNO: เจาะ **MetHb ที่ 2 ชม. และ 8 ชม.** หลังเริ่ม iNO แล้ว OD + ABG q2–4h ขณะปรับลด iNO",
+        "AOP: ตรวจ DTX STAT, CBC/Hct, Sepsis workup (หากมีอาการอื่นร่วม เช่น ซึม/ท้องอืด/ไข้/ตัวเย็น) + แยก GERD/Airway position"
+      ],
+      "fluids_diet": [
+        "**PPHN Minimal Handling & Supportive Care**: รักษาอุณหภูมิกาย (Neutral thermal environment), **ปิดหูและปิดตาลดสิ่งกระตุ้น**, ใช้ **In-line Closed Suction** (ป้องกัน Hypoxemia/PVR พุ่งขณะดูดเสมหะ!), Gentle ventilation (พิจารณา **HFOV** เมื่อ `PIP > 25–28 cmH2O` หรือ `Vt > 6 mL/kg` เพื่อคุม PaCO2 < 60), รักษาความดันด้วย **0.9% NaCl หรือ LRS 10 mL/kg IV ใน 10 นาที** หากขาดสารน้ำ",
+        "**AOP Non-Pharmacologic & Non-Invasive Respiratory Support**: จัดท่าศีรษะและคอแนวตรง (Neutral position), **Gentle Tactile Stimulation** เมื่อหยุดหายใจ, เริ่ม **Nasal CPAP (`3–5 cmH2O`)** หรือ **HHHFNC (`1–4 L/min`)** ในราย Mixed/Obstructive apnea (เลือก nCPAP เป็นหลัก และใช้ HHHFNC เมื่อมี Nasal skin damage!)",
+        "NPO + IV Fluid (คิด GIR & TPN ในแท็บ Neonate!) ในทารก PPHN รุนแรงหรือ AOP ที่สงสัย Sepsis/NEC"
+      ],
+      "medications": [
+        "**PPHN — Inhaled Nitric Oxide (iNO)**: สำหรับ `GA > 34 wk` ที่ `OI > 15–25` เริ่ม **20 ppm** (ลดตามกฎ **60-60-60**; ห้ามใช้ใน LV dysfunction / TAPVR!) | **Adjunctive Pulmonary Vasodilators (เมื่อ iNO ไม่พอหรือไม่มี iNO)**: **Sildenafil** (PDE5 inhibitor) หรือ **Milrinone** (PDE3 inhibitor — ช่วยในรายมี LV/RV dysfunction แต่ระวังความดันตก!)",
+        "**PPHN — Vasopressors, Sedation & Acidosis**: คง `MAP > PAP` ด้วย **Dopamine, Norepinephrine, Epinephrine หรือ Vasopressin** (± **Hydrocortisone** ใน Refractory hypotension) + Sedation/Analgesia ลดความเครียด + หาก **Metabolic acidosis (pH < 7.25 แต่ PaCO2 ปกติ)** พิจารณา **NaHCO3 1–2 mEq/kg IV ช้าๆ 20–30 นาที** (Preterm ให้นานขึ้น!)",
+        "**Apnea of Prematurity (AOP) — Caffeine Citrate (Drug of Choice — CAP Trial!)**: **Loading `20 mg/kg` IV/PO** ครั้งเดียว ตามด้วย **Maintenance `5–10 mg/kg/dose` IV/PO OD** (เริ่มใน 24 ชม. หลัง load; ช่วงปลอดภัย trough 5–25 mcg/mL — ให้ในทารก BW < 1,250 g หรือ Recurrent AOP จนพ้นอาการ >= 5–7 วัน / PMA >= 34 wk!)",
+        "**Alternative Methylxanthine (เฉพาะเมื่อไม่มี Caffeine)**: **Aminophylline** Load `5–6 mg/kg` IV แล้ว `1.5–3 mg/kg/dose` IV q8–12h (ติดตามระดับยา 6–12 mcg/mL และเฝ้าระวัง HR > 180 bpm / ชัก!)"
+      ],
+      "red_flags": [
+        "**PPHN ที่ไม่ตอบสนองต่อ iNO 20 ppm หรืออาการแย่ลงหลังเริ่ม iNO** -> **รีบเช็ก Echo แยก Obstructed TAPVR หรือ Ductal-Dependent Left Heart Obstruction ทันที!** (iNO เพิ่มเลือดไปปอดทำให้ Pulmonary edema ทรุดหนักใน TAPVR!)",
+        "**ทารกได้ iNO แล้ว MetHb > 10% หรือ NO2 > 5 ppm** -> **หยุด iNO ทันที!** (เช็กวงจรจ่ายแก๊สและให้ Methylene blue ตามดุลยพินิจ NICU หาก MetHb สูงรุนแรง!)",
+        "**ทารกคลอดก่อนกำหนดมี Apnea ถี่ขึ้นกะทันหัน ร่วมกับอุณหภูมิไม่คงที่ ท้องอืด ซึม หรือน้ำตาลต่ำ** -> **ห้ามคิดว่าเป็น Idiopathic AOP!** นึกถึง **Late-Onset Sepsis, NEC หรือ IVH** — ทำ Sepsis workup + เริ่ม IV ATB STAT!"
+      ]
+    }
+  },
+  {
+    "id": "ped-neonatal-cholestasis-biliary-atresia",
+    "setting": "NEONATE",
+    "triage_hint": "NEONATE (GI/Ped Sx) — Prolonged Jaundice > 2 wk • Kasai < 60 Days!",
+    "title": "[Neonate] Neonatal Cholestasis, Biliary Atresia & Choledochal Cyst",
+    "subtitle": "ภาวะท่อน้ำดีตีบและถุงน้ำท่อน้ำดีในทารก: เหลืองนาน > 2 สัปดาห์ + อุจจาระสีซีด (Acholic Stool) + Direct Bilirubin สูง -> เร่งวินิจฉัยและผ่าตัด Kasai ก่อนอายุ 60 วัน!",
+    "evidence_basis": "NASPGHAN / ESPGHAN Joint Guideline for Evaluation of Cholestatic Jaundice in Infants + Nelson Essentials of Pediatrics + Pediatric Surgery (Coran 7e)",
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/ped biliary.pdf & Y4/PED/Material/PPHN AOP NEC.pdf (Neonatal Jaundice)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**กฎทองคัดกรอง Biliary Atresia (ห้ามรอจนเกินอายุ 60 วัน!)**: ทารกทุกคนที่ **ตัวเหลืองนานเกิน 2 สัปดาห์** (หรือ > 3 สัปดาห์ในทารกนมแม่ที่สบายดี) ต้องเจาะ **Total & Direct Bilirubin** และ **ขอดูสีอุจจาระจริง (Stool Color Card!)** ทันที! — หาก **`Direct Bilirubin > 1.0 mg/dL` (หรือ `> 20%` ของ TB)** + **อุจจาระสีขาวซีด (Acholic stool)** + **ปัสสาวะสีเข้ม** = **Neonatal Cholestasis -> ต้องรีบแยก Biliary Atresia!**",
+      "**ตรวจร่างกายและแยกสาเหตุเร่งด่วนที่รักษาได้ด้วยยา (Medical Emergencies)**: ตรวจตับโตแข็ง/ม้ามโต, ลักษณะหน้าตาเฉพาะ (**Alagille syndrome**: หน้าผากกว้าง ตาลึก คางแหลม + Heart murmur/Butterfly vertebrae), และรีบแยก **Sepsis / UTI / Galactosemia / Hypothyroidism / Tyrosinemia**!",
+      "**ระยะเวลาทองของการผ่าตัด Kasai Portoenterostomy (KPE)**: อัตราการระบายน้ำดีและรอดชีวิตด้วยตับตนเองดีที่สุดเมื่อผ่าตัด **ก่อนอายุ 45–60 วัน!** (ยิ่งส่งตรวจช้า เกิด Cirrhosis/Portal hypertension และต้องปลูกถ่ายตับเร็วขึ้น!)"
+    ],
+    "key_labs": [
+      "Baseline Cholestasis Panel: **Total & Direct Bilirubin**, AST, ALT, **ALP, GGT** (GGT สูงเด่นใน Biliary atresia / Alagille), **Albumin, Coagulogram (PT/INR — เช็ก Vitamin K deficiency เสี่ยงเลือดออกในสมอง APCD!)**, Blood glucose, CBC, UA + Urine Culture, Newborn Thyroid screening (TSH/FT4)",
+      "Infectious & Metabolic Workup: TORCH / Syphilis / Hepatitis B serology, Urine reducing substance (แยก Galactosemia), Alpha-1 antitrypsin (ตามข้อบ่งชี้)",
+      "Imaging (**ห้ามชะลอ!**): **Abdominal Ultrasound (งดนม 4 ชม. ก่อนตรวจ!)** มองหา **Triangular Cord Sign** (`> 4 mm` หน้า Portal vein), **Absent/Small/Abnormal Gallbladder (< 1.5–1.9 cm)** หรือ **Cyst at Porta Hepatis (Choledochal Cyst / Cystic BA)** -> ต่อด้วย **HIDA Scan** (± **MRCP** แยก Choledochal Cyst) และ **Intra-operative Cholangiogram (Gold Standard ยืนยัน Biliary Atresia!)**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบโปรโตคอลเตรียมตรวจ **HIDA Scan** ของแผนกเวชศาสตร์นิวเคลียร์และกุมารศัลย์ รพ. (เช่น **Phenobarbital `5 mg/kg/day` PO นาน 3–5 วัน** หรือ **UDCA** ก่อนตรวจเพื่อกระตุ้นการขับน้ำดี — ลดผลบวกลวงจาก Severe intrahepatic cholestasis!)",
+      "ตรวจสอบขนาด **Fat-Soluble Vitamins (A, D, E, K)** และสูตรนม **MCT-enriched Formula** (Medium-Chain Triglycerides ดูดซึมได้โดยไม่ง้อ Bile salts!) กับกุมารแพทย์ระบบทางเดินอาหาร และ **ต้องฉีด Vitamin K1 ทันทีหาก PT/INR ยาวหรือก่อนทำหัตถการ/ผ่าตัด!**"
+    ],
+    "categories": {
+      "monitoring": [
+        "ติดตาม **สีอุจจาระทุกวันเทียบกับ Stool Color Card**, สีปัสสาวะ, น้ำหนักตัว (Growth velocity — เสี่ยง Failure to thrive สูง!), ขนาดตับ-ม้าม และสัญญาณ **Portal Hypertension / Ascites**",
+        "เฝ้าระวังภาวะเลือดออกผิดปกติจาก **Vitamin K Deficiency (APCD / ICH)** (จ้ำเลือด, เลือดออกสะดือ/ทางเดินอาหาร, ซึม/ชัก) — ติดตาม **PT/INR** อย่างใกล้ชิด!",
+        "หลังผ่าตัด **Kasai Portoenterostomy (หรือ Cyst Excision + Roux-en-Y Hepaticojejunostomy ใน Choledochal Cyst)**: เฝ้าระวัง **Ascending Cholangitis** (ไข้สูง, ตัวเหลืองขึ้น, อุจจาระกลับมาซีด!), ติดตาม LFT ที่ 1 เดือน, HIDA ที่ 3 เดือน และติดตามทุก 3 เดือน (ลงทะเบียน Liver Transplant หาก Kasai ล้มเหลว!)"
+      ],
+      "investigations": [
+        "STAT Labs: Total/Direct Bilirubin, AST/ALT, ALP, GGT, Albumin, **PT/INR**, CBC, Blood glucose, UA/U/C, TSH/FT4 + TORCH",
+        "**Abdominal Ultrasound (NPO 4 hr)** ดู **Triangular Cord Sign**, Gallbladder length/contractility, และแยก **Choledochal Cyst** (Todani Type I–V) / **Caroli Disease** (Central dot sign!) -> ต่อด้วย **Hepatobiliary Scintigraphy (HIDA Scan)** (ไม่มีการขับลงลำไส้ใน 24 ชม. สนับสนุน Biliary Atresia; Sensitivity ~98% แต่ต้องยืนยันด้วย **Intra-op Cholangiogram**!)",
+        "Consult **Pediatric Gastroenterology & Pediatric Surgery STAT** ทุกรายที่มี Neonatal Cholestasis + Acholic Stool (ห้ามรอจนพ้น 60 วัน!)"
+      ],
+      "fluids_diet": [
+        "**Nutritional Support (สำคัญมาก!)**: ให้พลังงานสูง (120–150% ของปกติ) โดยใช้นมสูตร **Medium-Chain Triglycerides (MCT-rich Formula)** ร่วมกับ Essential long-chain fatty acids (LCT) และโปรตีนเพียงพอ (หากมี Ascites ให้จำกัดโซเดียม!)",
+        "**Pre-op Preparation (Kasai / Choledochal Cyst Excision)**: แก้ไข **Coagulopathy ด้วย Vitamin K1** (และ FFP หากจำเป็น), NPO + IV D10-containing maintenance fluid (ป้องกัน Hypoglycemia ในทารกโรคตับ!)",
+        "กรณี **Choledochal Cyst (Todani I, II, IV)**: การรักษามาตรฐานคือ **Complete Cyst Excision + Cholecystectomy + Roux-en-Y Hepaticojejunostomy** (ต้องตัดถุงน้ำออกให้หมดเพื่อลดความเสี่ยง **Cholangiocarcinoma** ในระยะยาว!)"
+      ],
+      "medications": [
+        "**Vitamin K1 (ป้องกันเลือดออก/APCD ทันที!)**: **Vitamin K1 1–2 mg IV/IM/PO** (ให้ IV/IM ทันทีหาก PT/INR ยาว จากนั้นให้เสริมสม่ำเสมอตามคำสั่ง Ped GI!)",
+        "**Fat-Soluble Vitamin & Mineral Supplementation** (ในผู้ป่วย Cholestasis เรื้อรัง): เสริม **Vitamin A, D, E, K** + Calcium/Phosphate (ป้องกัน Rickets) + Zinc supplement (และอาหาร Copper ต่ำ)",
+        "**Choleretic & HIDA Prep (ตามคำสั่ง Ped GI / Ped Sx)**: **Ursodeoxycholic Acid (UDCA) 15–20 mg/kg/day PO div BID** (ช่วยขับน้ำดีและลดพิษของกรดน้ำดี) ± **Phenobarbital 5 mg/kg/day PO x 3–5 วัน** ก่อนทำ HIDA Scan",
+        "**Post-Kasai / Choledochal Cyst Acute Cholangitis**: ให้ Empiric IV Broad-spectrum ATB (เช่น **Cefotaxime / Ceftriaxone + Metronidazole** หรือ **Piperacillin-Tazobactam**) ครอบคลุม Gram-negative enteric bacteria ทันทีเมื่อมีไข้ + เหลืองขึ้น!"
+      ],
+      "red_flags": [
+        "**ทารกตัวเหลืองนาน > 2 สัปดาห์ + อุจจาระสีขาวซีด/เทา (Acholic stool)** -> **ห้ามวินิจฉัยว่าเป็น Breast Milk Jaundice โดยไม่เจาะ Direct Bilirubin!** หากส่งตัวช้าเกิน **60 วัน** โอกาสสำเร็จของ Kasai จะลดลงฮวบฮาบ!",
+        "**ทารก Cholestasis มีจ้ำเลือด เลือดซึมจุดเจาะเลือด หรือซึม/ชัก/กระหม่อมโป่ง** -> **Vitamin K Deficiency Bleeding (APCD / ICH)!** ให้ **Vitamin K1 IV + FFP 10–20 mL/kg STAT!**",
+        "**เด็ก Choledochal Cyst หรือหลังทำ Kasai มีไข้สูง + ปวดท้องขวาบน + เหลืองมากขึ้น** -> **Acute Ascending Cholangitis!** ให้ IV Fluid + Hemoculture + IV Broad-spectrum ATB และปรึกษา Ped Sx STAT!"
+      ]
+    }
   }
 ]

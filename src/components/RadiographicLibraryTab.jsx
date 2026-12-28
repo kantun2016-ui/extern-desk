@@ -32,7 +32,7 @@ export default function RadiographicLibraryTab() {
   const [query, setQuery] = useState('');
   const [quizMode, setQuizMode] = useState(false);
   const [revealedIds, setRevealedIds] = useState({});
-  const [activeItem, setActiveItem] = useState(null);
+  const [activeModal, setActiveModal] = useState(null);
 
   const countsByWard = useMemo(() => {
     const counts = { ALL: libraryData.length, MED: 0, OBGYN: 0, PED: 0, NEONATE: 0, SURG: 0, ORTHO: 0 };
@@ -50,6 +50,7 @@ export default function RadiographicLibraryTab() {
       return (
         item.diagnosis.toLowerCase().includes(q) ||
         item.modality.toLowerCase().includes(q) ||
+        (item.images || []).some((v) => (v.view || '').toLowerCase().includes(q)) ||
         (item.findings || []).some((f) => f.toLowerCase().includes(q)) ||
         (item.source_note || '').toLowerCase().includes(q)
       );
@@ -136,16 +137,17 @@ export default function RadiographicLibraryTab() {
               quizMode={quizMode}
               isRevealed={!!revealedIds[item.id]}
               onToggleReveal={toggleReveal}
-              onZoom={setActiveItem}
+              onZoom={(target, viewIndex = 0) => setActiveModal({ item: target, viewIndex })}
             />
           ))}
         </div>
       )}
 
       <RadiologyZoomModal
-        item={activeItem}
-        wardMeta={activeItem ? WARD_MAP[activeItem.ward] : null}
-        onClose={() => setActiveItem(null)}
+        item={activeModal?.item || null}
+        initialViewIndex={activeModal?.viewIndex || 0}
+        wardMeta={activeModal?.item ? WARD_MAP[activeModal.item.ward] : null}
+        onClose={() => setActiveModal(null)}
       />
     </div>
   );

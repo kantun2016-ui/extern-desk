@@ -2,41 +2,52 @@
   {
     "id": "ortho-avn-femoral-head-xray",
     "ward": "ORTHO",
-    "modality": "X-ray (Pelvis AP)",
-    "diagnosis": "Avascular Necrosis (Osteonecrosis) of Femoral Head — Post-Collapse",
+    "modality": "Pelvis AP X-ray + Hip MRI (2 Views)",
+    "diagnosis": "Avascular Necrosis (AVN) of Femoral Head — X-ray (Stage III–IV) & MRI (Double-Line Sign)",
     "image": "/radiology/ortho-avn-femoral-head-xray.webp",
+    "images": [
+      {
+        "view": "Pelvis AP X-ray (Post-Collapse)",
+        "src": "/radiology/ortho-avn-femoral-head-xray.webp"
+      },
+      {
+        "view": "Hip MRI (Early Double-Line Sign)",
+        "src": "/radiology/ortho-avn-femoral-head-mri.webp"
+      }
+    ],
     "findings": [
-      "Femoral head flattening / collapse (loss of sphericity) บริเวณ weight-bearing dome (Ficat/ARCO Stage III–IV)",
-      "Patchy subchondral sclerosis สลับ lucency และอาจพบ Crescent sign (subchondral fracture line)",
-      "ระยะท้าย (Stage IV) พบ Joint space narrowing และ Secondary osteoarthritis ของข้อสะโพก"
+      "Pelvis AP X-ray (Ficat/ARCO Stage III–IV): Femoral head flattening / collapse (loss of sphericity), patchy subchondral sclerosis สลับ lucency, Crescent sign และ Secondary OA ในระยะท้าย",
+      "Hip MRI (Gold Standard ระยะเริ่มต้น Stage I–II ที่ X-ray ยังปกติ! Sens/Spec > 95%): T1W พบ Serpiginous low-signal band ล้อมรอบหัวกระดูก และ T2W พบ 'Double-Line Sign' (ขอบในสว่าง granulation tissue + ขอบนอกดำ sclerotic rim)",
+      "ปัจจัยเสี่ยงพบบ่อย: Chronic Corticosteroids, Alcoholism, Trauma (Displaced Femoral Neck Fx) — ระยะ Pre-collapse พิจารณา Core decompression ส่วน Post-collapse พิจารณา Total Hip Arthroplasty (THA)!"
     ],
     "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis.pdf"
   },
   {
-    "id": "ortho-avn-femoral-head-mri",
-    "ward": "ORTHO",
-    "modality": "MRI Hip (Coronal T1)",
-    "diagnosis": "Bilateral Avascular Necrosis (Osteonecrosis) of Femoral Head — Early / Pre-Collapse",
-    "image": "/radiology/ortho-avn-femoral-head-mri.webp",
-    "findings": [
-      "MRI มีความไวสูงสุด (> 95%) ในระยะแรก (Pre-collapse / Plain X-ray ปกติ) และใช้คัดกรองสะโพกอีกข้างที่ยังไม่ปวด",
-      "พบ Subchondral geographic low-signal-intensity band บน T1W (และ Double-line sign บน T2W) ล้อมรอบ necrotic marrow",
-      "มักพบประวัติเสี่ยง Steroid, แอลกอฮอล์ หรือโรค SLE (ระยะก่อนทรุดยังพิจารณา Core decompression เพื่อชะลอการทรุดได้)"
-    ],
-    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis Case.pdf"
-  },
-  {
     "id": "ortho-oa-knee",
     "ward": "ORTHO",
-    "modality": "X-ray Knee (Standing AP & Lat)",
-    "diagnosis": "Osteoarthritis (OA) of Knee — Valgus / Lateral Compartment Disease",
-    "image": "/radiology/ortho-oa-knee.webp",
+    "modality": "X-ray Knee (Weight-Bearing AP + Lateral — 3 Views)",
+    "diagnosis": "Osteoarthritis (OA) of Knee — Standing AP (KL 1–4) & Lateral Views",
+    "image": "/radiology/ortho-oa-knee-ap-kl.webp",
     "findings": [
-      "Asymmetric joint space narrowing (เคสนี้แคบชัดที่ lateral compartment ร่วมกับ valgus deformity; Kellgren-Lawrence Grade 3–4)",
-      "Marginal osteophytes (กระดูกงอกขอบข้อ), Subchondral sclerosis และ Subchondral cysts (หลัก LOSS)",
-      "Cut-off/เทคนิค: ควรถ่าย Standing weight-bearing film (normal tibiofemoral joint space ~3–5 mm) เพื่อประเมินช่องข้อและ mechanical alignment"
+      "ต้องส่งฟิล์ม Standing Weight-Bearing AP เสมอ (ห้ามดูเฉพาะ Non-weight-bearing หรือ Lateral เดี่ยวเพราะจะประเมิน Joint space narrowing ต่ำกว่าความจริง!) + Lateral View (± Skyline/Merchant View ดู Patellofemoral joint)",
+      "4 Classic Radiographic Hallmarks (LOSS): 1) Loss of joint space (Medial พบบ่อยสุดใน Varus OA / Lateral ใน Valgus OA), 2) Osteophytes (กระดูกงอกขอบข้อ), 3) Subchondral Sclerosis, 4) Subchondral Cysts",
+      "Kellgren-Lawrence (KL) Grading บน Standing AP: Grade 1 (Doubtful narrowing/osteophyte), Grade 2 (Definite osteophytes, possible narrowing), Grade 3 (Moderate narrowing >= 50%, multiple osteophytes), Grade 4 (Severe 'Bone-on-Bone' narrowing + sclerosis/deformity → พิจารณา TKA!)"
     ],
-    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/7. Disease/Arthritis - Osteonecrosis Case.pdf"
+    "source_note": "Y5/ORTHO BAH/-Degenerative joint disease.pdf (p.5) & Y5/Orthopedics CU/7. Disease/Arthritis - Osteonecrosis.pdf",
+    "images": [
+      {
+        "view": "AP Weight-Bearing (KL 1–4)",
+        "src": "/radiology/ortho-oa-knee-ap-kl.webp"
+      },
+      {
+        "view": "Standing AP (Valgus OA)",
+        "src": "/radiology/ortho-oa-knee-ap-standing.webp"
+      },
+      {
+        "view": "Lateral View (PF Joint)",
+        "src": "/radiology/ortho-oa-knee-lateral.webp"
+      }
+    ]
   },
   {
     "id": "med-mitral-stenosis-cxr",
@@ -431,15 +442,25 @@
   {
     "id": "med-lobar-pneumonia-air-bronchogram-cxr",
     "ward": "MED",
-    "modality": "CXR & CT Chest",
+    "modality": "CXR + CT Chest (2 Views)",
     "diagnosis": "Lobar Pneumonia with Air Bronchogram Sign",
-    "image": "/radiology/med-lobar-pneumonia-air-bronchogram-cxr.webp",
+    "image": "/radiology/med-lobar-pneumonia-cxr.webp",
     "findings": [
       "Homogeneous lobar consolidation (Alveolar opacity) ในเนื้อปอดซ้าย โดยไม่ทำให้ปริมาตรปอดยุบ (ต่างจาก Atelectasis)",
       "Air Bronchogram Sign: เห็นแขนงหลอดลมสีดำที่มีอากาศอยู่ภายใน (Air-filled branching bronchi) พาดผ่านเนื้อปอดที่ขาวทึบจากหนอง/สารน้ำในถุงลม (ยืนยันว่าเป็น Alveolar / Parenchymal disease)",
       "เชื้อก่อโรคพบบ่อยที่สุดใน Typical Lobar CAP คือ Streptococcus pneumoniae (ใช้ CURB-65 ประเมินการ Admit)"
     ],
-    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.16)"
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.16)",
+    "images": [
+      {
+        "view": "CXR (Lobar Consolidation)",
+        "src": "/radiology/med-lobar-pneumonia-cxr.webp"
+      },
+      {
+        "view": "CT Chest (Air Bronchogram)",
+        "src": "/radiology/med-lobar-pneumonia-ct.webp"
+      }
+    ]
   },
   {
     "id": "med-miliary-tb-cxr",
@@ -483,15 +504,25 @@
   {
     "id": "obgyn-adenomyosis-mri-tvus",
     "ward": "OBGYN",
-    "modality": "Pelvic MRI (Sagittal T2W) & TVUS",
+    "modality": "MRI T2W + TVUS (2 Views)",
     "diagnosis": "Adenomyosis (Junctional Zone Thickening > 12 mm)",
-    "image": "/radiology/obgyn-adenomyosis-mri-tvus.webp",
+    "image": "/radiology/obgyn-adenomyosis-mri.webp",
     "findings": [
       "MRI Sagittal T2W Cut-off: Junctional Zone (JZ) หนาตัว > 12 mm (ปกติ <= 8 mm; 8–12 mm ก้ำกึ่ง) ร่วมกับจุดสว่าง T2-hyperintense foci (Ectopic endometrial glands/cysts) ในชั้นกล้ามเนื้อมดลูก",
       "TVUS Findings (5 ลักษณะสำคัญ): 1) Asymmetric myometrial thickening (ผนังด้านหลังมักหนากว่าด้านหน้า), 2) Myometrial cysts, 3) Linear striations ('Venetian blind shadowing'), 4) Loss of clear endomyometrial junction, 5) Globular heterogeneous uterus",
       "ความแม่นยำ (สไลด์ MDCU): MRI (Sens 77%, Spec 89%) แม่นยำกว่า TVUS (Sens 72%, Spec 81%) ใช้แยกจาก Uterine fibroid (Fibroid ขอบชัดมี Pseudocapsule!)"
     ],
-    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.42)"
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.42)",
+    "images": [
+      {
+        "view": "Pelvic MRI (Sagittal T2W)",
+        "src": "/radiology/obgyn-adenomyosis-mri.webp"
+      },
+      {
+        "view": "TVUS (Myometrial Striations)",
+        "src": "/radiology/obgyn-adenomyosis-tvus.webp"
+      }
+    ]
   },
   {
     "id": "ortho-spondylolisthesis-scottie-dog",
@@ -509,15 +540,25 @@
   {
     "id": "ortho-thoracolumbar-burst-fx-ct",
     "ward": "ORTHO",
-    "modality": "CT Spine (Sagittal & Axial)",
+    "modality": "CT Spine (Sagittal + Axial — 2 Views)",
     "diagnosis": "Thoracolumbar Burst Fracture with Retropulsion Fragment",
-    "image": "/radiology/ortho-thoracolumbar-burst-fx-ct.webp",
+    "image": "/radiology/ortho-burst-fx-ct-sagittal.webp",
     "findings": [
       "Denis 3-Column Concept: กระดูกสันหลังยุบจากแรงอัดแนวดิ่ง (Axial loading) ทำให้ทั้ง Anterior Column และ Middle Column แตก (ต่างจาก Simple Compression Fx ที่แตกเฉพาะ Anterior column)",
       "Retropulsion Fragment (วงกลมเหลืองบน Sagittal & เห็นชัดบน Axial CT): เศษกระดูกจาก Posterior vertebral body wall ปลิ้นถอยหลังเข้าไปเบียดโพรงประสาท (Spinal canal compromise) เสี่ยง Conus medullaris / Cauda equina injury!",
       "Unstable / PLC Injury Cut-offs (สไลด์ MDCU): Segmental kyphosis > 30° (Cobb), Vertebral height loss >= 50%, Translation > 2.5 mm, หรือ TLICS >= 5 คะแนน → ข้อบ่งชี้ผ่าตัด Decompression & Stabilization!"
     ],
-    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (p.98)"
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (p.98)",
+    "images": [
+      {
+        "view": "Sagittal CT (Retropulsion)",
+        "src": "/radiology/ortho-burst-fx-ct-sagittal.webp"
+      },
+      {
+        "view": "Axial CT (Canal Compromise)",
+        "src": "/radiology/ortho-burst-fx-ct-axial.webp"
+      }
+    ]
   },
   {
     "id": "neonate-mas-cxr",
@@ -561,15 +602,25 @@
   {
     "id": "surg-obstructed-colon-xray",
     "ward": "SURG",
-    "modality": "Abdominal X-ray & Water-Soluble Contrast Enema",
+    "modality": "Plain Abdomen + Enema (2 Views)",
     "diagnosis": "Large Bowel Obstruction (Obstructed CA Colon)",
-    "image": "/radiology/surg-obstructed-colon-xray.webp",
+    "image": "/radiology/surg-obstructed-colon-plain.webp",
     "findings": [
       "Plain Abdomen (ซ้าย): ลำไส้ใหญ่ส่วนต้น (Proximal colon) พองโตอยู่บริเวณขอบนอกช่องท้อง มี Haustra (รอยคอดที่ไม่พาดผ่านตลอดเส้นผ่านศูนย์กลางลำไส้ ต่างจาก Valvulae conniventes ของลำไส้เล็ก!) และไม่มีลมใน Rectum (เครื่องหมาย X)",
       "Contrast Enema (ขวา): สารทึบแสงหยุดชะงักแบบ Complete cut-off ที่บริเวณรอยโรคอุดตัน (Rectosigmoid / Left colon)",
       "Critical Perforation Cut-off (Laplace's Law): Cecal diameter >= 9–12 cm ในรายที่มี Competent ileocecal valve (Closed-loop obstruction!) = เสี่ยง Cecal ischemia & perforation สูงมาก → Emergency Surgery!"
     ],
-    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.19)"
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.19)",
+    "images": [
+      {
+        "view": "Plain Abdomen (Dilated Colon)",
+        "src": "/radiology/surg-obstructed-colon-plain.webp"
+      },
+      {
+        "view": "Contrast Enema (Cut-off)",
+        "src": "/radiology/surg-obstructed-colon-enema.webp"
+      }
+    ]
   },
   {
     "id": "surg-colon-apple-core-enema",
@@ -587,15 +638,25 @@
   {
     "id": "obgyn-twin-chorionicity-us",
     "ward": "OBGYN",
-    "modality": "Obstetric Ultrasound (1st–2nd Trimester)",
+    "modality": "OB Ultrasound (2 Views)",
     "diagnosis": "Twin Pregnancy Chorionicity — Lambda (Twin-Peak) Sign vs T-Sign",
-    "image": "/radiology/obgyn-twin-chorionicity-us.webp",
+    "image": "/radiology/obgyn-twin-lambda-us.webp",
     "findings": [
       "ซ้าย — 'Lambda / Twin-Peak Sign' (Dichorionic Diamniotic — DCDA): เนื้อรกแทรกเป็นรูปสามเหลี่ยมขึ้นไประหว่างเยื่อกั้นถุงน้ำคร่ำ (Intertwin membrane หนา > 2 mm, แยกเป็น 4 ชั้น หรือมีรกแยก 2 ก้อนชัดเจน) → คลอดที่ GA 38 wk (ACOG)",
       "ขวา — 'T-Sign' (Monochorionic Diamniotic — MCDA): เยื่อกั้นบาง (< 2 mm, มีเฉพาะ Amnion 2 ชั้น) ตั้งฉาก 90° กับผิวรกโดยไม่มีเนื้อรกแทรก → เสี่ยงสูงต่อ TTTS, TAPS, sFGR (ต้องทำ US ติดตามทุก 2 สัปดาห์ตั้งแต่ GA 16 wk และคลอดที่ 34–37+6 wk!)",
       "ความแม่นยำในการระบุ Chorionicity สูงที่สุดในไตรมาสแรก (First Trimester ~98%) — ต้องระบุและบันทึกในสมุดฝากครรภ์ทุกราย!"
     ],
-    "source_note": "Y4/OB GYN/Lecture/OB/-TwinMedStudent.pdf (p.11–12)"
+    "source_note": "Y4/OB GYN/Lecture/OB/-TwinMedStudent.pdf (p.11–12)",
+    "images": [
+      {
+        "view": "DCDA — Lambda (Twin-Peak) Sign",
+        "src": "/radiology/obgyn-twin-lambda-us.webp"
+      },
+      {
+        "view": "MCDA — T-Sign",
+        "src": "/radiology/obgyn-twin-tsign-us.webp"
+      }
+    ]
   },
   {
     "id": "obgyn-fetal-bpd-transthalamic-us",

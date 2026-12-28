@@ -32,8 +32,24 @@
     ],
     "figures": [
       {
+        "src": "/procedures/nl-step1-engagement-flexion.webp",
+        "caption": "กลไกการคลอดขั้นที่ 1–2 (Engagement -> Descent & Flexion): ศีรษะทารกเคลื่อนผ่าน Pelvic Inlet (Biparietal diameter ผ่านเข้าสู่เชิงกราน = Station 0) และก้มคางชิดอกเต็มที่เพื่อลดเส้นผ่านศูนย์กลางเป็น Suboccipitobregmatic (~9.5 ซม.)"
+      },
+      {
+        "src": "/procedures/nl-step2-internal-rotation.webp",
+        "caption": "กลไกการคลอดขั้นที่ 3–4 (Internal Rotation -> Beginning Extension): เมื่อศีรษะลงชนกล้ามเนื้อ Pelvic floor จะหมุนเอา Occiput มาอยู่ด้านหน้าใต้ Symphysis Pubis (OA) แล้วเริ่มเงยศีรษะเมื่อมาถึงปากช่องคลอด (Crowning — เตรียมพร้อมเซฟฝีเย็บ!)"
+      },
+      {
+        "src": "/procedures/nl-step3-extension-restitution.webp",
+        "caption": "กลไกการคลอดขั้นที่ 5–6 (Complete Extension & Restitution/External Rotation): ใช้ผ้าก๊อซ/มือขวาทำ Modified Ritgen Maneuver ประคองฝีเย็บและคางทารก มือซ้ายควบคุมความเร็วไม่ให้ศีรษะพุ่งเร็วเกินไป เมื่อศีรษะคลอดครบจะหมุนกลับ (Restitution) ตั้งฉากกับแนวไหล่ — เช็กสายสะดือพันคอ (Nuchal cord) ทันที!"
+      },
+      {
         "src": "/procedures/mdcu-nl-shoulder-delivery.webp",
-        "caption": "กลไกการคลอดไหล่ใน Normal Labor (Delivery of Shoulders): หลังศีรษะคลอดและเกิด External Rotation (Restitution) แล้ว ประคองศีรษะกดลงล่างอย่างนุ่มนวลเพื่อคลอดไหล่หน้า (Anterior shoulder) ใต้ Pubic symphysis ก่อน แล้วจึงยกศีรษะขึ้นบนเพื่อคลอดไหล่หลัง (Posterior shoulder) ตามแนวแกนช่องคลอด (Y4/OB GYN — Normal Labor 2568)"
+        "caption": "กลไกการคลอดขั้นที่ 7–8 (Delivery of Anterior & Posterior Shoulders): ประคองสองข้างศีรษะกดเฉียงลง 30° เบาๆ จนไหล่หน้าคลอดพ้นใต้ Symphysis Pubis (ห้ามดึงรุนแรงเสี่ยง Brachial plexus injury!) จากนั้นยกศีรษะขึ้นด้านบนเพื่อคลอดไหล่หลังและลำตัว แล้วทำ Active Management of 3rd Stage (Oxytocin 10 U + Controlled Cord Traction!)"
+      },
+      {
+        "src": "/procedures/nl-step5-labor-positions.webp",
+        "caption": "การจัดท่ามารดาในระยะคลอด: จัดท่าศีรษะสูง/กึ่งนั่ง (Semi-Fowler) หรือตะแคงซ้าย (Left Lateral) ในระยะที่ 1 เพื่อหลีกเลี่ยง Aortocaval Compression (Supine Hypotension Syndrome) และช่วยเพิ่มประสิทธิภาพแรงเบ่งในระยะคลอด"
       }
     ]
   },
@@ -63,12 +79,24 @@
     ],
     "figures": [
       {
+        "src": "/procedures/pv-step1-leopold.webp",
+        "caption": "ตรวจครรภ์หน้าท้องด้วย Leopold’s 4 Maneuvers ก่อน PV เสมอ: (1) Fundal grip ดูส่วนยอดมดลูก, (2) Umbilical grip หาแนวหลังทารกเพื่อฟัง FHR, (3) Pawlik's grip ตรวจส่วนนำและ Engagement, (4) Pelvic grip ยืนยันการลงอุ้งเชิงกรานและ Attitude"
+      },
+      {
+        "src": "/procedures/pv-step2-effacement-dilatation.webp",
+        "caption": "ประเมิน Cervical Effacement (ความบาง 0–100%) และ Dilatation (0–10 ซม.): ใน Primigravida ปากมดลูกมักบาง (Efface) เกือบครบก่อนจึงเริ่มเปิดขยาย ส่วนใน Multipara จะบางและเปิดขยายไปพร้อมๆ กัน"
+      },
+      {
+        "src": "/procedures/pv-step3-station.webp",
+        "caption": "ประเมินระดับส่วนนำ (Fetal Station -5 ถึง +5 ซม.): ใช้ระดับ Ischial Spine เป็นจุดอ้างอิง Station 0 (เหนือขึ้นไปเป็น -1 ถึง -5; ต่ำลงมาถึง Introitus เป็น +1 ถึง +5 — Station 0 บ่งชี้ Engagement แล้ว!)"
+      },
+      {
         "src": "/procedures/mdcu-pv-fetal-position.webp",
-        "caption": "การตรวจภายในประเมินแนว Sagittal Suture และ Fetal Position: ใช้นิ้วชี้และนิ้วกลางคลำหาแนวรอยต่อกระดูกกะโหลกศีรษะ (Sagittal suture) เพื่อกำหนดแนวลำตัวและตำแหน่งส่วนนำ (Vertex / OA / OP / OT) ร่วมกับประเมิน Station เทียบระดับ Ischial spines (Station 0)"
+        "caption": "คลำแนว Sagittal Suture และ Fetal Position: ใช้นิ้วชี้และนิ้วกลางคลำแนวรอยประสานกะโหลกศีรษะเพื่อกำหนดทิศทาง Occiput (OA, LOA, ROA, LOT, ROT, OP)"
       },
       {
         "src": "/procedures/mdcu-pv-fontanels.webp",
-        "caption": "การแยกกระหม่อมหน้าและกระหม่อมหลัง (Differentiating Fontanels): ลากนิ้วตามแนว Sagittal suture ไปยังปลายทั้งสองด้าน — กระหม่อมหลัง (Posterior fontanelle) เป็นรูปสามเหลี่ยม/ตัว Y (รอยต่อ 3 เส้น) ส่วนกระหม่อมหน้า (Anterior fontanelle) มีขนาดใหญ่กว่าและเป็นรูปสี่เหลี่ยมข้าวหลามตัด (รอยต่อ 4 เส้น)"
+        "caption": "แยกกระหม่อมหน้าและกระหม่อมหลัง (Differentiating Fontanels): ลากนิ้วไปตาม Sagittal suture จนพบ Anterior Fontanelle (สี่เหลี่ยมข้าวหลามตัด 4 แฉก) และ Posterior Fontanelle (สามเหลี่ยม 3 แฉก รูปตัว Y ชี้ตำแหน่ง Occiput)"
       }
     ]
   },
@@ -207,16 +235,44 @@
     ],
     "figures": [
       {
-        "src": "/procedures/vacuum-flexion-point.webp",
-        "caption": "Flexion Point (ตำแหน่งวางกึ่งกลาง Vacuum Cup): อยู่บนแนว Sagittal suture ห่างจาก Posterior fontanelle มาด้านหน้า 3 cm (และห่างจาก Anterior fontanelle 6 cm) โดยให้ขอบ Cup ชิด Posterior fontanelle และหมุน Indicator knob ชี้ไปทาง Posterior fontanelle เพื่อรักษาการก้มของศีรษะทารก"
+        "src": "/procedures/vacuum-equipment.webp",
+        "caption": "เตรียมอุปกรณ์ Vacuum Extraction: Malmström metal cup (ขนาด 4, 5, 6 ซม. นิยม 5 ซม.), Traction bar/chain, และเครื่องดูดสุญญากาศพร้อมเกจวัดแรงดัน (หรือ Kiwi OmniCup)"
       },
       {
         "src": "/procedures/vacuum-pudendal-block.webp",
-        "caption": "กายวิภาค Pudendal Nerve Block (Transvaginal approach): ใช้นิ้วชี้และนิ้วกลางคลำ Tip ของ Ischial spine เป็นจุดอ้างอิง แทงเข็มผ่านปลอกป้องกัน (Iowa trumpet) ไปยังด้าน Posteromedial ต่อ Ischial spine ทะลุ Sacrospinous ligament ดูดทดสอบไม่มีเลือดแล้วฉีดยาชา"
+        "caption": "ระงับปวดด้วย Pudendal Nerve Block (Transvaginal): คลำ Ischial Spine ด้วยนิ้วชี้-นิ้วกลาง แทงเข็มผ่าน Sacrospinous ligament ลึก ~1 ซม. (ดูดไม่พบเลือดก่อนฉีด 1% Lidocaine 5–10 mL ทั้งสองข้าง!)"
       },
       {
-        "src": "/procedures/vacuum-equipment.webp",
-        "caption": "ชุดอุปกรณ์ Vacuum Extraction: Malmström metal cup (ขนาด 4, 5, 6 ซม. นิยมเบอร์ 5), Silicone/Soft cup, โซ่ดึง/Traction bar และสายต่อเครื่องดูดสุญญากาศ (ค่อยๆ ลดความดันทีละ 0.2 kg/cm² ทุก 2 นาทีจนถึง -0.8 kg/cm²)"
+        "src": "/procedures/vacuum-step-insert-cup.webp",
+        "caption": "สอด Cup เข้าช่องคลอด: ทาเจลหล่อลื่นด้านนอก Cup ใช้มือซ้ายแหวกปากช่องคลอดและกดฝีเย็บลงล่าง แล้วใช้มือขวาตะแคง Cup สอดเข้าไปวางแนบศีรษะทารก"
+      },
+      {
+        "src": "/procedures/vacuum-flexion-point.webp",
+        "caption": "จัดวางกึ่งกลาง Cup บน Flexion Point: อยู่บนแนว Sagittal Suture ห่างหน้า Posterior Fontanelle 3 ซม. (หลัง Anterior Fontanelle 6 ซม.) และให้ปุ่ม Indicator ชี้ไปทาง Posterior Fontanelle เพื่อคงการก้มศีรษะและลดโอกาส Cup หลุด"
+      },
+      {
+        "src": "/procedures/vacuum-step-check-rim.webp",
+        "caption": "กวาดนิ้วตรวจรอบขอบ Cup 360°: ต้องตรวจสอบให้แน่ใจว่าไม่มีเนื้อเยื่อผนังช่องคลอดหรือขอบปากมดลูกถูกหนีบเข้าไปใน Cup (ตรวจซ้ำอีกครั้งหลังเพิ่มแรงดูด!)"
+      },
+      {
+        "src": "/procedures/vacuum-step-hand-grip.webp",
+        "caption": "เพิ่มแรงดูดสุญญากาศ (0.2 kg/cm² ทุก 2 นาที จนถึง 0.8 kg/cm² หรือ ~600 mmHg) และวางมือสองข้าง: นิ้วชี้มือซ้ายแตะรอยต่อศีรษะ-ขอบ Cup + นิ้วหัวแม่มือกด Cup แนบศีรษะ เพื่อตรวจการเคลื่อนลงและป้องกัน Cup หลุด ขณะมือขวาจับ Traction bar"
+      },
+      {
+        "src": "/procedures/vacuum-step-pull-midpelvis.webp",
+        "caption": "ออกแรงดึงที่ระดับ Midpelvis: ดึงพร้อมจังหวะมดลูกหดรัดตัวในทิศเฉียงลงด้านล่างตั้งฉากกับหน้าตัด Cup ตามแกนช่องคลอด (หยุดดึงเมื่อมดลูกคลายตัว + ฟัง FHR ทุกรอบ!)"
+      },
+      {
+        "src": "/procedures/vacuum-step-pull-floor.webp",
+        "caption": "ออกแรงดึงที่ระดับ Pelvic Floor: เมื่อศีรษะเคลื่อนลงถึงพื้นเชิงกราน ค่อยๆ ปรับแนวแรงดึงขึ้นมาในแนวราบมากขึ้นตาม Curve of Carus"
+      },
+      {
+        "src": "/procedures/vacuum-step-pull-outlet.webp",
+        "caption": "ออกแรงดึงที่ระดับ Pelvic Outlet: เมื่อท้ายทอย (Occiput) มาอยู่ใต้ Symphysis Pubis ปรับแรงดึงเฉียงขึ้น 45° พร้อมใช้มือซ้ายประคองฝีเย็บ (พิจารณาตัดฝีเย็บ Mediolateral Episiotomy หากจำเป็น)"
+      },
+      {
+        "src": "/procedures/vacuum-step-crowning.webp",
+        "caption": "Crowning & Delivery: ดึงขึ้นด้านบนจนศีรษะทารกเงยคลอดพ้นช่องคลอด -> ปล่อยลมลดแรงดูดและถอด Cup ออกทันที จากนั้นช่วยคลอดไหล่และลำตัวต่อเหมือน Normal Labor (กฎ 3-3-20: หลุดไม่เกิน 2–3 ครั้ง, ดึงไม่เกิน 3 contractions, ไม่เกิน 20 นาที!)"
       }
     ]
   },
@@ -434,6 +490,20 @@
     ],
     "review_highlights": [
       "ตรวจสอบขนาดสาย Foley และปริมาตรน้ำเป่า Balloon ในเด็กเล็กกับสูตรโรงพยาบาลก่อนทำหัตถการ"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/foley-step1-sizes.webp",
+        "caption": "เลือกขนาดสายสวนปัสสาวะ (Foley Catheter Size): ผู้ใหญ่ทั่วไปใช้ 14–16 Fr (ปัสสาวะมีลิ่มเลือดใช้ 18–22 Fr 3-way) — สำหรับทารกและเด็กเลือกตามอายุ/น้ำหนักในตาราง (Neonate <1200 g ใช้ 3.5 Fr, 1200–2500 g ใช้ 5 Fr, 0–6 ด. ใช้ 6 Fr, 1–3 ปี ใช้ 6–8 Fr, 3–6 ปี ใช้ 8–10 Fr, 6–8 ปี ใช้ 10–12 Fr)"
+      },
+      {
+        "src": "/procedures/foley-step2-male.webp",
+        "caption": "ขั้นตอนการใส่สายสวนในเพศชาย: เตรียมปลอดเชื้อ ทา Lidocaine jelly หล่อลื่นเต็มที่ มือไม่ถนัดยกองคชาตตั้งฉาก 90° ดึงขึ้นเบาๆ ให้ท่อปัสสาวะเหยียดตรง ค่อยๆ สอดสายลึกจนถึงข้อต่อ Y-port (สุดสาย) และเห็นน้ำปัสสาวะไหลชัดเจนก่อน Inflate balloon ด้วย Sterile water 10 mL — ดึงสายถอยเบาๆ จนตึง และห้ามลืมรูดหนังหุ้มปลายกลับเสมอเพื่อป้องกัน Paraphimosis!"
+      },
+      {
+        "src": "/procedures/foley-step3-female.webp",
+        "caption": "ขั้นตอนการใส่สายสวนในเพศหญิง: จัดท่านอนหงายชันเข่าแบะขา (Frog-leg) มือไม่ถนัดแหวก Labia majora/minora ให้เห็น Urethral Meatus (อยู่ใต้ Clitoris เหนือ Vaginal orifice) เช็ดทำความสะอาดจากหน้าไปหลัง สอดสายอย่างนุ่มนวลจนเห็นน้ำปัสสาวะไหลแล้วสอดลึกเพิ่มอีก 2–3 ซม. จึงค่อย Inflate balloon (หากหลงเข้าช่องคลอดให้คาสายไว้เป็นจุดสังเกตแล้วใช้สายใหม่สอดรูด้านบน!)"
+      }
     ]
   },
   {
@@ -518,16 +588,32 @@
     ],
     "figures": [
       {
+        "src": "/procedures/eye-step1-va-pinhole.webp",
+        "caption": "วัดสายตา Visual Acuity & Pinhole Test (Vital Sign ของตา — ต้องวัดก่อนทำหัตถการทุกครั้ง!): ปิดตาทีละข้างไม่กดลูกตา หาก VA < 20/20 ให้มองผ่านแผ่น Pinhole — ถ้าดีขึ้นแสดงว่าเป็น Refractive error แต่ถ้าไม่ดีขึ้นบ่งชี้พยาธิสภาพของกระจกตา เลนส์ หรือจอประสาทตา"
+      },
+      {
         "src": "/procedures/mdcu-eye-schiotz-tonometry.webp",
-        "caption": "หลักการวัดความดันลูกตาด้วย Schiotz Indentation Tonometer: หยอดยาชา (0.5% Tetracaine), ให้ผู้ป่วยนอนหงายมองตรงขึ้นเพดาน, แหวกเปลือกตาโดยห้ามกดลูกตา แล้ววาง Footplate ตั้งฉากบนกึ่งกลางกระจกตา (หากเข็มเบนน้อย/ตัวเลขต่ำแสดงว่าลูกตาแข็ง/IOP สูง — ใช้ตุ้มน้ำหนักมาตรฐาน 5.5 g และเพิ่ม 7.5 หรือ 10 g เมื่อเข็มอ่าน < 3; ห้ามทำใน Open Globe / Corneal Ulcer!)"
+        "caption": "วัดความดันลูกตา (Schiotz Indentation Tonometry — ค่าปกติ 6–21 mmHg): หยอดยาชา 0.5% Tetracaine ผู้ป่วยนอนหงายมองตรงขึ้นเพดาน วางแผ่นฐานตั้งฉากกลางกระจกตาอย่างเบามือไม่กดลูกตา (ห้ามทำหากสงสัย Ruptured Globe หรือ Corneal Ulcer!)"
       },
       {
         "src": "/procedures/mdcu-eye-direct-ophthalmoscope.webp",
-        "caption": "ส่วนประกอบของ Direct Ophthalmoscope (กำลังขยาย ~15 เท่า ภาพหัวตั้ง): ด้านผู้ตรวจมี Brow rest, ช่องมอง (Viewing window) และ Diopter power display (หมุนปรับกำลังเลนส์ชดเชยสายตาสั้น/ยาว); ด้านผู้ป่วยมี Aperture dial (เลือกวงแสงขนาดกลางสำหรับรูม่านตาไม่ได้ขยายในห้องมืด) และ Filter switch (แสงสีเขียว Red-free ดูเส้นเลือด/เลือดออก, แสง Cobalt blue ดู Fluorescein stain!)"
+        "caption": "ตรวจจอประสาทตาด้วย Direct Ophthalmoscope (~15x ภาพหัวตั้ง): ตรวจตาขวาด้วยมือขวา-ตาขวา (ตาซ้ายด้วยมือซ้าย-ตาซ้าย) หา Red reflex ที่ระยะ 30 ซม. แล้วขยับเข้าใกล้เพื่อประเมิน Optic disc, Retinal vessels, Background และ Macula"
       },
       {
         "src": "/procedures/mdcu-eye-lid-eversion.webp",
-        "caption": "การพลิกเปลือกตาบน (Upper Eyelid Eversion): ให้ผู้ป่วยมองลงล่าง จับขนตาบนดึงลงและออกด้านหน้าเบาๆ ใช้ไม้พันสำลีกดเหนือขอบบนของ Tarsal plate แล้วพลิกเปลือกตาขึ้นเพื่อตรวจหาสิ่งแปลกปลอม (Subtarsal foreign body) หรือ Papillae ที่เยื่อบุตาด้านใน — **ข้อห้ามเด็ดขาด: ห้ามทำหากสงสัยลูกตาแตก (Ruptured / Open Globe)!**"
+        "caption": "การพลิกเปลือกตาบน (Upper Eyelid Eversion): ให้ผู้ป่วยมองลงล่างเสมอ ใช้นิ้วจับขนตาบนดึงลงและออกไปด้านหน้า ใช้ไม้พันสำลีกดเบาๆ เหนือขอบ Tarsal plate แล้วพลิกเปลือกตาขึ้นเพื่อตรวจหาสิ่งแปลกปลอมซ่อนใต้เปลือกตา"
+      },
+      {
+        "src": "/procedures/eye-step5-corneal-conj-fb.webp",
+        "caption": "การเขี่ยสิ่งแปลกปลอมที่กระจกตาและเยื่อบุตา (Corneal / Conjunctival FB Removal): หยอดยาชา 0.5% Tetracaine ตรวจยืนยันไม่ใช่ Penetrating injury -> ใช้ปลายสำลีชุบ NSS หมาด (หรือเข็ม 27G จับเอียงขนานผิวกระจกตา) ค่อยๆ เขี่ยออกแล้วป้าย Antibiotic ointment"
+      },
+      {
+        "src": "/procedures/eye-step6-pressure-patch.webp",
+        "caption": "การย้อมสี Fluorescein & ปิดตาแน่น (Pressure Patch): ย้อม Fluorescein ส่องแสง Cobalt blue ตรวจ Corneal abrasion -> พับ Eye pad 1 แผ่นวางบนเปลือกตาที่หลับสนิท ซ้อนแผ่นที่ 2 แล้วแปะพลาสเตอร์เฉียงจากหน้าผากลงแก้ม (ห้ามปิด Pressure patch ใน Corneal ulcer, Contact lens wearer, หรือสงสัย Ruptured globe!)"
+      },
+      {
+        "src": "/procedures/eye-step7-hordeolum-ic.webp",
+        "caption": "การเจาะระบายตากุ้งยิง (Incision & Curettage of Hordeolum/Chalazion): แยก External (กรีดขนานขอบตา) vs Internal hordeolum (พลิกเปลือกตาใช้ Chalazion clamp หนีบและกรีดแนวตั้งฉากขอบตาเพื่อลดการตัด Meibomian glands) แล้วขูดหนองออกด้วย Chalazion curette"
       }
     ]
   },
@@ -603,16 +689,32 @@
     ],
     "figures": [
       {
+        "src": "/procedures/ent-epistaxis-step1-rhinoscopy.webp",
+        "caption": "ตรวจโพรงจมูกเบื้องต้น (Anterior Rhinoscopy): สวมไฟส่องศีรษะ (Headlight) จับ Nasal Speculum ด้วยมือไม่ถนัด (นิ้วชี้วางพักบนสันจมูกกันปลายกระทบผนังกั้นจมูก) ดูดลิ่มเลือดออกแล้วมองหาจุดเลือดออกที่ Kiesselbach's Plexus"
+      },
+      {
         "src": "/procedures/mdcu-ent-epistaxis-compression.webp",
-        "caption": "การกดห้ามเลือดเบื้องต้น (Digital Compression): กดบีบบริเวณส่วนล่าง 1/3 ของจมูก (ส่วนกระดูกอ่อน/ปีกจมูกเหนือ Kiesselbach plexus) แน่นต่อเนื่องอย่างน้อย 5–15 นาที พร้อมให้ผู้ป่วยก้มศีรษะมาด้านหน้าเล็กน้อยเพื่อป้องกันเลือดไหลลงคอ (AAO-HNS Epistaxis CPG / Y5/ENT 2026)"
+        "caption": "ห้ามเลือดเบื้องต้นด้วย Digital Compression: ให้ผู้ป่วยนั่งก้มหน้ามาข้างหน้า (ป้องกันเลือดไหลลงคอ/สำลัก) บีบปีกจมูกส่วนล่าง 1/3 เข้าหากันแน่นๆ ต่อเนื่อง 10–15 นาที (ไม่ปล่อยดูกลางคัน!) ร่วมกับพ่น Topical decongestant (0.05% Oxymetazoline)"
       },
       {
         "src": "/procedures/mdcu-ent-anterior-packing.webp",
-        "caption": "เทคนิค Anterior Nasal Packing ด้วย Roll Gauze (หรือ Finger Cot / PVA Sponge): ใช้ Bayonet forceps จับผ้าก๊อซชุบ Antibiotic ointment พับเรียงเป็นชั้นๆ จากพื้นจมูก (Nasal floor) ด้านหลังมาด้านหน้าแบบหีบเพลง (Accordion layers) จนแน่นเต็มโพรงจมูก และตรวจ Oropharynx ยืนยันว่าไม่มีเลือดไหลลงคอต่อ"
+        "caption": "Anterior Nasal Packing แบบ Roll Gauze (หีบเพลง): พ่นยาชาและยาหดหลอดเลือดก่อน ใช้ Bayonet forceps คีบ Roll gauze ชุบ Vaseline/Antibiotic ointment เรียงพับซ้อนเป็นชั้นๆ จากพื้นโพรงจมูกด้านหลังไล่ขึ้นมาด้านหน้าให้แน่น แล้วตรวจ Oropharynx ยืนยันไม่มีเลือดไหลลงคอ"
+      },
+      {
+        "src": "/procedures/ent-epistaxis-step4-pva-sponge.webp",
+        "caption": "Anterior Packing แบบ Commercial PVA Sponge (Merocel): เลือกขนาด 8–10 ซม. ทาสารหล่อลื่นแล้วสอดตรงขนานกับพื้นจมูก (ห้ามชี้ขึ้นบน!) จากนั้นหยอด NSS หรือ Topical decongestant ให้ฟองน้ำขยายตัวกดห้ามเลือด + ผูกเชือกติดแก้มกันหลุดลงคอ"
+      },
+      {
+        "src": "/procedures/ent-epistaxis-step5-finger-cot.webp",
+        "caption": "Anterior Packing แบบ Finger Cot: นำ Roll gauze ชุบ Antibiotic ointment บรรจุในถุงนิ้วยางปลอดเชื้อ (มัดปลายเชือกกันหลุด) สอดขนานพื้นจมูกแนบ Nasal septum ข้อดีคือลดการเสียดสีและบาดเจ็บเยื่อบุจมูกเมื่อดึงออก"
+      },
+      {
+        "src": "/procedures/ent-epistaxis-step6-posterior-foley.webp",
+        "caption": "Posterior Nasal Packing ด้วย Foley Catheter (12–14 Fr): ทดสอบบอลลูนก่อน หล่อลื่นแล้วสอดขนานพื้นจมูกจนเห็นปลายใน Oropharynx เติม NSS 5–8 mL แล้วดึงย้อนมาอุดยัน Posterior Choana ให้แน่น -> ทำ Anterior packing ร่วมด้วย -> หนีบสายด้วย Clamp โดยรองผ้าก๊อซหน้าปีกจมูกเสมอเพื่อป้องกัน Alar Necrosis!"
       },
       {
         "src": "/procedures/mdcu-ent-posterior-balloon.webp",
-        "caption": "อุปกรณ์ Posterior Nasal Packing แบบ Low-Pressure Double Nasal Balloon Catheter (มีบอลลูนหลังสำหรับ Nasopharynx 10–30 mL และบอลลูนหน้าสำหรับโพรงจมูก): ลดการบาดเจ็บของเยื่อบุจมูกเมื่อเทียบกับ Classic gauze packing — หลังใส่ Posterior packing ต้อง Admit ทุกราย, หนุนหัวสูง 30–45°, เฝ้าระวัง Hypoxia และให้ ATB ป้องกัน Toxic Shock Syndrome"
+        "caption": "Posterior Nasal Packing แบบ Low-Pressure Double Nasal Balloon: สอดขนานพื้นจมูกจนถึง Nasopharynx เติมลม/NSS ใน Posterior balloon (10–30 mL) จนเลือดหยุด ตามด้วย Anterior balloon (ผู้ป่วย Posterior packing ทุกรายต้อง Admit 3–5 วัน, นอนหัวสูง 30–45°, ให้ O2 ป้องกัน Nasopulmonary reflex และให้ยาปฏิชีวนะกัน Toxic Shock Syndrome!)"
       }
     ]
   },
@@ -706,6 +808,24 @@
     ],
     "review_highlights": [
       "สไลด์ MDCU Anes ระบุช่วง Vt กว้าง 6–10 mL/kg PBW แต่แนวทาง ARDSNet/Critical Care ปัจจุบันแนะนำ **6–8 mL/kg PBW** (และ 4–6 mL/kg ใน ARDS) เพื่อลด Barotrauma/Volutrauma — ยืนยัน Mode เริ่มต้นและเกณฑ์ Weaning (SBT / RSBI <105) ของ ICU รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/vent-step1-circuit.webp",
+        "caption": "Step 1 — ตรวจสอบวงจรเครื่องช่วยหายใจ (Ventilator Circuit): เช็กการเชื่อมต่อ Inspiratory limb -> Heated humidifier / HME filter -> Y-piece -> Endotracheal tube และ Expiratory limb + แหล่งจ่ายออกซิเจน/อากาศให้แน่นไม่มีรอยรั่วก่อนต่อผู้ป่วย"
+      },
+      {
+        "src": "/procedures/vent-step2-acmv.webp",
+        "caption": "Step 2 — ตั้งโหมดเริ่มต้น Assist-Control Mechanical Ventilation (ACMV — Full Support): ตั้ง Vt 6–8 mL/kg PBW, RR 12–16/min, PEEP 5 cmH2O, FiO2 เริ่ม 1.0 แล้วลดให้ SpO2 94–98% — เครื่องช่วยจ่ายลมเต็มทุกครั้งไม่ว่าจะ Time-triggered หรือ Patient-triggered"
+      },
+      {
+        "src": "/procedures/vent-step3-simv-psv.webp",
+        "caption": "Step 3 — โหมดหย่าเครื่องช่วยหายใจ (SIMV & Pressure Support Ventilation — PSV): SIMV ผสมระหว่างเครื่องช่วยหายใจตามรอบที่ตั้งกับให้ผู้ป่วยหายใจเอง; PSV (Patient-triggered, Flow-cycled) ช่วยดันแรงดันเสริมให้ผู้ป่วยหายใจเองได้ง่ายขึ้นขณะเตรียม Weaning / SBT"
+      },
+      {
+        "src": "/procedures/vent-step4-peep-vcv.webp",
+        "caption": "Step 4 — หลักการ PEEP & การอ่านคลื่น VCV แก้ปัญหาฉุกเฉิน (DOPE): PEEP ช่วยคงถุงลมเปิดช่วงหายใจออกเพิ่ม Oxygenation; บน VCV Waveform หาก Peak Pressure (PIP) สูงแต่ Plateau (Pplat) ปกติ = Airway resistance เพิ่ม (เสมหะ/ท่อหักพับ/Bronchospasm) แต่หากสูงทั้ง PIP และ Pplat = Compliance ลด (Pneumothorax, Pulmonary edema, Mainstem intubation!)"
+      }
     ]
   },
   {
@@ -924,6 +1044,28 @@
     ],
     "review_highlights": [
       "ตรวจสอบรหัสสีและอัตราไหล (L/min) ของหัว **Venturi Mask** ที่มีในหอผู้ป่วยของ รพ. (สีน้ำเงิน 24%, ขาว 28%, ส้ม 31%, เหลือง 35%, แดง 40%, เขียว 60%) และแนวทางติดตาม ROX Index ในหอผู้ป่วยที่ใช้ HFNC"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/o2-step1-nasal-cannula.webp",
+        "caption": "Step 1 — Nasal Cannula (Low-Flow Device): เปิด 1–6 L/min ได้ FiO2 ประมาณ 24–44% (สูตรประมาณ +4% ต่อ 1 L/min) สบายที่สุด ผู้ป่วยพูดและรับประทานอาหารได้ (ไม่ควรเกิน 4–6 L/min เพราะทำให้เยื่อบุจมูกแห้งและไม่เพิ่ม FiO2 ชัดเจน)"
+      },
+      {
+        "src": "/procedures/o2-step2-simple-partial-mask.webp",
+        "caption": "Step 2 — Simple Face Mask & Partial Rebreathing Mask: Simple mask เปิด 5–10 L/min (FiO2 35–60% — ห้ามเปิด < 5 L/min เด็ดขาดเพื่อป้องกัน CO2 คั่งในหน้ากาก!); Partial rebreathing mask มีถุง Reservoir ไม่มีวาล์ว เปิด 6–10 L/min (FiO2 ~50–70%)"
+      },
+      {
+        "src": "/procedures/o2-step3-nrb-mask.webp",
+        "caption": "Step 3 — Non-Rebreathing Mask (NRB) with One-Way Valves: เปิด 10–15 L/min ได้ FiO2 สูง 60–90% — ต้องกดเติมออกซิเจนให้ถุง Reservoir พองเต็มก่อนสวมให้ผู้ป่วยเสมอ และคอยดูไม่ให้ถุงแฟบหมดขณะหายใจเข้า!"
+      },
+      {
+        "src": "/procedures/o2-step4-venturi-mask.webp",
+        "caption": "Step 4 — Air-Entrainment (Venturi) Mask (Fixed-Performance / High-Flow): เลือกหัวสีตาม FiO2 ที่ต้องการ (24%, 28%, 31%, 35%, 40%, 50%) และตั้ง Flow ให้ตรงกับฉลากบนหัวสี — ให้ FiO2 แม่นยำคงที่ไม่แปรผันตามแรงหายใจ เหมาะอย่างยิ่งสำหรับผู้ป่วย COPD Exacerbation (Target SpO2 88–92%)"
+      },
+      {
+        "src": "/procedures/o2-step5-humidifiers.webp",
+        "caption": "Step 5 — การเลือกเครื่องทำความชื้น (Active vs Passive Humidifiers): ใช้ Active Heated Humidifier เมื่อให้ออกซิเจน Flow สูง/นาน หรือผ่านท่อช่วยหายใจ (34–41°C) และใช้ Passive Humidifier (HME Filter) สำหรับการขนส่งหรือระยะสั้นเพื่อกักเก็บความชื้นและกรองเชื้อ"
+      }
     ]
   },
   {
@@ -957,16 +1099,32 @@
     ],
     "figures": [
       {
+        "src": "/procedures/forceps-step-parts.webp",
+        "caption": "ส่วนประกอบของคีมคลอด (Simpson Forceps — เหมาะกับศีรษะทารกที่ Molding): Handle + Finger guard, English lock, Parallel shanks, Fenestrated blades ที่มีทั้ง Cephalic curve (โค้งรับศีรษะ) และ Pelvic curve (โค้งรับช่องคลอด)"
+      },
+      {
+        "src": "/procedures/forceps-step-prep.webp",
+        "caption": "เตรียมผู้ป่วยก่อนใส่คีม: ตรวจยืนยัน Prerequisites ครบ (Fully dilated, ROM, Engaged/Station >= +2, รู้ Position ชัดเจน), สวนปัสสาวะให้ว่าง (Empty bladder) และทำ Pudendal Nerve Block"
+      },
+      {
+        "src": "/procedures/forceps-step-left-blade.webp",
+        "caption": "ใส่ใบคีมซ้ายก่อนเสมอ ('Left blade, Left hand, Left side of mother'): สอดนิ้วชี้-นิ้วกลางมือขวาเข้าไปกันระหว่างศีรษะทารกกับผนังช่องคลอดด้านซ้ายที่ตำแหน่ง 4–5 นาฬิกา จับด้ามคีมซ้ายตั้งขึ้นแล้วค่อยๆ สอดและเหวี่ยงลงตามแกนช่องคลอดโดยไม่ใช้แรงดัน"
+      },
+      {
+        "src": "/procedures/forceps-step-right-blade.webp",
+        "caption": "ใส่ใบคีมขวา ('Right blade, Right hand, Right side of mother'): สอดนิ้วชี้-นิ้วกลางมือซ้ายกันผนังช่องคลอดด้านขวา แล้วใส่ใบคีมขวาในลักษณะสมมาตรก่อนนำด้ามทั้งสองข้างมาประสานกัน"
+      },
+      {
         "src": "/procedures/mdcu-forceps-locking.webp",
-        "caption": "การใส่คีมและการล็อก (Locking & 3-Point Application Check): ใส่ใบซ้ายก่อนเสมอด้วยมือซ้ายตามด้วยใบขวาแล้วล็อกด้ามให้ลงล็อกอย่างนุ่มนวล (ห้ามฝืนล็อก!) จากนั้นตรวจสอบ 3 ข้อก่อนดึง: 1) Posterior fontanelle อยู่กึ่งกลางเหนือระดับก้านคีม 1 นิ้วมือ, 2) แนว Sagittal suture ตั้งฉากกับระนาบก้านคีมและห่างเท่ากันทั้งสองใบ, 3) ช่องเปิด (Fenestration) สอดปลายนิ้วได้ไม่เกิน 1 ปลายนิ้ว + ฟัง FHR ทันทีหลังล็อก!"
+        "caption": "ประกบล็อกด้ามคีมและตรวจ Application 3 จุด (Safety Check): (1) Posterior fontanelle อยู่เหนือระนาบ Shanks 1 นิ้วมือ, (2) Sagittal suture ตั้งฉากและกึ่งกลางระหว่างสองใบ, (3) Fenestration สอดปลายนิ้วผ่านไม่ได้ — หากล็อกไม่เข้าห้ามฝืน ให้ถอดใส่ใหม่ และฟัง FHR ทันทีหลังล็อก!"
       },
       {
         "src": "/procedures/mdcu-forceps-axis-traction.webp",
-        "caption": "ทิศทางการดึงคีมตามแกนช่องคลอด (Axis Traction / Pajot Maneuver & Curve of Carus): ดึงอย่างนุ่มนวลเป็นจังหวะสอดคล้องกับการหดรัดตัวของมดลูก เริ่มดึงในแนวราบ/เฉียงลงล่างจน Occiput พ้นใต้ Pubic symphysis แล้วค่อยๆ ยกด้ามคีมโค้งขึ้นด้านบนขณะศีรษะเงย (Extension) พ้นฝีเย็บ"
+        "caption": "Test Traction & Pajot Axis Traction: มือหนึ่งดึงด้ามในแนวราบ ส่วนอีกมือกดลงที่ Shanks เพื่อให้แรงลัพธ์ลงตามแนวช่องคลอด (Curve of Carus) ดึงเฉพาะขณะมดลูกหดรัดตัว แล้วค่อยๆ ยกด้ามเชิดขึ้นเมื่อ Occiput พ้นใต้ Symphysis Pubis"
       },
       {
         "src": "/procedures/mdcu-forceps-blade-removal.webp",
-        "caption": "การถอดใบคีม (Blade Removal — Reverse Order): เมื่อศีรษะทารกคลอดจนพ้น Vulvar ring และควบคุมได้ด้วย Modified Ritgen maneuver แล้ว ให้ปลดล็อกและถอดใบขวาออกก่อนแล้วจึงถอดใบซ้าย (ย้อนลำดับตอนใส่) โดยหมุนถอดตามแนวโค้งของศีรษะเพื่อลดการฉีกขาดของฝีเย็บ"
+        "caption": "ถอดใบคีมย้อนลำดับ (ถอดใบขวาก่อน แล้วค่อยถอดใบซ้าย): เมื่อศีรษะคลอดพ้น Vulva ถึงหน้าผาก ให้ปลดล็อกและถอดใบคีมตามแนวโค้งของใบ จากนั้นช่วยคลอดศีรษะต่อด้วย Modified Ritgen Maneuver และตรวจรอยฉีกขาดช่องคลอด/ปากมดลูก"
       }
     ]
   }

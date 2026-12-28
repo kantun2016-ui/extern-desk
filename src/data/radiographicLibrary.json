@@ -747,5 +747,51 @@
         "src": "/radiology/ortho-ankle-lateral.webp"
       }
     ]
+  },
+  {
+    "id": "med-hcc-multiphasic-ct-us",
+    "ward": "MED",
+    "modality": "Dynamic Multiphasic CT Abdomen + Liver Ultrasound (2 Views)",
+    "diagnosis": "Hepatocellular Carcinoma (HCC) — Classic Arterial Enhancement & Washout (LI-RADS 5)",
+    "image": "/radiology/med-hcc-multiphasic-ct.webp",
+    "findings": [
+      "เกณฑ์วินิจฉัย HCC ในผู้ป่วยตับแข็ง (Cirrhosis) หรือไวรัสตับอักเสบบีเรื้อรังกลุ่มเสี่ยงสูง (ขนาดก้อน >= 1 cm — ไม่จำเป็นต้องตัดชิ้นเนื้อ/Biopsy หากภาพจำเพาะ!): 1) **Non-rim Arterial Phase Hyperenhancement (APHE)** — ก้อนสว่างชัดใน Arterial phase (เพราะได้เลือดเลี้ยงจาก Hepatic artery), 2) **Non-peripheral Washout** — ก้อนจางสีเข้มกว่าเนื้อตับปกติใน Portal Venous หรือ Delayed phase (± Enhancing capsule)",
+      "Ultrasound Liver (เครื่องมือคัดกรองทุก 6 เดือนใน Cirrhosis / HBV ชาย > 40 ปี, หญิง > 50 ปี หรือมีประวัติครอบครัว): พบได้ทั้ง Hypoechoic lesion (พบบ่อยในก้อนเล็ก) หรือ Heterogeneous / Hyperechoic lesion บนพื้นเนื้อตับแข็งหยาบ (Coarse echotexture, Nodular surface)",
+      "แยกจากก้อนตับอื่นบน Dynamic CT: Hemangioma = Peripheral nodular enhancement + Centripetal fill-in | Cholangiocarcinoma (CCA) = Mild peripheral enhancement + Delayed centripetal enhancement + Capsular retraction & Bile duct dilatation | FNH = Intense arterial enhancement + Central scar (ไม่ Washout!)"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.13 Liver US & p.14 Multiphasic CT HCC)",
+    "images": [
+      {
+        "view": "Dynamic CT (4 Phases: APHE + Washout)",
+        "src": "/radiology/med-hcc-multiphasic-ct.webp"
+      },
+      {
+        "view": "Liver Ultrasound (Hypo/Hyperechoic HCC)",
+        "src": "/radiology/med-hcc-ultrasound.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-traumatic-pneumothorax-cxr",
+    "ward": "SURG",
+    "modality": "Chest X-ray (Tension Pneumothorax + Simple Pneumothorax — 2 Views)",
+    "diagnosis": "Traumatic Pneumothorax — Tension Pneumothorax vs Simple Pneumothorax",
+    "image": "/radiology/surg-tension-pneumothorax-cxr.webp",
+    "findings": [
+      "Tension Pneumothorax (ภาพที่ 1 — **หมายเหตุ: ต้องวินิจฉัยจากอาการทางคลินิกและ Decompress ทันที ห้ามรอส่ง CXR!**): ปอดข้างขวาแฟบสนิท (Collapsed lung edge), ช่องอกขวาโปร่งรังสีดำสนิทไม่มีลายเส้นเลือดปอด (Absent peripheral lung markings), กะบังลมข้างเดียวกันถูกดันแบนต่ำลง (Depressed ipsilateral hemidiaphragm) และ **Mediastinum/หลอดลมเบี่ยงไปฝั่งตรงข้าม (Contralateral tracheal & mediastinal shift)**!",
+      "Simple Pneumothorax (ภาพที่ 2 — A ปกติเทียบกับ B ปอดขวาแฟบ): เห็นเส้นขอบเยื่อหุ้มปอด (Visceral pleural line) แยกจากผนังทรวงอกชัดเจน โดยไม่มี Mediastinal shift; เกณฑ์สังเกตอาการโดยไม่ใส่ ICD (Asymptomatic & Stable): ช่องลมจาก Apex ถึง Pleural line < 2–3 cm (ตาม ATLS / สไลด์ CVT BAH) และต้อง F/U CXR ที่ 6 และ 24 ชม.",
+      "หากพบ Deep Sulcus Sign บน Supine CXR ในผู้ป่วย Trauma -> สงสัย Pneumothorax ทันที และยืนยันด้วย **eFAST (Absent lung sliding / Barcode sign บน M-mode)**!"
+    ],
+    "source_note": "Y5/Trauma/Thoracic Trauma.pdf (Anan Lappikulthong, MD — CVT BAH; p.13 Tension PTX & p.35 Simple PTX)",
+    "images": [
+      {
+        "view": "Tension Pneumothorax (Mediastinal Shift)",
+        "src": "/radiology/surg-tension-pneumothorax-cxr.webp"
+      },
+      {
+        "view": "Simple Pneumothorax (A Normal vs B Right PTX)",
+        "src": "/radiology/surg-simple-pneumothorax-cxr.webp"
+      }
+    ]
   }
 ]

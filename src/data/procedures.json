@@ -345,6 +345,16 @@
     ],
     "review_highlights": [
       "ขนาดสาย ICD ใน Hemothorax (ATLS 10th/11th แนะนำ 28–32 Fr ขณะที่สไลด์เก่าบางส่วนระบุ 36–40 Fr) และนโยบายให้ Prophylactic Cefazolin ก่อนใส่ ICD ให้ยืนยันกับทีมศัลย์ รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-icd-tension-ptx-mech.webp",
+        "caption": "พยาธิสรีรวิทยาของ Tension Pneumothorax: ลมที่รั่วเข้าสู่ช่องเยื่อหุ้มปอดแบบลิ้นทางเดียว (One-way valve) ทำให้ปอดข้างนั้นแฟบสนิท ดัน Mediastinum/หลอดลมเบี่ยงไปฝั่งตรงข้าม และพับกด IVC/SVC ลด Venous return จนเกิด Obstructive Shock — ต้องรีบ Needle/Finger Decompression (4th–5th ICS Anterior-to-Midaxillary line ในผู้ใหญ่ตาม ATLS 10e–11e) แล้วตามด้วย ICD ทันที!"
+      },
+      {
+        "src": "/procedures/mdcu-icd-three-side-dressing.webp",
+        "caption": "การปิดแผลแบบ 3 ด้าน (Three-Sided Occlusive Dressing) สำหรับ Open Pneumothorax (Sucking Chest Wound): ปิดแผ่นกันลม (เช่น แผ่นฟอยล์/พลาสติกปลอดเชื้อ) ด้วยเทปเพียง 3 ด้าน เว้นด้านล่างไว้ 1 ด้านเพื่อให้ทำหน้าที่เป็นลิ้นทางเดียวระบายลมออกเวลาหายใจออกและป้องกันลมเข้าเวลาหายใจเข้า — ห้ามปิดครบ 4 ด้านก่อนใส่ ICD เพราะจะกลายเป็น Tension Pneumothorax!"
+      }
     ]
   },
   {

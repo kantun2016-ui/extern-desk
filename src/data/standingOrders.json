@@ -1416,5 +1416,58 @@
         "**ญาติมีความเครียดสูงหรือเข้าใจไม่ตรงกันเรื่องไม่ใส่ท่อช่วยหายใจ/ไม่ให้สารน้ำ** -> จัด **Family Meeting** อย่างเห็นอกเห็นใจ อธิบายว่าการลด IV fluid และงด suction รุนแรงช่วยให้ผู้ป่วยสุขสบายกว่าในระยะท้าย"
       ]
     }
+  },
+  {
+    "id": "febrile-neutropenia",
+    "setting": "MED",
+    "triage_hint": "Ward (MED) — Oncologic Infectious Emergency (ATB < 60 min!)",
+    "title": "Febrile Neutropenia (FN) in Immunocompromised / Oncology Host",
+    "subtitle": "ภาวะไข้ร่วมกับเม็ดเลือดขาวต่ำ (ANC < 500): ให้ Anti-pseudomonal IV ATB ภายใน 60 นาที, เกณฑ์เสริม Vancomycin และเฝ้าระวังเชื้อรา (IPA)",
+    "evidence_basis": "IDSA Clinical Practice Guideline for Febrile Neutropenia + Thai Febrile Neutropenia Guideline 2024 + Mandell Principles and Practice of Infectious Diseases 9e",
+    "source_note": "Y4/MED/SUB ROUND/Infection in Immunocompromised Host_s... (Pattraporn Piyapan, MD — ID BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "นิยาม FN: ไข้ Oral Temp >= 38.3°C ครั้งเดียว หรือ >= 38.0°C นาน >= 1 ชม. ร่วมกับ **ANC < 500 cells/µL** (หรือคาดว่าจะลดลง < 500 ภายใน 48 ชม.)",
+      "**Door-to-Antibiotic <= 60 นาที!** เจาะ Hemoculture (Peripheral + ทุก Lumen ของ Central line ถ้ามี) แล้วให้ **Empirical Anti-pseudomonal IV β-lactam ทันที** ห้ามรอผล Lab/CXR!",
+      "ตรวจร่างกายละเอียดทุกจุดเสี่ยง: **ช่องปาก (Mucositis), โพรงไซนัส (Mucor/Aspergillus), ปอด, ผิวหนัง, รอบสายสวน (Catheter site), ช่องท้อง (Typhlitis/Neutropenic enterocolitis)** และดูรอบทวารหนักด้วยตาเท่านั้น (**ห้ามทำ PR / Digital Rectal Exam และห้ามวัดไข้ทางทวารหนัก!**)"
+    ],
+    "key_labs": [
+      "CBC with Diff (คำนวณ ANC = WBC × [%PMN + %Bands] / 100), BUN/Cr (เช็ก CrCl ปรับขนาดยา), Elyte, LFT, Lactate",
+      "Hemoculture x 2 sets (อย่างน้อย 1 set จาก Peripheral vein + 1 set จาก Central venous catheter/Port ถ้ามี), UA + U/C, Sputum G/S + C/S (ถ้ามีไอ/เสมหะ)",
+      "CXR (หากมีอาการทางเดินหายใจ) | หากไข้ไม่ลงในวันที่ 4–7 (Persistent FN): ส่ง **HRCT Chest** (มองหา Halo sign ของ Invasive Pulmonary Aspergillosis!), **Serum Galactomannan**, ± GI pathogen NAAT / Viral PCR ตามอาการ"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **First-line Anti-pseudomonal β-lactam** ตาม Antibiogram ของโรงพยาบาล (Cefepime vs Piperacillin-Tazobactam vs Meropenem — ระวัง ESBL/CRE risk!) และเกณฑ์เพิ่ม **Vancomycin** กับแพทย์ผู้ควบคุม/หน่วยโรคติดเชื้อ!",
+      "ตรวจสอบข้อบ่งชี้การใช้ **G-CSF** (สไลด์ Thai Guideline 2024 ย้ำ **ห้ามให้แบบ routine ในผู้ป่วย AML ที่ยังไม่ได้ Remission** — ปรึกษา Hematologist/Oncologist ก่อนสั่งเสมอ!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + qSOFA/NEWS q2–4h (หรือ q1h หาก Septic shock/Unstable) + Strict I/O และชั่งน้ำหนักติดตาม Fluid status",
+        "ประเมินความเสี่ยงด้วย **MASCC Risk Index** (< 21 = High risk ต้อง Admit ให้ IV ATB; >= 21 และไม่มี Comorbid/ANC คาดว่าจะฟื้นเร็ว = Low risk พิจารณา PO ได้เฉพาะเมื่อติดตามใกล้ชิด)",
+        "ติดตาม **ANC daily**, ไข้ทุกวัน และตรวจหาตำแหน่งติดเชื้อใหม่ทุกเช้า (ปาก/สายสวน/ปอด/ท้อง — หากไข้ไม่ลงหลังให้ IV ATB >= 4 วัน เตรียม Workup Invasive Fungal Infection!)"
+      ],
+      "investigations": [
+        "**STAT Before ATB (ห้ามช้าเกิน 60 นาที!)**: Hemoculture x 2 sets (Peripheral + Catheter lumens), CBC+Diff (ANC), BUN/Cr, Elyte, LFT, Lactate, UA/U/C",
+        "CXR (กรณีมีอาการหายใจ/SpO2 ต่ำ) ± Swab แผล/ตุ่มน้ำ/สายสวนส่ง G/S, C/S ± Stool C. difficile toxin / GI multiplex PCR หากท้องเสียหรือสงสัย Typhlitis",
+        "กรณี **Persistent Fever >= 4–7 วัน** หลังได้ Broad-spectrum ATB: ส่ง **HRCT Chest** (หา Halo sign / Air-crescent sign ของ IPA) + **Serum Galactomannan** + Consult ID / Hematology"
+      ],
+      "fluids_diet": [
+        "**Neutropenic Precautions**: ล้างมือเคร่งครัด, ห้องแยก/Private room ถ้าเป็นไปได้, อาหารปรุงสุกใหม่สะอาด (หลีกเลี่ยงอาหารดิบ/ผักผลไม้เปลือกบางที่ไม่ปอกเปลือก) และดูแลช่องปาก (Oral care ด้วย 0.9% NaCl / Soda bicarbonate)",
+        "**ห้ามทำ Digital Rectal Exam (PR), ห้ามสวนอุจจาระ (Enema), ห้ามเหน็บยาทางทวารหนัก และห้ามวัดอุณหภูมิทางทวารหนัก** (เสี่ยง Bacterial translocation / Perianal sepsis!)",
+        "เปิด IV access ให้ Isotonic Crystalloid ตาม Hemodynamics (หาก Hypotension/Sepsis ทำ Sepsis resuscitation ตาม Surviving Sepsis Campaign)"
+      ],
+      "medications": [
+        "**Empirical Anti-pseudomonal IV β-lactam Monotherapy (< 60 นาที! — เลือก 1 ตัวและปรับตาม CrCl)**: **Cefepime 2 g IV q8h** หรือ **Piperacillin-Tazobactam 4.5 g IV q6h** (เด่นในกรณีสงสัย Anaerobes/Mucositis/Intra-abdominal/Typhlitis!) หรือ **Meropenem 1 g IV q8h** (เลือกเมื่อ Septic shock, ประวัติ ESBL หรือสงสัย CNS/Abdominal severe infection)",
+        "**เกณฑ์เพิ่ม Vancomycin (15–20 mg/kg IV q8–12h — ห้ามให้ทุกรายแบบ routine!)**: เฉพาะเมื่อมี 1) Hemodynamic instability/Septic shock, 2) Suspected Catheter-related infection, 3) Skin & soft tissue infection, 4) Pneumonia, 5) Severe mucositis หรือ 6) ประวัติ MRSA colonization (หยุดภายใน 48–72 ชม. หาก H/C ไม่ขึ้น Gram-positive ดื้อยา!)",
+        "**Low-risk OPD (MASCC >= 21, แพทย์เฉพาะทางอนุมัติเท่านั้น)**: Ciprofloxacin 500–750 mg PO q12h + Amoxicillin-Clavulanate 625 mg PO q8h",
+        "**Persistent Fever >= 4–7 วัน (Empiric Antifungal — Consult ID)**: พิจารณา **Voriconazole** (หากสงสัย IPA/Aspergillus) หรือ **Liposomal Amphotericin B / Echinocandin (Caspofungin/Micafungin)** (สงสัย Mucormycosis ต้องใช้ Amphotericin B + Urgent Surgical Debridement!) | **G-CSF**: พิจารณาเฉพาะราย High-risk ตามคำสั่ง Hematologist/Oncologist (**หลีกเลี่ยงใน AML!**)"
+      ],
+      "red_flags": [
+        "**ปวดท้องขวาล่าง (RLQ pain) + ไข้ + ท้องเสีย/ท้องอืดในผู้ป่วย Neutropenia** -> **Neutropenic Enterocolitis (Typhlitis)!** ส่ง CT Abdomen ทันที + ใช้ยาคลุม Gram-negative & Anaerobes (Pip-Tazo หรือ Meropenem) + Consult ศัลยกรรม!",
+        "**ปวดใบหน้า/ไซนัส + เปลือกตาบวม/ตาโปน + แผลดำคล้ำในโพรงจมูกหรือเพดานปาก (Black eschar)** -> **Rhinocerebral Mucormycosis!** ภาวะฉุกเฉินสูงสุด — ส่ง CT/MRI Sinus + Consult ENT/ID เริ่ม Amphotericin B และผ่าตัด Debridement ด่วน!",
+        "**ไอเป็นเลือด + เจ็บหน้าอกแบบ Pleuritic chest pain + ไข้ไม่ลงใน Prolonged Neutropenia** -> **Invasive Pulmonary Aspergillosis (IPA — Halo sign บน HRCT)!** ส่ง HRCT Chest + Galactomannan และ Consult ID ทันที!"
+      ]
+    }
   }
 ]

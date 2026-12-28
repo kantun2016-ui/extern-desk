@@ -2411,5 +2411,64 @@
         "**รอยช้ำ TEN-4-FACESp (เด็ก <= 4 ปีช้ำลำตัว/หู/คอ หรือทารก <= 4 เดือนมีรอยช้ำใดๆ) / ประวัติขัดแย้งบาดแผล** -> **Suspected Child Abuse (NAT)!** Admit เพื่อความปลอดภัย + Skeletal survey + แจ้งทีมสหวิชาชีพ!"
       ]
     }
+  },
+  {
+    "id": "er-neck-trauma",
+    "setting": "ER",
+    "triage_hint": "ER Trauma — Penetrating / Blunt Neck Injury (Zones I–III)",
+    "title": "Penetrating & Blunt Neck Trauma (Zones I–III, Hard/Soft Signs & BCVI)",
+    "subtitle": "แนวทางดูแลบาดเจ็บบริเวณลำคอ: ประเมิน Airway/Hard Signs ส่ง OR ทันที, ห้าม Probe แผล, Foley Tamponade และ CTA Neck (No-Zone Approach)",
+    "evidence_basis": "ATLS 11th Edition (2025) + WTA / EAST Guidelines on Penetrating Neck Injury & Blunt Cerebrovascular Injury (BCVI) + Rosen’s Emergency Medicine 10e",
+    "source_note": "Y5/Trauma/-Neck Injury.pdf & Y5/Trauma/Advanced Trauma Life Support (11th ed).pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน **Airway & Impending Asphyxiation ก่อนเสมอ!** (เสียงแหบ, Stridor, Expanding neck hematoma, Subcutaneous emphysema, แผลมีฟองอากาศ/Bubbling wound) — เตรียม Video laryngoscope + ชุด **Surgical Airway (Cricothyroidotomy / Tracheostomy)** ข้างเตียงตั้งแต่แรก!",
+      "แบ่ง 3 เขต (Zones): **Zone I** (Clavicle/Sternal notch – Cricoid), **Zone II** (Cricoid – Angle of mandible), **Zone III** (Angle of mandible – Base of skull) — ปัจจุบันใช้ **No-Zone Approach** อิงตาม **Hard Signs vs Soft Signs**!",
+      "**ห้าม Probe แผลที่คอใน ER และห้ามดึงวัตถุที่ปักคาออก (Impaled object)!** เพราะอาจทำให้ Clot หลุดและเกิด Exsanguinating hemorrhage ทันที!"
+    ],
+    "key_labs": [
+      "Type & Crossmatch (เตรียม PRC / Activate MTP หาก Active bleeding), CBC, Coagulogram, VBG/ABG + Lactate, BUN/Cr, Elyte",
+      "Adjuncts: **Portable CXR** (ดู Hemothorax/Pneumothorax/Widened mediastinum/Subcutaneous air ใน Zone I), **eFAST** (ดู Hemopericardium), และ **CTA Neck & Chest STAT** ในผู้ป่วย Stable ที่มี Soft signs หรือทะลุ Platysma",
+      "กรณีสงสัย Aerodigestive injury หลัง CTA ก้ำกึ่ง: พิจารณา **Flexible Nasopharyngolaryngoscopy / Bronchoscopy** และ **Water-soluble Esophagography / EGD**"
+    ],
+    "pediatric_dose_caution": [
+      "**Pediatric Airway (Critical!)**: หลอดลมเด็กเล็กและบวมอุดกั้นเร็วมาก! ในเด็กอายุ **< 8–12 ปี** หากใส่ ETT ไม่ได้ **ห้ามทำ Surgical Cricothyroidotomy แบบผู้ใหญ่** (เสี่ยงทำลาย Cricoid cartilage ถาวร) ให้ทำ **Needle Cricothyroidotomy + Jet Insufflation** หรือ **Emergency Tracheostomy โดย ENT/Pediatric Surgeon** แทน!",
+      "**Pediatric Resuscitation & Tranexamic Acid**: Warmed Isotonic Crystalloid **20 mL/kg IV bolus** (หากไม่ดีขึ้นหลัง 20–40 mL/kg -> Warmed PRC **10 mL/kg** + MTP 1:1:1) | **TXA** (ใน Severe hemorrhage < 3 ชม.): Loading **15 mg/kg IV (max 1 g)** ใน 10 นาที ตามด้วย **2 mg/kg/hr** นาน 8 ชม.",
+      "**Pediatric C-Spine & Analgesia**: เด็กมีศีรษะโตกว่าตัว (ต้องรองแผ่นใต้ลำตัวให้อยู่แนว Neutral) | ลดปวด: **IV Fentanyl 1 mcg/kg** (max 50–100 mcg) | RSI: **Ketamine 1–2 mg/kg IV** + **Rocuronium 1 mg/kg IV**"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **No-Zone CTA Approach** ของทีม Trauma Surgery โรงพยาบาล (ผู้ป่วย Stable ที่ทะลุ Platysma โดยไม่มี Hard signs ส่ง **Multidetector Helical CTA Neck** ทุกรายแทนการผ่าเปิด Zone II แบบเดิม และหากมี Metallic artifact บดบังให้พิจารณา Conventional Angiography!)",
+      "ตรวจสอบเกณฑ์ **Denver / Expanded BCVI Criteria** (Blunt Cerebrovascular Injury — เส้นเลือด Carotid/Vertebral ฉีกขาดจาก Blunt trauma) และแนวทางเริ่ม **Antithrombotic (Aspirin / Heparin)** หลัง Exclude ICH กับศัลยแพทย์!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG, SpO2, NIBP/A-line, ETCO2 (หลังใส่ท่อ) + ประเมิน **Airway patency, เสียงแหบ, ขนาดก้อน Hematoma และ Neurologic exam (Stroke signs / Cranial nerves)** ถี่ทุก 15–30 นาที!",
+        "หากเลือกสังเกตอาการ (Asymptomatic / Negative CTA): ทำ **Serial Physical Exam ทุก 6–8 ชม. นาน 24–36 ชม.** (สไลด์ MDCU Neck Injury)",
+        "Immobilize C-Spine **เฉพาะราย Blunt Trauma หรือมี Neurologic deficit** — ใน **Isolated Penetrating Neck Trauma** ที่ Neuro ปกติ ไม่จำเป็นต้องใส่ Hard C-collar เพราะบดบัง Hematoma และขัดขวาง Airway!"
+      ],
+      "investigations": [
+        "**Hard Signs -> ไม่ต้องรอ CT! ส่งห้องผ่าตัด (Immediate OR Exploration) STAT**: Active pulsatile bleeding / Shock, Expanding or pulsatile hematoma, Bruit/Thrill, Airway compromise / Bubbling wound, Massive hemoptysis/hematemesis, หรือ Acute stroke/focal neuro deficit!",
+        "**Soft Signs / Stable & Platysma Violated -> CTA Neck (+ Chest ใน Zone I) STAT**: Non-expanding hematoma, Oozing, Hoarseness, Dysphagia/Odynophagia, Subcutaneous emphysema/Crepitus, หรือ Proximity wound",
+        "**Blunt Neck Trauma / BCVI Screening (Expanded Denver Criteria)**: ส่ง **CTA Neck** หากมี Le Fort II/III, Basilar skull fx, C-spine fx (C1–C3/Transverse foramen/Subluxation), Seatbelt sign บนคอ/Clothesline injury, หรือ Neuro deficit ไม่เข้ากับ CT Brain!",
+        "Portable CXR + eFAST + Pre-op Labs (CBC, Coag, Type & Crossmatch) + **Consult Trauma Surgery / Vascular / ENT STAT**"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** + เปิด Large-bore IV 2 เส้น (ด้านตรงข้ามกับแผลหากสงสัย Subclavian vein injury ใน Zone I!) + **Balanced Blood Resuscitation (PRC:FFP:Plt = 1:1:1)** หาก Unstable",
+        "**ควบคุมเลือดออกฉุกเฉิน (Hemorrhage Control)**: กดตรงตำแหน่งเลือดออกด้วยนิ้ว (**Direct Digital Compression**) — หากเลือดพุ่งจาก **Zone I หรือ Zone III** ที่เข้าถึงยาก ให้สอด **Foley Catheter (No. 16–20 Fr)** เข้าไปในโพรงแผลแล้วเป่า Balloon 10–30 mL ดึงตึงเพื่อ **Balloon Tamponade** ระหว่างนำส่ง OR!",
+        "**Clothesline Injury / สงสัย Laryngotracheal Separation**: ใส่ ETT ด้วยความนุ่มนวล **จำกัดเพียง 1 ครั้ง (One gentle attempt)** — หากไม่สำเร็จห้ามดันซ้ำ (เสี่ยงหลอดลมขาดแยกสมบูรณ์!) ให้ทำ **Surgical Airway (Cricothyroidotomy / Tracheostomy)** ทันที!"
+      ],
+      "medications": [
+        "**Tranexamic Acid (TXA)** (ใน Hemorrhagic shock / Significant bleeding ภายใน **< 3 ชม.** หลังบาดเจ็บ): **1 g IV drip ใน 10 นาที** ตามด้วย **1 g IV drip นาน 8 ชม.**",
+        "**Prophylactic IV Antibiotic (Penetrating neck / สงสัย Pharyngoesophageal injury)**: **Cefazolin 2 g IV** (กรณี Soft tissue/Vascular) หรือ **Ampicillin-Sulbactam 3 g IV q6h / Ceftriaxone 2 g IV + Metronidazole 500 mg IV** (คลุม Oral flora & Anaerobes เมื่อสงสัย Esophageal/Tracheal perforation!)",
+        "**Tetanus Prophylaxis**: ให้ **Td/Tdap 0.5 mL IM** (± **TIG 250 units IM** คนละข้าง หาก Dirty wound และประวัติวัคซีนไม่ครบ 3 เข็มหรือไม่ทราบ!)",
+        "**Analgesia & RSI**: **IV Fentanyl 25–50 mcg titrate** | หากต้องใส่ท่อช่วยหายใจในราย Hemodynamically unstable ใช้ **Ketamine 1–2 mg/kg IV** หรือ **Etomidate 0.3 mg/kg IV** + **Rocuronium 1.2 mg/kg IV** (หลีกเลี่ยง Awake blind nasotracheal intubation ใน Blunt laryngotracheal trauma!)"
+      ],
+      "red_flags": [
+        "**Hard Signs (Pulsatile bleeding, Expanding hematoma, Airway obstruction, Bubbling wound, Stroke)** -> **ห้ามส่งไปรอคิว CT!** ควบคุม Airway + Direct/Foley tamponade และส่ง **OR Exploration STAT**!",
+        "**ห้าม Probe แผลที่ลำคอในห้องฉุกเฉิน** (แม้เพื่อดูว่าทะลุ Platysma หรือไม่!) และห้ามดึงมีด/วัตถุที่ปักคาออกนอกห้องผ่าตัด!",
+        "**Blunt Neck Trauma ที่มี Seatbelt sign บนคอ / Clothesline / Hangman หรือ Transverse foramen fx** -> เสี่ยง **BCVI (Carotid/Vertebral dissection)** ซึ่งอาจมาเกิด Stroke ล่าช้าหลังบาดเจ็บ 24–72 ชม. ต้องส่ง **CTA Neck** คัดกรองเสมอ!"
+      ]
+    }
   }
 ]

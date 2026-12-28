@@ -1446,5 +1446,209 @@
       "**ความสัมพันธ์ทางคลินิกสำคัญ**: สัมพันธ์กับการใช้ยา **Lithium** ในมารดาตั้งครรภ์, พบร่วมกับ **WPW Syndrome (Accessory pathway — Delta wave & SVT บ่อยมาก!)** และ **Right Bundle Branch Block + Tall Himalayan P-waves** บน EKG!"
     ],
     "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.10–11)"
+  },
+  {
+    "id": "med-pulmonary-embolism-ctpa-ekg-cxr",
+    "ward": "MED",
+    "modality": "CTPA + 12-Lead EKG + Chest X-ray + V/Q SPECT/CT (6 Views)",
+    "diagnosis": "Acute Pulmonary Embolism (PE) — CTPA Filling Defect, S1Q3T3 EKG, Hampton Hump, Westermark, Fleischner & V/Q Mismatch",
+    "image": "/radiology/med-pe-ctpa.webp",
+    "findings": [
+      "**CT Pulmonary Angiography — Gold Standard (ภาพที่ 1)**: พบ **Intraluminal Filling Defect (Saddle / Central / Lobar Thrombus)** ในหลอดเลือดแดงปอด (Main/Lobar PA) — ประเมิน **RV Strain** บน CTPA ด้วย **RV/LV diameter ratio > 0.9** (หรือ > 1.0) และ Interventricular septal bowing เข้าหา LV เพื่อแบ่งกลุ่ม **AHA/ACC 2026 PE Categories A–E**!",
+      "**12-Lead EKG — Classic S1Q3T3 Pattern (ภาพที่ 2)**: พบ **Deep S-wave in Lead I**, **Deep Q-wave in Lead III**, และ **Inverted T-wave in Lead III** (Specific แต่ Sensitivity ต่ำ ~20%! พบ **Sinus Tachycardia** บ่อยที่สุด และอาจพบ New RBBB หรือ TWI ใน V1–V4 ที่บ่งชี้ RV Strain!)",
+      "**Chest X-ray Classic Signs (ภาพที่ 3–5 — ปกติได้บ่อยที่สุด แต่ต้องรู้จัก 3 Signs คลาสสิก!)**: (3) **Hampton Hump**: เงาทึบรูปลิ่มฐานชิด Pleura ยอดชี้เข้าขั้วปอด (Pulmonary infarction), (4) **Westermark Sign**: เนื้อปอดดำโล่งเฉพาะส่วน (Focal oligemia) จากเลือดไปเลี้ยงลดลง, (5) **Fleischner / Palla Sign**: หลอดเลือดแดงปอดข้างขวา (**Right Descending PA**) โป่งพองโตขึ้น",
+      "**V/Q SPECT/CT (ภาพที่ 6)**: ใช้เมื่อห้ามฉีด Contrast (Severe AKI / Contrast allergy / ตั้งครรภ์บางกรณี) — วินิจฉัยเมื่อพบ **Ventilation–Perfusion Mismatch** (Ventilation ปกติ แต่ Perfusion หายไปเป็นรูป Wedge >= 1 Segment หรือ >= 2 Subsegments!)"
+    ],
+    "source_note": "Y5/TheHeart/20260814_Topic_JDC_PE.pdf (AHA/ACC 2026 Acute PE Guideline; p.16–21)",
+    "images": [
+      {
+        "view": "CTPA (Gold Standard) — Central PA Intraluminal Filling Defect",
+        "src": "/radiology/med-pe-ctpa.webp"
+      },
+      {
+        "view": "12-Lead EKG — Classic S1Q3T3 (Deep S I, Q III, Inverted T III)",
+        "src": "/radiology/med-pe-ekg-s1q3t3.webp"
+      },
+      {
+        "view": "CXR — Hampton Hump (Peripheral Wedge-Shaped Infarction)",
+        "src": "/radiology/med-pe-cxr-hampton-hump.webp"
+      },
+      {
+        "view": "CXR — Westermark Sign (Focal Pulmonary Oligemia)",
+        "src": "/radiology/med-pe-cxr-westermark.webp"
+      },
+      {
+        "view": "CXR — Fleischner / Palla Sign (Enlarged Right Descending PA)",
+        "src": "/radiology/med-pe-cxr-fleischner.webp"
+      },
+      {
+        "view": "V/Q SPECT/CT — Segmental Perfusion Defect with Normal Ventilation",
+        "src": "/radiology/med-pe-vq-spect.webp"
+      }
+    ]
+  },
+  {
+    "id": "obgyn-placenta-accreta-spectrum-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound + Color Doppler (3 Views)",
+    "diagnosis": "Placenta Accreta Spectrum (PAS — Accreta / Increta / Percreta)",
+    "image": "/radiology/obgyn-pas-lacunae-us.webp",
+    "findings": [
+      "**Multiple Irregular Placental Lacunae — 'Swiss-Cheese / Moth-Eaten Appearance' (ภาพที่ 1)**: พบแอ่งเลือดขนาดใหญ่ขอบไม่เรียบหลายตำแหน่งในเนื้อรก (**Grade 2–3 Lacunae**) และมักมี Turbulent high-velocity blood flow บน Color Doppler — เป็น Ultrasound marker ที่ **Sensitivity สูงที่สุด (~80–90%)** ของ PAS!",
+      "**Myometrial Thinning & Subplacental Bridging Vessels (ภาพที่ 2)**: สูญเสีย **Retroplacental Clear Zone (Hypoechoic zone)**, ชั้น Myometrium ด้านหลังรกบางผิดปกติ (**Cutoff < 1 mm!** หรือมองไม่เห็นเลย) ร่วมกับ **Bridging Vessels** วิ่งพาดผ่านชั้น Myometrium ออกไปสู่ Serosa / ผนังกระเพาะปัสสาวะบน Color Doppler!",
+      "**Bladder-Uterine Serosal Interface Disruption (ภาพที่ 3)**: ขอบเส้นขาวเรียบระหว่างมดลูกกับกระเพาะปัสสาวะ (**Bladder wall interruption**) ขาดหาย ขรุขระ หรือมี **Placental Bulge / Exophytic mass** ดันเข้ากระเพาะปัสสาวะพร้อม **Uterovesical Hypervascularity** -> บ่งชี้ **Placenta Percreta** (ปัจจัยเสี่ยงสูงสุด: **Placenta Previa + ประวัติผ่าคลอด C-section เดิม!** -> ห้ามดึงรกออกเด็ดขาด เตรียม **Planned Cesarean Hysterectomy** ที่ GA 34–35+6 wk + เตรียมเลือด MTP!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (p.36–40)",
+    "images": [
+      {
+        "view": "Grayscale US — Multiple Irregular Placental Lacunae ('Swiss-Cheese')",
+        "src": "/radiology/obgyn-pas-lacunae-us.webp"
+      },
+      {
+        "view": "Grayscale + Color Doppler — Myometrial Thinning (< 1 mm) & Bridging Vessels",
+        "src": "/radiology/obgyn-pas-bridging-vessels-doppler.webp"
+      },
+      {
+        "view": "Grayscale + Color Doppler — Bladder-Uterine Interface Disruption (Percreta)",
+        "src": "/radiology/obgyn-pas-bladder-disruption-us.webp"
+      }
+    ]
+  },
+  {
+    "id": "obgyn-vasa-previa-doppler-us",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS) + Color & Pulsed-Wave Doppler (2 Views)",
+    "diagnosis": "Vasa Previa — Fetal Vessels Overlying Internal Cervical Os",
+    "image": "/radiology/obgyn-vasa-previa-color-doppler.webp",
+    "findings": [
+      "**Sagittal TVUS + Color Doppler (ภาพที่ 1)**: พบเส้นเลือดที่ไม่มี Wharton's jelly หุ้มวางพาดตรงตำแหน่ง **Internal Cervical Os** หรืออยู่ใกล้ขอบ Internal Os **<= 2 cm** และ **ไม่ขยับตามการเปลี่ยนท่ามารดา** (ต่างจาก Funic presentation ที่ขยับได้! พบบ่อยใน **Velamentous cord insertion**, **Succenturiate/Bilobed placenta**, หรือ **Low-lying placenta ที่เคยตรวจพบในไตรมาส 2**)",
+      "**Pulsed-Wave Spectral Doppler Confirmation (ภาพที่ 2 — Cutoff ยืนยัน!)**: วัดอัตราการเต้นของเส้นเลือดตรง Internal Os ได้ตรงกับ **Fetal Heart Rate (120–160 bpm)** (แตกต่างจาก Maternal pulse 60–100 bpm!) เพื่อยืนยันว่าเป็น **Fetal vessels** จริง!",
+      "**Emergency Red Flag**: หากถุงน้ำคร่ำแตก (ROM) ร่วมกับเลือดออกทางช่องคลอดและ **Fetal Bradycardia / Sinusoidal FHR** = **Fetal Exsanguination** (อัตราเสียชีวิตทารก > 60% หากไม่วินิจฉัยก่อน!) -> **Emergency C-section STAT!** (หากวินิจฉัยได้ตั้งแต่ ANC นัด **Planned C-section ที่ GA 34–37 wk** ก่อนเจ็บครรภ์!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (p.46–48)",
+    "images": [
+      {
+        "view": "Sagittal TVUS + Color Doppler — Fetal Vessels Crossing Internal Os",
+        "src": "/radiology/obgyn-vasa-previa-color-doppler.webp"
+      },
+      {
+        "view": "Pulsed-Wave Spectral Doppler — Fetal Arterial Waveform (120–160 bpm)",
+        "src": "/radiology/obgyn-vasa-previa-pw-doppler.webp"
+      }
+    ]
+  },
+  {
+    "id": "obgyn-first-trimester-nt-ductus-venosus-us",
+    "ward": "OBGYN",
+    "modality": "1st & 2nd-Trimester Obstetric Ultrasound + Spectral Doppler (3 Views)",
+    "diagnosis": "Fetal Aneuploidy Screening (Trisomy 21) — Nuchal Translucency (NT), Ductus Venosus Reversed A-Wave & 2nd-Trimester Soft Markers",
+    "image": "/radiology/obgyn-1st-tri-nt-nasal-bone-us.webp",
+    "findings": [
+      "**1st-Trimester Nuchal Translucency (NT) & Nasal Bone (ภาพที่ 1 — Cutoff เข้มงวด!)**: วัดในท่า **True Mid-Sagittal Neutral Position** ช่วง **GA 11–13+6 wk (CRL 45–84 mm)** โดยวาง Calipers แบบ **Inner-to-Inner** — **Abnormal NT Cutoff: >= 3.0 mm (หรือ >= 95th percentile ตาม CRL; > 3.5 mm = > 99th pct เพิ่มเสี่ยงทั้ง Aneuploidy & Congenital Heart Defect!)** พร้อมประเมิน **Absent / Hypoplastic Nasal Bone**",
+      "**Ductus Venosus (DV) Color & Spectral Doppler (ภาพที่ 2)**: ปกติจะมี **Positive Forward Flow ทั้ง S, D และ A-wave** ตลอดวงจรหัวใจ — หากพบ **Absent หรือ Reversed A-wave (คลื่น A ดิ่งลงใต้ Baseline!)** บ่งชี้ความเสี่ยงสูงมากต่อ **Trisomy 21 / 18 / 13 และ Fetal Cardiac Defect**!",
+      "**2nd-Trimester Sonographic Soft Markers (ภาพที่ 3 — 6-Panel, GA 18–22 wk)**: (1) **Thickened Nuchal Fold >= 6.0 mm** (เจาะจงต่อ T21 สูงที่สุดในกลุ่ม Soft markers!), (2) **Echogenic Intracardiac Focus (EIF)**, (3) **Mild Pyelectasis (AP Renal Pelvis >= 4 mm)**, (4) **Echogenic Bowel** (สว่างเท่ากระดูก!), (5) **Clinodactyly** (Hypoplasia ของ 5th middle phalanx), (6) **Sandal-Gap Toe** -> พิจารณา **NIPT / Amniocentesis** เพื่อยืนยัน Karyotype!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-DS screening.pdf (Natrada Ounphamornlah, MD — BAH; p.6–9, 17)",
+    "images": [
+      {
+        "view": "1st-Trimester Mid-Sagittal US — Nuchal Translucency (NT) & Nasal Bone",
+        "src": "/radiology/obgyn-1st-tri-nt-nasal-bone-us.webp"
+      },
+      {
+        "view": "Color & Spectral Doppler — Normal vs Reversed A-Wave in Ductus Venosus",
+        "src": "/radiology/obgyn-ductus-venosus-doppler.webp"
+      },
+      {
+        "view": "2nd-Trimester 6-Panel US — Trisomy 21 Soft Markers (NF >= 6 mm, EIF, Bowel, Pyelectasis)",
+        "src": "/radiology/obgyn-t21-soft-markers-us.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-calcaneus-fracture-bohler-sanders-ct",
+    "ward": "ORTHO",
+    "modality": "Foot/Calcaneus X-ray (Lateral + Harris Axial) + CT (Axial/Sagittal/30° Semicoronal) (4 Views)",
+    "diagnosis": "Intra-Articular Calcaneus Fracture — Böhler/Gissane Angles & Sanders Classification",
+    "image": "/radiology/ortho-calcaneus-bohler-gissane-xray.webp",
+    "findings": [
+      "**Lateral Calcaneus X-ray — มุมมาตรฐาน 2 มุม (ภาพที่ 1)**: (1) **Böhler’s Tuber-Joint Angle** (เส้นจาก Anterior process -> Posterior facet -> Tuberosity): **Normal = 20°–40°** (ลดลง **< 20° หรือติดลบ** = Posterior facet ยุบตัว!), (2) **Crucial Angle of Gissane** (มุมระหว่าง Anterior & Posterior facets): **Normal = 100° ± 5°** (95°–105°; เพิ่มขึ้นเมื่อ Posterior facet ถูกกดยุบ!)",
+      "**Harris Axial View (ภาพที่ 2)**: ประเมิน **Calcaneal Widening** (กระดูกส้นเท้าบานออกด้านข้าง -> กด Peroneal tendons!), **Shortening**, และ **Varus Angulation ของ Tuberosity** (ปกติ Tuberosity เอียง Valgus เล็กน้อย ~10°)",
+      "**Axial & Sagittal CT (ภาพที่ 3)**: แยกแนวแตก **Tongue-Type** (เสี่ยง **Skin Necrosis ด้านหลังส้นเท้า** -> ผ่าตัดเร่งด่วน!) vs **Joint-Depression Type** และเช็ก **Sustentaculum Tali** + **Calcaneocuboid Joint**",
+      "**30° Semicoronal CT — Sanders Classification (ภาพที่ 4 — Cutoff ผ่าตัด!)**: นับจำนวนชิ้นแตกที่ **Posterior Facet** (มุมตั้งฉากกับ Subtalar joint): **Type I** (Nondisplaced < 2 mm -> Non-op), **Type II** (2-part displaced >= 2 mm), **Type III** (3-part), **Type IV** (>= 4-part comminuted) — **Surgical Indication**: Intra-articular step-off **>= 2 mm (Sanders II–III)**, **Böhler angle flattened**, **Varus/Widening**, หรือ **Tongue-type threatening posterior skin** (รอ **Wrinkle Sign Positive** ก่อน ORIF และอย่าลืมเช็ก **Thoracolumbar Spine Fracture** ที่พบร่วม 10%!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (p.86–92)",
+    "images": [
+      {
+        "view": "Lateral X-ray — Böhler's Angle (20–40°) & Crucial Angle of Gissane (100° ± 5°)",
+        "src": "/radiology/ortho-calcaneus-bohler-gissane-xray.webp"
+      },
+      {
+        "view": "Harris Axial X-ray — Calcaneal Widening & Varus Tuberosity Alignment",
+        "src": "/radiology/ortho-calcaneus-harris-axial-xray.webp"
+      },
+      {
+        "view": "Axial & Sagittal CT — Posterior Facet Collapse & Tuberosity Displacement",
+        "src": "/radiology/ortho-calcaneus-axial-sag-ct.webp"
+      },
+      {
+        "view": "30° Semicoronal CT — Sanders Classification (Type I–IV Posterior Facet)",
+        "src": "/radiology/ortho-calcaneus-sanders-coronal-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-lisfranc-injury-3view-xray",
+    "ward": "ORTHO",
+    "modality": "Foot X-ray 3 Views (AP + 30° Internal Oblique + Lateral — Weight-Bearing) (3 Views)",
+    "diagnosis": "Lisfranc (Tarsometatarsal) Fracture-Dislocation — 'Fleck Sign' & Alignment Rules",
+    "image": "/radiology/ortho-lisfranc-ap-fleck-xray.webp",
+    "findings": [
+      "**AP Foot View + 'Fleck Sign' (ภาพที่ 1 — Cutoff วินิจฉัย!)**: กฎการจัดแนวปกติ **Medial border of 2nd Metatarsal (M2) ต้องตรงกับ Medial border of Middle Cuneiform (C2)** และ **Medial M1 ตรงกับ Medial C1** — หากพบ **'Fleck Sign'** (ชิ้นกระดูกเล็กหลุดลอกระหว่างฐาน M2 กับ C1 จาก Lisfranc ligament avulsion = **Pathognomonic!**) หรือ **Diastasis**: **M1–M2 gap > 2 mm** (หรือ > 4 mm NWB / > 5 mm WB; เทียบ 2 ข้างต่างกัน **> 1 mm**) และ **C1–M2 > 3 mm NWB / > 5 mm WB**!",
+      "**30° Internal Oblique View (ภาพที่ 2)**: กฎการจัดแนวปกติ **Medial border of 4th Metatarsal (M4) ต้องตรงกับ Medial border of Cuboid** และ **Lateral M3 ตรงกับ Lateral C3** (มุมนี้ตรวจดู Lateral column & Subluxation เล็กๆ ได้แม่นที่สุด!)",
+      "**Lateral Foot View (ภาพที่ 3)**: เช็ก **Dorsal Step-Off** ของฐาน M1/M2 เหนือ Cuneiform (ไม่ควรมี Dorsal displacement!) และ **Plantar C1** ปกติต้องอยู่เหนือระดับฐาน **M5** (หาก **C1 ตกต่ำกว่า M5** = Arch collapse! อย่าลืมส่ง **Bilateral Weight-Bearing X-ray หรือ CT Foot** หากภาพปกติแต่มี **Plantar Ecchymosis** เพื่อไม่ให้ Miss Subtle Lisfranc -> **Displacement > 2 mm = ORIF / Primary Arthrodesis!**)"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (p.111–119)",
+    "images": [
+      {
+        "view": "AP Foot X-ray + Zoom — M2–C2 Alignment & Pathognomonic 'Fleck Sign'",
+        "src": "/radiology/ortho-lisfranc-ap-fleck-xray.webp"
+      },
+      {
+        "view": "30° Internal Oblique X-ray — M3–C3 Lateral & M4–Cuboid Medial Alignment",
+        "src": "/radiology/ortho-lisfranc-oblique-xray.webp"
+      },
+      {
+        "view": "Lateral Foot X-ray — Dorsal TMT Step-Off & Plantar C1–M5 Relationship",
+        "src": "/radiology/ortho-lisfranc-lateral-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-scoliosis-cobb-risser-xray",
+    "ward": "ORTHO",
+    "modality": "Standing Whole-Spine X-ray (PA + Lateral) + Pelvis AP (Risser Sign) (3 Views)",
+    "diagnosis": "Adolescent Idiopathic Scoliosis (AIS) — Cobb Angle, Sagittal Profile & Risser Grading",
+    "image": "/radiology/ortho-scoliosis-pa-cobb-xray.webp",
+    "findings": [
+      "**Standing PA Whole-Spine X-ray — Cobb Angle (ภาพที่ 1 — Cutoff การรักษา!)**: ลากเส้นขนาน **Superior endplate ของ Upper end vertebra** และ **Inferior endplate ของ Lower end vertebra** (กระดูกที่เอียงมากที่สุดทั้งหัว-ท้ายโค้ง) แล้ววัดมุมตัดกัน — **นิยาม Scoliosis (SRS): Cobb Angle >= 10° ร่วมกับ Vertebral Rotation**! แนวทางรักษา AIS: **< 25° = Observation**, **25°–40° (Skeletally immature, Risser 0–2) = Bracing (TLSO)**, **> 40°–45° (Immature) หรือ > 50°–55° (Mature) = Posterior Spinal Fusion (PSF)**!",
+      "**Standing Lateral Whole-Spine X-ray — Sagittal Balance (ภาพที่ 2)**: ประเมิน **Thoracic Kyphosis (T5–T12; Normal 10°–40° — AIS มักมี Thoracic Hypokyphosis!)**, **Lumbar Lordosis (L1–S1)** และตรวจหา **Spondylolisthesis** ร่วมด้วย (ส่ง **MRI Whole Spine** ทันทีหากเป็น **Left Thoracic Curve**, อายุน้อย < 10 ปี, ปวดหลังรุนแรง, หรือ Neuro deficit!)",
+      "**Pelvis AP X-ray — Risser Sign Grade 0–5 (ภาพที่ 3)**: แบ่งการเกิดกระดูกของ **Iliac Apophysis** จากด้านนอกเข้าด้านในเป็น 4 ส่วน: **Grade 0** (ยังไม่เห็น Ossification — โตอีกมาก เสี่ยงโค้งลุกลามสูงสุด!), **Grade 1** (25%), **Grade 2** (50%), **Grade 3** (75%), **Grade 4** (100% ครบขอบกระดูกเชิงกราน), **Grade 5** (Fused เข้ากับ Ilium สมบูรณ์ — หยุดสูงแล้ว!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Scoliosis.pdf (p.22, 33, 36, 41–42)",
+    "images": [
+      {
+        "view": "Standing PA Whole-Spine X-ray — Cobb Angle Measurement (Thoracic 56° / Lumbar 27°)",
+        "src": "/radiology/ortho-scoliosis-pa-cobb-xray.webp"
+      },
+      {
+        "view": "Standing Lateral Whole-Spine X-ray — Thoracic Sagittal Profile (T5–T12 = 34°)",
+        "src": "/radiology/ortho-scoliosis-lateral-xray.webp"
+      },
+      {
+        "view": "Pelvis AP X-ray — Risser Sign Grading (0–5 Iliac Apophysis Maturity)",
+        "src": "/radiology/ortho-scoliosis-risser-pelvis-xray.webp"
+      }
+    ]
   }
 ]
+

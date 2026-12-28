@@ -29,6 +29,12 @@
     ],
     "review_highlights": [
       "สูตรและช่องทางการให้ Oxytocin ใน AMTSL (10 IU IM vs IV infusion) และเกณฑ์ Delayed cord clamping ให้ยืนยันตามแนวทางห้องคลอดของแต่ละโรงพยาบาล"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-nl-shoulder-delivery.webp",
+        "caption": "กลไกการคลอดไหล่ใน Normal Labor (Delivery of Shoulders): หลังศีรษะคลอดและเกิด External Rotation (Restitution) แล้ว ประคองศีรษะกดลงล่างอย่างนุ่มนวลเพื่อคลอดไหล่หน้า (Anterior shoulder) ใต้ Pubic symphysis ก่อน แล้วจึงยกศีรษะขึ้นบนเพื่อคลอดไหล่หลัง (Posterior shoulder) ตามแนวแกนช่องคลอด (Y4/OB GYN — Normal Labor 2568)"
+      }
     ]
   },
   {
@@ -54,6 +60,16 @@
     "contraindications_red_flags": [
       "**ห้ามทำ Digital PV เด็ดขาด** ในผู้ป่วย **Antepartum Hemorrhage** จนกว่า Ultrasound จะยืนยันว่าไม่ใช่ **Placenta Previa**!",
       "หลีกเลี่ยง Digital PV ใน **PPROM** (ใช้ Sterile Speculum Exam แทน เพื่อลดความเสี่ยง Chorioamnionitis)"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-pv-fetal-position.webp",
+        "caption": "การตรวจภายในประเมินแนว Sagittal Suture และ Fetal Position: ใช้นิ้วชี้และนิ้วกลางคลำหาแนวรอยต่อกระดูกกะโหลกศีรษะ (Sagittal suture) เพื่อกำหนดแนวลำตัวและตำแหน่งส่วนนำ (Vertex / OA / OP / OT) ร่วมกับประเมิน Station เทียบระดับ Ischial spines (Station 0)"
+      },
+      {
+        "src": "/procedures/mdcu-pv-fontanels.webp",
+        "caption": "การแยกกระหม่อมหน้าและกระหม่อมหลัง (Differentiating Fontanels): ลากนิ้วตามแนว Sagittal suture ไปยังปลายทั้งสองด้าน — กระหม่อมหลัง (Posterior fontanelle) เป็นรูปสามเหลี่ยม/ตัว Y (รอยต่อ 3 เส้น) ส่วนกระหม่อมหน้า (Anterior fontanelle) มีขนาดใหญ่กว่าและเป็นรูปสี่เหลี่ยมข้าวหลามตัด (รอยต่อ 4 เส้น)"
+      }
     ]
   },
   {

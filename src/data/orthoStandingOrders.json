@@ -690,5 +690,112 @@
         "อุบัติเหตุเข็มขัดนิรภัย (Lap-belt sign / หน้าท้องช้ำ) + **Chance (Flexion-Distraction) Fracture** -> คัดกรอง **Hollow viscus / Mesenteric / Duodenal injury ในช่องท้อง** ร่วมด้วยเสมอ (พบได้สูงถึง 30–50%!)!"
       ]
     }
+  },
+  {
+    "id": "ortho-pediatric-hip-scfe-ddh",
+    "setting": "ORTHO",
+    "triage_hint": "ORTHO — Pediatric Hip & Painful Limp (Septic Hip / SCFE / DDH)",
+    "title": "Pediatric Hip Emergencies & Painful Limp (Septic Hip, SCFE, DDH, Perthes)",
+    "subtitle": "การส่งฟิล์มข้อสะโพกเด็ก (Pelvis AP + Frog-Leg / Cross-Table Lateral + Hip US), Kocher Criteria, มุมวัด SCFE/DDH และเกณฑ์ผ่าตัด",
+    "evidence_basis": "AAOS Pediatric Hip Guidelines (SCFE / DDH) + Tachdjian’s Pediatric Orthopaedics & Rockwood and Wilkins’ Fractures in Children",
+    "source_note": "Y5/ORTHO BAH/Ped/-Pediatric Orthopedics.pdf & Y5/ORTHO BAH/-Osteomyelitis, Septic artritis.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "Rule out **Septic Arthritis of Hip** ก่อนเสมอในเด็กที่มีไข้/ไม่ยอมลงน้ำหนัก (Kocher Criteria >= 3/4 = โอกาสสูงมาก! -> Emergency I&D)",
+      "เด็กวัยรุ่นอ้วนที่มีอาการปวดขาหนีบ/ต้นขา หรือ **ปวดเข่าข้างเดียว (Referred pain!)** + เดินกะเผลก/ขาหมุนออกนอก (**Obligate External Rotation / Drehmann Sign**) -> **สงสัย SCFE เสมอ ห้ามให้ลงน้ำหนัก (Strict NWB) ทันที!**",
+      "ห้ามบังคับจับขาทำ **Frog-Leg Lateral** ในรายที่สงสัย **Unstable SCFE** (ลงน้ำหนักไม่ได้เลย) เพราะจะทำให้ Epiphysis เลื่อนเพิ่มและเสี่ยง AVN — ให้สั่ง **Cross-Table Lateral** แทน!"
+    ],
+    "key_labs": [
+      "Film Pelvis AP (ทั้ง 2 ข้างพร้อมกัน) + Bilateral Frog-Leg Lateral (หรือ Cross-Table Lateral ใน Unstable SCFE) — **ตรวจเข่าด้วยแต่ต้องส่งฟิล์มสะโพกเสมอถ้าปวดเข่าหาสาเหตุไม่ได้!**",
+      "Ultrasound Bilateral Hips STAT (ตรวจ Joint effusion ใน Septic Hip / ตรวจ Graf α & β angle ใน DDH ทารกอายุน้อยกว่า 4–6 เดือนที่ Ossific nucleus ยังไม่ขึ้น)",
+      "CBC, ESR, CRP, Hemoculture x 2 + US-guided Hip Arthrocentesis (Cell count > 50,000 WBC/mm³, PMN > 75%, Gram stain, C/S) หากสงสัย Septic Hip"
+    ],
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Septic Arthritis of Hip — Kocher Criteria (+ Caird CRP)",
+          "details": [
+            "4 Kocher Criteria: 1) Non-weight-bearing (ไม่ยอมลงน้ำหนัก), 2) Fever > 38.5°C, 3) ESR > 40 mm/h, 4) WBC > 12,000/mm³ (+ Caird add-on: CRP > 20 mg/L)",
+            "ความน่าจะเป็น Septic Hip: 0 ข้อ (< 0.2%), 1 ข้อ (~3%), 2 ข้อ (~40%), 3 ข้อ (~93%), 4 ข้อ (~99.6%) — หาก >= 2–3 ข้อ ต้องทำ Hip US + Aspiration ทันที!",
+            "แยกจาก Transient Synovitis (อายุ 3–8 ปี, หลัง URI, ไข้ต่ำ/ไม่มีไข้, ยอมลงน้ำหนักได้บ้าง, WBC/ESR/CRP ปกติหรือสูงเล็กน้อย)"
+          ]
+        },
+        {
+          "name": "SCFE (Slipped Capital Femoral Epiphysis) — Loder & Southwick",
+          "details": [
+            "Loder Stability Classification (พยากรณ์ความเสี่ยง AVN ดีที่สุด!): Stable = สามารถลงน้ำหนักได้ (แม้ใช้ไม้ค้ำ, AVN < 5%) | Unstable = ปวดรุนแรงจนลงน้ำหนักไม่ได้เลยแม้ใช้ไม้ค้ำ (เสี่ยง AVN สูง 20–50%!)",
+            "Southwick Slip Angle Severity (เทียบข้างปกติบน Frog-Leg Lateral): Mild (< 30°), Moderate (30–50°), Severe (> 50°)",
+            "หาก SCFE เกิดในเด็กอายุน้อยกว่า 10 ปี หรือน้ำหนักน้อยกว่าเกณฑ์ (< 50th percentile) -> ต้อง Workup Endocrinopathy (Hypothyroidism, GH deficiency, Renal osteodystrophy) เสมอ!"
+          ]
+        },
+        {
+          "name": "DDH (Developmental Dysplasia of the Hip) — Graf US & Radiograph",
+          "details": [
+            "อายุ < 4–6 เดือน ใช้ Hip Ultrasound (Graf): Type I Normal (α >= 60°), Type IIa/b Immature/Delayed (α 50–59°), Type IIc–D Critical/Decentering (α 43–49°), Type III–IV Dislocated (α < 43°)",
+            "อายุ > 4–6 เดือน ใช้ Pelvis AP X-ray: ดูตำแหน่ง Femoral head ossific nucleus เทียบกับเส้น Hilgenreiner และ Perkins (ปกติต้องอยู่ Inferomedial quadrant!) + Acetabular Index + Shenton Line"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Septic Arthritis of Hip: **Emergency Surgical Arthrotomy + Irrigation & Debridement (I&D) STAT** (ข้อสะโพกเป็นข้อลึก ความดันในข้อสูงทำให้หัวกระดูกขาดเลือด/AVN และกระดูกอ่อนถูกทำลายรวดเร็วภายในไม่กี่ชั่วโมง!)",
+        "SCFE (ทุกความรุนแรง!): **ผ่าตัดทุกราย!** มาตรฐานคือ **In-situ Pinning ด้วย Single Cannulated Screw** ตั้งฉากกับ Physis เข้าสู่จุดกึ่งกลาง Epiphysis (Unstable SCFE ควรผ่าตัดเร่งด่วนภายใน 24 ชม. + พิจารณา Capsular decompression; ห้าม Forceful Closed Reduction!)",
+        "DDH: อายุ < 6 เดือน ใช้ **Pavlik Harness** (ถ้าไม่เข้าที่ใน 3–4 สัปดาห์ -> หยุดใส่เพื่อลดความเสี่ยง AVN และเปลี่ยนเป็น Closed Reduction + Hip Spica); อายุ 6–18 เดือน ทำ **Closed Reduction + Arthrogram + Hip Spica**; อายุ > 18 เดือน หรือ Closed reduction ล้มเหลว -> **Open Reduction ± Pelvic/Femoral Osteotomy**"
+      ],
+      "measurements": [
+        {
+          "metric": "Klein's Line / Trethowan's Sign (Pelvis AP — SCFE)",
+          "normal_cutoff": "ปกติเส้นต้องตัดผ่านส่วนข้าง (Lateral part) ของ Femoral Epiphysis อย่างน้อย 2 mm (และสมมาตรกับข้างปกติ)",
+          "how_to_measure": "บน Pelvis AP ลากเส้นตรงชิดขอบบน-นอกของ Femoral Neck (Superior femoral neck cortex) ต่อขึ้นไปด้านบน หากเส้นไม่ตัดผ่าน Epiphysis หรือตัดน้อยกว่าข้างปกติชัดเจน = Positive Trethowan Sign (SCFE!)"
+        },
+        {
+          "metric": "Southwick Head-Shaft Angle (Frog-Leg Lateral — SCFE)",
+          "normal_cutoff": "Mild < 30° | Moderate 30–50° | Severe > 50° (ค่าต่างเทียบข้างปกติ)",
+          "how_to_measure": "บน Bilateral Frog-Leg Lateral ลากเส้นเชื่อมขอบหน้า-หลังของ Physis แล้วลากเส้นตั้งฉากกับเส้น Physis ตัดกับแกนกลางของ Femoral Shaft (วัดมุมที่เกิดแล้วลบด้วยมุมของข้างปกติ หรือลบ 12° หากเป็นทั้งสองข้าง)"
+        },
+        {
+          "metric": "Acetabular Index & Hilgenreiner–Perkins Quadrants (Pelvis AP — DDH)",
+          "normal_cutoff": "ปกติ: หัวกระดูกอยู่ Inferomedial Quadrant | Acetabular Index < 30° (แรกเกิด) และลดลงเหลือ < 20–25° เมื่ออายุ 2 ปี",
+          "how_to_measure": "ลาก Hilgenreiner Line เชื่อม Triradiate cartilage ทั้ง 2 ข้าง แล้วลาก Perkins Line ตั้งฉากลงมาจากขอบนอกสุดของ Acetabular roof แบ่งเป็น 4 Quadrant; Acetabular Index คือมุมระหว่าง Hilgenreiner Line กับเส้นลากตามหลังคา Acetabulum (หาก > 30° บ่งชี้ Acetabular dysplasia!)"
+        },
+        {
+          "metric": "Shenton's Line & Graf Alpha Angle (DDH)",
+          "normal_cutoff": "Shenton's Line ต้องโค้งต่อเนื่องไม่หักขั้น | Graf US ปกติ: α >= 60° (และ β < 55°)",
+          "how_to_measure": "Shenton's Line: ลากโค้งจากขอบในของ Femoral neck ต่อเนื่องไปยังขอบบนของ Obturator foramen (หากหักขั้น = Subluxation/Dislocation) | Graf α angle บน Coronal Hip US: มุมระหว่าง Baseline (Iliac wall) กับ Bony acetabular roof line"
+        }
+      ]
+    },
+    "review_highlights": [
+      "ตรวจสอบ Empirical IV Antibiotic ใน **Pediatric Septic Hip** ตามอายุและ Antibiogram โรงพยาบาล (เช่น Cloxacillin/Cefazolin ครอบคลุม *S. aureus* ± 3rd-gen Cephalosporin ครอบคลุม *Kingella kingae* ในเด็กอายุ < 4 ปี และ MRSA coverage หากเสี่ยงสูง!) และรอผล Joint Aspiration ก่อนให้ยาหากผู้ป่วยไม่ช็อก!",
+      "ย้ำ **ห้ามบังคับทำ Frog-Leg Lateral** ในราย Unstable SCFE และให้ **Strict Non-Weight-Bearing (รถเข็น/เปลนอนทันที)** ตั้งแต่ห้องฉุกเฉินจนกว่าจะเข้าผ่าตัด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "**Strict Non-Weight-Bearing (ห้ามลงน้ำหนัก/เดินทันที — ใช้รถเข็นหรือเปลนอน!)** ในรายสงสัย SCFE หรือ Septic Hip เพื่อป้องกัน Epiphysis เลื่อนเพิ่มและ AVN",
+        "Record V/S q4h (ไข้สูง/Tachycardia ใน Septic Hip) + ประเมิน Pain score และ **Distal Neurovascular Status** ของขาทั้งสองข้าง",
+        "หลังผ่าตัด Septic Hip: ติดตาม **CRP (ลดลงเร็วที่สุดในการตอบสนองต่อการรักษา)**, WBC, ไข้ และ Range of Motion ข้อสะโพก"
+      ],
+      "investigations": [
+        "**Film Pelvis AP (ทั้ง 2 ข้าง) + Bilateral Frog-Leg Lateral** (เฉพาะ Stable SCFE / Perthes / DDH > 4–6 เดือน) หรือ **Cross-Table Lateral** (ใน **Unstable SCFE** ห้ามบิดขา!)",
+        "**Ultrasound Bilateral Hips STAT** เมื่อสงสัย Septic Hip (ตรวจ Joint effusion) หรือ DDH ทารกอายุน้อยกว่า 4–6 เดือน (วัด Graf α/β angle)",
+        "**Septic Hip Workup**: CBC, ESR, CRP, Hemoculture x 2 + **US-guided Hip Aspiration** (Cell count, Diff, Gram stain, C/S) + **Consult Pediatric Orthopedics STAT**",
+        "กรณี **SCFE ในเด็กอายุ < 10 ปี หรือผอม/เตี้ยกว่าเกณฑ์**: ส่ง **TSH, Free T4, BUN/Cr, Ca/PO4/ALP** คัดกรอง Endocrinopathy & Renal osteodystrophy"
+      ],
+      "fluids_diet": [
+        "**NPO + เปิด IV Fluid (Isotonic Maintenance)** ทันทีในรายสงสัย **Septic Hip** หรือ **Unstable SCFE** เพื่อเตรียมเข้า OR ด่วน (I&D / In-situ Pinning)",
+        "จัดท่าข้อสะโพกในท่าสบาย (Mild flexion + External rotation — งดดึง Traction แรงๆ ใน Unstable SCFE) และหลีกเลี่ยงการลงน้ำหนักเด็ดขาด",
+        "กรณี **Transient Synovitis** (Rule out Septic Hip เรียบร้อยแล้ว, ไข้ไม่มี, Lab ปกติ): พักการใช้งาน + นัด Re-evaluate ใน 24–48 ชม. (หากไม่ดีขึ้นใน 5–7 วัน ให้สงสัย Perthes / Infection ซ้ำ!)"
+      ],
+      "medications": [
+        "**Septic Hip — Empirical IV Antibiotic (หลังเจาะ Joint Fluid + H/C ทันที — ห้ามช้าหากมี Sepsis!)**: **Cefazolin 100–150 mg/kg/day IV div q8h** หรือ **Cloxacillin 150–200 mg/kg/day IV div q6h** (ครอบคลุม MSSA) ± **Ceftriaxone 50–75 mg/kg/day IV** ในเด็กอายุ < 4 ปี (ครอบคลุม *Kingella kingae*) หรือเพิ่ม **Vancomycin** หากสงสัย MRSA (ปรับตาม Antibiogram รพ.)",
+        "**Analgesia**: **Paracetamol 10–15 mg/kg/dose PO/IV q6h** ± **IV Morphine 0.05–0.1 mg/kg/dose** ในรายปวดรุนแรง (Unstable SCFE / Pre-op Septic Hip)",
+        "**Transient Synovitis** (หลังแยก Septic Hip ชัดเจนแล้วเท่านั้น!): **Ibuprofen 10 mg/kg/dose PO q8h PRN** หลังอาหาร นาน 3–5 วัน"
+      ],
+      "red_flags": [
+        "**เด็กปวดเข่าข้างเดียว + เดินกะเผลก (ตรวจเข่าปกติ!)** -> **นึกถึง SCFE / Perthes / Septic Hip เสมอ!** ห้ามปล่อยกลับบ้านโดยไม่ตรวจ Hip ROM และส่งฟิล์ม Pelvis AP + Lateral!",
+        "**Kocher Criteria >= 3/4 หรือพบ Hip Joint Effusion ร่วมกับไข้สูง** -> **Orthopedic Emergency (Septic Hip)!** ต้องเจาะข้อและผ่าตัด I&D ด่วนที่สุดเพื่อรักษาหัวกระดูกสะโพก!",
+        "**Unstable SCFE (ลงน้ำหนักไม่ได้เลย)** -> ความเสี่ยง **AVN สูง 20–50%**! ห้ามให้เดิน ห้ามทำ Frog-Leg Lateral รุนแรง และ Consult Ortho เพื่อทำ In-situ pinning เร่งด่วน + ตรวจข้างตรงข้ามด้วย (พบ Bilateral SCFE ได้ 20–40%!)"
+      ]
+    }
   }
 ]

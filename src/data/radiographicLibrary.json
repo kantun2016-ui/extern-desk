@@ -696,5 +696,56 @@
       "ตรวจร่างกายเด่น: Mild-to-moderate cyanosis + Widely fixed split S2 + อาการ Heart failure / เลี้ยงไม่โต"
     ],
     "source_note": "Y4/PED/LECTURE/CVS/-Common Cyanotic Congenital Heart Disease.pdf (p.63)"
+  },
+  {
+    "id": "med-copd-emphysema-cxr-ct",
+    "ward": "MED",
+    "modality": "CXR (PA) + HRCT Chest (Emphysema Subtypes — 2 Views)",
+    "diagnosis": "COPD & Pulmonary Emphysema (Hyperinflation CXR + HRCT Subtypes)",
+    "image": "/radiology/med-copd-cxr.webp",
+    "findings": [
+      "PA Chest X-ray (Hyperinflation Cutoffs): นับซี่โครงด้านหน้าเห็น > 6–7 ซี่ หรือด้านหลัง > 10 ซี่เหนือยอดกะบังลม (Hemidiaphragm), กะบังลมแบนราบ (Flattened diaphragms — ความโค้ง Dome height < 1.5 cm), เนื้อปอดดำโปร่งรังสีมากขึ้น (Hyperlucent lung fields) และเงาหัวใจแคบตั้งตรง (Tubular / Teardrop heart)",
+      "Lateral CXR (เสริมเมื่อส่ง 2 ท่า): Retrosternal airspace กว้าง > 2.5 cm และมุม Costophrenic angle ตื้น/ป้าน (Barrel chest)",
+      "HRCT Chest (แยก 3 ชนิดของ Emphysema): 1) Centrilobular (บนซ้าย — พบบ่อยสุดในผู้สูบบุหรี่ เด่นที่ Upper lobes เป็นจุดดำไม่มีผนังชัดเจน), 2) Paraseptal (บนขวา — ถุงลมโป่งพองชิดขอบเยื่อหุ้มปอด/Subpleural bullae เสี่ยง Spontaneous pneumothorax!), 3) Panlobular (ล่าง — กระจายทั่วปอด เด่นที่ Lower lobes นึกถึง Alpha-1 antitrypsin deficiency!)"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/-11. COPD4.pdf (p.4 HRCT Emphysema & p.7 PA CXR Hyperinflation)",
+    "images": [
+      {
+        "view": "PA CXR (Hyperinflation)",
+        "src": "/radiology/med-copd-cxr.webp"
+      },
+      {
+        "view": "HRCT Chest (3 Emphysema Subtypes)",
+        "src": "/radiology/med-copd-hrct-emphysema.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-ankle-fracture-3view-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Ankle 3-View Series (AP + Mortise + Lateral)",
+    "diagnosis": "Ankle Trauma — Standard 3-View Evaluation & Syndesmotic/Mortise Cutoffs",
+    "image": "/radiology/ortho-ankle-mortise.webp",
+    "findings": [
+      "ต้องส่งครบ 3 ท่ามาตรฐานเสมอในเคสข้อเท้าบาดเจ็บ (ตาม Ottawa Ankle Rules): AP View + Mortise View (หมุนข้อเท้าเข้าใน 15–20° ให้ Malleoli ขนานฟิล์ม) + Lateral View",
+      "AP View Cutoffs: Tibiofibular Overlap (TFO) ปกติ > 6 mm (วัดที่ระดับ 1 cm เหนือ Plafond) และ Tibiofibular Clear Space (TFCS) ปกติ < 6 mm — หาก TFCS >= 6 mm หรือ TFO ลดลง บ่งชี้ Syndesmosis ฉีกขาด!",
+      "Mortise View Cutoffs: Medial Clear Space (MCS) ปกติ <= 4 mm (และต้องเท่ากับ Superior joint space — หาก MCS > 4–5 mm หรือ Talar shift >= 1–2 mm บ่งชี้ Deltoid ligament tear / Unstable ankle -> ข้อบ่งชี้ผ่าตัด ORIF!), TFO ปกติ > 1 mm และ Talocrural Angle ปกติ 83° ± 4° (หาก 90° หรือต่างจากข้างปกติ > 2–3° = Fibular shortening!)",
+      "Lateral View: ใช้ประเมิน Posterior Malleolus fracture (หากกินผิวข้อ > 25% หรือ Talar subluxation -> ORIF), Talar dome alignment และ Anterior/Posterior displacement (หาก MCS กว้างแต่ไม่เห็น Fibula หักที่ข้อเท้า ต้องส่งฟิล์ม Full-length Tibia-Fibula ดู Maisonneuve Fracture เสมอ!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (p.49 AP, p.50 Mortise, p.52 Lateral)",
+    "images": [
+      {
+        "view": "Mortise View (MCS / TFO)",
+        "src": "/radiology/ortho-ankle-mortise.webp"
+      },
+      {
+        "view": "AP View (TFO / TFCS)",
+        "src": "/radiology/ortho-ankle-ap.webp"
+      },
+      {
+        "view": "Lateral View (Post. Malleolus)",
+        "src": "/radiology/ortho-ankle-lateral.webp"
+      }
+    ]
   }
 ]

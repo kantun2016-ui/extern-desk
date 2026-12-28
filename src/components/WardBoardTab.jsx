@@ -10,11 +10,12 @@ import WardMediaModal from './WardMediaModal';
 import { sortCasesByPriority, formatWardCasesMarkdown, copyToClipboard, downloadFile, PRIORITY_META } from '../utils/formatters';
 import { getTodayLocalDate } from '../utils/clinicalUtils';
 import { countMediaByCase, deleteAllMediaForCase } from '../utils/mediaStorage';
+import { filterWardCases, applyTodaySoap, applyHistorySoap, applyInitialAssessmentUpdate } from '../utils/wardCaseHelpers';
 
 export default function WardBoardTab({ cases, setCases, privacyMask, showToast, onDischargeCase }) {
-  const [viewMode, setViewMode] = useState('wards'); // 'wards' | 'tasks'
-  const [selectedWard, setSelectedWard] = useState(null); // null = Ward Picker | 'ALL' | wardName
-  const [selectedCaseId, setSelectedCaseId] = useState(null); // null = Bed List | caseId = Full-Width Detail
+  const [viewMode, setViewMode] = useState('wards');
+  const [selectedWard, setSelectedWard] = useState(null);
+  const [selectedCaseId, setSelectedCaseId] = useState(null);
   const [priorityFilter, setPriorityFilter] = useState('ALL');
   const [query, setQuery] = useState('');
   const [modalOpen, setModalOpen] = useState(false);
@@ -29,20 +30,7 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
   const wards = useMemo(() => Array.from(new Set(cases.map((c) => (c.ward || 'ไม่ระบุ Ward').trim()))).sort(), [cases]);
   const totalPendingTasks = useMemo(() => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => !t.done).length, 0), [cases]);
   const totalDoneTasks = useMemo(() => cases.reduce((sum, c) => sum + (c.tasks || []).filter((t) => t.done).length, 0), [cases]);
-
-  const filteredCases = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const list = cases.filter((c) => {
-      const cWard = (c.ward || 'ไม่ระบุ Ward').trim();
-      if (selectedWard && selectedWard !== 'ALL' && cWard !== selectedWard) return false;
-      if (priorityFilter !== 'ALL' && c.priority !== priorityFilter) return false;
-      if (!q) return true;
-      const hay = [c.code, c.caseType, c.ward, c.bed, c.dx, c.underlyingDisease, c.homeMeds, c.contingency, ...(c.allergies || []), ...(c.tasks || []).map((t) => t.text)].join(' ').toLowerCase();
-      return hay.includes(q);
-    });
-    return sortCasesByPriority(list);
-  }, [cases, selectedWard, priorityFilter, query]);
-
+  const filteredCases = useMemo(() => filterWardCases(cases, selectedWard, priorityFilter, query), [cases, selectedWard, priorityFilter, query]);
   const activeCase = useMemo(() => (selectedCaseId ? cases.find((c) => c.id === selectedCaseId) || null : null), [cases, selectedCaseId]);
   const wardSiblingCases = useMemo(() => {
     if (!activeCase) return [];
@@ -65,39 +53,11 @@ export default function WardBoardTab({ cases, setCases, privacyMask, showToast, 
     showToast('ลบเคสและไฟล์แนบเรียบร้อย', 'info');
   };
   const updateTasks = (caseId, updater) => setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, tasks: updater(c.tasks || []), updatedAt: new Date().toISOString() } : c)));
-  const handleUpdateTodaySoap = (caseId, field, value) => {
-    const today = getTodayLocalDate();
-    setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, soapDate: today, soap: { s: '', o: '', a: '', p: '', ...(c.soap || {}), [field]: value }, updatedAt: new Date().toISOString() } : c)));
-  };
-  const handleUpdateHistorySoap = (caseId, histIdx, nextSoap) => {
-    setCases((prev) => prev.map((c) => {
-      if (c.id !== caseId) return c;
-      const hist = Array.isArray(c.soapHistory) ? [...c.soapHistory] : [];
-      if (!hist[histIdx]) return c;
-      hist[histIdx] = { ...hist[histIdx], ...nextSoap };
-      return { ...c, soapHistory: hist, updatedAt: new Date().toISOString() };
-    }));
-    showToast('อัปเดต SOAP ย้อนหลังแล้ว');
-  };
-  const handleAdmitCase = (caseId) => {
-    const today = getTodayLocalDate();
-    setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, admitted: true, soapDate: today, updatedAt: new Date().toISOString() } : c)));
-    showToast('Admit เคสเข้า Ward แล้ว — เปิดช่องบันทึก SOAP รายวันเรียบร้อย');
-  };
-  const handleUpdateInitialAssessment = (caseId, nextAssessment, syncedSecondaryKey, syncedVal) => {
-    setCases((prev) => prev.map((c) => {
-      if (c.id !== caseId) return c;
-      const extra = {};
-      if (syncedSecondaryKey === 'allergy') extra.allergies = String(syncedVal || '').split(/[,;\n]+/).map((s) => s.trim()).filter((s) => s && s.toLowerCase() !== 'nkda');
-      if (syncedSecondaryKey === 'medications') extra.homeMeds = syncedVal;
-      if (syncedSecondaryKey === 'pastHistory') extra.underlyingDisease = syncedVal;
-      return { ...c, ...extra, initialAssessment: nextAssessment, updatedAt: new Date().toISOString() };
-    }));
-  };
-  const handleClearDoneTasks = () => {
-    setCases((prev) => prev.map((c) => ({ ...c, tasks: (c.tasks || []).filter((t) => !t.done), updatedAt: new Date().toISOString() })));
-    showToast(`ล้างงานที่ทำเสร็จแล้ว (${totalDoneTasks} รายการ) เรียบร้อย`);
-  };
+  const handleUpdateTodaySoap = (caseId, field, value) => setCases((prev) => applyTodaySoap(prev, caseId, field, value));
+  const handleUpdateHistorySoap = (caseId, histIdx, nextSoap) => { setCases((prev) => applyHistorySoap(prev, caseId, histIdx, nextSoap)); showToast('อัปเดต SOAP ย้อนหลังแล้ว'); };
+  const handleAdmitCase = (caseId) => { setCases((prev) => prev.map((c) => (c.id === caseId ? { ...c, admitted: true, soapDate: getTodayLocalDate(), updatedAt: new Date().toISOString() } : c))); showToast('Admit เคสเข้า Ward แล้ว — เปิดช่องบันทึก SOAP รายวันเรียบร้อย'); };
+  const handleUpdateInitialAssessment = (caseId, next, key, val) => setCases((prev) => applyInitialAssessmentUpdate(prev, caseId, next, key, val));
+  const handleClearDoneTasks = () => { setCases((prev) => prev.map((c) => ({ ...c, tasks: (c.tasks || []).filter((t) => !t.done), updatedAt: new Date().toISOString() }))); showToast(`ล้างงานที่ทำเสร็จแล้ว (${totalDoneTasks} รายการ) เรียบร้อย`); };
   const exportScope = activeCase ? [activeCase] : filteredCases;
   const handleCopyMarkdown = async () => { await copyToClipboard(formatWardCasesMarkdown(exportScope)); showToast('คัดลอก Ward Summary (Markdown) แล้ว'); };
   const handleDownloadMarkdown = () => { downloadFile(formatWardCasesMarkdown(exportScope), `ward-round-${getTodayLocalDate()}.md`, 'text/markdown'); showToast('ดาวน์โหลดไฟล์ Markdown แล้ว'); };

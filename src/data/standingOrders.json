@@ -1364,5 +1364,57 @@
         "**Perineal / Scrotal / Perianal pain + บวมแดงคล้ำ/มีเสียงกรอบแกรบในผู้ป่วยเบาหวาน** -> **Fournier's Gangrene!** ปรึกษา **Surgery + Urology เข้า OR STAT!**"
       ]
     }
+  },
+  {
+    "id": "palliative-symptom-management",
+    "setting": "MED",
+    "triage_hint": "Ward (MED) — Palliative & End-of-Life Care",
+    "title": "Palliative Care & End-of-Life Symptom Control (Pain / Dyspnea / Secretions / Delirium)",
+    "subtitle": "แนวทางการดูแลผู้ป่วยประคับประคองและระยะท้าย: คุมปวด เหนื่อย เสมหะระยะท้าย (Death Rattle) และภาวะสับสน (Terminal Delirium)",
+    "evidence_basis": "WHO Guidelines for Cancer Pain Management & NCCN Palliative Care Guidelines (2025) + Oxford Textbook of Palliative Medicine",
+    "source_note": "Y5/Chronic Medicine/Lecture/Pall care for Med Student Apr 26.pdf (Gp. Capt. Chutima Upachar) & Y5/Chronic Medicine/คู่มือ Paliative Care.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "ประเมิน Palliative Performance Scale (PPS), เป้าหมายการดูแล (Goals of Care / Advance Care Plan / DNR-DNI) และสื่อสารกับครอบครัวอย่างชัดเจน",
+      "ค้นหาสาเหตุที่แก้ไขได้ของอาการก่อนเสมอ (Reversible causes: Urinary retention, Fecal impaction, Hypoxia, Electrolyte imbalance, Opioid toxicity)",
+      "ตรวจค่าไต (eGFR / CrCl) ก่อนเลือกชนิด Opioid — หาก eGFR < 30 mL/min หลีกเลี่ยง Morphine (M6G สะสมทำให้ซึม/Myoclonus) ให้เลือก Fentanyl แทน!"
+    ],
+    "key_labs": [
+      "เน้น Symptom-guided Assessment (Pain score / Dyspnea VAS / RASS / PPS) — งดเจาะ Lab หรือตรวจ Invasive ที่ไม่เปลี่ยนเป้าหมายการรักษาในระยะท้าย (Comfort-focused care!)",
+      "กรณีสงสัย Reversible Delirium/Pain: พิจารณาเฉพาะจุด เช่น DTX, Bladder scan (Urinary retention), Cr/Elyte/Ca เฉพาะเมื่อสอดคล้องกับ Goals of Care"
+    ],
+    "review_highlights": [
+      "ตรวจสอบขนาดเริ่มต้น **Opioid ใน Opioid-naïve vs Opioid-tolerant** และสูตรคำนวณ **Breakthrough dose (10–15% ของ Total Daily Dose)** รวมถึงการเลือก **Fentanyl แทน Morphine ในผู้ป่วย CKD (eGFR < 30)** กับแพทย์ผู้ควบคุม/ทีม Palliative!",
+      "ตรวจสอบนโยบายและแบบฟอร์ม **Advance Care Plan / DNR / Palliative Sedation** ของโรงพยาบาล รวมถึงความพร้อมของยา **SC infusion / Syringe driver** ในวอร์ด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "ประเมินอาการทุก 4 ชม. หรือตามความจำเป็นด้วย **Pain score / Dyspnea score / Agitation (RASS)** แทนการวัด V/S ถี่เกินความจำเป็นในระยะ Comfort Care",
+        "เฝ้าระวัง **Opioid Toxicity**: ง่วงซึมมากผิดปกติ, RR < 8–10/min, Pinpoint pupils, Myoclonus, Hallucination (โดยเฉพาะในผู้ป่วย CKD!)",
+        "ประเมินการขับถ่ายอุจจาระและปัสสาวะ (ป้องกัน Opioid-induced constipation & Urinary retention ซึ่งเป็นสาเหตุกระวนกระวายที่พบบ่อย!)"
+      ],
+      "investigations": [
+        "ประเมิน **PPS (Palliative Performance Scale)** และทบทวน **Advance Care Plan / DNR-DNI / ผู้ตัดสินใจแทน (Surrogate decision maker)** ร่วมกับครอบครัว",
+        "หลีกเลี่ยงการเจาะ Lab ซ้ำๆ, DTX ถี่ๆ หรือ CXR ที่ไม่ช่วยลดความทุกข์ทรมานเมื่อเข้าสู่ระยะ Actively Dying (Comfort Care Only)",
+        "Consult **Palliative Care Team / สหสาขาวิชาชีพ** เพื่อวางแผนควบคุมอาการต่อเนื่องและเตรียมดูแลที่บ้าน (Home Ward / Hospice)"
+      ],
+      "fluids_diet": [
+        "จัดท่าศีรษะสูง / ตะแคงศีรษะด้านข้าง (ลดเสมหะคั่งและลดเหนื่อย) + **เปิดพัดลมเป่าลมเบาๆ ผ่านใบหน้า** (หลักฐานชัดเจนว่าลด Dyspnea VAS ได้จริง!)",
+        "**Keep Negative / Conservative I/O Balance** ในระยะท้าย (งดโหลด IV Fluid เกินจำเป็นเพื่อลด Pulmonary edema และ Death rattle!) + ให้จิบน้ำ/ทำความสะอาดช่องปาก (Mouth care q2–4h)",
+        "**หลีกเลี่ยงการดูดเสมหะ (Deep suction) บ่อยๆ** เพราะก่อความเจ็บปวดและกระตุ้นเสมหะเพิ่ม ให้เช็ดปากอย่างนุ่มนวลและใช้ยาลดเสมหะแทน + ให้ O2 เฉพาะเมื่อมี Hypoxemia (SpO2 < 90%) ที่ช่วยให้สบายขึ้น"
+      ],
+      "medications": [
+        "**Pain (WHO Analgesic Ladder — Opioid-naïve)**: Step 1 Paracetamol 500–1,000 mg PO q6h | Step 2 Tramadol 50 mg PO q6–8h | Step 3 **Morphine Syrup (10 mg/5 mL) 2.5–5 mg PO q4h ATC** + Breakthrough dose **10–15% ของ TDD q1–2h PRN** (หรือ IV/SC Morphine 1–2 mg q2–4h PRN; **CKD eGFR < 30 ใช้ Fentanyl แทน!**) + สั่งยาระบาย **Senna / Lactulose** คู่ Opioid เสมอ!",
+        "**Dyspnea (สไลด์ MDCU Palliative 2026)**: **Morphine Syrup (10 mg/5 mL) 1–2 mL (2–4 mg) PO PRN q2–4h** (Opioid-naïve) หรือ **Morphine IV/SC drip start 0.3–0.5 mg/hr** (titrate ตามอาการเหนื่อย — ไม่กดการหายใจเมื่อใช้ขนาดเหมาะสม) ± **Lorazepam 0.5 mg SL/PO PRN** สำหรับ Dyspnea attack/วิตกกังวล",
+        "**Death Rattle / Terminal Secretions**: **Hyoscine butylbromide (Buscopan) 20 mg SC/IV q6–8h (20–80 mg/day)** หรือ **1% Atropine Eye Drop 1–2 drops SL q4–6h** (หรือ Atropine SC/IV drip 1.2–2.4 mg/day)",
+        "**Terminal Delirium / Agitation**: แก้สาเหตุที่แก้ได้ก่อน (ปัสสาวะคั่ง/ปวด/ท้องผูก) + **Haloperidol 0.5–2 mg IV/SC/PO q4–6h PRN** ± **Midazolam 1–2.5 mg SC/IV PRN** (หรือ SC drip ภายใต้การดูแลแพทย์เฉพาะทาง/ทีม Palliative หากเป็น Refractory agitation)"
+      ],
+      "red_flags": [
+        "**Opioid-induced Neurotoxicity (Myoclonus, Delirium, Hyperalgesia, RR < 8/min)** -> หยุด/ลดขนาด Opioid ทันที เช็กค่าไต และพิจารณา **Opioid Rotation** (เช่น เปลี่ยนเป็น Fentanyl) ปรึกษาแพทย์ผู้ควบคุม!",
+        "**Acute Oncologic Emergencies ที่อาจต้องรีบประเมินตาม Goals of Care**: Malignant Spinal Cord Compression (ขาอ่อนแรง/กลั้นปัสสาวะไม่ได้ -> Dexamethasone STAT + MRI), SVCO, Severe Hypercalcemia หรือ Massive Hemoptysis/Bleeding!",
+        "**ญาติมีความเครียดสูงหรือเข้าใจไม่ตรงกันเรื่องไม่ใส่ท่อช่วยหายใจ/ไม่ให้สารน้ำ** -> จัด **Family Meeting** อย่างเห็นอกเห็นใจ อธิบายว่าการลด IV fluid และงด suction รุนแรงช่วยให้ผู้ป่วยสุขสบายกว่าในระยะท้าย"
+      ]
+    }
   }
 ]

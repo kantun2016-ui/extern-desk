@@ -1051,5 +1051,78 @@
       "**Diagnostic & Treatment Cutoff (DHHS 2025)**: เมื่อสงสัย PCP ในผู้ป่วย HIV (CD4 < 200) ต้องส่ง **ABG Room Air** ทันที — หาก **`PaO2 < 70 mmHg` หรือ `A-a O2 gradient >= 35 mmHg`** ต้องเริ่ม **Adjunctive Corticosteroids (Prednisone 40 mg BID Day 1–5)** ภายใน 72 ชม. ควบคู่กับ **TMP-SMX (TMP 15–20 mg/kg/day x 21 วัน)** และอย่าลืม Rule out Pulmonary TB ร่วมด้วยเสมอ!"
     ],
     "source_note": "Y4/MED/Lecture/-ID Hit to the Point.pdf (Chris Fujitnirun, MD — ID BAH, May 2025; p.86, Walzer et al. Mandell’s Principles & Practice of Infectious Diseases 2015)"
+  },
+  {
+    "id": "ortho-osteomyelitis-brodie-abscess-xray-mri",
+    "ward": "ORTHO",
+    "modality": "X-ray (AP + Lateral) + CT + MRI — Osteomyelitis & Brodie Abscess (3 Views)",
+    "diagnosis": "Osteomyelitis — Subacute Brodie Abscess & Chronic Sequestrum / Involucrum",
+    "image": "/radiology/ortho-om-brodie-xray-mri.webp",
+    "findings": [
+      "**Brodie Abscess — X-ray + CT + MRI (ภาพที่ 1–2)**: เป็น Subacute/Chronic Localized Osteomyelitis พบบ่อยที่ **Metaphysis ของกระดูกยาวขา (Tibia / Femur)** เห็นเป็น **Well-defined Radiolucent (Lytic) Lesion ล้อมรอบด้วยขอบกระดูกขาวหนา (Thick Sclerotic Rim)** บน X-ray/CT (ภาพที่ 2 ลูกศรขาว) และบน T1W MRI เห็น **Penumbra Sign** (ขอบด้านในของโพรงหนองสว่างกว่าหนองตรงกลาง — จำเพาะสูงต่อ Brodie abscess แยกจาก Bone tumor!)",
+      "**Chronic Osteomyelitis — Sequestrum & Involucrum (ภาพที่ 3)**: เห็นชิ้นกระดูกตายขาวทึบแยกตัวลอยอยู่ในโพรงหนอง (**Sequestrum** — ลูกศรเหลือง) ล้อมรอบด้วยชั้นกระดูกใหม่ที่เยื่อหุ้มกระดูกสร้างมาหุ้ม (**Involucrum** — การผ่าตัดต้องเลาะ **Sequestrum** ออกทั้งหมดแต่คง **Viable Involucrum** ไว้!)",
+      "**Radiographic Timeline (Critical Cutoff)**: ใน Acute Osteomyelitis ฟิล์ม X-ray ช่วง **< 7 วันมักปกติ** (Day 2–3 เห็นเพียง Deep soft tissue swelling -> Day 7–12 เริ่มเห็น Bone resorption & Involucrum -> Day 10–14 เห็น Sequestrum) — หากสงสัย Acute OM ที่ฟิล์มปกติให้ส่ง **MRI with contrast**!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Osteomyelitis, Septic artritis.pdf (p.10 Sequestrum, p.11 & p.29 Brodie Abscess X-ray/CT/MRI)",
+    "images": [
+      {
+        "view": "Brodie Abscess — Knee AP/Lat X-ray, Sagittal CT & Coronal MRI",
+        "src": "/radiology/ortho-om-brodie-xray-mri.webp"
+      },
+      {
+        "view": "Brodie Abscess — Proximal Tibia AP X-ray (Lytic + Sclerotic Rim)",
+        "src": "/radiology/ortho-om-brodie-ap-lat-xray.webp"
+      },
+      {
+        "view": "Chronic Osteomyelitis — Femoral Shaft Sequestrum X-ray",
+        "src": "/radiology/ortho-om-sequestrum-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-septic-arthritis-hip-xray-us",
+    "ward": "ORTHO",
+    "modality": "Pelvis AP X-ray + Hip Ultrasound (2 Views)",
+    "diagnosis": "Septic Arthritis of the Hip — Joint Space Widening, Subluxation & Hip Joint Effusion (> 2 mm)",
+    "image": "/radiology/ortho-septic-hip-ap-xray.webp",
+    "findings": [
+      "**Pelvis AP X-ray (ภาพที่ 1, Sensitivity 43–75%)**: พบ **Medial Joint Space Widening** และ **Lateral Subluxation** ของข้อสะโพกขวา (วงแดง) จากหนองปริมาณมากที่ดันหัวกระดูกต้นขาเลื่อนออกนอกเบ้า (Tear-drop distance กว้างกว่าข้างปกติ > 2 mm; ระวัง Bone erosion อาจยังไม่เห็นในช่วง 7 วันแรก!)",
+      "**Hip Ultrasound (ภาพที่ 2 — Fast, Radiation-Free, PPV 87.9%)**: วางหัวตรวจแนว Anterior longitudinal เห็น `ACETABULUM`, `HEAD` และ `NECK FEMUR` — เกณฑ์วินิจฉัย Joint Effusion คือ **Capsule-to-Bone Distance > 2 mm** (ลูกศรแดงชี้เหนือชั้นน้ำสีดำ/Anechoic effusion ที่ดัน Anterior joint capsule โป่งนูน — ช่วยนำทางเจาะข้อทันที!)",
+      "**เกณฑ์วินิจฉัยร่วม**: ประเมิน **Kocher/Caird Criteria** (Non-weight bearing, T > 38.5°C, ESR > 40, WBC > 12,000, CRP > 20 mg/L -> 4–5 ข้อโอกาส 93–99.6%!) + ยืนยันด้วย **Joint Aspiration (`WBC > 50,000/mL`, `PMN > 75%`)** และส่ง **Emergency Open Surgical Drainage + IV ATB**!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Osteomyelitis, Septic artritis.pdf (p.62 Pelvis AP & p.63 Hip Ultrasound)",
+    "images": [
+      {
+        "view": "Pelvis AP X-ray (Right Hip Joint Widening & Subluxation)",
+        "src": "/radiology/ortho-septic-hip-ap-xray.webp"
+      },
+      {
+        "view": "Hip Ultrasound (Anterior Joint Effusion > 2 mm)",
+        "src": "/radiology/ortho-septic-hip-effusion-us.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-aortoiliac-occlusion-angiography",
+    "ward": "SURG",
+    "modality": "Digital Subtraction Angiography (DSA) — Aorta & Iliac Arteries (2 Views)",
+    "diagnosis": "Aortoiliac Arterial Occlusion (Leriche / ALI) — Infrarenal Aortic & Iliac Artery Cutoff",
+    "image": "/radiology/surg-ali-aortic-occlusion-angio.webp",
+    "findings": [
+      "**Infrarenal Aortic Occlusion (ภาพที่ 1, ลูกศรสีชมพู)**: พบการอุดตันสมบูรณ์ของ Abdominal Aorta ระดับใต้หลอดเลือดไต (ไม่มี Contrast วิ่งลง Common iliac ทั้งสองข้าง) โดยมีหลอดเลือดแขนงข้างเคียง (Collateral vessels) พยายามเลี้ยงลงอุ้งเชิงกราน — ในรายเฉียบพลัน (Saddle Embolus) จะเกิด **Bilateral Lower Extremity Acute Limb Ischemia** รุนแรง!",
+      "**Common / External Iliac Artery Occlusion (ภาพที่ 2, ลูกศรสีชมพู)**: พบการขาดหายของหลอดเลือดแดง Iliac ข้างขวาอย่างชัดเจนเทียบกับข้างซ้ายที่ Contrast วิ่งลงปกติ (หากเป็น **Embolism** มักเห็น **Sharp Cutoff / Reverse Meniscus Sign** ผนังหลอดเลือดเรียบและ Collateral น้อย | หากเป็น **Thrombosis on PAD** มักเห็น **Irregular Tapered Filling Defect** ร่วมกับ Collateral มาก!)",
+      "**แนวทางการรักษาเร่งด่วน**: ประเมิน **Rutherford Class (I–III)** + เริ่ม **IV Unfractionated Heparin STAT** (Class IIb เข้า OR ทำ **Fogarty Embolectomy / Aorto-bifemoral Bypass** ทันทีโดยไม่รอ CTA; Class III พิจารณา Primary Amputation!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — Vascular Surgery BAH, p.10 & p.35)",
+    "images": [
+      {
+        "view": "DSA — Infrarenal Aortic Occlusion",
+        "src": "/radiology/surg-ali-aortic-occlusion-angio.webp"
+      },
+      {
+        "view": "DSA — Right Iliac Artery Occlusion",
+        "src": "/radiology/surg-ali-iliac-occlusion-angio.webp"
+      }
+    ]
   }
 ]

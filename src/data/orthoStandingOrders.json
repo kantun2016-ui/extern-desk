@@ -898,5 +898,107 @@
         "**เห็น Ulna หักเดี่ยวแต่ไม่ดูข้อศอก (Missed Monteggia) หรือเห็น Radius หักเดี่ยวแต่ไม่ดูข้อมือ (Missed Galeazzi)** -> ข้อหลุดเรื้อรังทำให้แขนพิการถาวร ต้องส่งฟิล์มติดข้อบน-ล่างและลาก **Radiocapitellar Line** ทุกครั้ง!"
       ]
     }
+  },
+  {
+    "id": "ortho-septic-arthritis-osteomyelitis",
+    "setting": "ORTHO",
+    "triage_hint": "Ortho Emergency — Urgent Arthrocentesis & Surgical Drainage!",
+    "title": "[Ortho] Septic Arthritis & Acute/Chronic Osteomyelitis (Kocher/Caird & Cierny-Mader)",
+    "subtitle": "ข้ออักเสบติดเชื้อและกระดูกอักเสบติดเชื้อ: Film 2-View + Hip US (> 2 mm) + Joint Aspiration (> 50,000 / > 75% PMN) + Urgent Arthrotomy & Empiric IV ATB",
+    "evidence_basis": "IDSA/PIDS Clinical Practice Guideline for Acute Hematogenous Osteomyelitis (2021) & Pediatric Septic Arthritis (2023) + Kocher (1999) / Caird (2006) Criteria + Cierny-Mader Classification + Campbell's Operative Orthopaedics",
+    "source_note": "Y5/ORTHO BAH/-Osteomyelitis, Septic artritis.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film ให้ตรงข้อ/กระดูกที่สงสัย + Ultrasound ทันที**: **Hip** -> **Film Pelvis AP + Hip Lateral** (มองหา Widening joint space / Capsular distention / Subluxation) + **Hip Ultrasound** (PPV 87.9% — ดู Intra-articular effusion **Capsule-to-bone distance > 2 mm** หรือ Subperiosteal abscess!) | **Knee / Long bone** -> **Film AP & Lateral ครอบคลุม 2 ข้อข้างเคียง** (ระวัง X-ray ใน Acute osteomyelitis **ปกติในช่วง 7–10 วันแรก!** -> สงสัยสูงส่ง **MRI with contrast**!)",
+      "**เจาะน้ำในข้อ (Joint Aspiration / Arthrocentesis) และส่ง Hemoculture 2 sets ก่อนให้ยาปฏิชีวนะทันที!** (ยกเว้นผู้ป่วย Septic shock ที่ห้ามชะลอ ATB!) — ส่งน้ำไขข้อตรวจ **Cell count & diff (`WBC > 50,000/mm³` และ `PMN > 75%` = Septic arthritis!)**, Gram stain, Aerobic/Anaerobic C/S (± Crystals แยก Gout/Pseudogout ในผู้ใหญ่, AFB/Fungal C/S ในรายเรื้อรัง)",
+      "**Septic Arthritis คือ Orthopedic Surgical Emergency!** ต้องปรึกษาออโธฯ ทำ **Urgent Open Surgical Debridement / Arthrotomy (หรือ Arthroscopic washout) + วาง Drain** ทันที เพราะ Proteolytic enzyme ทำลายกระดูกอ่อนผิวข้อถาวรภายใน 24–48 ชม.!"
+    ],
+    "key_labs": [
+      "**Film ข้อ/กระดูก AP & Lateral** (Hip: Pelvis AP + Hip Lateral) + **Ultrasound ข้อ/Soft tissue** (ดู Effusion > 2 mm / Subperiosteal abscess) ± **MRI with contrast** (Gold standard สำหรับ Acute Osteomyelitis / Brodie abscess / แยก Ewing sarcoma!)",
+      "**Synovial Fluid Analysis**: Cell count & differential (`> 50,000`, `PMN > 75%`), Gram stain, Aerobic & Anaerobic C/S (ใส่ขวด Hemoculture เพิ่มโอกาสขึ้นเชื้อในเด็ก *Kingella kingae*!), Polarized microscopy (ผู้ใหญ่)",
+      "**Blood Labs**: CBC, **ESR** (ขึ้น 48–72 ชม. พีค Day 3–5 ปกติ 2–4 wk — จำ `3-1-3`), **CRP** (ขึ้น 6 ชม. พีค 36–50 ชม. ปกติ 1 wk — จำ `6-2-6`, ไว 98% และใช้ติดตามการตอบสนอง!), **Hemoculture 2 sets** (ขึ้น 30–60% ใน Acute OM), BUN/Cr, LFT, Coagulogram (Pre-op)"
+    ],
+    "review_highlights": [
+      "ข้อควรระวังตาม **Evidence Hierarchy (IDSA/PIDS 2021–2023 CPG vs สไลด์ BAH)**: สไลด์เก่าบางส่วนยังระบุ Penicillin G sodium แต่แนวทาง **IDSA/PIDS ปัจจุบัน** แนะนำ **Empiric Anti-staphylococcal Beta-lactam (`Cefazolin` หรือ `Cloxacillin/Oxacillin`)** เป็นยาหลัก (เชื้อพบบ่อยสุดคือ *S. aureus* 40–90%) + **เพิ่ม MRSA coverage (`Vancomycin` หรือ `Clindamycin`)** หากสงสัย MRSA/อาการรุนแรง + **เพิ่ม `Ceftriaxone/Cefotaxime`** ในทารกแรกเกิด, เด็ก < 2–4 ปีที่วัคซีนไม่ครบ (*Hib / Kingella*) หรือผู้ใหญ่วัยเจริญพันธุ์ (*N. gonorrhoeae*) — ตรวจสอบ Antibiogram ประจำ รพ. เสมอ!",
+      "ตรวจสอบ **ระยะเวลาให้ IV -> Oral Step-down** กับอาจารย์ออโธฯ/ID: แนวทางสมัยใหม่พิจารณาเปลี่ยนเป็น Oral ATB เร็วขึ้นเมื่อไข้ลง อาการปวดดีขึ้น และ **CRP ลดลงชัดเจน** (รวมระยะเวลารักษา Septic arthritis ~3–4 wk, Acute osteomyelitis ~4–6 wk; สไลด์ BAH เดิมระบุ IV >= 3 wk + Oral 3–4 wk รวม 6–8 wk!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Pain score + ตรวจ Neurovascular status และ ROM ของข้อ/แขนขา q4–6h (สังเกตท่า **FABER — Flexion, Abduction, External Rotation** ใน Septic hip และอาการ Pseudoparalysis ในเด็ก!)",
+        "ติดตาม **CRP ทุก 48–72 ชม.** (ควรลดลงชัดเจนหลัง Drain + ATB — หากไม่ลงใน 48–72 ชม. ต้องสงสัย Undrained abscess, Concurrent osteomyelitis, Resistant organism [MRSA] หรือ DVT!)",
+        "ติดตาม Weekly safety labs ระหว่างได้ยาปฏิชีวนะระยะยาว: **CBC, ESR, CRP, AST/ALT และ BUN/Cr**"
+      ],
+      "investigations": [
+        "Film ข้อ/กระดูก AP & Lateral + **Bedside/Formal Ultrasound ข้อ** (Hip capsule-to-bone > 2 mm = Effusion) + พิจารณา **MRI with contrast** หากสงสัย Acute Osteomyelitis / Subperiosteal abscess / Brodie abscess / Adjacent joint spread",
+        "**Urgent Joint Aspiration (Arthrocentesis)** ส่ง Cell count/diff, Gram stain, C/S (± Crystals) + **Hemoculture 2 sets** ก่อนให้ Empiric IV ATB!",
+        "Consult **Orthopedics STAT** เพื่อประเมิน **Emergency Arthrotomy / Surgical Drainage & Decompression** (และส่ง **Bone biopsy + Routine histology** เสมอในรายเจาะ/ขูดกระดูกเพื่อแยก **Ewing sarcoma / Osteosarcoma** ที่อาจมีลักษณะคล้ายหนอง!)"
+      ],
+      "fluids_diet": [
+        "**NPO + IV Hydration** เตรียมเข้าห้องผ่าตัดด่วน (Septic arthritis หรือ Osteomyelitis ที่มี Abscess!)",
+        "**Rest, Splint & Elevate Affected Limb** ในท่า Functional position เพื่อลดปวดและลดอาการบวม (เริ่ม Early gentle ROM หลังอาการอักเสบทุเลาและออโธฯ อนุญาต เพื่อป้องกันข้อติดแข็ง!)",
+        "Supportive care: แก้ไขภาวะขาดน้ำ/ไข้สูง และเตรียมเลือด (PRC) หากซีดหรือต้องผ่าตัด Debridement ใหญ่"
+      ],
+      "medications": [
+        "**Empiric IV ATB — ผู้ใหญ่และเด็กโตที่รับวัคซีนครบ (ครอบคลุม MSSA + *Streptococcus*)**: **Cefazolin 1–2 g IV q8h** (เด็ก: `100–150 mg/kg/day` แบ่ง q8h) หรือ **Cloxacillin / Oxacillin 2 g IV q4–6h** (เด็ก: `150–200 mg/kg/day` แบ่ง q6h) — **เพิ่ม `Vancomycin 15–20 mg/kg IV q8–12h`** (หรือ Clindamycin ในเด็กตาม Antibiogram) หากมีปัจจัยเสี่ยง MRSA / Sepsis / Post-op implant!",
+        "**Empiric IV ATB — กลุ่มอายุ/ปัจจัยเสี่ยงเฉพาะ**: **ทารกแรกเกิด (GBS / Gram-neg / *S. aureus*)** -> `Cloxacillin/Oxacillin + Cefotaxime (หรือ Gentamicin)` | **เด็ก < 2–4 ปีวัคซีนไม่ครบ (*Hib / Kingella*) หรือผู้ใหญ่วัยเจริญพันธุ์สงสัย Gonococcal arthritis** -> เพิ่ม **`Ceftriaxone 1–2 g IV OD`** (เด็ก `50–100 mg/kg/day`) | **แผลตะปูตำทะลุรองเท้าผ้าใบ (*P. aeruginosa*)** -> เพิ่ม **`Ceftazidime` หรือ `Cefepime` หรือ `Piperacillin-Tazobactam`**!",
+        "**Analgesia**: **Paracetamol** ± Opioid ตามความปวด (**หลีกเลี่ยงการให้ NSAIDs/Steroids กดไข้ก่อนยืนยันวินิจฉัยและก่อนตัด Septic joint ออก!**)",
+        "**Oral Step-down** (หลังไข้ลง ปวดลดลง กินได้ และ CRP ลดลงชัดเจน): ปรับตามผล Culture & Sensitivity เช่น Cephalexin / Dicloxacillin / Clindamycin / Co-trimoxazole ครบ Course (3–6 สัปดาห์)"
+      ],
+      "red_flags": [
+        "**เด็กมีไข้ > 38.5°C + ไม่ยอมเดิน/ลงน้ำหนัก + ESR > 40 + WBC > 12,000 + CRP > 20** -> **Kocher/Caird 4–5/5 (โอกาส Septic Hip 93–99.6%!)** ห้ามวินิจฉัยว่า Toxic synovitis แล้วให้กลับบ้านเด็ดขาด! ต้องทำ US + Joint aspiration + Open drainage STAT!",
+        "**หลังให้ IV ATB 48–72 ชม. ไข้ยังไม่ลง / ปวดมากขึ้น / CRP ไม่ลด** -> สงสัย **Subperiosteal/Intraosseous Abscess**, **Adjacent Septic Arthritis**, **MRSA** หรือ **Bone Tumor (Ewing sarcoma)** — ส่ง MRI และพิจารณา Surgical drainage/biopsy!",
+        "**Chronic Osteomyelitis ที่มีแผลรูเปิดไหลหนองเรื้อรัง (Chronic Draining Sinus) นานหลายปีแล้วก้อนเนื้อโต/เลือดออกง่าย** -> ระวัง **Marjolin Ulcer (Squamous Cell Carcinoma)** ต้องตัดชิ้นเนื้อส่งตรวจทางพยาธิวิทยา!"
+      ]
+    },
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Kocher (1999) & Modified Caird (2006) Criteria — Pediatric Septic Hip",
+          "details": [
+            "5 เกณฑ์คัดกรอง (4 Kocher + CRP): 1) Non-weight bearing, 2) Oral Temp > 38.5°C, 3) ESR > 40 mm/hr, 4) WBC > 12,000/mm³, 5) CRP > 20 mg/L (2.0 mg/dL)",
+            "ความน่าจะเป็น Septic Hip (Kocher 4 ข้อ): 0 ข้อ = 0.2% | 1 ข้อ = 3% | 2 ข้อ = 40% | 3 ข้อ = 93.1% | 4 ข้อ = 99.6%!",
+            "Modified Caird (5 ข้อ): 3/5 = 82.6% | 4/5 = 93.1% | 5/5 = 97.5% — หาก >= 2–3 ข้อ ต้องทำ Hip Ultrasound & Aspiration ทันที!"
+          ]
+        },
+        {
+          "name": "Cierny-Mader Staging — Adult Chronic Osteomyelitis (Anatomic Type + Host)",
+          "details": [
+            "Stage I (Medullary): ติดเชื้อเฉพาะโพรงไขกระดูก | Stage II (Superficial): ติดเชื้อผิว Cortex (มักจากแผลเปิด/แผลกดทับ)",
+            "Stage III (Localized): ติดเชื้อเต็มความหนา Cortex ที่ยังมั่นคง (เช่น Brodie abscess / Sequestrum เฉพาะจุด)",
+            "Stage IV (Diffuse): ติดเชื้อทะลุรอบวงกระดูกจนไม่มั่นคง (Unstable — เสี่ยง Pathologic fracture ต้องทำ Radical resection + Reconstruction!)",
+            "Physiologic Host Class: Host A (Normal), Host B (Local [BL] หรือ Systemic [BS] compromise เช่น DM/PAD/สูบบุหรี่), Host C (การผ่าตัดเสี่ยงกว่าตัวโรค)"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Acute Septic Arthritis ทุกราย (โดยเฉพาะ Hip & Shoulder!): Emergency Open Surgical Debridement / Arthrotomy (หรือ Arthroscopic washout ในข้อเข่า) + วาง Drain ทันที!",
+        "Acute Osteomyelitis: ผ่าตัดเมื่อพบ Subperiosteal หรือ Intraosseous Abscess บน US/MRI, หรือไม่ตอบสนองต่อ High-dose IV ATB ภายใน 48–72 ชม. (เจาะรู Cortex ลดความดัน + ระบายหนอง + ส่ง C/S & Histology แยก Ewing sarcoma!)",
+        "Subacute Brodie Abscess (Metaphyseal radiolucency มี Sclerotic rim): พิจารณา Open Biopsy + Curettage เพื่อยืนยันผลเพาะเชื้อและแยก Bone tumor!",
+        "Chronic Osteomyelitis: ผ่าตัดเมื่อมีอาการกำเริบ/Sinus tract/Sequestrum — ทำ Aggressive Sequestrectomy (ตัดกระดูกตาย Sequestrum ออกทั้งหมด) แต่ **เก็บ Viable Involucrum (กระดูกใหม่ที่ยังมีชีวิต) ไว้คงความแข็งแรง!**"
+      ],
+      "measurements": [
+        {
+          "metric": "Hip Ultrasound — Capsule-to-Bone Distance",
+          "normal_cutoff": "ผิดปกติ (Joint Effusion): > 2 mm (หรือต่างจากข้างปกติ > 2 mm)",
+          "how_to_measure": "วาง Linear/Curvilinear probe แนว Longitudinal ขนาน Anterior femoral neck (เห็น Acetabulum, Femoral head และ Neck) วัดระยะตั้งฉากจาก Anterior femoral neck cortex ถึงขอบในของ Anterior joint capsule (PPV 87.9% สำหรับ Septic hip!)"
+        },
+        {
+          "metric": "Synovial Fluid Cell Count & %PMN",
+          "normal_cutoff": "Septic Arthritis: WBC > 50,000 cells/mL และ PMN > 75% (Normal < 200; Toxic synovitis 5,000–15,000)",
+          "how_to_measure": "เจาะดูดน้ำไขข้อด้วยเทคนิค Sterile ก่อนให้ ATB ใส่หลอด EDTA ส่ง Cell count/diff + หลอด Sterile/ขวด Hemoculture ส่ง Gram stain & C/S (ระวัง: WBC 20,000–50,000 ก็ยังเป็น Septic arthritis ได้หากเพิ่งเริ่มหรือได้ ATB มาก่อน!)"
+        },
+        {
+          "metric": "Plain Radiograph Timeline in Acute Osteomyelitis",
+          "normal_cutoff": "Day 2–3: Soft tissue swelling | Day 7–12: Trabecular resorption & Involucrum | Day 10–14: Sequestrum",
+          "how_to_measure": "ประเมินฟิล์ม AP & Lateral เทียบข้างปกติ: ช่วง < 7 วันฟิล์มกระดูกมักปกติ (ห้ามใช้ Rule out!) เห็นเพียงเงาบวมเนื้อเยื่ออ่อนรอบ Metaphysis -> วันที่ 7–14 จึงเริ่มเห็นเงาดำกัดกร่อน (Osteolysis), กระดูกใหม่หุ้ม (Involucrum) และชิ้นกระดูกตายขาวทึบแยกตัว (Sequestrum)!"
+        },
+        {
+          "metric": "Inflammatory Marker Kinetics (CRP vs ESR)",
+          "normal_cutoff": "CRP (6-2-6): ขึ้น 6 ชม., พีค 2 วัน, ปกติ 6 วัน | ESR (3-1-3): ขึ้น 3 วัน, พีค 1 สัปดาห์, ปกติ 3 สัปดาห์",
+          "how_to_measure": "ใช้ CRP (Sensitivity ~98%) สำหรับวินิจฉัยระยะแรกและประเมินการตอบสนองหลังผ่าตัด/ให้ยาทุก 48–72 ชม. และใช้ ESR ติดตามความสงบของโรคระยะยาว (ระวัง ESR ไม่น่าเชื่อถือใน Neonate, ซีด, หรือผู้ได้ Steroid!)"
+        }
+      ]
+    }
   }
 ]

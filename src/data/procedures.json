@@ -779,6 +779,12 @@
     ],
     "review_highlights": [
       "ตรวจสอบแนวทาง รพ. เกี่ยวกับการเจาะข้อในผู้ป่วยที่รับประทาน Anticoagulant (Warfarin/DOAC) — โดยทั่วไปแนวทางปัจจุบันถือว่า Arthrocentesis เป็น Low-bleeding-risk procedure สามารถทำได้เมื่อ INR อยู่ในช่วงรักษาโดยไม่ต้องหยุดยา ยกเว้น INR สูงเกินเกณฑ์มาก"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/proc-joint-aspiration-anatomy.webp",
+        "caption": "Joint Aspiration (Arthrocentesis) Anatomical Principle: แสดงแนวเข็มเจาะผ่านชั้นผิวหนังและ Joint Capsule เข้าสู่ Synovial Cavity เพื่อดูดน้ำไขข้อส่งตรวจ Cell count/diff (Septic arthritis: WBC > 50,000/mL, PMN > 75%), Gram stain และ Culture ก่อนเริ่ม Empiric IV Antibiotics (ข้อสะโพกทำภายใต้ Ultrasound/Fluoroscopy guidance) (Y5/ORTHO BAH — Osteomyelitis & Septic Arthritis)"
+      }
     ]
   },
   {
@@ -879,6 +885,16 @@
     ],
     "review_highlights": [
       "ตรวจสอบขนาดยาถ่ายพยาธิในเด็กเล็ก (<2 ปี) ตามบัญชียา รพ. (เช่น Albendazole 200 mg ในเด็ก 1–2 ปี เทียบ 400 mg ในเด็ก >=2 ปี และเกณฑ์น้ำหนัก Ivermectin >=15 kg ในเด็กเล็ก)"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/proc-scotch-tape-test-steps.webp",
+        "caption": "Scotch Tape Test (Perianal Swab สำหรับพยาธิเข็มหมุด Enterobius vermicularis): ทำตอนเช้าตรู่ก่อนอาบน้ำ/ถ่ายอุจจาระ (A-B) พับเทปใสให้ด้านกาวออกด้านนอกพันรอบไม้กดลิ้น/ปลายสไลด์ -> (C) แตะรอบรูทวารหนักหลายๆ จุด -> (D-E) แปะเทปกลับลงสไลด์ รีดให้เรียบด้วยสำลี/ก๊อซ แล้วส่องกล้องจุลทรรศน์ (Y4/PED/PROCEDURE — stool smear)"
+      },
+      {
+        "src": "/procedures/proc-stool-enterobius-egg.webp",
+        "caption": "Enterobius vermicularis (Pinworm) Egg Micrograph: ไข่รูปร่างไม่สมมาตร แบนด้านหนึ่งและนูนอีกด้านหนึ่งคล้ายตัว D (Planoconvex / D-shaped), ผนังใส 2 ชั้น ภายในเห็นตัวอ่อนขดอยู่ชัดเจน — การรักษา: Albendazole 400 mg OD once หรือ Mebendazole 100 mg OD once (ให้ซ้ำใน 2 สัปดาห์และรักษาคนในบ้านร่วมกัน) (Y4/PED/PROCEDURE — stool smear)"
+      }
     ]
   },
   {

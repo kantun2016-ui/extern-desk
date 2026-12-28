@@ -1732,5 +1732,58 @@
         "**ผื่นแดงลอก มีตุ่มน้ำหรือแผลในปาก/ตาหลังได้ TMP-SMX หรือไข้สูง/อาการทางสมองทรุดหลังรีบเริ่ม ART ใน Cryptococcal Meningitis** -> สงสัย **SJS/TEN** (หยุด TMP-SMX ทันทีและเปลี่ยนเป็น Clindamycin+Primaquine / Pentamidine!) หรือ **CNS IRIS** (ปรึกษา ID STAT!)"
       ]
     }
+  },
+  {
+    "id": "acute-limb-ischemia",
+    "setting": "SURG",
+    "triage_hint": "SURG (Vascular Emergency) — Rutherford I–III • IV UFH STAT!",
+    "title": "[ศัลย์] Acute Limb Ischemia (ALI — 6 Ps, Rutherford I–III, IV UFH STAT & Revascularization)",
+    "subtitle": "หลอดเลือดแดงแขนขาอุดตันเฉียบพลัน (< 2 สัปดาห์): ประเมิน 6 Ps + Handheld Doppler แบ่งระดับ Rutherford, ให้ IV Unfractionated Heparin ทันที และส่งทำ Embolectomy / Revascularization",
+    "evidence_basis": "ESVS 2020 Clinical Practice Guidelines on Management of Acute Limb Ischemia + 2024 ACC/AHA PAD Guideline + TASC II + Schwartz’s Principles of Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — Vascular Surgery BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ประเมิน 6 Ps และ Handheld Doppler ทั้ง Arterial & Venous signals ทันทีเพื่อแบ่ง Rutherford Class**: **Pain, Pallor, Poikilothermia (เย็น), Pulselessness, Paresthesia (ชา), Paralysis (อ่อนแรง)** (เนื้อเยื่อประสาทไวต่อการขาดเลือดที่สุด — หากเริ่มมี Sensory loss หรือ Motor weakness แปลว่าเข้าสู่ **Threatened Limb [Class IIa/IIb]** แล้ว!)",
+      "**จำแนก Rutherford Classification เพื่อตัดสินใจส่ง OR ทันที (< 6 ชม.!)**: **Class I (Viable)**: ไม่ชา ไม่อ่อนแรง, Arterial & Venous Doppler ได้ยิน -> ส่ง CTA วางแผนได้ | **Class IIa (Marginally Threatened)**: ชาเล็กน้อยเฉพาะปลายนิ้ว ไม่อ่อนแรง, Arterial มักไม่ได้ยิน แต่ Venous ได้ยิน -> เร่ง Revascularize ภายใน 6–24 ชม. | **Class IIb (Immediately Threatened)**: ปวดขณะพัก ชาเกินปลายนิ้ว + **กล้ามเนื้ออ่อนแรง (Mild-Mod weakness)**, Arterial ไม่ได้ยิน, Venous ยังได้ยิน -> **Surgical Emergency! ส่ง OR ทำ Fogarty Embolectomy / Revascularization ทันทีโดยห้ามเสียเวลารอ CTA!** | **Class III (Irreversible)**: ชาหมด (Anesthetic), อัมพาต/กล้ามเนื้อแข็งเกร็ง (Rigor), ผิวจ้ำม่วงไม่จางเมื่อกด (Fixed mottling), **Arterial & Venous Doppler ไม่ได้ยินทั้งคู่!** -> **ห้าม Revascularize (เสี่ยง Lethal Reperfusion Syndrome!) เตรียม Primary Amputation!**",
+      "**เริ่ม Systemic Anticoagulation ด้วย IV Unfractionated Heparin (UFH) ทันทีเมื่อสงสัย ALI!** (หากไม่มีข้อห้ามเลือดออกรุนแรง) เพื่อหยุดการขยายตัวของลิ่มเลือดและรักษา Collateral circulation ระหว่างรอ Vascular Surgeon!"
+    ],
+    "key_labs": [
+      "**Bedside Handheld Continuous-Wave Doppler** (ตรวจทั้ง Pedal arteries [DP/PT] และ Venous signal!) + ตรวจชีพจรเทียบสองข้าง (Femoral, Popliteal, DP, PT) เพื่อบอกระดับการอุดตัน (Aortic / Iliac / Common Femoral [พบบ่อยสุดใน Cardiac embolism!] / Popliteal bifurcation)",
+      "**12-lead EKG STAT** (หา **Atrial Fibrillation**, Acute MI — Cardiac embolism เป็นสาเหตุ > 80% ของ ALI!) ± **Echocardiogram** (หลังกู้ขาแล้ว เพื่อหา Mural thrombus / Valvular / Myxoma)",
+      "**STAT Pre-op & Reperfusion Baseline Labs**: CBC, **Coagulogram (PT/INR, aPTT — Baseline ก่อน UFH!)**, Type & Crossmatch PRC, **BUN/Cr, Electrolytes (K+ สูง!), VBG/ABG + Lactate**, **Serum CK (CPK)** และ **Urine Myoglobin / UA** (คัดกรอง Rhabdomyolysis!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบ **Weight-based IV UFH Nomogram** ของ รพ. (ทั่วไป: **80 units/kg IV bolus** [หรือ 5,000 units IV] ตามด้วย **18 units/kg/hr IV infusion** เป้า aPTT 1.5–2.5 เท่า / 60–80 วินาที — ห้ามรอผล CTA ก่อนให้ Heparin!)",
+      "ตรวจสอบ **ความพร้อมการทำ 4-Compartment Prophylactic Fasciotomy** กับศัลยแพทย์หลอดเลือดในราย **Rutherford IIb หรือขาดเลือด > 4–6 ชม.** เพื่อป้องกัน Post-reperfusion Compartment Syndrome และเฝ้าระวัง **Myonephropathic Metabolic Syndrome (Hyperkalemia + Metabolic Acidosis + Myoglobinuric AKI)** หลังเปิดหลอดเลือด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + Continuous ECG Monitor (คุมอัตราการเต้นหัวใจหากมี AF with RVR!) + ประเมิน **6 Ps (Sensory / Motor / Cap refill / Doppler signal) q1–2h** จนกว่าจะเข้า OR!",
+        "ติดตาม **aPTT q6h** ระหว่างให้ IV UFH infusion ปรับตาม Heparin Nomogram",
+        "**Post-Reperfusion Monitoring (สำคัญมากหลังเปิดหลอดเลือด!)**: ตรวจ **Compartment tightness / ปวดตึงน่องเมื่อกระดกข้อเท้า (Compartment Syndrome!)**, ติดตาม **Strict Urine Output (เป้า >= 1–2 mL/kg/hr)**, **Serum K+, CK, BUN/Cr, VBG (Acidosis)** และ **Pedal Doppler signal** q1–2h!"
+      ],
+      "investigations": [
+        "STAT Labs: CBC, Coagulogram (PT/aPTT), Type & Crossmatch, BUN/Cr, Elyte (K+), Lactate/VBG, **CK (CPK)**, UA, 12-lead EKG, CXR",
+        "**CTA Lower Extremity Run-off** (เฉพาะ **Rutherford I และ IIa** ที่รอได้ — **ห้ามรอ CTA ใน Class IIb ที่ต้องเข้า OR ทำ Embolectomy/On-table Angiogram ทันที!**) แยก **Embolism** (Sharp cut-off / Reverse meniscus sign, Normal artery, Poor collaterals) vs **In-situ Thrombosis** (Irregular tapered filling defect, Atherosclerotic wall, Well-developed collaterals)",
+        "Consult **Vascular Surgery STAT** ทุกราย! (± Cardiology / Echo หลัง Revascularization เพื่อหาแหล่ง Embolus และวางแผน Long-term Anticoagulation)"
+      ],
+      "fluids_diet": [
+        "**NPO STAT + IV Hydration (`0.9% NaCl` หรือ `LRS`)** เตรียมเข้าห้องผ่าตัดและช่วยขับ Myoglobin ป้องกัน Rhabdomyolysis-induced AKI (ระวัง Volume overload ในผู้ป่วย AF/CHF!)",
+        "**การจัดท่าและดูแลขาที่ขาดเลือด (Critical Limb Care)**: วางขาในระดับ **ราบบนเตียงหรือห้อยต่ำเล็กน้อย (Neutral / Slightly dependent — ห้ามยกขาสูง!)**, **ห้ามประคบร้อนเด็ดขาด** (เพิ่ม Metabolic demand และทำให้ผิวไหม้พองง่าย!), ป้องกันแผลกดทับที่ส้นเท้าด้วยหมอนนุ่ม/Heel protector",
+        "เตรียมความพร้อมสำหรับ **Fogarty Balloon Catheter Embolectomy** (เหมาะกับ Embolism), **Catheter-Directed Thrombolysis / Endovascular Thrombectomy** หรือ **Surgical Bypass** (เหมาะกับ Thrombosis on PAD) ± **4-Compartment Fasciotomy**!"
+      ],
+      "medications": [
+        "**Systemic Anticoagulation — เริ่มทันทีทุกราย (ห้ามชะลอ!)**: **Unfractionated Heparin (UFH) 80 units/kg (หรือ 5,000 units) IV bolus STAT** ตามด้วย **18 units/kg/hr IV continuous infusion** (ปรับตาม aPTT ทุก 6 ชม. เป้า 60–80 sec)",
+        "**IV Analgesia**: **Morphine 2–4 mg IV q2–4h PRN** หรือ **Fentanyl 25–50 mcg IV** เพื่อคุม Ischemic rest pain อย่างเพียงพอ (เฝ้าระวัง Masking ของ Compartment syndrome หลังผ่าตัด!)",
+        "**Antiplatelet & Statin (กรณี In-situ Thrombosis / PAD)**: **Aspirin 81–325 mg PO** + High-intensity Statin (หลังยืนยันแผนผ่าตัดกับ Vascular Surgeon)",
+        "**Reperfusion Injury Protection (หลังเปิดหลอดเลือดในรายขาดเลือดนาน / CK สูง / K+ สูง)**: Aggressive **IV 0.9% NaCl** รักษา Urine output 100–200 mL/hr, พิจารณา **Sodium Bicarbonate** หาก Severe metabolic acidosis และจัดการ **Hyperkalemia** (10% Ca gluconate, Insulin+D50W) ทันทีหาก K+ >= 5.5–6.0!"
+      ],
+      "red_flags": [
+        "**Rutherford Class IIb (ชาลามขึ้นเหนือปลายนิ้ว + กล้ามเนื้อเริ่มอ่อนแรง + Arterial Doppler เงียบ)** -> **Limb-Threatening Emergency!** ห้ามส่งรอคิว CTA/Duplex ให้รีบให้ **IV UFH + ส่ง OR ทำ Embolectomy/Revascularization ทันที!**",
+        "**Rutherford Class III (กล้ามเนื้อแข็งเกร็ง Rigor + Fixed mottled cyanosis + ทั้ง Arterial & Venous Doppler ไม่ได้ยิน)** -> **Irreversible Ischemia!** การเปิดหลอดเลือดจะปล่อย K+, กรดแลคติก และ Myoglobin ทะลักเข้าหัวใจทำให้ **Cardiac Arrest / Lethal Reperfusion Syndrome!** ต้องปรึกษา Vascular พิจารณา **Primary Amputation**!",
+        "**หลัง Revascularization เกิดน่องบวมตึง ปวดมากไม่ทุเลาด้วย Morphine หรือ K+ พุ่งสูง + ปัสสาวะสีน้ำปลา** -> **Post-Reperfusion Compartment Syndrome & Rhabdomyolysis!** ต้องทำ **Emergency 4-Compartment Fasciotomy** และแก้ Hyperkalemia/AKI STAT!"
+      ]
+    }
   }
 ]

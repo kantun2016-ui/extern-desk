@@ -4,6 +4,7 @@ import {
   TFI_PRESETS, MILK_CALORIES, FEED_SCHEDULES,
   calcNeonateMilkAndFluid, calcNeonateGir, buildNeonateOrderLines,
 } from '../utils/neonateCalc';
+import NeonateTpnPanel from './NeonateTpnPanel';
 import { copyToClipboard } from '../utils/formatters';
 
 export default function NeonateFeedGirHelper({ targetCase, onSendOrders, showToast }) {
@@ -46,15 +47,15 @@ export default function NeonateFeedGirHelper({ targetCase, onSendOrders, showToa
       <button type="button" onClick={() => setOpen((o) => !o)} className="w-full px-4 py-3 flex items-center justify-between gap-2 text-left hover:bg-sky-50/70 transition-colors">
         <div className="flex items-center gap-2 min-w-0">
           <Baby className="w-4 h-4 text-sky-600 shrink-0" />
-          <span className="text-xs font-bold text-sky-950">เครื่องมือคำนวณนม (Milk / TFI) &amp; GIR ทารกแรกเกิด (Neonate)</span>
-          {milk && <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-sky-100 text-sky-800 text-[10px] font-bold">Full feed {milk.fullMilkPerFeed} mL × {milk.feeds} | GIR {gir?.gir ?? '-'}</span>}
+          <span className="text-xs font-bold text-sky-950">เครื่องมือคำนวณนม (Milk/TFI), GIR &amp; TPN ทารกแรกเกิด (Neonate)</span>
+          {milk && <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-sky-100 text-sky-800 text-[10px] font-bold">Full feed {milk.fullMilkPerFeed} mL × {milk.feeds} | GIR {gir?.gir ?? '-'} | TPN พร้อมใช้</span>}
         </div>
         {open ? <ChevronUp className="w-4 h-4 text-sky-600 shrink-0" /> : <ChevronDown className="w-4 h-4 text-sky-600 shrink-0" />}
       </button>
 
       {open && (
         <div className="px-4 pb-4 pt-2 border-t border-sky-100 space-y-3 text-xs">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 xl:grid-cols-3 gap-3">
             {/* LEFT: MILK & TFI */}
             <div className="rounded-xl bg-white border border-sky-200/80 p-3 space-y-2.5">
               <div className="flex items-center justify-between gap-2">
@@ -168,6 +169,9 @@ export default function NeonateFeedGirHelper({ targetCase, onSendOrders, showToa
                 </div>
               )}
             </div>
+
+            {/* RIGHT: TPN CALCULATOR */}
+            <NeonateTpnPanel weightKg={weightKg} tfi={tfi} milk={milk} targetCase={targetCase} onSendOrders={onSendOrders} showToast={showToast} />
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">

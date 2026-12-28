@@ -16,7 +16,7 @@ export default function WardCaseCard({
   const isTrauma = item.caseType === 'trauma';
   const hasTodaySoap = Boolean((item.soap?.s || '').trim() || (item.soap?.o || '').trim() || (item.soap?.a || '').trim() || (item.soap?.p || '').trim());
   const [assessmentOpen, setAssessmentOpen] = useState(!admitted);
-  const [soapOpen, setSoapOpen] = useState(admitted && !hasTodaySoap);
+  const [soapOpen, setSoapOpen] = useState(admitted);
   const [suggestionsOpen, setSuggestionsOpen] = useState(true);
   const [taskInput, setTaskInput] = useState('');
   const [dueTime, setDueTime] = useState('');

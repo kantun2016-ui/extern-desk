@@ -417,7 +417,7 @@
   {
     "id": "ortho-shoulder-dislocation-xray",
     "ward": "ORTHO",
-    "modality": "X-ray Shoulder (True AP / Trauma Series)",
+    "modality": "Shoulder Trauma Series (AP + Transcapular Y + Axillary) + Bankart/Hill-Sachs CT (4 Views)",
     "diagnosis": "Anterior Shoulder Dislocation & Greater Tuberosity Fracture-Dislocation",
     "image": "/radiology/ortho-shoulder-dislocation-xray.webp",
     "findings": [
@@ -425,7 +425,25 @@
       "Film Views ที่ต้องสั่ง (Trauma Shoulder Series): True AP (Grashey), Scapular Y-View และ Axillary (หรือ Velpeau) View — ห้ามดู AP ท่าเดียวเพราะพลาด Posterior Dislocation (\"Lightbulb sign\") ได้!",
       "ตรวจและบันทึก Axillary nerve (Regimental badge area) + Radial pulse ทั้งก่อนและหลังดึงไหล่เข้าที่ทุกครั้ง และห้ามดึงเองหากมี Surgical neck fracture ร่วมด้วย!"
     ],
-    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf"
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/1. Trauma/Trauma radiographics.pdf & Y5/Orthopedics CU/16 Sport Injuries II.pdf (p.24, 27–28)",
+    "images": [
+      {
+        "view": "AP Shoulder X-ray — Classic Anterior Subcoracoid Dislocation",
+        "src": "/radiology/ortho-shoulder-dislocation-xray.webp"
+      },
+      {
+        "view": "AP & Transcapular Y-View — Humeral Head Anterior to Glenoid Fossa",
+        "src": "/radiology/ortho-shoulder-ap-yview-xray.webp"
+      },
+      {
+        "view": "Axillary Lateral View — Definitive Anterior vs Posterior Position & Bony Bankart",
+        "src": "/radiology/ortho-shoulder-axillary-xray.webp"
+      },
+      {
+        "view": "Bankart Anteroinferior Labral Tear & Axial CT Hill-Sachs Impaction Defect",
+        "src": "/radiology/ortho-shoulder-bankart-hillsachs-mri.webp"
+      }
+    ]
   },
   {
     "id": "ortho-scaphoid-fracture-xray",
@@ -1998,5 +2016,137 @@
         "src": "/radiology/med-vf-degeneration-ekg.webp"
       }
     ]
+  },
+  {
+    "id": "obgyn-iota-simple-rules-ovarian-mass-us",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound (TVUS/TAS) + Color Flow Doppler — IOTA Simple Rules (2 Views)",
+    "diagnosis": "Adnexal / Ovarian Mass Risk Stratification — IOTA Simple Rules (B-Rules vs M-Rules) & Uterine Fibroid vs Cystic Mass",
+    "image": "/radiology/obgyn-iota-simple-rules-us.webp",
+    "findings": [
+      "**IOTA Simple Rules — แยก Benign (B1–B5) vs Malignant (M1–M5) (ภาพที่ 1 — Cutoff เข้มงวด!)**: **Benign (B-rules)**: B1 Unilocular, B2 Solid component **< 7 mm**, B3 Acoustic shadows, B4 Smooth multilocular **< 100 mm (< 10 cm)**, B5 No blood flow (Color score 1) — **Malignant (M-rules)**: M1 Irregular solid tumor, M2 **Ascites**, M3 **>= 4 Papillary structures**, M4 Irregular multilocular-solid **>= 100 mm (>= 10 cm)**, M5 Very strong Color Doppler flow (Color score 4)! (เข้าเฉพาะ B = Benign, เข้าเฉพาะ M = Malignant -> ส่ง **CA-125, HE4/ROMA, CTWA & Gyn-Onco**; **RMI Cutoff > 200** เสี่ยงมะเร็งสูง!)",
+      "**แยกตำแหน่งต้นกำเนิด Uterine Fibroid vs Cystic Adnexal Mass (ภาพที่ 2)**: **Uterine Leiomyoma (Fibroid)** เป็นก้อนทึบ (Hypoechoic well-circumscribed solid mass) ต่อเนื่องกับชั้น Myometrium ร่วมกับ **Edge/Posterior Acoustic Shadowing** ต่างจาก Cystic adnexal mass ที่มีผนังบางและ **Posterior Acoustic Enhancement**!",
+      "**กฎเหล็กในหญิงวัยเจริญพันธุ์**: ต้องส่ง **Urine Pregnancy Test (UPT)** ทุกรายก่อนเสมอเพื่อ Rule out Ectopic / Pregnancy-related mass!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (Pichamon Sukkasame, MD; p.10, 12, 14)",
+    "images": [
+      {
+        "view": "IOTA Simple Rules Atlas — B1–B5 (Benign) vs M1–M5 (Malignant) US & Color Doppler",
+        "src": "/radiology/obgyn-iota-simple-rules-us.webp"
+      },
+      {
+        "view": "Grayscale Pelvic US — Solid Uterine Fibroid (Leiomyoma) vs Cystic Adnexal Mass",
+        "src": "/radiology/obgyn-pelvic-mass-color-doppler.webp"
+      }
+    ]
+  },
+  {
+    "id": "obgyn-theca-lutein-cysts-us",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound (Transabdominal / Transvaginal)",
+    "diagnosis": "Bilateral Theca Lutein Cysts (Hyperreactio Luteinalis) — 'Spoke-Wheel' Multilocular Ovaries",
+    "image": "/radiology/obgyn-theca-lutein-cysts-mri.webp",
+    "findings": [
+      "**Classic 'Spoke-Wheel' Appearance**: รังไข่โตทั้งสองข้างแบบสมมาตร (**Bilateral Large Multilocular Thin-Walled Cysts**) ผนังกั้นบางเรียบไม่มี Solid nodule หรือ Papillary projection — เกิดจากการกระตุ้นของ **ระดับ β-hCG ที่สูงมากผิดปกติ** (พบใน **Molar Pregnancy [15–30%]**, **Choriocarcinoma / GTN**, **Multiple Gestation**, หรือ **OHSS**!)",
+      "**การดูแลสำคัญ (DO NOT OPERATE!)**: เป็น Non-neoplastic functional cyst ที่ **จะยุบหายเองภายใน 2–4 เดือนหลังระดับ β-hCG ลดลง!** ห้ามผ่าตัดเอาออกโดยไม่จำเป็น ยกเว้นเกิดภาวะแทรกซ้อนฉุกเฉิน เช่น **Ovarian Torsion** หรือ **Rupture with Hemoperitoneum**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (p.27)"
+  },
+  {
+    "id": "obgyn-hemorrhagic-corpus-luteum-cyst-us",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS)",
+    "diagnosis": "Hemorrhagic Corpus Luteum Cyst — 'Fishnet / Lace-Like' Reticular Pattern",
+    "image": "/radiology/obgyn-corpus-luteum-cyst-us.webp",
+    "findings": [
+      "**Pathognomonic 'Fishnet / Spiderweb / Lace-Like' Pattern**: ถุงน้ำรังไข่ผนังหนาเล็กน้อย ภายในมีเส้นใยไฟบรินสานเป็นร่างแหละเอียด (**Fine Reticular Fibrin Strands**) หรือก้อนเลือดแข็งขอบเว้า (**Retracting Clot**) ที่ **ไม่มีหลอดเลือดภายในก้อน (Avascular on Color Doppler!)** แต่รอบผนังถุงน้ำมักเห็น **'Ring of Fire' Peripheral Hypervascularity** (ต้องส่ง **UPT** เพื่อแยกจาก Ectopic Pregnancy เสมอ!)",
+      "**Follow-Up & Surgical Cutoff**: มักเกิดในหญิงวัยเจริญพันธุ์ช่วง **Luteal phase (Day 20–26)** — หาก Hemodynamically stable และขนาด **< 5 cm** มักสลายเองใน **6–8 สัปดาห์** (ไม่ต้องผ่าตัด!); แต่หากแตกมี **Massive Hemoperitoneum / Unstable** -> **Emergency Laparoscopy / Cystectomy!**"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (p.26)"
+  },
+  {
+    "id": "obgyn-hematocolpos-us",
+    "ward": "OBGYN",
+    "modality": "Sagittal Transabdominal Pelvic Ultrasound",
+    "diagnosis": "Hematocolpos (Imperforate Hymen / Distal Vaginal Obstruction)",
+    "image": "/radiology/obgyn-hematocolpos-us.webp",
+    "findings": [
+      "**Sagittal Pelvic Ultrasound**: พบโพรงช่องคลอด (**HEMATOCOLPOS**) พองขยายขนาดใหญ่อยู่ด้านหลังกระเพาะปัสสาวะ (**U.B.**) ภายในบรรจุของเหลวขุ่นระดับต่ำสม่ำเสมอ (**Homogeneous Low-Level Internal Echoes** = เลือดประจำเดือนเก่าคั่งค้าง!) และดันมดลูก (**UT**) ขึ้นด้านบน (อาจมี **Hematometra** ร่วมด้วย)",
+      "**คลินิก & ความเสี่ยงสำคัญ**: เด็กหญิงวัยรุ่นมาด้วย **Primary Amenorrhea + ปวดท้องน้อยเป็นรอบทุกเดือน (Cyclic Pelvic Pain)** หรือ **Acute Urinary Retention** — ตรวจร่างกายพบ **Bulging Bluish Imperforate Hymen** -> รักษาด้วย **Cruciate Hymenotomy** (ความเสี่ยงระยะยาวหากวินิจฉัยช้า: **Retrograde Menstruation -> Endometriosis!**)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (p.21)"
+  },
+  {
+    "id": "ortho-ac-joint-dislocation-rockwood-xray",
+    "ward": "ORTHO",
+    "modality": "Shoulder AP + Weighted Stress X-ray + Rockwood I–VI Classification (3 Views)",
+    "diagnosis": "Acromioclavicular (AC) Joint Dislocation — Rockwood I–VI & Stress X-ray Cutoffs",
+    "image": "/radiology/ortho-ac-dislocation-ap-xray.webp",
+    "findings": [
+      "**Plain AP Shoulder X-ray (ภาพที่ 1 — Cutoffs มาตรฐาน!)**: ประเมิน **(1) AC Joint Space** (ปกติ 1–3 mm) และ **(2) Coracoclavicular (CC) Distance** (ปกติ **11–13 mm** — เทียบกับข้างปกติ! หากปลายกระดูกไหปลาร้าลอยสูงขึ้นและ CC distance กว้างขึ้น **25–100%** = **Rockwood Type III**; กว้าง **100–300%** = **Type V!**)",
+      "**Bilateral Weighted Stress X-ray (ภาพที่ 2 — ถือน้ำหนักข้างละ 5 kg)**: ใช้แยก **Type II** (AC ligament ขาดอย่างเดียว, CC ปกติ) ออกจาก **Type III** (AC + CC ligaments ขาดทั้งคู่ — เมื่อถ่วงน้ำหนักปลาย Clavicle จะลอยสูงขึ้น **> 50% เทียบข้างปกติ**!)",
+      "**Rockwood Classification I–VI & Surgical Indications (ภาพที่ 3)**: **Type I–II** -> Conservative (Arm sling 1–2 wk), **Type III** -> Conservative เป็นหลัก (พิจารณาผ่าตัดใน **Overhead athlete / Heavy laborer**), **Type IV (Posterior displacement — ยืนยันด้วย Axillary View!)**, **Type V (> 100–300% superior)**, และ **Type VI (Inferior/Subcoracoid)** -> **Surgical Reduction & CC Fixation!**"
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (Asst. Prof. Thanathep Tanpowpong, MD; p.14–21)",
+    "images": [
+      {
+        "view": "AP Shoulder X-ray — Distal Clavicle Elevation & Widened AC/CC Joint Space",
+        "src": "/radiology/ortho-ac-dislocation-ap-xray.webp"
+      },
+      {
+        "view": "5 kg Weighted Stress X-ray — Differentiating Rockwood Type II vs Type III (> 50% Elevation)",
+        "src": "/radiology/ortho-ac-stress-xray.webp"
+      },
+      {
+        "view": "Rockwood Classification Diagram (Type I–VI) & Axillary View Rule for Type IV",
+        "src": "/radiology/ortho-ac-rockwood-diagram.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-acl-segond-pcl-avulsion-xray-ct",
+    "ward": "ORTHO",
+    "modality": "AP Knee X-ray + Sagittal CT & Post-ORIF X-ray (2 Views)",
+    "diagnosis": "ACL Tear ('Segond Fracture') & PCL Tibial Avulsion Fracture",
+    "image": "/radiology/ortho-acl-segond-fx-xray.webp",
+    "findings": [
+      "**'Segond Fracture' on AP Knee X-ray (ภาพที่ 1 — Pathognomonic ACL Tear!)**: ชิ้นกระดูกเล็กหลุดลอกแนวตั้งบริเวณ **Lateral Tibial Plateau** (Anterolateral capsular avulsion) — มีความสัมพันธ์กับ **Complete ACL Tear สูงถึง 75–100%!** (และ Meniscal tear ร่วม ~60–70%! -> ส่ง **MRI Knee** วางแผน **ACL Reconstruction**!)",
+      "**PCL Tibial Avulsion Fracture — Sagittal CT & Post-ORIF Fixation (ภาพที่ 2)**: เกิดจากแรงกระแทกหน้าแข้งด้านหน้าขณะงอเข่า (**Dashboard Injury**) ทำให้กระดูกจุดเกาะ PCL ด้านหลัง Tibia หลุดออก (**Avulsion fracture เทียบเท่า Complete ligament tear!**) — **Surgical Indication**: Displaced bony avulsion -> **ORIF with Lag Screws** (ได้ผลดีกว่าการผ่าตัดสร้างเอ็นใหม่!)"
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (p.38–45)",
+    "images": [
+      {
+        "view": "AP Knee X-ray — Pathognomonic 'Segond Fracture' (Lateral Tibial Avulsion -> ACL Tear)",
+        "src": "/radiology/ortho-acl-segond-fx-xray.webp"
+      },
+      {
+        "view": "Sagittal CT & Post-ORIF Lateral X-ray — Displaced PCL Tibial Avulsion Screw Fixation",
+        "src": "/radiology/ortho-pcl-tibial-avulsion-ct-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-meniscus-tear-mri",
+    "ward": "ORTHO",
+    "modality": "Sagittal T2-Weighted Knee MRI",
+    "diagnosis": "Meniscal Tear (Posterior Horn of Medial Meniscus) & Locking Indication",
+    "image": "/radiology/ortho-meniscus-tear-sagittal-mri.webp",
+    "findings": [
+      "**Sagittal T2-Weighted MRI — Grade 3 Meniscal Tear Cutoff**: ปกติ Meniscus เป็นสามเหลี่ยมสีดำสนิท (Low signal) — วินิจฉัย **Complete / Grade 3 Tear** เมื่อพบเส้นสีขาว (**Hyperintense Joint Fluid Signal**) แทรกทะลุผิวข้อต่อด้านบนหรือด้านล่างของ Meniscus (ในภาพคือ **Horizontal Tear of Posterior Horn of Medial Meniscus**; หากเป็น **Bucket-Handle Tear** จะเห็น **'Double PCL Sign'** ใน Intercondylar notch!)",
+      "**คลินิก & Surgical Indications**: ปวดแนว Joint line, เข่าบวมช้า (6–12 ชม. ต่างจาก ACL ที่บวมทันทีใน 2 ชม.), **McMurray / Apley Positive**, และ **True Mechanical Locking (เหยียดเข่าสุดไม่ได้ ติดที่งอ 20–30°)** -> **True Locked Knee = Urgent Arthroscopic Meniscal Repair (Red-Red peripheral zone) หรือ Partial Meniscectomy!**"
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (p.49–54)"
+  },
+  {
+    "id": "ortho-knee-dislocation-subluxation-xray",
+    "ward": "ORTHO",
+    "modality": "Knee X-ray (AP + Lateral — Subluxation vs Complete Dislocation)",
+    "diagnosis": "Tibiofemoral Knee Subluxation & Complete Dislocation — Popliteal Artery Emergency!",
+    "image": "/radiology/ortho-knee-dislocation-subluxation-xray.webp",
+    "findings": [
+      "**AP & Lateral Knee X-ray**: แสดงความแตกต่างระหว่าง **Joint Subluxation** (ผิวข้อหลุดเคลื่อนบางส่วน — ซ้าย) กับ **Complete Tibiofemoral Knee Dislocation** (ผิวข้อหลุดแยกออกจากกันโดยสิ้นเชิง — ขวา; มักเกิด **Multiligamentous Injury >= 2–3 เอ็น [ACL + PCL ± MCL/LCL]**)",
+      "**LIMB-THREATENING VASCULAR EMERGENCY (ห้ามพลาด!)**: อุบัติการณ์ **Popliteal Artery Injury สูงถึง 15–30%** (แม้เข่าจะหลุดแล้วเด้งเข้าเองก่อนมาถึง ER!) และ **Common Peroneal Nerve Injury (~25%)** -> **Immediate Closed Reduction + ตรวจ Pedal Pulses & ABI ทันที!** หาก **ABI < 0.9** หรือคลำชีพจรไม่ได้ -> **CT Angiography (CTA) + Consult Vascular Surgery STAT (Revascularization ภายใน 6–8 ชม.เพื่อป้องกัน Amputation!)**"
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (p.9–10)"
   }
 ]

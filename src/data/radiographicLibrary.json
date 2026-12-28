@@ -377,7 +377,7 @@
   {
     "id": "ortho-osteosarcoma-xray",
     "ward": "ORTHO",
-    "modality": "X-ray Long Bone (Distal Femur)",
+    "modality": "Plain X-ray (AP + Lateral) + MRI (Coronal/Axial) (3 Views)",
     "diagnosis": "Osteosarcoma (\"Sunburst\" Periosteal Reaction & Codman's Triangle)",
     "image": "/radiology/ortho-osteosarcoma-xray.webp",
     "findings": [
@@ -385,7 +385,21 @@
       "Aggressive Periosteal Reaction: พบ \"Sunburst / Sunray\" spiculated periosteal reaction (กระดูกงอกตั้งฉากคล้ายรัศมีดวงอาทิตย์) และ \"Codman's triangle\" (มุมยกตัวของเยื่อหุ้มกระดูกที่ถูกก้อนมะเร็งดันทะลุ)",
       "เป็น Primary malignant bone tumor ที่พบบ่อยที่สุดในเด็กและวัยรุ่น (ปวดกระดูกเรื้อรังโดยเฉพาะตอนกลางคืน) — ห้าม Biopsy นอกแผนก Ortho Oncology! ส่ง MRI whole bone + CT Chest staging"
     ],
-    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/6. Onco/Neoplasm of bone.pdf"
+    "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/6. Onco/Neoplasm of bone.pdf",
+    "images": [
+      {
+        "view": "Plain X-ray — Classic 'Sunburst' Periosteal Reaction & Codman Triangle",
+        "src": "/radiology/ortho-osteosarcoma-xray.webp"
+      },
+      {
+        "view": "Distal Femur AP & Lateral — Dense Cloud-Like Osteoid Matrix (Metaphyseal)",
+        "src": "/radiology/ortho-osteosarcoma-femur-ap-lat.webp"
+      },
+      {
+        "view": "Coronal & Axial MRI — Intramedullary Skip Lesion & Soft-Tissue Mass Extent",
+        "src": "/radiology/ortho-osteosarcoma-mri-skip.webp"
+      }
+    ]
   },
   {
     "id": "med-aortic-imh-cta",
@@ -1649,6 +1663,340 @@
         "src": "/radiology/ortho-scoliosis-risser-pelvis-xray.webp"
       }
     ]
+  },
+  {
+    "id": "neonate-hps-single-bubble-us",
+    "ward": "NEONATE",
+    "modality": "Abdominal X-ray + Pyloric Ultrasound / UGI (2 Views)",
+    "diagnosis": "Infantile Hypertrophic Pyloric Stenosis (HPS) — 'Single Bubble Sign' & Pyloric US Cutoffs",
+    "image": "/radiology/neo-hps-pyloric-us.webp",
+    "findings": [
+      "**Pyloric Ultrasound — Gold Standard (~100% Sensitivity/Specificity — ภาพที่ 1, Cutoff เข้มงวด!)**: พบ **Target / Doughnut Sign** (Transverse) และ **Elongated Pyloric Canal / Cervix Sign** (Longitudinal) — **Diagnostic Cutoffs**: **Pyloric Muscle Thickness >= 3–4 mm** (ปกติ < 3–4 mm) และ **Pyloric Canal Length >= 15–16 mm** (ปกติ < 15–16 mm)! (บน UGI พบ **String Sign / Double-Track / Shoulder Sign**)",
+      "**Plain Abdominal X-ray (ภาพที่ 2)**: พบ **'Single Bubble Sign'** — กระเพาะอาหารพองลมขนาดใหญ่ (Marked gastric distension) ร่วมกับแก๊สในลำไส้ส่วนปลายน้อยลง",
+      "**คลินิก & การรักษาฉุกเฉิน**: ทารกอายุ **2–8 สัปดาห์** อาเจียนพุ่งไม่ปนน้ำดี (**Non-bilious projectile vomiting**), คลำได้ก้อน Olive-shaped mass ใต้ลิ้นปี่, Lab เด่น **Hypochloremic Hypokalemic Metabolic Alkalosis** -> **ห้ามรีบผ่าตัดก่อนแก้สมดุลน้ำ-เกลือแร่! (Not a surgical emergency)** ให้ NPO + IV 0.9% NaCl / 5%D/N/2 + KCl หลังปัสสาวะออกดี แล้วจึงทำ **Ramstedt Pyloromyotomy**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/LECTURE-Neonatal Gut Obstuction.pdf (Kannamon Waitayagitgumjon, MD — FRCST; p.11–13)",
+    "images": [
+      {
+        "view": "Pyloric US (Target/Elongated Canal >= 4 mm / >= 16 mm) & UGI String Sign",
+        "src": "/radiology/neo-hps-pyloric-us.webp"
+      },
+      {
+        "view": "Plain Abdominal X-ray — 'Single Bubble Sign' (Gastric Distension)",
+        "src": "/radiology/neo-hps-single-bubble-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "neonate-duodenal-atresia-double-bubble",
+    "ward": "NEONATE",
+    "modality": "Prenatal Fetal US + Upright Abdominal X-ray + Upper GI (3 Views)",
+    "diagnosis": "Duodenal Atresia & Stenosis — Classic 'Double Bubble Sign'",
+    "image": "/radiology/neo-duodenal-atresia-double-bubble-xray.webp",
+    "findings": [
+      "**Supine & Upright Abdominal X-ray (ภาพที่ 1)**: พบ **'Double Bubble Sign'** ชัดเจน (2 ฟองอากาศที่มี Air-fluid level ในท่า Upright = **Stomach [S]** ด้านซ้าย + **Dilated Proximal Duodenum [D]** ด้านขวา) ร่วมกับ **NO Distal Bowel Gas** (หากมีแก๊สส่วนปลายเล็กน้อยต้องคิดถึง Duodenal stenosis/web หรือ **Malrotation with Midgut Volvulus** -> ส่ง UGI STAT!)",
+      "**Prenatal Fetal Ultrasound (ภาพที่ 2)**: ตรวจพบ **Antenatal Double Bubble** (Stomach + Dilated Duodenum) ร่วมกับ **Maternal Polyhydramnios** ตั้งแต่ในครรภ์!",
+      "**Upper GI Study (ภาพที่ 3)**: ใช้แยก **Partial Duodenal Obstruction / 'Wind-Sock' Web** ออกจาก **Midgut Volvulus** — ความสัมพันธ์สำคัญ: **~30% พบร่วมกับ Down Syndrome (Trisomy 21)** และ **VACTERL / CHD** -> ให้ NPO + OG decompression + IV fluid + Echo ก่อนผ่าตัด **Duodenoduodenostomy (Kimura Diamond-Shaped)**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/LECTURE-Neonatal Gut Obstuction.pdf (p.16, 18–19)",
+    "images": [
+      {
+        "view": "Supine & Upright Abdominal X-ray — Classic 'Double Bubble Sign' (No Distal Gas)",
+        "src": "/radiology/neo-duodenal-atresia-double-bubble-xray.webp"
+      },
+      {
+        "view": "Prenatal Fetal Ultrasound — Antenatal Double Bubble (Stomach + Duodenum)",
+        "src": "/radiology/neo-duodenal-atresia-fetal-us.webp"
+      },
+      {
+        "view": "Upper GI Contrast Study — Dilated Duodenal Bulb / 'Wind-Sock' Web",
+        "src": "/radiology/neo-duodenal-atresia-ugi.webp"
+      }
+    ]
+  },
+  {
+    "id": "neonate-jejunoileal-atresia-xray-enema",
+    "ward": "NEONATE",
+    "modality": "Abdominal X-ray + Prone Cross-Table Lateral + Contrast Enema (3 Views)",
+    "diagnosis": "Jejuno-Ileal Atresia — 'Triple Bubble / Multiple Dilated Loops' & Unused 'Microcolon'",
+    "image": "/radiology/neo-jejunoileal-atresia-xray.webp",
+    "findings": [
+      "**Plain Abdominal X-ray — Jejunal vs Ileal Atresia (ภาพที่ 1)**: **Jejunal Atresia** พบ **'Triple Bubble' / Few Dilated Bowel Loops** (ซ้าย) ส่วน **Ileal Atresia** พบ **Multiple Dilated Small Bowel Loops** + Air-fluid levels เต็มท้องและไม่มีแก๊สใน Rectum (ขวา)",
+      "**Prone Lateral Cross-Table Film (ภาพที่ 2)**: ถ่ายท่านอนคว่ำยิงแสงด้านข้างเพื่อยืนยันว่า **ไม่มีแก๊สลงมาถึง Rectum (Absent Rectal Gas)** แยกภาวะอุดตันสมบูรณ์ (Complete low gut obstruction)!",
+      "**Contrast Enema — 'Microcolon' (ภาพที่ 3)**: ลำไส้ใหญ่ทั้งเส้นมีขนาดเล็กจิ๋วจากการไม่เคยมีขี้เทาไหลผ่าน (**Unused / Disuse Microcolon** — พบใน **Ileal Atresia** และ **Meconium Ileus**; ต่างจาก Hirschsprung ที่ลำไส้ใหญ่ส่วนต้นโป่งโต!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/LECTURE-Neonatal Gut Obstuction.pdf (p.26–28)",
+    "images": [
+      {
+        "view": "Abdominal X-ray — Jejunal (Few Loops) vs Ileal Atresia (Multiple Loops)",
+        "src": "/radiology/neo-jejunoileal-atresia-xray.webp"
+      },
+      {
+        "view": "Prone Lateral Cross-Table X-ray — Absent Rectal Gas Confirmation",
+        "src": "/radiology/neo-jejunoileal-prone-crosstable.webp"
+      },
+      {
+        "view": "Contrast Enema — Classic Disuse 'Microcolon' (Ileal Atresia)",
+        "src": "/radiology/neo-jejunoileal-microcolon-enema.webp"
+      }
+    ]
+  },
+  {
+    "id": "neonate-hirschsprung-xray-barium-enema",
+    "ward": "NEONATE",
+    "modality": "Abdominal X-ray + Unprepared Contrast Enema (2 Views)",
+    "diagnosis": "Hirschsprung’s Disease — Low Gut Obstruction & Funnel-Shaped 'Transition Zone'",
+    "image": "/radiology/neo-hirschsprung-transition-enema.webp",
+    "findings": [
+      "**Unprepared Contrast Enema — Classic Signs (ภาพที่ 1 — Cutoff วินิจฉัย!)**: (1) **Funnel-Shaped 'Transition Zone'** รอยต่อระหว่าง Aganglionic distal segment ที่ตีบแคบกับ Proximal normal colon ที่โป่งพอง (80% อยู่ที่ **Rectosigmoid!**), (2) **Reversed Rectosigmoid Ratio < 1.0** (ปกติ Rectum กว้างกว่า Sigmoid > 1.0!), (3) **Saw-Tooth Irregularity** (บ่งชี้ **HAEC / Enterocolitis!**), และ (4) **Retained Barium ที่ 24 ชั่วโมง**",
+      "**Plain Abdominal X-ray (ภาพที่ 2)**: พบ **Low Gut Obstruction** — ลำไส้ใหญ่โป่งลมกว้างมาก (Colonic dilatation มากกว่า Small bowel) ร่วมกับไม่มีแก๊สใน Rectum",
+      "**Red Flag & Gold Standard**: สงสัยทันทีในทารกที่ **ไม่ถ่ายขี้เทาภายใน 24–48 ชม.แรกหลังเกิด!** (หลัง PR อาจมี Explosive stool/gas!) ยืนยันวินิจฉัยด้วย **Rectal Suction Biopsy (Gold Standard — Absent ganglion cells + Hypertrophied nerve trunks)**; หากมีไข้/ท้องอืด/ถ่ายเหลวเหม็น = **Hirschsprung-Associated Enterocolitis (HAEC)** -> **Rectal Irrigation + IV Fluid + Broad-Spectrum ATB + Metronidazole STAT!**"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/LECTURE-Neonatal Gut Obstuction.pdf (p.34–37)",
+    "images": [
+      {
+        "view": "Contrast Enema — Classic 'Transition Zone' (Rectosigmoid Ratio < 1.0)",
+        "src": "/radiology/neo-hirschsprung-transition-enema.webp"
+      },
+      {
+        "view": "Plain Abdominal X-ray — Marked Colonic Dilatation (Low Gut Obstruction)",
+        "src": "/radiology/neo-hirschsprung-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "neonate-meconium-plug-syndrome-enema",
+    "ward": "NEONATE",
+    "modality": "Abdominal X-ray + Water-Soluble Contrast Enema (2 Views)",
+    "diagnosis": "Meconium Plug Syndrome (Small Left Colon) — Intraluminal Filling Defects on Enema",
+    "image": "/radiology/neo-meconium-plug-enema.webp",
+    "findings": [
+      "**Water-Soluble Contrast Enema (ภาพที่ 1 — ทั้งวินิจฉัยและรักษา!)**: พบ **Multiple Intraluminal Filling Defects (ก้อนขี้เทาเหนียวอุดตัน)** ตลอดแนวลำไส้ใหญ่ (โดยเฉพาะ Descending/Sigmoid colon ที่แคบกว่าปกติ — **Small Left Colon Syndrome** สัมพันธ์กับ **Infant of Diabetic Mother [IDM]** และมารดาได้ **MgSO4**!) ซึ่งการสวนสารทึบรังสีละลายน้ำช่วยหล่อลื่นและขับก้อนขี้เทาออกได้ทันที!",
+      "**Plain Abdominal X-ray (ภาพที่ 2)**: ลักษณะ Low gut obstruction (Multiple dilated bowel loops) คล้าย Hirschsprung's disease มาก",
+      "**ข้อควรระวังสำคัญ**: แม้ส่วนใหญ่หายขาดหลังขับขี้เทาออก แต่อย่าลืมติดตามอาการเพื่อ **Rule Out Hirschsprung’s Disease (~10–15%)** และ **Cystic Fibrosis** หากยังมีอาการท้องอืดหรือถ่ายช้าซ้ำ!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/LECTURE-Neonatal Gut Obstuction.pdf (p.40)",
+    "images": [
+      {
+        "view": "Water-Soluble Contrast Enema — Intraluminal Meconium Plug Filling Defects",
+        "src": "/radiology/neo-meconium-plug-enema.webp"
+      },
+      {
+        "view": "Plain Abdominal X-ray — Low Gut Obstruction Mimicking Hirschsprung",
+        "src": "/radiology/neo-meconium-plug-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-osteochondroma-xray-mri",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray + CT + Axial MRI Cartilage Cap (2 Views)",
+    "diagnosis": "Osteochondroma (Osteocartilaginous Exostosis) — Corticomedullary Continuity & Malignant Cartilage Cap Cutoff",
+    "image": "/radiology/ortho-osteochondroma-xray.webp",
+    "findings": [
+      "**Plain X-ray & CT — Pathognomonic 'Corticomedullary Continuity' (ภาพที่ 1)**: ก้อนกระดูกงอก (Sessile หรือ Pedunculated) บริเวณ Metaphysis ที่ **ชี้หนีออกจากข้อต่อ (Pointing away from the joint)** โดยมี **ชั้น Cortex และ Medullary canal ต่อเนื่องเป็นเนื้อเดียวกับกระดูกแม่**! (หากไม่ต่อเนื่อง = ไม่ใช่ Osteochondroma!)",
+      "**Axial T2/STIR MRI — Cartilage Cap Thickness Cutoff (ภาพที่ 2 — เกณฑ์สงสัยมะเร็ง!)**: วัดความหนาของหมวกกระดูกอ่อน (T2-hyperintense) ตั้งฉากกับแกนกระดูก — **Cutoff สงสัย Secondary Chondrosarcoma**: **Adults > 1.5–2.0 cm** หรือ **Children > 3.0 cm**, หรือก้อนยังคงโตขึ้น/ปวดใหม่หลังกระดูกหยุดโต (Skeletal maturity)!",
+      "**ความเสี่ยง**: Solitary osteochondroma กลายเป็นมะเร็ง `< 1%` แต่ใน **Multiple Hereditary Exostoses (MHE)** เพิ่มความเสี่ยงเป็น **~3–5% (ถึง 10%)** -> เฝ้าระวังและส่ง **MRI + Ortho Oncology**!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Neoplasm of bone.pdf (p.11–12)",
+    "images": [
+      {
+        "view": "Plain X-ray & CT — Pathognomonic Corticomedullary Continuity",
+        "src": "/radiology/ortho-osteochondroma-xray.webp"
+      },
+      {
+        "view": "Axial MRI — Cartilage Cap Measurement (Malignant Cutoff > 2 cm Adult / > 3 cm Child)",
+        "src": "/radiology/ortho-osteochondroma-mri-cap.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-lodwick-bone-lesion-grading",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray Pattern Atlas — Lodwick Margins & Tumor Matrix (2 Views)",
+    "diagnosis": "Bone Tumor Radiographic Approach — Lodwick Margin Grading (IA–III) & Matrix Classification",
+    "image": "/radiology/ortho-lodwick-margins-xray.webp",
+    "findings": [
+      "**Zone of Transition — Modified Lodwick Grading (ภาพที่ 1 — ทำนายความดุร้าย!)**: **Grade IA** (Geographic + Sclerotic rim -> **94% Benign!** เช่น NOF, Simple bone cyst), **Grade IB** (Sharp margin ไม่มี Sclerotic rim -> เช่น GCT, Enchondroma), **Grade II** (Indeterminate / Partial ill-defined -> **46% Malignant**), **Grade III (Non-geographic: Moth-eaten & Permeative)** ขอบพร่ากลืนหายไปในเนื้อกระดูก -> **> 90% Malignant / Aggressive!** (เช่น Osteosarcoma, Ewing sarcoma, Lymphoma, Osteomyelitis!)",
+      "**Tumor Matrix Identification (ภาพที่ 2)**: (1) **Osteoid Matrix**: ขาวขุ่นคล้ายก้อนเมฆ (**Fluffy / Cloud-like / Ivory** -> **Osteosarcoma**), (2) **Chondroid Matrix**: หินปูนรูปวงแหวน/โค้งคล้ายข้าวโพดคั่ว (**Rings-and-Arcs / Popcorn / Stippled** -> **Enchondroma / Chondrosarcoma**), (3) **Fibrous Matrix**: ขุ่นฝ้าสม่ำเสมอ (**Ground-Glass** -> **Fibrous Dysplasia**)",
+      "**กฎเหล็กก่อน Biopsy**: ห้ามทำ Biopsy เองในโรงพยาบาลชุมชนหากสงสัย Primary Bone Sarcoma -> ส่งต่อ **Orthopaedic Oncologist** วางแผนแนว Biopsy ให้อยู่ในแนวผ่าตัด (Limb-salvage) + **MRI Whole Bone** ก่อน Biopsy เสมอ!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Neoplasm of bone.pdf (p.4)",
+    "images": [
+      {
+        "view": "Modified Lodwick Grading — Geographic (IA/IB) vs Indeterminate (II) vs Moth-Eaten/Permeative (III)",
+        "src": "/radiology/ortho-lodwick-margins-xray.webp"
+      },
+      {
+        "view": "Tumor Matrix Patterns — Osteoid (Cloud-Like) vs Chondroid (Rings-and-Arcs) vs Fibrous (Ground-Glass)",
+        "src": "/radiology/ortho-periosteal-reactions-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-lipoma-mri",
+    "ward": "ORTHO",
+    "modality": "Axial MRI (T1-Weighted & Fat-Suppressed T2/STIR)",
+    "diagnosis": "Soft-Tissue Lipoma vs Atypical Lipomatous Tumor (ALT / Well-Differentiated Liposarcoma)",
+    "image": "/radiology/ortho-lipoma-t1-mri.webp",
+    "findings": [
+      "**MRI — Gold Standard สำหรับก้อนเนื้อเยื่ออ่อน**: **Benign Lipoma** มีสัญญาณ **Isointense กับชั้นไขมันใต้ผิวหนังในทุก Sequence** — สว่างจ้าบน **T1-Weighted** และดับมืดสนิทสม่ำเสมอบน **Fat-Suppressed (STIR / T2-FS)** ไม่มีก้อนเนื้อตัน (Non-adipose nodule) และผนังกั้นบาง (`< 2 mm`)",
+      "**Red Flags สงสัย Soft-Tissue Sarcoma / ALT (Cutoff ส่งต่อ Ortho Oncology!)**: (1) **ขนาด > 5 cm**, (2) **อยู่ลึกใต้ชั้น Fascia (Deep / Intramuscular)**, (3) **Thickened Septations >= 2 mm หรือ Enhanced Septa**, (4) **Non-adipose Solid Nodules / Heterogeneity**, (5) โตเร็วหรือปวด -> ห้ามทำ Excisional ('Whoops') Biopsy! ต้องส่ง **MRI with Contrast + Core Needle Biopsy** โดยทีม Oncology!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Neoplasm of bone.pdf (p.13)"
+  },
+  {
+    "id": "med-stemi-wellens-dewinter-ekg",
+    "ward": "MED",
+    "modality": "12-Lead EKG Atlas — STEMI Evolution, Anterior/Q-Wave & LAD Equivalents (5 Views)",
+    "diagnosis": "Acute STEMI, Pathologic Q-Waves & High-Risk LAD Equivalents (de Winter / Wellens Syndrome)",
+    "image": "/radiology/med-stemi-anterior-ekg.webp",
+    "findings": [
+      "**Anterior STEMI (ภาพที่ 1 — Cutoff เกณฑ์ STEMI!)**: ST Elevation ตั้งแต่ **>= 2 contiguous leads**: **V2–V3 >= 2.0 mm (ชาย >= 40 ปี) / >= 2.5 mm (ชาย < 40 ปี) / >= 1.5 mm (หญิง)** และ **>= 1.0 mm ใน Lead อื่นๆ** ร่วมกับ **Poor R-wave progression** ใน V1–V4 -> **Activate Cath Lab (Primary PCI <= 90 นาที) หรือ Thrombolysis <= 30 นาที!**",
+      "**Convex 'Tombstone' ST Elevation & Evolution (ภาพที่ 2–3)**: วิวัฒนาการ 4 ระยะ: **(A) Hyperacute Tall T** -> **(B) T-wave Inversion** -> **(C) Convex Upward ('Tombstone') ST Elevation** -> **(D) Pathologic Q-Waves**",
+      "**Pathologic Q-Wave Cutoff (ภาพที่ 4)**: กว้าง **>= 0.04 s (1 ช่องเล็ก)** หรือลึก **>= 1/3 (25–33%) ของความสูง R-wave** ใน Lead เดียวกัน (ยกเว้น aVR และ Q เดี่ยวแคบๆ ใน Lead III)",
+      "**STEMI Equivalents ที่ห้ามพลาด (ภาพที่ 5 — Proximal LAD Occlusion!)**: (1) **de Winter T-waves**: Upsloping ST depression 1–3 mm ที่ J-point ใน V1–V6 ตามด้วย **Tall Symmetrical Peaked T-waves** (+ ST elevation aVR), (2) **Wellens Syndrome**: **Biphasic T (Type A)** หรือ **Deep Symmetrical TWI (Type B)** ใน V2–V3 ช่วงหายเจ็บอก -> **ห้ามทำ Exercise Stress Test เด็ดขาด! ส่ง CAG เร่งด่วน!**"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.246, 250, 259, 266–267)",
+    "images": [
+      {
+        "view": "Anterior STEMI — Precordial ST Elevation (V1–V4) & Poor R-Wave Progression",
+        "src": "/radiology/med-stemi-anterior-ekg.webp"
+      },
+      {
+        "view": "Acute STEMI — Convex ('Tombstone') ST-Segment Elevation",
+        "src": "/radiology/med-stemi-convex-st-ekg.webp"
+      },
+      {
+        "view": "Classic 4-Stage STEMI Evolution (Hyperacute T -> TWI -> STE -> Q-Wave)",
+        "src": "/radiology/med-stemi-evolution-ekg.webp"
+      },
+      {
+        "view": "Pathologic Q-Waves (Width >= 0.04 s or Depth >= 1/3 R-Wave in I & aVF)",
+        "src": "/radiology/med-stemi-inferior-ekg.webp"
+      },
+      {
+        "view": "High-Risk Proximal LAD Equivalents — de Winter T-Waves & Wellens Syndrome",
+        "src": "/radiology/med-wellens-dewinter-ekg.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-hyperkalemia-progressive-ekg",
+    "ward": "MED",
+    "modality": "12-Lead EKG — Progressive Hyperkalemia Stages (3 Views)",
+    "diagnosis": "Hyperkalemia — Progressive EKG Changes (Peaked T -> Lost P/Wide QRS -> Sine Wave)",
+    "image": "/radiology/med-hyperk-peaked-t-ekg.webp",
+    "findings": [
+      "**Stage 1 — Tall, Narrow, Symmetrical 'Peaked / Tented' T-Waves (ภาพที่ 1; K+ ~5.5–6.5 mEq/L)**: เป็นการเปลี่ยนแปลงแรกสุด มักชัดที่สุดใน Precordial leads (V2–V4) — ฐานแคบยอดแหลมคล้ายเต็นท์ (ต่างจาก Hyperacute T ของ STEMI ที่ฐานกว้าง!)",
+      "**Stage 2 — PR Prolongation -> Flattened/Absent P-Waves + Widening QRS (ภาพที่ 2; K+ ~6.5–8.0 mEq/L)**: Atrial standstill (มองไม่เห็น P-wave) ร่วมกับ QRS กว้างขึ้นเรื่อยๆ (`> 0.12 s`)",
+      "**Stage 3 — Classic 'Sine-Wave' Pattern (ภาพที่ 3; K+ > 8.0 mEq/L — PRE-ARREST!)**: QRS กว้างจนกลืนรวมกับ T-wave เป็นคลื่นไซน์ เสี่ยง **VF / Asystole ภายในไม่กี่นาที!** -> ฉีด **10% Calcium Gluconate 10 mL IV push ช้าๆ 2–3 นาที STAT** เพื่อ Stabilize myocardium ทันที ก่อนตามด้วย RI+Glucose / Salbutamol / Loop diuretic / Emergency HD!"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.295–296)",
+    "images": [
+      {
+        "view": "Early Hyperkalemia (K+ 5.5–6.5) — Tall, Narrow, Symmetrical Peaked T-Waves",
+        "src": "/radiology/med-hyperk-peaked-t-ekg.webp"
+      },
+      {
+        "view": "Moderate-Severe Hyperkalemia (K+ 6.5–8.0) — Absent P-Waves & Widened QRS",
+        "src": "/radiology/med-hyperk-wide-qrs-ekg.webp"
+      },
+      {
+        "view": "Life-Threatening Hyperkalemia (K+ > 8.0) — Classic 'Sine-Wave' Pre-Arrest Pattern",
+        "src": "/radiology/med-hyperk-sine-wave-ekg.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-brugada-syndrome-ekg",
+    "ward": "MED",
+    "modality": "12-Lead EKG (V1–V2 Right Precordial Leads)",
+    "diagnosis": "Brugada Syndrome — Type 1 'Coved' vs Type 2 'Saddleback' ST Elevation in V1–V2",
+    "image": "/radiology/med-brugada-type1-ekg.webp",
+    "findings": [
+      "**Brugada Type 1 — Diagnostic! (ภาพซ้าย — Cutoff วินิจฉัย!)**: พบ **Coved-Type ST Elevation >= 2 mm (0.2 mV)** ใน **>= 1 Right Precordial Lead (V1 และ/หรือ V2 วางที่ 2nd–4th ICS)** ตามด้วย **Inverted T-wave** และ RBBB-like pattern (`rSr'`)!",
+      "**Brugada Type 2 — 'Saddleback' Pattern (ภาพขวา)**: ST elevation โค้งเว้าคล้ายอานม้า (`>= 2 mm` J-point, `>= 1 mm` ST) + Positive/Biphasic T-wave — ยังไม่วินิจฉัยด้วยตัวเอง ต้องตรวจ High-lead V1–V2 หรือปรึกษา EP (อาจกระตุ้นให้ Type 1 ปรากฏเมื่อ **มีไข้สูง! -> รีบลดไข้ด้วย Paracetamol ทันทีในผู้ป่วย Brugada!**)",
+      "**Red Flag ภาวะไหลตาย (SUNDS)**: โรค Sodium-channelopathy (`SCN5A`) ที่พบบ่อยในชายเอเชียตะวันออกเฉียงใต้ เสี่ยง **Polymorphic VT / VF & Sudden Cardiac Death ขณะหลับ** -> ซักประวัติ Syncope / ญาติเสียชีวิตกะทันหัน + หลีกเลี่ยงยาต้องห้าม (Class I antiarrhythmics, TCA, Propofol) + ปรึกษา Cardiologist เพื่อพิจารณา **ICD**!"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.314)"
+  },
+  {
+    "id": "med-acute-pericarditis-ekg",
+    "ward": "MED",
+    "modality": "12-Lead EKG — Acute Stage & Evolution (2 Views)",
+    "diagnosis": "Acute Pericarditis — Diffuse Concave ('Saddle-Shaped') ST Elevation & PR Depression",
+    "image": "/radiology/med-pericarditis-12lead-ekg.webp",
+    "findings": [
+      "**Diffuse Concave ST Elevation + PR Depression (ภาพที่ 1 — แยกจาก STEMI!)**: (1) **ST Elevation รูปเว้าหงาย (Concave / Smiley-face)** กระจายทั่วเกือบทุก Lead (ไม่จำกัดเฉพาะ Coronary territory เดียว!), (2) **PR-Segment Depression** ใน Lead แขนขา/หน้าอก ร่วมกับ **PR Elevation + ST Depression ใน aVR** (จำเพาะสูงมาก!), (3) **ไม่มี Reciprocal ST Depression** (ยกเว้น aVR/V1) และ **ไม่เกิด Pathologic Q-Waves**!",
+      "**Pericarditis EKG Evolution & Cutoff (ภาพที่ 2)**: ระยะที่ 1 (Diffuse STE + PR depression) -> ระยะที่ 2 (ST กลับสู่ Baseline) -> ระยะที่ 3 (Diffuse T-wave Inversion — เกิด **หลัง** ST กลับลงแล้ว ต่างจาก STEMI ที่ T คว่ำขณะ ST ยังยก!) -> ระยะที่ 4 (กลับปกติ); **ST/T Ratio ใน V6 > 0.25** ช่วยแยก Acute Pericarditis ออกจาก Benign Early Repolarization (BER)!"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.305–306)",
+    "images": [
+      {
+        "view": "12-Lead EKG — Diffuse Concave ST Elevation (I, II, aVF, V2–V6) & PR Depression",
+        "src": "/radiology/med-pericarditis-12lead-ekg.webp"
+      },
+      {
+        "view": "Pericarditis Evolution — (A) Acute Concave STE -> (B) Normalized ST with T-Wave Inversion (No Q)",
+        "src": "/radiology/med-pericarditis-evolution-ekg.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-afib-aflutter-ekg",
+    "ward": "MED",
+    "modality": "Rhythm Strip / 12-Lead EKG (2 Views)",
+    "diagnosis": "Atrial Fibrillation (AF) & Atrial Flutter — Irregularly Irregular vs 'Sawtooth' Flutter Waves",
+    "image": "/radiology/med-afib-irregular-ekg.webp",
+    "findings": [
+      "**Atrial Fibrillation (ภาพที่ 1)**: เกณฑ์วินิจฉัย 2 ข้อหลัก — **(1) Irregularly Irregular R–R Intervals** (จังหวะไม่สม่ำเสมอโดยสิ้นเชิง) และ **(2) Absent Discrete P-Waves** (แทนที่ด้วยเส้นฐานหยักถี่ละเอียด Fibrillatory f-waves; อัตรา Atrial > 350–500/min)! ประเมิน **CHA2DS2-VASc** สำหรับ Anticoagulant และ **Rate vs Rhythm Control**!",
+      "**Atrial Flutter (ภาพที่ 2)**: คลื่น **'Sawtooth' Flutter Waves (F-waves)** สม่ำเสมอชัดเจนที่สุดใน **Lead II, III, aVF** ที่อัตรา Atrial คงที่ **~300/min** (มักส่งผ่าน AV node แบบ **2:1 Block -> Ventricular Rate ~150 bpm เป๊ะ!** — จำกฎ: **Regular narrow tachycardia HR ~150 bpm ให้สงสัย Atrial Flutter 2:1 เสมอ!** การทำ Vagal/Carotid massage หรือ Adenosine จะเพิ่ม Block เป็น 3:1–5:1 จนเห็นฟันเลื่อยชัดเจน!)"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.150, 152)",
+    "images": [
+      {
+        "view": "Atrial Fibrillation — Irregularly Irregular R–R Intervals & Absent P-Waves",
+        "src": "/radiology/med-afib-irregular-ekg.webp"
+      },
+      {
+        "view": "Atrial Flutter — Classic 'Sawtooth' Flutter Waves (~300/min) Unmasked by AV Block",
+        "src": "/radiology/med-aflutter-sawtooth-ekg.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-wpw-preexcitation-ekg",
+    "ward": "MED",
+    "modality": "Rhythm Strip & Accessory Pathway Diagram",
+    "diagnosis": "Wolff-Parkinson-White (WPW) Syndrome — Short PR, 'Delta Wave' & Wide QRS",
+    "image": "/radiology/med-wpw-delta-wave-ekg.webp",
+    "findings": [
+      "**Classic WPW Triad (Cutoff ครบ 3 ข้อ!)**: (1) **Short PR Interval < 0.12 s (< 3 ช่องเล็ก)** จากการนำไฟฟ้าลัดผ่าน **Bundle of Kent** โดยไม่ชะลอที่ AV node, (2) **Slurred Initial Upstroke of QRS ('Delta Wave')**, และ (3) **Widened QRS Complex > 0.10–0.12 s**!",
+      "**LIFE-THREATENING PITFALL (ห้ามทำเด็ดขาด!)**: หากผู้ป่วย WPW มาด้วย **Pre-Excited Atrial Fibrillation** (Irregularly irregular **Wide-Complex Tachycardia** ที่ rate เร็วมาก > 200 bpm และรูปร่าง QRS เปลี่ยนไปมา) -> **ห้ามให้ AV Nodal Blockers (Adenosine, Verapamil, Diltiazem, Beta-blocker, Digoxin, Amiodarone) เด็ดขาด!** เพราะจะบีบให้กระแสไฟฟ้าไหลลง Accessory pathway เร็วขึ้นจนเกิด **Ventricular Fibrillation (VF)** -> รักษาด้วย **Synchronized Cardioversion** (ถ้า Unstable) หรือ **IV Procainamide**!"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.229)"
+  },
+  {
+    "id": "med-vt-vf-ekg",
+    "ward": "MED",
+    "modality": "Telemetry / Rhythm Strip — Lethal Ventricular Arrhythmias (2 Views)",
+    "diagnosis": "Monomorphic Ventricular Tachycardia (VT) & Ventricular Fibrillation (VF)",
+    "image": "/radiology/med-vt-monomorphic-ekg.webp",
+    "findings": [
+      "**Monomorphic Ventricular Tachycardia (ภาพที่ 1 — Cutoff!)**: **>= 3 Consecutive Wide QRS Complexes (`>= 0.12 s`)** อัตรา **120–200 bpm** รูปร่างสม่ำเสมอ — **Sustained VT = นาน >= 30 วินาที หรือทำให้ Hemodynamically Unstable**! (กฎ ER: **Wide-Complex Regular Tachycardia ให้ถือว่าเป็น VT ไว้ก่อนเสมอจนกว่าจะพิสูจน์ได้!** — เช็ก **AV dissociation, Capture/Fusion beats, Concordance**; Unstable with pulse -> **Synchronized Cardioversion 100 J**, Pulseless -> **Defibrillation + CPR!**)",
+      "**Ventricular Fibrillation — Cardiac Arrest (ภาพที่ 2)**: คลื่นไฟฟ้าขยุกขยิกไร้ระเบียบ มองไม่เห็น P, QRS หรือ T-wave ที่ชัดเจน (Shockable rhythm!) -> **High-Quality CPR + Immediate Unsynchronized Defibrillation (Biphasic 120–200 J) + Epinephrine / Amiodarone ตาม AHA 2025 ACLS Algorithm!**"
+    ],
+    "source_note": "Y5/TheHeart/EKG.pdf (The Only EKG Book You'll Ever Need 9e, Thaler; p.162–163)",
+    "images": [
+      {
+        "view": "Monomorphic Ventricular Tachycardia — Regular Wide-Complex Tachycardia (~200 bpm)",
+        "src": "/radiology/med-vt-monomorphic-ekg.webp"
+      },
+      {
+        "view": "Ventricular Tachycardia Degenerating into Chaotic Ventricular Fibrillation (VF)",
+        "src": "/radiology/med-vf-degeneration-ekg.webp"
+      }
+    ]
   }
 ]
-

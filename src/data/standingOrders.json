@@ -1521,5 +1521,57 @@
         "**ผู้ป่วยอายุ > 50–60 ปี ปวดเอวเฉียบพลันครั้งแรก + BP ต่ำ/ซีด/คลำได้ก้อนเต้นในท้อง** -> **Ruptured AAA Mimic!** ห้ามวินิจฉัยว่าเป็นนิ่วจนกว่าจะ Rule out AAA ด้วย Bedside US / CT!"
       ]
     }
+  },
+  {
+    "id": "testicular-torsion-acute-scrotum",
+    "setting": "SURG",
+    "triage_hint": "Ward / ER (SURG / Uro) — Acute Scrotum (6-Hour Golden Window!)",
+    "title": "Acute Scrotum & Testicular Torsion (TWIST Score & Emergency Orchiopexy)",
+    "subtitle": "ภาวะปวดอัณฑะเฉียบพลันและอัณฑะบิดขั้ว: นาทีทอง 6 ชม., คะแนน TWIST, ห้ามช้ารอ US หากสงสัยสูง และแยก Epididymo-orchitis",
+    "evidence_basis": "EAU Guidelines on Paediatric & Adult Urology (Acute Scrotum) + AUA Acute Scrotum Guidance + Schwartz’s Principles of Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/Common Urologic Problems for Med Student.pdf (บท Acute Scrotum — นพ.ชนธีร์ บุญยะรัตเวช)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**Golden Window <= 6 ชั่วโมง!** โอกาสรอดของอัณฑะ > 90% หากผ่าตัดคลายเกลียวภายใน 6 ชม., ลดเหลือ ~50% ที่ 12 ชม. และ < 10% หลัง 24 ชม. — **หากสงสัย Testicular Torsion สูง (TWIST >= 5) ห้ามเสียเวลารอส่ง Ultrasound ให้ Consult Urology เข้า OR Scrotal Exploration STAT!**",
+      "ประเมิน **TWIST Score (0–7 คะแนน)**: Testicular swelling (+2), Hard testis (+2), Absent cremasteric reflex (+1), Nausea/vomiting (+1), High-riding testis (+1) | **0–2 = Low risk**, **3–4 = Intermediate (ส่ง Color Doppler US ด่วน!)**, **>= 5 = High risk (เข้า OR ทันที!)**",
+      "ตรวจร่างกายจำเพาะ: **High-riding & Horizontal lie (Bell-clapper deformity)**, **Absent Cremasteric Reflex**, **Negative Prehn Sign** (ยกถุงอัณฑะแล้วไม่หายปวด — หมายเหตุ: Prehn sign ไม่แม่นยำ 100% ห้ามใช้ตัด Torsion ออกเด็ดขาด!), และตรวจแยก **Blue Dot Sign** (Torsion of appendix testis) และ **Incarcerated Inguinal Hernia / Fournier Gangrene**!"
+    ],
+    "key_labs": [
+      "Pre-op Labs ทันทีในรายสงสัย Torsion: CBC, BUN/Cr, Elyte, Coagulogram (เฉพาะเมื่อมีข้อบ่งชี้), UA (ห้ามรอผล UA ก่อนแจ้ง Urology! — แม้มี Pyuria เล็กน้อยก็ยังไม่ตัด Torsion ออก 100%)",
+      "**Color Doppler Ultrasound Scrotum STAT** (เฉพาะราย **Intermediate Risk TWIST 3–4** และต้องทำได้ทันทีไม่ชะลอ OR!): มองหา **Absent/Markedly Decreased Intratesticular Blood Flow** และ **Whirlpool Sign** ของ Spermatic cord",
+      "กรณีสงสัย **Acute Epididymo-orchitis** (Rule out Torsion แล้ว): UA + Urine C/S + NAAT สำหรับ *Chlamydia trachomatis* & *Neisseria gonorrhoeae* (ในวัยเจริญพันธุ์ < 35 ปี)"
+    ],
+    "review_highlights": [
+      "ย้ำ **ห้ามปล่อยให้การรอ Color Doppler Ultrasound มาทำให้การผ่าตัดล่าช้า** ในผู้ป่วยที่มีอาการชัดเจน (Sudden severe scrotal pain < 6–12 ชม., High-riding testis, Absent cremasteric reflex, TWIST >= 5) — ให้ **NPO + Consult Urology STAT** เพื่อผ่าตัด Exploration เป็นทั้งการวินิจฉัยและรักษา!",
+      "ตรวจสอบสูตรยาปฏิชีวนะสำหรับ **Acute Epididymo-orchitis** (หลังแยก Torsion ชัดเจนแล้ว!) ตาม CDC STI / EAU Guideline: อายุ < 35 ปี/เสี่ยง STI ใช้ **Ceftriaxone 500 mg IM single dose + Doxycycline 100 mg PO bid x 10 วัน**; อายุ > 35 ปี/เสี่ยง Enteric bacteria ใช้ **Levofloxacin 500 mg PO OD x 10 วัน** (ปรับตาม CrCl!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "บันทึก **เวลาเริ่มปวดที่แน่นอน (Exact Onset Time)** เพื่อคำนวณระยะเวลา Ischemia (Golden window 6 ชม.!)",
+        "Record V/S + Pain score q1–2h (หากมีไข้สูง + ผิวถุงอัณฑะแดงคล้ำ/มี Crepitus/ปวดรุนแรงเกินรอยโรค -> ระวัง **Fournier Gangrene!**)",
+        "หลังผ่าตัด Detorsion + **Bilateral Orchiopexy** (ต้องเย็บตรึงทั้ง 2 ข้างเสมอเพราะ Bell-clapper deformity มักเป็นสองข้าง!): ติดตามภาวะบวม/Hematoma แผลถุงอัณฑะและนัดตรวจติดตามขนาดอัณฑะ"
+      ],
+      "investigations": [
+        "**High Suspicion (TWIST >= 5 หรืออาการชัด)**: **Consult Urology STAT เพื่อ Emergency Scrotal Exploration (Detorsion + Bilateral Orchiopexy หรือ Orchiectomy หากเนื้อตายดำ)** โดยไม่ต้องรอ Ultrasound!",
+        "**Intermediate / Equivocal (TWIST 3–4)**: ส่ง **Emergency Color Doppler US Scrotum STAT** (เทียบ Intratesticular flow กับข้างปกติ + ดู Whirlpool sign) — หาก US ทำไม่ได้ทันทีหรือผลก้ำกึ่ง ให้ผ่าตัด Exploration!",
+        "UA + Urine C/S + Pre-op Labs (CBC, BUN/Cr, Elyte) ± STI NAAT (เฉพาะเมื่อวินิจฉัย Epididymo-orchitis)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** + เปิด IV Fluid (0.9% NaCl / LRS) ตั้งแต่แรกรับในผู้ป่วย Acute Scrotum ทุกรายจนกว่าจะ Rule out Testicular Torsion เรียบร้อย!",
+        "**Manual Detorsion (\"Open the Book\")**: ทำเฉพาะเมื่อต้องรอ OR นานและแพทย์ผู้ทำชำนาญเท่านั้น — หมุนอัณฑะจากด้านในออกด้านนอก (**Medial-to-Lateral** 180–360° จนปวดลดลง/อัณฑะหย่อนลง) **แต่ถึงแม้หายปวดแล้วก็ยังต้องผ่าตัด Bilateral Orchiopexy ทุกราย!**",
+        "กรณี **Epididymo-orchitis** หรือ **Torsion of Appendix Testis** (Rule out Testicular torsion แล้ว!): Scrotal elevation/support, ประคบเย็น และพักผ่อน"
+      ],
+      "medications": [
+        "**Analgesia & Antiemetic (ระหว่างเตรียม OR)**: **IV Morphine 2–4 mg** หรือ **IV Fentanyl 25–50 mcg** + **Ondansetron 4 mg IV** (คลื่นไส้อาเจียนพบบ่อยใน Torsion!)",
+        "**Pre-op Prophylaxis (เมื่อเข้า OR Scrotal Exploration)**: **Cefazolin 2 g IV** (ในเด็ก 30 mg/kg IV) ภายใน 30–60 นาทีก่อนลงมีด",
+        "**Acute Epididymo-orchitis (เฉพาะเมื่อ Rule out Torsion แล้ว!)**: กลุ่มเสี่ยง STI (< 35 ปี) -> **Ceftriaxone 500 mg IM x 1 + Doxycycline 100 mg PO bid x 10 วัน** | กลุ่ม Enteric/ผู้สูงอายุ (> 35 ปี) -> **Levofloxacin 500 mg PO OD x 10 วัน** + NSAIDs/Paracetamol ลดปวดบวม"
+      ],
+      "red_flags": [
+        "**เด็กชาย/วัยรุ่นปวดอัณฑะฉับพลัน (< 6 ชม.) หรือปวดท้องน้อย/ขาหนีบพร้อมคลื่นไส้อาเจียน** -> **ตรวจถุงอัณฑะทุกครั้งในเด็กชายที่ปวดท้องน้อย!** และแจ้ง Urology ผ่าตัดด่วน ห้ามรอจนเลย 6 ชม.!",
+        "**ถุงอัณฑะบวมแดงลามเร็ว + ปวดรุนแรงเกินรอยโรค + ไข้สูง/ช็อก + ผิวหนังดำคล้ำหรือมีลมใต้ผิวหนัง (Crepitus)** -> **Fournier Gangrene (Necrotizing Fasciitis)!** ให้ Broad-spectrum IV ATB (Meropenem/Pip-Tazo + Clindamycin + Vancomycin) + **Emergency Surgical Debridement STAT!**",
+        "**คลำได้ก้อนที่ขาหนีบลงถุงอัณฑะ ดันกลับไม่ได้ + อาเจียน/ท้องอืด** -> **Incarcerated/Strangulated Inguinal Hernia** ต้อง NPO + Consult ศัลยกรรมทันที!"
+      ]
+    }
   }
 ]

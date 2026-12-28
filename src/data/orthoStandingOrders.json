@@ -797,5 +797,106 @@
         "**Unstable SCFE (ลงน้ำหนักไม่ได้เลย)** -> ความเสี่ยง **AVN สูง 20–50%**! ห้ามให้เดิน ห้ามทำ Frog-Leg Lateral รุนแรง และ Consult Ortho เพื่อทำ In-situ pinning เร่งด่วน + ตรวจข้างตรงข้ามด้วย (พบ Bilateral SCFE ได้ 20–40%!)"
       ]
     }
+  },
+  {
+    "id": "ortho-humeral-forearm-fracture",
+    "setting": "ORTHO",
+    "triage_hint": "ORTHO — Humeral Shaft & Forearm Fractures (Monteggia / Galeazzi / Radial Nerve)",
+    "title": "Humeral Shaft & Forearm Shaft Fractures (Holstein-Lewis, Both-Bone, Monteggia & Galeazzi)",
+    "subtitle": "การส่งฟิล์มให้ติดข้อบน-ข้อล่าง (Rule of Two Joints), Radial Nerve Palsy, Radiocapitellar Line และเกณฑ์ผ่าตัด ORIF",
+    "evidence_basis": "AAOS / AO Trauma Upper Extremity Fracture Guidelines + Rockwood and Green’s Fractures in Adults 9e",
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 202... (Chaiyos Vinitpairot, MD — Hand Unit, Ortho BAH)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ตรวจและบันทึก Radial Nerve Function ก่อนและหลังดามเฝือกทุกครั้งใน Humeral Shaft Fracture!** (Wrist drop = Extensor carpi radialis, Finger MCP extension, Thumb extension/abduction และรับความรู้สึกที่ First dorsal web space — โดยเฉพาะ **Holstein-Lewis spiral fracture** ปลาย 1/3 ของ Humerus!)",
+      "**กฎเหล็กการส่งฟิล์ม Forearm (Rule of Two Joints)**: ต้องสั่ง **Forearm AP + Lateral ให้เห็นข้อศอก (Elbow) และข้อมือ (Wrist) ครบทุกครั้ง!** หากเห็น Ulna หักเดี่ยวต้องเช็กหัวกระดูก Radius หลุด (**Monteggia**); หากเห็น Radius หักเดี่ยวต้องเช็ก DRUJ หลุด (**Galeazzi**)!",
+      "เฝ้าระวัง **Forearm Compartment Syndrome (6Ps — ปวดรุนแรงเกินบาดแผล / Pain on passive finger extension!)** และตรวจ **Brachial / Radial Pulse** เสมอ!"
+    ],
+    "key_labs": [
+      "Film Humerus AP + Lateral (ติดข้อไหล่และข้อศอก) — กรณีสงสัย Intra-articular distal humerus หรือ Proximal humerus 3–4 parts ให้ส่ง **CT Scan** เพิ่มเติม",
+      "Film Forearm AP + Lateral + **Dedicated Elbow AP/Lat & Wrist AP/Lat** (ตรวจ Radiocapitellar line และ DRUJ เพื่อไม่ให้พลาด Monteggia / Galeazzi / Essex-Lopresti!)",
+      "Pre-op Labs (CBC, Coagulogram, BUN/Cr, Elyte, CXR/EKG ตามอายุ) ในรายที่เข้าเกณฑ์ผ่าตัด ORIF (ผู้ใหญ่ Forearm both-bone / Monteggia / Galeazzi เกือบทุกรายต้องผ่าตัด!)"
+    ],
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Humeral Shaft Fracture & Holstein-Lewis",
+          "details": [
+            "ตำแหน่ง: 60% เกิดที่ Middle 1/3 (Radial nerve พาดอยู่ใน Spiral groove ห่างจากข้อศอก ~8–10 cm -> เสี่ยง Radial nerve neuropraxia 10–18%!)",
+            "Holstein-Lewis Fracture: Spiral fracture บริเวณ Distal 1/3 ของ Humeral shaft ที่เสี่ยง Radial nerve ถูกหนีบในร่องกระดูกสูง",
+            "หมายเหตุ Radial Nerve Palsy แบบ Closed injury: 85–90% เป็น Neuropraxia และฟื้นตัวได้เองใน 3–4 เดือน (ส่ง EMG/NCS หากไม่ฟื้นใน 3–4 เดือน — ไม่ใช่ Absolute indication ในการผ่าเปิดทุกราย ยกเว้นเกิดใหม่หลัง Closed reduction หรือเป็น Open fracture!)"
+          ]
+        },
+        {
+          "name": "Forearm Fracture-Dislocations (Monteggia, Galeazzi, Essex-Lopresti, Nightstick)",
+          "details": [
+            "Monteggia Fracture (MUGR — Ulna proximal/mid shaft fx + Radial head dislocation / PRUJ injury): Bado Type I (Anterior — พบบ่อยสุด ~70%), Type II (Posterior), Type III (Lateral), Type IV (Radius + Ulna fx ร่วมกับ Radial head dislocation)",
+            "Galeazzi Fracture (Distal 1/3 Radius shaft fx + DRUJ dislocation — \"Fracture of necessity\" ต้อง ORIF เสมอ!)",
+            "Essex-Lopresti Injury: Radial head fracture + Interosseous membrane tear + DRUJ disruption (ต้องคลำข้อมือและส่งฟิล์ม Wrist ในเคส Radial head fx เสมอ!)",
+            "Nightstick Fracture: Isolated Ulna shaft fracture จากแรงกระแทกโดยตรง (ปัดป้อง)"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Humeral Shaft — Absolute: **Open fracture, Vascular injury (Brachial artery), Floating elbow (หักร่วมกับ Forearm), Pathologic fracture, Bilateral humeral fractures, หรือ Radial nerve palsy ที่เพิ่งเกิดขึ้นใหม่หลัง Closed reduction!**",
+        "Humeral Shaft — Relative (Klenerman Unacceptable Alignment): **Anterior/Posterior angulation > 20°**, **Varus/Valgus angulation > 30°**, **Shortening > 3 cm**, Segmental fracture, Polytrauma หรือ Obese/Pendulous breast ที่ใส่ Functional brace ไม่อยู่",
+        "Adult Forearm Shaft (Both-Bone, Monteggia, Galeazzi): **ถือเสมือน Intra-articular fracture — เกือบทุกรายในผู้ใหญ่ต้องผ่าตัด Anatomic ORIF (Compression Plate & Screws)** เพื่อรักษา Radial bow และ Pronation/Supination!",
+        "Isolated Ulna Shaft (Nightstick Fracture): ผ่าตัด ORIF เมื่อ **Displacement > 50% ของหน้าตัดกระดูก**, **Angulation > 10°**, หรือเกิดบริเวณ Proximal 1/3 / Unstable!"
+      ],
+      "measurements": [
+        {
+          "metric": "Humeral Shaft Acceptable Alignment (AP & Lateral)",
+          "normal_cutoff": "AP Angulation <= 20° | Varus/Valgus <= 30° | Shortening <= 3 cm (Rotation <= 15°)",
+          "how_to_measure": "วัดมุมระหว่างแกนกลาง (Intramedullary axis) ของชิ้นกระดูกท่อนบนและท่อนล่างบนฟิล์ม AP (Varus/Valgus) และ Lateral (Anterior/Posterior) พร้อมวัดระยะการเกยกัน (Shortening) เป็น cm"
+        },
+        {
+          "metric": "Radiocapitellar Line / Storen’s Line (Elbow AP & Lateral — Monteggia)",
+          "normal_cutoff": "ปกติ: เส้นแกนกลางของ Radial neck ต้องพุ่งตัดผ่านจุดกึ่งกลางของ Capitellum ในทุกท่า (All views!)",
+          "how_to_measure": "ลากเส้นตรงตามแนวแกนกลางของ Radial neck ต่อขึ้นไปยังข้อศอกบนฟิล์มทั้ง AP และ Lateral — หากเส้นไม่ผ่านกึ่งกลาง Capitellum = Radial head dislocation (Monteggia!) ห้ามพลาด!"
+        },
+        {
+          "metric": "DRUJ Alignment & Ulnar Variance (Wrist PA & True Lateral — Galeazzi)",
+          "normal_cutoff": "Ulnar variance ปกติ ~0 ถึง −2 mm | True Lateral: Ulna กับ Radius ต้องซ้อนทับกันแนวเดียว (ไม่เคลื่อนขึ้น/ลง > 2–3 mm)",
+          "how_to_measure": "บน PA Wrist วัดความต่างความยาวปลาย Radius เทียบ Ulna (> 5 mm radial shortening เสี่ยง DRUJ ขาดสูง!) และบน True Lateral Wrist ตรวจ Dorsal/Volar subluxation ของ Ulnar head"
+        },
+        {
+          "metric": "Radial Bow Restoration (Forearm AP — Both-Bone ORIF)",
+          "normal_cutoff": "Max radial bow ~15 mm (ปกติ 13–18 mm) ที่ตำแหน่ง ~60% ของความยาว Radius",
+          "how_to_measure": "ลากเส้นตรงเชื่อมจาก Bicipital tuberosity ไปยัง Ulnar styloid/DRUJ บน Forearm AP แล้ววัดระยะตั้งฉากที่กว้างที่สุดไปยังขอบในของ Radial shaft (หากเสีย Radial bow จะหมุนแขน Pronation/Supination ไม่ได้!)"
+        }
+      ]
+    },
+    "review_highlights": [
+      "ตรวจสอบแนวทางดูแล **Closed Humeral Shaft Fracture ที่มี Primary Radial Nerve Palsy**: ตาม AO Trauma / Rockwood แนะนำรักษาแบบ **Non-operative (Coaptation U-slab -> Sarmiento functional brace + Cock-up wrist splint)** และสังเกตการฟื้นตัวก่อน (85–90% หายเอง; ผ่าเปิดเฉพาะ Open fx, Vascular injury หรือ Secondary palsy หลังทำ Reduction) — ยืนยันแนวทางกับอาจารย์ออร์โธฯ!",
+      "ย้ำ **Adult Monteggia / Galeazzi / Both-Bone Forearm Fractures** ต้องตรวจ DRUJ stability หลังยึดแผ่นเหล็กในห้องผ่าตัดและเฝ้าระวัง **Forearm Compartment Syndrome** อย่างใกล้ชิด!"
+    ],
+    "categories": {
+      "monitoring": [
+        "ตรวจและบันทึก **Neurovascular Status (Radial/Median/Ulnar nerve + Radial pulse + Capillary refill)** ซ้ำทุก 2–4 ชม. โดยเฉพาะหลังใส่เฝือก/Splint!",
+        "เฝ้าระวัง **Forearm Compartment Syndrome**: ประเมิน Pain out of proportion, ปวดรุนแรงเมื่อเหยียดนิ้ว Passive, อาการชาปลายนิ้ว และความตึงของท้องแขน (ถ้าสงสัย -> คลายผ้าพันเฝือกถึงผิวหนังทันทีและวัด Compartment pressure!)",
+        "กรณี Non-operative Humeral Shaft: นัดตรวจ X-ray ซ้ำใน 1–2 สัปดาห์เพื่อเปลี่ยนจาก Coaptation splint เป็น **Sarmiento Functional Brace** และฝึกขยับไหล่/ศอก/นิ้ว"
+      ],
+      "investigations": [
+        "**Film Humerus AP + Lateral** (ให้ติดข้อไหล่และข้อศอก) หรือ **Film Forearm AP + Lateral + Elbow + Wrist** (Rule of Two Joints!)",
+        "ตรวจสอบ **Radiocapitellar Line** ทุกเคสที่กระดูก Ulna หัก และตรวจ **DRUJ / Wrist X-ray** ทุกเคสที่ Radius หรือ Radial head หัก!",
+        "Pre-op Labs (CBC, Coag, BUN/Cr, Elyte) + **Consult Orthopedics** (เร่งด่วน STAT หาก Open fracture, Vascular compromise, Compartment syndrome หรือ Irreducible dislocation!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** + เปิด IV Crystalloid ในเคส Open fracture, Neurovascular injury, Compartment syndrome หรือผู้ใหญ่ที่เข้าเกณฑ์ ORIF (Both-bone forearm / Monteggia / Galeazzi)",
+        "**Immobilization เบื้องต้น**: Humeral shaft -> **Coaptation Splint (U-slab) + Collar & Cuff / Arm sling** (ปล่อยน้ำหนักแขนถ่วงตามแรงโน้มถ่วง ช่วยจัดแนวกระดูก! + **Cock-up wrist splint** หากมี Wrist drop) | Forearm shaft -> **Sugar-tong / Long-arm posterior splint** (ข้อศอกงอ 90°)",
+        "ยกแขนสูงเหนือระดับหัวใจ (Elevate limb) + ประคบเย็น เพื่อลดอาการบวมและลดความเสี่ยง Compartment syndrome!"
+      ],
+      "medications": [
+        "**Analgesia**: **Paracetamol 500–1,000 mg PO/IV q6h** ± **IV Morphine 2–4 mg / Fentanyl 25–50 mcg** (ใช้ขนาดเหมาะสมเพื่อไม่ให้บดบังอาการ Compartment syndrome!)",
+        "**กรณี Open Fracture**: ให้ **Cefazolin 2 g IV STAT** (± Gentamicin ใน Gustilo III) ภายใน 1 ชม. + **Td/Tdap 0.5 mL IM** ตามประวัติวัคซีน",
+        "**Pre-op Surgical Prophylaxis (เมื่อเข้า OR)**: **Cefazolin 2 g IV** ภายใน 30–60 นาทีก่อนลงมีด"
+      ],
+      "red_flags": [
+        "**Secondary Radial Nerve Palsy ที่เพิ่งเกิดขึ้นใหม่หลังการดึงจัดกระดูก (Closed Reduction)** -> สงสัยเส้นประสาทถูกหนีบในรอยหัก (Entrapment) เป็น **ข้อบ่งชี้ผ่าตัด Explore & Fixation!**",
+        "**Forearm Fracture + ปวดรุนแรงไม่ทุเลาหลังให้ยาแก้ปวด + ปวดมากเมื่อเหยียดนิ้ว Passive** -> **Acute Forearm Compartment Syndrome!** คลายเฝือก/ผ้าพันทุกชั้นถึงผิวหนังและแจ้ง Ortho ทำ **Emergency Fasciotomy STAT!**",
+        "**เห็น Ulna หักเดี่ยวแต่ไม่ดูข้อศอก (Missed Monteggia) หรือเห็น Radius หักเดี่ยวแต่ไม่ดูข้อมือ (Missed Galeazzi)** -> ข้อหลุดเรื้อรังทำให้แขนพิการถาวร ต้องส่งฟิล์มติดข้อบน-ล่างและลาก **Radiocapitellar Line** ทุกครั้ง!"
+      ]
+    }
   }
 ]

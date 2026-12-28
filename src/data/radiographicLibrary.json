@@ -856,5 +856,55 @@
       "การรักษาฉุกเฉิน: **เริ่ม IV Acyclovir ทันทีที่สงสัย** (ไม่ต้องรอผล MRI หรือ CSF HSV PCR!) พร้อมให้สารน้ำเพียงพอและเช็ก BUN/Cr เฝ้าระวัง Acyclovir crystal nephropathy!"
     ],
     "source_note": "Y4/PED/LECTURE/NEURO/-Infections of the Nervous System.pdf (p.50 HSV Necrotizing Encephalitis MRI)"
+  },
+  {
+    "id": "neonate-nec-pneumatosis-free-air",
+    "ward": "NEONATE",
+    "modality": "Abdominal X-ray (Supine AP + Left Lateral Decubitus — 3 Views)",
+    "diagnosis": "Necrotizing Enterocolitis (NEC) — Pneumatosis Intestinalis, Portal Venous Gas & Pneumoperitoneum",
+    "image": "/radiology/neonate-nec-pneumatosis-xray.webp",
+    "findings": [
+      "Hallmark NEC Stage IIA–IIB (ภาพที่ 1): **Pneumatosis Intestinalis** (ฟองลมหรือเส้นลมแทรกอยู่ในผนังลำไส้ — Pathognomonic ของ NEC!), **Portal Venous Gas** (เส้นลมแตกกิ่งก้านในเงาตับ — บ่งชี้ Stage IIB รุนแรงขึ้น!), Bowel dilatation & Asymmetric thickened bowel loops (หากพบ Fixed dilated loop ต่อเนื่องบนฟิล์มซ้ำทุก 6–8 ชม. สงสัย Bowel necrosis!)",
+      "NEC Stage IIIB Perforation — Left Lateral Decubitus / Cross-Table Lateral (ภาพที่ 2): เห็น **Pneumoperitoneum (Free air)** ลอยเป็นแถบสีดำชัดอยู่ใต้ผนังหน้าท้อง/เหนือตับ — **Absolute Indication สำหรับ Emergency Surgery (Exploratory Laparotomy / Peritoneal Drainage)!**",
+      "NEC Stage IIIB Perforation — Supine AP Football Sign (ภาพที่ 3): ลมอิสระปริมาณมากในช่องท้องทารกนอนหงายทำให้เงาท้องโปร่งรังสีทรงลูกรักบี้ (**Football Sign**) และเห็นเส้นขาวแนวตั้งของ **Falciform Ligament Sign** (ลูกศรเหลือง) พาดกลางช่องท้องชัดเจน!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/Newborn mix by saiify สอนน้อง.pdf (p.15 NEC Pneumatosis & Decubitus Free Air, p.16 Football Sign)",
+    "images": [
+      {
+        "view": "Supine AP (Pneumatosis & Portal Venous Gas)",
+        "src": "/radiology/neonate-nec-pneumatosis-xray.webp"
+      },
+      {
+        "view": "Supine + Left Lateral Decubitus (Free Air)",
+        "src": "/radiology/neonate-nec-free-air-xray.webp"
+      },
+      {
+        "view": "Supine AP (Football & Falciform Ligament Sign)",
+        "src": "/radiology/neonate-nec-football-sign-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "ortho-distal-radius-fx-pre-post-xray",
+    "ward": "ORTHO",
+    "modality": "X-ray Wrist PA + Lateral (Pre-Op Fracture & Post-Op ORIF — 2 Views)",
+    "diagnosis": "Distal Radius Fracture (Colles’ / Intra-Articular) — Alignment Cutoffs & ORIF",
+    "image": "/radiology/ortho-distal-radius-pre-cr.webp",
+    "findings": [
+      "4 Radiographic Alignment Parameters (ต้องวัดบน PA + True Lateral Wrist เสมอ!): 1) **Radial Height** ปกติ ~11–13 mm (ยอมรับได้ shortening < 5 mm), 2) **Radial Inclination** ปกติ ~22–23° (ยอมรับได้เปลี่ยน < 5°), 3) **Volar Tilt** บน Lateral ปกติ ~11° (ยอมรับได้ Dorsal angulation < 5° หรือต่างจากข้างปกติไม่เกิน 20°), 4) **Articular Step-off / Gap** ต้อง < 2 mm และ **Ulnar Variance** ปกติ 0 ถึง −2 mm",
+      "Pre-Op PA + Lateral (ภาพที่ 1): เห็น Extra-/Intra-articular Distal Radius Fracture มี Dorsal angulation/displacement (Dinner-fork deformity) และ Radial shortening ชัดเจน",
+      "Post-Op ORIF (ภาพที่ 2): ยึดด้วย **Volar Locking Plate & Screws ± Percutaneous K-wires** คืนค่า Volar tilt, Radial height, Radial inclination และผิวข้อเรียบ (ข้อบ่งชี้ผ่าตัด: Unacceptable alignment หลัง CR, Intra-articular step-off >= 2 mm, Volar/Dorsal Barton fracture-dislocation, หรือ Open/Neurovascular injury!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 202... (p.33 Alignment Cutoffs & p.36 Pre/Post-Op Distal Radius)",
+    "images": [
+      {
+        "view": "Pre-Op Wrist PA + Lateral (Displaced Fx)",
+        "src": "/radiology/ortho-distal-radius-pre-cr.webp"
+      },
+      {
+        "view": "Post-Op Wrist Lateral + PA (Volar Plate + K-Wire)",
+        "src": "/radiology/ortho-distal-radius-post-cr.webp"
+      }
+    ]
   }
 ]

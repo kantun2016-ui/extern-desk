@@ -1233,5 +1233,57 @@
         "**ปวดท้องรุนแรงมากเกินตรวจร่างกาย (Pain out of proportion) + ถ่ายเป็นเลือด + AF / หลอดเลือดตีบ** -> สงสัย **Acute Mesenteric Ischemia / Ischemic Colitis!** ส่ง **CTA STAT**!"
       ]
     }
+  },
+  {
+    "id": "ssti-necrotizing-fasciitis",
+    "setting": "SURG",
+    "triage_hint": "NSTI = OR Debridement STAT! • Add Clindamycin!",
+    "title": "[ศัลย์] Cellulitis, Abscess & Necrotizing Fasciitis (NSTI / LRINEC)",
+    "subtitle": "ขีดเส้นขอบแดงลงเวลา • Hard Signs NSTI → OR Debridement STAT! • Broad ATB + Clindamycin Antitoxin • Marine = Vibrio!",
+    "evidence_basis": "IDSA Practice Guidelines for Skin and Soft Tissue Infections (SSTI), WSES/SIS-E NSTI Guideline (2018) & Schwartz's Surgery 11e",
+    "source_note": "Y4/MED/Lecture/-Septic soft tissue yr 4 2025 อ.อินทิรา & Schwartz's 11e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คัดกรอง Necrotizing Soft Tissue Infection (NSTI / Necrotizing Fasciitis) ทุกครั้งที่เจอ Cellulitis — ห้ามพลาดเด็ดขาด!** Hard Signs ของ NSTI: 1) **Pain out of proportion** (ปวดรุนแรงเกินรอยแดงที่ผิวหนัง หรือผิวหนังชาไร้ความรู้สึกจากการที่เส้นประสาทตาย!), 2) **Hemorrhagic bullae / Ecchymosis / Skin necrosis (ผิวม่วงคล้ำ)**, 3) **Subcutaneous crepitus / Gas on X-ray**, 4) **Rapid progression** (ลามเกินเส้นปากกาที่ขีดไว้ภายในไม่กี่ชั่วโมง!), 5) **Systemic toxicity / Septic shock / AKI / Coagulopathy**!",
+      "**กฎทอง NSTI (WSES / IDSA)**: **หากอาการทางคลินิกสงสัย NSTI สูง → ปรึกษาศัลยแพทย์เข้า OR Surgical Debridement STAT ทันที!** **ห้ามรอผล CT/MRI และห้ามตัด NSTI ออกเพียงเพราะ LRINEC Score < 6!** (LRINEC มี Sensitivity ไม่ถึง 100% — ใช้ช่วยเสริมเท่านั้น: **>= 6 สงสัย, >= 8 สูงมาก!**)",
+      "**ขีดเส้นขอบรอยแดงด้วยปากกาพร้อมเขียนวันที่และเวลา (Demarcate Erythema Border!)** ทุกรายที่เป็น Cellulitis เพื่อประเมินว่าลามเร็วหรือไม่ และซักประวัติ **สัมผัสน้ำทะเล/อาหารทะเล (Vibrio vulnificus — ในผู้ป่วย Cirrhosis/DM เสี่ยงตายสูงมาก!)** หรือ **น้ำจืด/ดินโคลน (Aeromonas hydrophila / Burkholderia pseudomallei Melioidosis!)**",
+      "**แยก Purulent (Abscess/Carbuncle → I&D เป็นหลัก!) vs Non-Purulent Cellulitis (Beta-hemolytic Strep / MSSA)**: ทำ **Bedside POCUS** หากสงสัยหนองลึกใต้ผิวหนังเพื่อช่วยตัดสินใจทำ Incision & Drainage!"
+    ],
+    "key_labs": [
+      "**NSTI / Severe SSTI Panel STAT (คำนวณ LRINEC: CRP, WBC, Hb, Na, Cr, Glucose)**: CBC, **CRP**, Electrolytes (**Hyponatremia Na < 135!**), BUN/Cr, Blood Glucose, **VBG/Lactate**, Coagulogram, **CPK**, LFT, **Hemoculture x 2** และ Type & Crossmatch PRC (หากเข้า OR)",
+      "**Plain Film X-ray บริเวณที่ติดเชื้อ** (ตรวจหา **Subcutaneous gas / Emphysema** — Specificity สูงมาก แต่ไม่มีแก๊สก็ยังไม่ตัด NSTI ออก!) ± **Bedside Ultrasound** (ดู Cobblestoning [Cellulitis] vs Fluid collection [Abscess] vs Fascial fluid/gas [NSTI]) — *อย่ารอ CT/MRI จนทำให้ผ่าตัด Debridement ล่าช้า!*"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Empiric IV Antibiotics สำหรับ NSTI** ของโรงพยาบาล (มาตรฐานสากล IDSA/WSES: **Piperacillin-Tazobactam 4.5 g IV q6h** หรือ **Meropenem 1 g IV q8h** + **Vancomycin 15–20 mg/kg IV q8–12h** + **Clindamycin 600–900 mg IV q8h** [เพื่อยับยั้ง Exotoxin ของ Group A Strep & Staph!])",
+      "ตรวจสอบสูตร **Marine / Freshwater Exposure NSTI ในประเทศไทย**: หากประวัติโดนเปลือกหอย/ปลาทะเลตำหรือลุยน้ำทะเลในผู้ป่วยตับแข็ง (**Vibrio vulnificus**) → ต้องเพิ่ม **Doxycycline 100 mg IV/PO q12h + Ceftazidime 2 g IV q8h (หรือ Ciprofloxacin)**! หากลุยน้ำจืด/โคลน (**Aeromonas / Melioidosis**) → ใช้ **Ceftazidime หรือ Meropenem**!"
+    ],
+    "categories": {
+      "monitoring": [
+        "**ขีดเส้นขอบรอยแดงด้วยปากกา + ลงเวลา** และตรวจประเมินซ้ำทุก **1–2 ชม.** ในรายเสี่ยงสูง (ดูการลามเกินเส้น, ตุ่มน้ำเลือด Hemorrhagic bullae, Crepitus, Pain score และ Distal pulse!)",
+        "Record V/S + **Strict I/O** (เป้า Urine output >= 0.5 mL/kg/hr), ติดตาม Serial Lactate, Electrolytes, BUN/Cr และ Coagulogram ในราย NSTI / Severe sepsis"
+      ],
+      "investigations": [
+        "CBC, **CRP**, Electrolytes (Na/K), BUN/Cr, Glucose, **VBG/Lactate**, CPK, Coagulogram, **Hemoculture x 2** (และส่ง **Deep tissue / Pus Gram stain + Culture** ในห้องผ่าตัด!)",
+        "**Plain X-ray บริเวณรอยโรค** (หา Subcutaneous gas) ± **Bedside POCUS** (แยก Cellulitis vs Abscess — *ห้ามรอ CT/MRI หากสงสัย NSTI ชัดเจน!*)",
+        "**Consult General Surgery / Orthopedics STAT!** เพื่อทำ **Emergency Surgical Exploration & Wide Debridement** ทันทีที่สงสัย NSTI (ต้องวางแผน **Second-look debridement ใน 24 ชม.!**)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** เตรียมเข้า OR Emergency Surgical Debridement (NSTI) หรือ I&D (Abscess ขนาดใหญ่)",
+        "เปิด Large-bore IV + **Aggressive Isotonic Crystalloid (0.9% NaCl / LRS)** กู้ชีพ Septic shock (NSTI เสียสารน้ำเข้าเนื้อเยื่อจำนวนมาก!) + **ยกแขน/ขาข้างที่เป็น Cellulitis สูง** ลดบวม (ห้ามยกสูงหากสงสัย Compartment syndrome!)",
+        "ดูแลแผลหลัง I&D / Debridement ด้วย **Moist NSS dressing / VAC dressing** และคุมระดับน้ำตาลในเลือด (DM เป็นปัจจัยเสี่ยงอันดับ 1!)"
+      ],
+      "medications": [
+        "**NSTI / Necrotizing Fasciitis (Empiric Triple Therapy STAT!)**: **Meropenem 1 g IV q8h** (หรือ Piperacillin-Tazobactam 4.5 g IV q6h) + **Vancomycin 15–20 mg/kg IV q8–12h** (ปรับตามไต!) + **Clindamycin 600–900 mg IV q8h** (Antitoxin effect!)",
+        "**Marine / Vibrio vulnificus Risk (น้ำทะเล/อาหารทะเล/ตับแข็ง)**: เพิ่ม **Doxycycline 100 mg IV/PO q12h + Ceftazidime 2 g IV q8h** (หรือ Cefotaxime / Ciprofloxacin)",
+        "**Uncomplicated Non-Purulent Cellulitis (Admit IV)**: **Cefazolin 1–2 g IV q8h** หรือ **Cloxacillin 1–2 g IV q6h** (หากแพ้ Penicillin รุนแรง: Clindamycin 600 mg IV q8h) | **Tetanus Prophylaxis** หากมีแผลเปิด!",
+        "Analgesia: **Paracetamol ± IV Fentanyl/Morphine** (หลีกเลี่ยง NSAIDs ในรายสงสัย NSTI เพราะอาจบดบังอาการและเสี่ยง AKI!)"
+      ],
+      "red_flags": [
+        "**ปวดรุนแรงเกินรอยแดง (Pain out of proportion) + ตุ่มน้ำเลือด (Hemorrhagic bullae) + ผิวม่วงคล้ำ/ชา + ลามเกินเส้นปากกาเร็ว + ช็อก** -> **Necrotizing Fasciitis (NSTI)!** เข้า **OR Emergency Debridement + Triple IV ATB (รวม Clindamycin) STAT!** (ห้ามรอ CT/MRI!)",
+        "**ผู้ป่วย Cirrhosis / โรคตับเรื้อรัง ที่โดนอาหารทะเล/น้ำทะเลแล้วขาบวมแดงพุพองอย่างรวดเร็วใน < 24 ชม.** -> **Vibrio vulnificus NSTI!** อัตราตาย > 50% ต้องให้ **Ceftazidime + Doxycycline + Debridement STAT!**",
+        "**Perineal / Scrotal / Perianal pain + บวมแดงคล้ำ/มีเสียงกรอบแกรบในผู้ป่วยเบาหวาน** -> **Fournier's Gangrene!** ปรึกษา **Surgery + Urology เข้า OR STAT!**"
+      ]
+    }
   }
 ]

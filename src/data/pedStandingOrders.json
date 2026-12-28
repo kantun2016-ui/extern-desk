@@ -1144,5 +1144,61 @@
         "อย่าสับสน **NEC vs SIP**: ทารก ELBW < 1 wk ได้ Indomethacin/Steroid + ท้องอืดอมฟ้า + Free air แต่ไม่มี Pneumatosis = **SIP** (ต้องปรึกษากุมารศัลย์ด่วนเช่นกัน!)"
       ]
     }
+  },
+  {
+    "id": "ped-septic-shock",
+    "setting": "PED",
+    "triage_hint": "1st-Hour Bundle • Fluid 10–20 mL/kg • ATB <1h • Epi/NE!",
+    "title": "[กุมาร] Pediatric Sepsis & Septic Shock (Phoenix 2024 & Thai Guideline 2024)",
+    "subtitle": "Phoenix Sepsis Score >=2 • Balanced Crystalloid 10–20 mL/kg x2–3 • ATB ใน 1 ชม. • Peripheral Epi/NE 0.05–0.2 mcg/kg/min",
+    "evidence_basis": "Phoenix Sepsis Criteria (JAMA 2024), Thai Guideline Summary in Management of Pediatric Septic Shock (Clin Crit Care 2024) & Surviving Sepsis Campaign Children (2020)",
+    "source_note": "Y4/PED/LECTURE/CVS/-Shock for ปี4_2025.pdf (p.45–74)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**วินิจฉัยเร็วด้วย Phoenix Sepsis Score (2024) & PEWS — อย่ารอจนความดันตก! (Hypotension = Late Sign ในเด็ก!)**: **Pediatric Sepsis** = สงสัยติดเชื้อ + **Phoenix Score >= 2 คะแนน** (Respiratory, Cardiovascular, Coagulation, Neurologic) | **Septic Shock** = Sepsis + **>= 1 คะแนนในระบบ Cardiovascular** (Lactate สูง, ใช้ Vasoactive, หรือ MAP ต่ำกว่าเกณฑ์อายุ) — มองหาสัญญาณต้น: **Tachycardia, CRT > 2 sec, ชีพจรเบา (Cold shock) หรือ Flash CRT + Bounding pulse (Warm shock), ซึม/กระสับกระส่าย, Urine output < 1 mL/kg/hr!**",
+      "**1st-Hour Resuscitation Timeline (แนวทางกุมารเวชบำบัดวิกฤตไทย 2024)**: **0 นาที**: High-flow O2 + เปิด IV/IO access (ถ้าเปิด IV ไม่ได้ใน 90 วิ/2–3 ครั้ง ให้แทง **IO ทันที!**) | **5 นาที**: **Balanced Crystalloid / 0.9% NaCl 10–20 mL/kg IV ใน 15–20 นาที x 2–3 ครั้ง (40–60 mL/kg ใน 1 ชม. หากมี PICU)** + แก้ **Hypoglycemia & Hypocalcemia** + **IV Antibiotic ภายใน 1 ชม.!** | **15 นาที (Fluid-Refractory Shock)**: เริ่ม **Epinephrine หรือ Norepinephrine 0.05–0.2 mcg/kg/min ทาง Peripheral IV ก่อน**ระหว่างรอเปิด Central line! | **60 นาที (Catecholamine-Resistant Shock)**: พิจารณา **Hydrocortisone 50–100 mg/m²** หากสงสัย CIRCI!",
+      "**ตรวจซ้ำหลังให้สารน้ำทุก Bolus (ห้ามให้เพลินจนน้ำท่วมปอด!)**: ฟังปอดหา **Crepitation**, คลำ **ขอบตับ (Liver span เพิ่มขึ้น)**, ดู **Work of breathing / SpO2** และ Gallop rhythm — หากเริ่มมี Fluid overload ให้หยุด Bolus และเริ่ม **Vasoactive drug (Epinephrine / Norepinephrine)** ทันที!",
+      "**เป้าหมาย Perfusion & MAP ตามอายุ (Thai 2024)**: **CRT < 2 sec**, **Urine output > 1 mL/kg/hr**, **ScvO2 > 70%**, **MAP ตามอายุ**: 1 mo–1 yr `>= 56`, 1–2 yr `>= 58`, 2–3 yr `>= 59`, 3–4 yr `>= 61`, 4–5 yr `>= 62`, 5–6 yr `>= 64`, >6 yr `>= 65 mmHg` (หรือ **PP = MAP − CVP >= 55 + 1.5 × อายุ[ปี]**)!"
+    ],
+    "key_labs": [
+      "**Pediatric Sepsis Bundle STAT (เจาะพร้อมเปิด IV ห้ามทำให้ ATB ล่าช้า!)**: **DTX (Bedside Glucose!)**, **Hemoculture x 1–2 (ก่อน ATB)**, **VBG/ABG + Serum Lactate + Ionized Ca2+**, CBC + Platelet, Electrolytes, BUN/Cr, LFT, Coagulogram (PT/PTT/INR/Fibrinogen — DIC), UA + Urine culture (± LP เมื่อ Hemodynamically stable ไม่มีข้อห้าม!)",
+      "**Bedside POCUS / Imaging**: **CXR** (หลัง Stable เพื่อเช็ก Pneumonia/Heart size/ETT) + **Bedside Echocardiography / IVC / Lung US** (ประเมิน Myocardial dysfunction vs Vasodilatory shock และ Fluid responsiveness)"
+    ],
+    "pediatric_dose_caution": [
+      "**Fluid Resuscitation Caution (SSC 2020 / Thai 2024)**: หาก รพ. **มี PICU/เครื่องช่วยหายใจ** ให้ได้สูงสุด **40–60 mL/kg ใน 1 ชม.** (ครั้งละ 10–20 mL/kg); หาก **ไม่มี PICU** ให้พิจารณาจำกัด Bolus อย่างระมัดระวัง (**<= 40 mL/kg** และ**ห้าม Bolus ถ้าไม่มี Hypotension ในบริบททรัพยากรจำกัด** — FEAST trial!) และเลือก **Balanced Crystalloid (LRS/Acetar)** มากกว่า 0.9% NaCl ปริมาณมากเพื่อลด Hyperchloremic acidosis & AKI!",
+      "**Vasoactive 1st-Line (เลิกใช้ Dopamine เป็นตัวแรก!)**: **Epinephrine 0.05–0.2 mcg/kg/min** (เด่นใน Cold shock / Myocardial dysfunction) หรือ **Norepinephrine 0.05–0.2 mcg/kg/min** (เด่นใน Warm / Vasodilatory shock) — **สามารถให้ทาง Peripheral IV เจือจางได้ทันที**เพื่อไม่ให้ล่าช้า (ใช้ Dopamine 5–9 mcg/kg/min เฉพาะเมื่อไม่มี Epi/NE เท่านั้น!)",
+      "**แก้ Hypoglycemia & Hypocalcemia ทันทีในเด็กเล็ก**: หาก DTX `< 60 mg/dL` ให้ **10% Dextrose 2 mL/kg IV push** แล้วต่อ Dextrose-containing maintenance; หาก Ionized Ca ต่ำให้ **10% Calcium Gluconate 0.5–1 mL/kg (50–100 mg/kg) IV ช้าๆ 10–15 นาที** (พร้อม ECG monitor!)",
+      "**Intubation Induction Caution**: หากต้องใส่ท่อช่วยหายใจใน Septic shock เลือก **Ketamine 1–2 mg/kg IV ± Atropine** (หลีกเลี่ยง Propofol/Midazolam ขนาดสูงเพราะทำให้ BP ตกฮวบและ Arrest!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Empiric Broad-Spectrum IV Antibiotics (< 1 ชม.)** ตามช่วงอายุและแหล่งติดเชื้อกับกุมารแพทย์ รพ. (เช่น Community-acquired: **Ceftriaxone 75–100 mg/kg/day IV** [max 2–4 g] หรือ **Cefotaxime** ± **Vancomycin 15 mg/kg IV q6h** หากสงสัย MRSA / Severe shock; Immunocompromised / Nosocomial: **Cefepime / Meropenem + Vancomycin**!)",
+      "ตรวจสอบความเข้มข้นและอัตราหยด **Peripheral Diluted Epinephrine / Norepinephrine** ตามคู่มือ High-Alert Drug ของ PICU/ER โรงพยาบาล (ตรวจตำแหน่ง IV site ทุก 15–30 นาทีป้องกัน Extravasation!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG, SpO2, RR และ NIBP ทุก 5–15 นาทีในชั่วโมงแรก (พร้อม **ตรวจ CRT, Pulse volume, ความอุ่นปลายมือ-เท้า, Liver span, ฟังปอด และระดับความรู้สึกตัว** หลัง Fluid bolus ทุกครั้ง!)",
+        "Strict I/O (ใส่ Foley catheter ใน Septic shock — เป้า **Urine output > 1 mL/kg/hr**), ติดตาม **Serial Lactate, Blood gas, DTX และ Ionized Ca** q2–4h จนช็อกพ้นวิกฤต"
+      ],
+      "investigations": [
+        "**Bedside DTX STAT**, **Hemoculture x 1–2 (ก่อนให้ ATB)**, CBC + Platelet, Electrolytes, BUN/Cr, LFT, **VBG/ABG + Lactate + Ionized Ca2+**, Coagulogram (DIC), UA/UC",
+        "**CXR (Portable)** + **Consult PICU / กุมารแพทย์เวชบำบัดวิกฤต STAT** (พิจารณา Bedside Echo/POCUS หลัง 1 ชม.เพื่อแยก Low CI vs Low SVR!)"
+      ],
+      "fluids_diet": [
+        "**NPO** ในระยะ Acute resuscitation + **High-flow O2 (Non-rebreather mask / HFNC)** และเตรียมอุปกรณ์ Intubation (ใช้ Ketamine + Atropine หาก Respiratory failure / Refractory shock!)",
+        "เปิด **Large-bore IV 2 เส้น** (แทง **IO ทันที**หากเปิด IV ไม่ได้ภายใน 90 วินาที!) + **Balanced Crystalloid (LRS / Acetar) หรือ 0.9% NaCl 10–20 mL/kg IV bolus ใน 15–20 นาที** ซ้ำได้ 2–3 ครั้ง (40–60 mL/kg/hr) หยุดทันทีหากพบ Crepitation หรือตับโตขึ้น!"
+      ],
+      "medications": [
+        "**Empiric Broad-Spectrum IV Antibiotics ทันทีภายใน 1 ชม.!** (เช่น **Ceftriaxone 75–100 mg/kg/day IV** หรือ **Cefotaxime** ± **Vancomycin 15 mg/kg IV q6h** / **Meropenem 20–40 mg/kg IV q8h** ตามบริบทและ Antibiogram รพ.)",
+        "**Fluid-Refractory Shock (หลังให้สารน้ำ ~40 mL/kg หรือเริ่มมี Fluid overload)**: เริ่ม **Epinephrine 0.05–0.2 mcg/kg/min** (Cold shock/Low CO) หรือ **Norepinephrine 0.05–0.2 mcg/kg/min** (Warm shock/Low SVR) ทาง Peripheral IV ได้ทันทีแล้วรีบเปิด Central line!",
+        "**Catecholamine-Resistant Shock (ที่ 60 นาที / สงสัย CIRCI)**: พิจารณา **Hydrocortisone 50–100 mg/m² IV** (หรือ 2 mg/kg loading ตามด้วย 1 mg/kg q6h — ตรวจสอบแนวทาง PICU!)",
+        "แก้ **Hypoglycemia (10% DW 2 mL/kg IV)** และ **Hypocalcemia (10% Ca Gluconate 0.5–1 mL/kg IV ช้าๆ)** + ให้ **PRC** หาก Hb `< 7 g/dL` (หลัง Resuscitation คงที่)"
+      ],
+      "red_flags": [
+        "**ตับโตลงต่ำกว่าชายโครงมากขึ้น / ฟังได้ Crepitation / SpO2 ตกหลังให้ Fluid bolus** -> **Fluid Overload / Cardiogenic Component!** หยุด Bolus ทันทีและเริ่ม **Epinephrine infusion**!",
+        "**ผิวลาย (Mottling) + ปลายมือเท้าเย็น + CRT > 3 sec + Tachycardia สูงมากแม้ BP ยังปกติ** -> **Compensated Septic Shock!** ต้อง Resuscitate ทันทีอย่ารอจน BP ตก!",
+        "**Catecholamine-Resistant Shock** -> คัดกรองภาวะแก้ได้ทันที (**Pericardial effusion/Tamponade, Tension pneumothorax, Intra-abdominal hypertension, Hypocalcemia, Hypoglycemia, Adrenal insufficiency**) และพิจารณา **ECMO/PICU**!"
+      ]
+    }
   }
 ]

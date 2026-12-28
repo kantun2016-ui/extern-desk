@@ -583,5 +583,57 @@
       "การตรวจมาตรฐานเพื่อยืนยันชิ้นเนื้อและคัดกรอง Synchronous lesion: Colonoscopy + Biopsy และ Staging ด้วย CT Chest/Abdomen/Pelvis + Serum CEA"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.11)"
+  },
+  {
+    "id": "obgyn-twin-chorionicity-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound (1st–2nd Trimester)",
+    "diagnosis": "Twin Pregnancy Chorionicity — Lambda (Twin-Peak) Sign vs T-Sign",
+    "image": "/radiology/obgyn-twin-chorionicity-us.webp",
+    "findings": [
+      "ซ้าย — 'Lambda / Twin-Peak Sign' (Dichorionic Diamniotic — DCDA): เนื้อรกแทรกเป็นรูปสามเหลี่ยมขึ้นไประหว่างเยื่อกั้นถุงน้ำคร่ำ (Intertwin membrane หนา > 2 mm, แยกเป็น 4 ชั้น หรือมีรกแยก 2 ก้อนชัดเจน) → คลอดที่ GA 38 wk (ACOG)",
+      "ขวา — 'T-Sign' (Monochorionic Diamniotic — MCDA): เยื่อกั้นบาง (< 2 mm, มีเฉพาะ Amnion 2 ชั้น) ตั้งฉาก 90° กับผิวรกโดยไม่มีเนื้อรกแทรก → เสี่ยงสูงต่อ TTTS, TAPS, sFGR (ต้องทำ US ติดตามทุก 2 สัปดาห์ตั้งแต่ GA 16 wk และคลอดที่ 34–37+6 wk!)",
+      "ความแม่นยำในการระบุ Chorionicity สูงที่สุดในไตรมาสแรก (First Trimester ~98%) — ต้องระบุและบันทึกในสมุดฝากครรภ์ทุกราย!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-TwinMedStudent.pdf (p.11–12)"
+  },
+  {
+    "id": "obgyn-fetal-bpd-transthalamic-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound (Transthalamic Plane)",
+    "diagnosis": "Fetal Biometry — Biparietal Diameter (BPD) & Head Circumference (HC)",
+    "image": "/radiology/obgyn-fetal-bpd-transthalamic-us.webp",
+    "findings": [
+      "Standard Transthalamic Plane (ISUOG): ภาคตัดขวางกะโหลกศีรษะทารกสมมาตรทั้ง 2 ข้าง เห็นโครงสร้างบังคับ 3 จุด คือ 1) Midline Falx Cerebri, 2) Cavum Septi Pellucidi (CSP — ลูกศรชี้ด้านหน้า), 3) Paired Thalami (ลูกศรตรงกลาง) และต้องไม่เห็น Cerebellum!",
+      "วิธีวัด BPD: วาง Caliper ตั้งฉากกับ Falx cerebri ที่ส่วนกว้างที่สุดของกะโหลกแบบ Outer-to-Outer (หรือ Outer-to-Inner ตามตารางอ้างอิง) และวัด HC ครอบรอบขอบนอกกะโหลกศีรษะ",
+      "การกำหนดอายุครรภ์แม่นยำที่สุดด้วย Crown-Rump Length (CRL) ในไตรมาสแรก (ผิดพลาด ±5–7 วัน) ส่วนไตรมาส 2–3 ใช้ BPD + HC + AC + FL ประเมิน Estimated Fetal Weight (EFW) และคัดกรอง FGR (< 10th percentile)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Basic US in OBGYN.pdf (p.10)"
+  },
+  {
+    "id": "ped-tga-egg-on-string-cxr",
+    "ward": "PED",
+    "modality": "CXR (AP Supine)",
+    "diagnosis": "Simple d-Transposition of Great Arteries (d-TGA — 'Egg-on-a-String' Sign)",
+    "image": "/radiology/ped-tga-egg-on-string-cxr.webp",
+    "findings": [
+      "'Egg-on-a-String' / 'Egg-on-Side' Heart: เงาหัวใจโตลักษณะคล้ายไข่วางตะแคง ร่วมกับ Narrow Superior Mediastinum ('Narrow waist' จากการที่ Aorta และ Pulmonary artery เรียงซ้อนกันแนวหน้า-หลัง + ภาวะ Thymic involution)",
+      "Increased Pulmonary Vascular Markings (↑ PVM) ร่วมกับ Cardiomegaly (ต่างจาก TOF ที่เงาหัวใจปกติ/Boot-shaped และ ↓ PVM!)",
+      "อาการคลินิก: เขียวรุนแรงตั้งแต่แรกเกิด (Ductal-dependent for mixing!), อาจพบ Reverse differential cyanosis (SpO2 เท้า > มือขวา) → ให้ PGE1 infusion เปิด PDA + เตรียม Balloon Atrial Septostomy (Rashkind) และ Arterial Switch Operation!"
+    ],
+    "source_note": "Y4/PED/LECTURE/CVS/-Common Cyanotic Congenital Heart Disease.pdf (p.49)"
+  },
+  {
+    "id": "ped-tapvr-snowman-cxr",
+    "ward": "PED",
+    "modality": "CXR (AP)",
+    "diagnosis": "Supracardiac TAPVR ('Snowman / Figure-of-8' Sign)",
+    "image": "/radiology/ped-tapvr-snowman-cxr.webp",
+    "findings": [
+      "'Snowman Sign' / 'Figure-of-8' Configuration: ส่วนหัวตุ๊กตาหิมะด้านบนเกิดจากหลอดเลือดดำใหญ่ที่ขยายตัว (Left vertical vein ซ้าย + Innominate vein ด้านบน + Dilated SVC ขวา) ส่วนลำตัวด้านล่างคือเงาหัวใจที่โต (RA & RV enlargement)",
+      "Moderate-to-marked Cardiomegaly + Increased Pulmonary Vascular Markings (↑ PVM) — มักเห็นชัดหลังอายุ 4–6 เดือน (ส่วน Infradiaphragmatic Obstructed TAPVR ในแรกเกิดจะเห็น 'White-out lung' / Pulmonary edema + หัวใจขนาดปกติ = Surgical Emergency!)",
+      "ตรวจร่างกายเด่น: Mild-to-moderate cyanosis + Widely fixed split S2 + อาการ Heart failure / เลี้ยงไม่โต"
+    ],
+    "source_note": "Y4/PED/LECTURE/CVS/-Common Cyanotic Congenital Heart Disease.pdf (p.63)"
   }
 ]

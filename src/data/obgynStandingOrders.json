@@ -864,5 +864,57 @@
         "ตรวจพบก้อนสีม่วงคล้ำเลือดคั่งที่ผนังช่องคลอด (**Vaginal Metastasis of GTN**) -> **ห้าม Biopsy เด็ดขาด!** เสี่ยงตกเลือดรุนแรงถึงตาย — ปรึกษา Gynecologic Oncology ทันที!"
       ]
     }
+  },
+  {
+    "id": "ob-labor-dystocia-shoulder",
+    "setting": "OBGYN",
+    "triage_hint": "OBGYN (LR) — Labor Dystocia (ACOG 2024) & Shoulder Dystocia Emergency",
+    "title": "Labor Dystocia, Arrest Disorders & Shoulder Dystocia Emergency",
+    "subtitle": "ภาวะคลอดยากและการคลอดติดไหล่: เกณฑ์ Active Labor 6 cm (ACOG 2024), Oxytocin Augmentation และลำดับหัตถการกู้ชีพ Shoulder Dystocia (HELPERR)",
+    "evidence_basis": "ACOG Clinical Practice Guideline No. 8: First and Second Stage Labor Management (Jan 2024) + ACOG Practice Bulletin Shoulder Dystocia + Williams Obstetrics 26e (Ch. 22, 23, 27)",
+    "source_note": "Y4/OB GYN/Lecture/OB/-dystocia.pdf & Y4/OB GYN/Material/First and Second Stage Labor Management.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**Contemporary Active Labor (ACOG 2024)**: เริ่มต้นที่ปากมดลูกเปิด **>= 6 cm** (**ห้ามผ่าตัดคลอด C-section ด้วยข้อบ่งชี้ Failure to progress ใน Latent phase (< 6 cm)!** — หากเจ็บครรภ์ระยะแฝงให้ Therapeutic rest เช่น Morphine 5–10 mg หรือ Oxytocin ตามข้อบ่งชี้)",
+      "**ประเมิน 3Ps เสมอใน Labor Dystocia**: **Power** (การหดรัดตัวมดลูก >= 3–4 ครั้ง/10 นาที นาน >= 50 วินาที หรือ >= 200 MVU), **Passenger** (EFW/Macrosomia, Position OP/OT, Face/Brow) และ **Passage** (Pelvimetry/CPD)",
+      "**Shoulder Dystocia Emergency (Turtle Sign!)**: วินิจฉัยเมื่อศีรษะคลอดแล้วแต่ไหล่ไม่คลอดตามแรงดึงปกติ (หรือ Head-to-body > 60 วินาที) -> **สั่งคุณแม่หยุดเบ่งทันที, กดกริ่งเรียกทีม (OB + Ped + Anes), ห้ามกดยอดมดลูก (NO Fundal Pressure!) และห้ามดึงศีรษะแรง (เสี่ยง Brachial Plexus / Erb’s Palsy!)**"
+    ],
+    "key_labs": [
+      "Continuous Electronic Fetal Monitoring (EFM / CTG) + Uterine contraction monitoring (Tocometer / IUPC ประเมิน MVU ในรายที่ต้อง Augment)",
+      "Digital Vaginal Exam (PV) ทุก 2–4 ชม. ในระยะที่ 1 และทุก 1–2 ชม. ในระยะที่ 2 (ประเมิน Dilatation, Effacement, Station, Fetal Position OA/OT/OP, Molding/Caput) ± Bedside Intrapartum US (ยืนยัน Position / AoP)",
+      "เตรียม Pre-op Labs (CBC, Type & Screen/Crossmatch) หากเข้าใกล้เกณฑ์ Arrest หรือมีแนวโน้มต้องผ่าตัดคลอด / Operative vaginal delivery"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ **Active Phase Arrest (ACOG 2024)**: ปากมดลูกเปิด **>= 6 cm + ถุงน้ำคร่ำแตกแล้ว (ROM)** และปากมดลูกไม่เปิดเพิ่มเลยแม้จะมีการหดรัดตัวมดลูกเพียงพอ **>= 4 ชม.** หรือได้รับ **Oxytocin ด้วยการหดรัดตัวไม่เพียงพอ >= 6 ชม.** และเกณฑ์ **Failed Induction** (Oxytocin >= 12–18 ชม. หลัง ROM) กับอาจารย์สูติฯ ประจำห้องคลอด!",
+      "ตรวจสอบสูตรผสม **Oxytocin Augmentation (Low-dose vs High-dose protocol)** ของห้องคลอดโรงพยาบาล และเกณฑ์เฝ้าระวัง **Uterine Tachysystole (> 5 contractions/10 min)**!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous EFM (FHR & Uterine contractions) + บันทึก **WHO Labor Care Guide / Partogram** ติดตามความก้าวหน้าการเปิดของปากมดลูกและการเคลื่อนต่ำของส่วนนำ",
+        "ประเมิน **Prolonged Second Stage (ACOG 2024)**: ครรภ์แรก (Nullipara) เบ่งคลอด **>= 3 ชม.** (หรือ >= 4 ชม. หากทำ Epidural) | ครรภ์หลัง (Multipara) เบ่งคลอด **>= 2 ชม.** (หรือ >= 3 ชม. หากทำ Epidural)",
+        "กรณีเกิด **Shoulder Dystocia**: **จับเวลาและบันทึกเวลาที่ศีรษะคลอด (Head-out time), ลำดับหัตถการทุกขั้น, ไหล่ข้างที่ติด (Anterior shoulder side) และเวลาคลอดตัว (Body-out time)** พร้อมเตรียมตรวจทารก (Clavicle/Humerus fx, Moro reflex/Erb’s palsy) และเฝ้าระวัง PPH/3rd–4th degree tear ในมารดา!"
+      ],
+      "investigations": [
+        "PV Exam ยืนยัน **Cervical dilatation, Station, Membrane status และ Fetal position** (แยก Persistent OT / OP / Face Mentum anterior vs Mentum posterior [ห้ามคลอดทางช่องคลอด!] / Brow)",
+        "กรณีสงสัย **Protraction (< 1–2 cm ใน 2 ชม. เมื่อเปิด >= 6 cm)**: พิจารณา **Amniotomy (ARM)** (หากถุงน้ำยังไม่แตกและศีรษะ Engage ดีแล้ว) + **Oxytocin Augmentation** เพื่อให้ได้ Adequate contractions (>= 200 MVU)",
+        "กรณีเข้าเกณฑ์ **First-stage Arrest** หรือ **Prolonged Second Stage ที่ส่วนนำอยู่สูง (เหนือ Station +2)** หรือ **Persistent Brow / Mentum Posterior / High Transverse Arrest**: เตรียม **Cesarean Section** (กรณี Low/Deep transverse arrest ที่ Station >= +2 และอุ้งเชิงกรานพอเหมาะ พิจารณา Manual rotation / Operative vaginal delivery โดยแพทย์ที่มีความชำนาญ)"
+      ],
+      "fluids_diet": [
+        "เปิด IV access (18G) ให้ **Isotonic Crystalloid (LRS / 0.9% NaCl)** + **NPO** เมื่อมีแนวโน้มต้องผ่าตัดคลอดหรือทำหัตถการคลอดยาก + สวนปัสสาวะระบายกระเพาะปัสสาวะที่เต็ม (**Empty bladder** — สำคัญมากก่อนทำหัตถการ Shoulder dystocia / Operative delivery!)",
+        "**ลำดับหัตถการกู้ชีพ Shoulder Dystocia (HELPERR — 30–60 วินาทีต่อขั้น)**: 1) **H**elp (เรียก OB + Ped + Anes), 2) **E**valuate for episiotomy (ตัดเฉพาะเมื่อต้องการพื้นที่ล้วงมือทำ Internal maneuver — ไม่ได้แก้กระดูกติด!), 3) **L**egs (**McRoberts Maneuver** — งอสะโพกมารดาชิดหน้าท้องเต็มที่!), 4) **P**ressure (**Suprapubic Pressure** เฉียงลงด้านหลังเข้าหาอกทารก — **ห้ามกดยอดมดลูก!**), 5) **E**nter maneuvers (**Rubin II / Woods Screw / Reverse Woods**), 6) **R**emove posterior arm (ล้วงคลอดแขนหลัง!), 7) **R**oll patient (**Gaskin All-Fours**)",
+        "กรณี **Latent Phase ยาวนาน** (ปากมดลูก < 6 cm, มารดาอ่อนล้า): ให้กำลังใจ, จัดท่าเดิน/เปลี่ยนอิริยาบถ, น้ำดื่มใส หรือพิจารณา Therapeutic rest (Morphine) แทนการรีบผ่าคลอด!"
+      ],
+      "medications": [
+        "**Oxytocin Augmentation (Low-dose protocol ตัวอย่าง — ปรับตาม LR รพ.)**: Oxytocin 10 units ใน LRS/NSS 1,000 mL (10 mU/mL) เริ่ม **1–2 mU/min** เพิ่มทีละ 1–2 mU/min ทุก 30–40 นาที จนได้ Adequate contractions (3–5 ครั้ง/10 นาที, นาน 40–60 วินาที หรือ >= 200 MVU; หยุดทันทีหาก Tachysystole > 5 ครั้ง/10 นาที หรือ Category III FHR!)",
+        "**Latent Phase Therapeutic Rest**: **Morphine 5–10 mg IM/IV** (ตามดุลยพินิจแพทย์เมื่อ FHR Category I ปกติและมารดาอ่อนล้ามาก)",
+        "**Active Management of 3rd Stage & PPH Prophylaxis หลังคลอด Dystocia/Shoulder Dystocia** (เสี่ยง Uterine atony สูงมาก!): **Oxytocin 10 units IM หรือ 20 units ใน LRS 1,000 mL IV drip** ทันทีหลังคลอดไหล่หน้า + เตรียม Uterotonics & ตรวจ Perineal laceration อย่างละเอียด!"
+      ],
+      "red_flags": [
+        "**Turtle Sign (ศีรษะทารกคลอดแล้วหดกลับแนบฝีเย็บ)** -> **Shoulder Dystocia Emergency!** **ห้ามกดยอดมดลูก (Fundal Pressure)** เพราะจะยิ่งตอกไหล่ทารกติดแน่นขึ้นและเสี่ยงมดลูกแตก! ทำ **McRoberts + Suprapubic Pressure** ทันที!",
+        "**Bandl’s Pathologic Retraction Ring + ปวดท้องรุนแรง + Loss of station + Category III FHR (Bradycardia)** -> สงสัย **Obstructed Labor / Impending Uterine Rupture!** หยุด Oxytocin ทันทีและส่ง **Emergency C-Section STAT!**",
+        "**Face Presentation ชนิด Mentum Posterior ที่ไม่หมุน หรือ Persistent Brow Presentation** -> **ไม่สามารถคลอดทางช่องคลอดได้!** ห้ามทำ Vacuum/Forceps และเตรียม **Cesarean Section**!"
+      ]
+    }
   }
 ]

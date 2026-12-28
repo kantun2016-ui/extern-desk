@@ -1264,5 +1264,58 @@
         "**Oliguria / Anuria + Hyponatremia (Na < 130)** -> สงสัย **ATN หรือ SIADH** ต้องจำกัดน้ำเคร่งครัด งดเติม K+ และปรับขนาดยาที่ขับทางไต (เช่น Gentamicin) ทันที!"
       ]
     }
+  },
+  {
+    "id": "ped-cns-infection",
+    "setting": "PED",
+    "triage_hint": "PED — Acute Bacterial Meningitis / Viral Encephalitis / Brain Abscess",
+    "title": "Pediatric CNS Infections (Bacterial Meningitis, HSV/JE Encephalitis & Brain Abscess)",
+    "subtitle": "การติดเชื้อระบบประสาทส่วนกลางในเด็ก: Empirical IV ATB ตามช่วงอายุ, Dexamethasone ก่อน ATB เข็มแรก, เกณฑ์ CT ก่อน LP และ Acyclovir ใน HSV",
+    "evidence_basis": "IDSA Bacterial Meningitis & Encephalitis Guidelines + AAP Red Book + Nelson Essentials of Pediatrics",
+    "source_note": "Y4/PED/LECTURE/NEURO/-Infections of the Nervous System.pdf (น.ท.หญิง ฐิติพร ฟางสะอาด)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ห้ามล่าช้าในการให้ Empirical IV Antibiotic!** หากมีข้อห้ามเจาะหลัง (LP) หรือต้องรอทำ CT Brain ให้เจาะ Hemoculture แล้วให้ **Dexamethasone + IV ATB ทันที** ภายใน 30–60 นาทีแรก!",
+      "**ข้อบ่งชี้ส่ง CT Brain ก่อนทำ LP** (ป้องกัน Brain herniation!): Focal neurologic deficit, Papilledema, GCS < 10 / Coma, New-onset/Focal seizure, Immunocompromised หรือสงสัย **Brain Abscess (LP เป็นข้อห้ามเด็ดขาด!)**",
+      "เจาะ **Blood Glucose คู่กับ CSF Glucose เสมอ** (ปกติ CSF/Blood ratio >= 0.6; แบคทีเรียมัก < 0.4, PMN สูง, Protein สูงมาก; ไวรัส = Lymphocyte เด่น, Glucose ปกติ; TBM = Lymphocyte เด่น, Glucose ต่ำ, Protein สูงมาก!)"
+    ],
+    "key_labs": [
+      "CBC, BUN/Cr, Elyte (เฝ้าระวัง SIADH / Hyponatremia!), Blood Glucose (พร้อม LP!), Coagulogram (ก่อน LP!), Hemoculture x 2 sets",
+      "CSF Analysis: Opening pressure, Cell count & Diff, Glucose, Protein, Gram stain, Bacterial C/S ± Multiplex Meningitis/Encephalitis PCR (HSV-1/2, Enterovirus, S. pneumoniae, N. meningitidis, H. influenzae) ± AFB/GeneXpert MTB/Crypto Ag หากสงสัย",
+      "CT Brain with contrast (หากมีข้อบ่งชี้ก่อน LP / สงสัย Brain abscess หรือ Subdural empyema) | **MRI Brain (FLAIR/DWI)** ดีที่สุดสำหรับ **HSV Encephalitis (Temporal lobe)** และ **JE (Thalami/Basal ganglia)**"
+    ],
+    "review_highlights": [
+      "ข้อแตกต่างแนวทาง Empirical ATB ในเด็กอายุ > 1–3 เดือน: สไลด์สอนระบุ Ceftriaxone/Cefotaxime เดี่ยว ขณะที่ **IDSA / AAP Red Book** แนะนำให้ **Ceftriaxone (หรือ Cefotaxime) + Vancomycin 60 mg/kg/day** คู่กันก่อนจนกว่าจะทราบผลความไวของ *S. pneumoniae* ต่อ Penicillin/Cephalosporin — ยืนยันสูตรกับอาจารย์/หน่วยโรคติดเชื้อเด็กของ รพ.!",
+      "ตรวจสอบขนาดและระยะเวลา **Dexamethasone (0.15 mg/kg IV q6h x 2–4 วัน — ให้ก่อนหรือพร้อม ATB เข็มแรก 10–20 นาที)** และขนาด **Acyclovir ในเด็กเล็ก vs ทารกแรกเกิด** (ติดตาม BUN/Cr และ Hydration ป้องกัน Crystal nephropathy!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + **Pediatric GCS / Neuro signs / Pupillary reflex / Fontanelle tension / Head circumference** (ในทารก) q1–2h ใน 24 ชม. แรก",
+        "Strict I/O + ชั่งน้ำหนัก + ติดตาม Serum Na (คัดกรอง **SIADH** และ **Cerebral Salt Wasting** โดยเฉพาะใน TBM!)",
+        "จัดห้อง **Droplet Precautions** อย่างน้อย 24 ชม. หลังเริ่ม IV ATB ที่เหมาะสม (กรณีสงสัย *N. meningitidis* หรือ *H. influenzae*!) และประเมินการได้ยิน (**Hearing Test / ABR**) ก่อนหรือหลังจำหน่าย!"
+      ],
+      "investigations": [
+        "เจาะ Hemoculture x 2 + Blood Sugar + CBC/Coag/BUN/Cr/Elyte ทันที (ห้ามรอผลก่อนให้ ATB หากผู้ป่วยอาการหนัก!)",
+        "**Lumbar Puncture** (เฉพาะเมื่อไม่มี Contraindication — ตรวจ Opening pressure, Cell/Diff, Glucose, Protein, G/S, C/S, PCR)",
+        "CT Brain (กรณี Focal deficit, Coma, Papilledema, สงสัย Brain abscess/Subdural empyema) ± MRI Brain (หากสงสัย HSV/JE Encephalitis) + Consult Pediatric ID / Neurology (± Neurosurgery หากพบ Brain abscess/Hydrocephalus!)"
+      ],
+      "fluids_diet": [
+        "**NPO** ในรายซึม/ชัก/เสี่ยง Aspiration + หนุนศีรษะสูง 30° แนวตรง (ลด ICP!)",
+        "หากมี **Shock**: Resuscitate ด้วย **Isotonic Crystalloid 10–20 mL/kg IV bolus** ตามปกติ (ห้ามจำกัดน้ำในภาวะช็อก!); เมื่อ Hemodynamics คงที่ให้ **Isotonic Maintenance (เช่น D5NSS หรือ 0.9% NaCl)** หลีกเลี่ยง Hypotonic fluid เพื่อป้องกัน Cerebral edema & Hyponatremia!",
+        "หากเกิดภาวะความดันในกะโหลกสูงเฉียบพลัน (Increased ICP / Herniation signs): พิจารณา **3% NaCl 3–5 mL/kg IV** หรือ **Mannitol 0.5–1 g/kg IV** และเตรียม Intubation!"
+      ],
+      "medications": [
+        "**Empirical Bacterial Meningitis — อายุ < 1 เดือน (Neonate)**: **Ampicillin 200–300 mg/kg/day IV div q6–8h** (คลุม *Listeria* & GBS) + **Cefotaxime 150–200 mg/kg/day IV div q6–8h** (หรือ Gentamicin — *หลีกเลี่ยง Ceftriaxone ในทารกแรกเกิดที่มีตัวเหลือง/ได้ Ca!* )",
+        "**Empirical Bacterial Meningitis — อายุ >= 1–3 เดือน (IDSA / AAP)**: **Ceftriaxone 100 mg/kg/day IV div q12h** (max 4 g/day) หรือ Cefotaxime 200–300 mg/kg/day IV div q6h **+ Vancomycin 60 mg/kg/day IV div q6h** (max 4 g/day — คลุม PRSP!)",
+        "**Adjunctive Steroid (ลด SNHL / Neuro sequelae)**: **Dexamethasone 0.15 mg/kg IV q6h นาน 2–4 วัน** (ให้ **ก่อน 10–20 นาที หรือพร้อม ATB เข็มแรก** — ไม่แนะนำในทารก < 6 สัปดาห์!)",
+        "**Suspected Viral Encephalitis (HSV)**: เริ่ม **Acyclovir IV ทันที** (< 3 เดือน: 20 mg/kg IV q8h; 3 เดือน–12 ปี: 10–15 mg/kg IV q8h; > 12 ปี: 10 mg/kg IV q8h) นาน 14–21 วัน + ให้สารน้ำเพียงพอป้องกัน Crystal nephropathy! | **Brain Abscess**: **Ceftriaxone + Vancomycin + Metronidazole 30 mg/kg/day IV div q6–8h** (นาน 4–6 สัปดาห์ + NeuroSx drainage!)"
+      ],
+      "red_flags": [
+        "**Cushing Triad (ความดันสูง + ชีพจรช้า + หายใจผิดปกติ), รูม่านตาขยายไม่เท่ากัน (Anisocoria) หรือ Posturing** -> **Impending Brain Herniation!** ห้ามทำ LP เด็ดขาด! ยกหัว 30°, ให้ 3% NaCl / Mannitol และปรึกษา PICU/NeuroSx STAT!",
+        "**ไข้ + พฤติกรรมเปลี่ยน/ซึม + ชักเฉพาะที่ (Focal seizure) + CSF Lymphocyte เด่น** -> นึกถึง **HSV Encephalitis** เสมอ! เริ่ม **IV Acyclovir ทันที** อย่ารอผล PCR/MRI!",
+        "**ไข้ + ปวดศีรษะ + Focal neuro deficit ในเด็กโรคหัวใจพิการแต่กำเนิดชนิดเขียว (Cyanotic CHD เช่น TOF) หรือหูน้ำหนวก/ไซนัสอักเสบ** -> สงสัย **Brain Abscess!** **ห้ามทำ LP!** ส่ง CT/MRI Brain with contrast ทันที!"
+      ]
+    }
   }
 ]

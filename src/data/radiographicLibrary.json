@@ -820,5 +820,41 @@
         "src": "/radiology/surg-urolithiasis-us-hydro.webp"
       }
     ]
+  },
+  {
+    "id": "ped-brain-abscess-ct-mri",
+    "ward": "PED",
+    "modality": "CT Brain with Contrast + MRI T1W+C (2 Views)",
+    "diagnosis": "Pediatric Brain Abscess — Smooth Ring-Enhancing Lesion & Perilesional Edema",
+    "image": "/radiology/ped-brain-abscess-ct.webp",
+    "findings": [
+      "Contrast-Enhanced CT Brain (ภาพที่ 1): ก้อนขอบเรียบบางติดสารทึบรังสีเป็นวงแหวน (Smooth, thin **Ring-Enhancing Lesion**) ตรงกลางสีดำเป็นหนอง (Hypodense necrotic/purulent core) ล้อมรอบด้วยเนื้อสมองบวมสีดำ (**Perilesional vasogenic edema**) และมีการกดเบียด Ventricle / **Midline shift** — **ข้อห้ามทำ Lumbar Puncture (LP) เด็ดขาดเพราะเสี่ยง Brain herniation!**",
+      "MRI Brain T1W + Gadolinium (ภาพที่ 2): เห็นผนังแคปซูลติดสีชัดเจนขอบเรียบ (Well-defined ring enhancement) พร้อม Daughter/Satellite abscess ข้างเคียง (และบน DWI/ADC จะพบ **Central Restricted Diffusion** สว่างบน DWI / มืดบน ADC ซึ่งเป็นจุดแยกจาก Necrotic tumor!)",
+      "บริบทคลินิกเด็กที่ต้องนึกถึง: **Cyanotic Congenital Heart Disease (เช่น TOF — มักเป็น Multiple abscesses!)**, หูชั้นกลางอักเสบ/Mastoiditis, Sinusitis หรือหลังผ่าตัดสมอง -> ให้ **Ceftriaxone + Vancomycin + Metronidazole** และ Consult Neurosurgery!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-Infections of the Nervous System.pdf (p.38 Contrast CT & MRI Brain Abscess)",
+    "images": [
+      {
+        "view": "CT Brain + Contrast (Ring Enhancement & Edema)",
+        "src": "/radiology/ped-brain-abscess-ct.webp"
+      },
+      {
+        "view": "MRI T1W + Contrast (Well-Defined Capsule)",
+        "src": "/radiology/ped-brain-abscess-mri.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-hsv-encephalitis-mri",
+    "ward": "PED",
+    "modality": "MRI Brain (Coronal FLAIR & Axial DWI — 4-Panel Series)",
+    "diagnosis": "Herpes Simplex Virus (HSV) Necrotizing Encephalitis — Temporal Lobe Hyperintensity",
+    "image": "/radiology/ped-hsv-encephalitis-mri.webp",
+    "findings": [
+      "MRI Brain (Gold Standard — ไวกว่า CT Brain มากในช่วงแรก!): พบ **Asymmetric Bilateral (หรือ Unilateral) Hyperintensity บน T2W/FLAIR และ Restricted Diffusion บน DWI** บริเวณ **Medial Temporal Lobe, Insular Cortex และ Inferior Frontal Lobe (Limbic System)** โดยมักเว้น Basal ganglia ไว้ (Spares basal ganglia — แตกต่างจาก JE Encephalitis ที่เด่นที่ Thalami & Basal ganglia!)",
+      "บริบทคลินิก: ไข้ + ซึม/พฤติกรรมเปลี่ยน + **ชักเฉพาะที่ (Focal seizures)** ± CSF Lymphocytic pleocytosis และมี **RBC ใน CSF** (จาก Hemorrhagic necrosis!)",
+      "การรักษาฉุกเฉิน: **เริ่ม IV Acyclovir ทันทีที่สงสัย** (ไม่ต้องรอผล MRI หรือ CSF HSV PCR!) พร้อมให้สารน้ำเพียงพอและเช็ก BUN/Cr เฝ้าระวัง Acyclovir crystal nephropathy!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-Infections of the Nervous System.pdf (p.50 HSV Necrotizing Encephalitis MRI)"
   }
 ]

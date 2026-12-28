@@ -1626,5 +1626,57 @@
         "**Platelet ลดลง > 50% ในวันที่ 5–10 หลังเริ่ม Heparin/LMWH (± เกิดลิ่มเลือดใหม่)** -> สงสัย **HIT (Heparin-Induced Thrombocytopenia)!** หยุด Heparin/LMWH ทุกชนิดทันที (รวม Heparin flush!) คำนวณ 4Ts Score และเปลี่ยนเป็น Non-heparin anticoagulant (เช่น Fondaparinux/DOAC) ปรึกษา Hematologist!"
       ]
     }
+  },
+  {
+    "id": "calcium-emergencies-ward",
+    "setting": "MED",
+    "triage_hint": "Ward (MED / SURG) — Hypercalcemic Crisis & Symptomatic Hypocalcemia",
+    "title": "Severe Hypercalcemia (Crisis) & Acute Symptomatic Hypocalcemia",
+    "subtitle": "ภาวะแคลเซียมผิดปกติฉุกเฉิน: แก้ Corrected Ca ตาม Albumin, Saline Diuresis + Calcitonin + Zoledronic Acid vs 10% Calcium Gluconate IV (+ เช็ก Mg!)",
+    "evidence_basis": "Endocrine Society Clinical Practice Guideline: Hypercalcemia of Malignancy (2023) & Hypoparathyroidism + Harrison’s Principles of Internal Medicine 21e",
+    "source_note": "Y4/MED/Lecture/Parathyroid.pdf & Y4/MED/Lecture/-Electrolyte for Students2025.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คำนวณ Corrected Calcium เสมอ (หรือส่ง Ionized Ca STAT!)**: `Corrected Ca = Measured Ca + 0.8 × (4.0 − Albumin)` — Hypercalcemic Crisis มัก **Corrected Ca >= 14 mg/dL** (หรือ >= 12 mg/dL ที่มีอาการซึม/AKI/Short QTc)!",
+      "**ส่ง 12-Lead EKG STAT ทั้งสองภาวะ!**: Hypercalcemia -> **Short QTc**, Osborn/J wave, PR prolongation, Bradyarrhythmia | Hypocalcemia -> **Prolonged QTc**, เสี่ยง **Torsades de Pointes**, ชัก/Laryngospasm/Tetany!",
+      "**ภาวะ Hypocalcemia ต้องตรวจและแก้ไข Hypomagnesemia คู่กันเสมอ!** (Mg ต่ำทำให้ PTH หลั่งไม่ได้และดื้อต่อ PTH — ให้ Ca อย่างเดียวจะไม่ขึ้นถ้า Mg < 1.5–1.8 mg/dL!)"
+    ],
+    "key_labs": [
+      "Serum Total Ca, **Albumin**, **Ionized Ca**, **PO4**, **Mg**, BUN/Cr (**CrCl สำคัญมากก่อนสั่ง Bisphosphonate!**), Elyte (K, Na, HCO3), 12-lead EKG",
+      "หาสาเหตุ Hypercalcemia: **Intact PTH** (PTH สูง/ไม่ถูกกด = Primary Hyperparathyroidism; PTH ต่ำ = Malignancy [PTHrP / Osteolytic / Multiple Myeloma SPEP/FLC] หรือ Vitamin D / Granulomatous disease)",
+      "หาสาเหตุ Hypocalcemia: ประวัติ **ผ่าตัดต่อมไทรอยด์/พาราไทรอยด์ (Post-op Hungry Bone / Hypoparathyroidism)**, Acute Pancreatitis, CKD, Massive Blood Transfusion (Citrate!), Intact PTH, 25(OH) Vitamin D"
+    ],
+    "review_highlights": [
+      "ตรวจสอบการเลือก **Antiresorptive ใน Hypercalcemia ร่วมกับ CKD (`CrCl < 30–35 mL/min`)**: **Zoledronic acid 4 mg IV ห้ามใช้เมื่อ CrCl < 30–35** (เสี่ยง Acute Renal Failure) — แนวทาง Endocrine Society 2023 แนะนำใช้ **Denosumab 60–120 mg SC** (เฝ้าระวัง Severe Hypocalcemia หลังฉีด!) หรือ Pamidronate ลดขนาด/ช้าๆ หรือ **Hemodialysis (Low-Ca dialysate)** ปรึกษา Nephro/Endo!",
+      "ตรวจสอบการให้ **Loop Diuretic (Furosemide)** ใน Hypercalcemia: **ห้ามให้แบบ Routine** เพราะทำให้ขาดน้ำและ Ca ยิ่งสูงขึ้น! ให้เฉพาะเมื่อมี **Volume Overload / CHF / Oliguric AKI** หลัง Rehydration เพียงพอแล้วเท่านั้น!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous ECG Monitor (เฝ้าระวัง **QTc prolongation / Torsades** ใน Hypocalcemia และ Bradycardia/AV block ใน Hypercalcemia!)",
+        "Strict I/O + ตรวจ Lung auscultation (เฝ้าระวัง Volume overload ระหว่างให้ 0.9% NaCl 200–300 mL/hr ในผู้สูงอายุ/CHF/CKD เป้า Urine output 100–150 mL/hr!)",
+        "ติดตาม **Total/Ionized Ca, K, Mg, PO4, BUN/Cr q6–12h** ใน 24–48 ชม. แรก และตรวจ **Chvostek / Trousseau Signs** ในผู้ป่วย Hypocalcemia (โดยเฉพาะหลังผ่าตัดไทรอยด์!)"
+      ],
+      "investigations": [
+        "STAT Total Ca, Albumin, Ionized Ca, Mg, PO4, BUN/Cr (CrCl), Elyte, 12-lead EKG",
+        "Workup สาเหตุ (ก่อนหรือพร้อมรักษา — ไม่ต้องรอผลเพื่อเริ่ม IV Saline / IV Ca!): **Intact PTH**, 25(OH)D ± PTHrP / SPEP / CXR (กรณีสงสัย Malignancy)",
+        "Consult **Endocrinology / Nephrology** ในราย Refractory Hypercalcemia (Ca > 18 mg/dL หรือ AKI/Heart failure ที่ต้องทำ **Low-Calcium Hemodialysis**!) หรือ Severe Post-op Hypocalcemia"
+      ],
+      "fluids_diet": [
+        "**Hypercalcemic Crisis — First-line Aggressive Hydration**: **0.9% NaCl 1–2 L bolus** แล้วต่อ **200–300 mL/hr IV** (ปรับลดในผู้สูงอายุ/CHF/CKD!) เพื่อรักษา **Urine output 100–150 mL/hr** และกระตุ้น Calciuresis + หยุดยาที่ทำให้ Ca สูง (Thiazide, Lithium, Ca/Vit D supplements)",
+        "**Hypocalcemia — Airway & Seizure Precautions**: เตรียมชุดช่วยหายใจข้างเตียงหากมี **Stridor / Laryngospasm / Tetany** (โดยเฉพาะหลังผ่าตัดคอ/ไทรอยด์ — แยก Neck hematoma กดหลอดลมร่วมด้วยเสมอ!)",
+        "งดการผสม Calcium IV ร่วมสายเดียวกับ **Sodium Bicarbonate หรือ Phosphate** (จะตกตะกอนทันที!)"
+      ],
+      "medications": [
+        "**Hypercalcemia — Rapid Bridge (ออกฤทธิ์เร็วใน 4–6 ชม. แต่ดื้อยา/Tachyphylaxis ใน 48 ชม.)**: **Calcitonin 4 units/kg SC/IM q12h** (นานสูงสุด 48 ชม.) ร่วมกับ **IV Bisphosphonate** (ออกฤทธิ์เต็มที่ใน 2–4 วัน): **Zoledronic Acid 4 mg IV drip ใน 15–30 นาที** (เฉพาะ CrCl >= 35!) หรือ **Pamidronate 60–90 mg IV ใน 2–4 ชม.** | **หาก CrCl < 30–35 / Bisphosphonate-refractory**: พิจารณา **Denosumab 60–120 mg SC** | **Lymphoma / Granulomatous / Vit D toxicity**: **Hydrocortisone 100 mg IV q8h หรือ Prednisolone 40–60 mg PO OD**",
+        "**Acute Symptomatic Hypocalcemia (Tetany, Seizure, Laryngospasm, QTc > 500 ms หรือ Corrected Ca < 7.5 mg/dL)**: **10% Calcium Gluconate 10–20 mL (1–2 g = 90–180 mg elemental Ca)** ผสมใน D5W/NSS 50–100 mL **IV drip ช้าๆ 10–20 นาที** ภายใต้ ECG monitor! (ห้าม IV push เร็วเสี่ยง Cardiac arrest! — ใช้ **10% CaCl2 ผ่าน Central Line เฉพาะภาวะ Cardiac Arrest** เพราะ Necrosis รุนแรงหากรั่ว!)",
+        "**Continuous Calcium Infusion (หากอาการเป็นซ้ำ / Post-thyroidectomy รุนแรง)**: **10% Calcium Gluconate 10 amp (10 g) ใน D5W/NSS 1,000 mL** (1 mg elemental Ca/mL) IV drip **50 mL/hr** (0.5–1.5 mg/kg/hr) ปรับตาม Ca q4–6h + เริ่ม **Oral Calcium Carbonate 1–2 g TID + Calcitriol 0.25–0.5 mcg PO OD–BID** + แก้ **Mg** ด้วย **50% MgSO4 2 g IV drip ใน 1–2 ชม.** หาก Mg < 1.8!"
+      ],
+      "red_flags": [
+        "**Hypocalcemia + Stridor / หายใจลำบาก / ชัก / QTc > 500 ms** -> **Airway & Arrhythmia Emergency!** ให้ **10% Calcium Gluconate 1–2 g IV ใน 10 นาที STAT** และเช็กแผลผ่าตัดไทรอยด์ว่ามี Expanding Neck Hematoma หรือไม่!",
+        "**Hypercalcemia > 14–18 mg/dL + ซึม/โคม่า/AKI/Heart Failure** -> หากให้ IV Saline ไม่ไหวหรือ Ca ไม่ลง ให้แจ้ง Nephrology ทำ **Emergency Hemodialysis (Low-Ca Dialysate)**!",
+        "**ให้ IV Calcium Gluconate เร็วเกินไปในผู้ป่วยที่กิน Digoxin** -> เสี่ยง **Digoxin Toxicity & Fatal Arrhythmia!** ต้องดริปช้าๆ ภายใต้ Continuous ECG monitoring!"
+      ]
+    }
   }
 ]

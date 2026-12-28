@@ -914,6 +914,20 @@
     ],
     "review_highlights": [
       "หัตถการ Forceps Delivery ต้องทำภายใต้การควบคุมใกล้ชิดของอาจารย์/แพทย์ประจำบ้านสูติฯ เท่านั้น — ตรวจสอบนโยบายห้องคลอด รพ. เรื่องเกณฑ์การเลือก **Forceps vs Vacuum Extraction** และเกณฑ์การทำ Mediolateral Episiotomy เพื่อลด 3rd/4th degree tear"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-forceps-locking.webp",
+        "caption": "การใส่คีมและการล็อก (Locking & 3-Point Application Check): ใส่ใบซ้ายก่อนเสมอด้วยมือซ้ายตามด้วยใบขวาแล้วล็อกด้ามให้ลงล็อกอย่างนุ่มนวล (ห้ามฝืนล็อก!) จากนั้นตรวจสอบ 3 ข้อก่อนดึง: 1) Posterior fontanelle อยู่กึ่งกลางเหนือระดับก้านคีม 1 นิ้วมือ, 2) แนว Sagittal suture ตั้งฉากกับระนาบก้านคีมและห่างเท่ากันทั้งสองใบ, 3) ช่องเปิด (Fenestration) สอดปลายนิ้วได้ไม่เกิน 1 ปลายนิ้ว + ฟัง FHR ทันทีหลังล็อก!"
+      },
+      {
+        "src": "/procedures/mdcu-forceps-axis-traction.webp",
+        "caption": "ทิศทางการดึงคีมตามแกนช่องคลอด (Axis Traction / Pajot Maneuver & Curve of Carus): ดึงอย่างนุ่มนวลเป็นจังหวะสอดคล้องกับการหดรัดตัวของมดลูก เริ่มดึงในแนวราบ/เฉียงลงล่างจน Occiput พ้นใต้ Pubic symphysis แล้วค่อยๆ ยกด้ามคีมโค้งขึ้นด้านบนขณะศีรษะเงย (Extension) พ้นฝีเย็บ"
+      },
+      {
+        "src": "/procedures/mdcu-forceps-blade-removal.webp",
+        "caption": "การถอดใบคีม (Blade Removal — Reverse Order): เมื่อศีรษะทารกคลอดจนพ้น Vulvar ring และควบคุมได้ด้วย Modified Ritgen maneuver แล้ว ให้ปลดล็อกและถอดใบขวาออกก่อนแล้วจึงถอดใบซ้าย (ย้อนลำดับตอนใส่) โดยหมุนถอดตามแนวโค้งของศีรษะเพื่อลดการฉีกขาดของฝีเย็บ"
+      }
     ]
   }
 ]

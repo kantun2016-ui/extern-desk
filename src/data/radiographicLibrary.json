@@ -942,5 +942,51 @@
       "**ข้อควรระวัง (Critical Pitfall)**: CXR ปกติพบได้ถึง 10–20% ใน Acute Aortic Dissection — **ห้ามใช้ CXR ปกติในการ Rule out!** หากมีอาการเจ็บอกฉีกขาดร้าวหลัง/ADD-RS สูง ต้องส่ง **CTA Whole Aorta STAT** พร้อมคุม HR < 60–80 bpm และ SBP 100–120 mmHg ด้วย IV Beta-blocker ก่อน Vasodilator!"
     ],
     "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Guideline; p.32 CXR Signs of Aortic Dissection)"
+  },
+  {
+    "id": "ped-wilms-tumor-ct",
+    "ward": "PED",
+    "modality": "CT Abdomen & Chest with Contrast (Coronal + Axial — 2 Views)",
+    "diagnosis": "Wilms’ Tumor (Nephroblastoma) — Renal Claw Sign & Pulmonary Metastasis",
+    "image": "/radiology/ped-wilms-axial-ct-met.webp",
+    "findings": [
+      "**Claw Sign (จำเพาะต่อก้อนจากเนื้อไต!)**: ก้อนขนาดใหญ่ขอบเรียบเกิดจากเนื้อไต (Intrarenal mass) ทำให้เนื้อไตปกติที่เหลือโอบรอบขอบก้อนคล้ายก้ามปู (ลูกศรเหลืองในภาพ Axial) — จุดแยกสำคัญจาก Neuroblastoma คือ **Wilms ดันหลอดเลือดใหญ่ (Aorta/IVC) ออกด้านข้างแต่ไม่โอบรัด (Displaces, does NOT encase!)**, มัก **ไม่ข้ามแนวกลางลำตัว** และพบหินปูนน้อย (< 10–15%)!",
+      "ตรวจ Staging บน CT Abdomen & Chest (ภาพที่ 1–2): ต้องประเมิน 1) **ไตอีกข้าง** (5–10% เป็น Bilateral Stage V!), 2) **Tumor thrombus ใน Renal vein / IVC** (ลูกศรสีส้ม — สำคัญต่อการวางแผนผ่าตัด!), และ 3) **CT Chest หา Pulmonary Metastasis** (ลูกศรดำ/วงแดง — ตำแหน่งแพร่กระจายพบบ่อยที่สุดของ Wilms Stage IV!)",
+      "บริบทคลินิกเด็ก (Peak 3–4 ปี): ก้อนในท้องโตเร็วไม่เจ็บ (**ห้ามคลำแรงซ้ำๆ เสี่ยง Tumor rupture เปลี่ยนเป็น Stage III!**) ± Hypertension (25–75%), Hematuria, WAGR / Denys-Drash / Beckwith-Wiedemann syndrome"
+    ],
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out 681103 WILM'S TUMOR.pdf (น.อ.หญิง ผศ.(พิเศษ) ณัฐพรทิรา ผลาการกุล; p.13–14)",
+    "images": [
+      {
+        "view": "Axial CT Abd + Chest (Claw Sign, IVC Thrombus & Lung Met)",
+        "src": "/radiology/ped-wilms-axial-ct-met.webp"
+      },
+      {
+        "view": "Coronal CT Abdomen (Left Intrarenal Mass)",
+        "src": "/radiology/ped-wilms-coronal-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-neuroblastoma-ct-xray",
+    "ward": "PED",
+    "modality": "CT Abdomen/Chest/Neck with Contrast (Axial & Coronal — 2 Views)",
+    "diagnosis": "Neuroblastoma — Crossing Midline, Stippled Calcifications & Vascular Encasement",
+    "image": "/radiology/ped-neuroblastoma-4panel-ct.webp",
+    "findings": [
+      "4 Radiographic Hallmarks แยกจาก Wilms’ Tumor (ภาพที่ 1–2): 1) **Coarse/Stippled Calcifications** พบสูงถึง 85–90% (ภาพ A ลูกศรดำ), 2) **Extrarenal / Suprarenal Origin** ดันไตลงล่างและออกด้านข้าง (ภาพ B ลูกศรขาว — ไม่มี Claw sign!), 3) **Crossing the Midline** (ข้ามแนวกลางลำตัวชัดในภาพ Axial CT), และ 4) **Encasing Great Vessels** (โอบรัด Aorta / IVC / Renal vessels และอาจลุกลามเข้า Neural foramen กดไขสันหลังเป็น Dumbbell tumor — ภาพ C ลูกศรดำ!)",
+      "บริบทคลินิกเด็ก (พบบ่อย < 5 ปี, พีค ~1–2 ปี — Extracranial solid tumor พบบ่อยที่สุดในเด็ก!): ก้อนในท้อง/Posterior mediastinum, **Raccoon eyes** (Periorbital ecchymosis จาก Orbital met), **Opsoclonus-Myoclonus-Ataxia (“Dancing Eyes”)**, **Horner syndrome** (ก้อนที่คอ/ยอดอก), หรือท้องเสียเรื้อรัง (VIPoma)",
+      "การตรวจยืนยัน: **24-hr Urine VMA/HVA (> 3 SD)**, Serum NSE, **Bone Marrow Aspiration/Biopsy** (Small round blue cells + **Homer-Wright Rosettes**), Tissue biopsy (เช็ก **MYCN amplification**!) และ **I-131 / I-123 MIBG Scan**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out 681103 NEUROBLASTOMA.pdf (น.อ.หญิง ผศ.(พิเศษ) ณัฐพรทิรา ผลาการกุล; p.5 & p.9)",
+    "images": [
+      {
+        "view": "4-Panel CT (Calcifications, Kidney Shift & Vessel Encasement)",
+        "src": "/radiology/ped-neuroblastoma-4panel-ct.webp"
+      },
+      {
+        "view": "Axial CT Abdomen (Midline-Crossing Retroperitoneal Mass)",
+        "src": "/radiology/ped-neuroblastoma-axial-ct.webp"
+      }
+    ]
   }
 ]

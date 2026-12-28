@@ -1317,5 +1317,58 @@
         "**ไข้ + ปวดศีรษะ + Focal neuro deficit ในเด็กโรคหัวใจพิการแต่กำเนิดชนิดเขียว (Cyanotic CHD เช่น TOF) หรือหูน้ำหนวก/ไซนัสอักเสบ** -> สงสัย **Brain Abscess!** **ห้ามทำ LP!** ส่ง CT/MRI Brain with contrast ทันที!"
       ]
     }
+  },
+  {
+    "id": "ped-itp-hemophilia-apcd",
+    "setting": "PED",
+    "triage_hint": "PED (Hemato) — Acute ITP, Hemophilia Bleed & Infant APCD (Vit K Def)",
+    "title": "Pediatric Acute ITP, Hemophilia Bleeding & Infant APCD (Vit K Deficiency)",
+    "subtitle": "ภาวะเลือดออกผิดปกติในเด็ก: เกณฑ์รักษา ITP (Thai 2566 / ASH 2019), สูตรคิด Factor VIII/IX ใน Hemophilia และกู้ชีพ APCD ด้วย Vit K + FFP!",
+    "evidence_basis": "Thai Pediatric ITP CPG 2566 & Thai Hemophilia/VWD CPG 2566 + ASH 2019 Pediatric ITP Guideline + WFH 2020 Hemophilia Guideline",
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out Bleeding Yr4 681016.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**คัดกรอง Intracranial Hemorrhage (ICH) และ Life-Threatening Bleeding ก่อนเสมอ!** (ปวดหัว อาเจียน ซึม ชัก กระหม่อมโป่ง หนังตาตก, ถ่ายดำ/อาเจียนเป็นเลือด, ปัสสาวะเป็นเลือดแดงสด, เลือดกำเดา/เหงือกไหลไม่หยุด = **Wet Purpura**)",
+      "**กฎทอง Hemophilia (“Treat First, Image Later!”)**: หากเด็ก Hemophilia มี **Head Trauma หรือสงสัยเลือดออกในสมอง/คอ/ช่องท้อง/ข้อ** -> **ให้ Factor VIII / IX Concentrate ทันทีภายใน < 2 ชม. (เป้า 80–100% ใน ICH/Major!)** ห้ามรอผล CT Brain หรือ Lab ก่อนให้ Factor!",
+      "**ทารกอายุ 2 สัปดาห์ – 2 เดือน กินนมแม่ล้วน + ไม่ได้ฉีด Vit K แรกเกิด (หรือท่อน้ำดีตีบ) มาด้วยชัก/ซึม/ซีด + PT & aPTT ยาวมากแต่ Platelet ปกติ** -> **APCD (Vitamin K Deficiency Bleeding)!** ให้ **Vitamin K1 1–5 mg IV + FFP 10–20 mL/kg STAT!**"
+    ],
+    "key_labs": [
+      "CBC with **Peripheral Blood Smear (PBS)** (ITP ต้องเป็น Isolated Thrombocytopenia + Giant platelets; หากพบ **Blast / Anemia / Leukopenia / Hepatosplenomegaly / ปวดกระดูก** -> สงสัย **Leukemia** ห้ามให้ Steroid ก่อนทำ Bone Marrow!)",
+      "Coagulogram (PT, aPTT, TT, Fibrinogen): **aPTT ยาวเดี่ยว + PT/Plt ปกติ** = Hemophilia A/B (ส่ง Mixing study, Factor VIII/IX level, vWF) | **PT & aPTT ยาวคู่ + Plt/TT ปกติ** ในทารก = **APCD**!",
+      "Type & Crossmatch (เตรียม PRC / FFP / Platelet ตามข้อบ่งชี้), UA (ดู Gross hematuria), **CT Brain STAT** (หลังให้ Factor/การรักษาฉุกเฉินทันทีในรายสงสัย ICH!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **First-line Pediatric ITP** ตาม **Thai Pediatric ITP CPG 2566 / ASH 2019**: เด็กที่มีแค่ **Skin bleeding เล็กน้อย (Grade 1–2, ไม่มี Mucosal/Wet bleeding)** แม้ Plt < 20,000 แนะนำ **Observation + Bleeding precautions** (ไม่จำเป็นต้องให้ยา!); หากมี Mucosal bleeding/เสี่ยงสูงเลือก **Prednisolone 2–4 mg/kg/day (max 120–200 mg) x 4–7 วัน** หรือ **IVIG 0.8–1 g/kg IV single dose** — และ **ห้ามให้ Steroid หากยังแยก Acute Leukemia ไม่ได้ชัดเจน!**",
+      "ตรวจสอบสูตรคำนวณ **Factor Replacement ใน Hemophilia** (สไลด์ Thai Hemophilia CPG 2566): **Factor VIII 1 U/kg เพิ่มระดับ FVIII 2%** (สูตร: `Units = kg × Desired % rise × 0.5`, ให้ซ้ำ q8–12h) | **Factor IX 1 U/kg เพิ่มระดับ FIX 1%** (สูตร: `Units = kg × Desired % rise × 1.0`, ให้ซ้ำ q12–24h) — ยืนยันความพร้อมของ Factor concentrate / Cryoprecipitate / FFP ในคลังเลือด รพ.!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + **Pediatric GCS / Neuro signs / Fontanelle** q1–2h ในราย High-risk bleeding (Plt < 10,000–20,000, Wet purpura, APCD, หรือ Hemophilia head trauma!)",
+        "เฝ้าระวังเลือดออกตามเยื่อบุ (Oral blood blisters/Wet purpura, Epistaxis, GI bleed, Gross hematuria) และขนาดข้อบวม/รอบกล้ามเนื้อ (Hemarthrosis / Compartment syndrome ใน Hemophilia!)",
+        "ติดตาม CBC (Plt/Hb) ที่ 24–48 ชม. หลังให้ IVIG/Steroid ใน ITP หรือหลังให้ Factor/FFP + PT/aPTT ใน APCD"
+      ],
+      "investigations": [
+        "CBC + **Peripheral Blood Smear (ดูโดยแพทย์เพื่อแยก Leukemia / TTP-HUS / Giant pale platelets ของ APDE!)**, PT, aPTT, TT, Reticulocyte count, Blood group & Crossmatch",
+        "กรณี **ITP ที่สงสัย Atypical** (มีไข้ ปวดกระดูก ตับม้ามโต ต่อมน้ำเหลืองโต หรือเม็ดเลือดขาว/แดงผิดปกติร่วม): **Consult Pediatric Hematology ทำ Bone Marrow Aspiration ก่อนให้ Steroid!**",
+        "กรณีสงสัย **ICH (ปวดหัว/อาเจียน/ซึม/ชัก)** ใน ITP / Hemophilia / APCD: ส่ง **CT Brain STAT** (ใน Hemophilia ให้ Factor VIII/IX ก่อนส่งไปห้อง CT!)"
+      ],
+      "fluids_diet": [
+        "**Bleeding Precautions**: งดกิจกรรมโลดโผน/กีฬาปะทะ, อาหารอ่อน (Soft diet), แปรงฟันขนนุ่ม, **ห้ามฉีดยาเข้ากล้ามเนื้อ (NO IM injection!)**, **ห้ามวัดไข้ทางทวารหนัก**, และ **งดยา NSAIDs / Aspirin** เด็ดขาด!",
+        "**Hemophilia — RICE สำหรับ Hemarthrosis / Muscle Bleed**: พักข้อ (Rest), ประคบเย็น (Ice), พันยืดเบาๆ (Compression) และยกสูง (Elevation) ร่วมกับการให้ Factor ภายใน < 2 ชม. (งดเจาะข้อโดยไม่ให้ Factor ก่อน!)",
+        "กรณี **APCD ที่มี Subdural hematoma / Increased ICP**: ยกหัวสูง 30°, NPO, ให้ Isotonic fluid และเตรียม NeuroSx/Subdural tapping หลังให้ Vit K + FFP!"
+      ],
+      "medications": [
+        "**Pediatric ITP — Moderate/Mucosal Bleeding (Grade 3 / ASH 2019 & Thai 2566)**: **Prednisolone 2–4 mg/kg/day PO** (max 120–200 mg/day นาน 4 วัน หรือ 1–2 mg/kg/day นาน 7 วัน — ไม่เกิน 7 วัน!) **หรือ** **IVIG 0.8–1 g/kg IV single dose** (เกล็ดเลือดขึ้นเร็วกว่าใน 24–48 ชม.!) ± **Tranexamic Acid 25 mg/kg/dose PO/IV q8h** (ห้ามใช้ใน Gross hematuria!)",
+        "**Pediatric ITP — Life-Threatening / ICH Emergency (Triple Therapy STAT!)**: **1) Platelet Concentrate 2–3 เท่าของขนาดปกติ (0.2–0.3 U/kg หรือ 1–2 Single-donor units IV)** + **2) IVIG 1 g/kg IV** + **3) IV Methylprednisolone 30 mg/kg/day (max 1 g/day) x 3 วัน**!",
+        "**Hemophilia A / B — Acute Bleed (< 2 ชม.!)**: Minor/Joint/Muscle (เป้า 30–50%): **FVIII 15–25 U/kg IV** หรือ **FIX 30–50 U/kg IV** | Major/ICH/Neck/GI/Surgery (เป้า 80–100%): **FVIII 50 U/kg IV STAT** (ต่อ 25 U/kg q8–12h) หรือ **FIX 100 U/kg IV STAT** (ต่อ 50 U/kg q12–24h) | *หากไม่มี Factor Concentrate*: **Cryoprecipitate 1–2 bags/10 kg** (Hemophilia A) หรือ **FFP 15–20 mL/kg** (Hemophilia B)",
+        "**Infant APCD (Vitamin K Deficiency Bleeding — STAT!)**: **Vitamin K1 1–5 mg IV ช้าๆ** (ออกฤทธิ์ใน 2–3 ชม.) + **FFP 10–20 mL/kg IV STAT** (เติม Factor II, VII, IX, X ทันที!) + **PRC 10 mL/kg** หากซีดรุนแรง (± Anticonvulsant หากชัก!)"
+      ],
+      "red_flags": [
+        "**เด็ก Hemophilia หัวกระแทกแม้ไม่มีอาการหรือยังตื่นดี** -> **ให้ Factor VIII/IX เป้า 80–100% STAT ก่อนส่ง CT Brain!** ห้ามรอดูอาการเพราะ ICH ใน Hemophilia เสียชีวิตได้รวดเร็ว!",
+        "**เด็ก ITP ที่มี Plt < 10,000–20,000 + Wet Purpura (ตุ่มเลือดในปาก/เลือดกำเดาไหลไม่หยุด/ปัสสาวะเป็นเลือด) หรือปวดหัว/ซึม** -> เสี่ยง ICH สูงสุด! ห้ามส่งกลับบ้าน ให้ Admit และเตรียม **IVIG + Methylprednisolone ± Platelet Transfusion STAT!**",
+        "**สงสัย ITP แต่มี ซีด (ไม่สัมพันธ์กับเลือดออก), ตับม้ามโต, ปวดกระดูก หรือ WBC ผิดปกติ** -> **ห้ามเริ่ม Corticosteroids ก่อน Consult Pediatric Hematology ทำ Bone Marrow!** เพราะอาจกด Blast และทำให้จัดกลุ่มเสี่ยง Acute Leukemia คลาดเคลื่อน!"
+      ]
+    }
   }
 ]

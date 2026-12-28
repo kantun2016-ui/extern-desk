@@ -1174,5 +1174,277 @@
         "src": "/radiology/ped-caroli-central-dot-us.webp"
       }
     ]
+  },
+  {
+    "id": "med-acute-ischemic-stroke-dwi-ht",
+    "ward": "MED",
+    "modality": "MRI Brain (DWI + FLAIR) & Post-rtPA CT Brain (2 Views)",
+    "diagnosis": "Acute Ischemic Stroke — WAKE-UP DWI/FLAIR Mismatch (< 4.5 hr) & Hemorrhagic Transformation (HI1–PH2)",
+    "image": "/radiology/med-stroke-dwi-flair-mismatch-mri.webp",
+    "findings": [
+      "**WAKE-UP Trial MRI DWI+/FLAIR− Mismatch (ภาพที่ 1)**: พบรอยโรคสมองขาดเลือดสว่างชัดบน **DWI** (Restricted diffusion — ลูกศรแดง) แต่ยังไม่เห็นความผิดปกติบน **FLAIR** -> บ่งชี้ว่า **เวลาเริ่มเกิดอาการ (Onset) < 4.5 ชั่วโมง!** ทำให้สามารถพิจารณาให้ **IV Thrombolysis (Alteplase / Tenecteplase)** ในผู้ป่วย Wake-up stroke / Unknown onset time ได้!",
+      "**Hemorrhagic Transformation หลังให้ IV Thrombolysis — ECASS Classification (ภาพที่ 2)**: พบ 2–7% (65% เกิดภายใน 12 ชม. แรก!) แบ่งเป็น **HI1** (Small petechiae ตามขอบเนื้อสมองตาย), **HI2** (Confluent petechiae ไม่มี Mass effect), **PH1** (ก้อนเลือดในเนื้อสมอง **<= 30%** ของพื้นที่ขาดเลือด + Mild mass effect) และ **PH2** (ก้อนเลือดขนาดใหญ่ **> 30%** ของพื้นที่ขาดเลือด + Significant mass effect — สัมพันธ์กับอัตราตายสูงสุด!)",
+      "**Cutoffs & Emergency Reversal (AHA/ASA)**: คุม **BP < 180/105 mmHg** ตลอด 24 ชม. หลัง IV rtPA; หากอาการทางระบบประสาททรุดลงส่ง **NCCT Brain STAT** และหากเกิด **Symptomatic ICH (sICH)** ภายใน 24 ชม. -> หยุดยา, ส่ง Fibrinogen และให้ **Cryoprecipitate 10 units IV** (เป้า **Fibrinogen >= 150 mg/dL**) ± Tranexamic acid!"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/stroke update 2025 อ.ธัญลักษณ์.pdf (WAKE-UP Trial NEJM & Yaghi et al. AHA/ASA Stroke 2017; p.33 & p.54)",
+    "images": [
+      {
+        "view": "MRI Brain — DWI+/FLAIR− Mismatch (WAKE-UP < 4.5 hr)",
+        "src": "/radiology/med-stroke-dwi-flair-mismatch-mri.webp"
+      },
+      {
+        "view": "NCCT Brain — Post-rtPA Hemorrhagic Transformation (HI1–PH2)",
+        "src": "/radiology/med-stroke-hemorrhagic-transform-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-cvst-empty-delta-ct-ctv",
+    "ward": "MED",
+    "modality": "Non-Contrast CT Brain + CT Venography — CTV (2 Views)",
+    "diagnosis": "Cerebral Venous Sinus Thrombosis (CVST) — Cord/Dense Sinus Sign & 'Empty Delta Sign'",
+    "image": "/radiology/med-cvst-empty-delta-ctv.webp",
+    "findings": [
+      "**CT Venography (CTV) — 'Empty Delta Sign' (ภาพที่ 1, วงเหลือง/ลูกศรขาว)**: พบ **Triangular Filling Defect** (ลิ่มเลือดสีเข้มไม่จับสารทึบรังสีตรงกลาง) ล้อมรอบด้วยผนัง Dura ของ **Superior Sagittal Sinus** ที่จับสารทึบรังสีสว่างเป็นรูปสามเหลี่ยม — สัญญาณจำเพาะของ CVST!",
+      "**Non-Contrast CT Brain (ภาพที่ 2)**: พบ **Hyperdense Venous Sinus / Cord Sign** (ลิ่มเลือดขาวใน Transverse/Sigmoid sinus — ลูกศรแดงและฟ้า) ร่วมกับ **Venous Infarction / Multifocal Hemorrhage** ที่ **ไม่ตรงตามเขตหลอดเลือดแดง (Non-arterial territory!)** และสมองบวม!",
+      "**บริบทคลินิกและการรักษา**: พบบ่อยในหญิงวัยเจริญพันธุ์ (OCP/ตั้งครรภ์/หลังคลอด), Antiphospholipid syndrome, Malignancy หรือติดเชื้อใกล้เคียง มาด้วยปวดหัว ความดันในกะโหลกสูง ชัก หรืออ่อนแรง — **การรักษาหลักคือ Systemic Anticoagulation (LMWH / UFH) แม้จะมี Venous hemorrhage ร่วมด้วย!** (ทำ Decompressive craniectomy / Endovascular thrombectomy หากอาการทรุด/Herniation)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (น.ท.ธนบัตร สมบูรณ์ทรัพย์, NeuroSx BAH; p.22–24)",
+    "images": [
+      {
+        "view": "CT Venography (CTV) — 'Empty Delta Sign'",
+        "src": "/radiology/med-cvst-empty-delta-ctv.webp"
+      },
+      {
+        "view": "Non-Contrast CT Brain — Hyperdense Sinus & Venous Infarct",
+        "src": "/radiology/med-cvst-ncct.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-calcific-pericarditis-cxr",
+    "ward": "MED",
+    "modality": "Chest X-ray (PA + Lateral — 2 Views)",
+    "diagnosis": "Constrictive / Calcific Pericarditis — Pericardial Calcification Shell",
+    "image": "/radiology/med-calcific-pericarditis-lat-cxr.webp",
+    "findings": [
+      "**Lateral CXR (ภาพที่ 1 — เห็นชัดที่สุด!)**: พบเส้นหินปูนขาวทึบ (**Curvilinear Pericardial Calcification**) หุ้มรอบขอบหน้าและขอบล่างของเงาหัวใจ (Anterior & Diaphragmatic surfaces / AV groove) — เป็นหลักฐานชัดเจนของ **Chronic Constrictive Pericarditis** (สาเหตุพบบ่อยในไทยคือ **Tuberculous Pericarditis**, หลังผ่าตัดหัวใจ หรือฉายแสง!)",
+      "**PA CXR (ภาพที่ 2)**: ขนาดเงาหัวใจมัก **ปกติหรือโตเพียงเล็กน้อย** (ต่างจาก Large Pericardial Effusion ที่เป็น Water-bottle heart!) ร่วมกับอาจเห็นแนวหินปูนจางๆ ตามขอบหัวใจและ Pleural effusion",
+      "**การยืนยันทางคลินิก**: ตรวจพบ JVP สูง + **Kussmaul sign**, Pericardial knock, อาการบวม/ท้องมานเด่น (Right-sided HF) — ยืนยันด้วย **Echocardiogram (Septal bounce, Ventricular interdependence, Annulus reversus)** และ **CT Chest / Cardiac MRI** (Pericardial thickness **> 4 mm**) -> การรักษาหายขาดคือ **Surgical Pericardiectomy**!"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.2–3)",
+    "images": [
+      {
+        "view": "Lateral CXR (Anterior & Inferior Pericardial Calcification)",
+        "src": "/radiology/med-calcific-pericarditis-lat-cxr.webp"
+      },
+      {
+        "view": "PA Upright CXR (Normal-Sized Heart Silhouette)",
+        "src": "/radiology/med-calcific-pericarditis-pa-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-prosthetic-valves-cxr",
+    "ward": "MED",
+    "modality": "Chest X-ray (PA + Lateral — 2 Views)",
+    "diagnosis": "Prosthetic Aortic & Mitral Heart Valves (AV & MV Localization + Sternotomy Wires)",
+    "image": "/radiology/med-prosthetic-valves-lat-cxr.webp",
+    "findings": [
+      "**วิธีแยกลิ้นหัวใจเทียม Aortic Valve (AV) vs Mitral Valve (MV) บน Lateral CXR (ภาพที่ 1 — กฎแนวทแยง!)**: ลากเส้นสมมติจาก **Carina ลงมาที่ Anterior Costophrenic Angle (Apex)** -> **Aortic Valve (AV)** จะอยู่ **ด้านหน้าและสูงกว่า (Anterior-Superior)** เหนือเส้น และ **Mitral Valve (MV)** จะอยู่ **ด้านหลังและต่ำกว่า (Posterior-Inferior)** ใต้เส้น (ขนาดวงแหวน MV มักใหญ่กว่า AV!) พร้อมเห็น **Median Sternotomy Wires**!",
+      "**PA CXR (ภาพที่ 2)**: เห็นวงแหวนโลหะทึบรังสี 2 วงซ้อนใกล้กันบริเวณกลางทรวงอก โดย **AV อยู่สูงกว่า MV เล็กน้อย** (และมักเปิดมุมเฉียงไปทางไหล่ขวา)",
+      "**ข้อควรระวังทางคลินิก (Warfarin Target INR!)**: ผู้ป่วย **Mechanical Valve** ต้องได้ **Warfarin ตลอดชีวิต** (**ห้ามใช้ DOAC เด็ดขาด!**) — เป้า **INR: Mechanical Aortic = 2.0–3.0** (หากไม่มีปัจจัยเสี่ยงอื่น) | **Mechanical Mitral (หรือ Double Mechanical AV+MV) = 2.5–3.5**!"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.24–25)",
+    "images": [
+      {
+        "view": "Lateral CXR (AV Anterior-Superior vs MV Posterior-Inferior)",
+        "src": "/radiology/med-prosthetic-valves-lat-cxr.webp"
+      },
+      {
+        "view": "PA Upright CXR (Double Valve Prostheses & Sternotomy Wires)",
+        "src": "/radiology/med-prosthetic-valves-pa-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-kartagener-dextrocardia-cxr",
+    "ward": "MED",
+    "modality": "Chest X-ray (PA Upright)",
+    "diagnosis": "Kartagener Syndrome (Primary Ciliary Dyskinesia) — Situs Inversus Totalis & Bronchiectasis",
+    "image": "/radiology/med-kartagener-dextrocardia-cxr.webp",
+    "findings": [
+      "**Classic Triad ของ Kartagener Syndrome**: 1) **Situs Inversus Totalis** — เห็น **Dextrocardia** (ปลายหัวใจ/Apex ชี้ไปทางขวา + Aortic knob อยู่ขวา), เงากะบังลมซ้ายสูงกว่าขวา (ตับอยู่ซ้าย) และ **Gastric Air Bubble อยู่ใต้กะบังลมขวา!** (เช็กตัวอักษร Marker **`L`** มุมบนขวาของฟิล์มเสมอเพื่อยืนยันว่าไม่ได้กลับฟิล์ม!), 2) **Bilateral Lower-Lobe Bronchiectasis** (เห็นเงารางรถไฟ Tram-track & Ring shadows/Honeycombing ที่ปอดล่างสองข้าง), 3) **Chronic Sinusitis**",
+      "**ข้อควรระวังเมื่อทำ 12-Lead EKG ใน Dextrocardia**: หากติดขั้วปกติจะพบ **Inverted P-QRS-T ใน Lead I, aVL** และ Poor R-wave progression ใน V1–V6 -> ต้องติด **Right-sided Precordial Leads (V1R–V6R) และสลับสายแขนซ้าย-ขวา** เพื่อแปลผล Ischemia/Arrhythmia ได้ถูกต้อง!"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.38–39)"
+  },
+  {
+    "id": "surg-hypertensive-ich-ct",
+    "ward": "SURG",
+    "modality": "Non-Contrast CT Brain (2 Multi-Panel Views)",
+    "diagnosis": "Spontaneous Hypertensive Intracerebral Hemorrhage (ICH) — 4 Classic Locations & IVH / EVD",
+    "image": "/radiology/surg-htn-ich-4locations-ct.webp",
+    "findings": [
+      "**4 ตำแหน่งจำเพาะของ Hypertensive ICH (ภาพที่ 1 — จาก Microaneurysm ของ Perforating Arteries)**: 1) **Basal Ganglia / Putamen** (พบบ่อยสุด ~50% — Lenticulostriate a.), 2) **Thalamus** (มักแตกเข้า Ventricle!), 3) **Pons** (Pinpoint pupils, Coma/Locked-in syndrome), 4) **Cerebellum** (เสี่ยงกด 4th ventricle เกิด Hydrocephalus & Brainstem compression เฉียบพลัน!) — *หากเลือดออกนอก 4 ตำแหน่งนี้ (เช่น Lobar/อายุน้อย) ต้องส่ง CTA/MRA/CTV หา Aneurysm, AVM, CVST, Tumor หรือ CAA เสมอ!*",
+      "**Intraventricular Hemorrhage (IVH) & Ventriculostomy / EVD (ภาพที่ 2)**: เลือดแตกเข้า Lateral & 3rd ventricles ทำให้เกิด **Acute Obstructive Hydrocephalus** (Temporal horns ขยายโต!) -> รักษาด่วนด้วยการใส่ **External Ventricular Drain (EVD)**",
+      "**Surgical Volume Cutoffs (`ABC/2` Formula) & BP Target**: **Basal Ganglia / Supratentorial ICH > 30 mL** (ร่วมกับซึม/Midline shift) หรือ **Cerebellar ICH > 15 mL (หรือเส้นผ่านศูนย์กลาง > 3 cm)** หรือมี **Hydrocephalus** -> พิจารณาผ่าตัด Craniotomy/EVD! + คุม **SBP < 140 mmHg** (IV Nicardipine) และยกหัว 30°!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (น.ท.ธนบัตร สมบูรณ์ทรัพย์, NeuroSx BAH; p.10, 13–14, 17)",
+    "images": [
+      {
+        "view": "4 Classic Hypertensive ICH Locations (BG, Thalamus, Pons, Cerebellum)",
+        "src": "/radiology/surg-htn-ich-4locations-ct.webp"
+      },
+      {
+        "view": "IVH with Acute Hydrocephalus & External Ventricular Drain (EVD)",
+        "src": "/radiology/surg-ich-ivh-evd-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-subarachnoid-hemorrhage-ct",
+    "ward": "SURG",
+    "modality": "Non-Contrast CT Brain (3 Axial Cisternal Levels)",
+    "diagnosis": "Aneurysmal Subarachnoid Hemorrhage (SAH) — Basal Cistern 'Star Sign', Sylvian & Quadrigeminal Cisterns",
+    "image": "/radiology/surg-sah-basal-cistern-ct.webp",
+    "findings": [
+      "**Basal Cisterns — 'Star Sign / Pentagonal Hyperdensity' (ภาพที่ 1)**: พบเลือดสีขาว (Hyperdense blood) เต็ม Suprasellar / Basal cisterns ล้อมรอบก้านสมองคล้ายรูปดาว — ความไวของ NCCT Brain สูงถึง **~98–100% ภายใน 6 ชม. แรก** หลังเริ่มปวดศีรษะรุนแรงฉับพลัน ('Thunderclap / Worst headache of life')!",
+      "**Interhemispheric & Sylvian Fissures (ภาพที่ 2)**: เลือดขาวเข้มในร่อง Interhemispheric fissure (มักเกิดจาก **AComA aneurysm**) และ Sylvian fissure (มักเกิดจาก **MCA bifurcation aneurysm**) + **Quadrigeminal / Ambient Cisterns (ภาพที่ 3, วงเหลือง)** ล้อมรอบ Midbrain!",
+      "**การจัดการด่วน & Cutoffs**: ส่ง **CTA Brain** (หรือ DSA) หา Aneurysm เพื่อทำ **Early Surgical Clipping / Endovascular Coiling**, ให้ **Oral Nimodipine 60 mg q4h x 21 วัน** (ป้องกัน Delayed Cerebral Ischemia / Vasospasm วันที่ 4–14!), คุม SBP < 140–160 mmHg ก่อนอุดหลอดเลือด และเฝ้าระวัง Acute Hydrocephalus!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-ICH นสพ.pdf (น.ท.ธนบัตร สมบูรณ์ทรัพย์, NeuroSx BAH; p.18–21)",
+    "images": [
+      {
+        "view": "Axial NCCT — Basal Cisterns ('Star Sign')",
+        "src": "/radiology/surg-sah-basal-cistern-ct.webp"
+      },
+      {
+        "view": "Axial NCCT — Interhemispheric & Sylvian Fissures",
+        "src": "/radiology/surg-sah-sylvian-interhemispheric-ct.webp"
+      },
+      {
+        "view": "Axial NCCT — Quadrigeminal & Ambient Cisterns",
+        "src": "/radiology/surg-sah-diffuse-cisternal-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-meningioma-ct-mri",
+    "ward": "SURG",
+    "modality": "Contrast CT Brain + T1W+C MRI (Axial & Sagittal — 2 Views)",
+    "diagnosis": "Meningioma (Extra-Axial Dural-Based Tumor) — 'Dural Tail Sign' & White Matter Buckling",
+    "image": "/radiology/surg-meningioma-dural-tail-mri.webp",
+    "findings": [
+      "**Extra-Axial Hallmarks & 'Dural Tail Sign' บน T1W+C MRI (ภาพที่ 1)**: ก้อนขอบเรียบชัดเจน ฐานกว้างติดเยื่อหุ้มสมอง (**Broad-based dural attachment**), จับสารทึบรังสีสว่างสม่ำเสมอ (**Avid homogeneous enhancement**) พร้อมเห็นแนวเยื่อหุ้มสมองหนาและจับสีลากยาวต่อจากขอบก้อน (**Dural Tail Sign** — ลูกศรฟ้า!) และอาจเห็น **CSF Cleft** / Buckling ของ Gray-white matter junction!",
+      "**Parasagittal Meningioma บน Contrast CT (ภาพที่ 2)**: ก้อน Extra-axial ขอบชัดติดแนว Falx cerebri พร้อม **Dural tail** และ **Perilesional Vasogenic Edema** (เงาดำรอบก้อน — ลูกศรฟ้าใหญ่) ทำให้เกิดอาการชัก (27–41%) หรือแขนขาอ่อนแรง!",
+      "**การดูแลเบื้องต้นในวอร์ด**: ประเมินอาการ ICP สูง (ให้ **IV Dexamethasone** ลด Vasogenic edema หากมีอาการบวมกดสมอง + Anti-seizure medication หากมีประวัติชัก) และปรึกษา NeuroSx วางแผน **Safe Maximal Resection** (หรือ Observation/SRS ในก้อนเล็กไม่มีอาการ!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor (NeuroSx BAH; p.20–21 & p.33)",
+    "images": [
+      {
+        "view": "T1W+C MRI (Axial & Sagittal — Avid Enhancement & Dural Tail)",
+        "src": "/radiology/surg-meningioma-dural-tail-mri.webp"
+      },
+      {
+        "view": "Contrast CT Brain (Parasagittal Meningioma with Dural Tail & Edema)",
+        "src": "/radiology/surg-meningioma-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-pituitary-macroadenoma-mri",
+    "ward": "SURG",
+    "modality": "MRI Brain / Pituitary Protocol (Coronal + Sagittal T1W+C — 2 Views)",
+    "diagnosis": "Pituitary Macroadenoma (> 10 mm) — Sellar-Suprasellar Mass & Optic Chiasm Compression",
+    "image": "/radiology/surg-pituitary-macroadenoma-cor-mri.webp",
+    "findings": [
+      "**Coronal MRI Pituitary (ภาพที่ 1, ลูกศรสีขาว)**: ก้อนเนื้อขนาด **>= 10 mm (Macroadenoma; < 10 mm = Microadenoma)** ขยายออกจาก Sella Turcica ขึ้นสู่ Suprasellar cistern กดเบียด **Optic Chiasm** จากด้านล่าง (ทำให้เกิด **Bitemporal Hemianopia!**) และประเมินการลุกลามเข้า **Cavernous Sinus** (Knosp grading) ด้านข้าง!",
+      "**Sagittal MRI Pituitary (ภาพที่ 2, ลูกศรสีขาว)**: แสดงก้อนใน Sella Turcica ดัน Pituitary stalk เบี่ยงและขยาย Sella floor ลงสู่ Sphenoid sinus (ช่วยวางแผนผ่าตัด **Endoscopic Endonasal Transsphenoidal Surgery**!)",
+      "**Mandatory Pre-Op Workup (ห้ามลืม!)**: 1) **ตรวจลานสายตา (Visual Field / Formal Perimetry)**, 2) **Full Pituitary Hormone Panel** (**Prolactin [แยก Prolactinoma ที่รักษาด้วยยา Cabergoline/Bromocriptine แทนผ่าตัด!]**, Morning Cortisol/ACTH [แยก Adrenal Insufficiency!], FT4/TSH, IGF-1/GH, LH/FSH), 3) **ระวัง Pituitary Apoplexy** (ปวดหัวรุนแรง + ตามัวเฉียบพลัน + ตาเข CN III + ช็อก -> **IV Hydrocortisone 100 mg STAT!**)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor (NeuroSx BAH; p.14 & p.32)",
+    "images": [
+      {
+        "view": "Coronal T1W MRI (Sellar Mass Extending to Optic Chiasm)",
+        "src": "/radiology/surg-pituitary-macroadenoma-cor-mri.webp"
+      },
+      {
+        "view": "Sagittal T1W MRI (Sellar Expansion & Suprasellar Extension)",
+        "src": "/radiology/surg-pituitary-macroadenoma-sag-mri.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-calcified-aaa-kub-xray",
+    "ward": "SURG",
+    "modality": "Plain Abdominal Radiograph (KUB / Supine AP)",
+    "diagnosis": "Calcified Abdominal Aortic Aneurysm (AAA) — Curvilinear Aortic Wall Calcification",
+    "image": "/radiology/surg-calcified-aaa-kub-xray.webp",
+    "findings": [
+      "**Curvilinear Calcified Aneurysm Wall บน Plain KUB**: พบเส้นหินปูนโค้งขนาดใหญ่พองโป่งชัดเจนบริเวณด้านขวา/หน้าของกระดูกสันหลังระดับเอว **L2–L4** (Infrarenal Abdominal Aorta — พบบ่อยสุด > 90% ของ AAA!)",
+      "**Diagnostic & Surgical Repair Cutoffs (2022 ACC/AHA & SVS Guideline)**: นิยาม AAA คือเส้นผ่านศูนย์กลาง **>= 3.0 cm** (วัดยืนยันด้วย **Abdominal Ultrasound** หรือ **CTA Whole Aorta**) | **เกณฑ์ผ่าตัด Elective Repair (EVAR / Open Repair)**: **>= 5.5 cm ในผู้ชาย**, **>= 5.0 cm ในผู้หญิง**, โตเร็ว **>= 0.5 cm ใน 6 เดือน** (หรือ >= 1.0 cm/ปี), หรือ **Symptomatic / Ruptured AAA** (ปวดท้อง/หลังร้าว + ก้อนเต้น + Hypotension -> **Emergency OR STAT!**)",
+      "**Pitfall**: Plain X-ray เห็น AAA ได้เฉพาะรายที่มีหินปูนผนังหลอดเลือด (~50–70%) — **ห้ามใช้ Plain film ในการ Rule out AAA!** ใช้ Bedside Abdominal US หรือ CTA!"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.44–45)"
+  },
+  {
+    "id": "surg-anterior-mediastinal-mass-cxr",
+    "ward": "SURG",
+    "modality": "Chest X-ray (PA + Lateral — 2 Views)",
+    "diagnosis": "Anterior Mediastinal Mass ('Extrapleural & Hilum Overlay Sign') & Pericardial Cyst",
+    "image": "/radiology/surg-ant-mediastinal-mass-cxr.webp",
+    "findings": [
+      "**Anterior Mediastinal Mass — Extrapleural & Hilum Overlay Signs (ภาพที่ 1)**: ก้อนขอบนอกเรียบคมชัด (**A: Sharp outer margin**), ทำมุมป้านกับขอบ Mediastinum (**C: Obtuse / Concave angles** — Extrapleural sign บอกว่าไม่ได้อยู่ในเนื้อปอด!), และยังมองเห็นเส้นเลือดขั้วปอด (**B: Hilum Overlay Sign**) ผ่านทะลุเงาก้อน -> บ่งชี้ตำแหน่ง Anterior (หรือ Posterior) Mediastinum! (ท่อง **4 Ts**: **Thymoma [พบบ่อยสุดในผู้ใหญ่ — เช็ก Myasthenia Gravis เสมอ!]**, **Teratoma/GCT [ส่ง AFP & β-hCG!]**, **Terrible Lymphoma**, **Thyroid**)",
+      "**Right Cardiophrenic Angle Pericardial Cyst (ภาพที่ 2 — PA + Lateral CXR)**: ก้อนขอบเรียบกลมมนตำแหน่งจำเพาะที่ **Right Cardiophrenic Angle (พบ 70% ของ Pericardial cysts!)** และอยู่ด้านหน้าชิดผนังทรวงอกบน Lateral CXR — ยืนยันลักษณะถุงน้ำด้วย **CT Chest**!",
+      "**Workup ก่อนผ่าตัด**: ส่ง **CT Chest with Contrast** + Tumor markers (**AFP, β-hCG, LDH**) + ตรวจอาการ **MG** (ห้าม Biopsy Thymoma ที่ผ่าออกได้ชัดเจนเพื่อป้องกัน Seeding!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/CVT/-Mediastinal mass.pdf (p.34) & Y5/TheHeart/CXR quiz and answer.pdf (p.16–17)",
+    "images": [
+      {
+        "view": "PA CXR — Anterior Mediastinal Mass (Extrapleural & Hilum Overlay Sign)",
+        "src": "/radiology/surg-ant-mediastinal-mass-cxr.webp"
+      },
+      {
+        "view": "PA & Lateral CXR — Right Cardiophrenic Pericardial Cyst",
+        "src": "/radiology/surg-pericardial-cyst-pa-lat-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-coarctation-aorta-cxr-mri",
+    "ward": "PED",
+    "modality": "PA Chest X-ray + Sagittal Cardiac MRI/MRA (2 Views)",
+    "diagnosis": "Coarctation of the Aorta (CoA) — 'Figure-of-3 Sign', Inferior Rib Notching & Isthmus Narrowing",
+    "image": "/radiology/ped-coarctation-aorta-cxr.webp",
+    "findings": [
+      "**PA Chest X-ray (ภาพที่ 1)**: พบ **'Figure-of-3 Sign'** ที่ขอบซ้ายของ Aortic knob (เกิดจาก Left subclavian/Pre-stenotic dilatation -> รอยคอด Coarctation -> Post-stenotic dilatation!) และ **Bilateral Inferior Rib Notching (Roesler Sign)** บริเวณขอบล่างของซี่โครงหลังคู่ที่ **3–8** (เกิดจาก Intercostal collateral arteries ขยายตัว — มักเห็นในเด็กโต > 5 ปี/ผู้ใหญ่!)",
+      "**Sagittal Cardiac MRI / MRA (ภาพที่ 2)**: แสดงรอยคอดตีบแบบ Hour-glass ที่ **Aortic Isthmus** หลังจุดแยก Left Subclavian Artery ชัดเจน พร้อมหลอดเลือด Collateral ด้านหลัง!",
+      "**การตรวจคัดกรองข้างเตียง (Cutoff)**: วัด **4-Extremity BP** (แขนขวาสูงกว่าขา **>= 20 mmHg**!) + คลำ **Radio-femoral delay / ชีพจรขาหนีบเบา** (ในทารกแรกเกิดที่เป็น Critical CoA เมื่อ PDA ปิดจะมาด้วย **Cardiogenic Shock -> ให้ PGE1 IV STAT!**)"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.6–7 & p.37)",
+    "images": [
+      {
+        "view": "PA CXR — 'Figure-of-3 Sign' & Bilateral Inferior Rib Notching",
+        "src": "/radiology/ped-coarctation-aorta-cxr.webp"
+      },
+      {
+        "view": "Sagittal Cardiac MRI — Discrete Aortic Isthmus Coarctation",
+        "src": "/radiology/ped-coarctation-sagittal-mri.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-ebstein-anomaly-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray (PA / AP Upright)",
+    "diagnosis": "Ebstein’s Anomaly — Massive 'Box-Shaped Heart' & Decreased Pulmonary Vascularity",
+    "image": "/radiology/ped-ebstein-anomaly-cxr.webp",
+    "findings": [
+      "**Classic 'Box-Shaped Heart' (Wall-to-Wall Cardiomegaly!)**: เงาหัวใจโตมหึมาจนเกือบชิดผนังทรวงอกทั้งสองข้าง (**CTR > 0.65–0.80!**) จากการขยายตัวอย่างรุนแรงของ **Right Atrium (Atrialized RV)** เนื่องจาก Tricuspid valve เลื่อนต่ำลงไปใน RV ร่วมกับ **Severe Tricuspid Regurgitation**!",
+      "**Pulmonary Vascularity ลดลง (Oligemic / Dark Lung Fields)** และ Aortic knob/Main pulmonary artery เล็ก (เกิด R-to-L shunt ผ่าน ASD/PFO ทำให้เด็กเขียว!)",
+      "**ความสัมพันธ์ทางคลินิกสำคัญ**: สัมพันธ์กับการใช้ยา **Lithium** ในมารดาตั้งครรภ์, พบร่วมกับ **WPW Syndrome (Accessory pathway — Delta wave & SVT บ่อยมาก!)** และ **Right Bundle Branch Block + Tall Himalayan P-waves** บน EKG!"
+    ],
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf (BAH-CCC-CCIT; p.10–11)"
   }
 ]

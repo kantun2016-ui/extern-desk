@@ -518,5 +518,70 @@
       "Unstable / PLC Injury Cut-offs (สไลด์ MDCU): Segmental kyphosis > 30° (Cobb), Vertebral height loss >= 50%, Translation > 2.5 mm, หรือ TLICS >= 5 คะแนน → ข้อบ่งชี้ผ่าตัด Decompression & Stabilization!"
     ],
     "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (p.98)"
+  },
+  {
+    "id": "neonate-mas-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (AP Supine)",
+    "diagnosis": "Meconium Aspiration Syndrome (MAS)",
+    "image": "/radiology/neonate-mas-cxr.webp",
+    "findings": [
+      "Bilateral coarse, patchy, asymmetric fluffy opacities (ก้อนขี้เทาอุดกั้นทางเดินหายใจเกิด Atelectasis สลับกับบริเวณ Hyperinflation จาก Ball-valve effect)",
+      "Hyperinflated lungs (ซี่โครงแบนราบ/ช่องซี่โครงกว้าง) ร่วมกับ Flattened diaphragms (ลูกศรสีฟ้า)",
+      "พบบ่อยในทารก Term / Post-term ที่มีประวัติ MSAF — เสี่ยงภาวะแทรกซ้อนรุนแรงคือ Air Leak Syndrome (Pneumothorax / Pneumomediastinum) และ PPHN!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf (p.49)"
+  },
+  {
+    "id": "neonate-pneumomediastinum-sail-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR (AP Supine)",
+    "diagnosis": "Neonatal Pneumomediastinum ('Spinnaker Sail / Angel Wing Sign')",
+    "image": "/radiology/neonate-pneumomediastinum-sail-cxr.webp",
+    "findings": [
+      "'Spinnaker Sail Sign' / 'Angel Wing Sign': ลมที่รั่วสะสมใน Mediastinum ดันกลีบต่อมไทมัส (Thymic lobes) ยกลอยสูงขึ้นและแยกออกจากเงาหัวใจ เห็นเป็นรูปใบเรือหรือปีกนางฟ้าชัดเจน!",
+      "อาจเห็น Continuous diaphragm sign (ลมแทรกใต้เงาหัวใจทำให้เห็นแนวกระบังลมต่อเนื่องกันซ้าย-ขวา)",
+      "เป็น Air Leak Syndrome ที่พบบ่อยร่วมกับ MAS หรือ Positive Pressure Ventilation (PPV) — ส่วนใหญ่หายเองได้ด้วยการประคับประคอง (ไม่ต้องเจาะระบาย ยกเว้นเกิด Pneumothorax / Cardiac tamponade!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf (p.49)"
+  },
+  {
+    "id": "ped-choledochal-cyst-us",
+    "ward": "PED",
+    "modality": "Ultrasound (RUQ / Hepatobiliary)",
+    "diagnosis": "Choledochal Cyst (Todani Type I — Fusiform CBD Dilatation)",
+    "image": "/radiology/ped-choledochal-cyst-us.webp",
+    "findings": [
+      "Fusiform / Cystic dilatation ของ Common Bile Duct (CBD) ขนาดใหญ่ชัดเจน แยกจาก Gallbladder (GB) และเห็น Cystic duct เชื่อมต่อ (Todani Type I พบบ่อยสุด ~80–90%!)",
+      "Cut-off ขนาด CBD ปกติในเด็ก: ทารก <= 1–2 mm, เด็กเล็ก <= 4 mm (หากโตโป่งเป็นถุงน้ำร่วมกับ Jaundice + RUQ mass + Abdominal pain = Classic Triad ของ Choledochal cyst!)",
+      "ตรวจยืนยันกายวิภาคท่อน้ำดีก่อนผ่าตัดด้วย MRCP — ต้องผ่าตัด Cyst excision + Roux-en-Y hepaticojejunostomy เพื่อป้องกัน Ascending cholangitis, Pancreatitis และ Cholangiocarcinoma!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/ped biliary.pdf (p.37)"
+  },
+  {
+    "id": "surg-obstructed-colon-xray",
+    "ward": "SURG",
+    "modality": "Abdominal X-ray & Water-Soluble Contrast Enema",
+    "diagnosis": "Large Bowel Obstruction (Obstructed CA Colon)",
+    "image": "/radiology/surg-obstructed-colon-xray.webp",
+    "findings": [
+      "Plain Abdomen (ซ้าย): ลำไส้ใหญ่ส่วนต้น (Proximal colon) พองโตอยู่บริเวณขอบนอกช่องท้อง มี Haustra (รอยคอดที่ไม่พาดผ่านตลอดเส้นผ่านศูนย์กลางลำไส้ ต่างจาก Valvulae conniventes ของลำไส้เล็ก!) และไม่มีลมใน Rectum (เครื่องหมาย X)",
+      "Contrast Enema (ขวา): สารทึบแสงหยุดชะงักแบบ Complete cut-off ที่บริเวณรอยโรคอุดตัน (Rectosigmoid / Left colon)",
+      "Critical Perforation Cut-off (Laplace's Law): Cecal diameter >= 9–12 cm ในรายที่มี Competent ileocecal valve (Closed-loop obstruction!) = เสี่ยง Cecal ischemia & perforation สูงมาก → Emergency Surgery!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.19)"
+  },
+  {
+    "id": "surg-colon-apple-core-enema",
+    "ward": "SURG",
+    "modality": "Barium Enema (Double-Contrast)",
+    "diagnosis": "Colorectal Carcinoma ('Apple-Core Sign')",
+    "image": "/radiology/surg-colon-apple-core-enema.webp",
+    "findings": [
+      "'Apple-Core Sign' (Annular constricting lesion): การตีบแคบเป็นวงรอบลำไส้ใหญ่ช่วงสั้นๆ (Short-segment circumferential narrowing) ผนังขรุขระจากการทำลายเยื่อบุ (Mucosal destruction) พร้อมขอบยกตั้งฉากเป็นไหล่ ('Overhanging / Shouldered margins')",
+      "พบบ่อยใน Left-sided / Sigmoid colon cancer ที่มักมาด้วยอาการถ่ายลำเล็กลง เปลี่ยนนิสัยการขับถ่าย หรือ Large bowel obstruction",
+      "การตรวจมาตรฐานเพื่อยืนยันชิ้นเนื้อและคัดกรอง Synchronous lesion: Colonoscopy + Biopsy และ Staging ด้วย CT Chest/Abdomen/Pelvis + Serum CEA"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.11)"
   }
 ]

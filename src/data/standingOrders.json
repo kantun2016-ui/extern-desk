@@ -1126,5 +1126,112 @@
         "ปวดศีรษะรุนแรงที่สุดในชีวิต (\"Thunderclap headache\") + CT พบเลือดใน Basal cisterns -> **Ruptured Aneurysm / SAH!** ต้องเริ่ม **Oral Nimodipine 60 mg q4h** ป้องกัน Vasospasm + CTA + Clipping/Coiling STAT!"
       ]
     }
+  },
+  {
+    "id": "cirrhosis-sbp-he",
+    "setting": "MED",
+    "triage_hint": "Paracentesis STAT • PMN >=250 = SBP • 20% Albumin!",
+    "title": "Cirrhosis Complications — SBP, Hepatic Encephalopathy (HE) & Ascites",
+    "subtitle": "Diagnostic Paracentesis STAT • Cefotaxime + 20% Albumin (1.5 / 1.0 g/kg) • Lactulose 2–3 ครั้ง/วัน • ค้นหา Precipitant!",
+    "evidence_basis": "AASLD Practice Guidance on Ascites, SBP & HRS (2021), AASLD/EASL Hepatic Encephalopathy Guideline & Blumgart's 6e",
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-The liver and portal hypertension PW... & Y4/MED/SUB ROUND",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**เจาะน้ำในช่องท้อง (Diagnostic Paracentesis) STAT ทุกรายที่ Admit ด้วย Cirrhosis + Ascites!** (แม้ไม่มีไข้หรือปวดท้อง เพราะ SBP 10–30% ไม่มีอาการชัดเจน! — **ไม่จำเป็นต้องให้ FFP/Platelet ก่อนเจาะแม้ INR สูง/Plt ต่ำ** ตาม AASLD 2021!)",
+      "**เกณฑ์วินิจฉัย SBP & Portal HTN Ascites**: **Ascitic PMN >= 250 cells/mm³** (โดยไม่มีแหล่งติดเชื้อในช่องท้อง) = **SBP!** (หากเจาะได้เลือดปน ให้หัก 1 PMN ต่อทุก 250 RBCs) | **SAAG (Serum Albumin − Ascites Albumin) >= 1.1 g/dL** = Portal Hypertension | สงสัย **Secondary Bacterial Peritonitis** (Runyon's Criteria >= 2 ข้อ: Total protein > 1 g/dL, Glucose < 50 mg/dL, LDH > ULN serum → ส่ง CT Abdomen + Consult Surgery!)",
+      "**ประเมิน Hepatic Encephalopathy (West Haven Grade I–IV) & หา 6 ปัจจัยกระตุ้น (Precipitants) เสมอ**: 1) **Infection (SBP, UTI, Pneumonia)**, 2) **GI Bleeding (ทำ PR exam หา Melena!)**, 3) **Electrolyte imbalance (Hypokalemia, Hyponatremia, Alkalosis)**, 4) **Constipation**, 5) **Sedatives / Opioids / Benzodiazepines**, 6) **AKI / Dehydration** — **ห้ามเจาะ Serum Ammonia เพื่อวินิจฉัยหรือติดตาม HE แบบ routine!**",
+      "**ประเมินความรุนแรงโรคตับ**: คำนวณ **Child-Turcotte-Pugh (CTP A/B/C)** และ **MELD-Na Score** (MELD > 20 เสี่ยงตายสูงและเสี่ยงผ่าตัดสูงมาก!)"
+    ],
+    "key_labs": [
+      "**Ascitic Fluid Analysis STAT**: Cell count & Differential (**ดู PMN >= 250/mm³!**), **Ascitic Albumin & Total Protein (คำนวณ SAAG)**, Glucose, LDH, Gram stain, และ **เพาะเชื้อโดยฉีดน้ำช่องท้อง >= 10 mL ลงขวด Hemoculture (Aerobic + Anaerobic) ข้างเตียงทันที!**",
+      "**Cirrhosis Decompensation Labs**: CBC, BUN/Cr (คัดกรอง **HRS-AKI**), Electrolytes (K+, Na+ — ระวัง Hypokalemia กระตุ้น HE!), LFT + Direct/Total Bilirubin, Albumin, Coagulogram (INR สำหรับ MELD/CTP), UA, CXR, Hemoculture x 2 และ **US Abdomen ± Doppler** (คัดกรอง Portal vein thrombosis & HCC!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบแนวทางให้ **20% Human Albumin** ใน SBP (**1.5 g/kg IV วันแรกภายใน 6 ชม. และ 1.0 g/kg IV วันที่ 3** — ช่วยลด HRS-AKI และอัตราตายชัดเจน โดยเฉพาะราย Bilirubin > 4 mg/dL หรือ Cr > 1.0 mg/dL!) และเกณฑ์ให้ Albumin **6–8 g ต่อน้ำที่เจาะออกทุก 1 L** เมื่อทำ Large-Volume Paracentesis (`> 5 L`)!",
+      "ตรวจสอบสูตร **Empiric IV Antibiotic สำหรับ SBP** ของโรงพยาบาล (Community-acquired: **Cefotaxime 2 g IV q8h** หรือ **Ceftriaxone 2 g IV OD** x 5 วัน | Nosocomial/Healthcare-associated หรือ Septic shock: พิจารณา **Piperacillin-Tazobactam / Meropenem** ตาม Antibiogram รพ. และเช็ก **Secondary SBP Prophylaxis** เช่น Norfloxacin/Ciprofloxacin/Bactrim ก่อนกลับบ้าน!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, **Mental Status / West Haven HE Grade / Asterixis (Flapping tremor)** q4–6h (หาก HE Grade III–IV GCS <= 8 เตรียม Intubation ป้องกัน Aspiration!)",
+        "Strict I/O, **ชั่งน้ำหนักทุกเช้า** (เป้าหมายลดน้ำหนัก <= 0.5 kg/วัน หากไม่มีขาบวม หรือ <= 1.0 kg/วัน หากมีขาบวม), บันทึกจำนวนครั้ง/ลักษณะอุจจาระ (เป้า **ถ่ายนิ่ม 2–3 ครั้ง/วัน** เมื่อให้ Lactulose!)",
+        "ติดตาม **BUN/Cr & Electrolytes (Na+, K+)** q24–48h (หยุด Diuretics & Beta-blocker ทันทีหากเกิด **AKI, SBP, Hypotension SBP < 90 หรือ Severe hyponatremia Na < 125!**)"
+      ],
+      "investigations": [
+        "**Diagnostic Paracentesis STAT** ส่ง Cell count/Diff (PMN), Albumin (SAAG), Total protein, Glucose, LDH, Gram stain + **ฉีดน้ำลงขวด Hemoculture ข้างเตียง >= 10 mL/ขวด**",
+        "CBC, BUN/Cr, Electrolytes (Na/K/Cl/HCO3), LFT + Albumin, PT/INR, UA, CXR, Hemoculture x 2 (ค้นหา Precipitant ของ HE & SBP)",
+        "**Ultrasound Upper Abdomen ± Portal Vein Doppler** (ประเมิน Cirrhosis, Ascites, Portal vein thrombosis และคัดกรอง HCC)",
+        "พิจารณา **Repeat Diagnostic Paracentesis ที่ 48 ชม.** หากอาการไม่ดีขึ้นหรือสงสัย Secondary peritonitis (เกณฑ์ตอบสนองดี = **PMN ลดลง >= 25%!**)"
+      ],
+      "fluids_diet": [
+        "**Salt-restricted diet (Na <= 2 g/วัน หรือเกลือ <= 5 g/วัน)** + **ห้ามจำกัดโปรตีนใน Hepatic Encephalopathy!** (ให้โปรตีนเพียงพอ **1.2–1.5 g/kg/day** + **Late-evening snack** ป้องกัน Sarcopenia!)",
+        "**จำกัดน้ำดื่ม (Fluid restriction 1–1.5 L/วัน)** เฉพาะเมื่อ **Serum Na < 125 mEq/L** เท่านั้น (ไม่จำกัดน้ำแบบ routine ใน Ascites ทั่วไป)",
+        "หากมี **SBP** หรือ **Large-Volume Paracentesis (> 5 L)**: ให้ **20% Human Albumin IV** (SBP: 1.5 g/kg Day 1 + 1.0 g/kg Day 3 | LVP > 5 L: 6–8 g ต่อน้ำที่เจาะออกทุก 1 L!)"
+      ],
+      "medications": [
+        "**SBP Empiric Antibiotic (5 วัน)**: **Cefotaxime 2 g IV q8h** หรือ **Ceftriaxone 2 g IV OD** (ถ้าเป็น Nosocomial/Septic shock พิจารณา **Meropenem / Pip-Tazo** ตาม Antibiogram รพ.!)",
+        "**Hepatic Encephalopathy (1st-Line)**: **Lactulose 30–45 mL (20–30 g) PO/NG q1–2h** จนถ่าย แล้วปรับเป็น 15–30 mL PO BID–QID (**เป้าหมายถ่ายนิ่ม 2–3 ครั้ง/วัน!** — ถ้า NPO/ซึมมากให้ **Lactulose enema 300 mL + น้ำ 700 mL** สวนเก็บ 30–60 นาที!) ± เพิ่ม **Rifaximin 550 mg PO BID** ในรายเป็นซ้ำ/ไม่ดีขึ้น!",
+        "**Ascites Diuretics (เฉพาะเมื่อ Hemodynamically stable ไม่มี AKI/SBP/HE!)**: **Spironolactone 100 mg + Furosemide 40 mg PO OD** (อัตราส่วน **100 : 40** เพื่อคงระดับ K+ ปกติ — ปรับเพิ่มได้สูงสุด 400 : 160 mg/วัน!)",
+        "**แก้ไข Hypokalemia ทันที** (K+ ต่ำเพิ่ม NH3 ที่ไตทำให้ HE แย่ลง!) และ **หลีกเลี่ยง NSAIDs, Aminoglycosides, ACEi/ARB และ Benzodiazepines เด็ดขาด!**"
+      ],
+      "red_flags": [
+        "**Ascitic PMN >= 250 cells/mm³** -> **SBP!** ให้ **IV Cefotaxime/Ceftriaxone + 20% Albumin (1.5 g/kg Day 1, 1.0 g/kg Day 3)** ทันที ห้ามรอผลเพาะเชื้อ!",
+        "**Runyon's Criteria >= 2 ข้อ (TP > 1 g/dL, Glu < 50, LDH > ULN)** หรือ **เพาะเชื้อขึ้นหลายตัว (Polymicrobial)** -> **Secondary Bacterial Peritonitis (ลำไส้ทะลุ/ฝีในท้อง)!** ส่ง CT Abdomen + Consult Surgery STAT!",
+        "**HE Grade III–IV (สับสนรุนแรง/ซึม/โคม่า GCS <= 8)** -> เสี่ยง Aspiration สูงมาก! พิจารณา **Elective Intubation**, คัดกรอง **ICH/Hypoglycemia** และงด Sedative ทุกชนิด!",
+        "**Cr พุ่งสูง + ไม่ตอบสนองหลังหยุด Diuretic & ให้ Albumin 1 g/kg/day x 2 วัน** -> สงสัย **Hepatorenal Syndrome (HRS-AKI)!** พิจารณา **Terlipressin (หรือ Norepinephrine) + Albumin**!"
+      ]
+    }
+  },
+  {
+    "id": "lower-gi-bleeding",
+    "setting": "SURG",
+    "triage_hint": "R/O Brisk UGIB! • CTA if Unstable • Restrictive Hb <7",
+    "title": "[ศัลย์] Acute Lower GI Bleeding (LGIB) — Resuscitation, CTA & Colonoscopy",
+    "subtitle": "ถ่ายเป็นเลือดสด (Distal to Ligament of Treitz) • แยก Brisk UGIB (10–15%!) • Unstable → CTA STAT • Stable → Colonoscopy",
+    "evidence_basis": "ACG Clinical Guideline: Management of Patients with Acute Lower GI Bleeding (2023) & Schwartz's Principles of Surgery 11e",
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.21)",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**แยก Brisk Upper GI Bleeding ออกก่อนเสมอ (สำคัญมาก!)**: **10–15% ของผู้ป่วยที่ถ่ายเป็นเลือดสด (Hematochezia) ร่วมกับความดันตก/หัวใจเต้นเร็ว มีจุดเลือดออกอยู่ที่ Upper GI!** → เช็ก **Shock Index (HR/SBP > 1)**, **BUN/Cr ratio (> 30:1)**, ซักประวัติแผลกระเพาะ/NSAIDs/Cirrhosis และพิจารณาทำ **Upper Endoscopy (EGD)** ก่อนถ้า Hemodynamically unstable!",
+      "**ตรวจ PR Exam & Anoscopy/Proctoscopy ข้างเตียง**: ยืนยันลักษณะเลือดสด/ลิ่มเลือด (Hematochezia vs Melena), คลำก้อน Rectal mass และคัดกรอง **Anorectal causes (Hemorrhoids, Anal fissure, Rectal varices)**",
+      "**ประเมินความเสี่ยงด้วย Oakland Score & แยกแนวทางตาม Hemodynamics (ACG 2023)**: **Unstable / Active ongoing severe bleeding** (หลัง Resuscitation) → ส่ง **CT Angiography (CTA Abdomen & Pelvis) STAT** (จับเลือดออกได้เร็วตั้งแต่ **0.3–0.5 mL/min**!) เพื่อส่งต่อ **Interventional Radiology (Transcatheter Embolization)** | **Stable** → **Bowel Prep + Colonoscopy** (ส่วนใหญ่ 80–85% หยุดเองได้!)",
+      "**สาเหตุพบบ่อยที่สุดของ LGIB**: **Diverticulosis** (~30–50% — **Painless brisk bleeding**!), **Angiodysplasia** (ผู้สูงอายุ/CKD/Aortic stenosis), **Ischemic colitis**, **Colorectal cancer/Polyps**, **Hemorrhoids** และ **Post-polypectomy bleeding**"
+    ],
+    "key_labs": [
+      "**LGIB Initial Labs STAT**: **CBC (Serial Hct q4–6h)**, **Type & Crossmatch PRC 2–4 units**, **Coagulogram (PT/INR, aPTT)**, **BUN/Cr** (ดู BUN/Cr ratio แยก UGIB!), Electrolytes, LFT, และ 12-lead EKG (ในผู้สูงอายุ/มีโรคหัวใจ)",
+      "**Imaging / Localization ตาม Hemodynamics**: 1) **CTA Abdomen & Pelvis (Triphasic — Non-contrast + Arterial + Venous)** ในราย **Active/Unstable LGIB** → ถ้า Positive ส่ง **Mesenteric Angiography & Embolization STAT**, 2) **Colonoscopy** (เมื่อ Stable หลังกิน PEG bowel prep สะอาด) ± **EGD** (หากสงสัย Brisk UGIB!), 3) **Tagged RBC Scan / Capsule Endoscopy** (กรณี Intermittent/Occult small bowel bleeding!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบเกณฑ์ **Restrictive PRC Transfusion (ACG 2023)**: ให้ PRC เมื่อ **Hb < 7 g/dL** (หรือ **< 8 g/dL** ในผู้ป่วย Acute Coronary Syndrome / Cardiovascular disease) และแนวทางหยุด/แก้ฤทธิ์ยาต้านการแข็งตัวของเลือด (**Warfarin: 4-factor PCC + Vitamin K หาก Life-threatening; DOAC: หยุดยา/เฉพาะทาง; Antiplatelet: ห้ามหยุด Aspirin secondary prevention ยกเว้นเลือดออกวิกฤต!**)",
+      "ตรวจสอบแนวทาง **Emergency Surgery (Subtotal Colectomy vs Segmental Resection)** ของแผนกศัลยกรรม รพ. ในรายที่เลือดออกไม่หยุด (Uncontrolled bleeding > 4–6 units PRC/24 ชม.) ที่ทำ CTA/Endoscopy/Embolization ไม่สำเร็จ (**ห้ามทำ Blind segmental resection โดยไม่รู้ตำแหน่งเลือดออก** เพราะอัตราเลือดออกซ้ำสูงมาก!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + **Shock Index (HR/SBP)** q15–30min ในระยะแรก (แล้ว q1–2h เมื่อคงที่), Strict I/O (เป้า Urine output >= 0.5 mL/kg/hr)",
+        "บันทึกจำนวนครั้ง ปริมาณ และสีของการถ่ายเป็นเลือด (**Stool chart**), ติดตาม **Serial Hct / Hb q4–6h** จนเลือดหยุดและคงที่ >= 24 ชม."
+      ],
+      "investigations": [
+        "CBC (Serial Hct q4–6h), Type & Crossmatch PRC 2–4 units, Coagulogram (INR/aPTT), BUN/Cr, Electrolytes, LFT, 12-lead EKG",
+        "**PR Exam + Anoscopy / Proctoscopy** ข้างเตียงเพื่อคัดกรองสาเหตุบริเวณทวารหนัก (Hemorrhoid / Fissure / Rectal mass)",
+        "**CTA Abdomen & Pelvis STAT** (หาก Hemodynamically unstable / ถ่ายเป็นเลือดสดต่อเนื่องหลัง Resuscitation) → หากเห็น Extravasation ส่ง **Consult Interventional Radiology (Angiography + Embolization) STAT!**",
+        "**Consult GI / General Surgery**: วางแผน **Colonoscopy** (เมื่อ Stable หลัง Bowel prep — **ACG 2023 ไม่จำเป็นต้องเร่งส่องด่วน < 24 ชม. ในราย Stable ที่เลือดหยุดแล้ว**) ± **EGD STAT** หากสงสัย Brisk UGIB!"
+      ],
+      "fluids_diet": [
+        "**NPO** ในระยะแรก (จนกว่าจะ Resuscitate คงที่และวางแผน CTA/EGD/Colonoscopy)",
+        "เปิด **Large-bore IV 2 เส้น (No. 16–18G)** + ให้ **Isotonic Crystalloid (0.9% NaCl / LRS)** กู้ชีพภาวะ Hypovolemia",
+        "**Restrictive Blood Transfusion (ACG 2023)**: ให้ **PRC** เมื่อ **Hb < 7 g/dL** (หรือ **< 8 g/dL** หากมี ACS/CAD หรือ Active massive hemorrhage!) และคง **Platelet > 50,000/µL** ในรายเลือดออกรุนแรง"
+      ],
+      "medications": [
+        "**ทบทวนและหยุดยาที่เพิ่มเลือดออก**: หยุด **NSAIDs**, หยุด **Anticoagulant** ชั่วคราว (พิจารณา **Vitamin K 10 mg IV + 4F-PCC/FFP** เฉพาะกรณี INR สูงมากร่วมกับ Life-threatening bleeding — ตรวจสอบแนวทาง รพ.!)",
+        "**ห้ามให้ Tranexamic Acid (TXA) แบบ routine ใน GI Bleeding!** (HALT-IT Trial & ACG 2023: ไม่ลดอัตราตายและเพิ่มเสี่ยง VTE!)",
+        "**Bowel Preparation สำหรับ Colonoscopy (เมื่อ Hemodynamically stable!)**: **PEG (Polyethylene Glycol) 2–4 L PO** (หรือทาง NG tube หากดื่มไม่ไหวและไม่มีข้อห้าม) จนอุจจาระใสก่อนส่องกล้อง!"
+      ],
+      "red_flags": [
+        "**ถ่ายเป็นเลือดสดปริมาณมาก + BP ตก / Shock Index > 1 / BUN:Cr > 30** -> **ระวัง Brisk UGIB (10–15%)!** ให้ Resuscitate + พิจารณา **EGD** หรือ **CTA STAT**!",
+        "**Hemodynamically unstable ต่อเนื่องหลังให้สารน้ำ/เลือด** -> ส่ง **CTA Abdomen & Pelvis STAT** เพื่อระบุตำแหน่งและทำ **Angioembolization** (ถ้าล้มเหลว/ไม่มี IR → **Consult Surgery ผ่าตัดฉุกเฉิน!**)",
+        "**ปวดท้องรุนแรงมากเกินตรวจร่างกาย (Pain out of proportion) + ถ่ายเป็นเลือด + AF / หลอดเลือดตีบ** -> สงสัย **Acute Mesenteric Ischemia / Ischemic Colitis!** ส่ง **CTA STAT**!"
+      ]
+    }
   }
 ]

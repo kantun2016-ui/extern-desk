@@ -589,5 +589,106 @@
         }
       ]
     }
+  },
+  {
+    "id": "ortho-spine-trauma-cauda-equina",
+    "setting": "ORTHO",
+    "triage_hint": "Spine Emergency • MRI STAT if CES!",
+    "title": "[Ortho] Thoracolumbar Spine Fracture, Spondylolisthesis & Cauda Equina Syndrome",
+    "subtitle": "TL-Spine AP/Lat • Lumbar 4-View (+ Oblique Scotty-Dog & Flex-Ext) • MRI STAT ถ้ามี CES • TLICS / Denis / Meyerding",
+    "evidence_basis": "AO Spine / TLICS Thoracolumbar Classification, ATLS 11th Ed (2025), Campbell's Operative Orthopaedics & MDCU Spine Trauma / Spondylolisthesis",
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf & -Spondylolithesis.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**ส่ง Film กระดูกสันหลังให้ตรงตำแหน่งและโรคที่สงสัย**: **Thoracolumbar Trauma** → **Film T-L Spine AP & Lateral** (มองหา **Interpedicular widening** บน AP = Burst fx! และส่ง **CT Spine 3D** ทุกรายที่สงสัย Burst / Fracture-dislocation / TLICS >= 4) | **Cervical Trauma** → **CT C-Spine** (Gold standard ตาม ATLS 11e) หรือ 3-View Plain Film (Lateral เห็น C1–T1 top + AP + Open-mouth Odontoid) | **Spondylolisthesis / Spondylolysis** → **Lumbar Spine 4 Views: Standing AP, Lateral (ดู Inverted Napoleon's hat sign), Both 45° Obliques (ดู Scotty-Dog Sign!) และ Flexion-Extension** (ดู Dynamic instability!)",
+      "**คัดกรอง Cauda Equina Syndrome (CES) ทันที — Surgical Emergency (< 24–48 ชม.!)**: ตรวจ **Saddle anesthesia (ชาบริเวณฝีเย็บ/รอบก้น S2–S5)**, **Urinary retention / Overflow incontinence (วัด Post-void residual > 100–200 mL!)**, **Fecal incontinence / Decreased anal sphincter tone (PR exam)** และ **Bilateral/Progressive lower extremity weakness** → ส่ง **Whole-Spine / Lumbosacral MRI STAT!**",
+      "**ตรวจและบันทึก ASIA Neurologic Level & Sacral Sparing + Log-Roll Precautions**: ตรวจ Motor 10 Myotomes + Sensory 28 Dermatomes + PR exam (Voluntary anal contraction & Deep anal pressure) เพื่อแยก Complete (ASIA A) vs Incomplete (ASIA B–D) และระวัง **Non-contiguous spine fracture** (พบได้ ~10–15% จึงต้องคลำ Spine ตลอดแนวตั้งแต่ C ถึง S!)"
+    ],
+    "key_labs": [
+      "**Film TL-Spine AP & Lateral** ± **Lumbar 4-View (AP, Lat, Both Obliques, Flexion-Extension)** (ห้ามทำ Flexion-Extension ใน Acute trauma ที่ไม่รู้สติ/มี Neuro deficit!)",
+      "**CT Spine (Axial + Sagittal/Coronal Reconstruction)** เพื่อประเมิน Middle column, Retropulsion fragment ในโพรงประสาท และ **Canal compromise %** | **Emergency MRI Spine STAT** หากมี **Cauda Equina Syndrome**, Progressive neuro deficit, สงสัย **PLC (Posterior Ligamentous Complex) injury** หรือ **SCIWORA**!",
+      "Pre-op labs (หากเข้าเกณฑ์ผ่าตัด Decompression/Stabilization): CBC, Coagulogram, BUN/Cr, Electrolytes, Type & Crossmatch PRC ± **Bladder scan / Post-void residual (PVR)**"
+    ],
+    "ortho_guide": {
+      "classifications": [
+        {
+          "name": "Thoracolumbar — Denis 3-Column & TLICS Score",
+          "details": [
+            "Denis 3 Columns (Middle column เสีย = Unstable!): 1) Compression (Ant เท่านั้น), 2) Burst (Ant + Mid — Retropulsion fragment & Interpedicular widening!), 3) Flexion-Distraction / Chance (Post tension failure ± Ant/Mid), 4) Fracture-Dislocation (ทั้ง 3 Columns — Neuro deficit สูงสุด!)",
+            "TLICS (Morphology + PLC + Neuro): Compression 1 / Burst 2 / Translation-Rotation 3 / Distraction 4 | PLC Intact 0 / Suspected 2 / Injured 3 | Neuro Intact 0 / Root 2 / Complete cord 2 / Incomplete cord or Cauda equina 3!",
+            "แปลผล TLICS: <= 3 คะแนน = Non-operative (TLSO brace) | 4 คะแนน = Operative หรือ Non-op | >= 5 คะแนน = Operative (Decompression + Stabilization)!"
+          ]
+        },
+        {
+          "name": "Spondylolisthesis (Meyerding & Wiltse) & ASIA Scale",
+          "details": [
+            "Meyerding Grading (% Slip ของกระดูกชิ้นบนเทียบความกว้าง AP ของชิ้นล่าง): Grade I (<= 25%), Grade II (25–50%), Grade III (50–75%), Grade IV (> 75%), Grade V (> 100% = Spondyloptosis)",
+            "Wiltse Etiology: I Dysplastic, II Isthmic (Pars defect — Scotty-dog collar!), III Degenerative (พบบ่อยที่ L4–L5 หญิงสูงอายุ), IV Traumatic, V Pathologic",
+            "ASIA Impairment Scale: A Complete (ไม่มี S4–S5 motor/sensory) | B Sensory incomplete | C Motor incomplete (>50% muscle < grade 3) | D Motor incomplete (>=50% muscle >= grade 3) | E Normal"
+          ]
+        }
+      ],
+      "surgical_indications": [
+        "Cauda Equina Syndrome (CES) หรือ Progressive Neurologic Deficit (Absolute Surgical Emergency! — Decompression เร็วที่สุดภายใน < 24–48 ชม.)",
+        "Thoracolumbar Trauma — TLICS >= 5 คะแนน, Fracture-Dislocation (3-column injury), หรือ Incomplete Spinal Cord Injury ที่มี Canal compression",
+        "PLC Injury / Unstable Burst Criteria (สไลด์ MDCU Spine Trauma): Segmental kyphosis > 30° (Cobb angle), Vertebral body height loss >= 50%, Translation > 2.5 mm ในแนวใดก็ตาม, หรือ Canal compromise > 50% ร่วมกับอาการระบบประสาท",
+        "Spondylolisthesis (สไลด์ MDCU Spondylolisthesis): Absolute = Progressive neurologic deficit หรือ Cauda equina syndrome | Relative = Meyerding >= Grade III (> 50% slip) / Progression ของการเลื่อน, Dynamic radiographic instability (Translation > 4 mm หรือ Angulation > 10° บน Flex-Ext), หรือ Failed conservative treatment >= 12 สัปดาห์ – 6 เดือน"
+      ],
+      "measurements": [
+        {
+          "metric": "Segmental Kyphosis (Cobb Angle — Lateral Spine)",
+          "normal_cutoff": "PLC Injury / Unstable: Kyphosis > 30°",
+          "how_to_measure": "บน Lateral T-L Spine ลากเส้นขนาน Superior endplate ของกระดูก 1 ชิ้นเหนือระดับที่หัก (เช่น T12) และเส้นขนาน Inferior endplate ของกระดูก 1 ชิ้นใต้ระดับที่หัก (เช่น L2) แล้ววัดมุมที่ตัดกัน (หาก > 30° บ่งชี้ PLC ฉีกขาด/Unstable!)"
+        },
+        {
+          "metric": "Vertebral Body Height Loss % (Lateral Spine)",
+          "normal_cutoff": "Unstable / PLC Injury: Height loss >= 50%",
+          "how_to_measure": "วัดความสูงด้านหน้า (A) ของกระดูกที่หัก เทียบกับค่าเฉลี่ยความสูงด้านหน้าของกระดูกชิ้นบนและชิ้นล่างปกติ: % Height Loss = [1 − A / ((a' + a'') / 2)] × 100 (เช็กความสูงด้านหลัง P ด้วยเพื่อแยก Compression vs Burst!)"
+        },
+        {
+          "metric": "Meyerding Slip % (Lateral Lumbosacral Spine)",
+          "normal_cutoff": "Grade I <=25% | II 25–50% | III 50–75% | IV >75% | V >100%",
+          "how_to_measure": "บน Standing Lateral L-S Spine แบ่งขอบบน (Superior endplate AP diameter = A) ของกระดูกชิ้นล่าง (เช่น S1) เป็น 4 ส่วนเท่าๆ กัน แล้ววัดระยะที่ขอบหลังของกระดูกชิ้นบน (L5) เลื่อนไปข้างหน้า (a): % Slip = (a / A) × 100"
+        },
+        {
+          "metric": "Dynamic Instability (Flexion–Extension Lateral)",
+          "normal_cutoff": "Unstable: Translation > 4 mm หรือ Angulation > 10°",
+          "how_to_measure": "เปรียบเทียบระยะการเลื่อนไปด้านหน้า-หลัง (Sagittal translation, mm) และมุมระหว่าง Endplate (Intervertebral angle, องศา) ระหว่างฟิล์ม Standing Flexion กับ Extension — ห้ามสั่งท่านี้ใน Acute trauma ที่สงสัย Unstable หรือมี Neuro deficit!"
+        }
+      ]
+    },
+    "review_highlights": [
+      "ตรวจสอบแนวทาง **MAP Goal (85–90 mmHg นาน 7 วัน)** และ **งดให้ High-dose Methylprednisolone แบบ routine** (ตามแนวทาง AANS/CNS & ATLS 11e) ในเคส Acute Spinal Cord Injury กับแพทย์ผู้ควบคุม!",
+      "ตรวจสอบเกณฑ์ส่ง **MRI Spine Emergency นอกเวลาราชการ** ของโรงพยาบาลเมื่อสงสัย **Cauda Equina Syndrome** (ต้องใส่ Foley ระบายปัสสาวะทันทีถ้า PVR สูงและเร่ง Decompression ใน 24–48 ชม.!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "Strict **Spinal Immobilization & Log-Roll Precautions** (Hard C-collar / Spine board off ASAP บนเตียงเรียบ) จนกว่าจะ Clear spine ทั้งหมด!",
+        "ตรวจและบันทึก **ASIA Motor/Sensory Exam, Anal Tone, Saddle Sensation และ Bladder Scan (PVR)** ซ้ำเป็นระยะ (q2–4h ใน Acute trauma / สงสัย CES)",
+        "Record V/S + MAP (เฝ้าระวัง **Neurogenic Shock**: Hypotension + Bradycardia ในระดับ T6 ขึ้นไป — เป้า MAP 85–90 mmHg ใน SCI!)"
+      ],
+      "investigations": [
+        "**Film T-L Spine AP & Lateral** (หรือ **CT C-Spine / T-L Spine** STAT ใน High-energy trauma / Burst fx เพื่อวัด Canal compromise & Retropulsion)",
+        "**Film Lumbar Spine 4 Views (Standing AP, Lateral, Both 45° Obliques, Flexion-Extension)** ในเคส Chronic low back pain / สงสัย **Spondylolisthesis (Scotty-dog sign)** — *ห้ามทำ Flex-Ext ใน Acute trauma!*",
+        "**Emergency MRI Spine STAT** หากมี **Cauda Equina Syndrome**, Incomplete/Progressive neurologic deficit, สงสัย PLC injury หรือ SCIWORA",
+        "Pre-op Labs (CBC, Coagulogram, BUN/Cr, Elyte, Type & Crossmatch) + **Consult Orthopedics / Spine Surgery STAT**!"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที** ในเคส Cauda Equina Syndrome, Unstable Burst / Fracture-Dislocation หรือ TLICS >= 5 เพื่อเตรียมผ่าตัด Emergency Decompression/Stabilization",
+        "เปิด IV access + Isotonic Crystalloid (0.9% NaCl / LRS) รักษา Normovolemia / MAP เป้าหมาย + ใส่ **Foley Catheter** กรณี Urinary retention / Neurogenic bladder",
+        "กรณี Stable Compression / Stable Burst (TLICS <= 3, Neuro intact): จัดหา **TLSO / Jewett Brace** และนัด Follow-up Standing X-ray เพื่อเช็ก Progressive kyphosis!"
+      ],
+      "medications": [
+        "Analgesia: **Paracetamol 500–1,000 mg PO/IV q6h** ± **IV Morphine/Fentanyl titrate** (หรือ Neuropathic pain meds เช่น Gabapentin ในราย Radiculopathy เรื้อรัง)",
+        "Pre-op Antibiotic (เมื่อเข้า OR): **Cefazolin 2 g IV** ภายใน 30–60 นาทีก่อนลงมีด + พิจารณา **Mechanical / Pharmacologic VTE prophylaxis** (SCI เสี่ยง DVT/PE สูงมาก!)",
+        "**หลีกเลี่ยง High-dose IV Methylprednisolone แบบ routine** ใน Acute blunt SCI (เสี่ยง GI bleed/Sepsis — ใช้เฉพาะกรณี Malignant spinal cord compression เช่น Dexamethasone ตามคำสั่งแพทย์เฉพาะทาง!)"
+      ],
+      "red_flags": [
+        "**Saddle anesthesia + Urinary retention / Fecal incontinence + ขาอ่อนแรง 2 ข้าง** -> **Cauda Equina Syndrome!** ส่ง **MRI Spine STAT** และ Consult Spine Surgery ผ่าตัด Decompression ใน **< 24–48 ชม.**!",
+        "พบ **Interpedicular widening** บน AP หรือ **Retropulsion fragment** ในโพรงประสาทบน CT -> **Burst Fracture (Middle column disrupted!)** ห้ามให้ลุกเดินก่อน Spine เคลียร์!",
+        "อุบัติเหตุเข็มขัดนิรภัย (Lap-belt sign / หน้าท้องช้ำ) + **Chance (Flexion-Distraction) Fracture** -> คัดกรอง **Hollow viscus / Mesenteric / Duodenal injury ในช่องท้อง** ร่วมด้วยเสมอ (พบได้สูงถึง 30–50%!)!"
+      ]
+    }
   }
 ]

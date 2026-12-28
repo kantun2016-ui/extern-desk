@@ -1088,5 +1088,61 @@
         "ทารกซึม ชัก หรือตัวเย็น -> เจาะ **Stat DTX** ทันที! ทารกที่อาเจียนเรื้อรังมี Glycogen ต่ำเสี่ยง **Severe Hypoglycemia**!"
       ]
     }
+  },
+  {
+    "id": "ped-neonatal-nec",
+    "setting": "NEONATE",
+    "triage_hint": "NICU Emergency • NPO + Broad ATB + Ped Surg!",
+    "title": "[Neonate] Necrotizing Enterocolitis (NEC) — Modified Bell Staging (I–IIIB)",
+    "subtitle": "NPO ทันที • OG Decompression • Abdominal X-ray + Left Lateral Decubitus • Ampi+Genta (+Metro) • แยก NEC vs SIP",
+    "evidence_basis": "Intensive Review in Pediatrics 2022 (ราชวิทยาลัยกุมารแพทย์ฯ), Avery's Diseases of the Newborn 11e (2024) & Harriet Lane Handbook 23e",
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (p.25–26) & Avery's 11e",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**สงสัย NEC ทันทีในทารกคลอดก่อนกำหนด (Preterm / VLBW)** ที่มี **Feeding intolerance + ท้องอืดตึง (Abdominal distension) + อาเจียนสีน้ำดี (Bilious emesis) หรือ ถ่ายเป็นเลือด** ร่วมกับอาการ Systemic (**Temperature instability, Apnea, Bradycardia, Lethargy**)! → **สั่ง NPO + ใส่ OG tube decompress ทันที!**",
+      "**จัดระยะตาม Modified Bell's Staging Criteria (แนวทางราชวิทยาลัยกุมารแพทย์ฯ)**: **Stage I (Suspected NEC)**: Systemic + ท้องอืด/เลือดแฝง, X-ray ปกติหรือ Ileus เล็กน้อย | **Stage IIA (Mild Definite NEC)**: X-ray พบ **Pneumatosis intestinalis** (ลมในผนังลำไส้ — Pathognomonic!) | **Stage IIB (Moderate)**: พบ **Portal venous gas** + Metabolic acidosis + Thrombocytopenia + กดเจ็บหน้าท้อง | **Stage IIIA (Advanced Intact Bowel)**: Shock, DIC, Ascites, หน้าท้องบวมแดง | **Stage IIIB (Perforated)**: พบ **Pneumoperitoneum** (ลมรั่วในช่องท้อง → ผ่าตัดด่วน!)",
+      "**แยก NEC ออกจาก Spontaneous Intestinal Perforation (SIP)**: SIP มักเกิดใน ELBW `< 1,000 g` **ภายใน 1 สัปดาห์แรก**, ได้ยา **Indomethacin/Steroid**, ท้องอืดสีคล้ำอมฟ้า (Bluish discoloration) **แต่ไม่มี Pneumatosis intestinalis!**"
+    ],
+    "key_labs": [
+      "**Film Abdomen Supine AP + Left Lateral Decubitus (หรือ Cross-Table Lateral)** ทุก **6–8 ชม.** ในระยะแรกเพื่อตรวจหา **Pneumatosis intestinalis**, **Portal venous gas**, Fixed dilated bowel loop และ **Pneumoperitoneum (Free air — Bell IIIB!)**",
+      "**NICU NEC Panel STAT**: **CBC with Diff + Platelet** (ระวัง Thrombocytopenia & Neutropenia = สัญญาณลุกลาม!), **Hemoculture x 1–2**, **Electrolytes (ระวัง Hyponatremia / Hyperkalemia)**, **Blood Gas + Lactate (Metabolic acidosis!)**, **Coagulogram (PT/PTT/Fibrinogen — DIC)**, **CRP**, **DTX**, และ **Type & Crossmatch PRC/FFP/Plt**"
+    ],
+    "pediatric_dose_caution": [
+      "คำนวณ **Total Fluid Intake (TFI) & GIR** ในเครื่องมือคำนวณด้านบน (เมื่อ NPO ต้องให้ IV fluid / TPN ให้ได้ **GIR 4–8 mg/kg/min** และชดเชย Third-space fluid loss ที่เสียเข้าไปในลำไส้อย่างใกล้ชิด — มักต้องการ TFI เพิ่มขึ้นเป็น 120–150+ mL/kg/day ตาม Electrolytes และ Urine output!)",
+      "**ระยะเวลา NPO & IV Antibiotics ตาม Modified Bell's Stage (สไลด์ราชวิทยาลัยกุมารฯ)**: **Stage I** = NPO & ATB **3 วัน** (หยุดได้ถ้าอาการดีขึ้นและ H/C ลบ) | **Stage IIA** = NPO & ATB **7–10 วัน** | **Stage IIB & IIIA/IIIB** = NPO & ATB **14 วัน**!",
+      "**ขนาดยาปฏิชีวนะในทารกแรกเกิดปรับตาม Postmenstrual Age (PMA) & Postnatal Age (PNA) เสมอ** (เช่น Ampicillin 50 mg/kg/dose IV q8–12h + Gentamicin 4–5 mg/kg/dose IV q24–48h ± **Metronidazole** loading 15 mg/kg แล้ว 7.5 mg/kg q12–24h ใน Stage IIB–III เพื่อคุม Anaerobes! — ตรวจสอบตาราง Neofax ของ NICU รพ.)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Empiric Broad-Spectrum IV Antibiotics สำหรับ NEC** ของ NICU โรงพยาบาล (เช่น **Ampicillin + Gentamicin** หรือ **Cefotaxime/Piperacillin-Tazobactam/Meropenem** กรณี Late-onset/Hospital-acquired NEC และเกณฑ์เพิ่ม **Metronidazole/Clindamycin** ใน Bell Stage IIB–III หรือสงสัย Perforation!)",
+      "ตรวจสอบเกณฑ์การทำ **Primary Peritoneal Drainage (PPD)** เทียบกับ **Exploratory Laparotomy** กับกุมารศัลยแพทย์ในทารก ELBW (`< 1,000–1,500 g`) ที่ Unstable ที่มี Pneumoperitoneum (Bell IIIB)!"
+    ],
+    "categories": {
+      "monitoring": [
+        "Continuous Cardiorespiratory & SpO2 monitoring (เฝ้าระวัง Apnea/Bradycardia/Desaturation และ Shock — พิจารณา Intubation เร็วหาก Respiratory failure!)",
+        "วัด **Abdominal girth (รอบท้อง)** และตรวจสีหน้าท้อง/อาการกดเจ็บ (**Abdominal wall erythema / Induration**) + ปริมาณ/สีของ OG gastric content ทุก **4–6 ชม.**",
+        "Strict I/O (เป้า Urine output >= 1–2 mL/kg/hr), Serial **DTX** q4–6h และติดตาม **Serial CBC/Plt, Elyte, Blood gas** ทุก 8–12 ชม. ในระยะวิกฤต"
+      ],
+      "investigations": [
+        "**Film Abdomen Supine AP + Left Lateral Decubitus (หรือ Cross-Table Lateral)** STAT และซ้ำทุก **6–8 ชม.** ใน 24–48 ชม.แรก (เพื่อจับ Pneumoperitoneum / Fixed loop ให้ทัน!)",
+        "**Hemoculture (ก่อนให้ ATB)**, CBC + Platelet, Electrolytes (Na/K/Ca), BUN/Cr, Blood Gas + Lactate, Coagulogram (DIC workup), CRP, DTX, Type & Crossmatch",
+        "**Consult Pediatric Surgery STAT!** ตั้งแต่สงสัย NEC Stage II ขึ้นไป (และเร่งด่วนทันทีถ้าพบ Pneumoperitoneum, Fixed loop, Abdominal wall erythema หรือ Clinical deterioration!)"
+      ],
+      "fluids_diet": [
+        "**NPO ทันที!** (ระยะเวลา NPO ตาม Bell Stage: Stage I = 3 วัน, Stage IIA = 7–10 วัน, Stage IIB–III = 14 วัน) + ใส่ **OG/NG tube (No. 8–10 Fr) ต่อ Low intermittent suction / Open drain** เพื่อลดแรงดันในลำไส้!",
+        "เปิด IV access / PICC line ให้ **Isotonic fluid bolus (0.9% NaCl 10–20 mL/kg)** หากมี Hypoperfusion/Shock + เริ่ม **Maintenance IV fluid / Early TPN** (คุม **GIR 4–8 mg/kg/min** และชดเชย OG output ด้วย 0.45%–0.9% NaCl + KCl mL-for-mL เมื่อปัสสาวะออกดี!)",
+        "**ป้องกัน NEC ใน Preterm (แนวทางราชวิทยาลัยกุมารฯ)**: เมื่อเริ่มกินได้ใหม่ เน้น **น้ำนมแม่ (Own Mother's Milk / Pasteurized Donor Human Milk)** และใช้ **Standardized Feeding Regimen**!"
+      ],
+      "medications": [
+        "**Empiric IV Antibiotics (หลังเจาะ H/C ทันที — ปรับ interval ตาม PMA/PNA ใน Neofax!)**: **Ampicillin** + **Gentamicin** (หรือ **Cefotaxime / Meropenem** หากเป็น Late-onset NICU NEC ตาม Antibiogram รพ.)",
+        "**เพิ่ม Anaerobic Coverage** เมื่อเป็น **Bell Stage IIB–III หรือสงสัย Perforation**: **Metronidazole IV** (หรือ Clindamycin ตามสูตร NICU)",
+        "แก้ไข **Thrombocytopenia / Coagulopathy / Anemia** (PRC / FFP / Platelet transfusion ตามเกณฑ์ NICU) และพิจารณา **Inotrope (Dopamine / Epinephrine)** หาก Shock ไม่ตอบสนองต่อสารน้ำ!"
+      ],
+      "red_flags": [
+        "**Pneumoperitoneum (ลมรั่วในช่องท้องบน Left Lateral Decubitus / Cross-Table Lateral)** = **Bell Stage IIIB (Perforated NEC)!** → **Absolute Indication ผ่าตัด STAT (Laparotomy / Peritoneal Drainage)!**",
+        "**Abdominal wall erythema / edema / แข็งตึง**, **Fixed dilated bowel loop** บนฟิล์มซ้ำ, หรือ **Portal venous gas + Refractory acidosis + Thrombocytopenia + Shock** → บ่งชี้ **Bowel necrosis** ต้องปรึกษากุมารศัลย์ผ่าตัดด่วน!",
+        "อย่าสับสน **NEC vs SIP**: ทารก ELBW < 1 wk ได้ Indomethacin/Steroid + ท้องอืดอมฟ้า + Free air แต่ไม่มี Pneumatosis = **SIP** (ต้องปรึกษากุมารศัลย์ด่วนเช่นกัน!)"
+      ]
+    }
   }
 ]

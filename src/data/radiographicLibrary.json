@@ -427,5 +427,96 @@
       "แยกจาก Rolando fracture (Comminuted Y- or T-shaped intra-articular base of 1st MC) — ทั้งสองแบบมักต้องรักษาด้วยการผ่าตัด CRPP / ORIF เพื่อให้ผิวข้อ CMC เรียบ (< 1–2 mm step-off)!"
     ],
     "source_note": "Y5/Orthopedics CU/ฟร้อง Orthopedics/2. Upper/Upper Extremity injuries ll.pdf"
+  },
+  {
+    "id": "med-lobar-pneumonia-air-bronchogram-cxr",
+    "ward": "MED",
+    "modality": "CXR & CT Chest",
+    "diagnosis": "Lobar Pneumonia with Air Bronchogram Sign",
+    "image": "/radiology/med-lobar-pneumonia-air-bronchogram-cxr.webp",
+    "findings": [
+      "Homogeneous lobar consolidation (Alveolar opacity) ในเนื้อปอดซ้าย โดยไม่ทำให้ปริมาตรปอดยุบ (ต่างจาก Atelectasis)",
+      "Air Bronchogram Sign: เห็นแขนงหลอดลมสีดำที่มีอากาศอยู่ภายใน (Air-filled branching bronchi) พาดผ่านเนื้อปอดที่ขาวทึบจากหนอง/สารน้ำในถุงลม (ยืนยันว่าเป็น Alveolar / Parenchymal disease)",
+      "เชื้อก่อโรคพบบ่อยที่สุดใน Typical Lobar CAP คือ Streptococcus pneumoniae (ใช้ CURB-65 ประเมินการ Admit)"
+    ],
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.16)"
+  },
+  {
+    "id": "med-miliary-tb-cxr",
+    "ward": "MED",
+    "modality": "CXR (Zoom)",
+    "diagnosis": "Miliary Pulmonary Tuberculosis (Disseminated TB)",
+    "image": "/radiology/med-miliary-tb-cxr.webp",
+    "findings": [
+      "Diffuse, uniform, randomly distributed tiny nodules ขนาด 1–3 mm ('Millet-seed' appearance) กระจายสม่ำเสมอทั่วเนื้อปอดทั้ง 2 ข้าง",
+      "เกิดจากการแพร่กระจายทางกระแสเลือดและน้ำเหลือง (Massive lymphohematogenous dissemination) ของเชื้อ Mycobacterium tuberculosis",
+      "Cut-off ขนาด Miliary nodule: 1–3 mm (ต้องคัดกรอง TB meningitis / Disseminated TB + HIV และแยกโรคจาก Fungal/Miliary metastasis!)"
+    ],
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.38)"
+  },
+  {
+    "id": "med-lung-abscess-cxr",
+    "ward": "MED",
+    "modality": "CXR (PA)",
+    "diagnosis": "Lung Abscess (Thick-Walled Cavity with Air-Fluid Level)",
+    "image": "/radiology/med-lung-abscess-cxr.webp",
+    "findings": [
+      "Thick-walled cavitary lesion ในเนื้อปอดซ้ายที่มี Air-Fluid Level (ระดับน้ำ-อากาศแนวราบ) ชัดเจนภายในโพรงหนอง",
+      "ตำแหน่งพบบ่อยใน Aspiration lung abscess: Posterior segment ของ Upper lobes และ Superior segment ของ Lower lobes (มักเป็นเชื้อ Anaerobes ร่วมกับ Aerobes)",
+      "แยกจาก Empyema ที่มี Air-fluid level: Lung abscess มักเป็นทรงกลม (มุมตัดผนังทรวงอกเป็น Acute angle และความกว้างแนว PA ≈ Lateral) ส่วน Empyema เป็นรูปตัว D/เลนส์และทำมุมป้าน (Obtuse angle) กับผนังทรวงอก!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.41)"
+  },
+  {
+    "id": "obgyn-endometrioma-tvus",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS)",
+    "diagnosis": "Ovarian Endometrioma ('Chocolate Cyst' — Ground-Glass Appearance)",
+    "image": "/radiology/obgyn-endometrioma-tvus.webp",
+    "findings": [
+      "Unilocular (หรือ multilocular) ovarian cyst ที่มีลักษณะจำเพาะ 'Ground-glass appearance' (Homogeneous diffuse low-level internal echoes)",
+      "ผนังเรียบอาจมี Hyperechoic wall foci, ไม่มี Papillary projection ที่มีเลือดมาเลี้ยง (ช่วยแยกจาก Malignancy) และไม่ยุบหายไปเมื่อตรวจซ้ำหลังผ่านไป 1–2 รอบเดือน (ช่วยแยกจาก Hemorrhagic corpus luteum cyst ที่มีลายตาข่าย Fish-net/Retracting clot!)",
+      "เกณฑ์ช่วยตัดสินใจ: TVUS แม่นยำสูงในการวินิจฉัย Endometrioma (Sensitivity ~85–90%) — หากโตเร็ว/มี Solid vascular component ต้องสงสัย Endometriosis-associated ovarian cancer!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.8)"
+  },
+  {
+    "id": "obgyn-adenomyosis-mri-tvus",
+    "ward": "OBGYN",
+    "modality": "Pelvic MRI (Sagittal T2W) & TVUS",
+    "diagnosis": "Adenomyosis (Junctional Zone Thickening > 12 mm)",
+    "image": "/radiology/obgyn-adenomyosis-mri-tvus.webp",
+    "findings": [
+      "MRI Sagittal T2W Cut-off: Junctional Zone (JZ) หนาตัว > 12 mm (ปกติ <= 8 mm; 8–12 mm ก้ำกึ่ง) ร่วมกับจุดสว่าง T2-hyperintense foci (Ectopic endometrial glands/cysts) ในชั้นกล้ามเนื้อมดลูก",
+      "TVUS Findings (5 ลักษณะสำคัญ): 1) Asymmetric myometrial thickening (ผนังด้านหลังมักหนากว่าด้านหน้า), 2) Myometrial cysts, 3) Linear striations ('Venetian blind shadowing'), 4) Loss of clear endomyometrial junction, 5) Globular heterogeneous uterus",
+      "ความแม่นยำ (สไลด์ MDCU): MRI (Sens 77%, Spec 89%) แม่นยำกว่า TVUS (Sens 72%, Spec 81%) ใช้แยกจาก Uterine fibroid (Fibroid ขอบชัดมี Pseudocapsule!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.42)"
+  },
+  {
+    "id": "ortho-spondylolisthesis-scottie-dog",
+    "ward": "ORTHO",
+    "modality": "X-ray (Lumbar Oblique 45°)",
+    "diagnosis": "Spondylolysis & Isthmic Spondylolisthesis ('Scotty-Dog Sign')",
+    "image": "/radiology/ortho-spondylolisthesis-scottie-dog.webp",
+    "findings": [
+      "'Scotty-Dog Sign' (Collar around the neck — ลูกศรสีดำ): รอยแตกร้าวผ่าน Pars interarticularis (คอของสุนัข) เห็นชัดที่สุดบนฟิล์ม Lumbar 45° Oblique View (Both obliques)",
+      "Meyerding Grading (วัดบน Lateral View = % การเลื่อนของกระดูกชิ้นบนเทียบความกว้าง AP ชิ้นล่าง): Grade I <= 25%, Grade II 25–50%, Grade III 50–75%, Grade IV > 75%, Grade V > 100% (Spondyloptosis — เห็น 'Inverted Napoleon's Hat Sign' บน AP!)",
+      "Dynamic Instability Cut-off (Flexion-Extension View): Translation > 4 mm หรือ Angular change > 10° (ข้อบ่งชี้ผ่าตัดร่วมกับ Progressive neuro deficit / Cauda equina!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spondylolithesis.pdf (p.18)"
+  },
+  {
+    "id": "ortho-thoracolumbar-burst-fx-ct",
+    "ward": "ORTHO",
+    "modality": "CT Spine (Sagittal & Axial)",
+    "diagnosis": "Thoracolumbar Burst Fracture with Retropulsion Fragment",
+    "image": "/radiology/ortho-thoracolumbar-burst-fx-ct.webp",
+    "findings": [
+      "Denis 3-Column Concept: กระดูกสันหลังยุบจากแรงอัดแนวดิ่ง (Axial loading) ทำให้ทั้ง Anterior Column และ Middle Column แตก (ต่างจาก Simple Compression Fx ที่แตกเฉพาะ Anterior column)",
+      "Retropulsion Fragment (วงกลมเหลืองบน Sagittal & เห็นชัดบน Axial CT): เศษกระดูกจาก Posterior vertebral body wall ปลิ้นถอยหลังเข้าไปเบียดโพรงประสาท (Spinal canal compromise) เสี่ยง Conus medullaris / Cauda equina injury!",
+      "Unstable / PLC Injury Cut-offs (สไลด์ MDCU): Segmental kyphosis > 30° (Cobb), Vertebral height loss >= 50%, Translation > 2.5 mm, หรือ TLICS >= 5 คะแนน → ข้อบ่งชี้ผ่าตัด Decompression & Stabilization!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (p.98)"
   }
 ]

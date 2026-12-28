@@ -1,5 +1,6 @@
-import { Siren, Baby, HeartHandshake, BedDouble, Eye, Stethoscope, Scissors, Bone, FlaskConical, Info, AlertTriangle, BookOpen } from 'lucide-react';
+import { Siren, Baby, HeartHandshake, BedDouble, Eye, Stethoscope, Scissors, Bone, FlaskConical, Info, AlertTriangle, BookOpen, GitBranch } from 'lucide-react';
 import OrthoSurgicalGuidePanel from './OrthoSurgicalGuidePanel';
+import { getCpgAgeInfo } from '../utils/clinicalUtils';
 
 const THEME = {
   ER: {
@@ -76,12 +77,13 @@ const THEME = {
   },
 };
 
-export default function ErQuickWorkupBanner({ protocol }) {
+export default function ErQuickWorkupBanner({ protocol, onOpenAlgorithm }) {
   const cfg = THEME[protocol?.setting];
   if (!cfg) return null;
   const Icon = cfg.icon;
   const hasMustCheck = Array.isArray(protocol.must_check_first) && protocol.must_check_first.length > 0;
   const hasKeyLabs = Array.isArray(protocol.key_labs) && protocol.key_labs.length > 0;
+  const cpgAge = getCpgAgeInfo(protocol.cpg_verified_date);
 
   return (
     <div className={`rounded-2xl border bg-white overflow-hidden shadow-xs ${cfg.border}`}>
@@ -91,10 +93,12 @@ export default function ErQuickWorkupBanner({ protocol }) {
           <span>{cfg.title}</span>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
-          {protocol.triage_hint && (
-            <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.badgeBg}`}>
-              {protocol.triage_hint}
-            </span>
+          {cpgAge.isStale && <span className="px-2 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-bold">CPG &gt;180 วัน</span>}
+          {protocol.triage_hint && <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${cfg.badgeBg}`}>{protocol.triage_hint}</span>}
+          {protocol.algorithm_link && onOpenAlgorithm && (
+            <button type="button" onClick={() => onOpenAlgorithm(protocol.algorithm_link.disease, protocol.algorithm_link.section)} className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-900 text-white text-[10px] font-bold hover:bg-slate-700">
+              <GitBranch className="w-3 h-3" /> เปิด Algorithm
+            </button>
           )}
         </div>
       </div>

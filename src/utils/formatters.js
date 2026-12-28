@@ -187,6 +187,8 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory, clas
     red_flags: 'Red Flags / Notify Physician',
   };
 
+  const onsetHeader = protocol?.activeOnsetLabel ? `Onset / Time Window: ${protocol.activeOnsetLabel}\n\n` : '';
+
   if (typeof classifySchedule === 'function') {
     const sections = [
       { key: 'one_day', title: 'ORDER FOR ONE DAY' },
@@ -206,7 +208,7 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory, clas
         blocks.push([sec.title, '', catBlocks.join('\n\n')].join('\n'));
       }
     });
-    return blocks.join('\n\n\n').trim();
+    return `${onsetHeader}${blocks.join('\n\n\n')}`.trim();
   }
 
   const catBlocks = [];
@@ -218,7 +220,7 @@ export function formatStandingOrderDraft(protocol, selectedItemsByCategory, clas
     }
   });
 
-  return catBlocks.join('\n\n').trim();
+  return `${onsetHeader}${catBlocks.join('\n\n')}`.trim();
 }
 
 export async function copyToClipboard(text) {

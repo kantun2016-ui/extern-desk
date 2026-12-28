@@ -277,3 +277,33 @@ export function getAllSoapDays(caseItem) {
     })),
   ];
 }
+
+export function getCpgAgeInfo(dateStr, maxAgeDays = 180) {
+  if (!dateStr) return { days: null, isStale: false };
+  const parsed = new Date(dateStr);
+  if (Number.isNaN(parsed.getTime())) return { days: null, isStale: false };
+  const days = Math.max(0, Math.floor((Date.now() - parsed.getTime()) / (1000 * 60 * 60 * 24)));
+  return { days, isStale: days > maxAgeDays };
+}
+
+export function resolveProtocolForOnset(protocol, selectedOnsetId) {
+  if (!protocol?.onset_windows?.length) return { effectiveProtocol: protocol, activeWindow: null };
+  const activeWindow =
+    protocol.onset_windows.find((w) => w.id === selectedOnsetId) || protocol.onset_windows[0];
+  const mergedCategories = { ...protocol.categories };
+  Object.entries(activeWindow.categories || {}).forEach(([catKey, items]) => {
+    if (Array.isArray(items) && items.length > 0) {
+      mergedCategories[catKey] = items;
+    }
+  });
+  return {
+    activeWindow,
+    effectiveProtocol: {
+      ...protocol,
+      id: `${protocol.id}__${activeWindow.id}`,
+      baseId: protocol.id,
+      activeOnsetLabel: `${activeWindow.label} — ${activeWindow.badge}`,
+      categories: mergedCategories,
+    },
+  };
+}

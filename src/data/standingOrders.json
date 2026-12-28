@@ -144,50 +144,129 @@
     "setting": "MED"
   },
   {
-    "id": "asthma-copd",
-    "title": "Acute Asthma / COPD Exacerbation",
-    "subtitle": "Bronchospasm & Airway Draft",
+    "id": "ward-copd",
+    "triage_hint": "GOLD 2027 • Rome Severity & NIV",
+    "title": "Acute COPD Exacerbation (GOLD 2027)",
+    "subtitle": "Rome Classification, Air-driven SABA/SAMA, Prednisolone 5d, ATB 5d & HFNT/NIV",
+    "source_note": "GOLD 2027 Report (Ch. 2–4: ABE, Rome Proposal, Exacerbation & Discharge)",
+    "cpg_verified_date": "2026-12-27",
+    "algorithm_link": {
+      "disease": "copd",
+      "section": "exacerbation"
+    },
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
-    "categories": {
-      "monitoring": [
-        "Record V/S + SpO2 + Work of breathing q1–4h",
-        "Target SpO2: Asthma 93–95% | COPD 88–92% (ระวัง hyperoxia ใน COPD)",
-        "ติดตาม PEFR (ใน Asthma) และฟังเสียงปอด (Wheezing / Silent chest) หลังพ่นยา"
-      ],
-      "investigations": [
-        "CXR (คัดกรอง Pneumonia, Pneumothorax, Pulmonary edema)",
-        "ABG / VBG หากเหนื่อยมาก, ซึม, หรือ SpO2 ต่ำ (ประเมิน pH และ PaCO2 retention)",
-        "CBC, BUN, Cr, Electrolytes (ระวัง Hypokalemia จาก SABA), 12-lead EKG หากมี tachycardia/อายุมาก"
-      ],
-      "fluids_diet": [
-        "NPO ชั่วคราวหากหายใจเหนื่อยมาก/เสี่ยงใส่ท่อช่วยหายใจ; เริ่ม Soft diet เมื่ออาการคงที่",
-        "IV fluid ประคับประคองเฉพาะกรณีขาดน้ำ ระวัง fluid overload"
-      ],
-      "medications": [
-        "Short-acting bronchodilator พ่นขยายหลอดลม (SABA +/- SAMA เช่น Salbutamol + Ipratropium) ตาม protocol รพ.",
-        "Systemic Corticosteroid (เช่น Prednisolone PO หรือ Hydrocortisone/Dexamethasone IV ตามความรุนแรงและสูตร รพ.)",
-        "พิจารณา Antibiotic ใน COPD exacerbation ที่มีเสมหะข้นเหลือง/เขียวมากขึ้นและปริมาณมากขึ้น หรือใช้เครื่องช่วยหายใจ"
-      ],
-      "red_flags": [
-        "Silent chest, พูดไม่เป็นประโยค, หมดแรงหายใจ (Exhaustion), สับสน/ซึม -> ภาวะใกล้หยุดหายใจ แจ้ง Resident/Staff ทันที",
-        "pH < 7.35 ร่วมกับ PaCO2 สูงขึ้น -> พิจารณา NIV (BiPAP) หรือเตรียม Intubation"
-      ]
-    },
-    "triage_hint": "Ward • Target SpO2 88–92% (COPD)",
-    "evidence_basis": "GOLD Report 2026 & GINA Asthma CPG",
-    "source_note": "Y4/MED/CPG/GOLD-REPORT-2026-v1.3 & Y5/ER/-Asthma COPD.pdf",
     "must_check_first": [
-      "ตั้งเป้า SpO2 ให้ถูกโรค: **COPD = 88–92%** (ห้ามเปิด O2 แรงเกินไปเสี่ยง CO2 retention!) | **Asthma = 93–95%**",
-      "ประเมิน Silent chest, Exhaustion, และข้อบ่งชี้ NIV (BiPAP) ใน COPD ที่มี Respiratory acidosis (pH <=7.35, PaCO2 >=45)"
+      "ประเมินความรุนแรงตาม Rome Classification (GOLD 2027 Fig. 4.2): Mild vs Moderate (>=3/5 ข้อ: Dyspnea VAS >=5, RR >=24, HR >=95, SaO2 <92% RA หรือลด >3%, CRP >=10 mg/L) vs Severe (ABG: PaO2 <=60 และ/หรือ PaCO2 >45 + pH <7.35)",
+      "คัดกรองภาวะเลียนแบบ/โรคร่วม (GOLD 2027 Fig. 4.3): Pneumonia, Heart Failure (BNP/NT-proBNP, Echo), ACS/Arrhythmia (EKG/Troponin — ความเสี่ยง MACE สูงขึ้นชัดเจนช่วงกำเริบและต่อเนื่องนานถึง 1 ปี!), Pulmonary Embolism (พบได้ถึง 5.9% ในผู้ป่วย admit!), Pneumothorax",
+      "ประเมินข้อบ่งชี้ NIV/HFNT/ICU และตรวจระดับความรู้สึกตัว + Hemodynamic stability + ปริมาณ/สีเสมหะ (Purulence)"
     ],
     "key_labs": [
-      "CXR (ตัด Pneumonia/Pneumothorax), ABG/VBG (หากหอบมากหรือสงสัย CO2 retention), CBC, Electrolytes (ระวัง Hypo-K จาก SABA), EKG"
+      "ABG (Gold standard ใน Moderate–Severe / สงสัย Respiratory acidosis) หรือ VBG ในรายไม่รุนแรง + Pulse oximetry (ระวัง overestimate ในผิวคล้ำ)",
+      "CXR (คัดกรอง Pneumonia, HF, Pneumothorax), 12-lead EKG + Troponin / BNP (GOLD 2027 แนะนำคัดกรอง CVD events ช่วงกำเริบ)",
+      "CBC (ดู Blood Eosinophils เพื่อวางแผน ICS ก่อนจำหน่าย!), CRP (ใช้ใน Rome criteria), BUN, Cr, Electrolytes, Vitamin D level (GOLD 2027 แนะนำตรวจในผู้ป่วย admit เพื่อเสริมหากขาดรุนแรง <10 ng/mL)"
+    ],
+    "quick_reference": [
+      "GOLD 2027 ABE (อัปเดตใหม่!): Group E = >=1 Moderate หรือ Severe exacerbation/ปี | Group A = 0 exac + mMRC 0–1/CAAT <10 -> เริ่ม LAMA เดี่ยว (ใหม่ใน GOLD 2027!) | Group B -> LABA+LAMA | Group E -> LABA+LAMA (พิจารณา LABA+LAMA+ICS หาก Blood Eos >=300)",
+      "Antibiotics (5 วัน): ให้เมื่อมี >=2 ข้อ (หอบมากขึ้น, ไข้, เสมหะมากขึ้น, เสมหะข้นเขียว/เหลือง โดยต้องมีเสมหะข้นเป็น 1 ในนั้น) หรือมีผลเพาะเชื้อเดิมบวก หรือต้องใช้ NIV/IMV — ไม่ใช้ Procalcitonin ตัดสินใจให้ ATB",
+      "NIV (BiPAP) ข้อบ่งชี้: Respiratory acidosis (PaCO2 >=45 mmHg & pH <=7.35), หอบมากใช้กล้ามเนื้อช่วยหายใจ/paradoxical abdomen, หรือ Hypoxemia คงอยู่แม้ได้ O2"
     ],
     "review_highlights": [
-      "GOLD 2026 แนะนำ Systemic Steroid สั้นๆ (Prednisolone 40 mg/day นาน 5 วันใน COPD Exacerbation) — ตรวจสอบเกณฑ์ให้ Antibiotic (Anthonisen criteria) และสูตรพ่นยาของ รพ."
+      "ยืนยันสูตรยาปฏิชีวนะ Empiric (Amox-Clav / Macrolide / Doxycycline หรือครอบคลุม Pseudomonas หากมีประวัติ/ใช้เครื่องช่วยหายใจ) และขนาดยาพ่นกับ antibiogram/formulary ของ รพ.",
+      "ก่อนจำหน่ายตรวจ Maintenance inhaler เสมอ: ผู้ป่วยที่มี >=1 Moderate/Severe exacerbation + Blood Eos สูง พิจารณาจำหน่ายด้วย Single-inhaler LABA+LAMA+ICS ตาม GOLD 2027 Fig. 4.11"
     ],
-    "setting": "MED"
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2, Dyspnea VAS (0–10), RR, HR, Accessory muscle use และ Mental status q1–4h (ระวัง Hypercapnia / ซึมลง)",
+        "Controlled O2 therapy (Venturi mask 24–35% หรือ Nasal cannula titrate ตาม ABG/SpO2) — หาก Hypoxemic respiratory failure พิจารณา HFNT (10–60 L/min) หรือหาก Hypercapnic acidosis (pH <=7.35, PaCO2 >=45) ให้เริ่ม NIV (BiPAP) เป็นอันดับแรก",
+        "Record I/O และเฝ้าระวัง Fluid balance / Cardiac arrhythmia (MACE risk สูงช่วงกำเริบ)"
+      ],
+      "investigations": [
+        "ABG (ซ้ำหลังปรับ O2 หรือเริ่ม NIV 1–2 ชม.) / VBG ในรายไม่รุนแรง",
+        "CXR, 12-lead EKG, High-sensitivity Troponin & NT-proBNP/BNP (คัดกรอง HF/ACS ตาม GOLD 2027)",
+        "CBC (บันทึก Blood Eosinophil count สำหรับวางแผน ICS), CRP, BUN, Cr, Electrolytes, 25(OH) Vitamin D (ในราย admit)",
+        "Sputum Gram stain & C/S (เฉพาะรายกำเริบบ่อย, เสี่ยง Pseudomonas, ไม่ตอบสนอง หรือใช้เครื่องช่วยหายใจ) +/- Viral testing, CTPA หากสงสัย PE"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวหากเหนื่อยมาก/ใส่ NIV หรือเสี่ยง Intubation; ปรับเป็น Soft diet เมื่ออาการคงที่",
+        "รักษาสมดุลสารน้ำอย่างเหมาะสม (ระวัง Fluid overload/HF) + VTE prophylaxis (SC Heparin หรือ LMWH ตามเกณฑ์ รพ. เพราะความเสี่ยง DVT/PE สูงในผู้ป่วย admit COPD)"
+      ],
+      "medications": [
+        "Short-acting bronchodilator: SABA +/- SAMA (พ่นด้วย Air-driven nebulizer ดีกว่า O2-driven เพื่อลดเสี่ยง PaCO2 คั่ง หรือ pMDI + Spacer 1–2 puffs q1h x 2–3 doses แล้ว q2–4h — หลีกเลี่ยง High-dose SABA เกินจำเป็น)",
+        "Systemic Corticosteroid: Prednisolone 40 mg PO OD นาน 5 วัน (PO ได้ผลเทียบเท่า IV; ไม่ควรให้นานเกิน 5 วันเพราะเพิ่มเสี่ยง Pneumonia/Sepsis; พิจารณา IV หากทานไม่ได้)",
+        "Antibiotics (นาน 5 วัน) เฉพาะรายเข้าเกณฑ์ (เสมหะข้นเหลือง/เขียวร่วมกับอาการอื่น >=1 ข้อ, ผลเพาะเชื้อเดิมบวก, หรือใช้ NIV/IMV): เช่น Amoxicillin-Clavulanate, Macrolide หรือ Doxycycline ตาม antibiogram รพ.",
+        "ห้ามใช้ IV Methylxanthines (Aminophylline/Theophylline) ใน Acute COPD exacerbation (GOLD 2027 ไม่แนะนำเนื่องจากผลข้างเคียงสูง)",
+        "คงยา Maintenance LABD (LABA/LAMA +/- ICS) ต่อเนื่องหรือเริ่มก่อนจำหน่ายโดยเร็วที่สุด + พิจารณา Mucolytic (NAC) เสริมหากขับเสมหะลำบาก + แนะนำหยุดบุหรี่/วัคซีน (Influenza, PCV20/PCV21, RSV >=50 ปี, COVID-19, Tdap, Zoster)"
+      ],
+      "red_flags": [
+        "PaCO2 >=45 mmHg ร่วมกับ pH <=7.35, ใช้กล้ามเนื้อช่วยหายใจมาก/Paradoxical abdomen -> เริ่ม NIV (BiPAP) ทันที",
+        "ไม่ตอบสนอง/ทน NIV หรือ HFNT ไม่ได้, ซึม/สับสน/กระสับกระส่ายคุมไม่ได้, อาเจียน/สำลักรุนแรง, ขับเสมหะไม่ได้, ช็อกไม่ตอบสนองต่อสารน้ำ/vasopressor, Arrhythmia รุนแรง หรือ Arrest -> เตรียม Invasive Mechanical Ventilation (Intubation) & ICU ทันที",
+        "เจ็บอก, Troponin/BNP สูง, ขาบวมข้างเดียว หรือ Hypoxemia ไม่สมส่วน -> คัดกรอง MI, ADHF และ Pulmonary Embolism ด่วน"
+      ]
+    },
+    "setting": "MED",
+    "evidence_basis": "GOLD 2027 Report (Global Strategy for COPD)"
+  },
+  {
+    "id": "ward-asthma",
+    "triage_hint": "GINA 2026 • Target SpO2 92–95%",
+    "title": "Acute Asthma Exacerbation — Adult/Adolescent (GINA 2026)",
+    "subtitle": "pMDI+Spacer, SABA+Ipratropium, OCS 5–7d & Step 4 MART Discharge",
+    "source_note": "GINA 2026 Summary Guide (Updated Jul 2026: Fig. 5–7, Fig. 9 & Table 7)",
+    "cpg_verified_date": "2026-12-27",
+    "algorithm_link": {
+      "disease": "asthma",
+      "section": "exacerbation"
+    },
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คัดกรอง Anaphylaxis ร่วมกับ Asthma เป็นอันดับแรก — หากมีให้ฉีด Epinephrine (IM หรือ Nasal) ทันที!",
+      "ประเมินความรุนแรงตาม GINA 2026 Fig. 9: Mild (พูดเป็นประโยค, นอนราบได้, RA SpO2 >=94%, PEF >70%) | Moderate (พูดเป็นวลี, นั่งเอน, RR <=30, RA SpO2 >=92%, PEF 50–70%) | Severe/Life-Threatening (พูด/ดื่ม/นอนไม่ได้, RR >30, RA SpO2 <92%, Silent/quiet chest, PEF <50%; วิกฤตเฉียบพลันหากซึม สับสน เขียว)",
+      "คัดกรองสาเหตุอื่นของหอบเฉียบพลัน (Pneumothorax, Anaphylaxis, Inducible laryngeal obstruction, Pneumonia, Acute HF, PE) และปัจจัยเสี่ยงเสียชีวิตจากหอบหืด (เคยใส่ท่อ/ICU, ใช้ SABA >=3–12 หลอด/ปี, ไม่ใช้ ICS, แพ้อาหารยืนยัน)"
+    ],
+    "key_labs": [
+      "GINA 2026: ไม่ต้องส่ง CXR หรือ ABG เป็นประจำในทุกราย (ส่ง CXR เฉพาะสงสัย Pneumonia/Pneumothorax/ไม่ตอบสนอง; ส่ง ABG/VBG เฉพาะ Severe/Life-threatening หรือสงสัย Exhaustion)",
+      "ประเมิน PEF (หากทำได้ปลอดภัย) และติดตามซ้ำที่ 1 ชม. หลังพ่นยา; ตรวจ Electrolytes (ระวัง Hypokalemia จากพ่น SABA ถี่) ในราย Severe/Admit"
+    ],
+    "quick_reference": [
+      "GINA 2026 Target SpO2 = 92–95% (ระวัง Pulse oximetry ประเมินสูงเกินจริงในผู้ป่วยผิวคล้ำ และปรับตามระดับความสูง)",
+      "pMDI + Spacer เหนือกว่า/ปลอดภัยกว่า Nebulizer (พ่นทีละ 1 puff เขย่าก่อนพ่นทุกครั้ง; หลีกเลี่ยง Nebulizer หากสงสัยติดเชื้อไวรัส/COVID-19)",
+      "Discharge (GINA 2026): เกณฑ์กลับบ้าน = อาการอยู่ในระดับ Mild นาน >=1–2 ชม. หลัง SABA ล่าสุด, RA SpO2 >=92%, PEF >70% -> จ่าย ICS-containing maintenance (แนะนำ Step 4 ICS-formoterol MART เป็นอันดับแรกในผู้ป่วย >=12 ปี!), ห้ามจ่าย SABA เดี่ยวเด็ดขาด! นัด F/U 2–7 วัน"
+    ],
+    "review_highlights": [
+      "ยืนยันความพร้อมของ Budesonide-formoterol 160/4.5 mcg (Track 1 AIR/MART) ในบัญชียา รพ. และสูตร IV Magnesium Sulfate ในราย Severe refractory asthma กับแพทย์ผู้ควบคุม",
+      "GINA 2026 ห้ามใช้ยา Sedatives, Oral salbutamol, Oral theophylline, Oral epinephrine และ Inhaled fenoterol"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S, SpO2 (Titrate O2 ให้ได้ 92–95% ตาม GINA 2026), RR, Accessory muscle use, Air entry และเสียง Wheeze ทุก 15–60 นาที",
+        "ประเมินการตอบสนองซ้ำที่ 1 ชั่วโมง (หรือเร็วกว่าหากอาการแย่ลง) รวมทั้งวัด PEF ซ้ำหากปลอดภัย"
+      ],
+      "investigations": [
+        "ไม่ส่ง CXR, ABG หรือสั่ง Antibiotic เป็นประจำทุกราย (GINA 2026)",
+        "ส่ง CXR เฉพาะกรณีสงสัย Pneumothorax, Pneumonia, ไข้สูง หรือไม่ตอบสนองต่อการรักษา; เจาะ VBG/ABG และ Serum K+ ในราย Severe/Refractory"
+      ],
+      "fluids_diet": [
+        "NPO ชั่วคราวหากหายใจเหนื่อยมาก/พูดไม่ได้; ให้จิบน้ำหรือ Soft diet เมื่ออาการดีขึ้น",
+        "ให้สารน้ำ IV ประคับประคองเฉพาะกรณีขาดน้ำ (ระวัง Fluid overload)"
+      ],
+      "medications": [
+        "Mild: Salbutamol 4 puffs ผ่าน pMDI + Spacer (หรือ Budesonide-formoterol 160/4.5 mcg 2 puffs) ประเมินซ้ำและพ่นซ้ำได้ 1 ครั้งที่ 30–60 นาที",
+        "Moderate: Salbutamol 4–6 puffs pMDI + Spacer (หรือ 2.5 mg Neb) ทุก 20–30 นาที สูงสุด 3 ครั้ง + พิจารณา Ipratropium 4 puffs (20 mcg/puff) ร่วมด้วยสูงสุด 3 ครั้ง",
+        "Severe / Life-Threatening: Salbutamol 6–10 puffs pMDI + Spacer (หรือ 5 mg Neb) ทุก 20–30 นาที + Ipratropium 4 puffs ทุกครั้งที่พ่น Salbutamol สูงสุด 3 ครั้ง + O2 target 92–95%",
+        "Systemic Corticosteroid (ทุกรายที่เป็น Moderate–Severe): Prednisolone 40–50 mg PO ทุกเช้า นาน 5–7 วัน (ไม่ต้อง taper หากใช้ <2 สัปดาห์; ใช้ IV Hydrocortisone/Methylprednisolone หากทานไม่ได้)",
+        "ห้ามให้ Sedatives, ห้ามสั่ง Antibiotic โดยไม่มีหลักฐานติดเชื้อแบคทีเรีย และหลีกเลี่ยง Oral salbutamol/Theophylline/Fenoterol",
+        "ก่อนจำหน่าย (GINA 2026): เริ่ม/ปรับขึ้นเป็น Step 4 ICS-formoterol MART (เช่น Budesonide-formoterol 160/4.5 mcg 2 puffs BID + 1 puff PRN, max 12 puffs/24h) หรือ Track 2 Medium-dose ICS-LABA + Reliever PRN, สอนเทคนิคพ่น+Spacer, มอบ Written Asthma Action Plan และนัดตรวจซ้ำใน 2–7 วัน"
+      ],
+      "red_flags": [
+        "ซึม สับสน เขียว (Cyanosis), Silent chest, พูดไม่ได้, หมดแรงหายใจ (Exhaustion) -> ภาวะ Acutely Life-Threatening ย้าย ICU / แจ้งแพทย์เวร-วิสัญญีทันที",
+        "สงสัย Anaphylaxis ร่วมกับ Asthma -> ฉีด Epinephrine IM ทันทีก่อนยาพ่น!",
+        "ไม่ดีขึ้นหรือแย่ลงหลังพ่นยา 1 ชม., SpO2 <92% แม้ได้ O2, PEF <50% -> ยกระดับการรักษา (พิจารณา IV MgSO4 ตามแนวทาง รพ./แพทย์) และเตรียมรับไว้ดูแลใกล้ชิด/ICU"
+      ]
+    },
+    "setting": "MED",
+    "evidence_basis": "GINA 2026 Summary Guide (Updated Jul 2026)"
   },
   {
     "id": "dka",

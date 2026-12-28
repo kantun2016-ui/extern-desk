@@ -481,5 +481,65 @@
         "เจ็บร้าวหน้าอก/Tachycardia/CXR พบ Widened mediastinum (**Descending Mediastinitis**), ก้อนเต้นตามชีพจร/เลือดแดงสดออกปาก-จมูก (**Carotid Pseudoaneurysm/Blowout**), หรือผิวหนังบวมแข็งส้ม+มีแก๊สใน CT (**Necrotizing Cervical Fasciitis**) -> **Life-Threatening Surgical Emergency!**"
       ]
     }
+  },
+  {
+    "id": "eye-corneal-ulcer-endophthalmitis",
+    "title": "Infectious Keratitis (Corneal Ulcer), Gonococcal Conjunctivitis & Endophthalmitis",
+    "subtitle": "แผลกระจกตาติดเชื้อ เยื่อบุตาอักเสบหนองเฉียบพลัน และลูกตาติดเชื้อ (Endophthalmitis): ห้ามปิดตา ห้ามหยอดสเตียรอยด์ และส่งขูดเชื้อก่อนให้ยา!",
+    "triage_hint": "EYE Emergency — Sight-Threatening Red Eye (Corneal Ulcer / Endophthalmitis)",
+    "evidence_basis": "AAO Preferred Practice Pattern: Bacterial Keratitis (2024) & Conjunctivitis + Royal College of Ophthalmologists of Thailand (RCOPT)",
+    "source_note": "Y5/EYE/Red Eye.pdf & Y5/EYE/Opthalmic Instrument And Procedures.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "**วัด Visual Acuity (VA) ทุกครั้งก่อนทำหัตถการ!** ตรวจรูม่านตา (RAPD) และใช้ **Fluorescein Stain + Cobalt Blue Light** หา Corneal epithelial defect ร่วมกับตรวจ White stromal infiltrate / **Hypopyon** (หนองในช่องหน้าลูกตา)!",
+      "**กฎเหล็กห้ามทำ (NEVER DO!)**: **1) ห้ามปิดตา (NO Eye Patching!)** ในผู้ใส่ Contact Lens หรือสงสัย Corneal Ulcer (ทำให้ *Pseudomonas* โตเร็วและทะลุใน 24 ชม.!), **2) ห้ามสั่งยาหยอด Topical Steroid** ก่อนจักษุแพทย์แยก Fungal / Herpetic / Acanthamoeba keratitis ออกชัดเจน!",
+      "ซักประวัติ **การผ่าตัดตา (ต้อกระจก/ฉีดยาเข้าน้ำวุ้นตา) ใน 1–6 สัปดาห์** — หากมี **ปวดตา + ตาแดง + ตามัวลง + Hypopyon** = **Acute Post-Op Endophthalmitis (Ophthalmic Emergency สูงสุด!)** ต้องส่งพบจักษุแพทย์ทันทีเพื่อทำ **Vitreous Tap & Intravitreal Antibiotics STAT!**"
+    ],
+    "key_labs": [
+      "Corneal Scraping (โดยจักษุแพทย์ **ก่อนเริ่มยาหยอด Fortified ATB** สำหรับแผลใหญ่ >= 2 mm, อยู่ตรงกลาง Visual axis, มี Hypopyon หรือสงสัยเชื้อรา/Pseudomonas): ส่ง Gram stain, KOH 10% wet mount, Bacterial & Fungal C/S",
+      "กรณี **Hyperacute Purulent Conjunctivitis** (ขี้ตาหนองล้นมากใน 24–48 ชม.): ทำ **Conjunctival Scraping** ส่ง Gram stain (มองหา Gram-negative intracellular diplococci — *N. gonorrhoeae*!) + Chocolate/Thayer-Martin culture",
+      "กรณี **Acute Endophthalmitis**: B-scan Ultrasound (หากมองไม่เห็นจอประสาทตา) + Aqueous/Vitreous Tap ส่ง G/S & C/S (โดยจักษุแพทย์)"
+    ],
+    "pediatric_dose_caution": [
+      "**Ophthalmia Neonatorum — Gonococcal Conjunctivitis (เกิดเร็ว 24–48 ชม. หลังคลอด — เสี่ยงกระจกตาทะลุตาบอดถาวร!)**: **Ceftriaxone 25–50 mg/kg IV/IM single dose (max 125 mg)** — *หากทารกมี Hyperbilirubinemia หรือกำลังได้ IV Calcium ให้เปลี่ยนเป็น **Cefotaxime 100 mg/kg IV/IM single dose** แทน!* ร่วมกับล้างตาด้วย 0.9% NaCl บ่อยๆ ทุก 1–2 ชม. และตรวจรักษาบิดามารดาด้วย!",
+      "**Chlamydial Neonatal Conjunctivitis (มักเกิดวันที่ 5–14 หลังคลอด)**: **Oral Erythromycin 50 mg/kg/day div q6h x 14 วัน** (หรือ Azithromycin 20 mg/kg PO OD x 3 วัน — เฝ้าระวัง IHPS ในทารกอายุน้อยกว่า 6 สัปดาห์!) ยาหยอดตาอย่างเดียวไม่พอเพราะต้องกำจัดเชื้อในช่องคอ/ปอดด้วย!"
+    ],
+    "quick_reference": [
+      "Contact Lens Wearer + Red Eye/Pain -> นึกถึง **Pseudomonas aeruginosa** (ลุกลามเร็วมาก!) & **Acanthamoeba** (ปวดรุนแรงเกินรอยโรค) — ห้ามปิดตาเด็ดขาด!",
+      "Vegetable/Organic Trauma (กิ่งไม้/ใบข้าว/ดินเข้าตา) -> นึกถึง **Fungal Keratitis** (ขอบแผลฟู Feathery border, Satellite lesions -> ตรวจ KOH และให้ Topical Natamycin 5%!)",
+      "Dendritic Ulcer (รูปกิ่งไม้ติดสี Fluorescein) -> **Herpes Simplex Keratitis** (ให้ Acyclovir eye ointment / Oral Acyclovir — **ห้ามให้ Topical Steroid เด็ดขาด** จะกลายเป็น Geographic ulcer!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบสูตร **Fortified Topical Antibiotics** ที่มีในห้องยาโรงพยาบาล (เช่น **Fortified Cefazolin 50 mg/mL + Fortified Ceftazidime 50 mg/mL หรือ Fortified Gentamicin 14 mg/mL**) vs Commercial **4th-gen Fluoroquinolone (Moxifloxacin 0.5% / Levofloxacin 0.5–1.5%)** ตามความรุนแรงของแผลกระจกตากับจักษุแพทย์!",
+      "ตรวจสอบขนาด **Intravitreal Antibiotics** ใน **Endophthalmitis** (มาตรฐาน: **Vancomycin 1 mg/0.1 mL + Ceftazidime 2.25 mg/0.1 mL** — เตรียมเฉพาะโดยเภสัชกรและฉีดโดยจักษุแพทย์เท่านั้น!)"
+    ],
+    "categories": {
+      "monitoring": [
+        "วัดและบันทึก **VA (ด้วย Pinhole)**, ขนาดแผลกระจกตา (mm), ความสูงของ **Hypopyon (mm)** และอาการปวดตาทุกวัน (Admit หากแผลอยู่ Central visual axis, ขนาด > 2–3 mm, มี Hypopyon, สงสัย *Pseudomonas*/Fungal, หยอดยาเองไม่ได้ หรือเป็น Endophthalmitis!)",
+        "เฝ้าระวังสัญญาณ **Corneal Perforation** (ช่องหน้าลูกตาแบนราบ/Shallow AC, Seidel test positive, Iris prolapse) — หากสงสัยให้ครอบ **Rigid Eye Shield** และแจ้งจักษุแพทย์ STAT!",
+        "งดใส่ Contact lens เด็ดขาดจนกว่าจักษุแพทย์จะยืนยันว่าแผลหายสนิท และให้นำตลับ/น้ำยา Contact lens มาส่งเพาะเชื้อหากสงสัย *Pseudomonas/Acanthamoeba*!"
+      ],
+      "investigations": [
+        "วัด VA + ตรวจ Pupil/RAPD + **Fluorescein Staining + Cobalt Blue Light** (และพลิกเปลือกตาบน **Lid Eversion** หาสิ่งแปลกปลอมซ่อนอยู่ — ยกเว้นสงสัย Open globe!)",
+        "**Consult Ophthalmology STAT** ในทุกเคส **Corneal Ulcer**, **Hyperacute Gonococcal Conjunctivitis** และ **Post-Op Endophthalmitis** เพื่อทำ Corneal/Conjunctival Scraping หรือ Vitreous Tap ก่อนเริ่มยา!",
+        "กรณีสงสัย **Endogenous Endophthalmitis** (ไม่มีประวัติผ่าตัดตา แต่มักเป็นเบาหวาน/ฝีตับ *K. pneumoniae*/IVDU): ส่ง **Hemoculture x 2**, UA/U/C และ **Ultrasound Abdomen (หา Liver Abscess!)** ร่วมด้วย!"
+      ],
+      "fluids_diet": [
+        "**ห้ามปิดตาด้วย Pressure Patch** ในผู้ป่วย Corneal Ulcer, ผู้ใส่ Contact lens หรือมีหนองมาก (ให้ครอบ **Clear Plastic Eye Shield** เฉพาะกรณีเสี่ยงกระจกตาทะลุ/เพิ่งผ่าตัด!)",
+        "กรณี **Hyperacute Purulent (Gonococcal) Conjunctivitis**: **ล้างตาด้วย 0.9% NaCl (Saline Irrigation)** บ่อยๆ ทุก 1–2 ชม. เพื่อชะล้างหนองและเอนไซม์ที่กัดกระจกตา!",
+        "กรณีเตรียมเข้าห้องผ่าตัด (**Endophthalmitis Vitrectomy / Corneal Perforation Repair**): **NPO ทันที** + เปิด IV access"
+      ],
+      "medications": [
+        "**Bacterial Keratitis (Corneal Ulcer — เริ่มหลัง Corneal Scraping ทันที!)**: แผลรุนแรง/Central/Hypopyon -> **Fortified Cefazolin 50 mg/mL + Fortified Ceftazidime 50 mg/mL (หรือ Fortified Gentamicin 14 mg/mL) หยอดสลับกันทุก 30–60 นาที ตลอด 24 ชม.!** | แผลเล็ก Peripheral -> **Moxifloxacin 0.5% หรือ Levofloxacin 0.5–1.5% หยอดทุก 1 ชม.** ± **Cycloplegic (1% Atropine หรือ 1% Cyclopentolate)** ลดปวด Ciliary spasm & ป้องกัน Posterior synechiae",
+        "**Hyperacute Gonococcal Conjunctivitis (ผู้ใหญ่ — ป้องกันกระจกตาทะลุ!)**: **Ceftriaxone 1 g IM/IV** (1 ครั้งหากไม่มีแผลกระจกตา; หากมี Corneal involvement ให้ Admit ฉีด **Ceftriaxone 1 g IV q12–24h**) + ยาหยอด Fluoroquinolone/Erythromycin + รักษา Chlamydia ร่วมด้วย (**Azithromycin 1 g PO x 1 หรือ Doxycycline 100 mg PO bid x 7 วัน**)!",
+        "**Acute Post-Op Endophthalmitis (Consult จักษุแพทย์ STAT)**: เตรียม **Vitreous Tap + Intravitreal Vancomycin (1 mg/0.1 mL) + Ceftazidime (2.25 mg/0.1 mL)** (พิจารณา Systemic IV Ceftazidime/Ceftriaxone + Vancomycin เฉพาะ Endogenous หรือ Trauma/Perforation!)"
+      ],
+      "red_flags": [
+        "**หลังผ่าตัดต้อกระจกหรือฉีดยาเข้าลูกตาแล้วมี ปวดตา + ตาแดง + ตามัวลงเฉียบพลัน + Hypopyon** -> **Acute Post-Op Endophthalmitis!** ทุกชั่วโมงมีผลต่อการมองเห็น — **Consult จักษุแพทย์ STAT!**",
+        "**ขี้ตาเป็นหนองข้นไหลทะลักภายใน 24–48 ชม. + เปลือกตาบวมมาก** -> **Gonococcal Conjunctivitis!** เชื้อเจาะผ่านกระจกตาปกติให้ทะลุได้ใน 24–48 ชม. ต้องให้ **Systemic Ceftriaxone STAT** ห้ามให้แค่ยาหยอดตา!",
+        "**ผู้ป่วยเบาหวาน + ไข้ + ตาแดงมัวมี Hypopyon (ไม่เคยผ่าตัดตา)** -> นึกถึง **Endogenous Endophthalmitis จาก *Klebsiella pneumoniae* Liver Abscess!** ส่ง US/CT Abdomen + H/C + IV Ceftriaxone + จักษุแพทย์ด่วน!"
+      ]
+    }
   }
 ]

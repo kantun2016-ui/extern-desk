@@ -501,6 +501,20 @@
     ],
     "review_highlights": [
       "แนวทางปฏิบัติปัจจุบันบาง รพ. ไม่นิยมทำ Pressure patch ใน Corneal abrasion ทั่วไป (ใช้ Antibiotic ointment/drops แทน) — ยืนยันแนวทางแผนกจักษุฯ รพ. และเช็กวิธีทำความสะอาดหัว Schiotz tonometer ก่อนใช้"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/mdcu-eye-schiotz-tonometry.webp",
+        "caption": "หลักการวัดความดันลูกตาด้วย Schiotz Indentation Tonometer: หยอดยาชา (0.5% Tetracaine), ให้ผู้ป่วยนอนหงายมองตรงขึ้นเพดาน, แหวกเปลือกตาโดยห้ามกดลูกตา แล้ววาง Footplate ตั้งฉากบนกึ่งกลางกระจกตา (หากเข็มเบนน้อย/ตัวเลขต่ำแสดงว่าลูกตาแข็ง/IOP สูง — ใช้ตุ้มน้ำหนักมาตรฐาน 5.5 g และเพิ่ม 7.5 หรือ 10 g เมื่อเข็มอ่าน < 3; ห้ามทำใน Open Globe / Corneal Ulcer!)"
+      },
+      {
+        "src": "/procedures/mdcu-eye-direct-ophthalmoscope.webp",
+        "caption": "ส่วนประกอบของ Direct Ophthalmoscope (กำลังขยาย ~15 เท่า ภาพหัวตั้ง): ด้านผู้ตรวจมี Brow rest, ช่องมอง (Viewing window) และ Diopter power display (หมุนปรับกำลังเลนส์ชดเชยสายตาสั้น/ยาว); ด้านผู้ป่วยมี Aperture dial (เลือกวงแสงขนาดกลางสำหรับรูม่านตาไม่ได้ขยายในห้องมืด) และ Filter switch (แสงสีเขียว Red-free ดูเส้นเลือด/เลือดออก, แสง Cobalt blue ดู Fluorescein stain!)"
+      },
+      {
+        "src": "/procedures/mdcu-eye-lid-eversion.webp",
+        "caption": "การพลิกเปลือกตาบน (Upper Eyelid Eversion): ให้ผู้ป่วยมองลงล่าง จับขนตาบนดึงลงและออกด้านหน้าเบาๆ ใช้ไม้พันสำลีกดเหนือขอบบนของ Tarsal plate แล้วพลิกเปลือกตาขึ้นเพื่อตรวจหาสิ่งแปลกปลอม (Subtarsal foreign body) หรือ Papillae ที่เยื่อบุตาด้านใน — **ข้อห้ามเด็ดขาด: ห้ามทำหากสงสัยลูกตาแตก (Ruptured / Open Globe)!**"
+      }
     ]
   },
   {

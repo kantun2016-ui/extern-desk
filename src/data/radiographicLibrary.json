@@ -906,5 +906,41 @@
         "src": "/radiology/ortho-distal-radius-post-cr.webp"
       }
     ]
+  },
+  {
+    "id": "med-taa-cxr-cta",
+    "ward": "MED",
+    "modality": "CXR (AP Upright) + Coronal CTA Chest & Abdomen (2 Views)",
+    "diagnosis": "Thoracic Aortic Aneurysm (TAA) — Widened Mediastinum & Ascending Aorta Dilatation",
+    "image": "/radiology/med-taa-coronal-cta.webp",
+    "findings": [
+      "Coronal CTA Chest & Abdomen (ภาพที่ 1 — **Gold Standard + Cutoffs ตาม 2022 ACC/AHA Aortic Guideline**): พบ Ascending Aorta ขยายพองขนาดใหญ่ชัดเจน (เกณฑ์: Aortic root/Ascending aorta **> 4.0 cm = Dilatation**, **> 4.5 cm = Aneurysm**; เกณฑ์ผ่าตัด Elective Repair ใน Sporadic TAA คือ **>= 5.5 cm** หรือโตเร็ว >= 0.5 cm/ปี [หรือ **>= 5.0 cm** ใน Marfan/BAV ที่มีปัจจัยเสี่ยง!])",
+      "AP Upright Chest X-ray (ภาพที่ 2): พบ **Widened Mediastinum** (เงา Mediastinum กว้าง > 8 cm หรือ > 25% ของความกว้างทรวงอกที่ระดับ Aortic arch) และเงาด้านขวาของ Ascending aorta โป่งนูนเด่นร่วมกับ Cardiothoracic ratio เพิ่มขึ้น",
+      "การดูแลทางคลินิก: คุม BP (< 130/80 mmHg ด้วย Beta-blocker ± ARB เพื่อลดแรงเฉือน dP/dt), งดสูบบุหรี่, คุมไขมันด้วย Statin และนัด Surveillance CTA/MRA ทุก 6–12 เดือน (หรือผ่าตัดด่วนทันทีหากมีอาการเจ็บหน้าอก/สงสัย Rupture หรือ Dissection!)"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Guideline; p.12–13 TAA CXR & Coronal CTA)",
+    "images": [
+      {
+        "view": "Coronal CTA (Giant Ascending TAA)",
+        "src": "/radiology/med-taa-coronal-cta.webp"
+      },
+      {
+        "view": "AP Upright CXR (Widened Mediastinum)",
+        "src": "/radiology/med-taa-widened-mediastinum-cxr.webp"
+      }
+    ]
+  },
+  {
+    "id": "med-aortic-dissection-calcium-cxr",
+    "ward": "MED",
+    "modality": "Chest X-ray (PA + Zoomed Aortic Knob)",
+    "diagnosis": "Acute Aortic Dissection — Calcium Sign (> 5 mm) & Widened Mediastinum",
+    "image": "/radiology/med-aortic-dissection-calcium-cxr.webp",
+    "findings": [
+      "**Calcium Sign (จำเพาะสูงมาก!)**: พบหินปูนที่ชั้น Intima ของ Aortic knob ถูกดันเคลื่อนเข้ามาด้านในห่างจากขอบนอกของเงาหลอดเลือดเอออร์ตา **> 5 mm** (ลูกศรสีดำในภาพขยายด้านขวา — เกิดจากเลือดฉีกเซาะแยกผนังเป็น False lumen ด้านนอก!)",
+      "สัญญาณร่วมอื่นบน CXR ของ Acute Aortic Dissection: **Mediastinal widening** (> 8 cm), ขอบ Aortic knob ไม่คมชัดหรือเกิด **Double density appearance**, หลอดลม (Trachea) หรือสาย NG tube เบี่ยงไปทางขวา และ Left pleural effusion (Hemothorax จากการรั่ว!)",
+      "**ข้อควรระวัง (Critical Pitfall)**: CXR ปกติพบได้ถึง 10–20% ใน Acute Aortic Dissection — **ห้ามใช้ CXR ปกติในการ Rule out!** หากมีอาการเจ็บอกฉีกขาดร้าวหลัง/ADD-RS สูง ต้องส่ง **CTA Whole Aorta STAT** พร้อมคุม HR < 60–80 bpm และ SBP 100–120 mmHg ด้วย IV Beta-blocker ก่อน Vasodilator!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Guideline; p.32 CXR Signs of Aortic Dissection)"
   }
 ]

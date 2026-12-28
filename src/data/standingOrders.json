@@ -1573,5 +1573,58 @@
         "**คลำได้ก้อนที่ขาหนีบลงถุงอัณฑะ ดันกลับไม่ได้ + อาเจียน/ท้องอืด** -> **Incarcerated/Strangulated Inguinal Hernia** ต้อง NPO + Consult ศัลยกรรมทันที!"
       ]
     }
+  },
+  {
+    "id": "vte-dvt-anticoagulation-ward",
+    "setting": "MED",
+    "triage_hint": "Ward (MED) — Acute DVT & VTE Anticoagulation (ASH / CHEST / ESC)",
+    "title": "Deep Vein Thrombosis (DVT) & VTE Anticoagulation Management",
+    "subtitle": "ภาวะลิ่มเลือดอุดตันหลอดเลือดดำลึก: Wells DVT, Compression US, เลือก DOAC vs LMWH/Warfarin ตามค่าไต (CrCl) และระยะเวลาให้ยา",
+    "evidence_basis": "ASH 2020–2023 & CHEST 2021 VTE Guidelines + ESC Acute VTE Guidelines + Harrison’s / อายุรศาสตร์จุฬาฯ",
+    "source_note": "Y4/MED/Lecture/-thrombosis2024.pdf",
+    "verification_status": "needs_hospital_check",
+    "source_org": "PENDING_VERIFY",
+    "must_check_first": [
+      "คัดกรองอาการ **Acute Pulmonary Embolism (PE)** ร่วมด้วยเสมอ (เหนื่อย หายใจเร็ว ใจสั่น SpO2 ต่ำ เจ็บหน้าอก Pleuritic) + ตรวจ **Phlegmasia Cerulea Dolens** (ขาบวมตึงสีคล้ำ ชีพจรปลายเท้าเบา -> เสี่ยง Limb ischemia ต้องปรึกษา Vascular STAT!)",
+      "ประเมิน **Wells Score for DVT** ก่อนส่งตรวจ: **<= 1 (Unlikely)** -> ส่ง High-sensitivity **D-dimer** (หากลบ = Rule out DVT); **>= 2 (Likely)** -> ส่ง **Proximal Compression Venous Ultrasound** โดยตรง (ไม่ควรรอ D-dimer!)",
+      "เช็ก **CrCl (Cockcroft-Gault)**, **CBC/Platelets**, **LFT**, **Baseline PT/INR & aPTT**, **Active Bleeding Risk** และ **สถานะการตั้งครรภ์/มะเร็ง (CAT)** ก่อนเลือกชนิดยาต้านการแข็งตัวของเลือด!"
+    ],
+    "key_labs": [
+      "CBC (Hb/Hct, Plt — ระวัง HIT หากเคยได้ Heparin), BUN/Cr + **CrCl**, LFT, PT/INR, aPTT, High-sensitivity D-dimer (เฉพาะ Wells <= 1)",
+      "**Proximal Compression Venous Doppler Ultrasound** (First-line วินิจฉัย DVT — หากสงสัย Iliocaval/Pelvic DVT ในหญิงตั้งครรภ์หรือบวมทั้งขา อาจต้องทำ CT/MR Venography)",
+      "**ห้ามส่ง Thrombophilia Panel (Protein C/S, Antithrombin, Factor V Leiden, LA) ในระยะ Acute Thrombosis หรือขณะกินยาต้านแข็งตัวเลือด!** (ค่าจะผิดพลาดจาก Acute consumption & ยา — ตรวจเฉพาะเมื่อมีข้อบ่งชี้หลังหยุดยา/Steady state!)"
+    ],
+    "review_highlights": [
+      "ตรวจสอบการปรับขนาด **Enoxaparin & DOACs ตาม CrCl** กับเภสัชกร/แพทย์ผู้ควบคุม: **CrCl < 30 mL/min** หลีกเลี่ยง Dabigatran/Fondaparinux และลดขนาด Enoxaparin (1 mg/kg SC OD แทน q12h หรือเปลี่ยนเป็น **IV UFH + Warfarin**)!",
+      "ตรวจสอบยาสำหรับ **Cancer-Associated Thrombosis (CAT)**: แนวทาง ASH/ASCO/NCCN ปัจจุบันแนะนำ **Oral Factor Xa Inhibitor (Apixaban, Edoxaban, Rivaroxaban) หรือ LMWH** นาน >= 6 เดือน (เลือก **LMWH หรือ Apixaban** ในมะเร็งทางเดินอาหาร/ทางเดินปัสสาวะที่ยังไม่ได้ผ่าตัดเพราะเลือดออกน้อยกว่า Rivaroxaban/Edoxaban!) และ **ห้ามใช้ DOAC ใน Triple-Positive APS หรือ Pregnancy (ใช้ LMWH เท่านั้น!)**"
+    ],
+    "categories": {
+      "monitoring": [
+        "Record V/S + SpO2 q4–6h (เฝ้าระวังอาการ PE ฉับพลัน!) + วัดรอบน่อง/ต้นขาเปรียบเทียบสองข้างและตรวจชีพจรปลายเท้า (Dorsalis pedis / Posterior tibial)",
+        "เฝ้าระวัง **Bleeding Signs** (จ้ำเลือด, Melena, Hematuria, ซึม/ปวดหัว) + ติดตาม Hb/Plt (กรณีให้ UFH/LMWH เช็ก Platelet วันที่ 4–14 เฝ้าระวัง **HIT**)",
+        "กรณี Bridge ไป **Warfarin**: ต้องให้ **LMWH/UFH คู่กันอย่างน้อย >= 5 วัน และจนกว่า INR อยู่ในช่วง 2.0–3.0 ติดต่อกัน 24 ชม.** ก่อนหยุดยาฉีด!"
+      ],
+      "investigations": [
+        "**Wells DVT >= 2**: ส่ง **Compression Venous Ultrasound** ข้างที่มีอาการ (หากผลปกติแต่ยังสงสัยสูง ให้ทำซ้ำใน 5–7 วันหรือตรวจ Iliac vein)",
+        "Baseline Labs ก่อนเริ่มยา: CBC (Plt), BUN/Cr (CrCl), LFT, PT/INR, aPTT ± Age-appropriate Cancer Screening (ซักประวัติ/ตรวจร่างกาย/Lab พื้นฐาน ในราย Unprovoked VTE)",
+        "หากมีข้อห้ามเด็ดขาดต่อ Anticoagulant (Active major bleeding / เพิ่งผ่าตัดสมอง): Consult Interventional Radiology / Vascular พิจารณา **Retrievable IVC Filter** ชั่วคราว (และนัดเอาออกเมื่อเริ่มยาได้!)"
+      ],
+      "fluids_diet": [
+        "ให้เดินเคลื่อนไหวได้ตามอาการ (Early ambulation) เมื่อเริ่ม Anticoagulant แล้วและปวดทุเลา (ไม่จำเป็นต้อง Bed rest ยาวซึ่งเพิ่มความเสี่ยงลิ่มเลือดลาม!) + ยกขาสูงเวลานอนพัก",
+        "ให้คำแนะนำเรื่อง **ระยะเวลาการรักษา**: **Provoked (Transient risk เช่น ผ่าตัด/ใส่เฝือก)** = **3 เดือน** | **Unprovoked Proximal DVT / Active Cancer / APS / Recurrent VTE** = **Extended / Indefinite** (ทบทวน Bleeding risk ทุกปี!)",
+        "หากเริ่ม **Warfarin**: แนะนำควบคุมปริมาณผักใบเขียว (Vitamin K) ให้สม่ำเสมอและเลี่ยงสมุนไพร/NSAIDs ที่ตีกับ Warfarin"
+      ],
+      "medications": [
+        "**Direct Oral Anticoagulants — ไม่ต้องฉีด Lead-in (CrCl >= 30, Non-pregnant, Non-APS)**: **Apixaban 10 mg PO bid x 7 วัน** แล้วต่อ **5 mg PO bid** | หรือ **Rivaroxaban 15 mg PO bid (พร้อมอาหาร!) x 21 วัน** แล้วต่อ **20 mg PO OD**",
+        "**LMWH / Parenteral Lead-in (ใช้ก่อน Warfarin, Dabigatran, Edoxaban หรือใน Pregnancy/CAT)**: **Enoxaparin 1 mg/kg SC q12h** (หาก **CrCl 15–30**: ลดเหลือ **1 mg/kg SC OD**; หาก **CrCl < 15 / Severe CKD / Unstable**: ใช้ **IV UFH** ตาม Weight-based Nomogram — 80 U/kg bolus แล้ว 18 U/kg/hr ปรับตาม aPTT!)",
+        "**Warfarin Bridging** (ตัวเลือกมาตรฐานใน **CKD CrCl < 15–30, Mechanical Valve, Triple-Positive APS**): เริ่ม **Warfarin 2–5 mg PO OD** ร่วมกับ LMWH/UFH อย่างน้อย >= 5 วัน จน **INR 2.0–3.0**",
+        "**Cancer-Associated Thrombosis (CAT)**: **Apixaban / Rivaroxaban / Edoxaban** หรือ **LMWH (Enoxaparin)** นานอย่างน้อย 6 เดือน (และต่อตราบใดที่มะเร็งยัง Active — เลือก LMWH/Apixaban ใน GI/GU luminal cancer!)"
+      ],
+      "red_flags": [
+        "**ขาบวมตึงมาก สีม่วงคล้ำ ปวดรุนแรง ชีพจรปลายเท้าเบา/คลำไม่ได้** -> **Phlegmasia Cerulea Dolens!** ภาวะฉุกเฉินเสี่ยงขาเน่า/Venous gangrene — ให้ **IV UFH ทันที** และ Consult Vascular / IR เพื่อทำ **Catheter-Directed Thrombolysis / Thrombectomy STAT!**",
+        "**เหนื่อยเฉียบพลัน SpO2 ตก ใจสั่น หน้ามืด BP ต่ำระหว่างรักษา DVT** -> สงสัย **Acute Massive/Submassive PE!** ส่ง CTA Chest / Bedside Echo และจัดการตาม Acute PE Protocol ทันที!",
+        "**Platelet ลดลง > 50% ในวันที่ 5–10 หลังเริ่ม Heparin/LMWH (± เกิดลิ่มเลือดใหม่)** -> สงสัย **HIT (Heparin-Induced Thrombocytopenia)!** หยุด Heparin/LMWH ทุกชนิดทันที (รวม Heparin flush!) คำนวณ 4Ts Score และเปลี่ยนเป็น Non-heparin anticoagulant (เช่น Fondaparinux/DOAC) ปรึกษา Hematologist!"
+      ]
+    }
   }
 ]

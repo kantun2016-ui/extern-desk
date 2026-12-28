@@ -2385,5 +2385,174 @@
       "**เวลาส่ง Contrast CT & แนวทางรักษา (Step-Up Approach)**: **ห้ามรีบส่ง CT เร็วเกินไป!** เวลาที่แม่นที่สุดในการประเมิน Necrosis คือ **หลังเริ่มป่วย >= 72–96 ชม. (Day 3–4)** (หรือ Day 7 หาก Mild ไม่ดีขึ้น) — หากพบ **Gas Bubbles ภายในก้อน (Infected Necrosis!)** -> ให้ **IV Carbapenem + Delay Drainage จน >= 4 สัปดาห์** (หาก Stable) แล้วทำ **Step-Up Approach (Percutaneous/Endoscopic Drainage -> Necrosectomy)**!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/Topic review acute cholang-chole-pan.pdf (R2 Ekapon Panyayuttakan, MD; Revised Atlanta Criteria; p.44–47)"
+  },
+  {
+    "id": "surg-achalasia-bird-beak-esophagram",
+    "ward": "SURG",
+    "modality": "Barium Esophagram + High-Resolution Esophageal Manometry (2 Views)",
+    "diagnosis": "Achalasia — Classic 'Bird's Beak' Tapering, End-Stage 'Sigmoid Esophagus' & HRM",
+    "image": "/radiology/surg-achalasia-bird-beak-barium.webp",
+    "findings": [
+      "**Barium Swallow (ภาพที่ 1)**: หลอดอาหารส่วนบนขยายกว้างเรื้อรัง ร่วมกับรอยคอดเรียบสมมาตรปลายหลอดอาหาร (**'Bird's Beak' / Rat-Tail Tapering**) และหากเป็นเรื้อรังระยะท้ายจะคดงอเป็นรูปตัว S (**End-Stage 'Sigmoid Esophagus'**) — **กฎเหล็ก**: ต้องส่องกล้อง **EGD ทุกราย** เพื่อ Rule out **Pseudoachalasia จากมะเร็ง GEJ**!",
+      "**High-Resolution Esophageal Manometry — Gold Standard! (ภาพที่ 2)**: วินิจฉัยเมื่อพบ 2 ข้อหลัก — **(1) Incomplete LES Relaxation (Integrated Relaxation Pressure — IRP > 15 mmHg)** และ **(2) Aperistalsis of Esophageal Body** (การรักษามาตรฐาน: **Laparoscopic Heller Myotomy + Partial Fundoplication** หรือ **POEM / Pneumatic Dilatation**)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-esophagus ppt-pdf.pdf (Jadsada Athigakunagorn, MD — FRCST; p.5–8)",
+    "images": [
+      {
+        "view": "Barium Swallow — Classic 'Bird's Beak' Tapering & End-Stage Sigmoid Esophagus",
+        "src": "/radiology/surg-achalasia-bird-beak-barium.webp"
+      },
+      {
+        "view": "High-Resolution Manometry (Gold Standard) — Elevated IRP & Aperistalsis",
+        "src": "/radiology/surg-achalasia-manometry.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-esophageal-cancer-apple-core-ct",
+    "ward": "SURG",
+    "modality": "Barium Esophagram + Contrast CT Chest Staging (2 Views)",
+    "diagnosis": "Esophageal Carcinoma — 'Apple-Core' Lesion & CT Aortic/Tracheal Invasion Staging",
+    "image": "/radiology/surg-esoph-ca-apple-core-barium.webp",
+    "findings": [
+      "**Barium Esophagram — 'Apple-Core' Sign (ภาพที่ 1)**: รอยตีบแคบขรุขระขอบหักชัน (**Irregular Mucosal Shelf / Shouldering / 'Apple-Core' Lesion**) — ต่างจาก Achalasia ที่คอดเรียบ! (ทั่วโลกพบ **Squamous Cell Carcinoma [SCC]** บ่อยสุด, ประวัติเหล้า-บุหรี่ + กลืนลำบากแบบ Progressive จากแข็งไปเหลว!)",
+      "**Contrast CT Chest & Upper Abdomen Staging (ภาพที่ 2 — Cutoff Resectability!)**: ประเมิน **T4b Unresectable Criteria** ได้แก่ การลุกลามเข้า **Aorta (> 90°–180° contact / obliteration of triangular fat pad between esophagus, aorta & spine!)**, **Trachea/Main Bronchus**, หรือ Distant Metastasis (ยืนยันชิ้นเนื้อด้วย **EGD + Biopsy** + **EUS** ประเมิน T/N stage!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-esophagus ppt-pdf.pdf (p.12, 15–16)",
+    "images": [
+      {
+        "view": "Barium Esophagram — Irregular 'Apple-Core' Annular Stenosis",
+        "src": "/radiology/surg-esoph-ca-apple-core-barium.webp"
+      },
+      {
+        "view": "Contrast CT Chest — Esophageal Mass & Assessment of Aortic/Mediastinal Invasion",
+        "src": "/radiology/surg-esoph-ca-staging-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-esophageal-perforation-boerhaave-ct",
+    "ward": "SURG",
+    "modality": "Lateral Neck X-ray + Contrast CT Chest (2 Views)",
+    "diagnosis": "Esophageal Perforation (Boerhaave Syndrome / Iatrogenic) — Subcutaneous Emphysema & Pneumomediastinum",
+    "image": "/radiology/surg-boerhaave-pneumomediastinum-ct.webp",
+    "findings": [
+      "**Contrast CT Chest — Gold Standard! (ภาพที่ 1)**: พบ **Pneumomediastinum (ลมรั่วรอบหลอดอาหาร)**, **Periesophageal Fluid/Contrast Extravasation**, และ **Left-Sided Pleural Effusion / Hydropneumothorax** (ตำแหน่งแตกพบบ่อยสุดใน Boerhaave = **Left Posterolateral Distal Esophagus**!)",
+      "**Plain Neck X-ray (ภาพที่ 2)**: พบเส้นลมดำในชั้นเนื้อเยื่อคอ (**Subcutaneous & Retropharyngeal Emphysema**) — หากส่งกลืนแป้งให้ใช้ **Water-Soluble Contrast (Gastrografin)** ก่อนเสมอ (ห้ามเริ่มด้วย Barium เสี่ยง Chemical Mediastinitis!)",
+      "**TIME-CRITICAL SURGICAL CUTOFF (< 24 ชั่วโมง!)**: ซ่อมแซมภายใน **< 24 ชม. -> อัตรารอดชีวิต 80–90%** vs ล่าช้า **> 24 ชม. -> อัตรารอดลดเหลือ < 50%**! (เริ่ม **NPO + IV Fluid + Broad-Spectrum IV ATB + Antifungal + Consult CVT/Gen Sx STAT!**)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-esophagus ppt-pdf.pdf (p.20–23)",
+    "images": [
+      {
+        "view": "Contrast CT Chest — Periesophageal Air (Pneumomediastinum) & Left Pleural Effusion",
+        "src": "/radiology/surg-boerhaave-pneumomediastinum-ct.webp"
+      },
+      {
+        "view": "Lateral & AP Neck X-ray — Subcutaneous & Prevertebral Emphysema",
+        "src": "/radiology/surg-boerhaave-neck-emphysema-xray.webp"
+      }
+    ]
+  },
+  {
+    "id": "surg-esophageal-diverticulum-barium",
+    "ward": "SURG",
+    "modality": "Barium Esophagram (AP & Lateral)",
+    "diagnosis": "Esophageal Diverticulum (Zenker / Epiphrenic / Mid-Esophageal Traction)",
+    "image": "/radiology/surg-esophageal-diverticulum-barium.webp",
+    "findings": [
+      "**Barium Esophagram (Investigation of Choice)**: พบกระเปาะยื่นออกจากผนังหลอดอาหารที่มีสารทึบรังสีค้าง (**Contrast-Filled Outpouching**) — แยก 3 ตำแหน่งสำคัญ: (1) **Zenker's Diverticulum** (False pulsion diverticulum ยื่นด้านหลังผ่าน **Killian's Triangle** เหนือ Cricopharyngeus -> อาการ **Regurgitation อาหารไม่ย่อย + Halitosis**; ห้ามใส่ NG/ส่องกล้องไม่ระวังเสี่ยงทะลุ!), (2) **Mid-Esophageal Traction Diverticulum** (True diverticulum จากพังผืดต่อมน้ำเหลือง TB/Histoplasmosis ดึงรั้ง), (3) **Epiphrenic** (เหนือ LES มักพบร่วมกับ Motility disorder)",
+      "**การรักษา**: หากมีอาการชัด -> **Diverticulectomy + Cricopharyngeal / Esophageal Myotomy** (เพื่อลดแรงดันต้นเหตุไม่ให้กลับมาเป็นซ้ำ!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-esophagus ppt-pdf.pdf (p.9–11)"
+  },
+  {
+    "id": "surg-choledocholithiasis-mrcp-ercp",
+    "ward": "SURG",
+    "modality": "ERCP + MRCP + PTBD Cholangiography",
+    "diagnosis": "Choledocholithiasis (Common Bile Duct Stones) — Intraluminal Filling Defects & Biliary Dilatation",
+    "image": "/radiology/surg-cbd-stone-ercp-mrcp.webp",
+    "findings": [
+      "**MRCP & ERCP Cholangiogram**: พบเงาดำกลม/เหลี่ยมภายในท่อน้ำดีรวม (**Intraluminal Filling Defects in Dilated CBD**) — **Dilated CBD Cutoffs**: ปกติ **<= 6 mm** (หลังตัดถุงน้ำดีแล้วปกติได้ถึง **<= 8–10 mm**; Intrahepatic duct ปกติ **< 2 mm** หรือ `< 40%` ของ Portal vein ข้างเคียง!)",
+      "**Diagnostic vs Therapeutic Strategy**: **MRCP** (Sensitivity/Specificity > 90–95%) ใช้เพื่อ **วินิจฉัยแบบ Non-invasive** ในกลุ่ม Intermediate probability ส่วน **ERCP + Sphincterotomy + Stone Extraction** ใช้เป็น **First-Line Therapeutic Drainage** ใน High-probability CBD stone / Acute Cholangitis (ภาวะแทรกซ้อนสำคัญหลัง ERCP: **Post-ERCP Pancreatitis 5–10%**, Bleeding, Perforation, Cholangitis!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-172395_GB and biliary system.pdf.pdf (p.15, 19, 27–28)"
+  },
+  {
+    "id": "surg-primary-sclerosing-cholangitis-ercp",
+    "ward": "SURG",
+    "modality": "MRCP / ERCP Cholangiography",
+    "diagnosis": "Primary Sclerosing Cholangitis (PSC) — Classic 'Beaded / String-of-Beads' Biliary Strictures",
+    "image": "/radiology/surg-psc-beaded-ercp.webp",
+    "findings": [
+      "**Pathognomonic 'Beaded / String-of-Beads' Appearance**: ท่อน้ำดีทั้ง Intrahepatic และ Extrahepatic มีรอยตีบแคบสั้นๆ หลายตำแหน่ง (**Multifocal Annular Strictures**) สลับกับส่วนที่โป่งพอง (**Saccular Dilatation**) คล้ายลูกปัดร้อยเป็นสาย!",
+      "**ความสัมพันธ์ & Red Flag มะเร็ง**: สัมพันธ์สูงมากกับ **Ulcerative Colitis (UC ~70–80%)** และมี **p-ANCA Positive** — ต้องเฝ้าระวังภาวะแทรกซ้อนร้ายแรงคือ **Cholangiocarcinoma (ความเสี่ยงตลอดชีวิต ~10–15%!)** และ **Gallbladder Carcinoma** (หากพบ GB polyp ในผู้ป่วย PSC ให้ผ่าตัด Cholecystectomy ทันทีทุกขนาด!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-172395_GB and biliary system.pdf.pdf (p.34)"
+  },
+  {
+    "id": "surg-gallbladder-polyp-cancer-us-ct",
+    "ward": "SURG",
+    "modality": "RUQ Ultrasound + Contrast CT Abdomen (3 Views)",
+    "diagnosis": "Gallbladder Polyp (>= 10 mm Cutoff), Gallbladder Carcinoma & Cholangiocarcinoma",
+    "image": "/radiology/surg-gb-polyp-us.webp",
+    "findings": [
+      "**Gallbladder Polyp on RUQ US (ภาพที่ 1 — Surgical Cutoff >= 10 mm!)**: ก้อนเล็กยึดติดผนังถุงน้ำดี (**Non-mobile** เมื่อพลิกตัว, **NO Posterior Acoustic Shadowing** ต่างจากนิ่ว!) — **Cholecystectomy Indications**: **ขนาด >= 10 mm (1 cm)**, มีอาการ, โตเร็วขึ้น, **Sessile / Focal wall thickening**, มีนิ่วร่วม, อายุ **> 50–60 ปี**, หรือเป็น **PSC**!",
+      "**Gallbladder Carcinoma on US (ภาพที่ 2)**: ก้อนเนื้อตันขนาดใหญ่แทนที่โพรงถุงน้ำดี (Mass replacing GB lumen) หรือผนังหนาไม่สมมาตรลุกลามเข้าเนื้อตับ (ปัจจัยเสี่ยงเด่น: **Porcelain Gallbladder**, นิ่วขนาด **> 3 cm**, Anomalous pancreaticobiliary junction!)",
+      "**Cholangiocarcinoma on Contrast CT (ภาพที่ 3)**: ก้อนในตับ/ขั้วตับ (**Perihilar Klatskin Tumor พบบ่อยสุด 50–60%!**) ร่วมกับ **Upstream Intrahepatic Bile Duct Dilatation** และ Capsular retraction — **Unresectable Criteria**: ลุกลามท่อน้ำดีสองข้างระดับ Secondary radicles, Portal vein/Hepatic artery involvement, หรือ Liver lobe atrophy ร่วมกับ Contralateral vascular encasement!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-172395_GB and biliary system.pdf.pdf (p.35–40)",
+    "images": [
+      {
+        "view": "RUQ Ultrasound — Non-Shadowing Fixed Gallbladder Polyp (Surgery Cutoff >= 10 mm)",
+        "src": "/radiology/surg-gb-polyp-us.webp"
+      },
+      {
+        "view": "RUQ Ultrasound — Gallbladder Carcinoma (Intraluminal Mass & Wall Thickening)",
+        "src": "/radiology/surg-gb-carcinoma-us.webp"
+      },
+      {
+        "view": "Contrast CT Abdomen — Cholangiocarcinoma with Intrahepatic Duct Dilatation",
+        "src": "/radiology/surg-cholangiocarcinoma-ct.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-vur-vcug-grading-dmsa",
+    "ward": "PED",
+    "modality": "International VUR Grade I–V Diagram + VCUG + Tc-99m DMSA Renal Scan (3 Views)",
+    "diagnosis": "Pediatric Vesicoureteral Reflux (VUR Grade I–V), VCUG & Renal Scarring (DMSA)",
+    "image": "/radiology/ped-vur-grading-diagram.webp",
+    "findings": [
+      "**International VUR Grading I–V (ภาพที่ 1 — Cutoff ให้ยาป้องกัน!)**: **Grade I** (ย้อนเข้า Ureter ไม่โป่ง), **Grade II** (ถึง Pelvis/Calyces ไม่โป่ง), **Grade III** (Ureter/Pelvis โป่งเล็กน้อย-ปานกลาง), **Grade IV** (Ureter คดงอปานกลาง + Calyces ทู่), **Grade V** (โป่งและคดงอรุนแรง + **Loss of Papillary Impressions**) — **High-Grade VUR (Grade IV–V)**: เสี่ยง **Recurrent UTI & Permanent Renal Scarring** สูง -> พิจารณา **Continuous Antibiotic Prophylaxis**!",
+      "**Voiding Cystourethrogram — VCUG (ภาพที่ 2)**: ใช้ประเมินทั้ง VUR, ผนังกระเพาะปัสสาวะ (Diverticula/Trabeculation) และท่อปัสสาวะในเด็กชายเพื่อ **Rule out Posterior Urethral Valves (PUV)** (ทำหลังปัสสาวะปลอดเชื้อแล้ว! เกณฑ์ส่ง VCUG ตาม **CPG โรคไตเด็กไทย 2565**: ปัสสาวะพุ่งไม่ดี, ก้อนในท้อง/Lumbosacral anomaly, **Abnormal USG KUB**, **Recurrent UTI**, **Non-E. coli UTI**, หรือไม่ตอบสนองยาใน 48 ชม.)",
+      "**Tc-99m DMSA Renal Cortical Scintigraphy (ภาพที่ 3)**: ภาพสแกนไตพบจุดจับสารทึบรังสีลดลง (**Focal Photopenic Defect** ที่ขั้วบนไตซ้าย) — **Early DMSA** ตรวจจับ Acute Pyelonephritis, ส่วน **Late DMSA (หลังติดเชื้อ 4–12 เดือน)** เป็น Gold Standard ตรวจหา **Permanent Renal Scarring** (เสี่ยง CKD และ Hypertension ระยะยาว!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-UTI.pdf (Thanyathorn Jungrungrueng, MD & CPG โรคไตเด็กไทย 2565; p.38–39, 48–51, 61)",
+    "images": [
+      {
+        "view": "International VUR Grading (Grade I–V) — Low-Grade vs High-Grade (IV–V) Scarring Risk",
+        "src": "/radiology/ped-vur-grading-diagram.webp"
+      },
+      {
+        "view": "Voiding Cystourethrogram (VCUG) — Bladder Wall & Male Urethra Evaluation (Rule Out VUR/PUV)",
+        "src": "/radiology/ped-vur-vcug.webp"
+      },
+      {
+        "view": "Tc-99m DMSA Scintigraphy — Focal Upper-Pole Decreased Uptake (Renal Cortical Scarring)",
+        "src": "/radiology/ped-renal-scarring-dmsa.webp"
+      }
+    ]
+  },
+  {
+    "id": "ped-hydronephrosis-renal-us",
+    "ward": "PED",
+    "modality": "Renal & Bladder Ultrasound (APD Measurement, Hydronephrosis & Hydroureter)",
+    "diagnosis": "Pediatric Hydronephrosis & Hydroureter (CAKUT Screening Following Febrile UTI)",
+    "image": "/radiology/ped-hydronephrosis-hydroureter-us.webp",
+    "findings": [
+      "**Renal & Bladder Ultrasound (USG KUB)**: แสดงการวัด **Renal Pelvis Anteroposterior Diameter (APD)** (ซ้าย), ภาวะกรวยไตและ Calyces พองขยาย (**Hydronephrosis** — กลาง), และท่อไตส่วนปลายหลังกระเพาะปัสสาวะโป่งพอง (**Retrovesical Hydroureter** — ขวา) — **Cutoff การคัดกรอง**: **APD > 7–10 mm** หลังคลอดหรือมี Calyceal dilatation / Parenchymal thinning / Hydroureter บ่งชี้ CAKUT (เช่น **UPJ Obstruction, High-Grade VUR, Primary Obstructive Megaureter, หรือ PUV**!)",
+      "**แนวทางไทย (CPG โรคไตเด็ก 2565)**: เด็กอายุ 2 เดือน–5 ปี ที่เป็น **First Febrile UTI ทุกราย** ควรส่ง **USG KUB** เพื่อคัดกรองความผิดปกติของโครงสร้างทางเดินปัสสาวะ (CAKUT) — หากพบ Hydronephrosis / Hydroureter / Parenchymal thinning -> **ส่ง VCUG ต่อทุกราย!**"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-UTI.pdf (p.45–47, 61)"
   }
 ]

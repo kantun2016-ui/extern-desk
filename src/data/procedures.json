@@ -797,6 +797,32 @@
     ],
     "review_highlights": [
       "ตรวจสอบวัสดุเย็บที่ใช้ประจำในแผนกนรีเวช รพ. (Chromic catgut vs Vicryl Rapide 2/0–3/0) และข้อบ่งชี้ส่งชิ้นเนื้อผนัง Bartholin cyst (มักแนะนำในผู้หญิงอายุ >=40 ปีเพื่อตัด Bartholin gland carcinoma)"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/gyn-cervical-biopsy-instruments.webp",
+        "caption": "ขั้นตอนที่ 1 (Cervical Biopsy) — เตรียมเครื่องมือตัดชิ้นเนื้อปากมดลูก: Tischler หรือ Kevorkian punch biopsy forceps, Vaginal speculum, Sponge forceps และ Monsel's solution สำหรับห้ามเลือด"
+      },
+      {
+        "src": "/procedures/gyn-cervical-biopsy-technique.webp",
+        "caption": "ขั้นตอนที่ 2 (Cervical Biopsy) — เทคนิค Colposcopy-Directed Punch Biopsy: ตัดชิ้นเนื้อบริเวณ Transformation Zone (TZ) ที่ผิดปกติ (และทำ Endocervical Curettage [ECC] เมื่อมีข้อบ่งชี้ — ห้ามทำ ECC ในหญิงตั้งครรภ์!)"
+      },
+      {
+        "src": "/procedures/gyn-cervical-polypectomy-technique.webp",
+        "caption": "ขั้นตอนที่ 3 (Cervical Polypectomy) — ใช้ Oval sponge forceps (Ring forceps) คีบที่โคนก้านติ่งเนื้อ (Stalk) แล้วค่อย ๆ หมุนบิดไปในทิศทางเดียวจนก้านขาดอย่างนุ่มนวล ส่งชิ้นเนื้อตรวจ Patho และกดห้ามเลือดด้วย Monsel's solution"
+      },
+      {
+        "src": "/procedures/gyn-bartholin-marsupialization-incision.webp",
+        "caption": "ขั้นตอนที่ 4 (Bartholin Marsupialization) — ฉีดยาชาเฉพาะที่ (Xylocaine without adrenaline) แล้วกรีดเปิดแนวตั้ง (Vertical incision ~1.5–2 cm) ที่เยื่อบุผิวด้านในของ Introitus เพื่อระบายหนอง/สารคัดหลั่งและเปิดผนังถุงน้ำ"
+      },
+      {
+        "src": "/procedures/gyn-bartholin-marsupialization-suturing.webp",
+        "caption": "ขั้นตอนที่ 5 (Bartholin Marsupialization) — ล้างโพรงถุงน้ำด้วย NSS จากนั้นพลิกขอบผนังถุงน้ำ (Cyst wall) เย็บติดกับเยื่อบุผิวช่องคลอด (Vaginal mucosa) รอบขอบแผลแบบ Interrupted ด้วยไหมละลายช้า (Vicryl หรือ Chromic catgut) เพื่อให้เกิดรูเปิดระบายถาวร"
+      },
+      {
+        "src": "/procedures/gyn-vaginal-fb-removal-instruments.webp",
+        "caption": "ขั้นตอนที่ 6 (Vaginal Foreign Body Removal) — ใช้ Vaginal speculum เปิดให้เห็นสิ่งแปลกปลอมชัดเจน (เช่น ผ้าก๊อซ/Tampon/ถุงยางค้าง) แล้วใช้ Uterine packing forceps หรือ Oval sponge forceps คีบออกอย่างเบามือ พร้อมตรวจผนังช่องคลอดหาแผลฉีกขาดหรือภาวะติดเชื้อ"
+      }
     ]
   },
   {

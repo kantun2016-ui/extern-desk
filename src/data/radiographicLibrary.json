@@ -84,9 +84,24 @@
     "findings": [
       "พบ Adnexal mass / Extrauterine gestational sac แยกตัวออกจากรังไข่ ร่วมกับโพรงมดลูกว่างเปล่า (Cut-off Discriminatory zone: TVUS ควรเห็น IUP เมื่อ β-hCG > 1,500–3,500 mIU/mL)",
       "Color Doppler พบเลือดมาเลี้ยงรอบก้อนเป็นวงแหวนชัดเจน (\"Ring of Fire\" sign — ต้องแยกจาก Corpus luteum cyst)",
-      "หากพบ Free fluid ใน Cul-de-sac / Morison pouch ร่วมกับ BP ตก ให้สงสัย Ruptured ectopic pregnancy ทันที"
+      "หากพบ Free fluid ใน Cul-de-sac / Morison pouch ร่วมกับ BP ตก ให้สงสัย Ruptured ectopic pregnancy ทันที",
+      "แยก True Gestational Sac (Double Decidual Sac sign — วงขาว 2 ชั้นวางเยื้องศูนย์ใน Endometrium) vs Pseudogestational Sac (ถุงน้ำชั้นเดียวอยู่กลางโพรงมดลูก ไม่มี Yolk sac) และตรวจ Free fluid ใน Cul-de-sac / Morison's pouch เพื่อคัดกรอง Ruptured ectopic; Discriminatory zone β-hCG ≥ 3,500 mIU/mL (ACOG) ต้องเห็น IUP บน TVUS เสมอ!"
     ],
-    "source_note": "Y4/OB GYN/Lecture/GYNE/-ectopic_4.pdf"
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-ectopic_4.pdf",
+    "images": [
+      {
+        "view": "Color Doppler TVUS — Adnexal 'Ring of Fire' Sign (Tubal Ectopic Pregnancy)",
+        "src": "/radiology/obgyn-ectopic-ring-of-fire-us.webp"
+      },
+      {
+        "view": "TVUS Comparison — True Double Decidual Sac (Normal IUP) vs Pseudogestational Sac (Ectopic)",
+        "src": "/radiology/obgyn-double-decidual-vs-pseudogestational-sac-us.webp"
+      },
+      {
+        "view": "TVUS & Culdocentesis — Free Anechoic/Echogenic Hemoperitoneum in Cul-de-Sac (Ruptured Ectopic)",
+        "src": "/radiology/obgyn-ectopic-hemoperitoneum-culdocentesis-us.webp"
+      }
+    ]
   },
   {
     "id": "obgyn-cs-scar-pregnancy-us",
@@ -356,9 +371,20 @@
     "findings": [
       "Cut-off การวินิจฉัย (Williams 26e / ACOG): Low-lying placenta = ขอบรกอยู่ห่างจาก Internal cervical os < 2 cm (20 mm) | Placenta previa = เนื้อรกคลุมทับ Internal cervical os (ภาพ B)",
       "Transvaginal Ultrasound (TVUS — ภาพ B) แม่นยำและปลอดภัยกว่า Transabdominal US (ภาพ A — ซึ่งอาจหลอกตาจากกระเพาะปัสสาวะเต็มหรือมดลูกบีบตัว) และควรนัดประเมินซ้ำที่ GA 32 สัปดาห์",
-      "ห้ามทำ Digital PV Exam เด็ดขาดจนกว่าจะทำอัลตราซาวด์ยืนยันตำแหน่งรก! หากมีประวัติผ่าตัดคลอดเดิมต้องคัดกรอง Placenta Accreta Spectrum (PAS) ร่วมด้วย"
+      "ห้ามทำ Digital PV Exam เด็ดขาดจนกว่าจะทำอัลตราซาวด์ยืนยันตำแหน่งรก! หากมีประวัติผ่าตัดคลอดเดิมต้องคัดกรอง Placenta Accreta Spectrum (PAS) ร่วมด้วย",
+      "TVUS เป็น Gold Standard แม่นยำและปลอดภัยกว่า TAS (โดยไม่สอดหัวตรวจลึกเกินปากช่องคลอด — ห้ามทำ Digital PV!): Cut-off Low-lying placenta = ขอบรกอยู่ห่าง Internal os < 2 cm (ตรวจติดตามซ้ำที่ GA 32 wk เพราะ > 90% ในไตรมาส 2 จะเลื่อนขึ้นเอง; นัด Elective C/S ที่ GA 36+0 ถึง 37+6 wk หากไม่มี PAS)"
     ],
-    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (Williams Obstetrics 26e Fig. 46.1)"
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (Williams Obstetrics 26e Fig. 46.1)",
+    "images": [
+      {
+        "view": "TVUS — Placenta Previa Covering Internal Cervical Os (< 2 cm Cut-Off)",
+        "src": "/radiology/obgyn-placenta-previa-us.webp"
+      },
+      {
+        "view": "TAS vs TVUS Comparison — Transvaginal Ultrasound Confirms Complete Placenta Previa",
+        "src": "/radiology/obgyn-placenta-previa-tas-vs-tvus.webp"
+      }
+    ]
   },
   {
     "id": "ortho-intertrochanteric-hip-fx-xray",
@@ -3599,5 +3625,136 @@
       "Endovascular Treatment (Covered Stent-Graft — ทางเลือกยอดเยี่ยมในจุดที่ผ่าตัดเปิดเข้าถึงยาก เช่น Subclavian / Axillary / Iliac vessels ในผู้ป่วย Stable): ภาพ Fluoroscopy แสดงการวาง Covered Stent ปิดรูรั่ว/Pseudoaneurysm ได้สมบูรณ์โดยยังคงการไหลเวียนเลือดสู่ส่วนปลายได้ดีและเสียเลือดน้อยกว่า Open surgery"
     ],
     "source_note": "Y5/Trauma/Peripheral vas injury.pdf (ESVS 2025 Vascular Trauma CPG)"
+  },
+  {
+    "id": "obgyn-nontubal-ectopic-cervical-interstitial-heterotopic-us",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS — Non-Tubal Ectopic)",
+    "diagnosis": "Non-Tubal & Heterotopic Ectopic Pregnancy (Cervical 'Hourglass', Ovarian, Interstitial Line Sign & Heterotopic)",
+    "image": "/radiology/obgyn-interstitial-cornual-ectopic-line-sign-us.webp",
+    "images": [
+      {
+        "view": "Interstitial / Cornual Ectopic — 'Interstitial Line Sign' & Eccentric Sac (< 5 mm Myometrial Rim)",
+        "src": "/radiology/obgyn-interstitial-cornual-ectopic-line-sign-us.webp"
+      },
+      {
+        "view": "Cervical Ectopic Pregnancy — 'Hourglass' Ballooned Cervix & Negative Sliding Sign",
+        "src": "/radiology/obgyn-cervical-ectopic-hourglass-us.webp"
+      },
+      {
+        "view": "Ovarian Ectopic Pregnancy — Spiegelberg Diagnostic Criteria & TVUS",
+        "src": "/radiology/obgyn-ovarian-ectopic-spiegelberg-us.webp"
+      },
+      {
+        "view": "Heterotopic Pregnancy — Simultaneous Intrauterine (IUP) & Adnexal Ectopic Gestation",
+        "src": "/radiology/obgyn-heterotopic-pregnancy-us.webp"
+      }
+    ],
+    "findings": [
+      "1. **Interstitial / Cornual Ectopic** (แตกช้า 12–16 wk แต่ตกเลือดรุนแรงมาก!): พบ Gestational sac อยู่นอกโพรงมดลูกทางมุมยอดมดลูก, **Myometrial mantle บาง < 5 mm** ล้อมรอบถุง และ **'Interstitial Line Sign'** (เส้นขาวเชื่อมต่อโพรงมดลูกไปยังถุงตั้งครรภ์ — Spec 98%)",
+      "2. **Cervical Ectopic** (< 1%): โพรงมดลูกว่าง, ถุงตั้งครรภ์ฝังใต้ Internal os (Internal os ปิด), มดลูกทรง **'Hourglass' (นาฬิกาทราย)** และ **Negative 'Sliding Organ Sign'** (ถุงไม่ขยับเมื่อกดหัวตรวจ — แยกจาก Incomplete abortion ในคลองปากมดลูกที่ Sliding sign เป็นบวก!) → ห้ามขูดมดลูกสุ่ม เสี่ยงตกเลือดรุนแรง พิจารณา Systemic/Local MTX!",
+      "3. **Ovarian Ectopic** (Spiegelberg criteria 4 ข้อ) & **Heterotopic Pregnancy** (พบบ่อยขึ้นใน IVF/ART — มีทั้ง IUP และ Ectopic พร้อมกัน!): **ข้อห้ามเด็ดขาดของ Heterotopic หากต้องการเก็บครรภ์ในมดลูก = ห้ามให้ Systemic Methotrexate (MTX)!** ให้ผ่าตัด Laparoscopic salpingectomy หรือ US-guided KCl injection เข้าก้อน Ectopic แทน"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-ectopic_4.pdf (Williams Gynecology / ACOG Practice Bulletin)"
+  },
+  {
+    "id": "obgyn-ttts-monochorionic-twins-quintero-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound & Doppler (Twin Surveillance — ISUOG)",
+    "diagnosis": "Monochorionic Twins & Twin-Twin Transfusion Syndrome (TTTS — Quintero Staging I–V & Oligo-Polyhydramnios)",
+    "image": "/radiology/obgyn-twins-first-trimester-dcda-mcda-us.webp",
+    "images": [
+      {
+        "view": "First-Trimester Twin US (6–8 wk) — DCDA (Thick Dividing Chorion) vs MCDA (Thin Amnion Only)",
+        "src": "/radiology/obgyn-twins-first-trimester-dcda-mcda-us.webp"
+      },
+      {
+        "view": "TTTS Quintero Staging System (Stage I–V Diagnostic Cut-Offs — MVP < 2 cm vs > 8 cm)",
+        "src": "/radiology/obgyn-ttts-quintero-staging-criteria.webp"
+      }
+    ],
+    "findings": [
+      "การคัดกรอง Chorionicity สำคัญที่สุดในไตรมาสที่ 1 (11–14 wk — แม่นยำสูงสุด): DCDA (2 รก / Lambda sign) นัด US ทุก 4 สัปดาห์; **MCDA (1 รก — เสี่ยง TTTS/TAPS/sFGR สูงจาก AV anastomoses)** ต้องนัด US **ทุก 2 สัปดาห์เริ่มตั้งแต่ GA 16 wk** (ตรวจ Fetal growth, MVP น้ำคร่ำ, UA-PI, MCA-PSV!)",
+      "Quintero Staging Cut-offs สำหรับ TTTS ใน MCDA Twins: **Stage I** = Oligohydramnios (**MVP < 2 cm** ใน Donor / 'Stuck twin') ร่วมกับ Polyhydramnios (**MVP > 8 cm** ใน Recipient) แต่ยังเห็นกระเพาะปัสสาวะ Donor; **Stage II** = ไม่เห็นกระเพาะปัสสาวะ (Empty bladder) ใน Donor; **Stage III** = Critically abnormal Doppler (UA AEDF/REDF, DV absent/reversed a-wave, หรือ Pulsatile UV); **Stage IV** = Hydrops fetalis ในแฝดฝ่ายใดฝ่ายหนึ่ง; **Stage V** = Demise (เสียชีวิต) ของแฝด 1 หรือ 2 คน",
+      "การรักษา (GA 16–26 wk, Stage II–IV): **Fetoscopic Laser Photocoagulation** ของ Placental vascular anastomoses (Gold standard!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-TwinMedStudent.pdf (ACOG Practice Bulletin 231 / ISUOG Twin Guidelines)"
+  },
+  {
+    "id": "obgyn-trisomy21-second-trimester-soft-markers-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound (Second-Trimester Genetic Sonogram — 18–22 wk)",
+    "diagnosis": "Trisomy 21 (Down Syndrome) — Second-Trimester Ultrasound Soft Markers & Likelihood Ratios",
+    "image": "/radiology/obgyn-t21-second-tri-soft-markers-6panel-us.webp",
+    "images": [
+      {
+        "view": "Second-Trimester Genetic Sonogram — 6 Classic Soft Markers (Nuchal Fold, EIF, Pyelectasis, Echogenic Bowel, Clinodactyly, Sandal Gap)",
+        "src": "/radiology/obgyn-t21-second-tri-soft-markers-6panel-us.webp"
+      },
+      {
+        "view": "Isolated vs Multiple Soft Markers — Likelihood Ratios (LR) & False-Positive Rates for Trisomy 21",
+        "src": "/radiology/obgyn-t21-soft-markers-lr-table.webp"
+      }
+    ],
+    "findings": [
+      "Second-Trimester Soft Markers สำคัญ (ช่วง GA 18–22 wk) และ Cut-offs: (A) **Thickened Nuchal Fold ≥ 6 mm** (สำคัญและจำเพาะที่สุดในกลุ่ม soft markers! **LR = 11–17**) (B) Echogenic Intracardiac Focus (EIF — LR 1.4–2.8) (C) Mild Renal Pelvis Dilatation / Pyelectasis (**AP diameter ≥ 4 mm** — LR 1.5–1.9) (D) **Echogenic Bowel** (สว่างเท่ากระดูก — **LR 6.1–6.7**, คัดกรอง CMV/CF/Intra-amniotic bleeding ร่วมด้วย!) (E) Hypoplastic 5th middle phalanx (Clinodactyly) (F) Sandal gap ระหว่างนิ้วโป้งและนิ้วชี้เท้า",
+      "First-Trimester Markers ร่วมด้วย: Nuchal Translucency (**NT ≥ 3.0 mm** หรือ ≥ 95th percentile ที่ CRL 45–84 mm), Absent nasal bone, Reversed a-wave in Ductus Venosus, Tricuspid regurgitation",
+      "การแปลผลทางคลินิก (SMFM / ACOG): พบ Isolated EIF หรือ Mild pyelectasis เพียง 1 ข้อในรายที่ cfDNA (NIPT) ความเสี่ยงต่ำมักไม่ต้องเจาะน้ำคร่ำ; แต่หากพบ **≥ 2 Soft markers (LR 6.2–9.7)**, **≥ 3 Markers (LR 80–115)**, Thickened nuchal fold ≥ 6 mm หรือ Structural anomaly (เช่น AVSD / Double-bubble Duodenal atresia) → แนะนำ Genetic counseling + Diagnostic testing (Amniocentesis) หรือ cfDNA!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-DS screening.pdf (Williams Obstetrics 26e / SMFM / ACOG)"
+  },
+  {
+    "id": "obgyn-prenatal-invasive-procedures-cvs-amnio-cordo-us",
+    "ward": "OBGYN",
+    "modality": "Ultrasound-Guided Prenatal Diagnostic Procedures",
+    "diagnosis": "Prenatal Invasive Diagnostic Procedures: CVS (10–13 wk), Amniocentesis (15–20 wk) & Cordocentesis (PUBS)",
+    "image": "/radiology/obgyn-prenatal-amniocentesis-us-guidance.webp",
+    "images": [
+      {
+        "view": "Amniocentesis (GA 15–20 wk) — Real-Time Ultrasound-Guided Needle in Amniotic Fluid Pocket",
+        "src": "/radiology/obgyn-prenatal-amniocentesis-us-guidance.webp"
+      },
+      {
+        "view": "Chorionic Villus Sampling / CVS (GA 10–13 wk) — Transcervical / Transabdominal US Guidance",
+        "src": "/radiology/obgyn-prenatal-cvs-us-guidance.webp"
+      },
+      {
+        "view": "Cordocentesis / PUBS (GA ≥ 18–20 wk) — US-Guided Umbilical Vein Sampling at Placental Insertion",
+        "src": "/radiology/obgyn-prenatal-cordocentesis-pubs-us.webp"
+      }
+    ],
+    "findings": [
+      "1. **Chorionic Villus Sampling (CVS)**: ทำที่ **GA 10–13 wk** (ได้ผลโครโมโซม/ธาลัสซีเมียเร็วที่สุดในไตรมาส 1 — ห้ามทำก่อน 10 wk เพราะเสี่ยง Limb reduction defects / Oromandibular-limb hypogenesis!); Procedure-related fetal loss rate ~0.1–0.3% (ระวัง Confined placental mosaicism)",
+      "2. **Amniocentesis (เจาะน้ำคร่ำ)**: ทำที่ **GA 15–20 wk** (Gold standard ความแม่นยำสูง ใช้ตรวจ Karyotype / CMA / PCR Thalassemia / Infection — ห้ามทำ Early amnio ที่ 11–14 wk เพราะเสี่ยง Talipes equinovarus/Clubfoot และน้ำเดิน!); Procedure-related loss rate **0.1–0.3%**",
+      "3. **Cordocentesis / PUBS (เจาะเลือดสายสะดือทารก)**: สอดเข็มภายใต้ Ultrasound เข้าสู่ **Umbilical Vein (UV)** ตรงจุดเกาะรก (Placental cord insertion) ใช้เมื่อต้องตรวจ/รักษา Fetal anemia (เช่น Hb Bart's / Rh isoimmunization ทำ Intrauterine transfusion) หรือยืนยันผล CVS/Amnio ที่ไม่ชัดเจน — Fetal loss rate สูงกว่า (~1%) และต้องให้ **Anti-D Ig (RhoGAM)** ในแม่ Rh-negative หลังทำทุกหัตถการ!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-DS screening.pdf (Williams Obstetrics 26e / ACOG)"
+  },
+  {
+    "id": "med-malignant-pleural-effusion-lung-ca-cxr-ct-bone",
+    "ward": "MED",
+    "modality": "CXR + Contrast CT Chest + Skeletal Bone X-ray",
+    "diagnosis": "Stage IV Lung Adenocarcinoma: Massive Malignant Pleural Effusion, Mediastinal Lymphadenopathy & Osteolytic Bone Metastases",
+    "image": "/radiology/med-malignant-pleural-effusion-cxr.webp",
+    "images": [
+      {
+        "view": "CXR — Massive Left Malignant Pleural Effusion (Hemithorax Opacification & Meniscus Sign)",
+        "src": "/radiology/med-malignant-pleural-effusion-cxr.webp"
+      },
+      {
+        "view": "Contrast CT Chest — Left Massive Pleural Effusion, LLL Primary Mass & Bilateral Mediastinal Lymphadenopathy",
+        "src": "/radiology/med-lung-ca-mediastinal-ln-ct.webp"
+      },
+      {
+        "view": "Skeletal Survey X-rays — Multiple Osteolytic Bone Metastases (Humerus, Pelvis, Lumbar Spine & Skull)",
+        "src": "/radiology/med-lung-ca-bone-metastasis-xray.webp"
+      }
+    ],
+    "findings": [
+      "CXR Massive Pleural Effusion: ฝ้าขาวทึบเกือบเต็มทรวงอกซ้ายพร้อมขอบโค้งเว้าด้านบน (**Meniscus sign**) — ข้อสังเกตสำคัญ: หากปอดขาวทั้งข้างแต่ **Trachea ไม่เบี่ยงไปฝั่งตรงข้าม (Midline trachea)** ต้องสงสัย **Endobronchial obstruction / Lung collapse ร่วมกับ Effusion (จาก Lung CA)** เสมอ!",
+      "Light's Criteria สำหรับ Exudative Effusion (พบอย่างน้อย 1 ใน 3 ข้อ): (1) PF/Serum protein > 0.5 (2) PF/Serum LDH > 0.6 (3) PF LDH > 2/3 Upper limit of normal serum LDH — ใน Malignant Pleural Effusion (MPE) มักได้น้ำสีแดง/ปนเลือด (Hemorrhagic), Cytology positive และจัดเป็น **Stage IVA (M1a)** ทันที",
+      "Chest CT & Skeletal Survey: พบ Primary lung mass (Adenocarcinoma: **CK7+, CK20−, TTF-1+, Napsin A+**) ร่วมกับ Pathologic mediastinal lymphadenopathy (Short axis > 10 mm) และ Osteolytic bone metastases (มักพบร่วมกับ Hypercalcemia of malignancy — PTHrP หรือ Bone osteolysis → รักษาด้วย IV NSS + Bisphosphonate/Denosumab และ Indwelling Pleural Catheter / Pleurodesis)"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/Subspecialty round-CA lung Goody.pdf.pdf (AJCC 8th/9th Ed / NCCN NSCLC)"
   }
 ]

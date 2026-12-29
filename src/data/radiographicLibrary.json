@@ -4822,7 +4822,7 @@
   {
     "id": "surg-breast-birads-mammogram-us",
     "ward": "SURG",
-    "modality": "Mammography (BI-RADS Lexicon)",
+    "modality": "Mammography (BI-RADS Lexicon) + SLNB Lymphoscintigraphy (4 Views)",
     "diagnosis": "Breast Imaging Reporting and Data System (BI-RADS 0–6: Mass Shape/Margin & Suspicious Microcalcifications)",
     "image": "/radiology/surg-breast-birads-mass-mammogram.webp",
     "images": [
@@ -4837,20 +4837,25 @@
       {
         "view": "BI-RADS Assessment Categories 0–6 (Malignancy Risk & Management Cut-offs)",
         "src": "/radiology/surg-breast-birads-categories.webp"
+      },
+      {
+        "view": "Sentinel Lymph Node Biopsy (SLNB) — Blue Dye & Tc-99m Radiotracer Axillary Lymphatic Mapping",
+        "src": "/radiology/surg-breast-slnb-lymphoscintigraphy-diagram.webp"
       }
     ],
     "findings": [
       "Mass Features บน Mammogram: ลักษณะสงสัยมะเร็งสูง (High suspicion) คือ Irregular shape, High density และ Spiculated หรือ Indistinct/Microlobulated margin (ส่วน Oval/Round + Circumscribed margin มักเป็น Benign เช่น Fibroadenoma/Cyst)",
       "Suspicious Microcalcifications (บ่งชี้ DCIS / Invasive CA): Amorphous, Coarse heterogeneous, Fine pleomorphic และ Fine linear/linear branching — Distribution ที่อันตรายที่สุดคือ Segmental และ Linear (รองลงมา Grouped/Regional)",
       "Typically Benign Calcifications (ไม่ต้องเจาะชิ้นเนื้อ): Skin, Vascular (Tram-track), Coarse 'Popcorn-like' (Involuting fibroadenoma), Large rod-like (Plasma cell mastitis), Rim/Eggshell และ Milk of calcium",
-      "BI-RADS Cut-offs: BI-RADS 0 = Incomplete (ทำ US/Additional view), 1–2 = Benign (0%, routine screening), 3 = Probably benign (> 0% to ≤ 2% → F/U 6 เดือน), 4A (> 2–10%), 4B (> 10–50%), 4C (> 50–< 95%), 5 = Highly suggestive (≥ 95%) → BI-RADS 4 & 5 ต้องส่ง Tissue diagnosis (Core needle biopsy), BI-RADS 6 = Known biopsy-proven malignancy"
+      "BI-RADS Cut-offs: BI-RADS 0 = Incomplete (ทำ US/Additional view), 1–2 = Benign (0%, routine screening), 3 = Probably benign (> 0% to ≤ 2% → F/U 6 เดือน), 4A (> 2–10%), 4B (> 10–50%), 4C (> 50–< 95%), 5 = Highly suggestive (≥ 95%) → BI-RADS 4 & 5 ต้องส่ง Tissue diagnosis (Core needle biopsy), BI-RADS 6 = Known biopsy-proven malignancy",
+      "**Sentinel Lymph Node Biopsy (SLNB — ภาพที่ 4)**: ในผู้ป่วยมะเร็งเต้านมระยะต้นที่ **Clinically Node-Negative (cN0)** ใช้ Dual-tracer (**Isosulfan/Methylene Blue Dye + Tc-99m Sulfur Colloid**) หาต่อมน้ำเหลืองด่านแรกในรักแร้ -> หาก Sentinel node เป็นลบ ไม่ต้องเลาะต่อมน้ำเหลืองรักแร้ (ALND) ลดภาวะแขนบวม (Lymphedema) ได้มหาศาล!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Breast disease 68.pdf (ACR BI-RADS 5th Ed)"
   },
   {
     "id": "surg-thyroid-scan-ct-mri",
     "ward": "SURG",
-    "modality": "Thyroid Scintigraphy (Tc-99m/I-123) + CT Neck/Chest",
+    "modality": "Thyroid Scintigraphy (Hot/Cold/Graves/TMNG) + CT Neck/Chest (3 Views)",
     "diagnosis": "Thyroid Imaging: Hot vs Cold Nodule, Graves' Diffuse Uptake & Substernal Goiter CT",
     "image": "/radiology/surg-thyroid-scan-hot-cold-graves.webp",
     "images": [
@@ -4861,12 +4866,17 @@
       {
         "view": "CT Neck/Chest Axial — Large Substernal / Retrosternal Goiter with Tracheal Deviation",
         "src": "/radiology/surg-thyroid-substernal-goiter-ct.webp"
+      },
+      {
+        "view": "Toxic Multinodular Goiter (TMNG / Plummer Disease) — Patchy Alternating Hot & Cold Radionuclide Uptake",
+        "src": "/radiology/surg-thyroid-toxic-mng-scintigraphy.webp"
       }
     ],
     "findings": [
       "Thyroid Scintigraphy (ส่งตรวจเมื่อ TSH ต่ำ/Suppressed เท่านั้น! ไม่ส่งเป็น routine เมื่อ Euthyroid): (1) Hot / Hyperfunctioning nodule (Autonomous toxic adenoma): โอกาสมะเร็งต่ำมาก (< 1%) ไม่จำเป็นต้องทำ FNA (2) Cold / Hypofunctioning nodule: โอกาสมะเร็ง ~5–15% ต้องประเมินด้วย US (TI-RADS) ± FNA",
       "Graves' Disease Scintigraphy: พบ Diffuse homogeneously increased uptake ทั่วทั้งต่อมไทรอยด์ทั้งสองกลีบ (ต่างจาก Thyroiditis ที่ Uptake ต่ำมาก/ไม่ติดสี และ Toxic multinodular goiter ที่เห็น uptake เป็นหย่อม ๆ)",
-      "CT Neck & Upper Chest (Non-contrast หรือระวัง Iodinated contrast หากสงสัย Differentiated thyroid cancer เพราะจะรบกวน RAI ablation 1–3 เดือน): ใช้ประเมิน Retrosternal / Substernal goiter extension, Tracheal compression/deviation (Narrowing > 30–50% หรือมีอาการ Stridor/Dyspnea เป็น Indication ผ่าตัด Thyroidectomy) และ Cervical lymphadenopathy"
+      "CT Neck & Upper Chest (Non-contrast หรือระวัง Iodinated contrast หากสงสัย Differentiated thyroid cancer เพราะจะรบกวน RAI ablation 1–3 เดือน): ใช้ประเมิน Retrosternal / Substernal goiter extension, Tracheal compression/deviation (Narrowing > 30–50% หรือมีอาการ Stridor/Dyspnea เป็น Indication ผ่าตัด Thyroidectomy) และ Cervical lymphadenopathy",
+      "**Toxic Multinodular Goiter Scintigraphy (ภาพที่ 3)**: เห็นการจับสารรังสีแบบ **Patchy heterogeneous alternating hot & cold areas** ทั่วต่อมไทรอยด์ที่โตหลายก้อน (แยกจาก Graves ที่จับเข้มสม่ำเสมอทั้ง 2 ข้าง และ Solitary toxic adenoma ที่จับเข้มก้อนเดียวพร้อมกดเนื้อข้างเคียง!); หากเป็น **Cold nodule** มีโอกาสเป็นมะเร็ง 10–20% ต้องทำ **US-guided FNA** เสมอ!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Thyroid and Parathyroid glands_68.pdf (ATA Guidelines / KCMH MDCU)"
   },
@@ -9407,5 +9417,121 @@
       "**Immediate ER Stabilization (ก่อนเข้าห้องผ่าตัด!)**: ยกหัวเตียง **30°** จัดคอตรง, Intubate หาก `GCS <= 8` (Target `PaCO2 35–40 mmHg`, คุม Hyperventilation สั้น ๆ `30–35` เฉพาะช่วงวิกฤต Herniation!), ให้ **IV Dexamethasone 10 mg load -> 4 mg q6h** (ลด Tumor vasogenic edema!), **Mannitol 0.5–1 g/kg IV** หรือ **3% Hypertonic Saline**, และ Consult Neurosurgery ฉุกเฉิน!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor [Autosaved].pdf (p.12, 26)"
+  },
+  {
+    "id": "surg-primary-hyperparathyroidism-sestamibi-us-spect-ct",
+    "ward": "SURG",
+    "modality": "Neck US + Dual-Phase Tc-99m Sestamibi + SPECT/CT + 2022 Workshop Cutoffs (4 Views)",
+    "diagnosis": "Primary Hyperparathyroidism (Parathyroid Adenoma) — US, Tc-99m Sestamibi, SPECT/CT & 2022 Surgical Cutoffs",
+    "image": "/radiology/surg-parathyroid-tc99m-sestamibi-dualphase.webp",
+    "images": [
+      {
+        "view": "Dual-Phase Tc-99m Sestamibi Scintigraphy (15 min Early vs 2.5 hr Delayed) — Persistent Focal Retention at Parathyroid Adenoma",
+        "src": "/radiology/surg-parathyroid-tc99m-sestamibi-dualphase.webp"
+      },
+      {
+        "view": "Parathyroid Neck Ultrasound + Color Doppler — Distinct Hypoechoic Oval Extrathyroidal Nodule with Polar Vessel",
+        "src": "/radiology/surg-parathyroid-adenoma-neck-us.webp"
+      },
+      {
+        "view": "Hybrid SPECT/CT Parathyroid Localization — Precise 3D Anatomic Mapping of Posterior/Ectopic Adenoma",
+        "src": "/radiology/surg-parathyroid-spect-ct-localization.webp"
+      },
+      {
+        "view": "2022 5th International Workshop — Surgical Indications for Asymptomatic Primary Hyperparathyroidism",
+        "src": "/radiology/surg-phpt-asymptomatic-surgical-cutoffs-2022.webp"
+      }
+    ],
+    "findings": [
+      "**Imaging ใช้เพื่อ \"Localization ก่อนผ่าตัด\" เท่านั้น (ไม่ใช้วินิจฉัย PHPT — วินิจฉัยจาก Lab High Ca + High/Unsuppressed PTH!)**: **Neck US (ภาพที่ 2)**: ก้อนรูปไข่ **Hypoechoic** ขอบชัดด้านหลังต่อมไทรอยด์ (Sens 65–70%, Spec 90%) | **Dual-Phase Tc-99m Sestamibi (ภาพที่ 1)**: เนื้อไทรอยด์จะล้างสารออกที่ `2.5 ชม.` แต่ **Parathyroid adenoma จะค้างสารรังสีเข้มเด่นชัด!** | **SPECT/CT (ภาพที่ 3)**: ระบุพิกัด 3 มิติ (รวม Ectopic mediastinal gland) เพื่อทำ **Minimally Invasive Parathyroidectomy**!",
+      "**2022 Asymptomatic Primary HPT Surgical Cutoffs (ภาพที่ 4 — ผ่าตัดเมื่อมี >= 1 ข้อ!)**: (1) **Serum Ca > +1.0 mg/dL เหนือค่าปกติ**, (2) **DXA T-score <= -2.5** (Lumbar/Hip/Distal 1/3 radius) หรือมี Vertebral fracture, (3) **eGFR < 60 mL/min**, (4) **24-hr Urine Ca > 250 mg (หญิง) / > 300 mg (ชาย)** หรือมีนิ่วไต/Nephrocalcinosis, (5) **อายุ < 50 ปี**!",
+      "**Intraoperative PTH Cure Cutoff (Miami Criteria) & FHH Rule-Out**: เจาะ **iPTH ลดลง >= 50%** จากค่าสูงสุดก่อนผ่าตัดภายใน **10 นาทีหลังตัดก้อน** = หายขาด!; **ต้องแยก FHH (`Ca/Cr clearance ratio < 0.01`) เสมอ** เพราะ FHH ห้ามผ่าตัด!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/BREAST THYROID PARATHYROID/-Parathyroid สอน นสพ.pdf (5th Int Workshop PHPT 2022; p.14, 30, 32, 34, 42, 47)"
+  },
+  {
+    "id": "surg-chronic-venous-disease-ceap-duplex-reflux",
+    "ward": "SURG",
+    "modality": "Venous Duplex Ultrasound + 2020 Revised CEAP Classification (3 Views)",
+    "diagnosis": "Chronic Venous Disease (CVD / Varicose Veins) — 2020 CEAP (C0–C6) & Venous Duplex Reflux Cutoffs",
+    "image": "/radiology/surg-cvd-ceap-c0-c6-clinical-classification.webp",
+    "images": [
+      {
+        "view": "2020 Revised CEAP Clinical Classification (C0–C6 — Telangiectasia, Varicose Veins, Edema, Lipodermatosclerosis, Ulcer)",
+        "src": "/radiology/surg-cvd-ceap-c0-c6-clinical-classification.webp"
+      },
+      {
+        "view": "Venous Duplex Ultrasound (Standing + Distal Augmentation) — Spectral Doppler Reverse Flow Showing Pathologic Reflux",
+        "src": "/radiology/surg-cvd-venous-duplex-reflux-waveform.webp"
+      },
+      {
+        "view": "Lower Extremity Superficial Venous Anatomy — Great Saphenous Vein (GSV / SFJ) & Small Saphenous Vein (SSV / SPJ)",
+        "src": "/radiology/surg-cvd-superficial-gsv-ssv-venous-anatomy.webp"
+      }
+    ],
+    "findings": [
+      "**Venous Duplex Ultrasound — Diagnostic Test of Choice (SVS/AVF Grade 1B — ภาพที่ 2)**: ตรวจใน **ท่ายืน (Standing position)** + **Distal augmentation / Valsalva**; **Reflux Cutoffs มาตรฐาน**: **Superficial Vein (GSV/SSV) Reflux > 500 ms (`0.5 sec`)** | **Deep Vein (Femoral/Popliteal) Reflux > 1,000 ms (`1.0 sec`)** | **Pathologic Perforator Vein Reflux > 500 ms + Diameter >= 3.5 mm** ใต้แผล!",
+      "**CEAP Clinical Classification (ภาพที่ 1)**: **C0** ไม่มีรอยโรค | **C1** Telangiectasia/Reticular (`< 3 mm`) | **C2** **Varicose veins (`>= 3 mm`)** | **C3** Edema | **C4a** Pigmentation/Eczema, **C4b** Lipodermatosclerosis/Atrophie blanche, **C4c** Corona phlebectatica | **C5** Healed venous ulcer | **C6** Active venous ulcer (มักอยู่เหนือ **Medial malleolus — Gaiter area**!)",
+      "**Treatment Pearls (ภาพที่ 3)**: พื้นฐานคือ **Compression Stockings** (เช็ก **ABI ก่อนพันผ้ายืดเสมอ ห้ามพันแน่นหาก ABI < 0.5–0.8!**) + Micronized Purified Flavonoid Fraction (MPFF); ใน **Symptomatic C2–C6** ที่มี GSV/SSV axial reflux -> **Endovenous Thermal Ablation (RFA / EVLA)** หรือ Non-thermal (VenaSeal glue) เป็น First-line เหนือ Open High Ligation & Stripping!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-CVD  2026.pdf.pdf (Napong Kitpanit, MD — BAH / SVS-AVF Guidelines; p.2, 4–6, 11)"
+  },
+  {
+    "id": "surg-pad-arterial-duplex-waveforms-abi-rutherford",
+    "ward": "SURG",
+    "modality": "Arterial Color Duplex + Spectral Waveforms + Angiography + Rutherford Table (4 Views)",
+    "diagnosis": "Peripheral Arterial Disease (PAD) & Acute Limb Ischemia (ALI) — Doppler Waveforms, ABI & Rutherford Staging",
+    "image": "/radiology/surg-pad-arterial-doppler-triphasic-monophasic.webp",
+    "images": [
+      {
+        "view": "Arterial Doppler Spectral Waveforms — Triphasic (Normal) vs Biphasic (Stenosis) vs Monophasic (Severe/Occluded) vs Absent",
+        "src": "/radiology/surg-pad-arterial-doppler-triphasic-monophasic.webp"
+      },
+      {
+        "view": "Color Duplex Scan — Critical Mid-SFA Stenosis Showing Focal Aliasing & Elevated Peak Systolic Velocity (PSV 446 cm/s)",
+        "src": "/radiology/surg-pad-sfa-critical-stenosis-duplex-psv.webp"
+      },
+      {
+        "view": "Acute Limb Ischemia Angiogram — Arterial Embolism Classic Sharp Cutoff (\"Reverse Meniscus Sign\") & Poor Collaterals",
+        "src": "/radiology/surg-ali-embolism-reverse-meniscus-angiogram.webp"
+      },
+      {
+        "view": "Rutherford Acute Limb Ischemia Classification — Category I (Viable), IIa (Marginal), IIb (Immediate Sx), III (Irreversible)",
+        "src": "/radiology/surg-ali-rutherford-classification-table.webp"
+      }
+    ],
+    "findings": [
+      "**Arterial Spectral Doppler & ABI Cutoffs (ภาพที่ 1–2)**: **Triphasic** = ปกติ -> **Biphasic** (สูญเสีย reverse flow) = Stenosis -> **Monophasic (Tardus-Parvus)** = Severe stenosis / Distal to occlusion; **ABI Cutoffs**: **`0.9–1.4`** ปกติ | **`0.5–0.9`** Claudication | **`< 0.4`** Critical Limb-Threatening Ischemia (CLTI — Rest pain/Gangrene) | **`> 1.4`** Calcified non-compressible vessel (พบใน DM/CKD -> วัด **Toe-Brachial Index TBI ปกติ > 0.7**!)",
+      "**ALI Embolism vs Thrombosis on Angiography (ภาพที่ 3)**: **Embolism** (เช่นจาก AF) ให้ภาพ **Sharp convex cutoff (\"Reverse meniscus sign\")** ที่จุดแยกหลอดเลือด + หลอดเลือดอื่นปกติ + **Poor collaterals**; **Thrombosis** ให้ภาพ **Irregular tapered defect** + Atherosclerosis ทั่วตัว + **Well-developed collaterals**",
+      "**Rutherford Acute Limb Ischemia Action Cutoffs (ภาพที่ 4 — 6P!)**: ให้ **IV Heparin ทันทีทุกราย!** | **Cat I (Viable)**: Arterial+Venous Doppler audible, no sensory/motor deficit | **Cat IIa (Marginally Threatened)**: Minimal toe sensory loss, **Arterial inaudible / Venous audible** -> Urgent revascularization | **Cat IIb (Immediately Threatened)**: Sensory loss beyond toes + **Mild-Moderate Motor Weakness** -> **Emergency Revascularization (Fogarty Embolectomy / Bypass) ห้ามรอ!** | **Cat III (Irreversible)**: Profound paralysis/rigor + **Venous inaudible** -> **Primary Amputation** (ระวัง Reperfusion Hyperkalemia & Myoglobinuria!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Vascular/-vascular 3.pdf.pdf (Napong Kitpanit, MD — BAH; p.9–10, 14–15, 30–34)"
+  },
+  {
+    "id": "surg-bph-prostate-zones-cystoscopy-eau-2024",
+    "ward": "SURG",
+    "modality": "Prostate Zonal Anatomy + Cystoscopy + EAU 2024 Volume Algorithm (3 Views)",
+    "diagnosis": "Benign Prostatic Hyperplasia (BPH) — Zonal Anatomy, Cystoscopic BOO & EAU 2024 Surgical Cutoffs",
+    "image": "/radiology/surg-bph-cystoscopy-kissing-lateral-lobes.webp",
+    "images": [
+      {
+        "view": "Cystoscopy Comparison — (A) Normal Open Prostatic Urethra vs (B) Moderate BPH with Kissing Lateral Lobes Causing BOO",
+        "src": "/radiology/surg-bph-cystoscopy-kissing-lateral-lobes.webp"
+      },
+      {
+        "view": "McNeal Prostatic Zonal Anatomy — Transition Zone (BPH Origin) vs Peripheral Zone (70–80% Prostate Cancer Origin)",
+        "src": "/radiology/surg-bph-prostate-zonal-anatomy-mcneal.webp"
+      },
+      {
+        "view": "EAU 2024 BPH Surgical Management Algorithm Stratified by Prostate Volume (< 30 mL / 30–80 mL / > 80 mL)",
+        "src": "/radiology/surg-bph-eau-2024-surgical-volume-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "**Zonal Anatomy & Cystoscopy Findings (ภาพที่ 1–2)**: **BPH** เกิดจากการเพิ่มจำนวนเซลล์ใน **Transition Zone (Periurethral)** ทำให้ Lateral/Median lobes โตมาชนกัน (**\"Kissing lateral lobes\"**) อุดกั้นทางออกกระเพาะปัสสาวะ (BOO) จนเกิด **Bladder Trabeculation / Cellules / Diverticula**; ต่างจาก **Prostate Cancer** ที่ 70–80% เกิดใน **Peripheral Zone** (คลำแข็งเป็นก้อนทาง DRE!)",
+      "**Medical Management Cutoffs (EAU 2024)**: **IPSS `< 8`** (Mild) -> Watchful waiting + Lifestyle | **IPSS `>= 8`** (Mod–Severe) -> **Alpha-blocker** (Tamsulosin/Doxazosin/Alfuzosin ออกฤทธิ์เร็ว) + เพิ่ม **5-ARI (Finasteride/Dutasteride)** เมื่อ **Prostate volume `> 40 mL`** (ลดขนาดต่อม ~20–30% และลด PSA ลงครึ่งหนึ่งหลัง 6–12 เดือน -> ต้องคูณ 2 เมื่อแปลผล PSA!); ระวัง Antimuscarinics หาก **Post-Void Residual (PVR) > 150 mL**!",
+      "**5 Absolute Surgical Indications & Volume Cutoffs (ภาพที่ 3)**: (1) **Refractory urinary retention**, (2) **Recurrent UTI**, (3) **Refractory gross hematuria**, (4) **Renal insufficiency / Bilateral hydronephrosis**, (5) **Bladder stone or diverticulum** -> เลือกหัตถการตามปริมาตรต่อม: **`< 30 mL`** = TUIP | **`30–80 mL`** = **TURP (Gold Standard)** | **`> 80 mL`** = **TUERP / HoLEP / Open Prostatectomy**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-BPH(30 ก.ย.68).pdf (Keeree Komvuttikarn, MD — BAH / EAU 2024; p.4, 6, 13–20)"
   }
 ]

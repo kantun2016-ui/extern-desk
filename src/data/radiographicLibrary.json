@@ -117,15 +117,29 @@
   {
     "id": "neonate-rds-cxr",
     "ward": "NEONATE",
-    "modality": "CXR (Neonatal AP)",
+    "modality": "CXR + Lung Ultrasound (Neonatal)",
     "diagnosis": "Neonatal Respiratory Distress Syndrome (RDS / Hyaline Membrane Disease)",
     "image": "/radiology/ped-neonatal-rds-cxr.webp",
     "findings": [
-      "Low lung volume (Cut-off: ขอบกะบังลมอยู่สูงกว่าซี่โครงหลังคู่ที่ 7–8 / < 8 posterior ribs) จากภาวะขาด Surfactant ในทารกคลอดก่อนกำหนด",
-      "Diffuse bilateral fine reticulogranular (\"Ground-glass\") opacities ทั่วทั้งสองข้าง",
-      "พบ Air bronchograms ชัดเจน (ระยะรุนแรง Grade 4 จะขาวทึบทั้งปอดแบบ White-out lung จนมองไม่เห็นขอบหัวใจ)"
+      "CXR: Low lung volume (< 8 posterior ribs), diffuse bilateral fine reticulogranular (Ground-glass) opacities + Air bronchograms (Grade 4 = White-out lung จนไม่เห็นขอบหัวใจ)",
+      "Before vs After Surfactant CXR: หลังให้ Exogenous Surfactant (เช่น Beractant 100 mg/kg หรือ Poractant alfa 200 mg/kg) ปอดจะขยายตัวและโปร่งขึ้นชัดเจนภายในไม่กี่ชั่วโมง",
+      "Lung Ultrasound (No radiation): พบ Subpleural consolidation แบบ 'Snowflake sign' / Ground-glass appearance (GGA), หนาตัวของ Pleural line, หายไปของ A-lines และพบ Compact confluent B-lines ('White lung')"
     ],
-    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf",
+    "images": [
+      {
+        "view": "Neonatal CXR — Classic RDS (Ground-Glass + Air Bronchogram)",
+        "src": "/radiology/ped-neonatal-rds-cxr.webp"
+      },
+      {
+        "view": "CXR Before vs After Surfactant Replacement",
+        "src": "/radiology/neo-rds-before-after-surfactant-cxr.webp"
+      },
+      {
+        "view": "Lung Ultrasound — Snowflake / Ground-Glass Subpleural Consolidation",
+        "src": "/radiology/neo-rds-lung-us-snowflake.webp"
+      }
+    ]
   },
   {
     "id": "neonate-ttnb-cxr",
@@ -143,28 +157,52 @@
   {
     "id": "neonate-pneumothorax-cxr",
     "ward": "NEONATE",
-    "modality": "CXR (Neonatal AP)",
-    "diagnosis": "Neonatal Pneumothorax (Right Air Leak Syndrome)",
+    "modality": "CXR + Transillumination (Neonatal)",
+    "diagnosis": "Neonatal Pneumothorax & Tension Pneumothorax (Air Leak Syndrome)",
     "image": "/radiology/ped-neonatal-pneumothorax-cxr.webp",
     "findings": [
-      "Hyperlucent hemithorax ด้านขวาโดยไม่เห็น lung markings ที่ขอบปอดด้านนอก + เห็นเส้น Visceral pleural line ชัดเจน",
-      "ปอดข้างเดียวกันแฟบยุบเข้าหาขั้วปอด + กระบังลมด้านขวาแบนต่ำลง (Deep sulcus sign ในท่านอนหงาย)",
-      "หากมี Mediastinal shift ไปด้านตรงข้ามร่วมกับ BP/SpO2 ตก → Tension Pneumothorax ต้องทำ Needle thoracentesis / ICD ทันที!"
+      "CXR: Hyperlucent hemithorax ขอบนอกไร้ lung markings + เห็น Visceral pleural line ชัดเจน และกระบังลมแบนต่ำลง (Deep sulcus sign ในท่านอนหงาย)",
+      "Tension Pneumothorax CXR: ปอดข้างที่เป็นแฟบสนิท + Mediastinal shift ดันหัวใจและหลอดลมไปด้านตรงข้าม + BP/SpO2 ตกเฉียบพลัน → ทำ Needle decompression (2nd ICS MCL หรือ 4th–5th ICS AAL) แล้วใส่ ICD ทันที!",
+      "Bedside Transillumination (กรณีฉุกเฉินยังไม่ได้ CXR): ใช้ Cold light fiberoptic แนบหน้าอกในห้องมืด → พบแสงสว่างวาบกระจายทั่ว Hemithorax ข้างที่มีลมรั่ว (Positive transillumination)"
     ],
-    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf",
+    "images": [
+      {
+        "view": "Neonatal CXR — Right Pneumothorax (Visceral Pleural Line)",
+        "src": "/radiology/ped-neonatal-pneumothorax-cxr.webp"
+      },
+      {
+        "view": "Neonatal CXR — Tension Pneumothorax + Contralateral Shift",
+        "src": "/radiology/neo-tension-ptx-cxr.webp"
+      },
+      {
+        "view": "Bedside Chest Transillumination — Positive Halo Glow",
+        "src": "/radiology/neo-ptx-transillumination.webp"
+      }
+    ]
   },
   {
     "id": "neonate-cdh-cxr",
     "ward": "NEONATE",
     "modality": "CXR (Neonatal AP)",
-    "diagnosis": "Congenital Diaphragmatic Hernia (CDH — Left Bochdalek)",
+    "diagnosis": "Congenital Diaphragmatic Hernia (CDH — Left & Right Bochdalek)",
     "image": "/radiology/ped-cdh-cxr.webp",
     "findings": [
-      "Multiple cystic / air-filled bowel loops เลื่อนขึ้นมาอยู่ในทรวงอกด้านซ้าย (และเห็นสาย OG tube วกขึ้นไปในอกซ้ายในภาพขวา)",
-      "Contralateral mediastinal shift (หัวใจและหลอดลมถูกดันไปด้านขวา) ร่วมกับปอดซ้ายเจริญไม่เต็มที่",
-      "Paucity of bowel gas ในช่องท้อง (Scaphoid abdomen) — ห้าม Bag-Mask Ventilation! ต้องรีบ Intubate + ใส่ OG tube decompression"
+      "Left CDH (พบบ่อย ~85% — Bochdalek posterolateral): Multiple cystic air-filled bowel loops อยู่ในอกซ้าย + สาย OG tube วกขึ้นในทรวงอกซ้าย + หัวใจถูกดันไปขวา + Scaphoid abdomen (ลมในท้องน้อย)",
+      "Right CDH (~15%): ตับ (Liver herniation) และลำไส้เลื่อนขึ้นอกขวา เห็นเป็นก้อนทึบ/เงาลำไส้ในอกขวาดัน Mediastinum ไปซ้าย",
+      "Prenatal Cut-off (Observed/Expected Lung-to-Head Ratio — LHR): LHR > 1.35 พยากรณ์โรคดี (Survival ~100%) vs LHR < 1.0 พยากรณ์โรคแย่ (Severe pulmonary hypoplasia/PPHN) — แรกคลอดห้าม Bag-Mask! ต้อง Intubate + OG decompression ทันที"
     ],
-    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf"
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf",
+    "images": [
+      {
+        "view": "Left CDH — Cystic Bowel Loops + OG Tube Coiled in Left Chest",
+        "src": "/radiology/ped-cdh-cxr.webp"
+      },
+      {
+        "view": "Left vs Right CDH Comparison (CXR)",
+        "src": "/radiology/neo-cdh-left-right-cxr.webp"
+      }
+    ]
   },
   {
     "id": "surg-pneumoperitoneum-cxr",
@@ -2554,5 +2592,161 @@
       "**แนวทางไทย (CPG โรคไตเด็ก 2565)**: เด็กอายุ 2 เดือน–5 ปี ที่เป็น **First Febrile UTI ทุกราย** ควรส่ง **USG KUB** เพื่อคัดกรองความผิดปกติของโครงสร้างทางเดินปัสสาวะ (CAKUT) — หากพบ Hydronephrosis / Hydroureter / Parenchymal thinning -> **ส่ง VCUG ต่อทุกราย!**"
     ],
     "source_note": "Y4/PED/LECTURE/KUB/-UTI.pdf (p.45–47, 61)"
+  },
+  {
+    "id": "obgyn-fetal-doppler-ua-mca-uterine",
+    "ward": "OBGYN",
+    "modality": "Doppler Ultrasound (Obstetric)",
+    "diagnosis": "Fetal & Uteroplacental Doppler Studies (UA AEDF/REDF, MCA-PSV, Ductus Venosus, Uterine Artery Notching)",
+    "image": "/radiology/obgyn-ua-doppler-aedf-redf.webp",
+    "images": [
+      {
+        "view": "Umbilical Artery (UA) Doppler — Normal vs AEDF vs REDF",
+        "src": "/radiology/obgyn-ua-doppler-aedf-redf.webp"
+      },
+      {
+        "view": "Middle Cerebral Artery (MCA) Doppler — Circle of Willis & PSV",
+        "src": "/radiology/obgyn-mca-doppler-circle-willis.webp"
+      },
+      {
+        "view": "Ductus Venosus (DV) Doppler — Normal vs Reversed a-Wave",
+        "src": "/radiology/obgyn-dv-doppler-reversed-a.webp"
+      },
+      {
+        "view": "Uterine Artery Doppler — High Resistance & Early Diastolic Notching",
+        "src": "/radiology/obgyn-uterine-artery-notching.webp"
+      }
+    ],
+    "findings": [
+      "Umbilical Artery (UA) Doppler (ประเมิน Placental resistance ใน FGR): Abnormal เมื่อ S/D ratio หรือ PI > 95th percentile → รุนแรงขึ้นเป็น Absent End-Diastolic Flow (AEDF: คลอดที่ 33–34 wk) และ Reversed End-Diastolic Flow (REDF: คลอดที่ 30–32 wk หรือทันทีหากเสี่ยงเสียชีวิตในครรภ์)",
+      "MCA Doppler (วัดที่ Circle of Willis มุมใกล้ 0°): (1) Brain-sparing effect ใน FGR: MCA-PI < 5th percentile หรือ CPR (MCA-PI/UA-PI) < 1.0 (2) ประเมิน Fetal anemia (เช่น Hb Bart's / Rh isoimmunization): Cut-off MCA-PSV > 1.5 MoM = Moderate-to-Severe Fetal Anemia",
+      "Ductus Venosus (DV) Doppler (พยากรณ์ภาวะ Acidemia/Heart failure ใน Early FGR): Absent หรือ Reversed a-wave บ่งชี้ภาวะขาดออกซิเจนรุนแรงใกล้เสียชีวิตในครรภ์ ต้องพิจารณาคลอดทันที",
+      "Uterine Artery Doppler: Persistent early diastolic notching และ Mean PI > 95th percentile (หลัง 20–24 wk) เพิ่มความเสี่ยง Preeclampsia และ Early-onset FGR"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/OB/-Antepartum fetal assessment.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "obgyn-nst-ctg-sinusoidal-tracing",
+    "ward": "OBGYN",
+    "modality": "Cardiotocography (NST / EFM)",
+    "diagnosis": "Antepartum NST & Fetal Heart Rate Patterns (Variability, Reactive vs Non-Reactive NST, Sinusoidal Pattern)",
+    "image": "/radiology/obgyn-nst-reactive.webp",
+    "images": [
+      {
+        "view": "Reactive NST (≥ 2 Accelerations in 20 min + Fetal Movement)",
+        "src": "/radiology/obgyn-nst-reactive.webp"
+      },
+      {
+        "view": "Non-Reactive NST (Flat / Absent Accelerations)",
+        "src": "/radiology/obgyn-nst-nonreactive.webp"
+      },
+      {
+        "view": "FHR Baseline Variability — Moderate (6–25) vs Minimal (≤ 5) vs Marked (> 25 bpm)",
+        "src": "/radiology/obgyn-ctg-variability-types.webp"
+      },
+      {
+        "view": "Sinusoidal FHR Pattern (Category III — Severe Fetal Anemia / Acidemia)",
+        "src": "/radiology/obgyn-ctg-sinusoidal-pattern.webp"
+      }
+    ],
+    "findings": [
+      "Normal Baseline FHR = 110–160 bpm; Variability แบ่งเป็น Absent (undetectable), Minimal (≤ 5 bpm), Moderate (6–25 bpm — ดีที่สุด แสดงว่าไม่เกิด Acidemia), Marked (> 25 bpm)",
+      "Reactive NST Cut-off: (1) GA ≥ 32 wk: ≥ 2 Accelerations ที่สูงขึ้น ≥ 15 bpm นาน ≥ 15 วินาที ภายใน 20 นาที (ขยายได้ถึง 40 นาที) (2) GA < 32 wk: ≥ 10 bpm นาน ≥ 10 วินาที",
+      "Non-Reactive NST: ไม่มี Acceleration ครบเกณฑ์ใน 40 นาที → ต้องประเมินต่อด้วย Biophysical Profile (BPP) หรือ Contraction Stress Test (CST) (อาจเกิดจากทารกหลับ, ยากดประสาท หรือ Fetal hypoxia)",
+      "Sinusoidal Pattern (Category III — ฉุกเฉิน!): เส้นคลื่นไซน์เรียบสม่ำเสมอ Baseline 120–160 bpm, Amplitude 5–15 bpm, ความถี่ 2–5 cycles/min นาน ≥ 20 นาที ไม่มี Variability — สัมพันธ์กับ Severe fetal anemia (Hb Bart's, Fetomaternal hemorrhage, Ruptured vasa previa) หรือ Severe acidemia"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/OB/-Antepartum fetal assessment.pdf (ACOG / NICHD Criteria)"
+  },
+  {
+    "id": "obgyn-amniotic-fluid-afi-dvp-us",
+    "ward": "OBGYN",
+    "modality": "Ultrasound (Obstetric — Amniotic Fluid)",
+    "diagnosis": "Amniotic Fluid Volume Assessment (AFI 4-Quadrant & DVP / SDP — Oligohydramnios vs Polyhydramnios)",
+    "image": "/radiology/obgyn-afi-dvp-assessment-us.webp",
+    "findings": [
+      "Deepest Vertical Pocket (DVP / Single Deepest Pocket — SDP): วัดความลึกแนวดิ่งของแอ่งน้ำคร่ำที่ลึกที่สุดซึ่งปราศจากสายสะดือและแขนขาทารก (เป็นวิธีมาตรฐานที่แนะนำเพื่อลดการชักนำคลอดโดยไม่จำเป็น)",
+      "Amniotic Fluid Index (AFI): แบ่งมดลูกเป็น 4 Quadrants (สะดือและ Linea nigra เป็นแกน) แล้วนำค่า DVP ของทั้ง 4 ช่องมารวมกัน",
+      "Cut-off Oligohydramnios (น้ำคร่ำน้อย): DVP < 2 cm หรือ AFI ≤ 5 cm (Borderline AFI 5.1–8 cm) → ตรวจหา PROM, Placental insufficiency/FGR, Renal anomaly (Potter sequence), Postterm",
+      "Cut-off Polyhydramnios (น้ำคร่ำมาก): DVP ≥ 8 cm หรือ AFI ≥ 24 cm (รุนแรง: DVP ≥ 16 cm หรือ AFI ≥ 35 cm) → ตรวจหา GDM, Twin-to-twin transfusion, GI atresia (Double bubble), CNS anomaly/Hydrops"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/OB/-Basic ultrasound in OBGYN.pdf (ACOG / KCMH MDCU)"
+  },
+  {
+    "id": "obgyn-normal-pelvic-us-uterus-ovary",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS + Color Doppler)",
+    "diagnosis": "Normal Pelvic Ultrasound Anatomy (Uterus Sagittal/Transverse, Endometrial Thickness & Ovaries)",
+    "image": "/radiology/obgyn-tvus-sagittal-uterus.webp",
+    "images": [
+      {
+        "view": "TVUS Sagittal View — Anteverted Uterus & Endometrial Stripe (ET)",
+        "src": "/radiology/obgyn-tvus-sagittal-uterus.webp"
+      },
+      {
+        "view": "TVUS Transverse View — Uterine Fundus Width & Myometrium",
+        "src": "/radiology/obgyn-tvus-transverse-uterus.webp"
+      },
+      {
+        "view": "TVUS Ovaries — Antral Follicles & Color Doppler Internal Iliac Vessels",
+        "src": "/radiology/obgyn-tvus-ovaries-doppler.webp"
+      }
+    ],
+    "findings": [
+      "Sagittal Uterus: วัดความยาวมดลูก (L) และความหนา (AP) พร้อมวัด Endometrial Thickness (ET) แบบ double-layer (หน้า-หลัง) ตรงจุดที่หนาที่สุดตั้งฉากกับโพรงมดลูก — Cut-off Postmenopausal bleeding: ET ≤ 4 mm โอกาสมะเร็งเยื่อบุโพรงมดลูกต่ำมาก (> 99% NPV), ET > 4 mm ต้องทำ Endometrial sampling",
+      "Transverse Uterus: วัดความกว้างมดลูก (W) ที่ระดับ Fundus ใช้ประเมินความสมมาตรของ Myometrium (เปรียบเทียบ Myoma vs Adenomyosis และแยก Uterine anomalies เช่น Septate/Bicornuate)",
+      "Ovaries + Doppler: รังไข่อยู่นด้านหน้าและด้านในต่อ Internal iliac vessels (ใช้ Color Doppler ช่วยแยกเส้นเลือดกับ Follicle/Hydrosalpinx); ปกติเห็น Follicles เล็ก ๆ รอบขอบ (PCOS criteria: ≥ 20 follicles/ovary บนหัวตรวจความถี่สูง หรือ Ovarian volume ≥ 10 mL)"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/OB/-Basic ultrasound in OBGYN.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "surg-breast-birads-mammogram-us",
+    "ward": "SURG",
+    "modality": "Mammography (BI-RADS Lexicon)",
+    "diagnosis": "Breast Imaging Reporting and Data System (BI-RADS 0–6: Mass Shape/Margin & Suspicious Microcalcifications)",
+    "image": "/radiology/surg-breast-birads-mass-mammogram.webp",
+    "images": [
+      {
+        "view": "Mammogram Breast Density (A–D) & Mass Shape / Density / Margin",
+        "src": "/radiology/surg-breast-birads-mass-mammogram.webp"
+      },
+      {
+        "view": "Breast Calcifications — Benign vs Suspicious Morphology & Distribution",
+        "src": "/radiology/surg-breast-birads-calcifications.webp"
+      },
+      {
+        "view": "BI-RADS Assessment Categories 0–6 (Malignancy Risk & Management Cut-offs)",
+        "src": "/radiology/surg-breast-birads-categories.webp"
+      }
+    ],
+    "findings": [
+      "Mass Features บน Mammogram: ลักษณะสงสัยมะเร็งสูง (High suspicion) คือ Irregular shape, High density และ Spiculated หรือ Indistinct/Microlobulated margin (ส่วน Oval/Round + Circumscribed margin มักเป็น Benign เช่น Fibroadenoma/Cyst)",
+      "Suspicious Microcalcifications (บ่งชี้ DCIS / Invasive CA): Amorphous, Coarse heterogeneous, Fine pleomorphic และ Fine linear/linear branching — Distribution ที่อันตรายที่สุดคือ Segmental และ Linear (รองลงมา Grouped/Regional)",
+      "Typically Benign Calcifications (ไม่ต้องเจาะชิ้นเนื้อ): Skin, Vascular (Tram-track), Coarse 'Popcorn-like' (Involuting fibroadenoma), Large rod-like (Plasma cell mastitis), Rim/Eggshell และ Milk of calcium",
+      "BI-RADS Cut-offs: BI-RADS 0 = Incomplete (ทำ US/Additional view), 1–2 = Benign (0%, routine screening), 3 = Probably benign (> 0% to ≤ 2% → F/U 6 เดือน), 4A (> 2–10%), 4B (> 10–50%), 4C (> 50–< 95%), 5 = Highly suggestive (≥ 95%) → BI-RADS 4 & 5 ต้องส่ง Tissue diagnosis (Core needle biopsy), BI-RADS 6 = Known biopsy-proven malignancy"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Breast disease 68.pdf (ACR BI-RADS 5th Ed)"
+  },
+  {
+    "id": "surg-thyroid-scan-ct-mri",
+    "ward": "SURG",
+    "modality": "Thyroid Scintigraphy (Tc-99m/I-123) + CT Neck/Chest",
+    "diagnosis": "Thyroid Imaging: Hot vs Cold Nodule, Graves' Diffuse Uptake & Substernal Goiter CT",
+    "image": "/radiology/surg-thyroid-scan-hot-cold-graves.webp",
+    "images": [
+      {
+        "view": "Thyroid Scintigraphy — Hot Nodule, Cold Nodule & Graves' Diffuse High Uptake",
+        "src": "/radiology/surg-thyroid-scan-hot-cold-graves.webp"
+      },
+      {
+        "view": "CT Neck/Chest Axial — Large Substernal / Retrosternal Goiter with Tracheal Deviation",
+        "src": "/radiology/surg-thyroid-substernal-goiter-ct.webp"
+      }
+    ],
+    "findings": [
+      "Thyroid Scintigraphy (ส่งตรวจเมื่อ TSH ต่ำ/Suppressed เท่านั้น! ไม่ส่งเป็น routine เมื่อ Euthyroid): (1) Hot / Hyperfunctioning nodule (Autonomous toxic adenoma): โอกาสมะเร็งต่ำมาก (< 1%) ไม่จำเป็นต้องทำ FNA (2) Cold / Hypofunctioning nodule: โอกาสมะเร็ง ~5–15% ต้องประเมินด้วย US (TI-RADS) ± FNA",
+      "Graves' Disease Scintigraphy: พบ Diffuse homogeneously increased uptake ทั่วทั้งต่อมไทรอยด์ทั้งสองกลีบ (ต่างจาก Thyroiditis ที่ Uptake ต่ำมาก/ไม่ติดสี และ Toxic multinodular goiter ที่เห็น uptake เป็นหย่อม ๆ)",
+      "CT Neck & Upper Chest (Non-contrast หรือระวัง Iodinated contrast หากสงสัย Differentiated thyroid cancer เพราะจะรบกวน RAI ablation 1–3 เดือน): ใช้ประเมิน Retrosternal / Substernal goiter extension, Tracheal compression/deviation (Narrowing > 30–50% หรือมีอาการ Stridor/Dyspnea เป็น Indication ผ่าตัด Thyroidectomy) และ Cervical lymphadenopathy"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Thyroid and Parathyroid glands_68.pdf (ATA Guidelines / KCMH MDCU)"
   }
 ]

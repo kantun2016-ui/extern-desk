@@ -5563,14 +5563,25 @@
   {
     "id": "med-pulmonary-hypertension-echo-signs",
     "ward": "MED",
-    "modality": "Echocardiography (TTE — ESC/ERS 2022 PH Probability Signs)",
+    "modality": "Echocardiography (TTE) + 2022 ESC/ERS WHO Groups 1–5 (2 Views)",
     "diagnosis": "Pulmonary Hypertension (PH) — Echocardiographic Probability Signs & Right Heart Strain Cut-Offs",
     "image": "/radiology/med-pulmonary-hypertension-echo-signs.webp",
     "findings": [
       "ESC/ERS 2022 Echocardiographic Screening (Peak TRV Cut-offs): **TRV ≤ 2.8 m/s** = Low probability (หากไม่มี PH signs อื่น), **TRV 2.9–3.4 m/s** = Intermediate probability (ปรับเป็น High หากมี PH signs ≥ 2 หมวด), **TRV > 3.4 m/s** = High probability of PH (ยืนยันวินิจฉัยด้วย Right Heart Catheterization: **mPAP > 20 mmHg**!)",
-      "3 หมวด Additional Echo Signs of PH (A–L): (1) **Ventricles**: RV/LV basal diameter ratio **> 1.0**, Flattened interventricular septum (**'D-shaped LV'**, LV eccentricity index **> 1.1**), TAPSE **< 18 mm**, RV FAC < 35%, Tricuspid S' < 9.5 cm/s (2) **Pulmonary Artery**: RVOT acceleration time **< 105 ms** ± Mid-systolic notching, PA diameter **> 25 mm** (3) **IVC & RA**: IVC diameter **> 21 mm** with **< 50% inspiratory collapse**, End-systolic RA area **> 18 cm²**, Pericardial effusion (บ่งชี้พยากรณ์โรคไม่ดี!)"
+      "3 หมวด Additional Echo Signs of PH (A–L): (1) **Ventricles**: RV/LV basal diameter ratio **> 1.0**, Flattened interventricular septum (**'D-shaped LV'**, LV eccentricity index **> 1.1**), TAPSE **< 18 mm**, RV FAC < 35%, Tricuspid S' < 9.5 cm/s (2) **Pulmonary Artery**: RVOT acceleration time **< 105 ms** ± Mid-systolic notching, PA diameter **> 25 mm** (3) **IVC & RA**: IVC diameter **> 21 mm** with **< 50% inspiratory collapse**, End-systolic RA area **> 18 cm²**, Pericardial effusion (บ่งชี้พยากรณ์โรคไม่ดี!)",
+      "**2022 ESC/ERS Updated RHC Hemodynamic Cutoffs (ภาพที่ 2 — ลดเกณฑ์จากเดิม!)**: **Pulmonary Hypertension** = `mPAP > 20 mmHg` (เดิม >= 25); **Pre-capillary PH (Group 1 PAH, Group 3 Lung, Group 4 CTEPH)** = `mPAP > 20 mmHg` + `PAWP <= 15 mmHg` + `PVR > 2 WU` (เดิม > 3 WU); **Post-capillary PH (Group 2 Left Heart — พบบ่อยที่สุด!)** = `mPAP > 20 mmHg` + `PAWP > 15 mmHg` (`PVR <= 2` = IpcPH, `PVR > 2` = CpcPH)"
     ],
-    "source_note": "Y4/MED/ELECTIVE MED CHEST/2022 ESC PHT.pdf (2022 ESC/ERS Guidelines for Pulmonary Hypertension)"
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/2022 ESC PHT.pdf (2022 ESC/ERS Guidelines for Pulmonary Hypertension)",
+    "images": [
+      {
+        "view": "TTE 12-Panel Echocardiographic Signs of PH (ESC/ERS 2022)",
+        "src": "/radiology/med-pulmonary-hypertension-echo-signs.webp"
+      },
+      {
+        "view": "2022 ESC/ERS Clinical Classification (WHO Groups 1–5) & Hemodynamic Cutoffs (mPAP > 20 mmHg, PVR > 2 WU)",
+        "src": "/radiology/med-ph-who-groups-1to5-esc-2022.webp"
+      }
+    ]
   },
   {
     "id": "surg-traumatic-diaphragmatic-rupture-cxr-ct",
@@ -8739,5 +8750,230 @@
       "**Surgical Resection Cutoffs สำหรับ Hepatic Adenoma (สำคัญมาก!)**: หยุด OCP/ลดน้ำหนักทันที; **ข้อบ่งชี้ผ่าตัด Resection**: (1) **เพศหญิงขนาด >= 5 cm** (หลังหยุด OCP 6 เดือนไม่ยุบ) เพราะเสี่ยง **Spontaneous Hemorrhagic Rupture & Malignant transformation เป็น HCC!** (2) **เพศชายทุกขนาด** (Beta-catenin mutated สูงมาก -> ผ่าตัดทุกราย!)"
     ],
     "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.37–39, 41–42)"
+  },
+  {
+    "id": "surg-inverted-papilloma-cerebriform-ct-mri",
+    "ward": "SURG",
+    "modality": "Nasal Endoscopy + CT Paranasal Sinuses + Contrast MRI (3 Views)",
+    "diagnosis": "Sinonasal Inverted Papilloma (\"Cerebriform-Columnar Pattern\") & Carcinoma Ex-Inverted Papilloma",
+    "image": "/radiology/surg-inverted-papilloma-cerebriform-ct-mri.webp",
+    "images": [
+      {
+        "view": "CT (Focal Bony Spur / Hyperostosis) & T2/T1+C MRI — Classic Convoluted \"Cerebriform-Columnar Pattern\"",
+        "src": "/radiology/surg-inverted-papilloma-cerebriform-ct-mri.webp"
+      },
+      {
+        "view": "Nasal Endoscopy — Pale Lobulated Polypoid Unilateral Mass Protruding from Middle Meatus",
+        "src": "/radiology/surg-inverted-papilloma-endoscopy.webp"
+      },
+      {
+        "view": "Carcinoma Ex-Inverted Papilloma (Coronal T1+C MRI) — Loss of Cerebriform Pattern & Aggressive Bone Destruction",
+        "src": "/radiology/surg-carcinoma-ex-inverted-papilloma-mri.webp"
+      }
+    ],
+    "findings": [
+      "**CT & MRI Hallmarks (ภาพที่ 1)**: CT เห็น **Focal Bony Spur / Osteitic Hyperostosis** ซึ่งช่วยระบุตำแหน่งต้นกำเนิด (**Site of attachment**) ของก้อนได้อย่างแม่นยำเพื่อวางแผนกรอกระดูกขณะผ่าตัด; T2W / T1+Gd MRI เห็นลายริ้วสลับขาว-ดำคล้ายร่องสมอง (**Convoluted \"Cerebriform-Columnar Pattern\"** — ค่อนข้างจำเพาะมากต่อ Inverted Papilloma!)",
+      "**Clinical Presentation & Endoscopy (ภาพที่ 2)**: พบบ่อยในชายวัยกลางคน มาด้วย **Unilateral nasal obstruction / Epistaxis** ส่องกล้องเห็นก้อนติ่งเนื้อขรุขระข้างเดียวจาก Lateral nasal wall / Middle meatus (**ห้ามคิดว่าเป็น Nasal polyp ธรรมดา -> Unilateral nasal mass ต้อง Biopsy เสมอ!**)",
+      "**Malignant Transformation Alert (ภาพที่ 3 — 5–15% กลายเป็น SCC!)**: หาก MRI พบ **Loss of typical cerebriform pattern**, Necrosis หรือ **Aggressive infiltrative bone destruction** (ทำลายผนังกั้นจมูก/พื้นเบ้าตา) บ่งชี้ **Carcinoma ex-inverted papilloma** -> ผ่าตัด **Endoscopic Medial Maxillectomy** ให้หมดจดพร้อมกรอกระดูกฐานและติดตามระยะยาว (Recurrence สูงหากเอาฐานออกไม่หมด!)"
+    ],
+    "source_note": "Y5/ENT/Lecture/Benign sinonasal tumor.pdf (p.10, 12–14)"
+  },
+  {
+    "id": "surg-juvenile-nasopharyngeal-angiofibroma-jna-ct-mri",
+    "ward": "SURG",
+    "modality": "Nasal Endoscopy + Contrast CT & Multiplanar MRI (3 Views)",
+    "diagnosis": "Juvenile Nasopharyngeal Angiofibroma (JNA) — Holman–Miller Sign & Flow Voids",
+    "image": "/radiology/surg-jna-holman-miller-ct-mri.webp",
+    "images": [
+      {
+        "view": "Axial T2 MRI — Hypervascular Nasopharyngeal Mass with Signal Flow Voids, Sphenoid Destruction & ICA Encasement",
+        "src": "/radiology/surg-jna-holman-miller-ct-mri.webp"
+      },
+      {
+        "view": "Nasal Endoscopy — Reddish-Purple Lobulated Hypervascular Nasopharyngeal Mass (DO NOT BIOPSY!)",
+        "src": "/radiology/surg-jna-nasal-endoscopy.webp"
+      },
+      {
+        "view": "Multiplanar CT/MRI Growth Pathways — Sphenopalatine Foramen -> PPF -> ITF -> Cavernous Sinus / Orbit",
+        "src": "/radiology/surg-jna-multiplanar-spread-ct-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Classic Patient & ABSOLUTE RED FLAG (ภาพที่ 2)**: พบจำเพาะใน **เด็กชายวัยรุ่น (Adolescent male)** มาด้วย **Unilateral nasal obstruction + Recurrent severe epistaxis** ส่องกล้องเห็นก้อนสีแดงม่วงมีหลอดเลือดมากด้านหลัง Middle turbinate — **ห้ามทำ Office Biopsy เด็ดขาดเพราะเสี่ยงเลือดออกรุนแรงถึงชีวิต (Catastrophic hemorrhage)!**",
+      "**Pathognomonic CT & MRI Signs (ภาพที่ 1)**: ต้นกำเนิดที่ **Sphenopalatine foramen / Base of medial pterygoid plate**; CT ฉีดสีเห็น **Intense homogeneous enhancement** + **Holman–Miller Sign** (ผนังด้านหลังของ Maxillary sinus โค้งดันมาข้างหน้า + กว้างออกของ Pterygopalatine fossa!); MRI เห็น **Signal Flow Voids (\"Salt-and-Pepper\")** จากหลอดเลือดเลี้ยงขนาดใหญ่",
+      "**Multiplanar Spread & Surgical Plan (ภาพที่ 3)**: ประเมินการลุกลามเข้า **Pterygopalatine fossa (PPF) -> Infratemporal fossa (ITF) -> Orbital apex / Cavernous sinus / ICA encasement**; การรักษามาตรฐานคือ **Pre-operative Angiographic Embolization (Internal Maxillary Artery — 24–48 ชม. ก่อนผ่า)** ตามด้วย **Endoscopic Resection**!"
+    ],
+    "source_note": "Y5/ENT/Lecture/Benign sinonasal tumor.pdf (p.28, 33, 35–36)"
+  },
+  {
+    "id": "surg-sinonasal-osteoma-fibrous-dysplasia-ossifying-fibroma-ct",
+    "ward": "SURG",
+    "modality": "CT Paranasal Sinuses — Bone Window Comparison (3 Views)",
+    "diagnosis": "Sinonasal Fibro-Osseous Lesions — Osteoma vs Ossifying Fibroma vs Craniofacial Fibrous Dysplasia",
+    "image": "/radiology/surg-sinonasal-osteoma-ct.webp",
+    "images": [
+      {
+        "view": "Sinonasal Osteoma (Coronal CT) — Dense Ivory Cortical Bone Mass in Ethmoid/Frontal Sinus Displacing Orbit",
+        "src": "/radiology/surg-sinonasal-osteoma-ct.webp"
+      },
+      {
+        "view": "Ossifying Fibroma (Axial CT) — Sharply Encapsulated Well-Circumscribed Mixed Radiolucent/Sclerotic Rim Mass",
+        "src": "/radiology/surg-sinonasal-ossifying-fibroma-ct.webp"
+      },
+      {
+        "view": "Craniofacial Fibrous Dysplasia (Coronal CT) — Ill-Defined Non-Encapsulated Diffuse \"Ground-Glass\" Bony Expansion",
+        "src": "/radiology/surg-craniofacial-fibrous-dysplasia-ct.webp"
+      }
+    ],
+    "findings": [
+      "**Sinonasal Osteoma (ภาพที่ 1)**: เนื้องอกกระดูกชนิดไม่ร้ายแรงที่พบบ่อยที่สุดของโพรงอากาศข้างจมูก (Frontal > Ethmoid > Maxillary) บน Non-contrast CT เห็นก้อนทึบแสงสูงมากเท่า **Ivory cortical bone** ขอบเรียบชัดเจน; ผ่าตัดเมื่อมีอาการ (ปวดศีรษะ/Sinusitis/Proptosis/Intracranial extension — นึกถึง **Gardner syndrome** หากพบหลายก้อน!)",
+      "**Ossifying Fibroma vs Fibrous Dysplasia (ภาพที่ 2 vs ภาพที่ 3 — ข้อสอบออกบ่อยมาก!)**: **Ossifying Fibroma** เป็น True neoplasm ที่มี **Fibrous capsule ชัดเจน (Sharply circumscribed / Eggshell sclerotic rim)** โตต่อเนื่องและดุกว่า -> ต้อง **Complete Surgical Excision** เพื่อไม่ให้กลับเป็นซ้ำ!",
+      "**Craniofacial Fibrous Dysplasia (ภาพที่ 3)**: ความผิดปกติของพัฒนาการกระดูก (GNAS mutation) **ไม่มี Capsule** ขอบเขตกลืนไปกับกระดูกปกติให้ภาพ **\"Ground-Glass\" Homogenous Opacity** (Histology: \"Chinese letters\" irregular trabeculae without osteoblastic rimming; ตรวจหา **McCune–Albright syndrome**: Polyostotic FD + Café-au-lait + Precocious puberty) -> รักษาแบบอนุรักษ์นิยม / กรอแต่งเมื่อกดเส้นประสาทตาหรือผิดรูป!"
+    ],
+    "source_note": "Y5/ENT/Lecture/Benign sinonasal tumor.pdf (p.51, 54, 65–66)"
+  },
+  {
+    "id": "surg-sinonasal-schwannoma-organizing-hematoma-mri-ct",
+    "ward": "SURG",
+    "modality": "MRI Paranasal Sinuses (T2W) & Axial CT/MRI (2 Views)",
+    "diagnosis": "Sinonasal Schwannoma & Maxillary Sinus Organizing Hematoma (Malignancy Mimics)",
+    "image": "/radiology/surg-sinonasal-schwannoma-mri.webp",
+    "images": [
+      {
+        "view": "Sinonasal Schwannoma (Coronal T2 MRI) — Well-Circumscribed Hyperintense Mass Expanding Vidian Canal / Pterygoid Base",
+        "src": "/radiology/surg-sinonasal-schwannoma-mri.webp"
+      },
+      {
+        "view": "Maxillary Sinus Organizing Hematoma (CT & MRI) — Expansile Heterogeneous Mass with Hypointense Peripheral Rim",
+        "src": "/radiology/surg-maxillary-organizing-hematoma-ct-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Sinonasal Schwannoma (ภาพที่ 1)**: เนื้องอกปลอกประสาท (CN V1/V2 หรือ Vidian nerve) บน CT เห็น **Smooth pressure bony remodeling** (ไม่ทำลายกระดูกขรุขระแบบมะเร็ง); บน MRI เห็นก้อนขอบเรียบชัด, **Intense enhancement** และมี Intralesional cyst (Antoni A = intermediate T1/T2, Antoni B = hyperintense T2) -> ผ่าตัด **Complete Endoscopic Excision** หายขาด!",
+      "**Maxillary Sinus Organizing Hematoma (ภาพที่ 2 — Malignant Mimic!)**: ก้อนเลือดเก่าที่มีพังผืดและหลอดเลือดใหม่งอกแทรกใน Maxillary sinus ทำให้มี **Unilateral epistaxis + ปวดแก้ม** และกร่อนผนังไซนัสจนดูคล้ายมะเร็ง! แต่บน T2 MRI จะเห็น **Heterogeneous hyper/iso-intensity ล้อมรอบด้วย Hypointense fibrous peripheral rim** และ CT+C มี **Patchy frond-like / papillary enhancement** -> **Endoscopic Complete Excision หายขาด 100%!**"
+    ],
+    "source_note": "Y5/ENT/Lecture/Benign sinonasal tumor.pdf (p.73–74, 77)"
+  },
+  {
+    "id": "surg-carotid-body-tumor-lyre-sign-congenital-neck-mass",
+    "ward": "SURG",
+    "modality": "Carotid Angiography (\"Lyre Sign\") & Embryologic Neck Anatomy (2 Views)",
+    "diagnosis": "Carotid Body Tumor (\"Lyre Sign\" — Paraganglioma) & Congenital Branchial Cleft Cyst",
+    "image": "/radiology/surg-carotid-body-tumor-lyre-sign.webp",
+    "images": [
+      {
+        "view": "Carotid Body Tumor — Classic Angiographic \"Lyre Sign\" (Splaying of ICA & ECA at Carotid Bifurcation)",
+        "src": "/radiology/surg-carotid-body-tumor-lyre-sign.webp"
+      },
+      {
+        "view": "Branchial Cleft & Cervical Sinus Embryology — 1st, 2nd (90% MC) & 3rd Branchial Cleft Cyst Tracts",
+        "src": "/radiology/surg-branchial-cleft-cyst-embryology-anatomy.webp"
+      }
+    ],
+    "findings": [
+      "**Carotid Body Tumor / Chemodectoma — \"Lyre Sign\" (ภาพที่ 1)**: ก้อนหลอดเลือดใน Upper anterior triangle ตรง **Carotid bifurcation**; ตรวจร่างกายมี **Pulsatile / Bruit / Thrill** และ **ขยับได้เฉพาะแนวข้าง (Medial-Lateral — Fontaine Sign) แต่ขยับขึ้น-ลงไม่ได้!**; CTA/MRA/DSA เห็นก้อน Hypervascular ถ่างแยกหลอดเลือด ICA และ ECA ออกจากกันเป็นรูปพิณ (**\"Lyre Sign\"**) — **ห้ามทำ Open/Core Biopsy หรือ FNA เพราะเสี่ยงเลือดออกรุนแรง!**",
+      "**Branchial Cleft Cyst Anatomy (ภาพที่ 2)**: **2nd Branchial Cleft Cyst พบบ่อยที่สุด (~90%)** อยู่ชิด **ขอบหน้ากล้ามเนื้อ SCM** ระดับ Carotid bifurcation ด้านข้างต่อ IJV/Carotid (Tract ลอดระหว่าง ICA & ECA ไปเปิดที่ Tonsillar fossa); เจาะดูดได้น้ำขุ่นคล้ายน้ำนม/สีน้ำตาลมี **Cholesterol crystals**; แยกจาก **Thyroglossal duct cyst** (ก้อนกลางคอ **ขยับขึ้นเมื่อกลืนหรือแลบลิ้น** -> ผ่าตัด Sistrunk procedure!)"
+    ],
+    "source_note": "Y5/ENT/Lecture/neck mass -.pdf (p.17–18, 26–30, 40–41)"
+  },
+  {
+    "id": "med-cteph-diagnostic-algorithm-multimodal-esc",
+    "ward": "MED",
+    "modality": "V/Q Scintigraphy + CTPA + DSA Multimodal Algorithm (2 Views — 2022 ESC/ERS)",
+    "diagnosis": "Chronic Thromboembolic Pulmonary Hypertension (CTEPH) — Diagnostic Algorithm & PEA / BPA Anatomy",
+    "image": "/radiology/med-cteph-diagnostic-algorithm-esc-2022.webp",
+    "images": [
+      {
+        "view": "2022 ESC/ERS CTEPH Diagnostic Algorithm — V/Q Scan First-Line Screening -> CTPA / DSA -> RHC",
+        "src": "/radiology/med-cteph-diagnostic-algorithm-esc-2022.webp"
+      },
+      {
+        "view": "2022 ESC/ERS Multimodal CTEPH Treatment by Obstruction Level — Proximal (PEA) vs Distal (BPA) vs Microvasculopathy",
+        "src": "/radiology/med-cteph-multimodal-anatomy-pea-bpa-esc-2022.webp"
+      }
+    ],
+    "findings": [
+      "**First-Line Screening — V/Q Scan > CTPA (ภาพที่ 1)**: ในผู้ป่วยที่มีอาการเหนื่อยต่อเนื่องหลัง Acute PE หรือสงสัย Group 4 PH การตรวจคัดกรองอันดับแรกคือ **Ventilation/Perfusion (V/Q) Lung Scan (Sensitivity 96–97%!)** — **หาก V/Q Scan ปกติสามารถ Rule out CTEPH ได้ทันที!** (CTPA ธรรมดาอาจหลุดลิ่มเลือดเรื้อรังส่วนปลายได้!)",
+      "**Confirmatory Imaging & RHC**: หาก V/Q พบ **Mismatched segmental perfusion defects** -> ส่งต่อศูนย์ CTEPH ทำ **CTPA / Digital Subtraction Angiography (DSA)** (พบ Webs, Bands, Pouch defects, Intimal irregularities) ร่วมกับ **Right Heart Catheterization (RHC)** ยืนยัน `mPAP > 20 mmHg, PAWP <= 15 mmHg, PVR > 2 WU` หลังได้รับ Anticoagulant อย่างน้อย 3 เดือน",
+      "**Potentially Curable PH — Multimodal Treatment (ภาพที่ 2)**: (1) **Proximal PA fibrotic obstructions** (Main/Lobar/Proximal segmental) -> **Pulmonary Endarterectomy (PEA — ผ่าตัดรักษาหายขาดได้!)** (2) **Distal segmental/subsegmental** ที่ผ่าไม่ได้ -> **Balloon Pulmonary Angioplasty (BPA)** (3) **Microvasculopathy / Inoperable** -> **Riociguat** + Lifelong Anticoagulation!"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/2022 ESC PHT.pdf (2022 ESC/ERS PH Guidelines, Eur Heart J; p.77, 80)"
+  },
+  {
+    "id": "med-pvod-pulmonary-veno-occlusive-disease-cxr-hrct",
+    "ward": "MED",
+    "modality": "Chest X-ray + HRCT Chest — AFIP / RadioGraphics (4 Views)",
+    "diagnosis": "Pulmonary Veno-Occlusive Disease (PVOD) & Pulmonary Capillary Hemangiomatosis (PCH)",
+    "image": "/radiology/med-pvod-triad-lymphadenopathy-hrct.webp",
+    "images": [
+      {
+        "view": "PVOD Classic HRCT Triad — Smooth Interlobular Septal Lines, Centrilobular GGO & Subcarinal/Mediastinal Lymphadenopathy",
+        "src": "/radiology/med-pvod-triad-lymphadenopathy-hrct.webp"
+      },
+      {
+        "view": "PVOD Collimated HRCT (Lung Window) — Smoothly Thickened Interlobular Septa & Geographic Ground-Glass Opacities",
+        "src": "/radiology/med-pvod-septal-thickening-ggo-hrct.webp"
+      },
+      {
+        "view": "PVOD Chest Radiograph (PA & Collimated) — Prominent Main Pulmonary Artery, Fissural Thickening & Classic Kerley B Lines",
+        "src": "/radiology/med-pvod-kerley-b-prominent-pa-cxr.webp"
+      },
+      {
+        "view": "Pulmonary Capillary Hemangiomatosis (PCH) HRCT — Diffuse Well-Circumscribed Centrilobular Ground-Glass Nodules",
+        "src": "/radiology/med-pch-centrilobular-nodules-hrct.webp"
+      }
+    ],
+    "findings": [
+      "**Classic HRCT Triad of PVOD (ภาพที่ 1–2 — มี >= 2 ใน 3 ข้อ + DLCO/VA < 55% = Highly Probable PVOD!)**: (1) **Smooth Interlobular Septal Thickening**, (2) **Centrilobular Ground-Glass Opacities (GGO)** และ (3) **Mediastinal / Subcarinal Lymphadenopathy** (มักพบในผู้ป่วย Pre-capillary PH ที่ `PAWP <= 15 mmHg` แต่กลับมีภาพปอดบวมน้ำเหมือน Heart failure!)",
+      "**CXR Paradoxical Clue (ภาพที่ 3)**: เห็น **Prominent Main PA + Kerley B lines + Fissural thickening** ร่วมกับขนาด **LA และ Pulmonary veins ปกติ** (เพราะอุดตันใน Small pulmonary venules!); แยกจาก **PCH (ภาพที่ 4)** ซึ่งเด่นด้วย **Well-circumscribed centrilobular GGO nodules**",
+      "**LIFE-SAVING CLINICAL WARNING**: **ห้ามรีบให้ Standard PAH Vasodilators (เช่น Epoprostenol/ERA/PDE5i) แบบสุ่มสี่สุ่มห้า!** เพราะการขยายหลอดเลือดแดงปอดขณะที่หลอดเลือดดำอุดตันจะทำให้เลือดทะลักเข้า Capillary จนเกิด **Acute Fatal Pulmonary Edema!** -> ประเมินส่งต่อ **Lung Transplantation** ตั้งแต่เนิ่น ๆ และหลีกเลี่ยง Lung biopsy ที่เสี่ยงตายสูง!"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/Chest conf- PVOD.pdf (AFIP Archives / RadioGraphics & ERJ 2023; p.19, 24, 27, 29, 37)"
+  },
+  {
+    "id": "med-stroke-mca-territory-aphasia-localization",
+    "ward": "MED",
+    "modality": "Neurovascular Territory & Cortical Language Localization (2 Views)",
+    "diagnosis": "Acute Ischemic Stroke — MCA Vascular Territory Anatomy & Cortical Aphasia Localization",
+    "image": "/radiology/med-stroke-mca-vascular-territory-anatomy.webp",
+    "images": [
+      {
+        "view": "Middle Cerebral Artery (MCA) Vascular Anatomy — M1 Stem, Lateral Lenticulostriate Arteries & Cortical Branches",
+        "src": "/radiology/med-stroke-mca-vascular-territory-anatomy.webp"
+      },
+      {
+        "view": "Dominant Hemisphere Cortical Language Network — Broca Area (IFG), Wernicke Area (STG) & Arcuate Fasciculus",
+        "src": "/radiology/med-stroke-cortical-aphasia-localization.webp"
+      }
+    ],
+    "findings": [
+      "**MCA Territory Localization (ภาพที่ 1 — หลอดเลือดที่เกิด Stroke บ่อยที่สุด!)**: **M1 Proximal Stem** แตกแขนง **Lateral Lenticulostriate Arteries** (เลี้ยง Putamen, Globus pallidus, Internal capsule -> อุดตันเกิด **Pure motor lacunar stroke** หรือ Striatocapsular infarct) และแตกเป็น **M2 Superior/Inferior Cortical Divisions** (เลี้ยงใบหน้า-แขน > ขา, Gaze deviation เข้าหาข้างที่มีรอยโรค, Homonymous hemianopia)",
+      "**Bedside Aphasia Localization (ภาพที่ 2 — Dominant Left Hemisphere)**: **Broca Aphasia** (Superior MCA / IFG -> Non-fluent, Comprehension intact, Poor repetition) | **Wernicke Aphasia** (Inferior MCA / STG -> Fluent word salad, Poor comprehension, Poor repetition) | **Conduction** (Arcuate fasciculus -> Fluent, Good comprehension, **Poor repetition!**) | **Global** (Large Left M1/ICA occlusion -> เสียหมดทุกด้าน!)",
+      "**2025 Acute Stroke Imaging & Reperfusion Cutoffs (Thai CPG 2566 / ESO)**: **IV Thrombolysis (Alteplase 0.9 mg/kg หรือ Tenecteplase 0.25 mg/kg)** ภายใน `<= 4.5 ชม.` (หรือ Wake-up stroke ที่มี **MRI DWI+ / FLAIR- mismatch** และ Extended 4.5–9 ชม. เมื่อ CTP Core `< 70 mL`, Mismatch ratio `> 1.2`, Mismatch vol `> 10 mL`); **Mechanical Thrombectomy** สำหรับ LVO (ICA/M1) ได้ถึง `24 ชม.` ตามเกณฑ์ DAWN / DEFUSE-3!"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/stroke update 2025 อ.ธัญลักษณ์.pdf (Mayo Clinic Neurology Board Review & Thai CPG Stroke 2566; p.6, 9–11, 31–33)"
+  },
+  {
+    "id": "ped-dengue-dhf-plasma-leakage-cxr-course",
+    "ward": "PED",
+    "modality": "Right Lateral Decubitus CXR + WHO Clinical Course Timeline (2 Views)",
+    "diagnosis": "Pediatric Dengue Hemorrhagic Fever (DHF) — Plasma Leakage (Right Pleural Effusion) & Critical Phase",
+    "image": "/radiology/ped-dengue-dhf-right-decubitus-pleural-effusion-cxr.webp",
+    "images": [
+      {
+        "view": "Right Lateral Decubitus CXR — Right-Sided Pleural Effusion (Early Sensitive Marker of DHF Plasma Leakage)",
+        "src": "/radiology/ped-dengue-dhf-right-decubitus-pleural-effusion-cxr.webp"
+      },
+      {
+        "view": "WHO Clinical Course of Dengue — Febrile (Days 1–3) -> Critical Plasma Leakage (Days 3–7) -> Convalescent Recovery",
+        "src": "/radiology/ped-dengue-who-clinical-course-plasma-leakage.webp"
+      }
+    ],
+    "findings": [
+      "**Right Lateral Decubitus CXR & Bedside Ultrasound (ภาพที่ 1)**: การรั่วของพลาสมาใน DHF มักเริ่มพบ **Right-sided Pleural Effusion** ก่อน (หรือ Bilateral ในรายรุนแรง — ถ่าย **Right Lateral Decubitus CXR** ไวกว่า AP upright มากและใช้คำนวณ **Pleural Effusion Index**!); บน Abdominal US พบ **Gallbladder Wall Thickening > 3 mm (Edematous / Layered GB wall)** + **Ascites** ตั้งแต่ก่อนเกิดช็อก!",
+      "**WHO Critical Phase & Hemoconcentration Cutoffs (ภาพที่ 2)**: ระยะวิกฤตมักเกิด **วันที่ 3–7 ของไข้ตรงช่วงไข้ลง (Defervescence!)** นาน 24–48 ชม. -> ตรวจพบ **Hct เพิ่มขึ้น >= 20%** จาก Baseline, **Platelet <= 100,000 /mm³**, **Narrow Pulse Pressure <= 20 mmHg** (Compensated shock) หรือ Hypotension (Decompensated DSS)",
+      "**Warning Signs & Fluid Pitfalls**: ปวดท้องรุนแรง, อาเจียนต่อเนื่อง, ตับโต `> 2 cm`, เลือดออกเยื่อบุ, ซึม/กระสับกระส่าย, Hct สูงพร้อม Plt ลดฮวบ -> ให้ **Isotonic Crystalloid (0.9% NSS / 5% D/NSS)** ปรับตาม Hct & Urine output อย่างใกล้ชิด และ **ระวังลด Rate ทันทีเมื่อเข้าสู่ Recovery Phase** เพื่อป้องกัน **Acute Pulmonary Edema (Volume Overload)!**"
+    ],
+    "source_note": "Y4/PED/LECTURE/INFECTIOUS/Dengue-20hemorrhagic-20fever_68.pdf.pdf (พญ.จุฑารัตน์ เมฆมัลลิกา, 2568; p.4, 6–10)"
   }
 ]

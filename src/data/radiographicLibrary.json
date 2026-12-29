@@ -9741,5 +9741,239 @@
       "**Surgical Indications (Total Hip Arthroplasty — THA)**: พิจารณาผ่าตัด **THA** ในผู้ป่วย **Tönnis Grade 2–3** ที่มี **ปวดขาหนีบ (Groin pain) / เดินลำบาก / พิสัยข้อจำกัดรุนแรง (สูญเสีย Internal rotation เป็นอย่างแรก!)** ไม่ตอบสนองต่อการลดน้ำหนัก + กายภาพบำบัด + NSAIDs; ในคนอายุน้อยที่เป็น Secondary OA จาก DDH (Acetabular dysplasia) พิจารณา **Periacetabular Osteotomy (PAO)** ก่อนข้อเสื่อมรุนแรง!"
     ],
     "source_note": "Y5/Orthopedics CU/-Degenerative joint disease.pdf (p.14–16, 18–19)"
+  },
+  {
+    "id": "obgyn-pid-toa-fitz-hugh-curtis-us-laparoscopy",
+    "ward": "OBGYN",
+    "modality": "TVUS + Diagnostic Laparoscopy + Gram Stain (4 Views)",
+    "diagnosis": "Pelvic Inflammatory Disease (PID), Tubo-Ovarian Abscess (TOA) & Fitz-Hugh–Curtis Syndrome",
+    "image": "/radiology/obgyn-pid-toa-complex-adnexal-mass-us.webp",
+    "images": [
+      {
+        "view": "Pelvic Ultrasound (TVUS) — Tubo-Ovarian Abscess (TOA): Complex Multilocular Thick-Walled Adnexal Mass with Internal Debris",
+        "src": "/radiology/obgyn-pid-toa-complex-adnexal-mass-us.webp"
+      },
+      {
+        "view": "Laparoscopy — Fitz-Hugh–Curtis Syndrome (Perihepatitis): Classic \"Violin-String\" Adhesions between Anterior Liver Capsule & Abdominal Wall",
+        "src": "/radiology/obgyn-fitz-hugh-curtis-violin-string-laparoscopy.webp"
+      },
+      {
+        "view": "Cervical Discharge Gram Stain — Intracellular Gram-Negative Kidney-Shaped Diplococci within PMNs (Neisseria gonorrhoeae)",
+        "src": "/radiology/obgyn-gonococcal-cervicitis-diplococci-gramstain.webp"
+      },
+      {
+        "view": "Diagnostic Laparoscopy — Acute Salpingitis (Edematous Hyperemic Fallopian Tubes, Purulent Exudate & Omental Adhesions)",
+        "src": "/radiology/obgyn-acute-salpingitis-adhesions-laparoscopy.webp"
+      }
+    ],
+    "findings": [
+      "**TOA on Ultrasound (ภาพที่ 1)**: พบ **Complex multilocular cystic/solid adnexal mass** ผนังหนาและไม่เรียบ (`thick irregular wall & septations`), มี **internal echoes / debris** แยกเนื้อรังไข่ปกติกับท่อนำไข่ไม่ออก (Tubo-ovarian complex/abscess); **Cutoff สำคัญ**: หาก TOA ขนาด **`>= 7–8 cm`** (หรือ **`> 9 cm`**) มีอัตราไม่ตอบสนองต่อ IV antibiotics สูง — พิจารณา **IR-guided drainage หรือ Laparoscopic/Surgical drainage** หากไม่ดีขึ้นใน **48–72 ชม.** และต้อง **Emergency surgery ทันที** หากสงสัย **Ruptured TOA / Septic shock**!",
+      "**Fitz-Hugh–Curtis Syndrome (ภาพที่ 2)**: ภาวะ Perihepatitis พบใน **~5–10% ของ PID** (มักเกิดจาก *C. trachomatis* > *N. gonorrhoeae*); ส่องกล้อง Laparoscopy พบ **\"Violin-string\" fibrous adhesions** ยึดระหว่าง anterior capsule ของตับ (Glisson capsule) กับ anterior abdominal wall; มาด้วยอาการ **ปวด RUQ คล้าย Acute cholecystitis แต่ LFTs ปกติหรือสูงเพียงเล็กน้อย**!",
+      "**CDC Minimum Clinical Criteria & Microbiology (ภาพที่ 3–4)**: วินิจฉัย PID เชิงประจักษ์เพื่อรีบให้ยาต้านจุลชีพเมื่อมีอย่างน้อย 1 ข้อ: **Cervical motion tenderness (CMT)**, **Uterine tenderness**, หรือ **Adnexal tenderness**; Gram stain พบ **Intracellular Gram-negative diplococci ใน PMN** (ภาพที่ 3) บ่งชี้ *N. gonorrhoeae* และ Laparoscopy (Gold standard — ภาพที่ 4) พบ **ท่อนำไข่บวมแดง (Edematous hyperemic tubes) + Purulent exudate**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-PID.pdf (p.19, 22, 47, 50)"
+  },
+  {
+    "id": "obgyn-intrapartum-ultrasound-aop-hpd-pelvimetry",
+    "ward": "OBGYN",
+    "modality": "Intrapartum Transperineal US + Clinical Pelvimetry + Labor Curve (3 Views)",
+    "diagnosis": "Labor Dystocia — Intrapartum Ultrasound (AoP / HPD), Clinical Pelvimetry & Labor Curve",
+    "image": "/radiology/obgyn-intrapartum-ultrasound-aop-hpd.webp",
+    "images": [
+      {
+        "view": "Intrapartum Transperineal Ultrasound — Angle of Progression (AoP) & Head-to-Perineum Distance (HPD) for Fetal Head Station",
+        "src": "/radiology/obgyn-intrapartum-ultrasound-aop-hpd.webp"
+      },
+      {
+        "view": "Clinical Pelvimetry — Pelvic Inlet (Diagonal vs Obstetrical Conjugate) & Midpelvis (Interspinous Diameter)",
+        "src": "/radiology/obgyn-clinical-pelvimetry-midpelvis-ischiallines.webp"
+      },
+      {
+        "view": "Friedman Labor Curve — First Stage (Latent, Acceleration, Maximum Slope, Deceleration) & Second Stage Progression",
+        "src": "/radiology/obgyn-friedman-zhang-labor-progression-curve.webp"
+      }
+    ],
+    "findings": [
+      "**Intrapartum Transperineal Ultrasound Cutoffs (ภาพที่ 1)**: วัดตำแหน่งศีรษะทารกอย่างแม่นยำกว่า PV เพียงอย่างเดียว โดยเฉพาะเมื่อมี Caput/Molding มาก: **Angle of Progression (AoP)** คือมุมระหว่างแกนยาวกระดูกหัวหน่าว (Pubic symphysis) กับเส้นสัมผัสขอบล่างสุดของกะโหลกทารก (**`AoP >= 120°`** สัมพันธ์กับ Station >= 0 / Engagement และโอกาสคลอดทางช่องคลอดหรือ Vacuum สำเร็จสูง!) และ **Head-to-Perineum Distance (HPD)** (**`HPD <= 40 mm`** สัมพันธ์กับการลงของศีรษะลึกและโอกาสคลอดสำเร็จสูง!)",
+      "**Clinical Pelvimetry Cutoffs (ภาพที่ 2 — Williams 26e)**: **Pelvic Inlet**: `Diagonal conjugate (DC)` ปกติ **`>= 11.5 cm`** -> คำนวณ `Obstetrical conjugate (OC) = DC - 1.5 cm` (ค่าปกติ **`>= 10.0 cm`**; หาก **`< 10 cm`** = Contracted inlet!) | **Midpelvis**: `Interspinous diameter` (ระยะระหว่าง Ischial spines 2 ข้าง — แคบที่สุดของอุ้งเชิงกราน!) ปกติ **`>= 10.0 cm`** (หาก **`< 10 cm`** สงสัย Midpelvic contraction / Prominent spines!) | **Outlet**: `Intertuberous diameter` **`>= 8.0 cm`**!",
+      "**Labor Curve & Arrest of Labor Cutoffs (ภาพที่ 3 — Friedman vs ACOG/SMFM)**: เส้นโค้ง Friedman แบ่ง 1st stage เป็น Latent และ Active phase (Acceleration, Max slope, Deceleration); **เกณฑ์ ACOG/SMFM ปัจจุบัน (อิง Zhang curve)**: Active phase เริ่มที่ **`Cervix >= 6 cm`** — วินิจฉัย **Active Phase Arrest** เมื่อปากมดลูก **`>= 6 cm` + ถุงน้ำคร่ำแตก (ROM)** และปากมดลูกไม่เปิดเพิ่มเลยเป็นเวลา **`>= 4 ชม.` ที่มี Adequate uterine contraction (`> 200 MVU`)** หรือ **`>= 6 ชม.` ที่มี Inadequate contraction แม้ให้ Oxytocin แล้ว**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-dystocia.pdf (p.5, 12, 45; Williams Obstetrics 26e)"
+  },
+  {
+    "id": "obgyn-malpresentation-face-brow-occiput-posterior",
+    "ward": "OBGYN",
+    "modality": "Obstetric Delivery Biomechanics & PV Landmark Diagrams (2 Views)",
+    "diagnosis": "Fetal Malpresentation & Malposition — Face (Mentum Anterior/Posterior), Brow & Occiput Posterior (OP)",
+    "image": "/radiology/obgyn-face-vs-brow-malpresentation-diagram.webp",
+    "images": [
+      {
+        "view": "Face Presentation (Full Hyperextension: Submentobregmatic 9.5 cm) vs Brow Presentation (Partial Extension: Occipitomental 13.5 cm)",
+        "src": "/radiology/obgyn-face-vs-brow-malpresentation-diagram.webp"
+      },
+      {
+        "view": "Occiput Posterior (OP) Position — Digital PV Fontanelle & Sagittal Suture Orientation Landmarks (ROP / LOP)",
+        "src": "/radiology/obgyn-occiput-posterior-fontanelle-landmarks.webp"
+      }
+    ],
+    "findings": [
+      "**Face vs Brow Presentation & Delivery Cutoff (ภาพที่ 1)**: **Face presentation** (ศีรษะแหงนสุด — presenting diameter = **Submentobregmatic `9.5 cm`**): แบ่งตามตำแหน่งคาง (Mentum): **Mentum Anterior (MA)** สามารถคลอดทางช่องคลอดได้ (ศีรษะก้มผ่านใต้กระดูกหัวหน่าวได้), แต่ **Persistent Mentum Posterior (MP)** **ห้ามคลอดทางช่องคลอด / ห้ามใช้ Vacuum!** เพราะคอทารกไม่สามารถแหงนเพิ่มได้อีก -> **Indication ผ่าตัด Cesarean section ทันที!** | **Brow presentation** (แหงนกึ่งหนึ่ง — presenting diameter = **Occipitomental `13.5 cm`** กว้างที่สุด!): หาก **Persistent brow** (ไม่เปลี่ยนเป็น Vertex หรือ Face) -> **ผ่าตัด C/S ทันที!**",
+      "**Occiput Posterior (OP) Digital PV Landmarks (ภาพที่ 2)**: ตรวจภายใน (PV) คลำ **Anterior fontanelle (รูปสี่เหลี่ยมข้าวหลามตัด — 4 sutures)** อยู่ด้านหน้า (ใต้ Pubic symphysis) และ **Posterior fontanelle (รูปสามเหลี่ยม Y — 3 sutures)** อยู่ด้านหลังใกล้ Sacrum; มักพบในอุ้งเชิงกรานแบบ **Anthropoid / Android**; ผลทางคลินิก: **Prolonged 2nd stage, severe back pain, เพิ่มโอกาส 3rd/4th degree perineal tear** — ส่วนใหญ่ (> 80%) จะหมุนเป็น OA เองได้ หากไม่หมุนอาจพิจารณา **Manual rotation** หรือ C/S ตามข้อบ่งชี้!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-dystocia.pdf (p.54, 62; Williams Obstetrics 26e)"
+  },
+  {
+    "id": "obgyn-aub-endometrial-polyp-hyperplasia-sis-hysteroscopy",
+    "ward": "OBGYN",
+    "modality": "TVUS + Saline Infusion Sonohysterography (SIS) + Diagnostic Hysteroscopy (3 Views)",
+    "diagnosis": "Abnormal Uterine Bleeding (PALM-COEIN) — Endometrial Polyp, Endometrial Hyperplasia & Submucosal Fibroid",
+    "image": "/radiology/obgyn-endometrial-polyp-tvus-sis.webp",
+    "images": [
+      {
+        "view": "TVUS & Saline Infusion Sonohysterography (SIS) — Focal Hyperechoic Intracavitary Endometrial Polyp Outlined by Saline",
+        "src": "/radiology/obgyn-endometrial-polyp-tvus-sis.webp"
+      },
+      {
+        "view": "Transvaginal Ultrasound (TVUS) — Endometrial Hyperplasia: Diffuse Homogeneously Thickened Hyperechoic Endometrial Stripe",
+        "src": "/radiology/obgyn-endometrial-hyperplasia-thick-stripe-tvus.webp"
+      },
+      {
+        "view": "Diagnostic Hysteroscopy (Gold Standard, 98% Sensitivity) — Direct Intracavitary View of Endometrial Polyp & Submucosal Fibroid",
+        "src": "/radiology/obgyn-hysteroscopy-polyp-submucosal-fibroid.webp"
+      }
+    ],
+    "findings": [
+      "**Endometrial Polyp on TVUS & SIS (ภาพที่ 1)**: TVUS พบ **focal hyperechoic intracavitary mass** ขอบชัด และ Color Doppler มักเห็น **single feeding vessel (Pedicle artery sign)**; การฉีดน้ำเกลือเข้าโพรงมดลูก (**SIS / Sonohysterography**) ช่วยแยกก้อนติ่งเนื้อ (`Polyp`) ออกจาก Submucosal myoma (`FIGO Type 0–2`) และ Diffuse hyperplasia ได้แม่นยำมาก (Sensitivity ~93–95% เทียบเท่า Hysteroscopy!)",
+      "**Endometrial Hyperplasia TVUS Cutoff (ภาพที่ 2)**: พบเยื่อบุโพรงมดลูกหนาตัวทั่ว ๆ ไป (`diffuse thickened hyperechoic endometrial stripe` บางรายมี small cystic spaces); **Diagnostic Cutoffs สำหรับส่ง Endometrial Sampling / Biopsy**: (1) **Postmenopausal bleeding**: หาก **`Endometrial Thickness (ET) > 4 mm`** (ACOG) ต้องทำ Endometrial sampling ทุกรายเพื่อ rule out Endometrial cancer (`ET <= 4 mm` มี NPV > 99%!); (2) **Premenopausal AUB**: ส่ง sampling เมื่อ **อายุ `>= 45 ปี`** หรือ **`< 45 ปี` ที่มีปัจจัยเสี่ยง Unopposed estrogen** (อ้วน BMI >= 30, PCOS, Chronic anovulation, Tamoxifen, Lynch syndrome, หรือเลือดออกไม่หยุดหลังรักษาด้วยยา)!",
+      "**Diagnostic Hysteroscopy — Gold Standard (ภาพที่ 3)**: ให้ความไวสูงสุด (**~98%**) ในการประเมินรอยโรคในโพรงมดลูก สามารถแยก **Endometrial polyp** (ผิวมันเรียบ นิ่ม มีก้าน) กับ **Submucosal fibroid** (ก้อนแข็งสีขาวซีด มีเส้นเลือดพาดผิว) และทำ **Hysteroscopic polypectomy / myomectomy** (See-and-treat) พร้อม Directed biopsy ได้ทันที!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Abnormal Uterine Bleeding ppt (24 ก.ค. 2567).pdf (p.16–17, 24)"
+  },
+  {
+    "id": "med-microcytic-megaloblastic-anemia-blood-smear",
+    "ward": "MED",
+    "modality": "Peripheral Blood Smear Atlas — Wright-Giemsa Stain (3 Views)",
+    "diagnosis": "Common Anemias Smear Atlas — Megaloblastic Anemia, Mild Thalassemia (Hb E) & NTDT (Beta-Thal/Hb E)",
+    "image": "/radiology/med-megaloblastic-anemia-hypersegmented-smear.webp",
+    "images": [
+      {
+        "view": "Megaloblastic Anemia (B12 / Folate Deficiency) — Oval Macrocytes (MCV > 100 fL) & Hypersegmented Neutrophils",
+        "src": "/radiology/med-megaloblastic-anemia-hypersegmented-smear.webp"
+      },
+      {
+        "view": "Mild Thalassemia / Homozygous Hb E — Uniform Microcytosis, Target Cells (3+) & Near-Normal Hb / RDW",
+        "src": "/radiology/med-microcytic-thalassemia-target-cells-smear.webp"
+      },
+      {
+        "view": "Non-Transfusion-Dependent Thalassemia (NTDT: Hb E/Beta-Thal, Hb H) — Marked Anisopoikilocytosis, Hypochromia & Target Cells",
+        "src": "/radiology/med-ntdt-beta-thal-hb-e-blood-smear.webp"
+      }
+    ],
+    "findings": [
+      "**Megaloblastic Anemia Cutoffs (ภาพที่ 1)**: **MCV `> 100 fL`** (มัก **`> 110–115 fL`** เมื่อเป็น Megaloblastic เด่น); Smear พบ **Macro-ovalocytes** ร่วมกับ **Hypersegmented neutrophils** (เกณฑ์วินิจฉัย: พบ Neutrophil ที่มี **`>= 6 lobes` อย่างน้อย 1 ตัว** หรือ **`>= 5 lobes` มากกว่าร้อยละ 5 ของ Neutrophil ทั้งหมด**!); อาจพบ Pancytopenia + LDH & Indirect bilirubin สูง (Ineffective erythropoiesis) — ต้องแยก **Vitamin B12 deficiency** (มี Neurologic deficit / Subacute combined degeneration!) ออกจาก **Folate deficiency** ก่อนให้ Folate เดี่ยว!",
+      "**Thalassemia Trait / Homozygous Hb E vs Iron Deficiency Anemia (ภาพที่ 2)**: **Microcytic anemia (`MCV < 80 fL`)**; ใน Homozygous Hb E / Thalassemia trait พบ **MCV/MCH ต่ำมากแต่ RBC count สูง, RDW ปกติ (`< 14.5%`)** และมี **Target cells (Codocytes) `3+`** เด่น (Mentzer index = `MCV / RBC < 13` บ่งชี้ Thalassemia, **`> 13`** บ่งชี้ IDA ที่มักมี Anisocytosis / Pencil cells + RDW สูง + Ferritin **`< 30 ng/mL`**!)",
+      "**NTDT (Hb E / Beta-Thalassemia & Hb H Disease — ภาพที่ 3)**: พบ **Hypochromic microcytic anemia ชัดเจนร่วมกับ Marked anisopoikilocytosis**, Target cells, Polychromasia และ Nucleated RBCs (nRBCs); ต้องยืนยันด้วย **Hb Typing + Alpha-thal DNA PCR** และระวังภาวะ **Iron overload (ตรวจ Ferritin สม่ำเสมอ)** แม้ไม่ได้รับเลือดประจำ!"
+    ],
+    "source_note": "Y4/MED/Lecture/-4. Common Anemia.pdf (p.7–8; Bhumibol Adulyadej Hospital)"
+  },
+  {
+    "id": "med-hemolytic-anemia-schistocyte-spherocyte-bite-cell-smear",
+    "ward": "MED",
+    "modality": "Peripheral Blood Smear Atlas — Wright-Giemsa Stain (4 Views)",
+    "diagnosis": "Hemolytic Anemia Smear Atlas — AIHA (Agglutination), MAHA (Schistocytes), Hereditary Spherocytosis & G6PD Deficiency",
+    "image": "/radiology/med-maha-ttp-schistocyte-helmet-cell-smear.webp",
+    "images": [
+      {
+        "view": "MAHA (TTP / HUS / DIC) — Schistocytes, Helmet Cells & Triangular Fragmented RBCs with Thrombocytopenia",
+        "src": "/radiology/med-maha-ttp-schistocyte-helmet-cell-smear.webp"
+      },
+      {
+        "view": "Cold / Warm AIHA — Marked RBC Agglutination (IgM Clumping / Rosettes) & Polychromasia (DAT Positive)",
+        "src": "/radiology/med-aiha-microspherocyte-agglutination-smear.webp"
+      },
+      {
+        "view": "Hereditary Spherocytosis (Ankyrin / Band 3 Defect) — Uniform Spherocytes Lacking Central Pallor (High MCHC)",
+        "src": "/radiology/med-hereditary-spherocytosis-blood-smear.webp"
+      },
+      {
+        "view": "Acute G6PD Oxidative Hemolysis — Bite Cells, Blister / Hemiblister (Hb Contraction) Cells & Ghost Cells",
+        "src": "/radiology/med-g6pd-deficiency-bite-blister-cell-smear.webp"
+      }
+    ],
+    "findings": [
+      "**MAHA / TTP Emergency Cutoff (ภาพที่ 1)**: พบ **Schistocytes (Helmet cells / Fragmented triangular RBCs) `> 1%` (> 2 ตัว/HPF)** ร่วมกับ **Thrombocytopenia** + **DAT (Direct Coombs) Negative** + LDH สูงมาก / Haptoglobin ต่ำ -> **Medical Emergency!** คำนวณ **PLASMIC score** (`>= 6` = High risk TTP, `ADAMTS13 < 10%`) ต้อง **เริ่ม Therapeutic Plasma Exchange (TPE) + Corticosteroids ทันทีและห้ามให้ Platelet transfusion** เว้นแต่มี Life-threatening bleeding!",
+      "**Autoimmune Hemolytic Anemia — AIHA (ภาพที่ 2)**: พบ **RBC Agglutination / Clumping** (เด่นใน Cold AIHA — IgM; ทำให้ MCV สูงปลอมและ MCHC สูงปลอม แก้ด้วยการอุ่นหลอดเลือดที่ 37°C) และ **Microspherocytes + Polychromasia** (เด่นใน Warm AIHA — IgG); ยืนยันด้วย **DAT (Direct Coombs test) Positive** -> Warm AIHA รักษาหลักด้วย **Prednisolone 1 mg/kg/day** จน Hb >= 10 g/dL แล้วค่อย ๆ taper!",
+      "**Hereditary Spherocytosis (ภาพที่ 3)**: ถ่ายทอดแบบ Autosomal Dominant (Ankyrin / Spectrin / Band 3 defect); Smear พบ **Uniform Spherocytes (เม็ดเลือดแดงกลมเข้มไม่มี Central pallor)** แต่ **DAT Negative!**; ค่า CBC เด่นคือ **MCV ปกติแต่ `MCHC สูง (> 35–36 g/dL)`** — ยืนยันด้วย **EMA binding test** หรือ Osmotic fragility test!",
+      "**Acute G6PD Oxidative Hemolysis (ภาพที่ 4)**: X-linked recessive (ไทยพบ WHO Type 3 บ่อยสุด); หลังได้รับตัวกระตุ้น (ถั่วปากอ้า, ยา Sulfa/Primaquine/Dapsone, การติดเชื้อ) จะเกิด Intravascular hemolysis เฉียบพลัน ปัสสาวะสีโค้ก; Smear พบ **Bite cells, Blister / Hb contraction (eccentrocytes) & Ghost cells** (การย้อม Supravital stain พบ **Heinz bodies**!) — **ข้อควรระวัง**: ระดับ G6PD enzyme อาจปกติปลอมในช่วง Acute hemolysis (Reticulocytes สูง) ควรนัดตรวจซ้ำหลังหาย **2–3 เดือน**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-4. Common Anemia.pdf (p.12–14; Bhumibol Adulyadej Hospital)"
+  },
+  {
+    "id": "med-sickle-cell-hemoglobinopathy-smear",
+    "ward": "MED",
+    "modality": "Peripheral Blood Smear Atlas — Wright-Giemsa & Supravital Stain (2 Views)",
+    "diagnosis": "Hemoglobinopathies Smear Atlas — Sickle Cell Disease (Drepanocytes) & Hb H Disease (Inclusion Bodies)",
+    "image": "/radiology/med-sickle-cell-drepanocyte-howell-jolly-smear.webp",
+    "images": [
+      {
+        "view": "Sickle Cell Disease — Classic Sickle Cells (Drepanocytes), Target Cells & Howell–Jolly Bodies (Functional Asplenia)",
+        "src": "/radiology/med-sickle-cell-drepanocyte-howell-jolly-smear.webp"
+      },
+      {
+        "view": "Hb H Disease (3 Alpha-Globin Gene Deletions) — Hypochromic Microcytic Target Cells & Supravital \"Golf-Ball\" Hb H Inclusion Bodies",
+        "src": "/radiology/med-hb-h-disease-golf-ball-inclusion-smear.webp"
+      }
+    ],
+    "findings": [
+      "**Sickle Cell Disease Smear (ภาพที่ 1)**: เกิดจาก point mutation ของ Beta-globin (Hb S — `Glu6Val`); Smear พบ **Sickle cells (Drepanocytes — เม็ดเลือดแดงรูปเคียวปลายแหลม)** ร่วมกับ **Target cells, Polychromasia** และ **Howell–Jolly bodies** (จุดสีม่วงเข้มในเม็ดเลือดแดง บ่งชี้ **Autosplenectomy / Functional hyposplenism** -> เสี่ยงติดเชื้อ Encapsulated bacteria เช่น *S. pneumoniae*, *H. influenzae*, *N. meningitidis* ต้องได้รับวัคซีนครบ!); ภาวะฉุกเฉินสำคัญ: Vaso-occlusive crisis, **Acute Chest Syndrome (ACS)** และ Aplastic crisis (*Parvovirus B19*)!",
+      "**Hb H Disease Smear & Inclusion Bodies (ภาพที่ 2)**: เกิดจากการขาดหายของยีน Alpha-globin **3 ตำแหน่ง (`--/-alpha` หรือ `--/alpha^CS alpha`)** สร้าง Beta-4 tetramers (`Hb H`) ที่ไม่เสถียร; Peripheral smear พบ **Marked hypochromia, microcytosis, target cells, polychromasia** และเมื่อย้อมด้วย **Brilliant Cresyl Blue (Supravital stain)** จะพบจุดสีน้ำเงินกระจายทั่วเม็ดเลือดแดงคล้ายลูกกอล์ฟ (**\"Golf-ball\" Hb H inclusion bodies**) — เฝ้าระวัง **Acute hemolytic crisis เมื่อมีไข้/ติดเชื้อ** (ลดไข้เร็ว + ให้ Folic acid + พิจารณา PRC หาก Hb ตกรุนแรง)!"
+    ],
+    "source_note": "Y4/MED/Lecture/-4. Common Anemia.pdf (p.15–16; Bhumibol Adulyadej Hospital)"
+  },
+  {
+    "id": "med-pleural-effusion-lights-criteria-algorithm",
+    "ward": "MED",
+    "modality": "Pleural Fluid Diagnostic Criteria & Stepwise Algorithm (2 Views)",
+    "diagnosis": "Pleural Effusion — Light's Criteria, Decubitus/US Cutoff (> 10 mm) & Stepwise Diagnostic Algorithm",
+    "image": "/radiology/med-pleural-effusion-lights-criteria-table.webp",
+    "images": [
+      {
+        "view": "Light's Criteria vs Alternative Exudate Cutoffs (Sensitivity 98% — PF/Serum Protein, PF/Serum LDH & PF LDH > 2/3 ULN)",
+        "src": "/radiology/med-pleural-effusion-lights-criteria-table.webp"
+      },
+      {
+        "view": "Stepwise Clinical Approach to Pleural Effusion (Decubitus/US > 10 mm -> CHF Screen -> Thoracentesis -> Exudate Workup)",
+        "src": "/radiology/med-pleural-effusion-diagnostic-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "**Thoracentesis Indication Cutoff (ภาพที่ 2)**: ส่ง **Lateral decubitus CXR หรือ Bedside Thoracic Ultrasound** — หากชั้นน้ำหนา **`> 10 mm` (`> 1 cm`)** แสดงว่ามีน้ำมากพอและปลอดภัยต่อการเจาะ (**Diagnostic thoracentesis**); ข้อยกเว้น: หากผู้ป่วยเป็น **Heart failure (CHF)** ที่มีน้ำ 2 ข้างสมมาตร ไม่มีไข้ ไม่มีเจ็บหน้าอก -> ลองขับปัสสาวะ (**Diuresis & Observe**) ก่อน หากไม่ยุบใน **`> 3 วัน`** หรือมีน้ำไม่สมมาตร/ไข้/เจ็บหน้าอก ให้เจาะทันที!",
+      "**Light's Criteria Cutoffs (ภาพที่ 1 — Exudate หากเข้าเกณฑ์ >= 1 ใน 3 ข้อ; Sensitivity 98%)**: (1) **`Pleural Protein / Serum Protein > 0.5`** | (2) **`Pleural LDH / Serum LDH > 0.6`** | (3) **`Pleural LDH > 2/3 (> 67%) ของ Upper Limit of Normal (ULN) ของ Serum LDH`**! หากได้ยาขับปัสสาวะแล้วเข้าเกณฑ์ Exudate ปลอม (Misclassified transudate ~15–25%) ให้เช็ก **Serum-Effusion Albumin Gradient (`SEAG = Serum Alb - PF Alb > 1.2 g/dL`)** หรือ **Protein Gradient (`> 3.1 g/dL`)** -> บ่งชี้ Transudate!",
+      "**Key Exudate Diagnostic Cutoffs (ภาพที่ 2)**: ส่ง Cell count/diff, Gram stain/C/S, AFB/GeneXpert, Cytology, Glucose, pH & ADA: **TB Pleuritis**: Lymphocyte-predominant + **`ADA > 40 U/L`** (Sensitivity/Specificity > 90% ในประเทศไทย!) | **Complicated Parapneumonic Effusion / Empyema (ข้อบ่งชี้ใส่ ICD ทันที!)**: หนองขุ่น (Frank pus), Gram/Culture positive, **`pH < 7.20`**, หรือ **`Glucose < 60 mg/dL`** | หากหาสาเหตุไม่พบ -> **Rule out Pulmonary Embolism (PE)**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-20.3 Pleural Effusion Senior.pdf (p.3, 5; NEJM Light's Criteria)"
+  },
+  {
+    "id": "med-tuberculous-meningitis-basal-enhancement-ct",
+    "ward": "MED",
+    "modality": "Contrast-Enhanced CT Brain + Pathophysiology Diagram (2 Views)",
+    "diagnosis": "Tuberculous Meningitis (TBM) — Basal Cisternal Enhancement, Communicating Hydrocephalus & Rich Focus Pathophysiology",
+    "image": "/radiology/med-tuberculous-meningitis-basal-enhancement-ct.webp",
+    "images": [
+      {
+        "view": "Contrast-Enhanced CT Brain — Classic TBM Triad: Basal Cisternal Exudate Enhancement & Communicating Hydrocephalus",
+        "src": "/radiology/med-tuberculous-meningitis-basal-enhancement-ct.webp"
+      },
+      {
+        "view": "TBM Pathophysiology (Rich Focus Rupture -> Basal Exudate, MCA Vasculitis / Basal Ganglia Stroke, CN Palsies, Hydrocephalus & SIADH)",
+        "src": "/radiology/med-tbm-rich-focus-pathophysiology-clinical.webp"
+      }
+    ],
+    "findings": [
+      "**Classic TBM Neuroimaging Triad on Contrast CT/MRI Brain (ภาพที่ 1)**: (1) **Basal meningeal / cisternal enhancement** (สารทึบรังสีจับหนาแน่นบริเวณ Suprasellar, Interpeduncular & Sylvian cisterns — จำเพาะมากต่อ TBM!), (2) **Communicating Hydrocephalus** (โพรงสมองส่วน Lateral & 3rd ventricles ขยายโตชัด — พบบ่อยถึง ~60–80% ของ TBM!), และ (3) **Basal ganglia / Internal capsule Infarctions** (จาก obliterative endarteritis ของ lenticulostriate / proximal MCA) และอาจพบ **Ring-enhancing Tuberculomas** ร่วมด้วย!",
+      "**Rich Focus Pathophysiology & Clinical Red Flags (ภาพที่ 2)**: เชื้อเข้ากระแสเลือดสร้าง **Rich focus** ใต้เยื่อหุ้มสมอง -> แตกเข้าสู่ Subarachnoid space ทำให้เกิดอาการ **Subacute-to-chronic meningitis (`>= 5–14 วัน`)**; ภาวะแทรกซ้อนที่ต้องเฝ้าระวัง: **Cranial nerve palsies (เด่นที่ CN VI, III, IV, VII)**, **Ischemic stroke**, **Increased ICP / Hydrocephalus** (อาจต้องทำ VP shunt / EVD) และ **Hyponatremia จาก SIADH / Cerebral Salt Wasting**!",
+      "**CSF Profile & Urgent Treatment (Thwaites / Marais Criteria)**: CSF มักเป็น **Lymphocytic pleocytosis (`10–500 cells/uL`)**, **Protein สูงมาก (`100–500 mg/dL`)**, **Glucose ต่ำมาก (`CSF/Serum Glucose < 0.5` หรือ `< 40 mg/dL`)**; ส่ง **CSF AFB, GeneXpert MTB/RIF Ultra & TB culture** (ควรเก็บ CSF ปริมาตร >= 6 mL เพื่อเพิ่มความไว!) และ **เริ่มยา Anti-TB (2HRZE/10HR รวม 12 เดือน) + Adjunctive Dexamethasone taper (6–8 สัปดาห์)** ทันทีเมื่อสงสัยสูง (อย่ารอผลเพาะเชื้อ)!"
+    ],
+    "source_note": "Y4/MED/Lecture/-CNS INFECTION.pdf (p.36, 44)"
   }
 ]

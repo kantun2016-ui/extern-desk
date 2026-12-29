@@ -2936,5 +2936,247 @@
       "Management Cut-off: (1) Uncomplicated (ไม่มี Peritonitis / ไม่มี Free air / ไม่มี Bowel ischemia): ทำ Endoscopic decompression (Flexible sigmoidoscopy + ใส่ Rectal tube) เป็นอันดับแรก แล้วนัดผ่าตัด Elective Sigmoidectomy เพื่อกันกลับเป็นซ้ำ (2) มี Peritonitis / Gangrene / Perforation → Emergency Laparotomy (Hartmann's procedure) ทันที!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (Schwartz's Surgery 11e / KCMH MDCU)"
+  },
+  {
+    "id": "ortho-clavicle-fracture-serendipity-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Clavicle AP + 20–45° Cephalad / Serendipity View)",
+    "diagnosis": "Clavicle Fracture (Allman Classification — Midshaft, Distal & Medial)",
+    "image": "/radiology/ortho-clavicle-fx-ap-serendipity-xray.webp",
+    "findings": [
+      "Film มาตรฐานที่ต้องส่ง: Clavicle AP view + 20°–45° Cephalad Tilt View (หรือ Serendipity View 40° cephalad สำหรับ Medial clavicle / SC joint) เพื่อประเมิน Displacement, Shortening และ Comminution ชัดเจน",
+      "Allman Classification: Group I = Middle third (~80%, จุดบางที่สุด เสี่ยง Brachial plexus / Subclavian injury), Group II = Distal third (~15%, ประเมิน Coracoclavicular ligament ตาม Neer), Group III = Proximal third (~5%, ระวัง Mediastinal structure / SC dislocation)",
+      "Surgical Indication Cut-offs: (1) Absolute: Open fracture, Skin tenting (ใกล้ทะลุผิวหนัง), Neurovascular compromise, Floating shoulder (Clavicle + Scapular neck fx) (2) Relative: Significant displacement / shortening > 2 cm (20 mm), No bony apposition (> 100% displacement), Unstable distal clavicle fx (Neer II)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (Rockwood & Green's)"
+  },
+  {
+    "id": "ortho-humeral-shaft-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Humerus AP & Lateral)",
+    "diagnosis": "Humeral Shaft Fracture (Holstein-Lewis & Radial Nerve Palsy Risk)",
+    "image": "/radiology/ortho-humeral-shaft-fx-xray.webp",
+    "findings": [
+      "Film มาตรฐานที่ต้องส่ง: Humerus AP + Lateral (ต้องเห็นทั้ง Shoulder และ Elbow joint ครบในฟิล์ม) — พบบ่อยสุดที่ Middle third (~60%); Distal-third spiral fracture (Holstein-Lewis fracture) เสี่ยงบาดเจ็บ Radial nerve สูงสุด (เส้นประสาทวิ่งชิดกระดูกที่ 8–10 cm เหนือข้อศอก -> ตรวจ Wrist drop / EPL extension เสมอ!)",
+      "Non-operative (Coaptation splint -> Sarmiento Functional Brace): ใช้ได้ในเคสส่วนใหญ่ที่อยู่ในเกณฑ์ Acceptable alignment (Anterior/Posterior angulation < 20°, Varus/Valgus < 30°, Shortening < 3 cm)",
+      "Surgical Indication Cut-offs (ORIF Plate & Screws หรือ IM Nail): (1) Absolute: Open fracture, Vascular injury (Brachial artery), Floating elbow (Humerus + Forearm fx), Radial nerve palsy หลัง Closed reduction (2) Relative: Angulation > 20°, Displacement/Shortening > 3 cm, Pathological/Segmental/Bilateral fracture หรือไม่สามารถใส่ Brace ได้"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (AO Surgery Reference)"
+  },
+  {
+    "id": "ortho-distal-humerus-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Elbow AP & Lateral) + CT (Intra-Articular)",
+    "diagnosis": "Distal Humerus Fracture (AO/OTA Type A–C — Intra-Articular T/Y Condylar)",
+    "image": "/radiology/ortho-distal-humerus-fx-ap-lat-orif-xray.webp",
+    "images": [
+      {
+        "view": "Elbow AP & Lateral — Intra-Articular Distal Humerus Fx (Pre-op & Post-Dual-Plate ORIF / TEA)",
+        "src": "/radiology/ortho-distal-humerus-fx-ap-lat-orif-xray.webp"
+      },
+      {
+        "view": "AO/OTA Classification of Distal Humeral Fractures (Type A Extra-Articular, B Partial, C Complete)",
+        "src": "/radiology/ortho-distal-humerus-ao-classification.webp"
+      }
+    ],
+    "findings": [
+      "Film ที่ต้องส่ง: Elbow AP + Lateral (และส่ง CT Elbow + 3D Reconstruction เสมอเมื่อเป็น Intra-articular fracture เพื่อวางแผนผ่าตัด) — ตรวจ Ulnar nerve (Cubital tunnel) และ Radial nerve ร่วมด้วยเสมอ",
+      "AO/OTA Classification: Type A = Extra-articular (Supracondylar / Epicondylar), Type B = Partial articular (Lateral/Medial condyle, Capitellum/Trochlea), Type C = Complete articular (C1 simple T/Y, C2 metaphyseal comminution, C3 articular comminution)",
+      "Management Cut-offs: Displaced intra-articular fracture (Articular step-off > 2 mm) เกือบทั้งหมดต้องผ่าตัด Anatomical reduction + Rigid Dual-Column Plate ORIF (Parallel หรือ Orthogonal 90-90 plates) เพื่อให้ขยับข้อศอกเร็วลดข้อติด; ในผู้สูงอายุกระดูกพรุนแตกละเอียดมาก (C3 unreconstructible) พิจารณา Total Elbow Arthroplasty (TEA)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (AO/OTA)"
+  },
+  {
+    "id": "ortho-elbow-dislocation-terrible-triad-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Elbow AP & Lateral) + CT",
+    "diagnosis": "Elbow Dislocation — Posterolateral, Terrible Triad & Trans-Olecranon Fracture-Dislocation",
+    "image": "/radiology/ortho-elbow-terrible-triad-transolecranon-xray.webp",
+    "images": [
+      {
+        "view": "Complex Elbow Dislocation — Terrible Triad (Radial Head + Coronoid Fx) & Trans-Olecranon Fx-Dislocation",
+        "src": "/radiology/ortho-elbow-terrible-triad-transolecranon-xray.webp"
+      },
+      {
+        "view": "Complex Elbow Fracture-Dislocation — Post-ORIF Reconstruction (Lateral View)",
+        "src": "/radiology/ortho-elbow-simple-dislocation-lat-xray.webp"
+      }
+    ],
+    "findings": [
+      "Film มาตรฐาน: Elbow AP + Lateral (ตรวจ Radiocapitellar line บนทุก view: แกนกลาง Radial neck ต้องชี้ผ่านศูนย์กลาง Capitellum เสมอ!) — ข้อศอกหลุดพบบ่อยอันดับ 2 รองจากข้อไหล่ โดย 90% เป็น Posterolateral dislocation (FOOSH)",
+      "Simple vs Complex Elbow Dislocation: (1) Simple (ไม่มีกระดูกหักร่วม) → Closed reduction + ตรวจเสถียรภาพหลังดึง + Posterior splint สั้น ๆ 7–10 วันแล้วรีบ ROM (2) Complex = มีกระดูกหักร่วม → ต้องส่ง CT Elbow ประเมิน!",
+      "Terrible Triad of the Elbow (ข้อศอกหลุด + Radial Head Fracture + Coronoid Process Fracture): ไม่เสถียรอย่างรุนแรง (Unstable!) เป็น Surgical Indication ชัดเจน ต้องผ่าตัด ORIF/Replacement Radial head + Fix Coronoid + ซ่อม LCL/LUCL (± MCL) เพื่อป้องกัน Chronic instability"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (Rockwood & Green's)"
+  },
+  {
+    "id": "ortho-olecranon-fracture-mayo-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Elbow AP & True Lateral)",
+    "diagnosis": "Olecranon Fracture (Mayo Classification Type I–III & Extensor Mechanism Disruption)",
+    "image": "/radiology/ortho-olecranon-fx-lateral-xray.webp",
+    "images": [
+      {
+        "view": "Elbow True Lateral X-ray — Displaced Transverse Olecranon Fracture (Triceps Pull)",
+        "src": "/radiology/ortho-olecranon-fx-lateral-xray.webp"
+      },
+      {
+        "view": "Mayo Classification of Olecranon Fractures (Type I Undisplaced, II Displaced-Stable, III Unstable)",
+        "src": "/radiology/ortho-olecranon-mayo-classification.webp"
+      }
+    ],
+    "findings": [
+      "Film มาตรฐาน: Elbow AP + True Lateral (True Lateral สำคัญที่สุดในการวัด Articular step-off, Diastasis gap และตรวจ Ulnohumeral joint congruency) — ตรวจ Active elbow extension (Triceps extensor mechanism) และ Ulnar nerve",
+      "Mayo Classification (A = Non-comminuted, B = Comminuted): Type I = Undisplaced (< 2 mm displacement), Type II = Displaced (> 2 mm) แต่ Ulnohumeral joint ยัง Stable (Collateral ligaments ดี), Type III = Displaced + Ulnohumeral Instability (Fracture-dislocation)",
+      "Surgical Indication Cut-offs: Non-operative เฉพาะ Type I (Displacement < 2 mm และเหยียดศอกต้านแรงโน้มถ่วงได้); ส่วน Displacement ≥ 2 mm, Articular step-off ≥ 2 mm หรือ Extensor mechanism disruption → ผ่าตัด ORIF ด้วย Tension Band Wiring (Mayo IIA simple transverse) หรือ Precontoured Locking Plate (Mayo IIB/III comminuted/oblique)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (Mayo Clinic / AO)"
+  },
+  {
+    "id": "ortho-forearm-both-bone-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Forearm AP & Lateral — Including Wrist & Elbow)",
+    "diagnosis": "Forearm Fractures: Both-Bone (Radius & Ulna), Nightstick, Monteggia & Galeazzi",
+    "image": "/radiology/ortho-forearm-both-bone-fx-ap-lat-xray.webp",
+    "images": [
+      {
+        "view": "Forearm AP & Lateral — Displaced Both-Bone Fracture (Pre-op & Post-ORIF Compression Plates)",
+        "src": "/radiology/ortho-forearm-both-bone-fx-ap-lat-xray.webp"
+      },
+      {
+        "view": "Isolated Ulnar Shaft ('Nightstick') Fracture Mechanism & Radiographic Pattern",
+        "src": "/radiology/ortho-nightstick-ulna-fx-xray.webp"
+      }
+    ],
+    "findings": [
+      "Rule of Two Joints: Film Forearm AP + Lateral ต้องครอบคลุมทั้ง Wrist (DRUJ) และ Elbow (PRUJ) เสมอ เพื่อคัดกรอง Fracture-Dislocation สองชนิดที่ห้ามพลาด: (1) Monteggia = Proximal Ulna Fx + Radial Head Dislocation (PRUJ — ตรวจ Radiocapitellar line!) (2) Galeazzi = Distal-Mid Radius Fx + DRUJ Dislocation",
+      "Both-Bone Forearm Fracture ในผู้ใหญ่ (ถือเสมือน Intra-articular joint เพราะเกี่ยวข้องกับ Pronation/Supination): แทบทั้งหมดต้องผ่าตัด Anatomical ORIF ด้วย 3.5 mm Compression Plates เพื่อคืน Radial bow, Length และ Rotation (เฝ้าระวัง Compartment syndrome 6Ps เสมอ!)",
+      "Isolated Ulna ('Nightstick') Fracture Surgical Cut-offs: รักษาแบบ Conservative (Functional brace / Cast) ได้เฉพาะ Nondisplaced (< 50% translation และ < 10° angulation ใน Distal 2/3); หาก Displacement ≥ 50%, Angulation ≥ 10° หรือหักบริเวณ Proximal 1/3 → ผ่าตัด ORIF"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (AO Surgery Reference)"
+  },
+  {
+    "id": "ortho-pip-dislocation-mallet-finger-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Finger AP, Oblique & True Lateral)",
+    "diagnosis": "Hand & Digit Trauma: PIP Joint Dorsal Dislocation & Bony Mallet Finger (DIP Avulsion)",
+    "image": "/radiology/ortho-pip-dorsal-dislocation-xray.webp",
+    "images": [
+      {
+        "view": "Finger True Lateral X-ray — Dorsal PIP Joint Dislocation",
+        "src": "/radiology/ortho-pip-dorsal-dislocation-xray.webp"
+      },
+      {
+        "view": "Finger True Lateral X-ray — Bony Mallet Finger (Dorsal DIP Intra-Articular Avulsion)",
+        "src": "/radiology/ortho-mallet-finger-bony-avulsion-xray.webp"
+      }
+    ],
+    "findings": [
+      "Film มาตรฐาน: True Lateral ของนิ้วที่เป็น (ไม่ซ้อนกับนิ้วข้างเคียง!) + AP + Oblique เพื่อประเมิน % การแตกของผิวข้อ (Articular surface involvement) และ Volar/Dorsal joint subluxation",
+      "PIP Joint Dislocation Cut-offs: Simple reducible dislocation (< 30–40% volar lip involvement และข้อไม่หลุดซ้ำ) → Closed reduction + Dorsal extension-block splint / Buddy taping; Surgical Indication: Irreducible (Complex/Bayonet), Fracture > 40% articular surface หรือ Unstable joint หลังดึง",
+      "Mallet Finger (Doyle Type I–IV — Extensor tendon avulsion ที่ฐาน Distal phalanx, นิ้วตก DIP Flexion 45–60° เหยียดเองไม่ได้): ส่วนใหญ่ใส่ Mallet extension splint ตลอด 24 ชม. นาน 6–8 สัปดาห์; Surgical Indication (Extension-block K-wire pinning): Open injury, Bony fragment > 50% (หรือ > 30–50%) ของผิวข้อ, Gap > 2 mm หรือมี Volar subluxation ของ Distal phalanx!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (Green's Operative Hand Surgery)"
+  },
+  {
+    "id": "ortho-tibial-pilon-fracture-xray-ct",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Ankle AP/Lat/Mortise) + CT Ankle (Coronal/Sagittal)",
+    "diagnosis": "Tibial Pilon (Plafond) Fracture (Ruedi & Allgower Type I–III — High-Energy Axial Load)",
+    "image": "/radiology/ortho-tibial-pilon-fx-xray-ct.webp",
+    "images": [
+      {
+        "view": "CT Coronal/Sagittal & Ankle X-ray — Severely Comminuted Intra-Articular Tibial Pilon Fracture",
+        "src": "/radiology/ortho-tibial-pilon-fx-xray-ct.webp"
+      },
+      {
+        "view": "Ruedi & Allgower Classification (Type I Nondisplaced, II Displaced, III Comminuted Impaction)",
+        "src": "/radiology/ortho-tibial-pilon-ruedi-allgower.webp"
+      }
+    ],
+    "findings": [
+      "กลไกบาดเจ็บ: High-energy axial loading (ตกจากที่สูง / อุบัติเหตุจราจร) ดัน Talus กระแทกเพดานข้อเท้า (Tibial plafond) แตกละเอียด — ต้องประเมิน ATLS + Soft tissue envelope / Fracture blister / Compartment syndrome ก่อนเสมอ!",
+      "Imaging มาตรฐาน: Ankle AP + Lateral + Mortise + Tibia-Fibula full length และ **ต้องส่ง CT Ankle (หลังใส่ Spanning External Fixator)** เพื่อดูชิ้นส่วน Chaput (anterolateral), Volkmann (posterior) และ Medial malleolus + Articular impaction",
+      "Ruedi & Allgower Classification & Two-Stage Protocol: Type I = Nondisplaced intra-articular, Type II = Displaced without comminution, Type III = Severely comminuted with articular impaction — Surgical Cut-off: Articular step-off > 2 mm หรือ Axial malalignment → นิยมทำ **Two-Stage Surgery** (Stage 1: Spanning External Fixator ให้เนื้อเยื่อยุบบวมจนเกิด Wrinkle sign ~7–14 วัน → Stage 2: Definitive ORIF เพื่อลดแผลติดเชื้อ/skin necrosis ที่สูงถึง 44–70% หากผ่าทันที!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (Ruedi & Allgower / AO Trauma)"
+  },
+  {
+    "id": "ortho-ankle-sprain-mimic-fractures-xray",
+    "ward": "ORTHO",
+    "modality": "Plain X-ray (Ankle/Foot Series) + MRI",
+    "diagnosis": "Ankle Sprain Mimic Fractures: Lateral Process Talus, Anterior Process Calcaneus & Base of 5th Metatarsal (Jones)",
+    "image": "/radiology/ortho-proximal-5th-metatarsal-jones-fx-xray.webp",
+    "images": [
+      {
+        "view": "Lateral Process of Talus Fracture ('Snowboarder's Fracture' — Ankle AP & Lateral)",
+        "src": "/radiology/ortho-lateral-process-talus-fx-xray.webp"
+      },
+      {
+        "view": "Anterior Process of Calcaneus Fracture (Oblique Foot X-ray & Lateral Close-Up)",
+        "src": "/radiology/ortho-anterior-process-calcaneus-fx-xray-mri.webp"
+      },
+      {
+        "view": "Proximal 5th Metatarsal Fracture (Lawrence-Botte Zone 1 Pseudo-Jones vs Zone 2 Jones)",
+        "src": "/radiology/ortho-proximal-5th-metatarsal-jones-fx-xray.webp"
+      }
+    ],
+    "findings": [
+      "3 กระดูกหักที่พบบ่อยแต่ถูกวินิจฉัยผิดว่าเป็น 'ข้อเท้าแพลงธรรมดา' (ใช้ Ottawa Ankle & Foot Rules คัดกรองและคลำจุดกดเจ็บเฉพาะที่เสมอ!)",
+      "1. Lateral Process of Talus Fx ('Snowboarder's Fx'): กดเจ็บใต้ Lateral malleolus 1 cm เห็นชัดบน Ankle Mortise / Broden view (ส่ง CT หากสงสัย) — Cut-off ผ่าตัด: Displacement > 2 mm หรือชิ้นกระดูก > 1 cm (หากพลาดจะเกิด Subtalar arthritis เรื้อรัง)",
+      "2. Anterior Process of Calcaneus Fx: กดเจ็บหน้าและใต้ Lateral malleolus (บริเวณ Sinus tarsi / Bifurcate ligament avulsion) เห็นชัดบน **Foot Internal Oblique View** (มักมองไม่เห็นบน Lateral view ปกติ!) — ผ่าตัดเมื่อ Fragment > 25% ของ Calcaneocuboid joint หรือ Displaced > 2 mm",
+      "3. Proximal 5th Metatarsal Fx (Lawrence & Botte Zones): Zone 1 (Tuberosity avulsion / Pseudo-Jones — กินดีติดง่าย ใส่ Walking boot/Hard-sole shoe), Zone 2 (**True Jones Fx** ที่ Metaphyseal-diaphyseal junction ระดับ 4th–5th intermetatarsal joint — Watershed blood supply เสี่ยง Nonunion สูง! ต้อง NWB cast 6–8 wk หรือ Intramedullary screw ในนักกีฬา), Zone 3 (Proximal diaphyseal stress fx)"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (Ottawa Ankle Rules / AO Foot & Ankle)"
+  },
+  {
+    "id": "ped-infective-endocarditis-echo",
+    "ward": "PED",
+    "modality": "Echocardiography (TTE & TEE + Color Doppler)",
+    "diagnosis": "Infective Endocarditis (IE — Oscillating Valve Vegetation, Perivalvular Abscess & Valve Regurgitation)",
+    "image": "/radiology/ped-ie-echo-vegetation-color.webp",
+    "images": [
+      {
+        "view": "TEE/TTE & Color Doppler — Valve Vegetation, Perivalvular Abscess (A) & Severe Regurgitation",
+        "src": "/radiology/ped-ie-echo-vegetation-color.webp"
+      },
+      {
+        "view": "TEE Sequence (A–C) — Large Mobile Vegetation Prolapsing Across Prosthetic Mitral Valve",
+        "src": "/radiology/ped-ie-echo-mobile-vegetation.webp"
+      }
+    ],
+    "findings": [
+      "Modified Duke / ESC 2023 Major Imaging Criteria บน Echocardiography (ทำ TTE เป็นอันดับแรก และต่อ TEE หาก TTE ไม่ชัด, เป็น Prosthetic valve หรือสงสัย Complication): (1) Oscillating intracardiac mass (Vegetation) บนลิ้นหัวใจ/โครงสร้างรองรับ/ทางไหลของ Regurgitant jet (2) Perivalvular Abscess / Pseudoaneurysm / Fistula (3) Valve perforation / New partial dehiscence ของ Prosthetic valve",
+      "Color Doppler: ประเมินความรุนแรงของ Acute valvular regurgitation (AR/MR) หรือ Perforation jet ซึ่งเป็นสาเหตุหลักของ Refractory heart failure",
+      "Early Surgery Indication Cut-offs (ESC 2023 / AHA): (1) Heart failure จาก Severe acute AR/MR หรือ Valve obstruction (2) Uncontrolled infection (Abscess, Pseudoaneurysm, Fistula, Persistent bacteremia > 5–7 วัน, Fungal IE) (3) ป้องกัน Embolism: Vegetation ขนาด > 10 mm หลังเกิด Embolic event ≥ 1 ครั้ง หรือ Vegetation > 10 mm ร่วมกับ Severe valve stenosis/regurgitation (หรือ > 15 mm ใน Isolated large vegetation)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (ESC 2023 IE Guidelines)"
+  },
+  {
+    "id": "ped-pericardial-effusion-tamponade-cxr-ekg-echo",
+    "ward": "PED",
+    "modality": "CXR + 12-Lead EKG + Echocardiography",
+    "diagnosis": "Pericardial Effusion & Cardiac Tamponade (Water-Bottle Heart, Electrical Alternans & RA/RV Diastolic Collapse)",
+    "image": "/radiology/ped-pericardial-effusion-water-bottle-cxr.webp",
+    "images": [
+      {
+        "view": "CXR PA — Massive Pericardial Effusion ('Water-Bottle' / 'Pear-Shaped' Cardiomegaly)",
+        "src": "/radiology/ped-pericardial-effusion-water-bottle-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — Low-Voltage QRS & Classic Electrical Alternans (Swinging Heart)",
+        "src": "/radiology/ped-tamponade-ekg-low-voltage-alternans.webp"
+      },
+      {
+        "view": "Subcostal & Apical 4-Chamber Echo — Large Pericardial Effusion + RA/RV Diastolic Collapse",
+        "src": "/radiology/ped-tamponade-echo-ra-rv-collapse.webp"
+      }
+    ],
+    "findings": [
+      "CXR: เงาหัวใจโตกลมคล้ายขวดน้ำ ('Water-bottle' หรือ 'Pear-shaped' heart) ขอบเรียบชัดเจน ร่วมกับเส้นเลือดปอดมักปกติ (ใน Pericardial effusion ขนาดใหญ่สะสมช้า; หากเกิดเฉียบพลัน CXR อาจดูขนาดหัวใจปกติได้!)",
+      "12-Lead EKG: Low-voltage QRS complexes (Limb leads < 5 mm หรือ Precordial < 10 mm) และ **Electrical Alternans** (ความสูงของ QRS สลับสูง-ต่ำจังหวะเว้นจังหวะ เกิดจากหัวใจแกว่งไปมาในถุงน้ำ) — ร่วมกับตรวจร่างกาย Pulsus paradoxus (SBP ลดลง > 10 mmHg ช่วงหายใจเข้า) และ Beck's Triad",
+      "Echocardiography (Gold Standard สำหรับ Tamponade): พบ Echo-free space รอบหัวใจขนาดใหญ่ (> 20 mm = Large effusion), **Late-diastolic Right Atrial (RA) collapse** (ไวที่สุด), **Early-diastolic Right Ventricular (RV) free wall collapse** (จำเพาะที่สุด), Dilated IVC without respiratory collapse (> 50%) และ Mitral inflow respiratory variation > 25% → Indication ทำ Urgent Echo-guided Pericardiocentesis!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (ESC Pericardial Guidelines)"
   }
 ]

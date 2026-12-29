@@ -119,15 +119,26 @@
   {
     "id": "ped-tof-boot-heart-cxr",
     "ward": "PED",
-    "modality": "CXR (PA Upright)",
+    "modality": "CXR + 12-Lead EKG (Pediatric Cardiology)",
     "diagnosis": "Tetralogy of Fallot (TOF — \"Boot-Shaped Heart\")",
     "image": "/radiology/ped-tof-boot-heart-cxr.webp",
     "findings": [
       "Boot-shaped heart (Coeur en sabot): ปลายหัวใจยกเชิดขึ้น (Upturned cardiac apex) จาก Right ventricular hypertrophy (RVH)",
       "Concave main pulmonary artery segment (เว้าเข้าที่ขอบหัวใจซ้ายบน) จาก Pulmonary stenosis / hypoplasia",
-      "Decreased pulmonary vascularity (ปอดดำโปร่งกว่าปกติ) และอาจพบ Right-sided aortic arch ร่วมด้วย (~25%)"
+      "Decreased pulmonary vascularity (ปอดดำโปร่งกว่าปกติ) และอาจพบ Right-sided aortic arch ร่วมด้วย (~25%)",
+      "12-Lead EKG Hallmark ใน Tetralogy of Fallot: Right Axis Deviation (RAD — Lead I ลบ, aVF บวก), Right Atrial Enlargement (Peaked P waves > 2.5 mm ใน Lead II/V1) และ Right Ventricular Hypertrophy (Tall R wave ใน V1/V3R/V4R + Deep S ใน V6)"
     ],
-    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf"
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf",
+    "images": [
+      {
+        "view": "CXR PA — Classic 'Boot-Shaped' Heart (Coeur en Sabot), Concave MPA & Decreased PVM",
+        "src": "/radiology/ped-tof-boot-heart-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — Right Axis Deviation (RAD), Right Atrial Enlargement (RAE) & RVH",
+        "src": "/radiology/ped-tof-ekg-rad-rvh.webp"
+      }
+    ]
   },
   {
     "id": "neonate-rds-cxr",
@@ -770,15 +781,30 @@
   {
     "id": "ped-tga-egg-on-string-cxr",
     "ward": "PED",
-    "modality": "CXR (AP Supine)",
+    "modality": "CXR + 12-Lead EKG (Neonatal/Pediatric Cardiology)",
     "diagnosis": "Simple d-Transposition of Great Arteries (d-TGA — 'Egg-on-a-String' Sign)",
     "image": "/radiology/ped-tga-egg-on-string-cxr.webp",
     "findings": [
       "'Egg-on-a-String' / 'Egg-on-Side' Heart: เงาหัวใจโตลักษณะคล้ายไข่วางตะแคง ร่วมกับ Narrow Superior Mediastinum ('Narrow waist' จากการที่ Aorta และ Pulmonary artery เรียงซ้อนกันแนวหน้า-หลัง + ภาวะ Thymic involution)",
       "Increased Pulmonary Vascular Markings (↑ PVM) ร่วมกับ Cardiomegaly (ต่างจาก TOF ที่เงาหัวใจปกติ/Boot-shaped และ ↓ PVM!)",
-      "อาการคลินิก: เขียวรุนแรงตั้งแต่แรกเกิด (Ductal-dependent for mixing!), อาจพบ Reverse differential cyanosis (SpO2 เท้า > มือขวา) → ให้ PGE1 infusion เปิด PDA + เตรียม Balloon Atrial Septostomy (Rashkind) และ Arterial Switch Operation!"
+      "อาการคลินิก: เขียวรุนแรงตั้งแต่แรกเกิด (Ductal-dependent for mixing!), อาจพบ Reverse differential cyanosis (SpO2 เท้า > มือขวา) → ให้ PGE1 infusion เปิด PDA + เตรียม Balloon Atrial Septostomy (Rashkind) และ Arterial Switch Operation!",
+      "Clinical & EKG Clue: ใน d-TGA with Intact IVS พบ Reverse differential cyanosis ได้หากมี PPHN/CoA (Preductal SpO2 ต่ำกว่า Postductal SpO2!), 12-Lead EKG แสดง RAD (ปกติตามวัยแรกเกิด) และ RVH — Management ฉุกเฉิน: **PGE1 infusion STAT + Balloon Atrial Septostomy (Rashkind procedure)** ก่อนผ่าตัด Arterial Switch Operation!"
     ],
-    "source_note": "Y4/PED/LECTURE/CVS/-Common Cyanotic Congenital Heart Disease.pdf (p.49)"
+    "source_note": "Y4/PED/LECTURE/CVS/-Common Cyanotic Congenital Heart Disease.pdf (p.49)",
+    "images": [
+      {
+        "view": "CXR — Classic 'Egg-on-a-String' Silhouette & Increased Pulmonary Vascularity",
+        "src": "/radiology/ped-tga-egg-on-string-cxr.webp"
+      },
+      {
+        "view": "CXR Comparison — 'Egg-on-Side' Heart with Narrow Superior Mediastinal Waist & ↑ PVM",
+        "src": "/radiology/ped-tga-egg-on-side-comparison-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — Right Axis Deviation (Normal for Newborn) & RV Dominance/RVH",
+        "src": "/radiology/ped-tga-ekg-rad-rvh.webp"
+      }
+    ]
   },
   {
     "id": "ped-tapvr-snowman-cxr",
@@ -3756,5 +3782,168 @@
       "Chest CT & Skeletal Survey: พบ Primary lung mass (Adenocarcinoma: **CK7+, CK20−, TTF-1+, Napsin A+**) ร่วมกับ Pathologic mediastinal lymphadenopathy (Short axis > 10 mm) และ Osteolytic bone metastases (มักพบร่วมกับ Hypercalcemia of malignancy — PTHrP หรือ Bone osteolysis → รักษาด้วย IV NSS + Bisphosphonate/Denosumab และ Indwelling Pleural Catheter / Pleurodesis)"
     ],
     "source_note": "Y4/MED/ELECTIVE MED CHEST/Subspecialty round-CA lung Goody.pdf.pdf (AJCC 8th/9th Ed / NCCN NSCLC)"
+  },
+  {
+    "id": "neonate-tricuspid-atresia-cxr-ekg",
+    "ward": "NEONATE",
+    "modality": "CXR + 12-Lead EKG (Neonatal CCHD)",
+    "diagnosis": "Tricuspid Atresia (TA — Decreased PVM CXR & Pathognomonic Left Superior QRS Axis / LVH EKG)",
+    "image": "/radiology/neo-tricuspid-atresia-cxr.webp",
+    "images": [
+      {
+        "view": "Neonatal CXR — Decreased Pulmonary Vascular Markings & Straight Right Heart Border (Hypoplastic RV)",
+        "src": "/radiology/neo-tricuspid-atresia-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — Pathognomonic Left Superior QRS Axis Deviation (LAD) + RAE + LVH",
+        "src": "/radiology/neo-tricuspid-atresia-ekg-lad.webp"
+      }
+    ],
+    "findings": [
+      "CXR: หัวใจขนาดปกติหรือโตเล็กน้อย, ปอดดำชัดเจน (**Decreased pulmonary vascularity** ในกลุ่มที่มี Pulmonary stenosis/Small VSD — พบบ่อยสุด), ขอบหัวใจขวาตรงจาก Hypoplastic RV และ Concave MPA segment",
+      "12-Lead EKG (**Pathognomonic Board/Ward Clue!**): **Tricuspid Atresia เป็นโรคหัวใจพิการแต่กำเนิดชนิดเขียวที่พบบ่อยเพียงชนิดเดียวที่ EKG แสดง Left Axis Deviation (LAD / Left Superior Axis: Lead I บวก, aVF ลบ) ร่วมกับ LVH และ RAE!** (ในทารกแรกเกิดปกติจะต้องมี RAD/RV dominance)",
+      "Management: เป็น Ductal-dependent pulmonary blood flow → ให้ **PGE1 (Prostaglandin E1)** เปิด PDA ทันที + Balloon Atrial Septostomy หาก PFO/ASD เล็ก → ผ่าตัดเป็นระยะ (MBT shunt → Bidirectional Glenn → Fontan operation)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-Common Cyanotic Congenital Heart Disease for medical student (Revised June 2025).pdf"
+  },
+  {
+    "id": "neonate-pulmonary-atresia-ivs-cxr-ekg",
+    "ward": "NEONATE",
+    "modality": "CXR + 12-Lead EKG (Neonatal CCHD)",
+    "diagnosis": "Pulmonary Atresia with Intact Interventricular Septum (PA-IVS — Massive RA Cardiomegaly & LAD for Age)",
+    "image": "/radiology/neo-pa-ivs-cardiomegaly-cxr.webp",
+    "images": [
+      {
+        "view": "Neonatal AP CXR — Severe Cardiomegaly (Massive RA Enlargement) & Oligemic Lungs (↓ PVM)",
+        "src": "/radiology/neo-pa-ivs-cardiomegaly-cxr.webp"
+      },
+      {
+        "view": "12-Lead EKG — Left Axis Deviation for Newborn Age & Diminished RV Forces (RV Hypoplasia)",
+        "src": "/radiology/neo-pa-ivs-ekg-lad.webp"
+      }
+    ],
+    "findings": [
+      "CXR: **Severe cardiomegaly (Box-shaped / Huge right atrial enlargement)** จาก Severe tricuspid regurgitation + Restricted PFO ร่วมกับ **Decreased pulmonary vascularity (Oligemic dark lung fields)** และ Concave main pulmonary artery segment",
+      "12-Lead EKG: **Left Axis Deviation for age (LAD)** หรือ Normal adult axis (ผิดปกติในทารกแรกเกิดที่ควรเป็น RAD!), RAE (Tall peaked P wave) และ **Diminished RV forces / LV predominance** (บ่งชี้ RV hypoplasia — แยกจาก Tricuspid atresia ด้วย Echocardiography!)",
+      "Emergency Management: Ductal-dependent pulmonary blood flow → **เริ่ม PGE1 infusion STAT** เพื่อคง PDA เปิดเลี้ยงปอด และประเมิน RV-dependent coronary circulation (Sinusoids) ก่อนเลือกผ่าตัด (RV-to-PA connection / MBT shunt)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-Common Cyanotic Congenital Heart Disease for medical student (Revised June 2025).pdf"
+  },
+  {
+    "id": "neonate-obstructed-tapvr-whiteout-cxr",
+    "ward": "NEONATE",
+    "modality": "Neonatal CXR + Anatomy Diagram (CCHD Emergency)",
+    "diagnosis": "Obstructed Total Anomalous Pulmonary Venous Return (Infracardiac TAPVR — 'White-Out Lung' with Normal Heart Size)",
+    "image": "/radiology/neo-obstructed-tapvr-whiteout-cxr.webp",
+    "images": [
+      {
+        "view": "Neonatal CXR — Obstructed TAPVR ('White-Out' Severe Pulmonary Venous Edema + Normal-Sized Heart)",
+        "src": "/radiology/neo-obstructed-tapvr-whiteout-cxr.webp"
+      },
+      {
+        "view": "TAPVR Anatomical Types — Supracardiac ('Snowman'), Cardiac (Coronary Sinus) & Infracardiac (Most Obstructed!)",
+        "src": "/radiology/neo-tapvr-types-diagram.webp"
+      }
+    ],
+    "findings": [
+      "CXR Classic Trap (แยกจาก Severe RDS / GBS Pneumonia ให้ได้!): พบ **Diffuse bilateral reticular/ground-glass 'White-out' pulmonary edema (Severe pulmonary venous congestion)** ร่วมกับ **ขนาดหัวใจปกติ (Normal-sized heart — ไม่โต!)** — มักเกิดใน **Infracardiac TAPVR** ที่หลอดเลือดดำปอดลงใต้กะบังลมเข้า Portal vein/IVC และถูกกดตีบ!",
+      "ความแตกต่างจาก Unobstructed Supracardiac TAPVR: แบบไม่อุดกั้นจะเห็น 'Snowman / Figure-of-8' sign ในเด็กโตกว่า; แต่ **Obstructed TAPVR ในทารกแรกเกิดจะเขียวรุนแรง หอบหนัก และทรุดลงเร็วภายใน 24–48 ชม. หลังเกิด!**",
+      "Critical Emergency Caution: **เป็น CCHD ชนิดเดียวที่เป็น TRUE SURGICAL EMERGENCY และ PGE1 อาจทำให้อาการปอดบวมน้ำแย่ลงได้!** (เพราะเพิ่มเลือดเข้าปอดทั้งที่ทางออกอุดกั้น!) — ต้องรีบทำ Echocardiography ยืนยันและส่งผ่าตัดแก้ไขฉุกเฉินทันที"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-Common Cyanotic Congenital Heart Disease for medical student (Revised June 2025).pdf"
+  },
+  {
+    "id": "ped-cerebral-edema-types-ct",
+    "ward": "PED",
+    "modality": "Non-Contrast / Contrast CT Brain (3 Classic Cerebral Edema Patterns)",
+    "diagnosis": "Cerebral Edema Patterns on Brain CT: Vasogenic, Interstitial (Transependymal) & Cytotoxic Edema",
+    "image": "/radiology/ped-cerebral-edema-vasogenic-ct.webp",
+    "images": [
+      {
+        "view": "Vasogenic Edema — Finger-Like White Matter Hypodensity Sparing Gray Matter (Tumor / Abscess)",
+        "src": "/radiology/ped-cerebral-edema-vasogenic-ct.webp"
+      },
+      {
+        "view": "Interstitial (Transependymal) Edema — Smooth Periventricular Hypodensity + Ventriculomegaly (Hydrocephalus)",
+        "src": "/radiology/ped-cerebral-edema-interstitial-ct.webp"
+      },
+      {
+        "view": "Cytotoxic Edema — Loss of Gray-White Matter Differentiation & Sulcal Effacement (Acute Ischemia / Hypoxia)",
+        "src": "/radiology/ped-cerebral-edema-cytotoxic-ct.webp"
+      }
+    ],
+    "findings": [
+      "1. **Vasogenic Edema** (Blood-Brain Barrier disruption — พบใน Brain tumor, Brain abscess, Lymphoma): เห็น Hypodensity รูปนิ้วมือ (**'Finger-like' white matter edema**) แทรกเฉพาะ White matter โดย **เว้น Gray matter cortex ไว้** และมักดันเกิด Midline shift → ตอบสนองดีต่อ **IV Dexamethasone!**",
+      "2. **Interstitial / Transependymal Edema** (CSF รั่วซึมข้ามผนัง Ventricle จาก Acute Obstructive Hydrocephalus): เห็น Ventriculomegaly (Evans index > 0.30, Temporal horns โต) ร่วมกับแถบมืดเรียบรอบมุมโพรงสมอง (**Periventricular hypodensity / Transependymal CSF seepage**) → รักษาด้วยการระบาย CSF (**EVD / VP shunt**)",
+      "3. **Cytotoxic Edema** (Na+/K+-ATPase failure เซลล์สมองบวม — พบใน Acute ischemic stroke, Hypoxic-ischemic injury, Severe TBI): เห็น **Loss of Gray-White Matter differentiation**, Effaced cerebral sulci และ Compressed basal cisterns → ลด ICP ด้วย Head elevation 30°, **3% Hypertonic Saline (3–5 mL/kg)** หรือ **Mannitol (0.5–1 g/kg)** (ไม่ตอบสนองต่อ Steroids!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-coma and increase ICP นสพ.pdf (Nelson Pediatrics / KCMH MDCU)"
+  },
+  {
+    "id": "ped-brain-herniation-syndromes-mri",
+    "ward": "PED",
+    "modality": "Brain MRI (Axial T2 & Sagittal T1 — Brain Herniation Syndromes)",
+    "diagnosis": "Brain Herniation Syndromes: Uncal (Transtentorial), Subfalcine (Cingulate) & Tonsillar Herniation",
+    "image": "/radiology/ped-uncal-herniation-mri.webp",
+    "images": [
+      {
+        "view": "Uncal (Transtentorial) Herniation — Medial Temporal Uncus Compressing Midbrain & CN III (Axial T2 MRI)",
+        "src": "/radiology/ped-uncal-herniation-mri.webp"
+      },
+      {
+        "view": "Subfalcine (Cingulate) Herniation — Midline Shift Under Falx Cerebri (Axial T2 MRI)",
+        "src": "/radiology/ped-subfalcine-herniation-mri.webp"
+      },
+      {
+        "view": "Tonsillar Herniation — Cerebellar Tonsils Descending Below Foramen Magnum (Sagittal T1 MRI)",
+        "src": "/radiology/ped-tonsillar-herniation-mri.webp"
+      },
+      {
+        "view": "Anatomical Overview — 5 Brain Herniation Pathways (Subfalcine, Uncal, Central, Transcalvarial, Tonsillar)",
+        "src": "/radiology/ped-brain-herniation-types-diagram.webp"
+      }
+    ],
+    "findings": [
+      "1. **Uncal (Transtentorial) Herniation**: Medial temporal lobe (Uncus) ถูกดันลงสู่ Suprasellar cistern กด Midbrain และ CN III → **Ipsilateral blown fixed dilated pupil (CN III palsy)** + Contralateral hemiparesis (หรือ Ipsilateral hemiparesis จาก Kernohan's notch false localizing sign) + Compression ของ PCA (Occipital infarct)",
+      "2. **Subfalcine (Cingulate) Herniation** (พบบ่อยที่สุด!): Cingulate gyrus เลื่อนลอดใต้ Falx cerebri — **Cut-off Midline shift ≥ 5 mm** สัมพันธ์กับภาวะสมองบวมรุนแรง/ข้อบ่งชี้ผ่าตัดลดความดัน; อาจกด Anterior Cerebral Artery (ACA) ทำให้ **Contralateral leg weakness**",
+      "3. **Tonsillar Herniation** (ห้ามทำ Lumbar Puncture เมื่อสงสัย Increased ICP / Posterior fossa mass!!): Cerebellar tonsils เลื่อนลงต่ำกว่า **Foramen magnum (> 5 mm)** กด Medulla oblongata → เกิด **Cushing's Triad** (Hypertension + Bradycardia + Irregular respiration) และ **Sudden Cardiopulmonary Arrest!**"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-coma and increase ICP นสพ.pdf (Nelson Pediatrics / KCMH MDCU)"
+  },
+  {
+    "id": "ped-posterior-fossa-tumor-hydrocephalus-mri-ct",
+    "ward": "PED",
+    "modality": "Brain MRI (Sagittal T1) + CT Brain",
+    "diagnosis": "Pediatric Posterior Fossa Brain Tumor & Acute Obstructive Hydrocephalus (Increased ICP Triad)",
+    "image": "/radiology/ped-posterior-fossa-tumor-mri.webp",
+    "images": [
+      {
+        "view": "Sagittal Brain MRI — Pediatric Posterior Fossa Tumor Compressing 4th Ventricle + Upstream Hydrocephalus",
+        "src": "/radiology/ped-posterior-fossa-tumor-mri.webp"
+      },
+      {
+        "view": "CT/MRI Comparison of Acute Increased ICP Causes — Brain Tumor, Hydrocephalus & Intracranial Hemorrhage",
+        "src": "/radiology/ped-increased-icp-tumor-hydrocephalus-ich-ct.webp"
+      }
+    ],
+    "findings": [
+      "อาการเตือนสำคัญในเด็ก (Neurological Vomiting): **Early-morning projectile vomiting (อาเจียนพุ่งตอนเช้าโดยไม่คลื่นไส้)**, ปวดศีรษะท้ายทอยเป็นมากขึ้น, เดินเซ (Cerebellar ataxia), มองเห็นภาพซ้อน (**CN VI palsy — False localizing sign**), Papilledema และในทารกพบ **Rapid head growth / Bulging anterior fontanelle / Setting-sun eyes**",
+      "MRI Posterior Fossa Tumor (พบบ่อยสุดในเด็ก: **Medulloblastoma** [Midline 4th ventricle, DWI restricted], **Pilocytic Astrocytoma** [Cyst + enhancing mural nodule], Ependymoma, Brainstem glioma): ก้อนกดเบียด 4th ventricle จนเกิด **Acute Obstructive Hydrocephalus** (Lateral & 3rd ventricles โตชัดเจน)",
+      "Critical Safety Rule: **ห้ามทำ Lumbar Puncture (LP) ก่อนทำ CT/MRI Brain** หากมี Red flags ของ Increased ICP หรือ Posterior fossa signs เพราะจะกระตุ้น Tonsillar herniation ทันที! → Consult Pediatric Neurosurgery + พิจารณา EVD / IV Dexamethasone"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/vomiting beyond the gut_neurological aspect.ppt.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "ped-papilledema-retinal-hemorrhage-fundus",
+    "ward": "PED",
+    "modality": "Fundoscopy / Ophthalmoscopic Retinal Imaging",
+    "diagnosis": "Optic Fundi in Increased ICP & Pediatric Head Trauma: Normal Disc vs Papilledema vs Retinal Hemorrhage",
+    "image": "/radiology/ped-papilledema-retinal-hemorrhage-fundus.webp",
+    "findings": [
+      "1. **Normal Optic Disc**: ขอบจานประสาทตาคมชัด (Sharp disc margins), สีชมพูอมเหลืองสม่ำเสมอ, มี Physiological cup ชัดเจน และเห็น Spontaneous venous pulsations (SVP)",
+      "2. **Papilledema** (Bilateral optic disc swelling จาก Increased ICP — ข้อห้ามทำ LP ก่อน CT Brain!): ขอบจานประสาทตาเบลอยกนูน (**Blurred/elevated disc margins**), Disc hyperemia, หลอดเลือดดำคั่งโป่งพอง (Engorged tortuous veins), หายไปของ SVP และอาจพบ Peripapillary flame-shaped hemorrhages",
+      "3. **Multilayered Retinal Hemorrhages** (Extensive flame/blot/preretinal hemorrhages กระจายถึงขอบจอประสาทตาในทารก/เด็กเล็ก): เป็นสัญญาณจำเพาะสูงของ **Abusive Head Trauma (Shaken Baby Syndrome)** — ต้องส่ง CT/MRI Brain (หา Subdural hematoma หลายระยะ), Skeletal Survey X-ray (หา Metaphyseal corner/posterior rib fractures) และแจ้งทีมคุ้มครองเด็กทันที!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-coma and increase ICP นสพ.pdf (AAP / Nelson Pediatrics)"
   }
 ]

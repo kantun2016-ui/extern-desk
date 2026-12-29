@@ -167,8 +167,20 @@
     ],
     "figures": [
       {
+        "src": "/procedures/mrp-anesthesia-routes.webp",
+        "caption": "ขั้นตอนที่ 1 — ประเมินการระงับปวด/ดมยาสลบ: พิจารณา IV sedation, GA with ETT หรือ Regional anesthesia (Spinal/Epidural) ตาม Hemodynamic stability พร้อมให้ Prophylactic IV Antibiotics (เช่น Ampicillin 2 g หรือ Cefazolin 1 g + Metronidazole 500 mg)"
+      },
+      {
+        "src": "/procedures/mrp-instruments-long-gloves.webp",
+        "caption": "ขั้นตอนที่ 2 — เตรียมอุปกรณ์ปราศจากเชื้อ: สายสวนปัสสาวะ (Intermittent catheter เพื่อทำให้กระเพาะปัสสาวะว่าง), ถุงมือยาวปราศจากเชื้อ (Long-cuff sterile gloves ถึงข้อศอก) และ Sterile set"
+      },
+      {
+        "src": "/procedures/mrp-intrauterine-hand-approach.webp",
+        "caption": "ขั้นตอนที่ 3 — การสอดมือเข้าโพรงมดลูก: ทำมือรูปกรวย (Cone-shaped hand) สอดผ่านปากมดลูกตามแนวสายสะดือเข้าไปจนพบขอบรก ขณะที่มืออีกข้างจับตรึงยอดมดลูก (Fundus) ทางหน้าท้องตลอดเวลา"
+      },
+      {
         "src": "/procedures/mrp-cleavage-plane.webp",
-        "caption": "เทคนิค Manual Removal of Placenta (ล้วงรก): มือข้างนอกจับประคองยอดมดลูก (Uterine fundus) ทางหน้าท้องให้มั่นคงเพื่อป้องกันมดลูกปลิ้น/ทะลุ ส่วนมือข้างในใส่ถุงมือยาวสอดตามสายสะดือขึ้นไปหาขอบรก แล้วใช้สันมือ (Ulnar edge) ค่อยๆ เลาะตามแนว Cleavage plane ระหว่างรกกับผนังมดลูกจนหลุดครบทั้งก้อน"
+        "caption": "ขั้นตอนที่ 4 — การเลาะแยกแนวรก (Cleavage Plane): ใช้สันมือด้านนิ้วก้อย (Ulnar edge) ค่อย ๆ เลาะแยกตามแนว Cleavage plane ระหว่างรกกับผนังมดลูกจนหลุดครบทั้งก้อน (ห้ามดึงกระชาก!) จากนั้นตรวจโพรงมดลูกซ้ำ นวดมดลูก ให้ Oxytocin และตรวจรกให้ครบทุก Cotyledon"
       }
     ]
   },
@@ -197,12 +209,20 @@
     ],
     "figures": [
       {
-        "src": "/procedures/arm-amnihook-technique.webp",
-        "caption": "เทคนิคการเจาะถุงน้ำคร่ำ (Amniotomy / ARM): สอดนิ้วชี้และนิ้วกลางตรวจภายในให้แน่ใจว่าศีรษะทารก Engagement แล้วและไม่มีสายสะดือย้อย (Funic presentation) แล้วสอด Amnihook แนบระหว่างนิ้วมือทั้งสองเกี่ยวเปิดถุงน้ำคร่ำอย่างนุ่มนวล จากนั้นคาไว้ให้น้ำคร่ำไหลช้าๆ พร้อมฟัง FHR ทันที"
+        "src": "/procedures/arm-instruments-amnihook-allis.webp",
+        "caption": "ขั้นตอนที่ 1 — เตรียมเครื่องมือเจาะถุงน้ำคร่ำ: Bedpan, Amniotic hook (Amnihook) หรือ Allis tissue forceps ชนิดปราศจากเชื้อ (ความยาว ~15–20 ซม.)"
+      },
+      {
+        "src": "/procedures/arm-prep-cath-monitor-sterile.webp",
+        "caption": "ขั้นตอนที่ 2 — เตรียมผู้คลอดและการเฝ้าระวัง: สวนปัสสาวะ (Intermittent catheter), ติดเครื่อง EFM/CTG เฝ้าฟัง FHR และ UC ก่อน-หลังเจาะ พร้อม Sterile set + น้ำยาฆ่าเชื้อ Chlorhexidine"
       },
       {
         "src": "/procedures/arm-cord-prolapse-types.webp",
-        "caption": "ข้อห้ามและภาวะแทรกซ้อนที่ต้องคัดกรองก่อน-หลัง ARM: แยก Occult cord prolapse, Funic presentation (คลำพบสายสะดือเต้นใต้ถุงน้ำ = ห้ามเจาะ!) และ Overt cord prolapse (Emergency! ดันส่วนนำขึ้น + เตรียม Emergency C-section STAT)"
+        "caption": "ขั้นตอนที่ 3 — ตรวจภายในคัดกรองข้อห้ามก่อนเจาะ: แยก Occult cord prolapse, Funic presentation (คลำพบสายสะดือเต้นใต้ถุงน้ำ = ห้ามเจาะเด็ดขาด!) และ Overt cord prolapse (Emergency! ดันส่วนนำขึ้น + Emergency C-section STAT)"
+      },
+      {
+        "src": "/procedures/arm-amnihook-technique.webp",
+        "caption": "ขั้นตอนที่ 4 — เทคนิคเจาะถุงน้ำคร่ำ (Amniotomy): มั่นใจว่าศีรษะทารก Engaged แล้ว สอด Amnihook แนบระหว่างนิ้วชี้-นิ้วกลางเกี่ยวเปิดถุงน้ำคร่ำอย่างนุ่มนวล คานิ้วชะลอให้น้ำคร่ำไหลช้า ๆ สังเกตสีน้ำคร่ำ และฟัง FHR ทันที"
       }
     ]
   },

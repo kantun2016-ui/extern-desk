@@ -2748,5 +2748,193 @@
       "CT Neck & Upper Chest (Non-contrast หรือระวัง Iodinated contrast หากสงสัย Differentiated thyroid cancer เพราะจะรบกวน RAI ablation 1–3 เดือน): ใช้ประเมิน Retrosternal / Substernal goiter extension, Tracheal compression/deviation (Narrowing > 30–50% หรือมีอาการ Stridor/Dyspnea เป็น Indication ผ่าตัด Thyroidectomy) และ Cervical lymphadenopathy"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Thyroid and Parathyroid glands_68.pdf (ATA Guidelines / KCMH MDCU)"
+  },
+  {
+    "id": "med-hcm-echo-doppler-patterns",
+    "ward": "MED",
+    "modality": "Echocardiography (TTE + M-Mode + Doppler)",
+    "diagnosis": "Hypertrophic Cardiomyopathy (HCM — Asymmetric Septal Hypertrophy, SAM, Dagger-Shaped LVOT Obstruction)",
+    "image": "/radiology/med-hcm-echo-sam-dagger-apical.webp",
+    "images": [
+      {
+        "view": "TTE & M-Mode — Asymmetric LVH, SAM, Dagger-Shaped CW Doppler & Apical Aneurysm",
+        "src": "/radiology/med-hcm-echo-sam-dagger-apical.webp"
+      },
+      {
+        "view": "M-Mode Aortic Valve Mid-Systolic Notching & Echocardiographic BBM Sign",
+        "src": "/radiology/med-hcm-echo-av-notching-bbm.webp"
+      },
+      {
+        "view": "Color Doppler Turbulent LVOT Flow & Obstructive Physiology Breakdown (70%)",
+        "src": "/radiology/med-hcm-echo-lvoto-color-doppler.webp"
+      }
+    ],
+    "findings": [
+      "Diagnostic Cut-off (ACC/AHA 2024 & ESC 2023): Maximal end-diastolic LV wall thickness ≥ 15 mm ใน ≥ 1 segment (หรือ ≥ 13 mm หากมีประวัติครอบครัว HCM หรือผลยีนบวก) โดยไม่มีภาวะโหลดหัวใจอื่นอธิบายได้ (เช่น HTN / AS)",
+      "Systolic Anterior Motion (SAM) ของ Anterior mitral leaflet บน 2D/M-mode ร่วมกับ Eccentric posterior-directed MR และ Mid-systolic notching ของ Aortic valve (เกิดจากการอุดกั้นชั่วคราวกลางช่วงบีบตัว)",
+      "Continuous-Wave (CW) Doppler: พบลักษณะ 'Dagger-shaped' late-peaking velocity profile — Cut-off LVOT Obstruction (LVOTO): Peak gradient ≥ 30 mmHg (Resting หรือหลังกระตุ้นด้วย Valsalva/Exercise), และหาก ≥ 50 mmHg ร่วมกับอาการ NYHA III–IV แม้ได้ GDMT (Beta-blocker / Verapamil / Mavacamten) → พิจารณา Septal Reduction Therapy (Surgical myectomy หรือ Alcohol septal ablation)",
+      "Apical HCM & High SCD Risk Markers: พบ Spade-like LV cavity, Deep giant negative T waves (> 10 mm ใน precordial leads) และหากพบ Apical aneurysm หรือ Maximal LV wall thickness ≥ 30 mm หรือ LGE ≥ 15% บน Cardiac MRI → ความเสี่ยง Sudden Cardiac Death สูง ต้องพิจารณาใส่ ICD"
+    ],
+    "source_note": "Y5/TheHeart/HCM.pdf (ACC/AHA 2024 & ESC 2023 Guidelines / KCMH MDCU)"
+  },
+  {
+    "id": "med-coronary-angiography-basic-views",
+    "ward": "MED",
+    "modality": "Coronary Angiography (Fluoroscopy / DSA)",
+    "diagnosis": "Basic Coronary Angiography Projections (LCA RAO/LAO Caudal-Spider/Cranial & RCA Views)",
+    "image": "/radiology/med-cag-lca-rao-caudal.webp",
+    "images": [
+      {
+        "view": "LCA — RAO Caudal (LM, Proximal LAD & LCx / OM Branches)",
+        "src": "/radiology/med-cag-lca-rao-caudal.webp"
+      },
+      {
+        "view": "LCA — LAO Caudal 'Spider View' (Left Main Bifurcation, Proximal LAD & LCx)",
+        "src": "/radiology/med-cag-lca-lao-caudal-spider.webp"
+      },
+      {
+        "view": "LCA — LAO Cranial (Mid-Distal LAD, Septal Perforators & Diagonal Branches)",
+        "src": "/radiology/med-cag-lca-lao-cranial.webp"
+      },
+      {
+        "view": "RCA — LAO Straight ('C-Shaped' Prox-Mid RCA) & AP/LAO Cranial (Crux, PDA & PLVB)",
+        "src": "/radiology/med-cag-rca-lao-straight-cranial.webp"
+      }
+    ],
+    "findings": [
+      "วิธีแยก LAD vs LCx บนภาพ Angiogram: LAD วิ่งตรงไปยัง Apex ของหัวใจและให้แขนง Septal perforators (SPs) พุ่งตั้งฉากเข้าสู่ผนังกั้นห้องหัวใจ + Diagonal branches (Diag) ส่วน LCx วิ่งตามร่อง AV groove และให้แขนง Obtuse Marginal (OM)",
+      "LCA Projections สำคัญ: (1) RAO Caudal: เปิดดู Left Main (LM), Proximal LAD และ LCx/OM ชัดที่สุด (2) LAO Caudal ('Spider view'): ดีที่สุดสำหรับดู LM bifurcation และ Ostial LAD/LCx (3) LAO Cranial / AP Cranial: กาง Mid-Distal LAD และแยก Diagonals ออกจาก Septals",
+      "RCA Projections สำคัญ: (1) LAO Straight: เห็น RCA เป็นรูปตัว 'C' ชัดเจนตั้งแต่ Ostium, Conus, Prox-Mid RCA จนถึง Acute Marginal Branch (AMB) (2) AP/LAO Cranial: เปิดดู Distal RCA Crux และจุดแตกแขนง PDA + Posterolateral Ventricular Branch (PLVB)",
+      "Cut-off Significant Coronary Stenosis (ACC/AHA Revascularization): Left Main (LM) ≥ 50% diameter stenosis หรือ Major Epicardial Vessel (LAD/LCx/RCA) ≥ 70% (หรือ 40–69% ที่มี FFR ≤ 0.80 / iFR ≤ 0.89); ประเมินการไหลเวียนด้วย TIMI Flow 0–3"
+    ],
+    "source_note": "Y5/TheHeart/Basic Angiogram.pdf (Cardiofellows / KCMH MDCU)"
+  },
+  {
+    "id": "neonate-calcifying-cephalhematoma-xray",
+    "ward": "NEONATE",
+    "modality": "Skull X-ray (Neonatal AP)",
+    "diagnosis": "Calcifying Cephalhematoma (Subperiosteal Birth Trauma)",
+    "image": "/radiology/neo-cephalhematoma-calcifying-xray.webp",
+    "findings": [
+      "Subperiosteal collection บนกระดูก Parietal ที่ไม่ข้ามแนว Cranial suture lines (Sharply demarcated by suture lines — ต่างจาก Caput succedaneum ที่ข้าม suture และ Subgaleal hemorrhage ที่กระจายทั่วศีรษะและทำให้เกิด Hemorrhagic shock ได้!)",
+      "ลักษณะบน Skull X-ray (หลังอายุ 2–5 สัปดาห์): เห็นขอบกระดูกแคลเซียมเกาะเป็นเปลือกโค้งนูน (Rim calcification / Calcifying cephalhematoma) เหนือกระดูกกะโหลกเดิมชัดเจน",
+      "การดูแลรักษา: ไม่ต้องเจาะดูด (ห้าม Aspirate เสี่ยงติดเชื้อ/Osteomyelitis!) ก้อนจะค่อย ๆ ยุบและ Remodel เองใน 3–6 เดือน แต่ต้องเฝ้าระวังภาวะแทรกซ้อน Hyperbilirubinemia (Jaundice) และตรวจหา Linear skull fracture ที่อาจพบร่วม (~5–25%)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-High risk NB 68.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "neonate-skull-fracture-pingpong-xray-ct",
+    "ward": "NEONATE",
+    "modality": "Skull X-ray + CT Brain (Neonatal)",
+    "diagnosis": "Neonatal Skull Fracture (Linear Fracture & Depressed 'Ping-Pong' Fracture)",
+    "image": "/radiology/neo-skull-fx-linear-pingpong-xray.webp",
+    "images": [
+      {
+        "view": "Skull X-ray (Lateral & AP) — Linear Parietal Skull Fracture",
+        "src": "/radiology/neo-skull-fx-linear-pingpong-xray.webp"
+      },
+      {
+        "view": "CT Brain (Bone Window) — Depressed 'Ping-Pong' Skull Fracture",
+        "src": "/radiology/neo-skull-fx-depressed-ct.webp"
+      }
+    ],
+    "findings": [
+      "สัมพันธ์กับการคลอดยากหรือช่วยคลอดด้วย Forceps / Vacuum: (1) Linear fracture = เส้นรอยร้าวไม่เคลื่อนที่ มักพบร่วมกับ Cephalhematoma (2) Depressed 'Ping-pong' fracture = กะโหลกบุ๋มลงคล้ายลูกปิงปองบุบโดยไม่แตกหักชัดเจนเนื่องจากกระดูกทารกยังนิ่ม",
+      "CT Brain Indication: ส่งทำเมื่อสงสัย Intracranial hemorrhage (EDH/SDH/ICH), มีอาการทางระบบประสาท/ชัก หรือรอยบุ๋มลึกเพื่อประเมินเนื้อสมองใต้รอยบุ๋ม",
+      "Treatment Cut-off: Linear หรือ Small depressed fracture (< 1 cm) ไม่มีอาการทางระบบประสาท → Observation (มักดีดกลับคืนรูปเองภายใน 1 วัน – 3.5 เดือน) หรือ Non-surgical elevation; แต่หาก Depressed > 1 cm, Comminuted หรือมี Intracranial hemorrhage/Neurologic deficit → Consult Neurosurgery ทันที!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-High risk NB 68.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "neonate-clavicle-humerus-birth-fracture-xray",
+    "ward": "NEONATE",
+    "modality": "Plain X-ray (Neonatal CXR & Extremity)",
+    "diagnosis": "Neonatal Birth Fractures: Clavicle & Humerus Midshaft Fracture",
+    "image": "/radiology/neo-clavicle-birth-fx-cxr.webp",
+    "images": [
+      {
+        "view": "Neonatal AP CXR — Right Clavicle Birth Fracture (#1 Most Common)",
+        "src": "/radiology/neo-clavicle-birth-fx-cxr.webp"
+      },
+      {
+        "view": "Neonatal Upper Limb X-ray — Displaced Humerus Midshaft Birth Fracture (#2)",
+        "src": "/radiology/neo-humerus-birth-fx-xray.webp"
+      }
+    ],
+    "findings": [
+      "Clavicle Fracture (พบบ่อยอันดับ 1 ของกระดูกหักจากการคลอด — มักสัมพันธ์กับ Macrosomia / Shoulder dystocia): เห็นรอยหักหรือการเลื่อนของกระดูกไหปลาร้าบน CXR (Greenstick fracture อาจมองไม่เห็นชัดจนกว่าจะเกิด Callus ในวันที่ 7–10) อาการเด่นคือ แขนข้างนั้นขยับน้อยลง (Pseudoparalysis) และ Moro reflex ลดลงข้างเดียว",
+      "Humerus Midshaft Fracture (พบบ่อยอันดับ 2 — มักเกิดจากการช่วยคลอดท่าก้นที่แขนเหยียดหรือคลอดติดไหล่): เห็น Transverse/oblique displaced fracture กลางลำกระดูก Humerus ชัดเจน — ต้องตรวจประเมิน Brachial plexus injury (Erb's/Klumpke's palsy) และ Radial nerve ร่วมด้วยเสมอ!",
+      "การรักษา: ทั้งคู่พยากรณ์โรคดีมากและติดเองสมบูรณ์ (Remodeling ดีเยี่ยมในทารก) — Clavicle: Gentle handling + กลัดแขนเสื้อติดหน้าอก (ข้อศอกงอ 90°); Humerus: Immobilize แขนแนบทรวงอกข้อศอกงอ 90° ด้วย Elastic wrap นาน ~2–3 สัปดาห์"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-High risk NB 68.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "obgyn-cervical-length-preterm-tvus",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (TVUS — Cervical Length)",
+    "diagnosis": "Cervical Length (CL) & Funneling Assessment for Preterm Birth Screening",
+    "image": "/radiology/obgyn-cervical-length-tvus.webp",
+    "images": [
+      {
+        "view": "TVUS — Normal Closed Cervix vs Internal Os Funneling",
+        "src": "/radiology/obgyn-cervical-length-tvus.webp"
+      },
+      {
+        "view": "Standard Measurement Technique (Internal-to-External Os, Curved Cervix & Funneling)",
+        "src": "/radiology/obgyn-cervical-length-funneling-diagram.webp"
+      }
+    ],
+    "findings": [
+      "เทคนิคมาตรฐาน TVUS (กระเพาะปัสสาวะว่าง, ไม่กดหัวตรวจแรงเกินไป): วัดเฉพาะความยาวส่วนที่ปิดสนิท (Closed endocervical canal) จาก Internal os ถึง External os (ถ้าปากมดลูกโค้งให้วัดแยก 2 ช่วงแล้วบวกกัน) และไม่รวมส่วน Funnel เข้าในค่า CL",
+      "Cut-off Screening ในไตรมาสที่ 2 (GA 16–24 wk, Singleton): Short Cervix = CL < 25 mm (หากไม่มีประวัติคลอดก่อนกำหนด → ให้ Vaginal Micronized Progesterone 200 mg supp OD จนถึง 36 wk; หากมีประวัติ Spontaneous PTB เดิม + CL < 25 mm โดยเฉพาะ CL < 15 mm → พิจารณา Cervical Cerclage + Progesterone)",
+      "Cut-off ในภาวะ Acute Threatened Preterm Labor (GA < 34 wk, Cx dilate < 3 cm): CL < 15 mm (หรือ < 20 mm) → ความเสี่ยงคลอดก่อนกำหนดสูงมาก ให้ Admit + Tocolysis + Antenatal Corticosteroids; CL ≥ 30 mm → โอกาสคลอดใน 7 วันต่ำมาก (< 1%) พิจารณา Expectant management"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/OB/-Preterm-PROM.pdf (ACOG / SMFM / RTCOG)"
+  },
+  {
+    "id": "obgyn-uterine-fibroid-figo-uae",
+    "ward": "OBGYN",
+    "modality": "Pelvic US/MRI (FIGO System) + Uterine Artery Angiography (UAE)",
+    "diagnosis": "Uterine Fibroids (Leiomyoma): FIGO Type 0–8 Classification & Uterine Artery Embolization (UAE)",
+    "image": "/radiology/obgyn-fibroid-figo-classification.webp",
+    "images": [
+      {
+        "view": "FIGO Leiomyoma Classification (Type 0–8: Submucosal, Intramural, Subserosal & Hybrid)",
+        "src": "/radiology/obgyn-fibroid-figo-classification.webp"
+      },
+      {
+        "view": "Uterine Artery Embolization (UAE) — Selective Catheterization & Post-Embolization Angiogram",
+        "src": "/radiology/obgyn-fibroid-uae-angiogram.webp"
+      }
+    ],
+    "findings": [
+      "FIGO Classification (สำคัญต่อการเลือกหัตถการ): Submucosal (SM — สัมพันธ์กับ HMB/Anemia และลดโอกาสตั้งครรภ์มากที่สุด): Type 0 (Pedunculated intracavitary), Type 1 (< 50% intramural), Type 2 (≥ 50% intramural) → หากขนาด < 5 cm (Type 0–1) พิจารณา Hysteroscopic myomectomy; Type 3 (แตะ Endometrium 100% intramural), Type 4 (Intramural), Type 5–7 (Subserosal — Type 7 เสี่ยง Torsion), Type 8 (Cervical/Parasitic), Hybrid (เช่น 2–5)",
+      "Imaging Accuracy สำหรับ Submucosal Fibroids: MRI แม่นยำสูงสุด (Sens 100%, Spec 91%) > Saline-Infusion Sonography / SIS (Sens 90%, Spec 89%) > TVUS (Sens 83%, Spec 90%) — TVUS เพียงพอในมดลูกขนาด < 375 mL และมีก้อน ≤ 4 ก้อน",
+      "Uterine Artery Embolization (UAE) Angiogram: สอดสายสวนฉีดสารอุดหลอดเลือดแดงมดลูก (หลังอุดจะเห็นหลอดเลือดเลี้ยงก้อนหายไป — ก้อนยุบเฉลี่ย ~33% ที่ 3 เดือน); ข้อห้าม: หญิงที่ยังต้องการมีบุตร (เพิ่มความเสี่ยงแท้ง/PAS), Active infection, สงสัย Malignancy/Sarcoma"
+    ],
+    "source_note": "Y4/OBGYN/Lecture/GYN/-Uterine fibroid Y4.pdf (Berek & Novak's 16e / FIGO)"
+  },
+  {
+    "id": "surg-sigmoid-volvulus-coffee-bean-xray",
+    "ward": "SURG",
+    "modality": "Abdominal X-ray + Contrast Enema",
+    "diagnosis": "Sigmoid Volvulus ('Coffee Bean' Sign & 'Bird's Beak' Contrast Enema)",
+    "image": "/radiology/surg-sigmoid-volvulus-coffee-bean-xray.webp",
+    "images": [
+      {
+        "view": "Abdominal X-ray — Classic 'Coffee Bean' / 'Omega Loop' Sign (Apex Pointing to RUQ)",
+        "src": "/radiology/surg-sigmoid-volvulus-coffee-bean-xray.webp"
+      },
+      {
+        "view": "Water-Soluble / Barium Enema — 'Bird's Beak' Tapered Obstruction at Rectosigmoid",
+        "src": "/radiology/surg-sigmoid-volvulus-birds-beak-enema.webp"
+      }
+    ],
+    "findings": [
+      "Abdominal X-ray ('Coffee Bean' / 'Bent Inner Tube' Sign): เห็นลำไส้ใหญ่ส่วน Sigmoid พองโตมากไร้ Haustra พับทบเป็นรูปเมล็ดกาแฟ (ผนังตรงกลางหนาเพราะเกิดจากผนังลำไส้ 2 ชั้นประกบกัน ส่วนขอบนอกบางชั้นเดียว) โดยยอดโค้ง (Apex) ชี้ขึ้นไปทาง Right Upper Quadrant (RUQ) — Northern exposure sign (สูงกว่า Transverse colon)",
+      "Contrast Enema ('Bird's Beak' Sign): พบจุดตีบเรียวแหลมคล้ายจะงอยปากนกตรงบริเวณจุดบิดเกลียวของ Rectosigmoid junction (ห้ามทำ Barium enema หากสงสัย Bowel gangrene หรือ Perforation!)",
+      "Management Cut-off: (1) Uncomplicated (ไม่มี Peritonitis / ไม่มี Free air / ไม่มี Bowel ischemia): ทำ Endoscopic decompression (Flexible sigmoidoscopy + ใส่ Rectal tube) เป็นอันดับแรก แล้วนัดผ่าตัด Elective Sigmoidectomy เพื่อกันกลับเป็นซ้ำ (2) มี Peritonitis / Gangrene / Perforation → Emergency Laparotomy (Hartmann's procedure) ทันที!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (Schwartz's Surgery 11e / KCMH MDCU)"
   }
 ]

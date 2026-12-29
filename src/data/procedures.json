@@ -329,7 +329,7 @@
     "title": "MVA & Vaginal Packing (MDCU CTA 3)",
     "category": "GYN Emergency & Minor Procedure",
     "duration": "15–30 นาที",
-    "source_note": "MDCU Y4 OB-GYN (CTA 3 - Vaginal packing, MVA, รุ่น 1/2568)",
+    "source_note": "MDCU Y4 OB-GYN (CTA 3 - Vaginal packing, MVA, รุ่น 1/2568) & Y4/OB GYN/Material/MVA.pdf (Ipas MVA Plus Step-by-Step Guide)",
     "equipment": [
       "Vaginal Packing: Bivalve speculum, **Foley catheter (ต้องใส่ก่อน pack!)**, Vaseline gauze, Uterine packing forceps, กรรไกร",
       "MVA: Speculum, Tenaculum, Sponge holding forceps, Hegar dilator, ชุด MVA aspirator (Cylinder + Plunger + Valve lock + Cannula ตามขนาดมดลูก)"
@@ -349,6 +349,32 @@
     ],
     "review_highlights": [
       "ตรวจสอบขนาด Cannula MVA ตามอายุครรภ์และเกณฑ์ Prophylactic Doxycycline/Antibiotic ก่อนทำ MVA ตามแนวทางนรีเวช รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/obgyn-mva-step1-aspirator-parts.webp",
+        "caption": "ขั้นตอนที่ 1 — ตรวจเช็กชิ้นส่วน Ipas MVA Plus Aspirator: Cylinder (60 mL), Plunger + O-ring, Valve body + Pair of valve buttons, Collar stop และ Liner ต้องครบถ้วนสะอาดและหล่อลื่น O-ring ด้วยซิลิโคนก่อนประกอบ"
+      },
+      {
+        "src": "/procedures/obgyn-mva-step2-cannula-size-table.webp",
+        "caption": "ขั้นตอนที่ 2 — เลือกขนาด EasyGrip Cannula ตามขนาดมดลูก (Uterine size by LMP/PV): 4–6 wks ใช้ 4–7 mm | 7–9 wks ใช้ 5–8 mm | 9–12 wks ใช้ 8–12 mm (ห้ามเลือกใหญ่เกินไปเพราะเสี่ยง Cervical laceration / Perforation)"
+      },
+      {
+        "src": "/procedures/obgyn-mva-step3-assemble-plunger-oring.webp",
+        "caption": "ขั้นตอนที่ 3 — ประกอบ Cylinder + Plunger + O-ring และล็อก Collar stop ให้เข้าที่: ตรวจดูว่า O-ring อยู่ในร่องสนิทและดึง Plunger เลื่อนขึ้น-ลงได้ลื่นไม่รั่วลม"
+      },
+      {
+        "src": "/procedures/obgyn-mva-step4-close-valve-buttons.webp",
+        "caption": "ขั้นตอนที่ 4 — ปิด Valve และเตรียม Charge Vacuum: ดัน Plunger เข้าไปสุดกระบอกแล้วกดปุ่ม Valve ทั้งสองข้างลงไปด้านหน้าจนคลิกล็อก (Closed position) จากนั้นดึง Plunger ถอยหลังจนแขนทั้งสองข้างกางออกล็อกเข้ากับขอบฐาน Cylinder (สร้างแรงดูดสุญญากาศ ~609–660 mmHg)"
+      },
+      {
+        "src": "/procedures/obgyn-mva-step5-cannula-insertion-charge-vacuum.webp",
+        "caption": "ขั้นตอนที่ 5 — สอด Cannula ด้วยหลัก No-Touch Technique: ใช้ Tenaculum จับปากมดลูกดึงตรงให้โพรงมดลูกเหยียดตรง ค่อย ๆ สอด Cannula ผ่าน Internal os จนแตะยอดมดลูก (Fundus — วัดความลึกจากจุดดำบน Cannula; จุดแรก = 6 cm, ถัดไปจุดละ +1 cm) แล้วถอยกลับเล็กน้อย ~1 cm"
+      },
+      {
+        "src": "/procedures/obgyn-mva-step6-connect-release-evacuate.webp",
+        "caption": "ขั้นตอนที่ 6 — ต่อ Aspirator, กดเปิด Valve ดูดและประเมินความสะอาดโพรงมดลูก: ต่อกระบอก MVA เข้ากับปลาย Cannula ปล่อยปุ่ม Valve ทั้งสองข้างให้สุญญากาศทำงาน แล้วหมุน Cannula 180°–360° พร้อมขยับเข้า-ออกช้า ๆ (ห้ามดึงรูดูดพ้น Internal os เพื่อไม่ให้เสียสุญญากาศ!) ดูดจนได้ฟองสีชมพู + มดลูกบีบรัดจับ Cannula + รู้สึกสาก (Gritty sensation) แล้วตรวจชิ้นเนื้อ Tissue inspection ทุกครั้ง"
+      }
     ]
   },
   {

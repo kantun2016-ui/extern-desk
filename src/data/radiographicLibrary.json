@@ -764,15 +764,26 @@
   {
     "id": "obgyn-molar-snowstorm-us",
     "ward": "OBGYN",
-    "modality": "Pelvic Ultrasound (TAS / TVUS + Doppler)",
+    "modality": "Pelvic Ultrasound + Diagnostic Reference Table (2 Views)",
     "diagnosis": "Complete Hydatidiform Mole (\"Snowstorm / Bunch of Grapes\" Appearance)",
     "image": "/radiology/obgyn-molar-snowstorm-us.webp",
     "findings": [
       "Echogenic intrauterine mass เต็มโพรงมดลูกพร้อมถุงน้ำขนาดเล็กจำนวนมาก (\"Snowstorm\" หรือ \"Bunch of grapes\" appearance — ลูกศร) โดยไม่พบตัวอ่อน (No fetus/amniotic sac)",
       "Color Doppler พบ Hypervascularity ชัดเจน และอาจพบรังไข่โตสองข้างจาก Bilateral theca lutein cysts (มักพบเมื่อ Serum β-hCG สูงมาก > 100,000 mIU/mL)",
-      "Cut-off High-Risk Mole: Serum β-hCG > 100,000 mIU/mL, ขนาดมดลูกใหญ่กว่าอายุครรภ์ชัดเจน, Theca lutein cyst > 6 cm หรืออายุ > 40 ปี"
+      "Cut-off High-Risk Mole: Serum β-hCG > 100,000 mIU/mL, ขนาดมดลูกใหญ่กว่าอายุครรภ์ชัดเจน, Theca lutein cyst > 6 cm หรืออายุ > 40 ปี",
+      "**Complete vs Partial Hydatidiform Mole (ภาพที่ 2)**: **Complete Mole** = `46,XX` (90%) หรือ `46,XY` (10%), ไม่มีตัวอ่อน, มดลูกโตกว่า GA, **Theca lutein cysts 15–25%**, เสี่ยงเป็น **Post-molar GTN สูง 6–32%** (สูงกว่า **Partial Mole** `69,XXX/XXY` ซึ่งมีตัวอ่อน/RBCs และเสี่ยง GTN **< 5%**) -> หลัง Suction curettage ต้องติดตาม **Weekly serum beta-hCG** จนเป็นลบ 3 สัปดาห์ติดกัน และคุมกำเนิดต่อเนื่อง!"
     ],
-    "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf"
+    "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf",
+    "images": [
+      {
+        "view": "Pelvic Ultrasound — Complete Mole \"Snowstorm / Bunch of Grapes\" Appearance",
+        "src": "/radiology/obgyn-molar-snowstorm-us.webp"
+      },
+      {
+        "view": "Comparison Table — Complete Mole (46,XX/XY) vs Partial Mole (69,XXX/XXY) & GTN Risk",
+        "src": "/radiology/obgyn-complete-vs-partial-mole-features-table.webp"
+      }
+    ]
   },
   {
     "id": "obgyn-placenta-previa-us",
@@ -1371,15 +1382,30 @@
   {
     "id": "med-aortic-imh-cta",
     "ward": "MED",
-    "modality": "CT / CTA Chest Aorta (Vascular Study)",
+    "modality": "CT / CTA Chest Aorta + Management Algorithm (3 Views)",
     "diagnosis": "Acute Aortic Syndrome — Intramural Hematoma (Type A IMH)",
     "image": "/radiology/med-aortic-imh-cta.webp",
     "findings": [
       "Cut-off CT / CTA (2022 ACC/AHA Aortic Guideline): ผนังหลอดเลือดแดงใหญ่ Aorta หนาตัวรูปพระจันทร์เสี้ยว (Crescentic/Circular thickening) >= 5 mm ที่มีค่าความทึบแสงสูงบน Non-contrast CT (ภาพ A — ลูกศร) จากเลือดออกในชั้น Media (Vasa vasorum rupture)",
       "ภาพ B (CTA with Contrast): พบ Non-enhancing hematoma ในผนัง Ascending aorta (*) โดยไม่พบ Intimal flap หรือ False lumen ที่ฉีดสีเข้าชัดเจน (ต่างจาก Classic Aortic Dissection)",
-      "High-Risk Features: Type A (Ascending aorta) เสี่ยงแตก/เป็น Dissection สูงมาก → คุม HR < 60 bpm + SBP 100–120 mmHg ด้วย IV Beta-blocker และ Consult CVT Surgery ฉุกเฉิน!"
+      "High-Risk Features: Type A (Ascending aorta) เสี่ยงแตก/เป็น Dissection สูงมาก → คุม HR < 60 bpm + SBP 100–120 mmHg ด้วย IV Beta-blocker และ Consult CVT Surgery ฉุกเฉิน!",
+      "**High-Risk IMH Cutoffs (2022 ACC/AHA — ภาพที่ 2–3)**: ผนังหนา **>= 10–11 mm**, เส้นผ่านศูนย์กลาง Aorta **>= 50 mm** (หรือ Type B **>= 45 mm**), พบ **Ulcer-Like Projection (ULP)** ใหม่, ปวดไม่หาย/BP คุมไม่ได้ หรือ Malperfusion -> **Type A IMH ผ่าตัด Open repair ฉุกเฉิน (Class 1)**; **Uncomplicated Type B IMH** คุม HR < 60 + SBP 100–120 mmHg และทำ **Serial CTA** หากมี High-risk/Complicated พิจารณา **TEVAR**!"
     ],
-    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline)"
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline)",
+    "images": [
+      {
+        "view": "Non-Contrast CT & CTA — Crescentic Hyperdense Wall Thickening (>= 5 mm)",
+        "src": "/radiology/med-aortic-imh-cta.webp"
+      },
+      {
+        "view": "Coronal & Axial CTA — Type A/B IMH Longitudinal Extent & Ulcer-Like Projection (ULP)",
+        "src": "/radiology/med-aortic-imh-coronal-axial-cta.webp"
+      },
+      {
+        "view": "2022 ACC/AHA Management Algorithm — Type A vs Type B IMH & High-Risk Surgical/TEVAR Criteria",
+        "src": "/radiology/med-aortic-imh-type-a-b-management-algorithm.webp"
+      }
+    ]
   },
   {
     "id": "ortho-shoulder-dislocation-xray",
@@ -2869,13 +2895,14 @@
   {
     "id": "obgyn-placenta-accreta-spectrum-us",
     "ward": "OBGYN",
-    "modality": "Obstetric Ultrasound + Color Doppler (3 Views)",
+    "modality": "Obstetric Ultrasound + Color Doppler (5 Views)",
     "diagnosis": "Placenta Accreta Spectrum (PAS — Accreta / Increta / Percreta)",
     "image": "/radiology/obgyn-pas-lacunae-us.webp",
     "findings": [
       "**Multiple Irregular Placental Lacunae — 'Swiss-Cheese / Moth-Eaten Appearance' (ภาพที่ 1)**: พบแอ่งเลือดขนาดใหญ่ขอบไม่เรียบหลายตำแหน่งในเนื้อรก (**Grade 2–3 Lacunae**) และมักมี Turbulent high-velocity blood flow บน Color Doppler — เป็น Ultrasound marker ที่ **Sensitivity สูงที่สุด (~80–90%)** ของ PAS!",
       "**Myometrial Thinning & Subplacental Bridging Vessels (ภาพที่ 2)**: สูญเสีย **Retroplacental Clear Zone (Hypoechoic zone)**, ชั้น Myometrium ด้านหลังรกบางผิดปกติ (**Cutoff < 1 mm!** หรือมองไม่เห็นเลย) ร่วมกับ **Bridging Vessels** วิ่งพาดผ่านชั้น Myometrium ออกไปสู่ Serosa / ผนังกระเพาะปัสสาวะบน Color Doppler!",
-      "**Bladder-Uterine Serosal Interface Disruption (ภาพที่ 3)**: ขอบเส้นขาวเรียบระหว่างมดลูกกับกระเพาะปัสสาวะ (**Bladder wall interruption**) ขาดหาย ขรุขระ หรือมี **Placental Bulge / Exophytic mass** ดันเข้ากระเพาะปัสสาวะพร้อม **Uterovesical Hypervascularity** -> บ่งชี้ **Placenta Percreta** (ปัจจัยเสี่ยงสูงสุด: **Placenta Previa + ประวัติผ่าคลอด C-section เดิม!** -> ห้ามดึงรกออกเด็ดขาด เตรียม **Planned Cesarean Hysterectomy** ที่ GA 34–35+6 wk + เตรียมเลือด MTP!)"
+      "**Bladder-Uterine Serosal Interface Disruption (ภาพที่ 3)**: ขอบเส้นขาวเรียบระหว่างมดลูกกับกระเพาะปัสสาวะ (**Bladder wall interruption**) ขาดหาย ขรุขระ หรือมี **Placental Bulge / Exophytic mass** ดันเข้ากระเพาะปัสสาวะพร้อม **Uterovesical Hypervascularity** -> บ่งชี้ **Placenta Percreta** (ปัจจัยเสี่ยงสูงสุด: **Placenta Previa + ประวัติผ่าคลอด C-section เดิม!** -> ห้ามดึงรกออกเด็ดขาด เตรียม **Planned Cesarean Hysterectomy** ที่ GA 34–35+6 wk + เตรียมเลือด MTP!)",
+      "**Color Doppler Deep-Invasion Confirmation (ภาพที่ 4–5)**: พบ **Bridging Vessels** พุ่งตัดตั้งฉากผ่านชั้น Myometrium สู่ Serosa/Bladder wall และ **Uterovesical Hypervascularity + Placental Bulge** ยืนยันความเสี่ยง **Increta / Percreta** -> วางแผน **Multidisciplinary Team (OB + Uro + Anesth + Blood Bank)** + เตรียมทำ **Planned Cesarean Hysterectomy GA 34–35+6 wk**!"
     ],
     "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (p.36–40)",
     "images": [
@@ -2890,6 +2917,14 @@
       {
         "view": "Grayscale + Color Doppler — Bladder-Uterine Interface Disruption (Percreta)",
         "src": "/radiology/obgyn-pas-bladder-disruption-us.webp"
+      },
+      {
+        "view": "Color Doppler US — Subplacental Hypervascularity & Transmyometrial Bridging Vessels",
+        "src": "/radiology/obgyn-pas-bridging-vessels-color-doppler-us.webp"
+      },
+      {
+        "view": "Color Doppler US — Placenta Percreta with Placental Bulge & Uterovesical Interface Hypervascularity",
+        "src": "/radiology/obgyn-pas-percreta-bladder-bulge-doppler-us.webp"
       }
     ]
   },
@@ -8218,5 +8253,143 @@
     ],
     "findings": "• **Special Radiographic Views**: ส่ง Ankle AP/Lateral/Mortise + **Canale View** (ดู Talar neck varus malalignment / medial comminution) + **Brodén's View** (ดู Subtalar posterior facet) + **CT Foot/Ankle** (ยืนยัน nondisplaced Hawkins I & ประเมิน comminution)\n• **Hawkins Classification & Osteonecrosis (AVN) Risk Cutoffs (Retrograde blood supply via Artery of Tarsal Canal)**:\n  - **Hawkins I**: Nondisplaced (หากเคลื่อนแม้ **1 mm** จัดเป็น Type II!) → AVN **0–13%** (Short leg cast non-weight bearing 6–12 wk หลัง CT ยืนยัน)\n  - **Hawkins II**: Displaced + **Subtalar joint subluxation/dislocation** (พบบ่อยสุด) → AVN **40–50%** → Urgent ORIF!\n  - **Hawkins III**: Displaced + **Subtalar & Tibiotalar (Ankle) dislocation** → AVN **80–100%** → **Orthopedic Emergency!**\n  - **Hawkins IV (Canale & Kelly)**: Type III + **Talonavicular dislocation** → AVN **~100%** → **Orthopedic Emergency!**\n• **'Hawkins Sign' (Good Prognostic Sign ที่ 6–8 สัปดาห์หลังหัก)**: Subchondral lucency (disuse osteopenia) ใต้ Talar dome บน AP/Mortise view บ่งชี้ว่ายังมีเลือดมาเลี้ยงดี (**Intact vascularity — โอกาสเกิด AVN ต่ำ!**)",
     "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (Tanakorn Jirapanuroj, M.D., BAH)"
+  },
+  {
+    "id": "med-acute-aortic-syndrome-dissection-stanford-debakey",
+    "ward": "MED",
+    "modality": "CTA Aorta Classification & Measurement Landmarks (3 Views)",
+    "diagnosis": "Acute Aortic Syndrome & Aortic Dissection (Stanford A/B, DeBakey I–III — 2022 ACC/AHA)",
+    "image": "/radiology/med-acute-aortic-syndrome-spectrum-acc-aha.webp",
+    "images": [
+      {
+        "view": "Spectrum of Acute Aortic Syndrome (Classic Dissection, IMH, PAU) — 2022 ACC/AHA",
+        "src": "/radiology/med-acute-aortic-syndrome-spectrum-acc-aha.webp"
+      },
+      {
+        "view": "Aortic Dissection Classification — Stanford (Type A / B) & DeBakey (Type I / II / III)",
+        "src": "/radiology/med-aortic-dissection-stanford-debakey-diagram.webp"
+      },
+      {
+        "view": "Standardized CTA/MRA Aortic Diameter Measurement Landmarks (Root to Iliac) — 2022 ACC/AHA",
+        "src": "/radiology/med-aortic-imaging-measurement-landmarks-acc-aha.webp"
+      }
+    ],
+    "findings": [
+      "**Acute Aortic Syndrome (AAS) Spectrum (ภาพที่ 1)**: ประกอบด้วย 3 ภาวะฉุกเฉินหลัก คือ **Classic Aortic Dissection** (Intimal tear + True/False lumen), **Intramural Hematoma (IMH)** (เลือดคั่งในชั้น Media >= 5 mm ไม่มี intimal tear ชัด), และ **Penetrating Atherosclerotic Ulcer (PAU)** (แผลทะลุ Internal elastic lamina เข้าชั้น Media)",
+      "**Stanford & DeBakey Classification (ภาพที่ 2)**: **Stanford Type A** (Involves Ascending aorta = DeBakey I & II) -> **Emergency Open Surgical Repair (Class 1)** เพราะอัตราตายเพิ่ม ~1–2%/ชม. (Tamponade, Acute AR, Coronary/Arch malperfusion); **Stanford Type B** (Distal to Left Subclavian artery = DeBakey III) -> Anti-impulse therapy (**HR < 60 bpm** ก่อนด้วย IV Beta-blocker เช่น Esmolol/Labetalol แล้วคุม **SBP 100–120 mmHg**) และทำ **TEVAR** หากมี Malperfusion / Rupture / Refractory pain-HTN",
+      "**Standardized CTA/MRA Measurement Cutoffs (ภาพที่ 3)**: วัด **Double-oblique centerline** จาก **Outer-to-Outer wall** (CTA/MRA) หรือ Leading-edge-to-Leading-edge (TTE) ตามตำแหน่งมาตรฐาน (Annulus, Sinus of Valsalva, STJ, Mid-ascending, Arch, Descending, Abdominal) เพื่อเทียบขนาด Serial follow-up อย่างแม่นยำ"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline, p.5, 7, 42)"
+  },
+  {
+    "id": "med-penetrating-aortic-ulcer-pau-cta",
+    "ward": "MED",
+    "modality": "CT Angiography (CTA) Aorta + High-Risk Cutoffs (2 Views)",
+    "diagnosis": "Penetrating Atherosclerotic Ulcer (PAU — Descending Thoracic Aorta)",
+    "image": "/radiology/med-penetrating-aortic-ulcer-pau-serial-cta.webp",
+    "images": [
+      {
+        "view": "Serial Axial CTA (A–C) & Pathology (D) — PAU Progression to Saccular Pseudoaneurysm & Post-TEVAR",
+        "src": "/radiology/med-penetrating-aortic-ulcer-pau-serial-cta.webp"
+      },
+      {
+        "view": "2022 ACC/AHA High-Risk PAU Cutoffs & Intervention Indications (Width, Depth, Growth)",
+        "src": "/radiology/med-penetrating-aortic-ulcer-pau-high-risk-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**CTA Hallmark — Crater-Like Outpouching (ภาพที่ 1)**: พบ **Focal contrast-filled outpouching / Crater** ทะลุผ่าน Calcified atherosclerotic plaque เข้าสู่ชั้น Media ของ Descending thoracic aorta (พบบ่อยในผู้สูงอายุ HTN/Severe atherosclerosis) มักร่วมกับ **Focal IMH** รอบรอยโรค และอาจขยายเป็น **Saccular Pseudoaneurysm** (ภาพ A -> B) จนต้องใส่ **TEVAR Stent-graft** (ภาพ C)",
+      "**High-Risk PAU Cutoffs & Intervention Criteria (2022 ACC/AHA — ภาพที่ 2)**: พิจารณาผ่าตัด/ทำ **TEVAR** หากมีลักษณะเสี่ยงแตกสูง ได้แก่ **Ulcer width >= 13–20 mm**, **Ulcer depth >= 10 mm**, มี **Associated IMH / Saccular aneurysm ขยายโต**, **Pleural effusion เพิ่มขึ้น**, หรือมี **Persistent/Recurrent chest-back pain** แม้คุม HR/BP แล้ว",
+      "**Ascending vs Descending PAU**: **Type A PAU** (Ascending aorta — พบได้น้อยแต่เสี่ยงแตกสูงมาก) แนะนำ **Urgent Open Surgery**; **Asymptomatic Isolated Type B PAU** ที่ไม่มี High-risk features ให้ Medical therapy + **Serial CTA surveillance**"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline, p.46, 49)"
+  },
+  {
+    "id": "med-aaa-screening-surveillance-cutoffs-acc-aha",
+    "ward": "MED",
+    "modality": "Aortic Ultrasound / CTA Surveillance & Repair Thresholds (2 Views)",
+    "diagnosis": "Abdominal & Thoracic Aortic Aneurysm (AAA / TAA) — Surveillance & Repair Cutoffs (2022 ACC/AHA)",
+    "image": "/radiology/med-aaa-surveillance-diameter-cutoffs-acc-aha.webp",
+    "images": [
+      {
+        "view": "AAA Surveillance Intervals & Elective Repair Diameter Cutoffs — 2022 ACC/AHA",
+        "src": "/radiology/med-aaa-surveillance-diameter-cutoffs-acc-aha.webp"
+      },
+      {
+        "view": "TAA Aortic Diameter Hinge-Point Risk Curve & Elective Surgical Thresholds — 2022 ACC/AHA",
+        "src": "/radiology/med-taa-dissection-risk-diameter-curve-acc-aha.webp"
+      }
+    ],
+    "findings": [
+      "**AAA Screening & Surveillance Cutoffs (ภาพที่ 1)**: คัดกรองด้วย **Abdominal US ครั้งเดียว** ในชายอายุ 65–75 ปีที่เคยสูบบุหรี่; **AAA 3.0–3.9 cm** -> US ทุก **3 ปี**; **4.0–4.9 cm (ชาย) / 4.0–4.4 cm (หญิง)** -> US ทุก **1 ปี**; **5.0–5.4 cm (ชาย) / 4.5–4.9 cm (หญิง)** -> US/CT ทุก **6 เดือน**",
+      "**AAA Elective Repair Thresholds (EVAR vs Open — ภาพที่ 1)**: **ชาย >= 5.5 cm**, **หญิง >= 5.0 cm**, หรือโตเร็ว **>= 0.5 cm ใน 6 เดือน** (หรือ >= 1.0 cm/ปี), หรือ **Symptomatic / Saccular AAA** -> ส่ง Vascular Surgery ทำ **EVAR / Open repair**",
+      "**TAA Hinge-Point & Surgical Repair Cutoffs (2022 ACC/AHA — ภาพที่ 2)**: ความเสี่ยง Dissection/Rupture พุ่งสูงแบบก้าวกระโดด (Hinge point) ที่ **Ascending aorta ~5.5–6.0 cm** -> เกณฑ์ผ่าตัด **Sporadic Ascending TAA >= 5.5 cm** (หรือ **>= 5.0 cm** ในศูนย์เชี่ยวชาญ / BAV ที่มี risk factor / Marfan >= 5.0 cm หรือ >= 4.5 cm หากมี risk factor, Loeys-Dietz >= 4.0–4.5 cm) และ **Descending TAA >= 5.5 cm**"
+    ],
+    "source_note": "Y4/MED/Lecture/-Aorta diseasae for นสพ 4th yr.pdf (2022 ACC/AHA Aortic Disease Guideline, p.10, 14, 53)"
+  },
+  {
+    "id": "obgyn-placental-abruption-couvelaire-uterus-us",
+    "ward": "OBGYN",
+    "modality": "Obstetric Ultrasound + Pathophysiology Diagram (2 Views)",
+    "diagnosis": "Placental Abruption (Abruptio Placentae — Concealed vs Revealed & Retroplacental Hematoma)",
+    "image": "/radiology/obgyn-placental-abruption-retroplacental-hematoma-us.webp",
+    "images": [
+      {
+        "view": "Obstetric Ultrasound — Retroplacental Hematoma & Placental Thickening (\"Jello Sign\")",
+        "src": "/radiology/obgyn-placental-abruption-retroplacental-hematoma-us.webp"
+      },
+      {
+        "view": "Pathophysiology Diagram — Concealed Retroplacental Hemorrhage vs Revealed Vaginal Bleeding",
+        "src": "/radiology/obgyn-placental-abruption-concealed-revealed-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Ultrasound Findings (ภาพที่ 1 — Sensitivity ~25–50% แต่ Specificity สูง > 90%)**: พบ **Retroplacental Hematoma** (Hyperechoic/Isoechoic ในระยะเฉียบพลัน และ Hypoechoic ในระยะต่อมา) แทรกระหว่างรกกับ Myometrium, เนื้อรกหนาผิดปกติ (**> 5 cm**), ขอบรกแยกตัว (Subchorionic/Marginal elevation) หรือเห็น **Preplacental clot** — **สำคัญมาก: US ปกติไม่สามารถ Rule out Placental Abruption ได้! วินิจฉัยหลักด้วย Clinical!**",
+      "**Concealed vs Revealed Hemorrhage (ภาพที่ 2)**: **Concealed Abruption (~20%)** เลือดขังหลังรกไม่ออกทางช่องคลอด -> อันตรายกว่ามากเพราะมักประเมินการเสียเลือดต่ำกว่าจริง เสี่ยง **Hypovolemic shock, DIC (Fibrinogen < 200 mg/dL!), AKI และ Couvelaire uterus** (เลือดซึมเข้าชั้นกล้ามเนื้อมดลูกจนสีม่วงคล้ำ)",
+      "**Clinical Triad & Emergency Action**: ปวดท้องรุนแรง + มดลูกแข็งเกร็งไม่คลาย (**Uterine hypertonus / Tetanic contraction / Woody-hard uterus**) + เลือดออกสีคล้ำ/Fetal distress (Cat III CTG) -> Resuscitate 2 large-bore IV + Type & Crossmatch + Coagulogram/Fibrinogen + **Emergency Delivery** (C-section หากทารกยังมีชีวิตและไม่ใกล้คลอด หรือ Vaginal delivery หากทารกเสียชีวิตและมารดา Stable)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (p.51, 61)"
+  },
+  {
+    "id": "obgyn-uterine-rupture-ctg-anatomy",
+    "ward": "OBGYN",
+    "modality": "Intrapartum CTG (EFM) + Anatomical Diagram",
+    "diagnosis": "Uterine Rupture (Complete vs Incomplete Dehiscence & Sudden Prolonged Fetal Bradycardia)",
+    "image": "/radiology/obgyn-uterine-rupture-ctg-bradycardia-diagram.webp",
+    "images": [
+      {
+        "view": "Complete vs Incomplete Uterine Rupture Anatomy & Classic Sudden Prolonged Fetal Bradycardia on CTG",
+        "src": "/radiology/obgyn-uterine-rupture-ctg-bradycardia-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Most Common & Earliest Sign — Sudden Severe Fetal Bradycardia on CTG (~70%)**: พบ **Prolonged Deceleration / Sudden Fetal Bradycardia (< 110 bpm นาน > 2–3 นาที)** หรือ Loss of uterine contraction tone บน EFM ทันทีในผู้คลอดที่มีความเสี่ยงสูง (เช่น **TOLAC/VBAC** หลัง Classical/Low-transverse C-section, Myomectomy, Oxytocin/Prostaglandin hyperstimulation)",
+      "**Complete Rupture vs Incomplete Dehiscence (Window)**: **Complete Rupture** ฉีกทะลุครบทุกชั้นรวม **Visceral peritoneum** -> ส่วนนำทารกถอยกลับขึ้นไป (**Loss of fetal station**), คลำส่วนทารกได้ชัดใต้ผนังหน้าท้อง, ปวดท้องเฉียบพลัน, เลือดออกในช่องท้อง/ช่องคลอด และ Hemodynamic instability; **Incomplete (Scar Dehiscence)** เยื่อบุช่องท้อง (Serosa) ยังหุ้มอยู่ อาการมักน้อยกว่า",
+      "**Emergency Action (Time-Critical)**: ห้ามรอ Imaging ยืนยันหากสงสัยทางคลินิก + Fetal bradycardia! -> หยุด Oxytocin ทันที, Resuscitate IV + เตรียมเลือด MTP, และ **Emergency Laparotomy / STAT Cesarean Delivery (Decision-to-Delivery ภายใน 10–18 นาที)** เพื่อช่วยชีวิตทารกและเย็บซ่อมมดลูกหรือทำ Hysterectomy"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Antepartum hemorrhage.pdf (p.67)"
+  },
+  {
+    "id": "obgyn-gtn-choriocarcinoma-cns-metastasis-figo",
+    "ward": "OBGYN",
+    "modality": "Brain MRI + FIGO/WHO Staging & Prognostic Scoring (2 Views)",
+    "diagnosis": "Gestational Trophoblastic Neoplasia (GTN / Choriocarcinoma) — CNS Metastasis & FIGO/WHO Score",
+    "image": "/radiology/obgyn-gtn-choriocarcinoma-brain-metastasis-mri.webp",
+    "images": [
+      {
+        "view": "Brain MRI — Hemorrhagic Brain Metastasis in High-Risk Stage IV GTN / Choriocarcinoma",
+        "src": "/radiology/obgyn-gtn-choriocarcinoma-brain-metastasis-mri.webp"
+      },
+      {
+        "view": "FIGO Anatomical Staging (I–IV) & Modified WHO Prognostic Scoring System (Cutoff >= 7 = High Risk)",
+        "src": "/radiology/obgyn-gtn-figo-who-prognostic-scoring-table.webp"
+      }
+    ],
+    "findings": [
+      "**Metastatic Workup & Brain MRI (ภาพที่ 1)**: Choriocarcinoma เป็นมะเร็งที่มีหลอดเลือดเลี้ยงมาก (**Hypervascular -> ห้าม Biopsy รอยโรคแพร่กระจายเด็ดขาดเพราะเลือดออกรุนแรง!**); ตำแหน่งแพร่กระจายพบบ่อยที่สุดคือ **ปอด (80% — Cannonball/Snowstorm CXR)** รองลงมาคือ ช่องคลอด (30%), สมอง (10% — **Hemorrhagic parenchymal mass + Perilesional edema** บน Brain MRI), และตับ (10%)",
+      "**FIGO Diagnostic Criteria for Post-Molar GTN**: (1) **hCG plateau** (< 10% change) ติดต่อกัน >= 4 ค่าใน 3 สัปดาห์, (2) **hCG rise > 10%** ติดต่อกัน >= 3 ค่าใน 2 สัปดาห์, (3) ผลพยาธิวิทยาเป็น Choriocarcinoma/PSTT/ETT, หรือ (4) พบ Metastasis",
+      "**FIGO / Modified WHO Prognostic Score Cutoff (ภาพที่ 2)**: รายงานรูปแบบ `Stage : Score` (เช่น `Stage II:9`); **Low-Risk GTN (Score 0–6)** -> Single-agent chemotherapy (**Methotrexate** หรือ **Actinomycin-D**); **High-Risk GTN (Score >= 7 หรือ Stage IV)** -> Multi-agent chemotherapy (**EMA-CO**; และเพิ่ม High-dose MTX / Intrathecal MTX สำหรับ **Brain metastasis** เพื่อลดความเสี่ยงเลือดออกในสมอง!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf (p.56, 68)"
   }
 ]

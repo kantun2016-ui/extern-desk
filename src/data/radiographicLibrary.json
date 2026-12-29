@@ -1516,15 +1516,35 @@
   {
     "id": "obgyn-endometrioma-tvus",
     "ward": "OBGYN",
-    "modality": "Transvaginal Ultrasound (TVUS)",
+    "modality": "TVUS + Laparoscopy + rASRM Staging (4 Views)",
     "diagnosis": "Ovarian Endometrioma ('Chocolate Cyst' — Ground-Glass Appearance)",
     "image": "/radiology/obgyn-endometrioma-tvus.webp",
     "findings": [
       "Unilocular (หรือ multilocular) ovarian cyst ที่มีลักษณะจำเพาะ 'Ground-glass appearance' (Homogeneous diffuse low-level internal echoes)",
       "ผนังเรียบอาจมี Hyperechoic wall foci, ไม่มี Papillary projection ที่มีเลือดมาเลี้ยง (ช่วยแยกจาก Malignancy) และไม่ยุบหายไปเมื่อตรวจซ้ำหลังผ่านไป 1–2 รอบเดือน (ช่วยแยกจาก Hemorrhagic corpus luteum cyst ที่มีลายตาข่าย Fish-net/Retracting clot!)",
-      "เกณฑ์ช่วยตัดสินใจ: TVUS แม่นยำสูงในการวินิจฉัย Endometrioma (Sensitivity ~85–90%) — หากโตเร็ว/มี Solid vascular component ต้องสงสัย Endometriosis-associated ovarian cancer!"
+      "เกณฑ์ช่วยตัดสินใจ: TVUS แม่นยำสูงในการวินิจฉัย Endometrioma (Sensitivity ~85–90%) — หากโตเร็ว/มี Solid vascular component ต้องสงสัย Endometriosis-associated ovarian cancer!",
+      "**TVUS DDx — Endometrioma vs Hemorrhagic Corpus Luteum (ภาพที่ 2)**: Endometrioma มี **Diffuse low-level homogeneous \"Ground-glass\" echoes** และ **คงอยู่ไม่ยุบหลังติดตาม 1–2 รอบเดือน** (6–12 สัปดาห์) ต่างจาก Hemorrhagic corpus luteum ที่มีเส้นใย Fibrin แบบ **Fish-net / Reticular strands** และยุบหายเองได้!",
+      "**Laparoscopy Gold Standard & rASRM Staging (ภาพที่ 3–4)**: ส่องกล้องเห็น **Early active red flame / petechial lesions** -> **Longstanding blue-black \"Powder-burn\" fibrotic lesions** -> **Ovarian chocolate cysts & Dense pelvic adhesions** (rASRM Stage I Minimal -> Stage IV Severe; ระวังความเสี่ยงมะเร็งรังไข่ชนิด **Endometrioid & Clear-cell carcinoma** เพิ่มขึ้น!)"
     ],
-    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.8)"
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (p.8)",
+    "images": [
+      {
+        "view": "Transvaginal Ultrasound (TVUS) — Endometrioma (\"Ground-Glass Appearance\")",
+        "src": "/radiology/obgyn-endometrioma-tvus.webp"
+      },
+      {
+        "view": "TVUS Differential Diagnosis — Hemorrhagic Corpus Luteum Cyst (\"Fish-Net / Reticular Strands\" & Wall Foci)",
+        "src": "/radiology/obgyn-endometrioma-vs-hemorrhagic-cyst-tvus.webp"
+      },
+      {
+        "view": "Diagnostic Laparoscopy (Gold Standard) — Red Flame Lesions, Powder-Burn Fibrotic Implants & Adhesions",
+        "src": "/radiology/obgyn-endometriosis-laparoscopy-lesions.webp"
+      },
+      {
+        "view": "rASRM Endometriosis Staging Diagram — Stage I (Minimal) through Stage IV (Severe / Chocolate Cysts)",
+        "src": "/radiology/obgyn-endometriosis-rasrm-stages-diagram.webp"
+      }
+    ]
   },
   {
     "id": "obgyn-adenomyosis-mri-tvus",
@@ -2369,13 +2389,14 @@
   {
     "id": "ped-neuroblastoma-ct-xray",
     "ward": "PED",
-    "modality": "CT Abdomen/Chest/Neck with Contrast (Axial & Coronal — 2 Views)",
+    "modality": "CT Abdomen/Chest/Neck with Contrast (Axial & Coronal — 3 Views)",
     "diagnosis": "Neuroblastoma — Crossing Midline, Stippled Calcifications & Vascular Encasement",
     "image": "/radiology/ped-neuroblastoma-4panel-ct.webp",
     "findings": [
       "4 Radiographic Hallmarks แยกจาก Wilms’ Tumor (ภาพที่ 1–2): 1) **Coarse/Stippled Calcifications** พบสูงถึง 85–90% (ภาพ A ลูกศรดำ), 2) **Extrarenal / Suprarenal Origin** ดันไตลงล่างและออกด้านข้าง (ภาพ B ลูกศรขาว — ไม่มี Claw sign!), 3) **Crossing the Midline** (ข้ามแนวกลางลำตัวชัดในภาพ Axial CT), และ 4) **Encasing Great Vessels** (โอบรัด Aorta / IVC / Renal vessels และอาจลุกลามเข้า Neural foramen กดไขสันหลังเป็น Dumbbell tumor — ภาพ C ลูกศรดำ!)",
       "บริบทคลินิกเด็ก (พบบ่อย < 5 ปี, พีค ~1–2 ปี — Extracranial solid tumor พบบ่อยที่สุดในเด็ก!): ก้อนในท้อง/Posterior mediastinum, **Raccoon eyes** (Periorbital ecchymosis จาก Orbital met), **Opsoclonus-Myoclonus-Ataxia (“Dancing Eyes”)**, **Horner syndrome** (ก้อนที่คอ/ยอดอก), หรือท้องเสียเรื้อรัง (VIPoma)",
-      "การตรวจยืนยัน: **24-hr Urine VMA/HVA (> 3 SD)**, Serum NSE, **Bone Marrow Aspiration/Biopsy** (Small round blue cells + **Homer-Wright Rosettes**), Tissue biopsy (เช็ก **MYCN amplification**!) และ **I-131 / I-123 MIBG Scan**!"
+      "การตรวจยืนยัน: **24-hr Urine VMA/HVA (> 3 SD)**, Serum NSE, **Bone Marrow Aspiration/Biopsy** (Small round blue cells + **Homer-Wright Rosettes**), Tissue biopsy (เช็ก **MYCN amplification**!) และ **I-131 / I-123 MIBG Scan**!",
+      "**Coronal CT Suprarenal Calcification & INRG Staging (ภาพที่ 3)**: ก้อน Retroperitoneal/Suprarenal ขอบเขตไม่ชัดที่มี **Internal Calcification (~85–90%)** มักห่อหุ้มหลอดเลือดใหญ่ (Aorta/IVC) และดันไตลงล่าง-ออกข้าง (**Drooping Lily**) โดยไม่ทำลายเนื้อไต; วินิจฉัยยืนยันจาก Tissue biopsy หรือ **Bone marrow involvement + Urinary VMA/HVA สูง**; แบ่งระยะ **INRG: L1** (Localized, no IDRF), **L2** (Locoregional, +IDRF), **M** (Distant metastasis), **MS** (อายุ < 18 เดือน แพร่กระจายเฉพาะผิวหนัง/ตับ/ไขกระดูก — มีโอกาส Spontaneous regression!)"
     ],
     "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out 681103 NEUROBLASTOMA.pdf (น.อ.หญิง ผศ.(พิเศษ) ณัฐพรทิรา ผลาการกุล; p.5 & p.9)",
     "images": [
@@ -2386,6 +2407,10 @@
       {
         "view": "Axial CT Abdomen (Midline-Crossing Retroperitoneal Mass)",
         "src": "/radiology/ped-neuroblastoma-axial-ct.webp"
+      },
+      {
+        "view": "Coronal Contrast CT Abdomen — Heterogeneous Calcified Right Suprarenal Mass (7×9 cm)",
+        "src": "/radiology/ped-neuroblastoma-calcified-suprarenal-ct.webp"
       }
     ]
   },
@@ -8391,5 +8416,328 @@
       "**FIGO / Modified WHO Prognostic Score Cutoff (ภาพที่ 2)**: รายงานรูปแบบ `Stage : Score` (เช่น `Stage II:9`); **Low-Risk GTN (Score 0–6)** -> Single-agent chemotherapy (**Methotrexate** หรือ **Actinomycin-D**); **High-Risk GTN (Score >= 7 หรือ Stage IV)** -> Multi-agent chemotherapy (**EMA-CO**; และเพิ่ม High-dose MTX / Intrathecal MTX สำหรับ **Brain metastasis** เพื่อลดความเสี่ยงเลือดออกในสมอง!)"
     ],
     "source_note": "Y4/OB GYN/Lecture/OB/-10-Gestational Trophoblastic Disease.pdf (p.56, 68)"
+  },
+  {
+    "id": "ped-childhood-pulmonary-tb-miliary-effusion-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray — PA & Lateral (4 Views)",
+    "diagnosis": "Childhood Pulmonary Tuberculosis — Primary Complex, Pleural Effusion & Miliary TB",
+    "image": "/radiology/ped-primary-tb-hilar-adenopathy-cxr.webp",
+    "images": [
+      {
+        "view": "Primary Pulmonary TB (PA & Lateral CXR) — Hilar/Mediastinal Lymphadenopathy & Ghon Focus Consolidation",
+        "src": "/radiology/ped-primary-tb-hilar-adenopathy-cxr.webp"
+      },
+      {
+        "view": "Pulmonary TB CXR — Bilateral Reticulonodular & Upper-Lobe Alveolar Infiltration",
+        "src": "/radiology/ped-pulmonary-tb-reticulonodular-cxr.webp"
+      },
+      {
+        "view": "Pediatric TB Pleural Effusion CXR — Unilateral Pleural Fluid with Meniscus Sign",
+        "src": "/radiology/ped-tb-pleural-effusion-cxr.webp"
+      },
+      {
+        "view": "Pediatric Miliary TB CXR — Diffuse 1–3 mm Fine Micronodular (\"Millet-Seed\") Infiltrates Bilaterally",
+        "src": "/radiology/ped-miliary-tb-micronodular-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Primary TB Complex — Hallmark ของเด็กเล็ก (ภาพที่ 1)**: พบ **Intrathoracic Hilar / Paratracheal / Subcarinal Lymphadenopathy** (เห็นชัดมากบน Lateral CXR — \"Doughnut sign\" รอบ Hilum) ร่วมกับ Primary parenchymal focus (**Ghon complex**); ต่อมน้ำเหลืองโตอาจกดหลอดลมจนเกิด Hyperinflation หรือ Atelectasis!",
+      "**Adult-Type / Reticulonodular & TB Pleural Effusion (ภาพที่ 2–3)**: เด็กโต/วัยรุ่นพบ **Upper-lobe reticulonodular / cavitary lesions** (แพร่เชื้อได้สูง) หรือ **Unilateral Lymphocytic Exudative Pleural Effusion** (ADA สูง > 40 U/L)",
+      "**Miliary TB — Hematogenous Dissemination (ภาพที่ 4)**: พบจุดขาวเล็กกระจายสม่ำเสมอทั่วปอดทั้งสองข้าง (**1–3 mm uniform micronodules** — เสี่ยงสูงมากในทารก **< 1 ปี** ซึ่งมีโอกาสเกิด TB disease 40–50% และต้องประเมิน **TB Meningitis** ร่วมด้วยเสมอ!); เกณฑ์วินิจฉัยไทย 2568 อาศัย 3 ข้อหลัก: (1) อาการเรื้อรัง/น้ำหนักไม่ขึ้น/ไอ > 2 สัปดาห์ (2) ประวัติสัมผัส + TST (`>= 10 mm` ในเด็ก < 5 ปี/เสี่ยงสูง หรือ `>= 15 mm` ในเด็กทั่วไป)/IGRA (3) CXR เข้าได้ + **Xpert MTB/RIF Ultra** (ไวถึง 16 CFU/mL)"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Childhood Pulm TB for ปี 4_68.pdf (นพ.วิศรุต, Revised 2568; p.12, 37–39)"
+  },
+  {
+    "id": "ped-lobar-viral-interstitial-pneumonia-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray — Bacterial vs Viral Pneumonia Patterns (3 Views)",
+    "diagnosis": "Pediatric Pneumonia — Bacterial Lobar Consolidation (Air Bronchogram) vs Viral Interstitial Pneumonia",
+    "image": "/radiology/ped-lobar-pneumonia-air-bronchogram-cxr.webp",
+    "images": [
+      {
+        "view": "Bacterial Lobar Pneumonia — Airspace Consolidation with Air Bronchogram",
+        "src": "/radiology/ped-lobar-pneumonia-air-bronchogram-cxr.webp"
+      },
+      {
+        "view": "RUL Lobar Consolidation CXR — Sharp Minor Fissure Border Without Lung Volume Loss",
+        "src": "/radiology/ped-rul-lobar-consolidation-cxr.webp"
+      },
+      {
+        "view": "Viral Pneumonia CXR — Bilateral Perihilar Interstitial Infiltration & Hyperinflation",
+        "src": "/radiology/ped-viral-interstitial-pneumonia-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Bacterial Lobar Consolidation & Air Bronchogram (ภาพที่ 1–2)**: พบ **Homogeneous dense alveolar opacity** ขอบเขตชัดตามแนว Fissure (เช่น RUL หยุดที่ Minor fissure) เห็นหลอดลมดำแทรกในเนื้อปอดขาว (**Air bronchogram**) และ **ไม่มี Volume loss** (Mediastinum/Diaphragm ไม่ดึงเบี้ยว — แยกจาก Atelectasis!) เชื้อพบบ่อย: *S. pneumoniae*, *H. influenzae*, *S. aureus*",
+      "**Viral Interstitial Pneumonia / Bronchiolitis (ภาพที่ 3)**: พบ **Bilateral perihilar linear/reticular interstitial markings**, **Peribronchial cuffing** (ผนังหลอดลมหนา) และ **Hyperinflation** (ซี่โครงแบน, กระบังลมต่ำ > 6 anterior / > 9–10 posterior ribs) เชื้อพบบ่อย: RSV, Influenza, Adenovirus, hMPV",
+      "**Clinical Caution**: CXR อย่างเดียวแยกเชื้อแบคทีเรียกับไวรัสได้ไม่ 100% — พิจารณาอาการทางคลินิก (ไข้สูง หนาวสั่น Crepitation เฉพาะที่ vs Wheezing/Rhinorrhea) และไม่จำเป็นต้องทำ CXR ในเด็ก Mild outpatient CAP ที่อาการไม่รุนแรง!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.16–17, 20)"
+  },
+  {
+    "id": "ped-pulmonary-edema-cardiomegaly-ct-ratio-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray — Cardiothoracic Ratio & Pulmonary Edema (3 Views)",
+    "diagnosis": "Pediatric Cardiomegaly (Age-Specific CT Ratio Cutoffs) & Pulmonary Edema (Kerley B Lines)",
+    "image": "/radiology/ped-cardiothoracic-ratio-cutoffs-cxr.webp",
+    "images": [
+      {
+        "view": "Cardiothoracic (CT) Ratio Measurement Guide — Newborn (> 0.60) vs Child/Adult (> 0.50)",
+        "src": "/radiology/ped-cardiothoracic-ratio-cutoffs-cxr.webp"
+      },
+      {
+        "view": "Marked Pediatric Cardiomegaly CXR (CT Ratio = 0.71)",
+        "src": "/radiology/ped-marked-cardiomegaly-ct-ratio-cxr.webp"
+      },
+      {
+        "view": "Pulmonary Edema CXR — Horizontal Kerley B Lines (Perpendicular to Pleura) & Interlobar Fissure Fluid",
+        "src": "/radiology/ped-pulmonary-edema-kerley-b-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Age-Specific Cardiothoracic (CT) Ratio Cutoffs (ภาพที่ 1–2)**: วัด `(A + B) / C` บนฟิล์มหายใจเข้าเต็มที่ -> **Newborn / ทารกแรกเกิด: Cardiomegaly เมื่อ CT ratio > 0.60**; **เด็กโต / ผู้ใหญ่: Cardiomegaly เมื่อ CT ratio > 0.50** (ระวังฟิล์ม AP ท่านอนหรือหายใจออกไม่สุด หรือเงา Thymus ปกติในเด็ก < 2 ปี ทำให้ดูเหมือนหัวใจโตหลอก!)",
+      "**Pulmonary Venous Congestion & Interstitial Edema (ภาพที่ 3)**: พบ **Kerley B lines** (เส้นขาวสั้น 1–2 cm แนวนอนตั้งฉากกับ Pleura ที่ชายปอดล่างจาก Interlobular septal edema), **Fluid thickening ใน Minor/Major fissure**, **Peribronchial cuffing**, และระยะรุนแรงจะเกิด **Bat-wing / Butterfly alveolar edema** + Pleural effusion",
+      "**Pediatric CHF Differential**: แยกกลุ่ม **CHD with Left-to-Right Shunt** (VSD, PDA, AVSD), **Left Heart Obstruction** (CoA, AS, HLHS), **Myocarditis / Dilated Cardiomyopathy**, และ **Acute Glomerulonephritis / Fluid Overload**"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (p.12–13, 25)"
+  },
+  {
+    "id": "ped-asthma-pneumomediastinum-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray — PA & Lateral (RadioGraphics)",
+    "diagnosis": "Pediatric Spontaneous Pneumomediastinum & Subcutaneous Emphysema (Acute Asthma Complication)",
+    "image": "/radiology/ped-asthma-pneumomediastinum-pa-lat-cxr.webp",
+    "images": [
+      {
+        "view": "PA & Lateral CXR — Linear Mediastinal Air Outlining Heart Border & Neck Subcutaneous Emphysema",
+        "src": "/radiology/ped-asthma-pneumomediastinum-pa-lat-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Macklin Effect in Acute Severe Asthma**: แรงดันในถุงลมสูงเฉียบพลันขณะหอบเหนื่อย/ไอแรงทำให้ Alveoli แตก อากาศแทรกตาม Peribronchovascular sheath เข้าสู่ Mediastinum และลามขึ้นคอ (**Subcutaneous emphysema — ลูกศรสีขาวที่ลำคอ**)",
+      "**Classic PA & Lateral CXR Signs**: เห็น **เส้นลมสีดำ (Radiolucent streak — หัวลูกศร)** เลียบขอบหัวใจซ้าย/Aortic knob (PA) และลมในช่อง **Retrosternal / Anterior mediastinum** (Lateral) ร่วมกับ **Continuous Diaphragm Sign** (หากลมแทรกใต้หัวใจ) — **Hamman's crunch** ได้ยินเสียงกรอบแกรบตามจังหวะหัวใจ!",
+      "**Management**: ส่วนใหญ่เป็น **Self-limiting** -> รักษา Asthma exacerbation เต็มที่ + **High-flow O2 (Nitrogen washout)** + ห้ามใส่ Chest tube หากไม่มี Pneumothorax ร่วม; แยกภาวะฉุกเฉิน **Esophageal perforation (Boerhaave)** หากมีอาเจียนรุนแรง/ไข้/Pleural effusion!"
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (Darras K et al., RadioGraphics 2015; p.44)"
+  },
+  {
+    "id": "ped-hepatoblastoma-ct-afp",
+    "ward": "PED",
+    "modality": "Contrast CT Whole Abdomen (Axial, Coronal & Sagittal)",
+    "diagnosis": "Pediatric Hepatoblastoma (Primary Malignant Liver Tumor — AFP > 100 ng/mL)",
+    "image": "/radiology/ped-hepatoblastoma-liver-mass-ct.webp",
+    "images": [
+      {
+        "view": "Contrast CT Whole Abdomen (Axial / Coronal / Sagittal) — Large Well-Defined Hypodense Right Hepatic Mass",
+        "src": "/radiology/ped-hepatoblastoma-liver-mass-ct.webp"
+      }
+    ],
+    "findings": [
+      "**CT Whole Abdomen Hallmark**: ก้อนขนาดใหญ่ขอบเขตค่อนข้างชัด (**Well-defined hypodense / heterogeneous lobulated mass**) ในเนื้อตับ (พบบ่อยที่ **Right lobe**, อาจลุกลาม Caudate lobe) มี Heterogeneous enhancement น้อยกว่าเนื้อตับปกติ และพบ Calcification ได้ ~40–50%; ต้องประเมิน **PRETEXT Staging (I–IV)** ตามจำนวน Hepatic sections ที่ปลอดก้อน + ตรวจ **CT Chest** หา Lung metastasis!",
+      "**Diagnostic Cutoff (อายุ 6 เดือน – 3 ปี)**: **Liver mass บน Imaging + Serum AFP > 100 ng/mL** (มักสูงมหาศาลเป็นหลักแสน-ล้าน ng/mL!) สามารถให้การวินิจฉัยได้โดยไม่ต้อง Biopsy ในกลุ่มอายุ 6 เดือน–3 ปี; **หากอายุ < 6 เดือน หรือ > 3 ปี ต้องทำ Tissue Biopsy ยืนยันเสมอ!**",
+      "**High-Risk Syndromes & Red Flag**: สัมพันธ์กับ **Beckwith–Wiedemann Syndrome**, Hemihypertrophy, FAP, Prematurity/ELBW (ต้องคัดกรอง **US Abdomen + Serum AFP ทุก 3 เดือน จนอายุ 4 ปี**); **Red Flag**: ซีดเฉียบพลัน + ปวดท้องรุนแรง + Peritoneal sign -> ระวัง **Tumor Rupture**! (มักพบ **Thrombocytosis** จาก Thrombopoietin ของก้อน!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Pediatric abdominal mass กกม ประชุมวิชาการ handout.pdf (p.9–12)"
+  },
+  {
+    "id": "obgyn-cervical-cancer-figo-2018-staging",
+    "ward": "OBGYN",
+    "modality": "FIGO 2018 Anatomical Staging + Natural History Diagram (2 Views)",
+    "diagnosis": "Cervical Cancer — FIGO 2018 Anatomical Staging (IA–IVB) & HPV–CIN Progression",
+    "image": "/radiology/obgyn-cervical-cancer-figo-staging-diagram.webp",
+    "images": [
+      {
+        "view": "FIGO Cervical Cancer Anatomical Staging Diagram (Stage IA–IVB — Size, Parametrium, Vagina, Pelvis)",
+        "src": "/radiology/obgyn-cervical-cancer-figo-staging-diagram.webp"
+      },
+      {
+        "view": "Oncogenic HPV (16/18) Natural History — Normal -> CIN1 (LSIL) -> CIN2/3 (HSIL) -> Invasive Carcinoma",
+        "src": "/radiology/obgyn-hpv-cin-cervical-cancer-progression.webp"
+      }
+    ],
+    "findings": [
+      "**FIGO 2018 Key Quantitative Cutoffs (ภาพที่ 1 — ใช้ Pelvic MRI + CT/PET-CT ร่วม Staging ได้แล้ว!)**: **IA1** (Stromal invasion `<= 3 mm`), **IA2** (`> 3 ถึง <= 5 mm`), **IB1** (`<= 2 cm`), **IB2** (`> 2 ถึง <= 4 cm`), **IB3** (`> 4 cm` — ห้ามผ่า Radical Hysterectomy -> ให้ CCRT!), **IIA** (Upper 2/3 vagina, no parametrium), **IIB** (**Parametrial invasion** — ข้ามเส้นตัดขาดจากการผ่าตัด -> **CCRT + Brachytherapy**!)",
+      "**Locally Advanced & Lymph Node Cutoffs (FIGO 2018)**: **IIIA** (Lower 1/3 vagina), **IIIB** (Pelvic sidewall หรือ **Hydronephrosis / Non-functioning kidney**), **IIIC1** (Pelvic LN metastasis — `r`=imaging / `p`=pathology), **IIIC2** (Para-aortic LN metastasis), **IVA** (Bladder/Rectal mucosa invasion), **IVB** (Distant metastasis)",
+      "**HPV Oncogenesis & Screening (ภาพที่ 2)**: High-risk HPV (**16, 18** ก่อโรค ~70%) ก่อรอยโรคจาก **LSIL (CIN1)** -> **HSIL (CIN2–3)** -> **Invasive Cervical Cancer** ใช้เวลานานหลายปี -> ป้องกันได้ด้วย **HPV Vaccine** และคัดกรอง **HPV DNA Test / Co-testing + Colposcopy** ตามแนวทาง RTCOG / ASCCP 2019!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Gynecologic Malignancy.pdf (Tanomsiri S., MD; p.23, 28–29)"
+  },
+  {
+    "id": "obgyn-thoracic-endometriosis-catamenial-pneumothorax",
+    "ward": "OBGYN",
+    "modality": "Chest X-ray + Thoracoscopy / Laparoscopy",
+    "diagnosis": "Thoracic Endometriosis Syndrome — Catamenial Pneumothorax (Right-Sided Classic)",
+    "image": "/radiology/obgyn-catamenial-pneumothorax-thoracic-endo.webp",
+    "images": [
+      {
+        "view": "Right-Sided Catamenial Pneumothorax CXR (Left) & Diaphragmatic Endometrial Implants/Fenestrations (Right)",
+        "src": "/radiology/obgyn-catamenial-pneumothorax-thoracic-endo.webp"
+      }
+    ],
+    "findings": [
+      "**Classic Clinical-Radiologic Clue**: ภาวะ **Spontaneous Pneumothorax ซ้ำ ๆ ในหญิงวัยเจริญพันธุ์ภายใน 72 ชั่วโมงก่อนหรือหลังเริ่มมีประจำเดือน** — **> 90% เกิดที่ปอดข้างขวา (Right hemithorax!)** เนื่องจากกระแส Peritoneal fluid ไหลตามเข็มนาฬิกาไปสะสมที่ Right hemidiaphragm!",
+      "**CXR & VATS/Laparoscopy Findings**: CXR พบ **Right-sided pneumothorax** (ลูกศรขาว — อาจพบร่วมกับ Catamenial hemothorax); การส่องกล้องช่องอก/ช่องท้องพบ **Endometrial implants สีแดง-ม่วงคล้ำ** หรือ **Diaphragmatic fenestrations (รูพรุนบนกะบังลมด้านขวา)**",
+      "**Management**: รักษาภาวะ Pneumothorax เฉียบพลันตามมาตรฐาน (O2 / ICD) ร่วมกับ **VATS diaphragmatic plication/pleurodesis** และ **Hormonal suppression** (GnRH agonist หรือ Progestin เช่น Dienogest) เพื่อป้องกันการกลับเป็นซ้ำ!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Endometriosis.pdf (Dr. Waranya Sirithanasarn, MDCU; p.3)"
+  },
+  {
+    "id": "med-asbestosis-pleural-plaques-mesothelioma-cxr-ct",
+    "ward": "MED",
+    "modality": "Chest X-ray + HRCT Chest + PET-CT (4 Views)",
+    "diagnosis": "Asbestos-Related Pleuropulmonary Disease — Asbestosis, Pleural Plaques, Round Atelectasis & Mesothelioma",
+    "image": "/radiology/med-asbestosis-cxr-hrct.webp",
+    "images": [
+      {
+        "view": "Asbestosis (CXR & HRCT) — Lower-Lobe Subpleural Reticulation, Curvilinear Lines & Honeycombing + Calcified Plaques",
+        "src": "/radiology/med-asbestosis-cxr-hrct.webp"
+      },
+      {
+        "view": "Circumscribed Calcified Pleural Plaques (\"Holly-Leaf Sign\") on CXR — Classic Marker of Asbestos Exposure",
+        "src": "/radiology/med-asbestos-pleural-plaques-cxr-ct.webp"
+      },
+      {
+        "view": "Round Atelectasis (\"Comet-Tail Sign\") on Chest CT — Bronchovascular Bundles Swirling into Subpleural Mass",
+        "src": "/radiology/med-round-atelectasis-comet-tail-ct.webp"
+      },
+      {
+        "view": "Malignant Pleural Mesothelioma (CT & FDG PET-CT) — Lobulated Circumferential Pleural Thickening Encasing Lung",
+        "src": "/radiology/med-malignant-pleural-mesothelioma-cxr-ct.webp"
+      }
+    ],
+    "findings": [
+      "**Asbestosis (ภาพที่ 1 — Interstitial Fibrosis, Latency >= 15–20 ปี)**: เด่นที่ **Lower-zone / Subpleural** (คล้าย UIP/IPF) พบ Irregular linear opacities, **Subpleural dot-like/curvilinear lines**, **Parenchymal bands** และ **Honeycombing** ร่วมกับ Pleural plaques (ต่างจาก Silicosis ที่เด่น Upper lobe!)",
+      "**Pleural Plaques & Round Atelectasis (ภาพที่ 2–3)**: **Calcified Parietal/Diaphragmatic Pleural Plaques** (\"Holly-leaf\" en face บน CXR — เป็น Benign marker ที่พบบ่อยที่สุดของการสัมผัสแร่ใยหิน, ไม่เปลี่ยนเป็นมะเร็ง!); **Round Atelectasis** ก้อนชิดเยื่อหุ้มปอดที่มีหลอดเลือด-หลอดลมโค้งม้วนเข้าหา (**\"Comet-tail sign\"** — ระวังสับสนกับ Lung cancer!)",
+      "**Malignant Pleural Mesothelioma (ภาพที่ 4 — Latency 20–40 ปี)**: พบ **Nodular/Circumferential pleural thickening > 1 cm** ห่อหุ้มปอดรวม **Mediastinal pleura** + **Hemithorax volume loss** + Unilateral effusion + **Intense FDG uptake บน PET-CT**; ยืนยันด้วย Pleural biopsy IHC (**Calretinin+, WT-1+, D2-40+, CEA-**); พยากรณ์โรคไม่ดี (Median survival 9–12 เดือน)"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty round occupational lung disease.pdf (p.8, 10–12)"
+  },
+  {
+    "id": "med-silicosis-progressive-massive-fibrosis-cxr-ct",
+    "ward": "MED",
+    "modality": "HRCT Chest",
+    "diagnosis": "Silicosis & Progressive Massive Fibrosis (PMF — Upper-Lobe Nodules & Eggshell Calcification)",
+    "image": "/radiology/med-silicosis-pmf-hrct-cxr.webp",
+    "images": [
+      {
+        "view": "HRCT Chest — Upper-Lobe Centrilobular/Subpleural Micronodules, Coalescent PMF & Hilar/Mediastinal Calcification",
+        "src": "/radiology/med-silicosis-pmf-hrct-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Chronic Simple Silicosis**: พบ **Well-defined 2–5 mm small rounded nodules** กระจายแบบ **Upper-lobe & Posterior predominant** (Perilymphatic/Centrilobular + Subpleural pseudoplaques) ร่วมกับ **Hilar & Mediastinal Lymphadenopathy ที่มี \"Eggshell Calcification\"** (ขอบหินปูนรอบต่อมน้ำเหลือง — Pathognomonic clue!)",
+      "**Progressive Massive Fibrosis (PMF / Complicated Silicosis)**: ก้อนเล็ก ๆ มารวมตัวกันเป็นก้อนพังผืดใหญ่ **Conglomerate mass >= 1 cm** (มักเป็นทั้งสองข้าง Upper zones และค่อย ๆ ดึงรั้งเข้าหา Hilum พร้อม Paracicatricial emphysema รอบนอก)",
+      "**Mandatory Clinical Pearl — Silicotuberculosis & Lung Cancer**: ผู้ป่วย Silicosis มีความเสี่ยงติดเชื้อ **Tuberculosis สูงขึ้นอย่างมาก** (Impaired alveolar macrophage function) -> หากพบรอยโรคโตเร็ว ไม่สมมาตร หรือเกิด **Cavitation** ต้องส่งตรวจเสมหะ **AFB / Xpert MTB/RIF** และคัดกรองมะเร็งปอด (IARC Group 1 carcinogen) ทุกครั้ง!"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty round occupational lung disease.pdf (p.14)"
+  },
+  {
+    "id": "med-cholangiocarcinoma-intrahepatic-cca-us-ct",
+    "ward": "MED",
+    "modality": "Liver Ultrasound + Multiphasic CT Abdomen (3 Views)",
+    "diagnosis": "Intrahepatic Cholangiocarcinoma (CCA) — Delayed Centripetal Enhancement & Capsular Retraction",
+    "image": "/radiology/med-intrahepatic-cca-delayed-enhancement-ct.webp",
+    "images": [
+      {
+        "view": "Multiphasic CT — Hypoattenuated Mass with Mild Peripheral Enhancement, Bile Duct Dilatation & Delayed Centripetal Fill-In",
+        "src": "/radiology/med-intrahepatic-cca-delayed-enhancement-ct.webp"
+      },
+      {
+        "view": "Multiphasic CT Series — Hepatic Capsular Retraction (Subcapsular Dimpling) from Dense Fibrous Stroma",
+        "src": "/radiology/med-intrahepatic-cca-capsular-retraction-ct.webp"
+      },
+      {
+        "view": "Liver Ultrasound — Ill-Defined Heterogeneous Irregular Mass with Upstream Intrahepatic Duct Dilatation",
+        "src": "/radiology/med-intrahepatic-cca-us.webp"
+      }
+    ],
+    "findings": [
+      "**Classic Multiphasic CT Signature (แยกจาก HCC! — ภาพที่ 1)**: ต่างจาก HCC (Arterial wash-in -> Venous wash-out); **Intrahepatic CCA** มี Fibrous stroma หนาแน่นจึงแสดง **Hypoattenuated mass + Rim/Peripheral arterial enhancement** แล้วค่อย ๆ **Delayed Centripetal Enhancement** (ดูดสีเข้าตรงกลางช้า ๆ ใน Venous/Delayed phase!)",
+      "**2 High-Yield Associated CT Signs (ภาพที่ 1–2)**: (1) **Upstream Intrahepatic Bile Duct Dilatation** รอบหรือส่วนปลายของก้อน (ลูกศรเขียว ภาพที่ 1) และ (2) **Hepatic Capsular / Subcapsular Retraction** (ผิวตับบุ๋มดึงรั้งเข้าหาก้อน — ลูกศรเขียว ภาพที่ 2)",
+      "**Thai Context & Workup (ภาพที่ 3)**: พบบ่อยมากในภาคอีสานของไทย (สัมพันธ์กับพยาธิใบไม้ตับ ***Opisthorchis viverrini***); ส่งตรวจ **CA 19-9**, **CEA**, **AFP** (แยกจาก HCC), **Multiphasic CT/MRI + MRCP** ประเมิน Resectability (Curative treatment เดียวคือ R0 Surgical resection!)"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.18–20)"
+  },
+  {
+    "id": "med-hepatic-metastasis-target-bulls-eye-us",
+    "ward": "MED",
+    "modality": "Liver Ultrasound — 4 Classic Patterns (3 Views)",
+    "diagnosis": "Hepatic Metastasis — \"Target / Bull's-Eye Sign\" & Hypo-/Hyperechoic, Cystic, Calcified Patterns",
+    "image": "/radiology/med-hepatic-metastasis-target-bulls-eye-us.webp",
+    "images": [
+      {
+        "view": "Liver US — Classic \"Target / Bull's-Eye Sign\" (Hypoechoic Peripheral Halo Around Echogenic Tumor Core)",
+        "src": "/radiology/med-hepatic-metastasis-target-bulls-eye-us.webp"
+      },
+      {
+        "view": "Liver US — Multiple Hypoechoic (Adenocarcinoma/Lymphoma) vs Hyperechoic (CRC/RCC/NET) Metastases",
+        "src": "/radiology/med-hepatic-metastasis-hypo-hyperechoic-us.webp"
+      },
+      {
+        "view": "Liver US — Cystic Necrotic Metastasis (Ovary/SCC/Pancreas) vs Calcified Metastasis (Mucinous GI/Ovary)",
+        "src": "/radiology/med-hepatic-metastasis-cystic-calcified-us.webp"
+      }
+    ],
+    "findings": [
+      "**Pathognomonic Ultrasound Sign — \"Target / Bull's-Eye Sign\" (ภาพที่ 1)**: ก้อนหลายขนาดกระจายในตับโดยมี **Hypoechoic peripheral halo** ล้อมรอบแกนกลางที่ Echogenic (เกิดจากขอบเซลล์มะเร็งโตเร็ว/บวมรอบก้อนที่เริ่ม Necrosis ตรงกลาง) — บ่งชี้ **Malignancy (Metastasis สูงมาก!)**",
+      "**Echogenicity Clues to Primary Tumor (ภาพที่ 2–3)**: **Hypoechoic** (พบบ่อยสุด: Lung, Breast, Pancreas, Lymphoma) | **Hyperechoic** (Hypervascular: **Colorectal CA, RCC, Neuroendocrine/Carcinoid, Choriocarcinoma**) | **Cystic** (Ovarian CA, SCC, Sarcoma) | **Calcified** (Mucinous GI/CRC, Ovary, Lung)",
+      "**Clinical Approach**: หากพบ Multiple target lesions ในตับที่ไม่มีตับแข็ง -> ค้นหา **Primary malignancy** (CT Chest/Whole Abdomen, EGD/Colonoscopy, Mammogram, Tumor markers CEA/CA19-9/CA-125) และทำ **US/CT-guided Liver Biopsy** ยืนยันเนื้อเยื่อเพื่อวางแผน Systemic therapy!"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.22–24)"
+  },
+  {
+    "id": "surg-hepatic-hemangioma-simple-cyst-us-ct",
+    "ward": "SURG",
+    "modality": "Liver Ultrasound + 4-Phase CT Abdomen (3 Views)",
+    "diagnosis": "Benign Liver Lesions — Hepatic Hemangioma (Peripheral Nodular Fill-In) & Simple Hepatic Cyst",
+    "image": "/radiology/surg-hepatic-hemangioma-4phase-ct.webp",
+    "images": [
+      {
+        "view": "Hepatic Hemangioma 4-Phase CT — Peripheral Discontinuous Nodular Arterial Enhancement & Centripetal Complete Fill-In",
+        "src": "/radiology/surg-hepatic-hemangioma-4phase-ct.webp"
+      },
+      {
+        "view": "Hepatic Hemangioma Ultrasound — Sharply Defined Homogeneous Hyperechoic Lesion",
+        "src": "/radiology/surg-hepatic-hemangioma-hyperechoic-us.webp"
+      },
+      {
+        "view": "Simple Hepatic Cyst Ultrasound — Well-Circumscribed Anechoic Lesion with Posterior Acoustic Enhancement",
+        "src": "/radiology/surg-simple-hepatic-cyst-us.webp"
+      }
+    ],
+    "findings": [
+      "**Hepatic Hemangioma — 4-Phase CT Hallmark (ภาพที่ 1)**: เนื้องอกตับชนิดไม่ร้ายแรงที่พบบ่อยที่สุด -> **Non-contrast**: Hypodense | **Arterial**: **Peripheral discontinuous nodular/globular enhancement** (ความเข้มสีเท่า Aorta!) | **Venous**: **Centripetal fill-in** | **Delayed**: **Complete isoattenuating fill-in** — **ห้าม Biopsy Hemangioma เพราะเสี่ยงเลือดออกรุนแรง!**",
+      "**Hemangioma Ultrasound & Surgical Cutoff (ภาพที่ 2)**: US เห็น **Sharply defined homogeneous hyperechoic mass** (< 3 cm ในคนปกติไม่ต้องทำ CT เพิ่ม); ไม่ต้องผ่าตัดหรือติดตามเว้นแต่เป็น **Giant Hemangioma (> 5–10 cm) ที่มีอาการปวด/กดเบียด** หรือ **Kasabach–Merritt syndrome** (Consumptive coagulopathy)",
+      "**Simple Hepatic Cyst Ultrasound (ภาพที่ 3)**: ลักษณะ 3 ข้อครบ (**Imperceptible thin wall + Completely anechoic + Posterior acoustic enhancement**) -> **วินิจฉัยขาดได้จาก US ทันทีโดยไม่ต้องทำ CT/MRI** และไม่ต้องรักษาหากไม่มีอาการ!"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.32, 34–35)"
+  },
+  {
+    "id": "surg-hepatic-fnh-adenoma-central-scar-us-ct",
+    "ward": "SURG",
+    "modality": "Liver Ultrasound + Multiphasic CT Abdomen (3 Views)",
+    "diagnosis": "Benign Hypervascular Liver Masses — Focal Nodular Hyperplasia (FNH Central Scar) vs Hepatic Adenoma",
+    "image": "/radiology/surg-hepatic-fnh-central-scar-4phase-ct.webp",
+    "images": [
+      {
+        "view": "FNH 4-Phase CT — Intense Homogeneous Arterial Enhancement, Isoattenuating Venous/Delayed & Hypodense Central Scar",
+        "src": "/radiology/surg-hepatic-fnh-central-scar-4phase-ct.webp"
+      },
+      {
+        "view": "FNH Ultrasound — Well-Defined Iso- to Mildly Hypoechoic (\"Stealth\") Hepatic Lesion",
+        "src": "/radiology/surg-hepatic-fnh-us.webp"
+      },
+      {
+        "view": "Hepatic Adenoma 3-Phase CT — Well-Circumscribed Hypervascular Arterial Mass (Risk of Rupture/Malignant Transformation)",
+        "src": "/radiology/surg-hepatic-adenoma-3phase-ct.webp"
+      }
+    ],
+    "findings": [
+      "**Focal Nodular Hyperplasia (FNH — ภาพที่ 1–2)**: พบบ่อยในหญิงวัยเจริญพันธุ์ (ไม่ใช่เนื้องอกแท้ แต่เป็น Hyperplastic response ต่อ AV malformation; **ไม่เสี่ยงแตก และไม่กลายเป็นมะเร็ง!**); 4-Phase CT: **Intense homogeneous arterial enhancement** -> กลับเป็น **Isodense** ใน Venous/Delayed + **Central Stellate Hypodense Scar** (~20–30%, ซึ่งจะ Enhance ช้าใน Delayed phase!) — บน MRI Eovist/Primovist จะ **Retain contrast ใน Hepatobiliary phase (แยกขาดจาก Adenoma!)** -> **Conservative / ไม่ต้องผ่าตัด!**",
+      "**Hepatic Adenoma (HCA — ภาพที่ 3)**: สัมพันธ์กับ **Oral Contraceptive Pills (OCP)**, Anabolic steroids และ Obesity; CT เห็น **Heterogeneous well-circumscribed mass** (อาจมีไขมันหรือเลือดออกภายใน), Arterial hyperenhancement -> Venous isodense/hypodense และ **ไม่รับ Eovist/Primovist ใน Hepatobiliary phase**",
+      "**Surgical Resection Cutoffs สำหรับ Hepatic Adenoma (สำคัญมาก!)**: หยุด OCP/ลดน้ำหนักทันที; **ข้อบ่งชี้ผ่าตัด Resection**: (1) **เพศหญิงขนาด >= 5 cm** (หลังหยุด OCP 6 เดือนไม่ยุบ) เพราะเสี่ยง **Spontaneous Hemorrhagic Rupture & Malignant transformation เป็น HCC!** (2) **เพศชายทุกขนาด** (Beta-catenin mutated สูงมาก -> ผ่าตัดทุกราย!)"
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (p.37–39, 41–42)"
   }
 ]

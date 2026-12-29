@@ -4387,12 +4387,13 @@
   {
     "id": "ped-rheumatic-valvulitis-echo",
     "ward": "PED",
-    "modality": "2D & Color Doppler Echocardiogram — AHA 2015 Jones Echo Criteria (2 Views)",
+    "modality": "Echocardiography + 2015 AHA Doppler Cutoffs (3 Views)",
     "diagnosis": "Acute Rheumatic Fever (ARF) & Rheumatic Heart Disease — Pathological MR & AR Echo Cutoffs",
     "image": "/radiology/ped-rhd-mitral-echo.webp",
     "findings": [
       "**Rheumatic Mitral Valvulitis — Pathological MR (ภาพที่ 1 — AHA 2015 Echo Cutoffs ครบ 4 ข้อ!)**: (1) เห็นใน **>= 2 Views**, (2) **Jet Length >= 2.0 cm** อย่างน้อย 1 view, (3) **Peak Velocity > 3.0 m/s**, (4) **Pansystolic jet** อย่างน้อย 1 envelope — ลักษณะโครงสร้างเด่น: **Bileaflet thickening, Fused commissures, 'Hockey-Stick' Anterior Mitral Leaflet & Eccentric Posteriorly Directed MR Jet**!",
-      "**Rheumatic Aortic Valvulitis — Pathological AR (ภาพที่ 2 — AHA 2015 Echo Cutoffs ครบ 4 ข้อ!)**: (1) เห็นใน **>= 2 Views**, (2) **Jet Length >= 1.0 cm** อย่างน้อย 1 view, (3) **Peak Velocity > 3.0 m/s**, (4) **Pandiastolic jet** อย่างน้อย 1 envelope — พบ **Rolled / Thickened Aortic Cusp Edges** (สำคัญ: ประเทศไทยเป็น **Moderate-to-High Risk Population** สำหรับ Revised Jones Criteria 2015 -> **Subclinical Echo Carditis นับเป็น Major Criterion!**)"
+      "**Rheumatic Aortic Valvulitis — Pathological AR (ภาพที่ 2 — AHA 2015 Echo Cutoffs ครบ 4 ข้อ!)**: (1) เห็นใน **>= 2 Views**, (2) **Jet Length >= 1.0 cm** อย่างน้อย 1 view, (3) **Peak Velocity > 3.0 m/s**, (4) **Pandiastolic jet** อย่างน้อย 1 envelope — พบ **Rolled / Thickened Aortic Cusp Edges** (สำคัญ: ประเทศไทยเป็น **Moderate-to-High Risk Population** สำหรับ Revised Jones Criteria 2015 -> **Subclinical Echo Carditis นับเป็น Major Criterion!**)",
+      "**2015 AHA Revised Jones Doppler Echo Cutoffs (ภาพที่ 3 — ต้องครบทั้ง 4 ข้อเพื่อวินิจฉัย Subclinical/Clinical Carditis!)**: **Pathological MR**: (1) เห็น >= 2 views, (2) **Jet length >= 2 cm** อย่างน้อย 1 view, (3) **Peak velocity > 3 m/s**, (4) Pansystolic; **Pathological AR**: (1) เห็น >= 2 views, (2) **Jet length >= 1 cm**, (3) **Peak velocity > 3 m/s**, (4) Pandiastolic!"
     ],
     "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (AHA 2015 Jones Criteria; p.39–42)",
     "images": [
@@ -4403,6 +4404,10 @@
       {
         "view": "2D & Color Doppler Echo — Rheumatic Aortic Cusp Thickening & Pathological AR (>= 1 cm)",
         "src": "/radiology/ped-rhd-aortic-echo.webp"
+      },
+      {
+        "view": "2015 AHA Revised Jones Criteria — Doppler Echocardiographic Cutoffs for Pathological MR & AR",
+        "src": "/radiology/ped-arf-aha-doppler-echo-criteria.webp"
       }
     ]
   },
@@ -8975,5 +8980,186 @@
       "**Warning Signs & Fluid Pitfalls**: ปวดท้องรุนแรง, อาเจียนต่อเนื่อง, ตับโต `> 2 cm`, เลือดออกเยื่อบุ, ซึม/กระสับกระส่าย, Hct สูงพร้อม Plt ลดฮวบ -> ให้ **Isotonic Crystalloid (0.9% NSS / 5% D/NSS)** ปรับตาม Hct & Urine output อย่างใกล้ชิด และ **ระวังลด Rate ทันทีเมื่อเข้าสู่ Recovery Phase** เพื่อป้องกัน **Acute Pulmonary Edema (Volume Overload)!**"
     ],
     "source_note": "Y4/PED/LECTURE/INFECTIOUS/Dengue-20hemorrhagic-20fever_68.pdf.pdf (พญ.จุฑารัตน์ เมฆมัลลิกา, 2568; p.4, 6–10)"
+  },
+  {
+    "id": "surg-urolithiasis-kub-ncct-ivp-decompression",
+    "ward": "SURG",
+    "modality": "Non-Contrast CT KUB + Plain KUB + Decompression Fluoroscopy (5 Views)",
+    "diagnosis": "Urolithiasis (Staghorn & Ureteric Calculi) & Emergency Obstructive Urosepsis Decompression (DJ Stent / PCN)",
+    "image": "/radiology/surg-urolithiasis-noncontrast-ct-kub.webp",
+    "images": [
+      {
+        "view": "Non-Contrast CT KUB (Gold Standard, Sensitivity 95–98%) — Hyperdense Renal/Ureteric Calculus & Hydronephrosis",
+        "src": "/radiology/surg-urolithiasis-noncontrast-ct-kub.webp"
+      },
+      {
+        "view": "Plain KUB X-ray — Right Staghorn Calculus (Struvite/Infection Stone) & Bilateral Renal Calculi",
+        "src": "/radiology/surg-urolithiasis-staghorn-kub-xray.webp"
+      },
+      {
+        "view": "Plain KUB X-ray — Radiopaque Left Proximal & Distal Ureteric Calculi Along Ureteral Course",
+        "src": "/radiology/surg-ureteric-calculus-kub-xray.webp"
+      },
+      {
+        "view": "Emergency Internal Urinary Diversion — Double-J (DJ) Ureteral Stent Placement on Plain KUB",
+        "src": "/radiology/surg-urosepsis-dj-stent-kub-xray.webp"
+      },
+      {
+        "view": "Emergency External Urinary Diversion — Percutaneous Nephrostomy (PCN) Diagram & Fluoroscopy",
+        "src": "/radiology/surg-urosepsis-pcn-nephrostomy-fluoro.webp"
+      }
+    ],
+    "findings": [
+      "**Non-Contrast CT KUB — Gold Standard (ภาพที่ 1)**: ตรวจพบนิ่วเกือบทุกชนิดรวม **Uric acid stone** (ยกเว้น Indinavir/Protease inhibitor) เห็น **\"Soft-Tissue Rim Sign\"** รอบนิ่วในท่อไต (แยกจาก Pelvic phlebolith!) พร้อมวัดขนาด, ตำแหน่ง, ระดับ Hydronephrosis และ **Hounsfield Units (HU)** (`> 1,000 HU` แข็งมาก -> ESWL ไม่ค่อยแตก!)",
+      "**Plain KUB Radiopacity & Staghorn Calculus (ภาพที่ 2–3)**: **Radiopaque** (CaOx, CaPO4) | **Poorly radiopaque** (Struvite/MAP, Cystine) | **Radiolucent** (**Uric acid** -> รักษาด้วย Urine alkalinization `pH > 5.5`!); **Staghorn calculus** รูปเขากวางเต็มกรวยไตสัมพันธ์กับเชื้อ Urease-producing (*Proteus*, *Klebsiella*) -> **PCNL**!",
+      "**EAU 2023 Size Cutoffs & LIFE-SAVING UROSEPSIS RULE (ภาพที่ 4–5)**: นิ่วท่อไต **`< 5 mm`** หลุดเอง ~68–85% | Distal ureter **`> 5 mm` (5–10 mm)** ให้ **Medical Expulsive Therapy (Alpha-blocker เช่น Tamsulosin)** | **Obstructive Urosepsis / Solitary Kidney / Bilateral Obstruction + AKI**: **ห้ามทำ Definitive stone removal ทันที!** -> ต้อง **Emergency Decompression** ด้วย **Double-J Stent (Internal)** หรือ **PCN (External)** + IV Antibiotics ด่วน!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-Stone.pdf (Dr. Supawit Luangphattarawong, MD — EAU 2023; p.9–10, 26, 38–44, 51)"
+  },
+  {
+    "id": "surg-renal-cell-carcinoma-ct-us-staging",
+    "ward": "SURG",
+    "modality": "Renal Ultrasound + Contrast CT Abdomen & TNM Staging (2 Views)",
+    "diagnosis": "Renal Cell Carcinoma (RCC) — Solid Enhancing Renal Mass, TNM Cutoffs & IVC Tumor Thrombus",
+    "image": "/radiology/surg-rcc-ultrasound-coronal-ct.webp",
+    "images": [
+      {
+        "view": "Renal Ultrasound (Screening) & Coronal Contrast CT Abdomen — Heterogeneous Exophytic Solid Renal Mass Distorting Contour",
+        "src": "/radiology/surg-rcc-ultrasound-coronal-ct.webp"
+      },
+      {
+        "view": "RCC TNM Staging Cutoffs (T1 <= 7 cm / T1a <= 4 cm / T3 Renal Vein–IVC Thrombus / T4 Beyond Gerota Fascia)",
+        "src": "/radiology/surg-rcc-tnm-staging-ivc-thrombus.webp"
+      }
+    ],
+    "findings": [
+      "**Contrast CT Abdomen — Gold Standard for Diagnosis & Staging (ภาพที่ 1)**: พบ **Solid enhancing renal mass** (`> 15–20 HU` enhancement หลังฉีดสี) ขอบนูนดันผิดรูปไต (Renal contour distortion) ร่วมกับ Central necrosis/hemorrhage; **ไม่ต้องทำ Percutaneous Biopsy เป็น Routine** ก่อนผ่าตัดหาก CT เข้าได้ชัดเจน! (ระวัง Classic triad Flank pain + Hematuria + Mass พบเพียง 10–15% ส่วนใหญ่เจอโดยบังเอิญ!)",
+      "**Surgical TNM Size Cutoffs & Venous Invasion (ภาพที่ 2)**: **Stage I (T1 <= 7 cm)**: โดยเฉพาะ **T1a (`<= 4 cm`) -> Partial Nephrectomy (Nephron-Sparing Surgery) เป็น Treatment of Choice!** | **Stage II (T2 > 7 cm)** confined to kidney | **Stage III (T3)**: ลุกลาม Perinephric fat หรือ **Renal vein (~30%) / IVC tumor thrombus (5–10%)** แต่ยังไม่ทะลุ Gerota fascia | **Stage IV (T4)**: ทะลุ **Gerota fascia** หรือต่อมหมวกไตข้างเดียวกัน / Distant metastasis (ปอด 75%, กระดูก 20%, ตับ 18%)",
+      "**Paraneoplastic & Genetics Pearls**: Hypercalcemia (PTHrP), Polycythemia (EPO), Hypertension (Renin), **Stauffer syndrome** (Non-metastatic hepatic dysfunction), **Left-sided varicocele ที่ไม่ยุบเมื่อนอนราบ** (Left renal vein thrombus!); นึกถึง **von Hippel–Lindau (VHL)** หากเป็น RCC อายุน้อยหรือสองข้าง!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-Renal Cell Carcinoma.pdf (EAU Guidelines; p.3–4, 9–12, 16)"
+  },
+  {
+    "id": "surg-testicular-cancer-scrotal-us-tnm",
+    "ward": "SURG",
+    "modality": "Scrotal Ultrasound + Color Doppler & AJCC TNM / Tumor Marker Table (2 Views)",
+    "diagnosis": "Testicular Germ Cell Tumor — Intratesticular Hypoechoic Mass & AJCC Serum Marker Staging (S0–S3)",
+    "image": "/radiology/surg-testicular-cancer-scrotal-doppler-us.webp",
+    "images": [
+      {
+        "view": "Scrotal Ultrasound + Color Doppler — Solid Hypoechoic Intratesticular Mass with Internal Vascularity",
+        "src": "/radiology/surg-testicular-cancer-scrotal-doppler-us.webp"
+      },
+      {
+        "view": "AJCC Testicular Cancer TNM & Serum Tumor Marker Staging (LDH, beta-hCG, AFP — S0 through S3)",
+        "src": "/radiology/surg-testicular-cancer-ajcc-tnm-markers.webp"
+      }
+    ],
+    "findings": [
+      "**Scrotal Ultrasound — First-Line Diagnostic Test (ภาพที่ 1)**: พบ **Solid intratesticular hypoechoic / heterogeneous mass** ที่มี **Internal hypervascularity** บน Color Doppler ในชายอายุ 20–34 ปี (ปัจจัยเสี่ยงสำคัญ: **Cryptorchidism** เพิ่มความเสี่ยง 2–8 เท่า!) — **กฎเหล็ก: ก้อนในเนื้ออัณฑะ (Intratesticular) ถือเป็นมะเร็งไว้ก่อนเสมอ!**",
+      "**ABSOLUTE CONTRAINDICATION — DO NOT DO TRANS-SCROTAL BIOPSY!**: ห้ามเจาะตัดชิ้นเนื้อผ่านถุงอัณฑะเด็ดขาดเพราะจะทำให้เซลล์มะเร็งแพร่กระจายเข้าทางเดินน้ำเหลืองของถุงอัณฑะ (**Inguinal LN** แทนที่จะเป็น Retroperitoneal para-aortic LN!) -> การวินิจฉัยและรักษาเบื้องต้นคือ **Radical Inguinal Orchiectomy (High ligation of spermatic cord)**!",
+      "**Serum Tumor Markers & Staging Cutoffs (ภาพที่ 2)**: เจาะ **AFP, beta-hCG, LDH** ก่อนผ่าตัด + ทำ **CT Chest/Abdomen/Pelvis** หา Retroperitoneal LN; **Pure Seminoma จะมี AFP ปกติเสมอ!** (หาก AFP สูง = มี Non-seminomatous component ทันที แม้ชิ้นเนื้ออ่านเป็น Seminoma!); โรคตอบสนองต่อการรักษาดีมาก (> 95%–99% 5-yr survival ใน Stage I!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Uro Sx/-Testicular cancer.pdf.pdf (p.2–7, 9–11)"
+  },
+  {
+    "id": "ped-kawasaki-disease-coronary-aneurysm-aha-2024",
+    "ward": "PED",
+    "modality": "Echocardiography Z-Score Algorithm & Coronary Aneurysm Classification (2 Views — 2024 AHA)",
+    "diagnosis": "Kawasaki Disease (2024 AHA) — Incomplete KD Algorithm & Coronary Artery Aneurysm Z-Score Cutoffs",
+    "image": "/radiology/ped-kawasaki-aha-2024-echo-algorithm.webp",
+    "images": [
+      {
+        "view": "2024 AHA Kawasaki Disease Evaluation & Management Algorithm (Complete vs Incomplete KD & Echo Z-Score)",
+        "src": "/radiology/ped-kawasaki-aha-2024-echo-algorithm.webp"
+      },
+      {
+        "view": "Coronary Artery Aneurysm Morphology — Saccular vs Fusiform vs Giant/Ruptured Aneurysm",
+        "src": "/radiology/ped-kawasaki-coronary-aneurysm-types.webp"
+      }
+    ],
+    "findings": [
+      "**2024 AHA Complete vs Incomplete KD & Echo Z-Score Cutoffs (ภาพที่ 1 — Circulation 2024)**: ไข้ `>= 4–5 วัน` + `>= 4/5` อาการหลัก (CRASH & Burn); หากเป็น **Incomplete KD** (`2–3 ข้อ` หรือทารกไข้ไม่ทราบสาเหตุ `>= 7 วัน`) + `CRP >= 3 mg/dL` หรือ `ESR >= 40 mm/h` ให้ดู Lab เสริม `>= 3 ข้อ` หรือ **Echocardiogram ผิดปกติ (`Z-score LAD หรือ RCA >= 2.5`!)**",
+      "**Coronary Aneurysm Severity & Antithrombotic Cutoffs (ภาพที่ 2)**: การให้ **IVIG 2 g/kg ภายใน 10 วันแรก** ลดความเสี่ยง Coronary aneurysm จาก **25% เหลือ 4–5%**; **Small aneurysm (`Z 2.5 to < 5`)** -> Low-dose Aspirin | **Medium (`Z 5 to < 10`, `< 8 mm`)** -> Aspirin + Clopidogrel | **Giant Aneurysm (`Z >= 10` หรือ `>= 8 mm`!)** -> **Systemic Anticoagulation (Warfarin / LMWH / DOAC) + Aspirin** เพื่อป้องกัน Coronary thrombosis / MI!",
+      "**Follow-Up & Vaccination Pearl**: ทำ Serial Echo ที่ Baseline, 1–2 สัปดาห์ และ 4–6 สัปดาห์ (รวม Advanced coronary CTA/MRI หากมี Aneurysm); **ต้องเลื่อนวัคซีนเชื้อเป็น (MMR, Varicella) ออกไป 11 เดือนหลังได้รับ IVIG!**"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (AHA Scientific Statement, Circulation 2024; p.8, 13–15, 18, 23–25)"
+  },
+  {
+    "id": "ped-cardiac-tamponade-pulsus-paradoxus-hemodynamics",
+    "ward": "PED",
+    "modality": "Pericardial Hemodynamics Diagram & Arterial Waveform (2 Views)",
+    "diagnosis": "Cardiac Tamponade & Pulsus Paradoxus (Inspiratory SBP Drop > 10 mmHg)",
+    "image": "/radiology/ped-cardiac-tamponade-ventricular-collapse-diagram.webp",
+    "images": [
+      {
+        "view": "Cardiac Tamponade Mechanism — Pericardial Effusion Causing Diastolic RV/RA Collapse & Ventricular Interdependence",
+        "src": "/radiology/ped-cardiac-tamponade-ventricular-collapse-diagram.webp"
+      },
+      {
+        "view": "Pulsus Paradoxus Arterial Line / BP Waveform — Exaggerated Inspiratory SBP Drop > 10 mmHg (110 -> 90 mmHg)",
+        "src": "/radiology/ped-pulsus-paradoxus-arterial-waveform.webp"
+      }
+    ],
+    "findings": [
+      "**Pathophysiology — Ventricular Interdependence (ภาพที่ 1)**: น้ำในช่องเยื่อหุ้มหัวใจบีบอัดจนความดัน Pericardial สูงกว่าความดันในห้องหัวใจ -> เกิด **RA systolic collapse** และ **RV diastolic collapse** บน Echocardiogram; เมื่อหายใจเข้า Venous return เข้า RV เพิ่มขึ้นทำให้ **Interventricular septum โป่งดันเข้า LV** -> ลด LV preload & Stroke volume ทันที!",
+      "**Pulsus Paradoxus Diagnostic Cutoff (ภาพที่ 2)**: ความดันโลหิตตัวบน (SBP) **ลดลงมากกว่า 10 mmHg ขณะหายใจเข้าปกติ** (`Inspiratory SBP drop > 10 mmHg` เช่น 110 -> 90 mmHg = 20 mmHg!); พบได้ใน **Cardiac Tamponade**, **Severe Asthma / Status Asthmaticus**, **Constrictive / Restrictive Pericarditis**, และ Massive PE",
+      "**Beck Triad & Emergency Management**: Hypotension + JVD + Muffled heart sounds (+ Electrical alternans / Low voltage บน EKG) -> ห้ามให้ Diuretics/Vasodilators! เติม IV fluid ประคองชั่วคราว และทำ **Emergency Echo-Guided Pericardiocentesis** ทันที!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (p.109–110)"
+  },
+  {
+    "id": "ped-acute-leukemia-all-aml-smear-morphology",
+    "ward": "PED",
+    "modality": "Bone Marrow Smear Morphology & Diagnostic Cutoffs (3 Views)",
+    "diagnosis": "Pediatric Acute Leukemia (ALL FAB L1–L3 vs AML Auer Rods) & Severe Aplastic Anemia",
+    "image": "/radiology/ped-all-fab-l1-l2-l3-bone-marrow-smear.webp",
+    "images": [
+      {
+        "view": "ALL Bone Marrow Smear — FAB L1 (Small Uniform), L2 (Larger Pleomorphic) & L3 (Burkitt Deep Basophilic Vacuolated Blasts)",
+        "src": "/radiology/ped-all-fab-l1-l2-l3-bone-marrow-smear.webp"
+      },
+      {
+        "view": "AML Bone Marrow Smear — Myeloblasts with Fine Open Chromatin, Prominent Nucleoli & Classic Pink-Red Auer Rod",
+        "src": "/radiology/ped-aml-myeloblast-auer-rod-smear.webp"
+      },
+      {
+        "view": "Aplastic Anemia vs Severe Aplastic Anemia Diagnostic Cutoffs & Markedly Hypocellular Fatty Bone Marrow Biopsy",
+        "src": "/radiology/ped-severe-aplastic-anemia-criteria-bm.webp"
+      }
+    ],
+    "findings": [
+      "**Acute Leukemia Diagnostic Cutoffs (ภาพที่ 1–2)**: มะเร็งเด็กที่พบบ่อยที่สุด (**ALL ~77%**, Peak 2–5 ปี) -> วินิจฉัยยืนยันจาก Bone Marrow: **Blasts >= 25% สำหรับ ALL** และ **>= 20% สำหรับ AML**; **ALL FAB L3 (Burkitt-type)** มี Cytoplasm สีน้ำเงินเข้มและ **Vacuoles ชัดเจน** -> **เสี่ยง Tumor Lysis Syndrome (TLS) สูงมาก!** (ตรวจ CXR หา **Anterior mediastinal mass** ใน T-ALL และตรวจ **CSF > 5 WBC/µL + Blasts = CNS-3**!)",
+      "**AML Pathognomonic Clue — Auer Rod (ภาพที่ 2)**: Myeloblast มีขนาดใหญ่กว่า, Chromatin โปร่งละเอียด, Nucleoli เด่น 2–5 อัน และพบแท่งสีชมพูแดงในไซโทพลาสซึม (**Auer rod — ลูกศรชมพู**) ซึ่งเป็นตัวแยกขาดว่าเป็น **Myeloid lineage (AML)**; หากพบเป็นมัด (**Faggot cells = APL / AML-M3**) ร่วมกับ DIC -> ต้องให้ **ATRA ฉุกเฉิน!**",
+      "**Severe Aplastic Anemia (SAA) Cutoffs (ภาพที่ 3)**: Pancytopenia + **Bone Marrow Cellularity < 25%** (แทนที่ด้วยเซลล์ไขมัน) ร่วมกับ >= 2 ใน 3 ข้อ: **ANC < 500 /µL** (Very severe `< 200`), **Platelet < 20,000 /µL**, **Reticulocyte < 1% หรือ < 20,000 /µL** -> รักษาด้วย Matched Sibling **HSCT** หรือ Immunosuppressive therapy (ATG + Cyclosporine)!"
+    ],
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out 681103 LEUKEMIA.pdf (Lanzkowsky Pediatric Hematology 6e & National Protocol 2566; p.9, 24–25, 28–31, 74)"
+  },
+  {
+    "id": "obgyn-pelvic-organ-prolapse-popq-delancey",
+    "ward": "OBGYN",
+    "modality": "Urogynecology Anatomical Support & POP-Q Quantitative Staging (3 Views — Berek & Novak 16e)",
+    "diagnosis": "Pelvic Organ Prolapse (POP) — DeLancey Support Levels I–III & POP-Q Staging (Stage 0–IV)",
+    "image": "/radiology/obgyn-pop-q-9point-grid-landmarks.webp",
+    "images": [
+      {
+        "view": "POP-Q 9-Point Quantitative Grid & Sagittal Anatomical Landmarks (Aa, Ba, C, D, Ap, Bp, TVL, Gh, Pb)",
+        "src": "/radiology/obgyn-pop-q-9point-grid-landmarks.webp"
+      },
+      {
+        "view": "DeLancey Levels I–III of Pelvic Support (Level I Apical, Level II Anterior/Posterior Wall, Level III Perineal Body)",
+        "src": "/radiology/obgyn-pop-delancey-pelvic-support-levels.webp"
+      },
+      {
+        "view": "POP-Q Quantitative Staging Cutoffs (Stage 0 through Stage IV — Relative to Hymen = 0 cm)",
+        "src": "/radiology/obgyn-pop-q-stages-0to4-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**DeLancey Levels of Support (ภาพที่ 2 — Berek & Novak 16e)**: **Level I (Cardinal–Uterosacral ligament complex)** เสียหายเกิด **Apical / Uterine / Vaginal vault prolapse** | **Level II (Arcus Tendineus Fascia Pelvis / Pubocervical & Rectovaginal fascia)** เสียหายเกิด **Cystocele (Anterior — พบบ่อยสุด 34%)** หรือ **Rectocele (Posterior 19%)** | **Level III (Perineal membrane & Perineal body)** เสียหายเกิด **Urethrocele / Perineal descent**",
+      "**POP-Q Measurement & Quantitative Stage Cutoffs (ภาพที่ 1 & 3 — วัดขณะเบ่ง Valsalva สูงสุด ยกเว้น TVL; Reference Hymen = 0 cm)**: **Stage 0** (ไม่หย่อน: `Aa, Ba, Ap, Bp = -3`, `C/D` ระหว่าง `-TVL` ถึง `-(TVL-2)`) | **Stage I** (ส่วนยื่นต่ำสุด **`< -1 cm`** เหนือ Hymen) | **Stage II** (**`-1 cm ถึง +1 cm`** รอบ Hymen) | **Stage III** (**`> +1 cm` แต่ `< +(TVL - 2) cm`**) | **Stage IV** (**`>= +(TVL - 2) cm`** — Procidentia / Complete eversion!)",
+      "**Management Pearls**: **Conservative**: Lifestyle + **Pelvic Floor Muscle Training (PFMT)** + **Vaginal Pessary** (**Support / Ring pessary** สำหรับ Stage I–II; **Space-filling / Gellhorn pessary** สำหรับ Stage III–IV) | **Surgical Repair**: พิจารณาในผู้ป่วย **Symptomatic >= Stage II** ที่ล้มเหลวหรือไม่ต้องการ Conservative (Sacrocolpopexy / Sacrospinous fixation / Anterior-Posterior colporrhaphy / Colpocleisis)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Pelvic Organ Prolapse's kirana-3.pdf (Berek & Novak's Gynecology 16th Ed; p.7, 12, 15, 36, 44)"
   }
 ]

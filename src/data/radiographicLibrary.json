@@ -3178,5 +3178,235 @@
       "Echocardiography (Gold Standard สำหรับ Tamponade): พบ Echo-free space รอบหัวใจขนาดใหญ่ (> 20 mm = Large effusion), **Late-diastolic Right Atrial (RA) collapse** (ไวที่สุด), **Early-diastolic Right Ventricular (RV) free wall collapse** (จำเพาะที่สุด), Dilated IVC without respiratory collapse (> 50%) และ Mitral inflow respiratory variation > 25% → Indication ทำ Urgent Echo-guided Pericardiocentesis!"
     ],
     "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (ESC Pericardial Guidelines)"
+  },
+  {
+    "id": "neonate-ea-tef-coiled-ng-cxr",
+    "ward": "NEONATE",
+    "modality": "CXR + Babygram (Neonatal AP)",
+    "diagnosis": "Esophageal Atresia & Tracheoesophageal Fistula (EA/TEF — Coiled OG/NG Tube & Gross Types A–E)",
+    "image": "/radiology/neo-ea-tef-coiled-ng-cxr.webp",
+    "images": [
+      {
+        "view": "Neonatal Babygram — Coiled NG/OG Tube in Upper Esophageal Pouch (Gasless vs Air-Filled Bowel)",
+        "src": "/radiology/neo-ea-tef-coiled-ng-cxr.webp"
+      },
+      {
+        "view": "Gross Classification of EA/TEF (Type A Pure EA, Type C Most Common ~85%, Type E H-Type)",
+        "src": "/radiology/neo-ea-tef-gross-types-diagram.webp"
+      }
+    ],
+    "findings": [
+      "Classic Sign บน Babygram / CXR: สอดสาย NG/OG tube (เบอร์ 8–10 Fr) ไม่ผ่านลงกระเพาะอาหารและเห็นสายขดม้วน (Coiled NG/OG tube) ค้างอยู่ใน Upper esophageal pouch ระดับกระดูกสันหลัง T2–T4",
+      "แยกชนิดจากปริมาณลมในช่องท้อง: (1) Gasless abdomen (ไม่มีลมในกระเพาะ/ลำไส้เลย) → Pure EA ไม่มี Distal TEF (Gross Type A ~8% หรือ Type B ~1%) (2) มีลมในกระเพาะและลำไส้ → EA with Distal TEF (**Gross Type C พบบ่อยที่สุด ~85%**)",
+      "การคัดกรองร่วม (VACTERL Association — พบ ~50%): ตรวจ Vertebral anomalies (Hemivertebrae บน CXR), Anorectal malformation, Cardiac (Echo), Renal (Renal US) และ Limb anomalies — ห้ามป้อนนมและห้ามใส่ Barium (เสี่ยง Chemical pneumonitis!) ให้ NPO + Head-up 30–45° + Continuous low-pressure pouch suction (Replogle tube)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/Newborn mix by saiify สอนน้อง.pdf (Avery's Diseases of the Newborn 11e)"
+  },
+  {
+    "id": "neonate-ivh-cranial-us",
+    "ward": "NEONATE",
+    "modality": "Cranial Ultrasound (Transfontanelle — Coronal & Sagittal)",
+    "diagnosis": "Neonatal Germinal Matrix / Intraventricular Hemorrhage (GMH-IVH Grade I–IV in Preterm)",
+    "image": "/radiology/neo-ivh-grade-cranial-us.webp",
+    "findings": [
+      "คัดกรองด้วย Transfontanelle Cranial Ultrasound ในทารกคลอดก่อนกำหนด (GA < 32 wk หรือ BW < 1,500 g) ที่อายุ 7–14 วัน และซ้ำที่ GA 36–40 wk (90% เกิดภายใน 72 ชั่วโมงแรกหลังคลอด!)",
+      "Papile / Volpe Grading Cut-offs บน Cranial US: Grade I = เลือดออกจำกัดอยู่ใน Germinal matrix (Caudothalamic groove) เท่านั้น, Grade II = เลือดออกเข้าสู่ Lateral ventricle (< 50% ของพื้นที่) โดย **ไม่มี** Ventricular dilatation, Grade III = เลือดออกใน Ventricle (> 50%) ร่วมกับ **Acute Ventricular Dilatation**, Grade IV = Periventricular Hemorrhagic Infarction (PVHI — เลือดออก/เนื้อสมองตายลามเข้าสู่ Periventricular white matter parenchyma)",
+      "พยากรณ์โรคและการติดตาม: Grade I–II พยากรณ์โรคดีมาก; Grade III–IV เสี่ยง Post-hemorrhagic hydrocephalus (ติดตาม Head circumference + Ventricular index ต่อเนื่อง) และ Cerebral palsy / Neurodevelopmental delay สูง"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/Newborn mix by saiify สอนน้อง.pdf (Avery's / AAP Preterm Cranial US Guidelines)"
+  },
+  {
+    "id": "surg-bladder-rupture-cystogram-ct",
+    "ward": "SURG",
+    "modality": "Retrograde Cystogram + CT Cystogram",
+    "diagnosis": "Bladder Rupture (Extraperitoneal 'Flame-Shaped' vs Intraperitoneal Bowel-Loop Contrast)",
+    "image": "/radiology/surg-bladder-rupture-extraperitoneal-cystogram.webp",
+    "images": [
+      {
+        "view": "Retrograde Cystogram — Extraperitoneal Rupture ('Flame-Shaped' Contrast in Perivesical Space)",
+        "src": "/radiology/surg-bladder-rupture-extraperitoneal-cystogram.webp"
+      },
+      {
+        "view": "CT Cystogram Coronal — Intraperitoneal Rupture (Contrast Outlining Bowel Loops & Paracolic Gutters)",
+        "src": "/radiology/surg-bladder-rupture-intraperitoneal-ct-cystogram.webp"
+      }
+    ],
+    "findings": [
+      "ความสำคัญและเทคนิค: ~80–95% ของ Blunt bladder rupture พบร่วมกับ Pelvic fracture — การตรวจยืนยันต้องทำ **Retrograde Cystogram / CT Cystogram** โดยเติมสารทึบรังสีผ่าน Foley ≥ 300–350 mL (ไม่ใช้แค่ IV contrast excretory phase เพราะจะพลาดรูรั่ว!) และถ่าย Post-drainage film เสมอ",
+      "Extraperitoneal Bladder Rupture (~60–80% — มักเกิดจากเศษกระดูกเชิงกรานแทง): เห็น Contrast รั่วเป็นริ้วคล้ายเปลวไฟ ('Flame-shaped' / 'Molar tooth' sign) จำกัดอยู่รอบกระเพาะปัสสาวะ (Space of Retzius) → **Management: Conservative** ใส่ Foley catheter ขนาดใหญ่ (18–20 Fr) คาไว้อย่างน้อย 10–14 วัน แล้วทำ Cystogram ยืนยันก่อนถอด",
+      "Intraperitoneal Bladder Rupture (~15–25% — มักเกิดจากแรงกระแทกหน้าท้องขณะกระเพาะปัสสาวะเต็ม แตกที่ Dome): เห็น Contrast รั่วกระจายเข้าช่องท้องเคลือบขอบลำไส้ (Outlining bowel loops) และ Paracolic gutters → **Management: Immediate Surgical Exploration & Primary Repair** (ห้ามรักษาแบบ Conservative เพราะเสี่ยง Chemical peritonitis / Sepsis!)"
+    ],
+    "source_note": "Y5/Trauma/KUB Trauma.pdf (ATLS 11e / AUA Urotrauma Guidelines)"
+  },
+  {
+    "id": "surg-urethral-injury-rug",
+    "ward": "SURG",
+    "modality": "Retrograde Urethrography (RUG — Oblique Fluoroscopy)",
+    "diagnosis": "Urethral Injury (Posterior vs Anterior Urethral Disruption on Retrograde Urethrogram)",
+    "image": "/radiology/surg-urethral-injury-rug-extravasation.webp",
+    "images": [
+      {
+        "view": "Retrograde Urethrogram (RUG) — Complete Urethral Disruption with Contrast Extravasation",
+        "src": "/radiology/surg-urethral-injury-rug-extravasation.webp"
+      },
+      {
+        "view": "RUG Diagnostic Technique — Gentle Contrast Injection Before Any Blind Foley Catheterization",
+        "src": "/radiology/surg-urethral-injury-rug-technique.webp"
+      }
+    ],
+    "findings": [
+      "Classic Triad ที่ต้องสงสัย Urethral Injury (ห้ามสอด Foley แบบสุ่มเด็ดขาด!): (1) Blood at urethral meatus (สำคัญที่สุด!) (2) Inability to void / Palpable distended bladder (3) Perineal butterfly hematoma หรือ 'High-riding' prostate บน DRE (สัมพันธ์กับ Pelvic fracture → Posterior urethral injury; Straddle injury → Anterior bulbar urethral injury)",
+      "Retrograde Urethrogram (RUG) Finding: วางปลาย Foley เล็กไว้ที่ Fossa navicularis เติมบอลลูน 1–2 mL แล้วฉีด Water-soluble contrast 20–30 mL ในท่า Oblique 30° — พบ Contrast extravasation ออกนอกท่อปัสสาวะ (Partial tear = ยังมีสารทึบผ่านเข้ากระเพาะปัสสาวะได้; Complete disruption = ไม่มีสารทึบเข้ากระเพาะปัสสาวะเลย)",
+      "Initial Management (AUA / ATLS 11e): ห้ามพยายามสอด Foley ซ้ำเพราะจะเปลี่ยน Partial tear เป็น Complete tear! ให้ทำ **Suprapubic Cystostomy** (หรือ Single gentle endoscopic primary realignment โดย Urologist) แล้ววางแผน Delayed urethroplasty"
+    ],
+    "source_note": "Y5/Trauma/KUB Trauma.pdf (ATLS 11e / AUA Urotrauma Guidelines)"
+  },
+  {
+    "id": "surg-ureteral-injury-ct-ivp",
+    "ward": "SURG",
+    "modality": "CT Urography (Delayed Excretory Phase) + Retrograde Pyelogram / IVP",
+    "diagnosis": "Ureteral Injury (Iatrogenic & Trauma — Delayed Excretory CT Extravasation & Urinoma)",
+    "image": "/radiology/surg-ureteral-injury-ct-delayed-phase.webp",
+    "images": [
+      {
+        "view": "CT Abdomen/Pelvis Delayed Excretory Phase (10–15 min) — Right Ureteral Contrast Extravasation",
+        "src": "/radiology/surg-ureteral-injury-ct-delayed-phase.webp"
+      },
+      {
+        "view": "Retrograde Pyelography (RPG) & Intravenous Pyelography (IVP) — Ureteral Contrast Leak",
+        "src": "/radiology/surg-ureteral-injury-rpg-ivp.webp"
+      }
+    ],
+    "findings": [
+      "สาเหตุหลัก: ส่วนใหญ่เกิดจาก Iatrogenic (ผ่าตัด GYN/Colorectal/Urologic) หรือ Penetrating trauma — Hematuria อาจไม่มีใน 30–50% ของเคส! ดังนั้นต้องสงสัยสูงเมื่อมี Flank pain, Fever, Ileus หรือ Drain output สูง (ส่ง Drain fluid Creatinine >> Serum Cr)",
+      "CT with Delayed Excretory Phase (ถ่ายช้า 10–15 นาทีหลังฉีดสี — สำคัญมาก! Portal venous phase ปกติอาจมองไม่เห็น): พบ Contrast extravasation ออกนอกท่อไต, Medial perirenal urinoma, Hydronephrosis และขาดความต่อเนื่องของ Distal ureter (Lack of contrast in distal ureter)",
+      "Retrograde Pyelogram (RPG — แม่นยำสูงสุดในการระบุตำแหน่งและใส่ Double-J stent พร้อมกัน): Partial tear → รักษาด้วย Ureteral stenting; Complete transection → ผ่าตัดซ่อมตามระดับ (Proximal/Mid: Ureteroureterostomy; Distal: Ureteroneocystostomy ± Psoas hitch / Boari flap)"
+    ],
+    "source_note": "Y5/Trauma/KUB Trauma.pdf (AUA Urotrauma Guidelines)"
+  },
+  {
+    "id": "surg-testicular-rupture-scrotal-us",
+    "ward": "SURG",
+    "modality": "Scrotal Ultrasound + Color Doppler",
+    "diagnosis": "Testicular Rupture (Blunt Scrotal Trauma — Tunica Albuginea Disruption)",
+    "image": "/radiology/surg-testicular-rupture-scrotal-us.webp",
+    "findings": [
+      "Imaging มาตรฐานใน Blunt Scrotal Trauma (Sensitivity ~100%, Specificity > 90%): High-frequency Scrotal Ultrasound + Color Doppler",
+      "Key Diagnostic Findings: (1) Loss of contour / **Disruption of the echogenic Tunica Albuginea** (ลูกศรสีขาว — เกณฑ์วินิจฉัยจำเพาะที่สุด!) (2) Heterogeneous testicular parenchyma (เลือดออกและเนื้อเยื่อแตกกระจาย) (3) Extrusion of seminiferous tubules ร่วมกับ Hematocele (เลือดคั่งใน Tunica vaginalis) และลดลงของ Intratesticular Doppler blood flow",
+      "Surgical Cut-off (AUA Urotrauma): **Emergent Scrotal Exploration & Debridement/Repair within 72 hours** → อัตราเก็บอัณฑะได้ (Testicular salvage rate) สูงถึง 80–90% (แต่หากล่าช้าเกิน 72 ชม. อัตราเก็บอัณฑะลดเหลือ < 45% และเสี่ยง Infection/Atrophy)"
+    ],
+    "source_note": "Y5/Trauma/KUB Trauma.pdf (AUA Urotrauma Guidelines)"
+  },
+  {
+    "id": "surg-liver-couinaud-hcc-triphasic-ct",
+    "ward": "SURG",
+    "modality": "Triphasic Contrast CT Liver (Arterial / Portal Venous / Delayed)",
+    "diagnosis": "Liver Surgical Anatomy (Couinaud Segments I–VIII) & Hepatocellular Carcinoma (HCC Triphasic CT — Arterial Hyperenhancement & Washout)",
+    "image": "/radiology/surg-hcc-triphasic-ct-washout.webp",
+    "images": [
+      {
+        "view": "Triphasic CT Liver — Classic HCC (Arterial Hyperenhancement → Portal Venous & Delayed Washout)",
+        "src": "/radiology/surg-hcc-triphasic-ct-washout.webp"
+      },
+      {
+        "view": "Couinaud Functional Liver Segments (I–VIII) & Cantlie's Line (Middle Hepatic Vein)",
+        "src": "/radiology/surg-liver-couinaud-ct-anatomy.webp"
+      },
+      {
+        "view": "CT Liver Landmarks — Right / Middle / Left Hepatic Veins & Portal Vein Bifurcation",
+        "src": "/radiology/surg-liver-triphasic-ct-segments.webp"
+      }
+    ],
+    "findings": [
+      "HCC Classic Triphasic CT/MRI Hallmark (LI-RADS 5 — วินิจฉัย HCC ในผู้ป่วยตับแข็ง/HBV ได้โดยไม่ต้องเจาะ Biopsy!): (1) **Arterial Phase (~30–40 s)**: Non-rim Arterial Phase Hyperenhancement (APHE — ก้อนสว่างชัดเพราะเลี้ยงด้วย Hepatic artery) (2) **Portal Venous (~70 s) & Delayed Phase (~3 min)**: Non-peripheral **Washout** (ก้อนมืดกว่าเนื้อตับรอบข้าง) ± Enhancing capsule",
+      "Couinaud Segmental Anatomy (แบ่งด้วย 3 Hepatic veins แนวตั้ง + Portal vein แนวนอน): Cantlie's line (Gallbladder fossa → IVC = Middle Hepatic Vein) แยก Right vs Left hemiliver; Superior segments = II, IVA, VIII, VII (เหนือ Portal vein); Inferior segments = III, IVB, V, VI (ใต้ Portal vein); Segment I = Caudate lobe (ระบายเลือดตรงเข้า IVC)",
+      "Surgical Resectability & Function Cut-offs: ประเมิน Child-Pugh Class A (MELD < 10 = Safe elective surgery; MELD > 15 = ห้ามผ่าตัดตับ พิจารณา Liver Transplant) และ Future Liver Remnant (FLR) ≥ 20–25% ในตับปกติ หรือ ≥ 40% ในตับแข็ง (Cirrhosis)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-The liver and portal hypertension PWP_8.8.68.pdf.pdf (AASLD / LI-RADS / Schwartz's 11e)"
+  },
+  {
+    "id": "ortho-pelvic-ring-trauma-young-burgess-ct-angio",
+    "ward": "ORTHO",
+    "modality": "Pelvis AP X-ray + 3D CT Pelvis + Pelvic Angiography (DSA)",
+    "diagnosis": "Unstable Pelvic Ring Fracture (Young-Burgess APC/LC/VS, Pelvic Binder Reduction & Arterial Angioembolization)",
+    "image": "/radiology/ortho-pelvic-fx-pre-post-binder-xray.webp",
+    "images": [
+      {
+        "view": "Pelvis AP X-ray — Open-Book Pelvic Disruption Before vs After Proper Pelvic Binder (Greater Trochanter Level)",
+        "src": "/radiology/ortho-pelvic-fx-pre-post-binder-xray.webp"
+      },
+      {
+        "view": "Young-Burgess Classification (AP Compression / Lateral Compression / Vertical Shear / Combined)",
+        "src": "/radiology/ortho-pelvic-fx-young-burgess-classification.webp"
+      },
+      {
+        "view": "3D CT Pelvis Reconstruction — Anterior & Posterior Pelvic Ring Planning",
+        "src": "/radiology/ortho-pelvic-fx-3d-ct-reconstruction.webp"
+      },
+      {
+        "view": "Pelvic Angiography (DSA) — Active Arterial Contrast Extravasation (Internal Iliac Branch) for Embolization",
+        "src": "/radiology/ortho-pelvic-fx-angiography-embolization.webp"
+      }
+    ],
+    "findings": [
+      "Young-Burgess Classification & Key Cut-offs: (1) **APC (Open-Book)**: APC I (Pubic symphysis diastasis < 2.5 cm — Stable), APC II (Diastasis ≥ 2.5 cm + Anterior SI ligament tear — Rotationally unstable), APC III (Complete SI disruption — Globally unstable, เสี่ยง Massive hemorrhage สูงมาก!) (2) **LC (Lateral Compression — พบบ่อยสุด)**: LC I (Sacral crush), LC II (Iliac wing crescent fx), LC III ('Windswept pelvis') (3) **VS (Vertical Shear)**: เลื่อนขึ้นด้านบน > 1 cm ทั้งหน้า-หลัง (Globally unstable!)",
+      "Pelvic Binder Placement (ATLS 11e / WSES): ต้องรัดที่ระดับ **Greater Trochanters** (ห้ามรัดสูงที่ Iliac crest เพราะจะยิ่งเปิดเชิงกราน!) พร้อมหมุนปลายเท้าเข้าใน (Internal rotation) เพื่อปิดปริมาตรอุ้งเชิงกรานและเกิด Tamponade effect (85% ของเลือดออกมาจาก Presacral venous plexus)",
+      "CT + Pelvic Angiography (DSA): หาก Hemodynamically unstable หรือพบ Active arterial contrast blush บน CT → ทำ **Pelvic Angioembolization** (หรือ Preperitoneal Pelvic Packing / REBOA Zone 3 หากไม่มี IR ทันที) — ตรวจหา Associated bladder/urethral injury ร่วมด้วยเสมอ!"
+    ],
+    "source_note": "Y5/Trauma/Pelvic trauma.pdf (ATLS 11th Ed / WSES Pelvic Trauma Guidelines)"
+  },
+  {
+    "id": "ortho-upper-cervical-spine-c1-c2-fx-xray-ct",
+    "ward": "ORTHO",
+    "modality": "C-Spine X-ray (Open-Mouth & Lateral) + CT Cervical Spine",
+    "diagnosis": "Upper Cervical Spine (C1–C2) Fractures: C1 Jefferson Burst, C2 Odontoid (Dens) & C2 Hangman's Fracture",
+    "image": "/radiology/ortho-c1-jefferson-burst-fx-xray-ct.webp",
+    "images": [
+      {
+        "view": "C1 Jefferson Burst Fracture — Open-Mouth Odontoid Overhang & Axial CT 4-Part Ring",
+        "src": "/radiology/ortho-c1-jefferson-burst-fx-xray-ct.webp"
+      },
+      {
+        "view": "C2 Odontoid (Dens) Fracture — Anderson & D'Alonzo Type I–III (Open-Mouth & Lateral X-ray)",
+        "src": "/radiology/ortho-c2-odontoid-dens-fx-xray.webp"
+      },
+      {
+        "view": "C2 Hangman's Fracture — Traumatic Spondylolisthesis of Axis (Bilateral Pars Interarticularis Fx)",
+        "src": "/radiology/ortho-c2-hangmans-fx-xray.webp"
+      }
+    ],
+    "findings": [
+      "1. **C1 Jefferson Burst Fracture** (Axial loading ลงกลางศีรษะ แตกทั้ง Anterior & Posterior arch ของ C1): บน Open-mouth Odontoid view วัด **Rule of Spence** → ผลรวมการยื่นออกด้านข้างของ C1 lateral masses เหนือ C2 (Combined overhang) **> 6.9 mm** (หรือ > 8.1 mm รวม magnification) บ่งชี้ Transverse Atlantal Ligament (TAL) ขาด = **Unstable!** (เช็ค ADI > 3 mm ในผู้ใหญ่ หรือ > 5 mm ในเด็ก)",
+      "2. **C2 Odontoid (Dens) Fracture** (Anderson & D'Alonzo): Type I (ปลายยอด Dens — Stable), **Type II** (ฐานคอ Dens — พบบ่อยสุด ~60% และ **Unstable / เสี่ยง Nonunion สูงมาก** โดยเฉพาะอายุ > 50 ปี, Displacement > 5 mm หรือ Angulation > 10° → พิจารณา Odontoid screw / C1–C2 fusion), Type III (แตกทะลุลง C2 body — แผลติดดีกว่า มักใส่ Halo/Collar)",
+      "3. **C2 Hangman's Fracture** (Hyperextension + Axial load → หัก Bilateral Pars interarticularis ของ C2 และ C2 เลื่อนไปข้างหน้าบน C3): Levine-Edwards Type I (เลื่อน < 3 mm, ไม่มี Angulation — Stable, Hard collar), Type II (เลื่อน > 3 mm + Angulation > 11° — Unstable), Type IIA (Angulation เด่น ห้ามดึง Traction!), Type III (ร่วมกับ C2–C3 Facet dislocation — ต้องผ่าตัด!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (ATLS 11e / AO Spine Upper Cervical Classification)"
+  },
+  {
+    "id": "ortho-subaxial-cervical-spine-trauma-xray-ct",
+    "ward": "ORTHO",
+    "modality": "C-Spine Lateral X-ray + CT Sagittal Reconstruction",
+    "diagnosis": "Subaxial C-Spine Trauma: ABCS Alignment & Soft-Tissue Cut-Offs, Locked Facet Dislocation, Teardrop & Clay-Shoveler's Fracture",
+    "image": "/radiology/ortho-cspine-lateral-alignment-soft-tissue.webp",
+    "images": [
+      {
+        "view": "Lateral C-Spine Adequacy & Alignment Lines (A–F) + Prevertebral Soft Tissue Cut-Offs",
+        "src": "/radiology/ortho-cspine-lateral-alignment-soft-tissue.webp"
+      },
+      {
+        "view": "CT C-Spine Sagittal — Perched / Locked Facet Joint Dislocation (Unstable!)",
+        "src": "/radiology/ortho-cspine-facet-dislocation-ct.webp"
+      },
+      {
+        "view": "Flexion Teardrop Fracture (Unstable Anterior Cord Risk) vs C7 Clay-Shoveler's Fracture (Stable)",
+        "src": "/radiology/ortho-cspine-teardrop-clayshoveler-xray.webp"
+      }
+    ],
+    "findings": [
+      "เกณฑ์อ่าน Lateral C-Spine (ต้องเห็นครบ C1 ถึงขอบบน T1! หากไม่เห็นให้ขอ Swimmer's view หรือ CT C-Spine): ตรวจ 3 เส้นโค้งเรียบ (Anterior vertebral line, Posterior vertebral line, Spinolaminar line) + **Prevertebral Soft Tissue Cut-offs** ('6 at 2, 22 at 6'): ระดับ **C2–C3 ปกติ < 7 mm** และระดับ **C6–C7 ปกติ < 21–22 mm** (หากหนาเกิน = สงสัย Occult fracture / Prevertebral hematoma!)",
+      "Cervical Facet Dislocation (CT Sagittal): Unilateral facet dislocation (Anterolisthesis ~25% ของความกว้าง vertebral body, 'Bow-tie sign') vs Bilateral locked facets (Anterolisthesis ≥ 50% — **Highly Unstable!** เสี่ยง Complete spinal cord injury สูง ต้องรีบ Emergent reduction + Surgical stabilization + MRI ประเมินหมอนรองกระดูกกดไขสันหลัง)",
+      "Flexion Teardrop vs Clay-Shoveler's: (1) **Flexion Teardrop Fx** (Hyperflexion + Compression — หนึ่งในกระดูกคอหักที่อันตรายและ Unstable ที่สุด!): ชิ้นสามเหลี่ยมด้านหน้าล่างแตก + ตัวกระดูกเลื่อนถอยหลังกดไขสันหลัง (Anterior cord syndrome!) (2) **Clay-Shoveler's Fx**: Spinous process avulsion ของ C7/C6/T1 จากแรงดึง Trapezius/Rhomboid — **Stable** (ไม่กดไขสันหลัง รักษาด้วย Soft/Hard collar ประคองอาการ)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (ATLS 11e / Canadian C-Spine Rule / SLIC Score)"
   }
 ]

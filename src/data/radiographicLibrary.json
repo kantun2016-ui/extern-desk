@@ -3945,5 +3945,298 @@
       "3. **Multilayered Retinal Hemorrhages** (Extensive flame/blot/preretinal hemorrhages กระจายถึงขอบจอประสาทตาในทารก/เด็กเล็ก): เป็นสัญญาณจำเพาะสูงของ **Abusive Head Trauma (Shaken Baby Syndrome)** — ต้องส่ง CT/MRI Brain (หา Subdural hematoma หลายระยะ), Skeletal Survey X-ray (หา Metaphyseal corner/posterior rib fractures) และแจ้งทีมคุ้มครองเด็กทันที!"
     ],
     "source_note": "Y4/PED/LECTURE/NEURO/-coma and increase ICP นสพ.pdf (AAP / Nelson Pediatrics)"
+  },
+  {
+    "id": "med-thalassemia-hair-on-end-emh-xray",
+    "ward": "MED",
+    "modality": "Skull, Hand & Chest X-ray (Hematology)",
+    "diagnosis": "Thalassemia Major Skeletal Manifestations ('Hair-on-End' Skull, Osteopenia & Extramedullary Hematopoiesis)",
+    "image": "/radiology/med-thalassemia-hair-on-end-skull-xray.webp",
+    "images": [
+      {
+        "view": "Skull AP & Lateral X-ray — Classic 'Hair-on-End' Appearance & Widened Diploic Space",
+        "src": "/radiology/med-thalassemia-hair-on-end-skull-xray.webp"
+      },
+      {
+        "view": "Hand X-ray — Generalized Osteopenia, Cortical Thinning & Coarse Lace-Like Trabecular Pattern",
+        "src": "/radiology/med-thalassemia-hand-osteopenia-xray.webp"
+      },
+      {
+        "view": "CXR PA — Bilateral Lobulated Paravertebral Masses (Extramedullary Hematopoiesis — EMH)",
+        "src": "/radiology/med-thalassemia-emh-paravertebral-cxr.webp"
+      }
+    ],
+    "findings": [
+      "Skull X-ray (**'Hair-on-End' / Crew-Cut Sign**): เกิดจาก Marrow hyperplasia รุนแรงในทาลัสซีเมียที่ได้รับเลือดไม่เพียงพอ ทำให้ Diploic space ขยายกว้าง, Outer table บางลง และเห็นกระดูกเสี้ยนตั้งฉากเรียงเหมือนเส้นผมตั้ง (ร่วมกับ Maxillary overgrowth → Chipmunk facies)",
+      "Hand & Long Bones X-ray: Generalized osteopenia, Diffuse cortical thinning, Coarse lace-like trabeculae ('Raindrop on dusty mirror') และ Erlenmeyer flask deformity ที่ Distal femur",
+      "CXR **Extramedullary Hematopoiesis (EMH)**: ก้อนทึบขอบเรียบหลายก้อนแบบ Bilateral lobulated posterior mediastinal / paravertebral masses (ต้องแยกจาก Neurogenic tumor / Lymphoma — ห้ามเจาะ Biopsy สุ่มในผู้ป่วย Thalassemia เพราะเลือดออกรุนแรง! หากกดไขสันหลังรักษาด้วย Blood transfusion / Radiation / Hydroxyurea)"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "med-cppd-chondrocalcinosis-hemochromatosis-xray",
+    "ward": "MED",
+    "modality": "Plain X-ray (Hand, Wrist & Knee)",
+    "diagnosis": "CPPD Arthropathy (Chondrocalcinosis at TFCC/Knee) & Hemochromatosis ('Hook-Like' 2nd–3rd MCP Osteophytes)",
+    "image": "/radiology/med-cppd-hemochromatosis-hand-knee-xray.webp",
+    "findings": [
+      "CPPD (Calcium Pyrophosphate Deposition / Pseudogout): พบ **Chondrocalcinosis** (หินปูนจับในกระดูกอ่อน) ชัดเจนที่ **Triangular Fibrocartilage Complex (TFCC)** ของข้อมือ, Meniscus ของข้อเข่า และ Pubic symphysis ร่วมกับ Scapholunate advanced collapse (SLAC wrist) และ Secondary OA ในตำแหน่งที่ไม่ปกติ (Wrist, MCP, Radiocarpal)",
+      "Hemochromatosis Arthropathy (Secondary OA + CPPD): ลักษณะจำเพาะที่สุดคือ **Beak-like / 'Hook-like' osteophytes** ที่หัวกระดูก **2nd และ 3rd Metacarpal heads (MCP 2–3)** ร่วมกับ Joint space narrowing และ Subchondral cysts → หากพบ OA ที่ MCP 2–3 + Chondrocalcinosis ในคนอายุน้อย ให้ส่งตรวจ Iron studies (Transferrin saturation > 45%, Ferritin) + PTH/Ca/Mg!"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (ACR / EULAR)"
+  },
+  {
+    "id": "med-pyogenic-vs-tb-spondylodiscitis-xray-mri",
+    "ward": "MED",
+    "modality": "Spine X-ray + MRI Whole Spine",
+    "diagnosis": "Pyogenic Spondylodiscitis vs Tuberculous Spondylitis (Pott's Disease — Paravertebral Abscess & Gibbus Deformity)",
+    "image": "/radiology/med-pyogenic-spondylodiscitis-mri.webp",
+    "images": [
+      {
+        "view": "Pyogenic Spondylodiscitis — Rapid Disc Space Narrowing, Endplate Erosion & T2/STIR MRI Hyperintensity",
+        "src": "/radiology/med-pyogenic-spondylodiscitis-mri.webp"
+      },
+      {
+        "view": "Pyogenic Spondylodiscitis — Lumbar X-ray & Sagittal MRI (L2–L3 / L4–L5 Disc + Sclerotic Endplates)",
+        "src": "/radiology/med-pyogenic-spondylodiscitis-xray-ct.webp"
+      },
+      {
+        "view": "Tuberculous Spondylitis (Pott's Disease) — Thoracic T8–T9 Destruction & Fusiform Paravertebral Cold Abscess",
+        "src": "/radiology/med-tb-spondylitis-potts-paravertebral-xray.webp"
+      },
+      {
+        "view": "Late TB Spondylitis — Sharp Angular Kyphosis ('Gibbus Deformity') from Anterior Vertebral Collapse",
+        "src": "/radiology/med-tb-spondylitis-gibbus-deformity-xray.webp"
+      }
+    ],
+    "findings": [
+      "Pyogenic (Bacterial — มักเป็น *S. aureus*, พบมากที่ **Lumbar spine**): ทำลายหมอนรองกระดูกเร็ว (**Early disc space narrowing**) + Irregular endplate erosion ทั้ง 2 ฝั่ง (Superior/Inferior endplates) + MRI T1 ดำ / T2-STIR สว่างชัดใน Disc & Adjacent endplates",
+      "Tuberculous Spondylitis (**Pott's Disease** — พบมากที่ **Lower Thoracic / Thoracolumbar**): ดำเนินโรคช้า, **Relative disc sparing** ในระยะแรก (เชื้อลามใต้ Anterior longitudinal ligament ข้ามได้หลายระดับ — Skip lesions!), พบ **Large fusiform paravertebral cold abscess** และยุบตัวด้านหน้าจนเกิด **Gibbus deformity** (หลังค่อมมุมแหลม)",
+      "Red Flags / Surgical Indication: ส่ง MRI Whole Spine ทันทีเมื่อมี Back pain + Fever/Weight loss หรือ Neurologic deficit (Cord compression / Cauda equina), Spine instability หรือ Progressive deformity"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (IDSA Spondylodiscitis Guidelines)"
+  },
+  {
+    "id": "med-hyperparathyroidism-brown-tumor-salt-pepper-rugger-jersey",
+    "ward": "MED",
+    "modality": "Skeletal X-ray Series (Hand, Long Bones, Skull & Spine)",
+    "diagnosis": "Hyperparathyroidism (Osteitis Fibrosa Cystica): Subperiosteal Resorption, Brown Tumor, 'Salt-and-Pepper' Skull & 'Rugger Jersey' Spine",
+    "image": "/radiology/med-hyperparathyroidism-subperiosteal-resorption-xray.webp",
+    "images": [
+      {
+        "view": "Hand & Knee X-ray — Pathognomonic Subperiosteal Bone Resorption (Radial Aspect of 2nd–3rd Middle Phalanges) & Acro-Osteolysis",
+        "src": "/radiology/med-hyperparathyroidism-subperiosteal-resorption-xray.webp"
+      },
+      {
+        "view": "Long Bone X-ray — Osteolytic 'Brown Tumor' (Osteoclastoma) & Pathologic Fracture / Looser Zone",
+        "src": "/radiology/med-hyperparathyroidism-brown-tumor-xray.webp"
+      },
+      {
+        "view": "Skull Lateral X-ray & CT — Classic 'Salt-and-Pepper' Granular Trabecular Resorption",
+        "src": "/radiology/med-hyperparathyroidism-salt-pepper-skull.webp"
+      },
+      {
+        "view": "Thoracolumbar Spine X-ray — 'Rugger Jersey Spine' (Secondary HPT / Renal Osteodystrophy)",
+        "src": "/radiology/med-hyperparathyroidism-rugger-jersey-spine.webp"
+      }
+    ],
+    "findings": [
+      "1. **Subperiosteal Bone Resorption** (**Pathognomonic & ไวที่สุด!**): เห็นขอบกระดูกขรุขระแหว่งด้าน **Radial aspect ของ Middle phalanges นิ้วชี้และนิ้วกลาง (2nd–3rd digits)** ร่วมกับ **Acro-osteolysis** ที่ปลายนิ้ว (Terminal tuft resorption) และ Subchondral resorption ที่ Distal clavicle / SI joint",
+      "2. **Brown Tumor** (Osteitis fibrosa cystica — เกิดจาก Osteoclastic bone resorption แทนที่ด้วย Fibrous tissue & Hemosiderin): เห็น Well-defined eccentric lytic expansile bone lesion (คล้าย GCT/Metastasis — แยกด้วยเจาะ Serum Ca, PO4, intact PTH!) เสี่ยง Pathologic fracture",
+      "3. **'Salt-and-Pepper' Skull & 'Rugger Jersey Spine'**: กะโหลกเห็นจุดมืดสลับขาวละเอียดทั่วแผ่น (Trabecular resorption); กระดูกสันหลังใน **Secondary HPT (CKD / Renal Osteodystrophy)** เห็นแถบขาวทึบ (Sclerotic bands) ที่ขอบบน-ล่างของ Vertebral body สลับแถบมืดตรงกลางคล้ายเสื้อรักบี้ลายขวาง!"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "med-dish-forestier-flowing-ossification-xray-ct",
+    "ward": "MED",
+    "modality": "Spine X-ray (Cervical/Thoracic) + CT Spine",
+    "diagnosis": "DISH — Diffuse Idiopathic Skeletal Hyperostosis (Forestier Disease — Flowing 'Candle-Wax' Ossification ≥ 4 Vertebrae)",
+    "image": "/radiology/med-dish-forestier-flowing-ossification-xray-ct.webp",
+    "findings": [
+      "Resnick Diagnostic Criteria (ต้องครบทั้ง 3 ข้อ — ใช้แยกจาก Ankylosing Spondylitis!): (1) **Flowing anterolateral ossification** ('Dripping candle-wax' / Anterior longitudinal ligament calcification) เชื่อมติดกันอย่างน้อย **≥ 4 Contiguous vertebral bodies** (พบบ่อยสุดที่ Thoracic ด้านขวาเพราะด้านซ้ายมี Aorta เต้นขัดขวาง) (2) **Preserved / Spared intervertebral disc height** (ไม่แคบแบบ Degenerative disc) (3) **Absence of Sacroiliitis & Apophyseal (Facet) joint ankylosis** (SI joint ปกติ — ต่างจาก AS!)",
+      "ความสำคัญทางคลินิก: สัมพันธ์กับเบาหวาน/อ้วน/ผู้สูงอายุ, หากเกิดที่ Cervical spine ขนาดใหญ่อาจกดหลอดอาหารทำให้ **Dysphagia** หรือใส่ท่อช่วยหายใจยาก — และกระดูกสันหลังที่แข็งติดเป็นแท่งเปราะหักง่ายมาก (**'Chalk-stick fracture'**) แม้ล้มเบา ๆ → ต้องส่ง CT Spine เสมอเมื่อผู้ป่วย DISH ล้มปวดหลัง/คอ!"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (Resnick Criteria)"
+  },
+  {
+    "id": "med-multiple-myeloma-raindrop-skull-lytic-xray-mri",
+    "ward": "MED",
+    "modality": "Skeletal Survey X-ray (Skull/Long Bones/Pelvis) + MRI",
+    "diagnosis": "Multiple Myeloma ('Raindrop Skull' Punched-Out Lytic Lesions, Endosteal Scalloping & Plasmacytoma)",
+    "image": "/radiology/med-multiple-myeloma-raindrop-skull-xray.webp",
+    "images": [
+      {
+        "view": "Skull Lateral X-ray — Classic 'Raindrop Skull' (Multiple Well-Circumscribed Punched-Out Lytic Lesions) & Endosteal Scalloping",
+        "src": "/radiology/med-multiple-myeloma-raindrop-skull-xray.webp"
+      },
+      {
+        "view": "Long Bone & Pelvis X-ray/MRI — Diffuse Punched-Out Osteolytic Lesions without Sclerotic Rim",
+        "src": "/radiology/med-multiple-myeloma-lytic-femur-pelvis-xray.webp"
+      },
+      {
+        "view": "CT/MRI — Expansile Cranial Plasmacytoma & Pathologic Hip Fracture",
+        "src": "/radiology/med-multiple-myeloma-plasmacytoma-hip-mri.webp"
+      }
+    ],
+    "findings": [
+      "CRAB Criteria ('B' = Bone disease ≥ 1 Osteolytic lesion ขนาด **≥ 5 mm** บน Skeletal survey, Whole-body low-dose CT หรือ PET-CT — IMWG Guidelines!): พบรูพรุนขอบคมหลายจุดขนาดไล่เลี่ยกัน **โดยไม่มี Sclerotic rim** ที่กะโหลกศีรษะ (**'Raindrop skull'**) ร่วมกับ **Endosteal scalloping** ที่กระดูกยาว",
+      "ข้อควรระวังสำคัญมาก (Board/Ward Trap!): **Bone Scan (Tc-99m) มักให้ผลลบลวง (False Negative!) ใน Multiple Myeloma** เพราะเป็น Pure osteolytic lesion ที่ไม่มี Osteoblastic activity → ต้องใช้ **Whole-Body Low-Dose CT** หรือ Skeletal survey + Whole-body MRI แทน!",
+      "ภาวะแทรกซ้อนที่ต้องเฝ้าระวัง: Pathologic fracture (โดยเฉพาะ Proximal femur / Vertebral compression fracture), Spinal cord compression จาก Plasmacytoma และ Hypercalcemia / Myeloma kidney (Cast nephropathy)"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (IMWG Multiple Myeloma Criteria)"
+  },
+  {
+    "id": "med-hemophilic-arthropathy-knee-xray",
+    "ward": "MED",
+    "modality": "Plain X-ray (Knee AP — Hemophilic Arthropathy)",
+    "diagnosis": "Hemophilic Arthropathy (Widened Intercondylar Notch, Squared Patella & Subchondral Cysts)",
+    "image": "/radiology/med-hemophilic-arthropathy-knee-xray.webp",
+    "findings": [
+      "เกิดจาก Recurrent hemarthrosis (เลือดออกในข้อซ้ำ ๆ) ใน Hemophilia A/B — ตำแหน่งพบบ่อยที่สุดคือ **Knee, Elbow และ Ankle**",
+      "Classic Radiographic Signs บน Knee X-ray: (1) **Widened & deepened Intercondylar Notch** (ช่องกลางระหว่าง Condyle กว้างลึกมาก — ปากคีมชัดเจน, พบได้ใน Hemophilia และ JIA!) (2) **Squared inferior pole of Patella** (สะบ้าทรงสี่เหลี่ยม) (3) Epiphyseal overgrowth + Uniform joint space narrowing, Subchondral bone cysts และ Periarticular osteopenia (พบในคนอายุน้อยกว่า OA ทั่วไปมาก!)"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "med-charcot-neuroarthropathy-6d-foot-xray",
+    "ward": "MED",
+    "modality": "Plain X-ray (Foot AP & Weight-Bearing Lateral)",
+    "diagnosis": "Charcot Neuroarthropathy Foot (The '6 Ds' & 'Rocker-Bottom' Midfoot Collapse — Diabetic Neuropathy)",
+    "image": "/radiology/med-charcot-neuroarthropathy-foot-xray.webp",
+    "findings": [
+      "สาเหตุอันดับ 1 คือ **Diabetic Peripheral Neuropathy** (รองลงมา Syringomyelia [ไหล่], Tabes dorsalis [เข่า]) — มักมาด้วยเท้าบวม แดง ร้อน แต่ **ปวดน้อยกว่าที่เห็นมาก** (ต้องแยกจาก Osteomyelitis / Cellulitis — MRI ช่วยแยกได้!)",
+      "Classic Radiographic **'6 Ds' of Charcot Joint**: (1) **D**ensity increased (Subchondral sclerosis) (2) **D**estruction of articular cartilage & bone (3) **D**ebris (Intra-articular loose bone fragments) (4) **D**islocation / Subluxation (เช่น Lisfranc tarsometatarsal collapse) (5) **D**istension (Joint effusion) (6) **D**isorganization ('Bag of bones') + **'Rocker-bottom' deformity** (ฝ่าเท้าโค้งนูนลงจาก Midfoot collapse) และ Pencil-point metatarsal heads"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "med-spinal-metastasis-winking-owl-xray",
+    "ward": "MED",
+    "modality": "Spine X-ray (AP & Lateral — Thoracic/Lumbar)",
+    "diagnosis": "Spinal Metastasis — Classic 'Winking Owl' Sign (Unilateral Pedicle Osteolysis) & Malignant Compression Fracture",
+    "image": "/radiology/med-spinal-metastasis-winking-owl-xray.webp",
+    "findings": [
+      "**'Winking Owl' Sign (Missing Pedicle Sign)** บน Spine AP X-ray: เห็นเงา Pedicle ด้านหนึ่งหายไป (คล้ายนกฮูกขยิบตาข้างเดียว!) เกิดจาก Osteolytic metastasis ทำลาย Pedicle — เป็นสัญญาณจำเพาะสูงมากของ **Malignant Spinal Metastasis** (ต่างจาก Osteoporotic compression fracture ที่มักไม่ทำลาย Pedicle!)",
+      "แยก Malignant vs Osteoporotic Vertebral Collapse: (1) **Malignant**: Pedicle destruction, **Asymmetrical collapse**, Convex posterior vertebral wall bulging เข้า Spinal canal, พบบ่อยที่ **Thoracic > Lumbar** (มะเร็งที่พบบ่อย: Breast, Lung, Prostate [Osteoblastic], Kidney, Thyroid, Myeloma) (2) **Osteoporosis**: Symmetrical biconcave ('Fish vertebrae'), Pedicles ปกติ, Retropulsed sharp posterior corner",
+      "Emergency Action: หากมี Back pain + ขาอ่อนแรง / ชาเป็นระดับ (Sensory level) / กลั้นปัสสาวะอุจจาระไม่ได้ → **Malignant Spinal Cord Compression (MSCC)** ให้ **IV Dexamethasone STAT** + **Emergency MRI Whole Spine** + Consult Neurosurgery / Radiation Oncology!"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (KCMH MDCU)"
+  },
+  {
+    "id": "med-ra-atlantoaxial-c1-c2-subluxation-protrusio-xray",
+    "ward": "MED",
+    "modality": "C-Spine Flexion-Extension X-ray + Pelvis AP X-ray",
+    "diagnosis": "Long-Standing Rheumatoid Arthritis: C1–C2 Atlantoaxial Subluxation (AAS) & Protrusio Acetabuli",
+    "image": "/radiology/med-ra-c1-c2-atlantoaxial-subluxation-xray.webp",
+    "images": [
+      {
+        "view": "Cervical Spine Flexion-Extension X-ray — Dynamic C1–C2 Atlantoaxial Subluxation (ADI > 3 mm) in Long-Standing RA",
+        "src": "/radiology/med-ra-c1-c2-atlantoaxial-subluxation-xray.webp"
+      },
+      {
+        "view": "Hip AP X-ray — Protrusio Acetabuli & Concentric Uniform Joint Space Narrowing in RA",
+        "src": "/radiology/med-ra-protrusio-acetabuli-hip-xray.webp"
+      }
+    ],
+    "findings": [
+      "1. **C1–C2 Atlantoaxial Subluxation (AAS)** ในผู้ป่วย RA เรื้อรัง (พบได้ถึง 25–40% จาก Pannus ทำลาย Transverse ligament!): **ต้องส่ง C-Spine Flexion-Extension Lateral X-ray ก่อนดมยาสลบ/ใส่ท่อช่วยหายใจทุกรายที่มี RA เรื้อรัง!** — **Diagnostic Cut-off**: Anterior Atlantodental Interval (**ADI**) **> 3.0 mm** ในท่า Flexion (และหาก **Posterior ADI [PADI] ≤ 14 mm** หรือมี Myelopathy → เสี่ยงไขสันหลังถูกกดทับรุนแรง ต้องทำ MRI & C1–C2 Surgical Fusion!)",
+      "2. **Protrusio Acetabuli (Axial Migration of Femoral Head)**: หัวกระดูกต้นขาเลื่อนลึกลงไปทางด้านในทะลุเกินแนว Ilioischial (Kohler's) line ร่วมกับ **Concentric (Uniform) joint space narrowing** (ต่างจาก Primary OA ที่แคบเฉพาะด้านบนรับน้ำหนัก Superolateral + มี Osteophytes เด่น!)"
+    ],
+    "source_note": "Y4/MED/Lecture/Imaging in Rheumatology II_2 อ.อินทิรา.pdf (ACR RA Imaging)"
+  },
+  {
+    "id": "surg-blunt-thoracic-aortic-injury-cxr-cta-tevar",
+    "ward": "SURG",
+    "modality": "CXR + CT Angiography (CTA Chest) — Pre & Post TEVAR",
+    "diagnosis": "Blunt Thoracic Aortic Injury (BTAI — Widened Mediastinum CXR, Aortic Isthmus Pseudoaneurysm CTA & TEVAR)",
+    "image": "/radiology/surg-btai-aortic-isthmus-cta.webp",
+    "images": [
+      {
+        "view": "CTA Chest (Axial & Sagittal) — Aortic Isthmus Disruption / Pseudoaneurysm Just Distal to Left Subclavian Artery",
+        "src": "/radiology/surg-btai-aortic-isthmus-cta.webp"
+      },
+      {
+        "view": "Trauma CXR — Widened Mediastinum (> 8 cm), Obscured Aortic Knob & Tracheal/NG Deviation to Right",
+        "src": "/radiology/surg-btai-widened-mediastinum-cxr.webp"
+      },
+      {
+        "view": "Sagittal CTA — Blunt Aortic Isthmus Tear Before (A) vs After Endovascular TEVAR Stent-Graft (B)",
+        "src": "/radiology/surg-btai-tevar-stent-graft-cta.webp"
+      }
+    ],
+    "findings": [
+      "กลไกและตำแหน่งคลาสสิก: Rapid deceleration (ชนประสานงา / ตกจากที่สูง) เกิดแรงเฉือนที่ **Aortic Isthmus** (ตำแหน่ง Ligamentum arteriosum ถัดจาก Left subclavian artery — พบบ่อยสุด ~90%)",
+      "CXR Screening Signs (Sensitivity สูงแต่ไม่จำเพาะ — พบแล้วต้องส่ง **CTA Chest** ทันทีในผู้ป่วย Stable!): **Widened mediastinum (> 8 cm หรือ > 25% ของความกว้างทรวงอก)**, Obliteration of aortic knob, Deviation of trachea / NG tube ไปด้านขวา, Left apical cap, Depression of left mainstem bronchus และ 1st–2nd rib fractures",
+      "CTA Grading (SVS Grade I–IV) & Management (ATLS 11e): ควบคุม BP & HR ทันที (**Anti-impulse therapy**: Target **SBP < 100–120 mmHg, HR < 80–100 bpm** ด้วย IV Esmolol/Labetalol); Grade I (Intimal tear เล็ก) → Medical + Repeat CTA; **Grade II–IV** (Intramural hematoma, **Pseudoaneurysm**, Free rupture) → **TEVAR (Thoracic Endovascular Aortic Repair)** เป็นวิธีมาตรฐาน (First-line)!"
+    ],
+    "source_note": "Y5/Trauma/Thoracic Trauma.pdf (ATLS 11th Ed / SVS BTAI Guidelines)"
+  },
+  {
+    "id": "surg-hemothorax-massive-cxr-fast",
+    "ward": "SURG",
+    "modality": "CXR (Upright & Supine) + Pericardial FAST Ultrasound",
+    "diagnosis": "Traumatic Hemothorax (Upright Meniscus vs Supine 'Veil-Like' Opacity) & Hemopericardium FAST",
+    "image": "/radiology/surg-hemothorax-massive-upright-cxr.webp",
+    "images": [
+      {
+        "view": "Upright Trauma CXR — Large Left Hemothorax with Costophrenic Blunting & Post-ICD Positioning",
+        "src": "/radiology/surg-hemothorax-massive-upright-cxr.webp"
+      },
+      {
+        "view": "Supine Trauma CXR — Diffuse 'Veil-Like' Opacification of Left Hemithorax (Layering Blood Posteriorly!)",
+        "src": "/radiology/surg-hemothorax-supine-veil-cxr.webp"
+      },
+      {
+        "view": "Subxiphoid Pericardial eFAST Ultrasound — Anechoic Pericardial Fluid (Hemopericardium / Tamponade Screen)",
+        "src": "/radiology/surg-pericardial-fast-us.webp"
+      }
+    ],
+    "findings": [
+      "Upright vs Supine CXR Cut-offs: ท่านั่ง/ยืนเริ่มเห็น Costophrenic angle blunting เมื่อเลือด ≥ 200–300 mL; **ในท่านอนหงาย (Supine Trauma CXR)** เลือดจะแผ่เคลือบด้านหลังปอดเป็นฝ้าขาวจาง ๆ ทั่วทั้งข้าง (**'Veil-like' opacification**) โดยยังอาจเห็นเงาเส้นเลือดปอดทะลุผ่านมาได้ (ต้องมีเลือด ≥ 500–1,000 mL ถึงเห็นชัด — อย่าประเมินต่ำกว่าจริง!)",
+      "ATLS 11e **Massive Hemothorax — Emergency Thoracotomy Indication Cut-offs** (ใส่ ICD 28–32 Fr ที่ 4th–5th ICS Anterior/Mid-Axillary Line + Resuscitate): (1) เลือดออกทันทีหลังใส่ ICD **≥ 1,500 mL** (หรือ ≥ 1/3 Blood volume) (2) เลือดออกต่อเนื่อง **≥ 200 mL/hr นาน 2–4 ชั่วโมง** (3) Hemodynamic instability ต่อเนื่องแม้ให้เลือดทดแทน",
+      "Pericardial eFAST (Subxiphoid / Parasternal): คัดกรอง Hemopericardium ในแผลบริเวณ **Cardiac Box** (Clavicle ถึง Costal margin ระหว่าง Midclavicular lines) → หาก Positive + Unstable เตรียม **Emergency Thoracotomy / Median Sternotomy**!"
+    ],
+    "source_note": "Y5/Trauma/Thoracic Trauma.pdf (ATLS 11th Edition 2025)"
+  },
+  {
+    "id": "surg-diffuse-axonal-injury-dai-mri",
+    "ward": "SURG",
+    "modality": "Brain MRI (FLAIR & T2*/GRE/SWI — Traumatic Axonal Injury)",
+    "diagnosis": "Diffuse Axonal Injury (DAI / Traumatic Axonal Injury — MRI Microhemorrhages in Unexplained Severe TBI)",
+    "image": "/radiology/surg-dai-diffuse-axonal-injury-mri.webp",
+    "findings": [
+      "Clinical Hallmark: ผู้ป่วยอุบัติเหตุความเร็วสูง (Rotational acceleration-deceleration shear) มาด้วย **Severe Coma (GCS ≤ 8) ตั้งแต่จุดเกิดเหตุ** แต่ **Initial Non-Contrast CT Brain ดูปกติหรือผิดปกติน้อยมาก!** → ต้องส่ง **Brain MRI (T2* GRE / SWI และ FLAIR/DWI)** ซึ่งไวที่สุดในการวินิจฉัย!",
+      "Adams / MRI Grading Cut-offs (จุด Microhemorrhages มืดบน GRE/SWI หรือจุดสว่างบน FLAIR/DWI): **Grade I** = Gray-White matter interface (Subcortical white matter, โดยเฉพาะ Frontal/Temporal), **Grade II** = **Corpus callosum** (โดยเฉพาะ Splenium) ร่วมกับ Grade I, **Grade III** = **Dorsolateral Brainstem** (Midbrain / Pons — พยากรณ์โรคแย่ที่สุด!)",
+      "Management: ไม่มีการผ่าตัดเอาก้อนออก — เน้น **Neuro-ICU supportive care & ICP control** (ป้องกัน Secondary brain injury: Hypoxia SpO2 < 90%, Hypotension SBP < 100–110 mmHg, Hyperthermia, Seizure prophylaxis และ ICP monitoring เป้าหมาย ICP < 22 mmHg, CPP 60–70 mmHg)"
+    ],
+    "source_note": "Y5/Trauma/Head Trauma.pdf (Brain Trauma Foundation 4th Ed / ATLS 11e)"
+  },
+  {
+    "id": "surg-skull-base-fracture-cerebral-contusion-ct",
+    "ward": "SURG",
+    "modality": "Non-Contrast CT Brain (Bone & Brain Windows)",
+    "diagnosis": "Traumatic Brain Injury CT Spectrum: Skull Base Fracture, Traumatic SAH (tSAH) & Hemorrhagic Cerebral Contusion",
+    "image": "/radiology/surg-skull-base-fracture-pneumocephalus-ct.webp",
+    "images": [
+      {
+        "view": "CT Brain Bone Window — Temporal Bone / Skull Base Fracture with Mastoid Air Cell Opacification (Battle's Sign)",
+        "src": "/radiology/surg-skull-base-fracture-pneumocephalus-ct.webp"
+      },
+      {
+        "view": "CT Brain — Traumatic Subarachnoid Hemorrhage (tSAH) & Traumatic Intracerebral Hematoma (tICH)",
+        "src": "/radiology/surg-traumatic-sah-ivh-ct.webp"
+      },
+      {
+        "view": "CT Brain — Hemorrhagic Cerebral Contusion (Coup & Contrecoup Frontal/Temporal Poles — Repeat CT for Expansion!)",
+        "src": "/radiology/surg-cerebral-contusion-coup-contrecoup-ct.webp"
+      }
+    ],
+    "findings": [
+      "1. **Skull Base Fracture CT**: พบรอยแตกกระดูกฐานกะโหลก, **Mastoid air cell opacification / Hemotympanum** (Battle's sign), Sphenoid sinus air-fluid level (Raccoon eyes) หรือ **Pneumocephalus** (ลมในกะโหลก) — **ข้อห้ามเด็ดขาด: ห้ามสอด NG tube ทางจมูก (ให้ใส่ OG tube แทน!)** และตรวจ CN I, II, III, VII, VIII + CSF rhinorrhea/otorrhea (ไม่ให้ Prophylactic antibiotics routine)",
+      "2. **Traumatic SAH (tSAH)** (สาเหตุที่พบบ่อยที่สุดของ SAH คือ Trauma!): เลือดขาวแทรกตาม Cortical sulci / Basal cisterns — ไม่ต้องผ่าตัดเฉพาะ tSAH แต่เพิ่มความเสี่ยง Post-traumatic vasospasm และ Hydrocephalus",
+      "3. **Hemorrhagic Cerebral Contusion (Coup & Contrecoup)**: จุดเลือดออกปนเนื้อช้ำ ('Salt-and-pepper' hyperdensity + surrounding edema) ที่ Inferior frontal & Anterior temporal lobes — **สำคัญมาก: Contusion มักขยายใหญ่ขึ้น ('Blossoming') ใน 24–48 ชม. แรก! ต้อง Repeat CT Brain เสมอ**; Surgical Cut-off (BTF 4th Ed): Parenchymal hematoma **> 50 mL** หรือ Frontal/Temporal contusion **> 20 mL + Midline shift ≥ 5 mm / Cisternal compression** + GCS 6–8 → Craniotomy evacuation!"
+    ],
+    "source_note": "Y5/Trauma/Head Trauma.pdf (Thai TBI CPG 2562 / BTF 4th Ed / ATLS 11e)"
   }
 ]

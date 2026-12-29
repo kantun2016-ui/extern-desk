@@ -25,13 +25,14 @@
   {
     "id": "ortho-oa-knee",
     "ward": "ORTHO",
-    "modality": "X-ray Knee (Weight-Bearing AP + Lateral — 3 Views)",
+    "modality": "Standing AP/Lateral/Skyline Knee X-ray + K–L & Ahlbäck Grading (4 Views)",
     "diagnosis": "Osteoarthritis (OA) of Knee — Standing AP (KL 1–4) & Lateral Views",
     "image": "/radiology/ortho-oa-knee-ap-kl.webp",
     "findings": [
       "ต้องส่งฟิล์ม Standing Weight-Bearing AP เสมอ (ห้ามดูเฉพาะ Non-weight-bearing หรือ Lateral เดี่ยวเพราะจะประเมิน Joint space narrowing ต่ำกว่าความจริง!) + Lateral View (± Skyline/Merchant View ดู Patellofemoral joint)",
       "4 Classic Radiographic Hallmarks (LOSS): 1) Loss of joint space (Medial พบบ่อยสุดใน Varus OA / Lateral ใน Valgus OA), 2) Osteophytes (กระดูกงอกขอบข้อ), 3) Subchondral Sclerosis, 4) Subchondral Cysts",
-      "Kellgren-Lawrence (KL) Grading บน Standing AP: Grade 1 (Doubtful narrowing/osteophyte), Grade 2 (Definite osteophytes, possible narrowing), Grade 3 (Moderate narrowing >= 50%, multiple osteophytes), Grade 4 (Severe 'Bone-on-Bone' narrowing + sclerosis/deformity → พิจารณา TKA!)"
+      "Kellgren-Lawrence (KL) Grading บน Standing AP: Grade 1 (Doubtful narrowing/osteophyte), Grade 2 (Definite osteophytes, possible narrowing), Grade 3 (Moderate narrowing >= 50%, multiple osteophytes), Grade 4 (Severe 'Bone-on-Bone' narrowing + sclerosis/deformity → พิจารณา TKA!)",
+      "**Kellgren–Lawrence (K–L) & Ahlbäck Grading Cutoffs (ภาพที่ 4)**: **K–L Grade 2** (Definite osteophytes + possible narrowing) -> **Grade 3** (Multiple osteophytes + definite narrowing + sclerosis) -> **Grade 4** (Large osteophytes + **Marked bone-on-bone narrowing** + severe sclerosis); **Ahlbäck Grade 1** (`< 3 mm`), **Grade 2** (Obliteration), **Grade 3–5** (Bone attrition `0–5 / 5–10 / > 10 mm` + subluxation -> แนวทางผ่าตัด HTO / UKA / TKA!)"
     ],
     "source_note": "Y5/ORTHO BAH/-Degenerative joint disease.pdf (p.5) & Y5/Orthopedics CU/7. Disease/Arthritis - Osteonecrosis.pdf",
     "images": [
@@ -46,21 +47,41 @@
       {
         "view": "Lateral View (PF Joint)",
         "src": "/radiology/ortho-oa-knee-lateral.webp"
+      },
+      {
+        "view": "Kellgren–Lawrence (Grades 0–4) & Ahlbäck (Grades 1–5) Standing Knee OA Radiographic Grading Systems",
+        "src": "/radiology/ortho-knee-oa-kellgren-lawrence-ahlback-grading.webp"
       }
     ]
   },
   {
     "id": "med-mitral-stenosis-cxr",
     "ward": "MED",
-    "modality": "CXR (PA & Lateral)",
+    "modality": "Chest X-ray + TTE Planimetry + 12-Lead EKG (3 Views)",
     "diagnosis": "Mitral Stenosis (Left Atrial Enlargement)",
     "image": "/radiology/med-mitral-stenosis-cxr.webp",
     "findings": [
       "Double density sign ด้านขวาของเงาหัวใจ (ลูกศรหนา) จาก Left atrium โต (Cut-off: ขอบซ้ายของ LA ห่างจาก mid-left main bronchus > 7 cm)",
       "Straightening of left heart border / 4th mogul จาก Left atrial appendage โปร่งนูน (ลูกศรบาง) และมุม Carina กางออก (> 90°)",
-      "ภาพด้านข้าง (Lateral) พบเงาหัวใจด้านหลังโป่งเบียดหลอดอาหาร / Retrocardiac space แคบลง"
+      "ภาพด้านข้าง (Lateral) พบเงาหัวใจด้านหลังโป่งเบียดหลอดอาหาร / Retrocardiac space แคบลง",
+      "**TTE Planimetry & 2020 ACC/AHA Severe MS Cutoffs (ภาพที่ 2)**: Rheumatic heart disease เป็นสาเหตุ > 90% ทำให้ Commissural fusion เป็นรูปปากปลา (**\"Fish-mouth\" / \"Hockey-stick\" doming**); **Severe MS**: **MVA <= 1.5 cm²** (Critical `< 1.0 cm²`), **Diastolic PHT >= 150 ms**, Mean PG `> 5–10 mmHg` -> พิจารณา **PMBC (Percutaneous Mitral Balloon Commissurotomy)** หาก Wilkins score เหมาะสม ไม่มี LA clot และไม่มี Mod-Severe MR!",
+      "**12-Lead EKG Clues (ภาพที่ 3)**: **LA Enlargement (\"P Mitrale\")** P wave กว้างหยัก `>= 0.12 sec` ใน Lead II + Biphasic P หัวท้ายลงลึกใน V1; เมื่อเกิด Pulmonary HTN จะพบ **Right Axis Deviation + RVH** และมักกลายเป็น **Atrial Fibrillation** (ต้องให้ **Warfarin** เท่านั้น — ห้ามใช้ DOAC ใน Moderate-to-Severe Rheumatic MS!)"
     ],
-    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf"
+    "source_note": "Y5/TheHeart/CXR quiz and answer.pdf",
+    "images": [
+      {
+        "view": "Chest X-ray — Mitral Stenosis (\"Double Density\", Straight Left Heart Border & Splayed Carina)",
+        "src": "/radiology/med-mitral-stenosis-cxr.webp"
+      },
+      {
+        "view": "Rheumatic Mitral Stenosis TTE Planimetry & Pathology — \"Fish-Mouth\" Orifice & Severe MVA <= 1.5 cm²",
+        "src": "/radiology/med-mitral-stenosis-fishmouth-planimetry-echo.webp"
+      },
+      {
+        "view": "Mitral Stenosis 12-Lead EKG — Broad Notched \"P Mitrale\" (>= 0.12 s in II), Right Axis Deviation & RVH",
+        "src": "/radiology/med-mitral-stenosis-p-mitrale-ekg.webp"
+      }
+    ]
   },
   {
     "id": "med-pericardial-effusion-cxr",
@@ -1503,15 +1524,26 @@
   {
     "id": "med-lung-abscess-cxr",
     "ward": "MED",
-    "modality": "CXR (PA)",
+    "modality": "Chest X-ray + Serial Chest CT Evolution (2 Views)",
     "diagnosis": "Lung Abscess (Thick-Walled Cavity with Air-Fluid Level)",
     "image": "/radiology/med-lung-abscess-cxr.webp",
     "findings": [
       "Thick-walled cavitary lesion ในเนื้อปอดซ้ายที่มี Air-Fluid Level (ระดับน้ำ-อากาศแนวราบ) ชัดเจนภายในโพรงหนอง",
       "ตำแหน่งพบบ่อยใน Aspiration lung abscess: Posterior segment ของ Upper lobes และ Superior segment ของ Lower lobes (มักเป็นเชื้อ Anaerobes ร่วมกับ Aerobes)",
-      "แยกจาก Empyema ที่มี Air-fluid level: Lung abscess มักเป็นทรงกลม (มุมตัดผนังทรวงอกเป็น Acute angle และความกว้างแนว PA ≈ Lateral) ส่วน Empyema เป็นรูปตัว D/เลนส์และทำมุมป้าน (Obtuse angle) กับผนังทรวงอก!"
+      "แยกจาก Empyema ที่มี Air-fluid level: Lung abscess มักเป็นทรงกลม (มุมตัดผนังทรวงอกเป็น Acute angle และความกว้างแนว PA ≈ Lateral) ส่วน Empyema เป็นรูปตัว D/เลนส์และทำมุมป้าน (Obtuse angle) กับผนังทรวงอก!",
+      "**CT Differentiation — Lung Abscess vs Pleural Empyema (ภาพที่ 2 — Murray & Nadel)**: **Lung Abscess** เป็นก้อนกลม **Thick irregular wall**, ทำมุม **Acute angle** กับผนังอก, เส้นผ่านศูนย์กลาง Air-fluid level เท่ากันทั้ง AP/Lat, ไม่กดเบียดหลอดเลือด/หลอดลม และมักอยู่ที่ Dependent aspiration segments (Posterior RUL / Superior LLL) -> รักษาด้วย **Amoxicillin-clavulanate / Ampicillin-sulbactam / Clindamycin** นาน 3–6 สัปดาห์ (ไม่ใส่ ICD เว้นแต่แตกเข้าช่องเยื่อหุ้มปอด!)"
     ],
-    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.41)"
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (p.41)",
+    "images": [
+      {
+        "view": "Chest X-ray — Thick-Walled Cavity with Air-Fluid Level (Lung Abscess)",
+        "src": "/radiology/med-lung-abscess-cxr.webp"
+      },
+      {
+        "view": "Serial Chest CT Evolution (Murray & Nadel) — Aspiration Pneumonia -> Cavitary Lung Abscess -> Post-Antibiotic Resolution",
+        "src": "/radiology/med-lung-abscess-serial-ct-evolution.webp"
+      }
+    ]
   },
   {
     "id": "obgyn-endometrioma-tvus",
@@ -9533,5 +9565,181 @@
       "**5 Absolute Surgical Indications & Volume Cutoffs (ภาพที่ 3)**: (1) **Refractory urinary retention**, (2) **Recurrent UTI**, (3) **Refractory gross hematuria**, (4) **Renal insufficiency / Bilateral hydronephrosis**, (5) **Bladder stone or diverticulum** -> เลือกหัตถการตามปริมาตรต่อม: **`< 30 mL`** = TUIP | **`30–80 mL`** = **TURP (Gold Standard)** | **`> 80 mL`** = **TUERP / HoLEP / Open Prostatectomy**!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Uro Sx/-BPH(30 ก.ย.68).pdf (Keeree Komvuttikarn, MD — BAH / EAU 2024; p.4, 6, 13–20)"
+  },
+  {
+    "id": "med-aortic-stenosis-echo-cxr-acc-aha",
+    "ward": "MED",
+    "modality": "TTE (PLAX/PSAX) + 12-Lead EKG + Chest X-ray (3 Views — 2020 ACC/AHA)",
+    "diagnosis": "Aortic Stenosis (AS) — Severe Echo Cutoffs, LVH Strain EKG & Post-Stenotic Aortic Dilatation",
+    "image": "/radiology/med-aortic-stenosis-echo-plax-psax.webp",
+    "images": [
+      {
+        "view": "TTE (PLAX & PSAX) — Calcified Thickened Aortic Valve with Severely Restricted Systolic Opening & Concentric LVH",
+        "src": "/radiology/med-aortic-stenosis-echo-plax-psax.webp"
+      },
+      {
+        "view": "12-Lead EKG — Left Ventricular Hypertrophy (LVH) with Lateral Strain Pattern (Asymmetric ST Depression & TWI)",
+        "src": "/radiology/med-aortic-stenosis-lvh-strain-ekg.webp"
+      },
+      {
+        "view": "Chest X-ray — Normal Cardiothoracic Ratio (Concentric LVH) with Post-Stenotic Ascending Aortic Dilatation",
+        "src": "/radiology/med-aortic-stenosis-poststenotic-aorta-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**2020 ACC/AHA Severe Aortic Stenosis Echo Cutoffs (ภาพที่ 1)**: **Aortic Jet Velocity (`Vmax`) >= 4.0 m/s**, **Mean Transvalvular Pressure Gradient >= 40 mmHg**, **Aortic Valve Area (`AVA`) <= 1.0 cm²** (หรือ Indexed `AVAi <= 0.6 cm²/m²`); สาเหตุ: `< 65 ปี` มักเป็น **Bicuspid AV**, `>= 65 ปี` มักเป็น **Calcific Degenerative AS**!",
+      "**12-Lead EKG & CXR Clues (ภาพที่ 2–3)**: EKG พบ **LVH by Voltage** (Sokolow–Lyon `S V1 + R V5/V6 >= 35 mm`) + **LV Strain** (ST depression & asymmetric T-wave inversion ใน I, aVL, V5–V6); CXR ขนาดหัวใจมักไม่โตมาก (Concentric LVH) ร่วมกับ **Post-stenotic dilatation of ascending aorta** และหินปูนที่ลิ้นหัวใจ",
+      "**Classic Triad (\"SAD\") & Valve Replacement Indications**: **Angina** (survival ~5 yr), **Syncope** (~3 yr), **Dyspnea/HF** (~2 yr — แย่ที่สุด!) + **Pulsus parvus et tardus** + Crescendo-decrescendo ESM ร้าวไป Carotid -> **ข้อบ่งชี้เปลี่ยนลิ้น (SAVR / TAVR Class 1)**: (1) Symptomatic Severe AS, (2) Asymptomatic Severe AS ที่ `LVEF < 50%`, (3) Asymptomatic ที่กำลังผ่าตัดหัวใจอื่น, หรือ Very Severe AS (`Vmax >= 5.0 m/s`)!"
+    ],
+    "source_note": "Y4/MED/Lecture/-2. valvular heart for 4th medical student.pdf.pdf (2020 ACC/AHA VHD Guideline; p.4–7)"
+  },
+  {
+    "id": "med-aortic-regurgitation-echo-cxr-acc-aha",
+    "ward": "MED",
+    "modality": "TTE Color Doppler + Acute Dissection AR Echo + CXR (3 Views — 2020 ACC/AHA)",
+    "diagnosis": "Aortic Regurgitation (Acute vs Chronic AR) — Severe Echo Cutoffs & Surgical Thresholds",
+    "image": "/radiology/med-aortic-regurgitation-color-doppler-echo.webp",
+    "images": [
+      {
+        "view": "TTE Color Doppler — Broad Diastolic Aortic Regurgitant Jet in LVOT (Severe AR Evaluation)",
+        "src": "/radiology/med-aortic-regurgitation-color-doppler-echo.webp"
+      },
+      {
+        "view": "Acute Severe AR from Type A Aortic Dissection — Intimal Flap Prolapsing into Aortic Root (Surgical Emergency!)",
+        "src": "/radiology/med-acute-ar-aortic-dissection-echo.webp"
+      },
+      {
+        "view": "Chronic Severe AR Chest X-ray — Marked Inferior-Leftward Cardiomegaly (\"Cor Bovinum\") & Dilated Ascending Aorta",
+        "src": "/radiology/med-chronic-ar-cardiomegaly-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**2020 ACC/AHA Severe AR Echo Cutoffs (ภาพที่ 1)**: **Vena Contracta > 0.6 cm**, **Jet Width / LVOT Width >= 65%**, **Pressure Half-Time (PHT) < 200 ms**, **Regurgitant Volume >= 60 mL**, **EROA >= 0.30 cm²**, และ **Holodiastolic Flow Reversal ใน Descending Thoracic / Abdominal Aorta**!",
+      "**Acute vs Chronic AR (ภาพที่ 2–3)**: **Acute AR** (จาก **Type A Aortic Dissection** หรือ **Infective Endocarditis** — LV ยังไม่ขยาย -> LVEDP พุ่งเฉียบพลัน + Cardiogenic shock + **ห้ามใส่ IABP เพราะจะดันเลือดรั่วกลับเข้า LV มากขึ้น!!** -> **Emergency AVR!**); **Chronic AR** มี **Wide Pulse Pressure** (Corrigan, Quincke, de Musset, Hill sign > 20 mmHg) + CXR หัวใจโตมากลงล่างซ้าย (**Eccentric LVH**)",
+      "**2020 ACC/AHA Chronic Severe AR Surgical Cutoffs (Class 1)**: ผ่าตัดเปลี่ยนลิ้น (AVR) เมื่อ (1) **Symptomatic Severe AR** หรือ (2) **Asymptomatic Severe AR** ที่ **`LVEF <= 55%`** (ปรับเพิ่มจาก 50% ใน 2020!) หรือ **`LVESD > 50 mm`** (หรือ `> 25 mm/m²` — Class 2a)!"
+    ],
+    "source_note": "Y4/MED/Lecture/-2. valvular heart for 4th medical student.pdf.pdf (2020 ACC/AHA VHD Guideline; p.8–13)"
+  },
+  {
+    "id": "med-mitral-regurgitation-carpentier-tee-cxr",
+    "ward": "MED",
+    "modality": "Carpentier Mechanism Diagram + TEE Color Doppler + Acute MR CXR (3 Views — 2020 ACC/AHA)",
+    "diagnosis": "Mitral Regurgitation (Acute vs Chronic MR) — Carpentier Types I–III, TEE Cutoffs & Surgical Thresholds",
+    "image": "/radiology/med-mitral-regurgitation-carpentier-classification.webp",
+    "images": [
+      {
+        "view": "Carpentier Classification of Mitral Regurgitation — Type I (Normal), Type II (Prolapse/Flail), Type III (Restricted)",
+        "src": "/radiology/med-mitral-regurgitation-carpentier-classification.webp"
+      },
+      {
+        "view": "Transesophageal Echocardiography (TEE) — Severe Eccentric MR Jet Filling Left Atrium",
+        "src": "/radiology/med-mitral-regurgitation-severe-tee.webp"
+      },
+      {
+        "view": "Acute Severe MR Chest X-ray — Flash Pulmonary Edema with Normal-Sized Cardiac Silhouette",
+        "src": "/radiology/med-acute-mr-flash-pulmonary-edema-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Carpentier Functional Classification (ภาพที่ 1)**: **Type I** (Normal leaflet motion — Annular dilatation, Endocarditis perforation) | **Type II** (Excessive motion — **Mitral Valve Prolapse / Chordal or Papillary Muscle Rupture / Flail leaflet**) | **Type III** (Restricted motion — **IIIa** Rheumatic thickening/shortening; **IIIb** Ischemic/DCM papillary muscle tethering)",
+      "**2020 ACC/AHA Severe Primary MR Echo/TEE Cutoffs (ภาพที่ 2)**: **Vena Contracta >= 0.7 cm**, **EROA >= 0.40 cm²**, **Regurgitant Volume >= 60 mL**, **Regurgitant Fraction >= 50%**, Central jet `> 40%` LA area หรือ Holosystolic eccentric wall-impinging jet + **Systolic Flow Reversal ใน Pulmonary Veins**!",
+      "**Acute vs Chronic Surgical Cutoffs (ภาพที่ 3)**: **Acute MR** (Post-MI Papillary muscle rupture — เฉพาะ Posteromedial ที่มีเลือดเลี้ยงเส้นเดียวจาก PDA! -> CXR Flash pulmonary edema + หัวใจไม่โต -> **Afterload reduction IV Nitroprusside + IABP + Emergency Surgery!**); **Chronic Severe Primary MR (Class 1 MV Repair > Replacement)**: Symptomatic OR Asymptomatic ที่ **`LVEF <= 60%`** หรือ **`LVESD >= 40 mm`**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-2. valvular heart for 4th medical student.pdf.pdf (2020 ACC/AHA VHD Guideline; p.19–22)"
+  },
+  {
+    "id": "med-peptic-ulcer-forrest-classification-endoscopy",
+    "ward": "MED",
+    "modality": "Upper GI Endoscopy (EGD) — Forrest Ia–III & Johnson Classification (2 Views)",
+    "diagnosis": "Peptic Ulcer Bleeding — Forrest Endoscopic Classification (Ia–III) & Gastric Ulcer Types (I–V)",
+    "image": "/radiology/med-peptic-ulcer-forrest-classification-endoscopy.webp",
+    "images": [
+      {
+        "view": "Forrest Classification of Peptic Ulcer Hemorrhage (EGD Stigmata Ia, Ib, IIa, IIb, IIc, III & Rebleeding Risk — NEJM)",
+        "src": "/radiology/med-peptic-ulcer-forrest-classification-endoscopy.webp"
+      },
+      {
+        "view": "Modified Johnson Classification of Gastric Ulcers (Types I–V) by Anatomic Location & Acid Secretion",
+        "src": "/radiology/med-gastric-ulcer-johnson-classification.webp"
+      }
+    ],
+    "findings": [
+      "**Forrest High-Risk Stigmata — MUST Do Dual Endoscopic Hemostasis + High-Dose IV PPI 72 hr (ภาพที่ 1)**: **Forrest Ia** (Active spurting — Rebleed **`90–100%`**) | **Forrest Ib** (Active oozing — **`10–50%`**) | **Forrest IIa** (Non-bleeding visible vessel — **`40–50%`**) | **Forrest IIb** (Adherent clot — **`20–30%`** -> พิจารณาล้าง/เอา clot ออกและจี้/หนีบ + IV PPI!)",
+      "**Forrest Low-Risk Stigmata — NO Endoscopic Therapy Needed! (ภาพที่ 1)**: **Forrest IIc** (Flat pigmented hematin spot — Rebleed `7–10%`) | **Forrest III** (Clean ulcer base — Rebleed `3–5%`) -> ให้ **Oral PPI** และสามารถกลับบ้านเร็วได้หาก Hemodynamic stable + ตรวจ/กำจัด ***H. pylori***!",
+      "**Modified Johnson Gastric Ulcer Types (ภาพที่ 2)**: **Type I** (Lesser curvature / Incisura angularis — พบบ่อยสุด **55%**, Low acid) | **Type II** (Gastric + Duodenal ulcer — **High acid**, 20%) | **Type III** (Prepyloric — **High acid**, 20%) | **Type IV** (High lesser curvature ใกล้ GEJ — `< 5%`) | **Type V** (Anywhere — **NSAID-induced!**); **กฎเหล็ก Gastric Ulcer**: ต้อง **Biopsy ขอบแผล + Repeat EGD 8–12 สัปดาห์** เพื่อ Rule out Gastric Cancer เสมอ!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Functional dyspepsia and Peptic ulcer.pdf (NEJM 1994; 331:717–727 & Sabiston; p.40, 47)"
+  },
+  {
+    "id": "med-glomerular-disease-urine-microscopy-crescentic-gn",
+    "ward": "MED",
+    "modality": "Urine Sediment Microscopy + Renal Biopsy LM/IF Atlas (3 Views)",
+    "diagnosis": "Glomerular Disease — Urine Microscopy (Acanthocytes, RBC Casts, Fatty Casts) & RPGN Crescentic GN",
+    "image": "/radiology/med-glomerular-hematuria-acanthocyte-rbc-cast.webp",
+    "images": [
+      {
+        "view": "Nephritic Urine Sediment — Acanthocytes (>= 5% \"Mickey-Mouse\" Dysmorphic RBCs) & Pathognomonic RBC Cast",
+        "src": "/radiology/med-glomerular-hematuria-acanthocyte-rbc-cast.webp"
+      },
+      {
+        "view": "Nephrotic Urine Sediment — Fatty Cast & Oval Fat Bodies (\"Maltese Cross\" Under Polarized Light)",
+        "src": "/radiology/med-nephrotic-fatty-cast-oval-fat-body.webp"
+      },
+      {
+        "view": "Rapidly Progressive Glomerulonephritis (RPGN) — Cellular Crescent on LM & 3 Immunofluorescence Types (Linear / Granular / Pauci-Immune)",
+        "src": "/radiology/med-rpgn-crescentic-gn-if-classification.webp"
+      }
+    ],
+    "findings": [
+      "**Nephritic Syndrome Urine Sediment Cutoffs (ภาพที่ 1)**: พบ **Dysmorphic RBCs / Acanthocytes >= 5%** (รูปร่างคล้ายโดนัทมีติ่งยื่น — มี Specificity > 95% ต่อ Glomerular bleeding!) และ **RBC Casts (Pathognomonic!)** ร่วมกับ HTN, Oliguria, Edema, Cr ขึ้น, Proteinuria `< 3.5 g/day`!",
+      "**Nephrotic Syndrome Cutoffs & Sediment (ภาพที่ 2)**: **Heavy Proteinuria >= 3.5 g/day** (`UPCR >= 3.5 g/g`) + **Hypoalbuminemia (< 3.0 g/dL)** + Edema + Hyperlipidemia + **Lipiduria** (**Fatty casts / Oval fat bodies** ให้ภาพ **\"Maltese Cross\"** ใต้ Polarized light); ระวังภาวะแทรกซ้อน **Renal Vein Thrombosis / DVT / PE** (สูญเสีย Antithrombin III) โดยเฉพาะใน Membranous Nephropathy!",
+      "**RPGN / Crescentic GN — 3 Immunofluorescence Subtypes (ภาพที่ 3 — Renal Emergency!)**: Cr ขึ้นเร็วเป็นวัน-สัปดาห์ + **Cellular Crescents > 50% ของ Glomeruli**: (1) **Type I Linear IgG** = **Anti-GBM / Goodpasture** (Pulmonary hemorrhage + RPGN -> Pulse Steroid + Cyclophosphamide + **Plasmapheresis!**) | (2) **Type II Granular** = Immune-complex (SLE, IgA, PSGN, Cryoglobulinemia) | (3) **Type III Pauci-Immune (พบบ่อยสุดในผู้ใหญ่!)** = **ANCA-associated Vasculitis** (c-ANCA/PR3 = GPA, p-ANCA/MPO = MPA)!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Glomerular disease ปี 4 2568_อ.ปิยะวดี.pdf (Piyavadee Homkrailas, MD — BAH, June 2025; p.10–11, 18–20)"
+  },
+  {
+    "id": "med-immunocompromised-hrct-patterns-pneumonia-icm",
+    "ward": "MED",
+    "modality": "HRCT Chest Diagnostic Wheel + Pleural Empyema CXR (2 Views — ICM 2020 & Murray-Nadel)",
+    "diagnosis": "Immunocompromised Pneumonia HRCT Patterns (Halo/Cavitation/GGO) & Pleural Empyema",
+    "image": "/radiology/med-immunocompromised-hrct-infiltrate-patterns.webp",
+    "images": [
+      {
+        "view": "HRCT Differential Patterns in Immunocompromised Hosts (Azoulay et al., Intensive Care Med 2020) — Halo, Cavitation, GGO, Nodules",
+        "src": "/radiology/med-immunocompromised-hrct-infiltrate-patterns.webp"
+      },
+      {
+        "view": "Pleural Empyema Frontal CXR — Classic Lenticular / \"D-Shaped\" Loculated Opacity with Obtuse Chest Wall Angles",
+        "src": "/radiology/med-pleural-empyema-lenticular-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Immunocompromised Host HRCT Pattern-to-Pathogen Map (ภาพที่ 1 — ICM 2020)**: **Halo Sign (ก้อนล้อมด้วยวง GGO เลือดออก) / Air-Crescent Sign** -> **Invasive Pulmonary Aspergillosis (IPA)** หรือ Mucormycosis (ตรวจ Serum/BAL Galactomannan + ให้ **Voriconazole**!) | **Cavitation / Excavated Nodules** -> *S. aureus*, *Nocardia*, TB, Fungal | **Diffuse Ground-Glass Opacities (GGO)** -> **PJP**, CMV, Viral, Drug toxicity | **Tree-in-Bud / Micronodules** -> TB, NTM, Viral bronchiolitis!",
+      "**Pleural Empyema CXR & Drainage Cutoffs (ภาพที่ 2 — Murray & Nadel)**: CXR เห็นก้อนทึบชิดผนังอกรูปตัว **D (Lenticular / Extraparenchymal)** ทำมุม **Obtuse angle** กับผนังอก (ต่างจาก Lung abscess ที่กลมและทำมุม Acute!); **Light Criteria + Complicated Parapneumonic Effusion / Empyema Drainage Cutoffs**: **Gross pus**, **Gram stain/Culture+**, **Pleural fluid pH < 7.20**, หรือ **Glucose < 40–60 mg/dL** -> **ต้องใส่ Chest Tube / Drainage + IV Antibiotics ทันที!**"
+    ],
+    "source_note": "Y4/MED/Lecture/-Pulmonary infection.pdf (Azoulay et al., Intensive Care Med 2020 & Murray and Nadel; p.8, 46)"
+  },
+  {
+    "id": "ortho-osteoarthritis-hip-tonnis-xray-ct",
+    "ward": "ORTHO",
+    "modality": "AP Pelvis / Hip X-ray + Tönnis Grading System (2 Views)",
+    "diagnosis": "Hip Osteoarthritis (OA Hip) — LOSS Tetrad & Tönnis Radiographic Classification (Grades 0–3)",
+    "image": "/radiology/ortho-hip-oa-loss-tetrad-xray.webp",
+    "images": [
+      {
+        "view": "AP Pelvis & Hip X-rays — Classic Hip OA \"LOSS\" Tetrad (Superior-Lateral Joint Space Narrowing, Osteophytes, Sclerosis & Cysts)",
+        "src": "/radiology/ortho-hip-oa-loss-tetrad-xray.webp"
+      },
+      {
+        "view": "Tönnis Classification of Hip Osteoarthritis (Grades 0 through 3) — Progressive Joint Space Loss & Femoral Head Deformity",
+        "src": "/radiology/ortho-hip-oa-tonnis-classification-xray.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views & \"LOSS\" Tetrad (ภาพที่ 1)**: ส่ง **AP Pelvis (standing/weight-bearing, internal rotation 15°) + Frog-leg/Cross-table Lateral Hip**; พบ 4 ลักษณะหลัก: (1) **L**oss of joint space (เด่นที่ **Superior-lateral weight-bearing pole** — ต่างจาก RA ที่แคบสม่ำเสมอเข้าด้านใน Axial/Protrusio!), (2) **O**steophytes (ขอบ Acetabulum & Femoral head), (3) **S**ubchondral **S**clerosis, และ (4) **S**ubchondral **C**ysts (Geodes)!",
+      "**Tönnis Grading Cutoffs (ภาพที่ 2)**: **Grade 0** (Normal) | **Grade 1** (Mild sclerosis, slight narrowing, minimal osteophyte) | **Grade 2** (Small subchondral cysts, moderate narrowing, mild loss of head sphericity) | **Grade 3** (Large cysts, **Severe joint space obliteration / bone-on-bone**, severe femoral head deformity / AVN collapse!)",
+      "**Surgical Indications (Total Hip Arthroplasty — THA)**: พิจารณาผ่าตัด **THA** ในผู้ป่วย **Tönnis Grade 2–3** ที่มี **ปวดขาหนีบ (Groin pain) / เดินลำบาก / พิสัยข้อจำกัดรุนแรง (สูญเสีย Internal rotation เป็นอย่างแรก!)** ไม่ตอบสนองต่อการลดน้ำหนัก + กายภาพบำบัด + NSAIDs; ในคนอายุน้อยที่เป็น Secondary OA จาก DDH (Acetabular dysplasia) พิจารณา **Periacetabular Osteotomy (PAO)** ก่อนข้อเสื่อมรุนแรง!"
+    ],
+    "source_note": "Y5/Orthopedics CU/-Degenerative joint disease.pdf (p.14–16, 18–19)"
   }
 ]

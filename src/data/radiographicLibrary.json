@@ -1254,7 +1254,8 @@
     "findings": [
       "**WAKE-UP Trial MRI DWI+/FLAIR− Mismatch (ภาพที่ 1)**: พบรอยโรคสมองขาดเลือดสว่างชัดบน **DWI** (Restricted diffusion — ลูกศรแดง) แต่ยังไม่เห็นความผิดปกติบน **FLAIR** -> บ่งชี้ว่า **เวลาเริ่มเกิดอาการ (Onset) < 4.5 ชั่วโมง!** ทำให้สามารถพิจารณาให้ **IV Thrombolysis (Alteplase / Tenecteplase)** ในผู้ป่วย Wake-up stroke / Unknown onset time ได้!",
       "**Hemorrhagic Transformation หลังให้ IV Thrombolysis — ECASS Classification (ภาพที่ 2)**: พบ 2–7% (65% เกิดภายใน 12 ชม. แรก!) แบ่งเป็น **HI1** (Small petechiae ตามขอบเนื้อสมองตาย), **HI2** (Confluent petechiae ไม่มี Mass effect), **PH1** (ก้อนเลือดในเนื้อสมอง **<= 30%** ของพื้นที่ขาดเลือด + Mild mass effect) และ **PH2** (ก้อนเลือดขนาดใหญ่ **> 30%** ของพื้นที่ขาดเลือด + Significant mass effect — สัมพันธ์กับอัตราตายสูงสุด!)",
-      "**Cutoffs & Emergency Reversal (AHA/ASA)**: คุม **BP < 180/105 mmHg** ตลอด 24 ชม. หลัง IV rtPA; หากอาการทางระบบประสาททรุดลงส่ง **NCCT Brain STAT** และหากเกิด **Symptomatic ICH (sICH)** ภายใน 24 ชม. -> หยุดยา, ส่ง Fibrinogen และให้ **Cryoprecipitate 10 units IV** (เป้า **Fibrinogen >= 150 mg/dL**) ± Tranexamic acid!"
+      "**Cutoffs & Emergency Reversal (AHA/ASA)**: คุม **BP < 180/105 mmHg** ตลอด 24 ชม. หลัง IV rtPA; หากอาการทางระบบประสาททรุดลงส่ง **NCCT Brain STAT** และหากเกิด **Symptomatic ICH (sICH)** ภายใน 24 ชม. -> หยุดยา, ส่ง Fibrinogen และให้ **Cryoprecipitate 10 units IV** (เป้า **Fibrinogen >= 150 mg/dL**) ± Tranexamic acid!",
+      "Wake-Up Stroke & Extended Window Cut-offs (AHA 2026 / WAKE-UP & EXTEND / Thai CPG): MRI DWI-FLAIR mismatch (สว่างบน DWI แต่ยังไม่สว่างบน FLAIR = สมองขาดเลือด < 4.5 ชม. → พิจารณา IV Thrombolysis!); ช่วง 4.5–9 ชม. ใช้ CTP/MRP Core < 70 mL + Mismatch ratio > 1.2 + Mismatch volume > 10 mL; Mechanical Thrombectomy (LVO ภายใน 24 ชม.): ASPECTS ≥ 6 (หรือ ≥ 3 ใน Large-core trials) และ Basilar occlusion: PC-ASPECTS ≥ 6 + NIHSS ≥ 10"
     ],
     "source_note": "Y4/MED/ELECTIVE MED CHEST/stroke update 2025 อ.ธัญลักษณ์.pdf (WAKE-UP Trial NEJM & Yaghi et al. AHA/ASA Stroke 2017; p.33 & p.54)",
     "images": [
@@ -1265,6 +1266,10 @@
       {
         "view": "NCCT Brain — Post-rtPA Hemorrhagic Transformation (HI1–PH2)",
         "src": "/radiology/med-stroke-hemorrhagic-transform-ct.webp"
+      },
+      {
+        "view": "Wake-Up Stroke — DWI-FLAIR Mismatch (DWI+ / FLAIR− → Onset < 4.5 hr, AHA 2026 / Thai CPG)",
+        "src": "/radiology/med-stroke-wakeup-dwi-flair-mismatch-mri.webp"
       }
     ]
   },
@@ -3408,5 +3413,191 @@
       "Flexion Teardrop vs Clay-Shoveler's: (1) **Flexion Teardrop Fx** (Hyperflexion + Compression — หนึ่งในกระดูกคอหักที่อันตรายและ Unstable ที่สุด!): ชิ้นสามเหลี่ยมด้านหน้าล่างแตก + ตัวกระดูกเลื่อนถอยหลังกดไขสันหลัง (Anterior cord syndrome!) (2) **Clay-Shoveler's Fx**: Spinous process avulsion ของ C7/C6/T1 จากแรงดึง Trapezius/Rhomboid — **Stable** (ไม่กดไขสันหลัง รักษาด้วย Soft/Hard collar ประคองอาการ)"
     ],
     "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (ATLS 11e / Canadian C-Spine Rule / SLIC Score)"
+  },
+  {
+    "id": "med-solitary-pulmonary-nodule-ct-cxr",
+    "ward": "MED",
+    "modality": "CXR + Chest CT (High-Resolution / Contrast)",
+    "diagnosis": "Solitary Pulmonary Nodule (SPN < 3 cm vs Lung Mass ≥ 3 cm — Benign vs Malignant CT Characteristics)",
+    "image": "/radiology/med-spn-cxr-nodule-vs-mass.webp",
+    "images": [
+      {
+        "view": "CXR PA — Solitary Pulmonary Nodule (< 3 cm) vs Lung Mass (≥ 3 cm)",
+        "src": "/radiology/med-spn-cxr-nodule-vs-mass.webp"
+      },
+      {
+        "view": "Chest CT Margin — Benign Smooth Well-Defined vs Malignant Spiculated / Lobulated",
+        "src": "/radiology/med-spn-ct-benign-vs-malignant-margin.webp"
+      },
+      {
+        "view": "Chest CT Density — Solid, Part-Solid & Pure Ground-Glass Opacity (GGO) Nodules",
+        "src": "/radiology/med-spn-ct-solid-partsolid-ggo.webp"
+      },
+      {
+        "view": "Nodule Calcification Patterns — Benign (Diffuse/Central/Popcorn/Laminated) vs Malignant (Stippled/Eccentric)",
+        "src": "/radiology/med-spn-ct-calcification-patterns.webp"
+      },
+      {
+        "view": "Cavitary Nodule Wall Thickness — Benign Thin Wall (< 4 mm) vs Malignant Thick Irregular Wall (> 16 mm)",
+        "src": "/radiology/med-spn-ct-cavity-wall-thickness.webp"
+      }
+    ],
+    "findings": [
+      "Size Cut-off: **Pulmonary Nodule < 3 cm (30 mm)** vs **Pulmonary Mass ≥ 3 cm** (ความเสี่ยงมะเร็ง ~90% ต้องถือว่าสงสัยมะเร็งจนกว่าจะพิสูจน์เป็นอย่างอื่น!); Risk ตามขนาด: < 5 mm (0.1%), 5–10 mm (6–28%), > 20 mm (64–82%) และ ~70% ของ Lung cancer อยู่ที่ Upper lobe",
+      "CT Morphology & Density: ลักษณะสงสัยมะเร็งสูง = Spiculated ('Corona radiata'), Lobulated/Irregular margin, **Part-solid nodule** (ความเสี่ยงมะเร็งสูงสุด > Pure GGO > Solid หากคงอยู่นาน) — ขอเทียบฟิล์ม CXR/CT เก่าเสมอ! Doubling time: มะเร็ง 20–400 วัน (ติดเชื้อ < 30 วัน; Benign > 400 วัน หรือคงที่ ≥ 2 ปีใน Solid nodule)",
+      "Calcification & Cavity Cut-offs: Benign calcification = Diffuse, Central, Concentric/Laminated (Granuloma), **Popcorn** (Hamartoma); Malignant = Stippled, Eccentric; Cavitary wall thickness: **< 4 mm** มักเป็น Benign vs **> 16 mm** (โดยเฉพาะผนังขรุขระ) มักเป็น Malignant (เช่น Squamous cell CA)"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/SPN for med student 1.pdf (Fleischner Society / NCCN 2025)"
+  },
+  {
+    "id": "med-pulmonary-hypertension-echo-signs",
+    "ward": "MED",
+    "modality": "Echocardiography (TTE — ESC/ERS 2022 PH Probability Signs)",
+    "diagnosis": "Pulmonary Hypertension (PH) — Echocardiographic Probability Signs & Right Heart Strain Cut-Offs",
+    "image": "/radiology/med-pulmonary-hypertension-echo-signs.webp",
+    "findings": [
+      "ESC/ERS 2022 Echocardiographic Screening (Peak TRV Cut-offs): **TRV ≤ 2.8 m/s** = Low probability (หากไม่มี PH signs อื่น), **TRV 2.9–3.4 m/s** = Intermediate probability (ปรับเป็น High หากมี PH signs ≥ 2 หมวด), **TRV > 3.4 m/s** = High probability of PH (ยืนยันวินิจฉัยด้วย Right Heart Catheterization: **mPAP > 20 mmHg**!)",
+      "3 หมวด Additional Echo Signs of PH (A–L): (1) **Ventricles**: RV/LV basal diameter ratio **> 1.0**, Flattened interventricular septum (**'D-shaped LV'**, LV eccentricity index **> 1.1**), TAPSE **< 18 mm**, RV FAC < 35%, Tricuspid S' < 9.5 cm/s (2) **Pulmonary Artery**: RVOT acceleration time **< 105 ms** ± Mid-systolic notching, PA diameter **> 25 mm** (3) **IVC & RA**: IVC diameter **> 21 mm** with **< 50% inspiratory collapse**, End-systolic RA area **> 18 cm²**, Pericardial effusion (บ่งชี้พยากรณ์โรคไม่ดี!)"
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/2022 ESC PHT.pdf (2022 ESC/ERS Guidelines for Pulmonary Hypertension)"
+  },
+  {
+    "id": "surg-traumatic-diaphragmatic-rupture-cxr-ct",
+    "ward": "SURG",
+    "modality": "CXR + Contrast CT Chest/Abdomen",
+    "diagnosis": "Traumatic Diaphragmatic Rupture (Left Hemidiaphragm — Herniated Stomach/NG Tube & 'Collar Sign')",
+    "image": "/radiology/surg-diaphragmatic-rupture-cxr-ct.webp",
+    "findings": [
+      "พบบ่อยทาง **ด้านซ้าย (Left-sided ~70–80%)** เนื่องจากด้านขวามีตับช่วยป้องกัน — วินิจฉัยพลาดได้ง่ายในระยะแรก (10–30%) หากไม่ดู CXR และ CT ซ้ำอย่างละเอียด",
+      "CXR Hallmark Signs: (1) ยกสูงหรือขอบไม่ชัดของ Left hemidiaphragm (2) เห็นเงากระเพาะอาหาร/ลำไส้ (Air-fluid level) หรือ **ปลายสาย NG/OG tube ขดม้วนขึ้นไปอยู่ในทรวงอกด้านซ้าย** (Pathognomonic!) (3) Contralateral mediastinal shift ไปด้านขวา",
+      "CT Chest/Abdomen Coronal/Sagittal Signs: **'Collar sign'** (รอยคอดของกระเพาะ/ลำไส้ตรงจุดที่ลอดผ่านรูฉีกของกะบังลม), **'Dependent viscera sign'** (อวัยวะในท้องตกแนบชิดผนังทรวงอกด้านหลังโดยไม่มีปอดคั่น) และ Diaphragmatic discontinuity → **Management: ต้องผ่าตัดเย็บซ่อมกะบังลมทุกราย** (Laparotomy ในระยะเฉียบพลันเพื่อตรวจอวัยวะในช่องท้องร่วมด้วย)"
+    ],
+    "source_note": "Y5/Trauma/Abdominal injury.pdf (ATLS 11e / Schwartz's Surgery 11e)"
+  },
+  {
+    "id": "surg-blunt-hepatic-trauma-aast-ct",
+    "ward": "SURG",
+    "modality": "FAST Ultrasound + Contrast CT Abdomen (AAST Liver Injury Grading)",
+    "diagnosis": "Blunt Hepatic Injury (AAST Grade I–V CT, Hemoperitoneum FAST & Post-Traumatic Biloma)",
+    "image": "/radiology/surg-liver-trauma-us-ct.webp",
+    "images": [
+      {
+        "view": "FAST RUQ Free Fluid (Morison's Pouch) & Contrast CT Hepatic Parenchymal Laceration",
+        "src": "/radiology/surg-liver-trauma-us-ct.webp"
+      },
+      {
+        "view": "AAST Blunt Liver Injury CT Grading Spectrum (Subcapsular Hematoma to Deep Stellate Laceration)",
+        "src": "/radiology/surg-liver-trauma-aast-ct-grades.webp"
+      },
+      {
+        "view": "Late Complication of Non-Operative Hepatic Trauma — Intrahepatic Biloma / Abscess CT",
+        "src": "/radiology/surg-liver-trauma-biloma-ct.webp"
+      }
+    ],
+    "findings": [
+      "FAST Ultrasound: ตรวจหา Free fluid ใน **Morison's pouch (RUQ)** — หาก Hemodynamically unstable + FAST positive → **Immediate Exploratory Laparotomy** (ไม่ส่ง CT!)",
+      "Contrast CT Abdomen (AAST Liver Injury Scale — ทำเฉพาะผู้ป่วยที่ Hemodynamically stable): Grade I (Subcapsular hematoma < 10% หรือ Laceration depth < 1 cm), Grade II (10–50% หรือ Depth 1–3 cm), Grade III (> 50% หรือ Depth > 3 cm), Grade IV (Parenchymal disruption 25–75% ของ 1 lobe), Grade V (> 75% หรือ Juxtahepatic venous injury) — **Active contrast blush** บน CT → พิจารณา Hepatic Angioembolization!",
+      "Non-Operative Management (NOM — สำเร็จ > 85% ใน Stable patients): เฝ้าระวัง Late complications ได้แก่ Delayed hemorrhage, **Biloma / Bile leak** (รักษาด้วย ERCP sphincterotomy/stent + Percutaneous drainage), Hemobilia และ Liver abscess"
+    ],
+    "source_note": "Y5/Trauma/Abdominal injury.pdf (WSES Liver Trauma / AAST / Schwartz's 11e)"
+  },
+  {
+    "id": "surg-blunt-hollow-viscus-pancreatic-trauma-ct",
+    "ward": "SURG",
+    "modality": "Contrast CT Abdomen (Blunt Hollow Viscus, Pancreatic & Colonic Trauma)",
+    "diagnosis": "Blunt Hollow Viscus, Pancreatic (AAST Grade III) & Colonic Trauma CT Findings",
+    "image": "/radiology/surg-hollow-viscus-injury-ct.webp",
+    "images": [
+      {
+        "view": "CT Abdomen — Hollow Viscus Injury (Free Intraperitoneal Air, Thickened Bowel Wall & Mesenteric Fluid)",
+        "src": "/radiology/surg-hollow-viscus-injury-ct.webp"
+      },
+      {
+        "view": "CT Abdomen — Isolated Grade III Pancreatic Transection (Left) & Traumatic Colon Wall Thickening/Pneumoperitoneum (Right)",
+        "src": "/radiology/surg-pancreatic-colon-trauma-ct.webp"
+      }
+    ],
+    "findings": [
+      "CT Signs of Hollow Viscus Injury (มักพบร่วมกับ **Seatbelt sign** / Chance fracture — การพลาดวินิจฉัยเกิน 24 ชม. เพิ่มอัตราตายสูงมาก!): (1) **Extraluminal free air** (ลูกศรแดง — จำเพาะสูงสุด!) (2) **Free intraperitoneal fluid WITHOUT solid organ injury** (ระวังมาก!) (3) Focal bowel wall thickening (ลูกศรขาว), Mesenteric fat stranding / Hematoma (ลูกศรดำ) หรือ Oral contrast extravasation → **Indication for Exploratory Laparotomy!**",
+      "Pancreatic Trauma CT (Handlebar / Steering-wheel compression ต่อกระดูกสันหลัง — ระยะแรกอาจปกติได้ต้องทำ CT ซ้ำ/MRCP!): แนวรอยฉีก (Fracture line) ผ่านคอ/ตัวตับอ่อน (ลูกศรขาว = **AAST Grade III**: Distal transection ที่มี Main Pancreatic Duct disruption → ผ่าตัด Distal pancreatectomy; Grade I–II ไม่มีท่อตับอ่อนขาด → Conservative)",
+      "Colonic Trauma CT: Bowel wall thickening + Pericolic fat stranding/free air — การรักษา: Nondestructive injury (< 50% circumference) → Primary repair; Destructive/Shock/Heavy contamination → Resection + Anastomosis หรือ Colostomy"
+    ],
+    "source_note": "Y5/Trauma/Abdominal injury.pdf (ATLS 11e / AAST / Schwartz's 11e)"
+  },
+  {
+    "id": "surg-arterial-pseudoaneurysm-doppler-cta",
+    "ward": "SURG",
+    "modality": "Color Duplex Ultrasound + CT Angiography (CTA)",
+    "diagnosis": "Traumatic Arterial Pseudoaneurysm ('Yin-Yang' Sign on Color Doppler & SFA CTA)",
+    "image": "/radiology/surg-pseudoaneurysm-yinyang-doppler.webp",
+    "images": [
+      {
+        "view": "Color Duplex Ultrasound — Classic Swirling 'Yin-Yang' Sign inside Pseudoaneurysm Sac",
+        "src": "/radiology/surg-pseudoaneurysm-yinyang-doppler.webp"
+      },
+      {
+        "view": "Axial CTA — Proximal & Mid Superficial Femoral Artery (SFA) Pseudoaneurysm",
+        "src": "/radiology/surg-cta-sfa-pseudoaneurysm.webp"
+      },
+      {
+        "view": "Combined Color Doppler & Coronal CTA — Distal SFA Traumatic Pseudoaneurysm",
+        "src": "/radiology/surg-distal-sfa-pseudoaneurysm-us-cta.webp"
+      }
+    ],
+    "findings": [
+      "Color Duplex Ultrasound Hallmark: (1) **'Yin-Yang' Sign** — กระแสเลือดไหลวนสีแดง-น้ำเงินในถุงโป่งพอง (Bidirectional swirling blood flow inside false aneurysm sac) (2) Spectral Doppler ที่คอถุง (Neck) พบ **'To-and-Fro' waveform** (พุ่งเข้าช่วง Systole ไหลย้อนออกช่วง Diastole) — ข้อควรระวัง: **ABI/API อาจปกติ (≥ 0.9)** ได้ใน Pseudoaneurysm!",
+      "CT Angiography (CTA — ESVS 2025 Class I Primary Imaging Modality): เห็น Contrast-filled sac ยื่นออกจากผนังหลอดเลือดแดง (เช่น Proximal/Distal SFA หลังกระดูกต้นขาหักหรือเจาะหลอดเลือด) พร้อม Surrounding hematoma และช่วยวางแผน Endovascular vs Open repair",
+      "Management Cut-offs: ขนาดเล็ก (< 2 cm) ไม่มีอาการอาจติดตาม/US-guided compression; ขนาด ≥ 2–3 cm, โตขึ้น, ปวดมาก, กดเบียดเส้นประสาท/หลอดเลือดดำ หรือเสี่ยงแตก → US-guided Thrombin injection, Endovascular Covered Stent-Graft หรือ Open Surgical Repair"
+    ],
+    "source_note": "Y5/Trauma/Peripheral vas injury.pdf (ESVS 2025 CPG on Management of Vascular Trauma)"
+  },
+  {
+    "id": "surg-peripheral-arterial-occlusion-cta-dsa",
+    "ward": "SURG",
+    "modality": "CT Angiography (CTA) + Intraoperative Digital Subtraction Angiography (DSA)",
+    "diagnosis": "Traumatic Peripheral Arterial Occlusion (Axillary & Popliteal Artery 'Sharp Cut-Off' Sign)",
+    "image": "/radiology/surg-cta-axillary-artery-occlusion.webp",
+    "images": [
+      {
+        "view": "Coronal CTA — Traumatic Short-Segment Axillary Artery Occlusion (Yellow Arrow)",
+        "src": "/radiology/surg-cta-axillary-artery-occlusion.webp"
+      },
+      {
+        "view": "Lower Extremity CTA — Vascular Trauma Mapping & Distal Run-Off",
+        "src": "/radiology/surg-cta-extremity-vascular-trauma.webp"
+      },
+      {
+        "view": "Intraoperative Angiography (DSA) — Classic 'Sharp Cut-Off' Sign of Popliteal Artery Occlusion",
+        "src": "/radiology/surg-dsa-popliteal-artery-occlusion.webp"
+      }
+    ],
+    "findings": [
+      "Hard Signs of Vascular Injury (ไม่ต้องเสียเวลาส่ง CTA → เข้า OR ทันที / Intraoperative Angiography!): Active pulsatile bleeding, Expanding/pulsatile hematoma, Bruit/thrill, Absent distal pulses หรือ 6Ps Acute limb ischemia — Soft Signs (ส่ง **API** = Injured SBP / Uninjured SBP): **Cut-off API < 0.9 → ส่ง Immediate CTA!** (ESVS 2025)",
+      "CTA & DSA Hallmark Findings: **'Sharp Cut-Off' Sign** (หลอดเลือดแดงขาดหายฉับพลันจาก Intimal flap/Thrombosis/Transection — พบบ่อยมากที่ **Popliteal artery** หลัง Knee dislocation และ **Axillary/Brachial artery** หลัง Shoulder/Elbow dislocation!)",
+      "Time-Critical Management Cut-off: **Golden Period < 6 hours** (Warm ischemia time) เพื่อป้องกัน Muscle necrosis/Amputation — หากซ่อมทันทีไม่ได้ (เช่น Gustilo IIIC unstable fracture / Damage control) ให้ใส่ **Temporary Intravascular Shunt (TIVS)** ก่อน, ทำ **Completion Angiography** หลังต่อเส้นเลือด และประเมิน **4-Compartment Fasciotomy** เมื่อ **ICP > 30 mmHg** หรือ **Delta P (DBP − ICP) < 30 mmHg**!"
+    ],
+    "source_note": "Y5/Trauma/Peripheral vas injury.pdf (ESVS 2025 Vascular Trauma CPG / Rutherford 8e)"
+  },
+  {
+    "id": "surg-traumatic-av-fistula-dsa-stent",
+    "ward": "SURG",
+    "modality": "Digital Subtraction Angiography (DSA) + Endovascular Fluoroscopy",
+    "diagnosis": "Traumatic Arteriovenous Fistula (Subclavian AVF) & Endovascular Covered Stent-Graft Repair",
+    "image": "/radiology/surg-traumatic-av-fistula-dsa.webp",
+    "images": [
+      {
+        "view": "DSA Angiography — Traumatic Subclavian Artery (SCA) to Subclavian Vein (SCV) AV Fistula (Early Venous Filling)",
+        "src": "/radiology/surg-traumatic-av-fistula-dsa.webp"
+      },
+      {
+        "view": "Endovascular Covered Stent-Graft Deployment — Pre- vs Post-Exclusion Fluoroscopy",
+        "src": "/radiology/surg-endovascular-covered-stent-fluoro.webp"
+      }
+    ],
+    "findings": [
+      "DSA / CTA Diagnostic Hallmark of Traumatic AV Fistula (มักเกิดจาก Penetrating trauma เช่น แทง/ยิง หรือ Iatrogenic central line): **Early opacification of the adjacent vein (SCV) during the arterial phase** (เห็นสารทึบรังสีวิ่งข้ามจาก Subclavian artery [SCA] เข้า Subclavian vein [SCV] ทันทีในเฟสหลอดเลือดแดง) — ตรวจร่างกายมักคลำได้ Continuous machinery murmur / Thrill และ Branham's sign",
+      "Endovascular Treatment (Covered Stent-Graft — ทางเลือกยอดเยี่ยมในจุดที่ผ่าตัดเปิดเข้าถึงยาก เช่น Subclavian / Axillary / Iliac vessels ในผู้ป่วย Stable): ภาพ Fluoroscopy แสดงการวาง Covered Stent ปิดรูรั่ว/Pseudoaneurysm ได้สมบูรณ์โดยยังคงการไหลเวียนเลือดสู่ส่วนปลายได้ดีและเสียเลือดน้อยกว่า Open surgery"
+    ],
+    "source_note": "Y5/Trauma/Peripheral vas injury.pdf (ESVS 2025 Vascular Trauma CPG)"
   }
 ]

@@ -5014,5 +5014,261 @@
     ],
     "findings": "• Mandatory Imaging Rule: ต้องส่ง **Whole-Spine MRI** (C-T-L-S) เสมอเมื่อสงสัย Spinal metastasis เพื่อคัดกรอง **Skip lesions** (พบหลายระดับถึง 10–30%) และประเมิน **Epidural Spinal Cord Compression (ESCC / Bilsky Grade 0–3)**\n• MRI Signal: T1 hypointense (แทนที่ไขกระดูกไขมันปกติ) + T2/STIR hyperintense + Contrast enhancement ± Posterior cortical bulging/epidural soft-tissue mass (ต่างจาก Benign osteoporotic fracture ที่มักไม่กิน Pedicle)\n• Primary Tumor Clues: Osteoblastic (Prostate, Breast) vs Osteolytic (Lung, Kidney, Thyroid, Multiple Myeloma)\n• Treatment Decision (NOMS Framework): Neurologic (ESCC Grade 2–3 high-grade cord compression) + Oncologic (Radiosensitivity) + Mechanical instability (SINS score ≥ 13 = Unstable → ผ่าตัด Stabilization) + Systemic fitness; ให้ IV Dexamethasone ทันทีหากมี MSCC!",
     "source_note": "Y5/ORTHO BAH/-Spine Surgery.pdf (Panin Khemaprapa, M.D.)"
+  },
+  {
+    "id": "ped-airway-foreign-body-aspiration-cxr-ct",
+    "ward": "PED",
+    "modality": "Plain X-ray / Low-Dose CT",
+    "diagnosis": "Pediatric Airway Foreign Body Aspiration — Check-Valve Air Trapping CXR, Decubitus & Virtual Bronchoscopy CT",
+    "image": "/radiology/ped-airway-fb-insp-exp-hyperinflation-cxr.webp",
+    "images": [
+      {
+        "view": "Inspiratory vs Expiratory CXR — Unilateral Obstructive Hyperinflation & Mediastinal Shift (Check-Valve Mechanism)",
+        "src": "/radiology/ped-airway-fb-insp-exp-hyperinflation-cxr.webp"
+      },
+      {
+        "view": "Bilateral Lateral Decubitus CXR — Persistent Hyperlucency of Dependent Lung (Preferred in Uncooperative Toddlers)",
+        "src": "/radiology/ped-airway-fb-lateral-decubitus-cxr.webp"
+      },
+      {
+        "view": "Low-Dose Airway CT / Virtual Bronchoscopy — Intraluminal Bronchial FB, Obstructive Hyperinflation & Atelectasis",
+        "src": "/radiology/ped-airway-fb-lowdose-ct-bronchoscopy.webp"
+      }
+    ],
+    "findings": "• Epidemiology & Pitfall: พบบ่อยสุดในเด็กอายุ < 3 ปี (Right main bronchus > Left); **> 80% ของ Airway FB (เช่น ถั่ว/อาหาร) เป็น Radiolucent (มองไม่เห็นตัววัตถุบนฟิล์ม!)** และฟิล์มปกติไม่ตัดโรคออก (Negative CXR does NOT rule out FBA!)\n• Inspiratory–Expiratory CXR: กลไก Check-valve (ลมเข้าได้แต่ออกไม่ได้) ทำให้ปอดข้างที่มีสิ่งแปลกปลอม **Hyperinflated/Hyperlucent ค้างขณะหายใจออก** ร่วมกับ Mediastinum ถูกดันไปฝั่งตรงข้าม\n• Lateral Decubitus CXR (สำหรับเด็กเล็กที่สั่งหายใจออกไม่ได้): ปกติปอดข้างที่นอนทับ (Dependent lung) ต้องยุบตัวทึบลง — หากปอดข้างล่างยังโปร่ง/ไม่ยุบ = **Positive Air Trapping!**\n• Management Cutoff: หากประวัติ Choking ชัดเจนหรือฟิล์มพบ Air trapping/Atelectasis → **Rigid Bronchoscopy** (Emergency หากมี Severe UAO หรือ Moving FB)",
+    "source_note": "Y5/ENT/Lecture/FB -.pdf (Aerodigestive Foreign Bodies, R1 Krongkarn Bunkhrong, 26/11/67)"
+  },
+  {
+    "id": "ped-esophageal-button-battery-vs-coin-xray",
+    "ward": "PED",
+    "modality": "Plain X-ray / Laryngoscopy",
+    "diagnosis": "Esophageal Button Battery ('Double-Ring / Halo Sign') vs Esophageal Coin — Surgical Emergency",
+    "image": "/radiology/ped-button-battery-double-ring-vs-coin-xray.webp",
+    "images": [
+      {
+        "view": "AP Radiograph Comparison — Homogeneous Coin vs Button Battery Classic 'Double-Ring / Halo Sign'",
+        "src": "/radiology/ped-button-battery-double-ring-vs-coin-xray.webp"
+      },
+      {
+        "view": "AP & Lateral Neck/Chest X-ray — Stacked Esophageal Coins (Coronal 'En Face') vs Lateral 'Step-Off' Profile",
+        "src": "/radiology/ped-esophageal-coin-battery-ap-lat-xray.webp"
+      },
+      {
+        "view": "PA Chest X-ray & Direct Laryngoscopy — Upper Esophageal Coin Impaction (Cricopharyngeus Level) & Airway FB",
+        "src": "/radiology/ped-esophageal-coin-cxr-laryngoscopy-fb.webp"
+      }
+    ],
+    "findings": "• **CRITICAL EMERGENCY DIFFERENTIATION (Coin vs Button Battery)**:\n  - **Button Battery**: เห็นวงแหวนซ้อนสองชั้นบน AP ('**Double-Ring / Halo Sign**') และขอบขั้นบันไดบน Lateral ('**Step-Off Sign**') — เกิด Liquefaction necrosis จากกระแสไฟฟ้า (3V / ≥ 20 mm) ภายใน **2 ชั่วโมง** และทะลุหลอดอาหาร/Aorto-esophageal fistula ได้ใน 8–12 ชม. → **EMERGENT Endoscopic Removal < 2 hr!** (ให้ Honey 10 mL ทุก 10 นาทีระหว่างนำส่ง รพ. ได้ในเด็กอายุ **> 1 ปี** ที่กลืนภายใน 12 ชม.)\n  - **Esophageal vs Tracheal Orientation**: เหรียญในหลอดอาหารจะวางแนว Coronal (เห็นเต็มวงกลมบน AP, เห็นสันบางบน Lateral) ส่วนในหลอดลม (Trachea) จะวางแนว Sagittal (เห็นสันบน AP)\n• Impaction Cutoffs: จุดติดบ่อยสุด 3 ตำแหน่งคือ Cricopharyngeus (C6 — พบบ่อยสุด ~70%), Aortic arch (T4) และ LES (T10); เหรียญค้าง > 24 ชม. หรือมีอาการกลืนไม่ได้/น้ำลายไหลต้องส่องกล้องคีบออก",
+    "source_note": "Y5/ENT/Lecture/FB -.pdf & UAO update (3).pdf"
+  },
+  {
+    "id": "ped-acute-otitis-media-otoscopy-stages",
+    "ward": "PED",
+    "modality": "Otoscopy",
+    "diagnosis": "Acute Otitis Media (AOM) — Tympanic Membrane Bulging Grading & 4 Otoscopic Stages",
+    "image": "/radiology/ped-aom-tm-bulging-grading-otoscopy.webp",
+    "images": [
+      {
+        "view": "Otoscopy Grading of Middle Ear Effusion — A: Normal TM, B: Mild Bulging, C: Moderate Bulging, D: Severe Bulging",
+        "src": "/radiology/ped-aom-tm-bulging-grading-otoscopy.webp"
+      },
+      {
+        "view": "Stage 1: Hyperemia — Dilated Radial Blood Vessels Along Malleus Handle & TM Rim",
+        "src": "/radiology/ped-aom-stage1-hyperemia-otoscopy.webp"
+      },
+      {
+        "view": "Stage 2: Exudation — Intense Erythematous Bulging TM with Complete Loss of Bony Landmarks & Light Reflex",
+        "src": "/radiology/ped-aom-stage2-exudation-bulging-otoscopy.webp"
+      },
+      {
+        "view": "Stage 3: Suppuration — Purulent Middle Ear Exudate Behind Bulging Opaque TM (Imminent Perforation)",
+        "src": "/radiology/ped-aom-stage3-suppuration-otoscopy.webp"
+      }
+    ],
+    "findings": "• **Best Diagnostic Indicator of AOM**: **Moderate-to-Severe Bulging of Tympanic Membrane** (ร่วมกับ Impaired TM mobility บน Pneumatic otoscopy หรือ Tympanogram Type B)\n• 4 Classic Otoscopic Stages: (1) Hyperemia (เส้นเลือดขยายรอบ Handle of malleus) → (2) Exudation (แก้วหูโป่งแดง มองไม่เห็น Landmark) → (3) Suppuration (หนองขุ่นเต็มหูชั้นกลาง ปวดหูมาก ไข้สูง) → (4) Resolution (แก้วหูทะลุมีหนองไหล อาการปวดลดลง)\n• AAP Antibiotic Treatment Cutoffs: ให้ Antibiotic ทันที (1st-line High-dose Amoxicillin 80–90 mg/kg/day) ใน (a) อายุ **< 6 เดือน**, (b) มี Otorrhea, (c) อาการรุนแรง (ปวดหู > 48 ชม. หรือ ไข้ ≥ 39°C), (d) Bilateral AOM ในเด็ก **6–23 เดือน**; นอกนั้น (≥ 2 ปี ไม่รุนแรง) พิจารณา Watchful waiting 48–72 ชม. ได้",
+    "source_note": "Y5/ENT/Lecture/MiddleEar2026 -.pdf (Wg.Cdr. Kriangkrai Wiangnark, M.D., BAH, April 2026)"
+  },
+  {
+    "id": "ped-acute-epiglottitis-thumbprint-lateral-neck-xray",
+    "ward": "PED",
+    "modality": "Plain X-ray",
+    "diagnosis": "Acute Epiglottitis ('Thumbprint Sign') & Prevertebral Soft-Tissue C2/C7 Cutoffs",
+    "image": "/radiology/ped-acute-epiglottitis-thumbprint-lateral-neck-xray.webp",
+    "images": [
+      {
+        "view": "Lateral Neck X-ray — Classic Swollen Epiglottis ('Thumbprint Sign') & Thickened Aryepiglottic Folds",
+        "src": "/radiology/ped-acute-epiglottitis-thumbprint-lateral-neck-xray.webp"
+      },
+      {
+        "view": "Normal Lateral Neck Prevertebral Soft-Tissue Cutoffs — C2 (< 7 mm) & C7 (< 14 mm Child / < 22 mm Adult)",
+        "src": "/radiology/ped-prevertebral-soft-tissue-c2-c7-cutoff-xray.webp"
+      }
+    ],
+    "findings": "• **Acute Epiglottitis Hallmark ('Thumbprint Sign')**: ฝาปิดกล่องเสียงบวมโตกลมคล้ายนิ้วหัวแม่มือ (Swollen rounded epiglottis) ร่วมกับ Aryepiglottic fold หนาตัวและ Vallecula แคบลง (ต่างจาก Croup ที่เป็น Subglottic 'Steeple Sign')\n• **CRITICAL SAFETY RULE**: หากผู้ป่วยเด็ก/ผู้ใหญ่มีอาการ **4 Ds** (Drooling, Dysphagia, Dysphonia/Muffled 'Hot Potato' voice, Distress + Tripod posture) **ห้ามบังคับจับนอน/ห้ามใช้ไม้กดลิ้นตรวจคอ และห้ามส่งไป X-ray โดยไม่มีทีม Airway พร้อมใส่ท่อช่วยหายใจ (Secure airway in OR first!)**\n• Prevertebral Soft-Tissue Cutoffs (Rule out Retropharyngeal Abscess / Deep Neck Infection): **C2 ≤ 7 mm** (ทั้งเด็กและผู้ใหญ่), **C7 ≤ 14 mm** ในเด็ก (หรือ ≤ 22 mm ในผู้ใหญ่ — จำง่าย ๆ '7 at 2, 22 at 7')",
+    "source_note": "Y5/ENT/Lecture/UAO update (3).pdf & FB -.pdf"
+  },
+  {
+    "id": "surg-pure-tone-audiometry-chl-snhl-mixed",
+    "ward": "SURG",
+    "modality": "Audiometry",
+    "diagnosis": "Pure-Tone Audiometry (PTA) — Normal vs Conductive (CHL), Sensorineural (SNHL), Mixed & 4 kHz Dip",
+    "image": "/radiology/surg-audiometry-snhl-chl-mixed-patterns.webp",
+    "images": [
+      {
+        "view": "Audiogram Symbols Key (O/X Air, </>/[/] Bone) & Normal Hearing Threshold (≤ 25 dB HL, ABG ≤ 10 dB)",
+        "src": "/radiology/surg-audiometry-symbols-normal-hearing.webp"
+      },
+      {
+        "view": "Classic Audiogram Patterns — SNHL (Flat & Presbycusis Sloping), Conductive (CHL) & Mixed Hearing Loss",
+        "src": "/radiology/surg-audiometry-snhl-chl-mixed-patterns.webp"
+      },
+      {
+        "view": "Comparative Hearing Loss Patterns & Classic 4,000 Hz 'Noise-Induced Hearing Loss (NIHL) Notch'",
+        "src": "/radiology/surg-audiometry-comparative-4khz-dip.webp"
+      }
+    ],
+    "findings": "• **Standard Symbols**: ขวา = สีแดง (`O` Air unmasked, `<` Bone unmasked, `Δ`/`[` Masked) | ซ้าย = สีน้ำเงิน (`X` Air unmasked, `>` Bone unmasked, `□`/`]` Masked)\n• **Diagnostic Threshold Cutoffs (250–8000 Hz)**:\n  - **Normal**: AC & BC ≤ 25 dB HL, Air-Bone Gap (ABG) ≤ 10 dB\n  - **Conductive (CHL)**: BC ปกติ (≤ 25 dB), AC > 25 dB, **ABG ≥ 10–15 dB** (อย่างน้อย 2 ความถี่) — เช่น OME, TM perforation, Otosclerosis (Carhart notch ที่ 2 kHz)\n  - **Sensorineural (SNHL)**: ทั้ง AC & BC > 25 dB, **ABG ≤ 10 dB** — Sloping high-freq = Presbycusis; **4 kHz Dip/Notch** = Noise-induced (NIHL); Sudden SNHL = ลดลง ≥ 30 dB ติดต่อกัน ≥ 3 ความถี่ภายใน ≤ 72 ชม.!\n  - **Mixed**: ทั้ง AC & BC > 25 dB **ร่วมกับ ABG ≥ 10–15 dB**\n• Severity Scale (PTA): Mild 26–40 | Moderate 41–55 | Mod-Severe 56–70 | Severe 71–90 | Profound > 90 dB HL",
+    "source_note": "Y5/ENT/Lecture/Clinical Audiometry -.pdf (ร.อ.หญิงกรวิกา จงเจริญ, นักแก้ไขการได้ยิน รพ.ภูมิพลอดุลยเดช)"
+  },
+  {
+    "id": "surg-tympanometry-abr-types-a-b-c",
+    "ward": "SURG",
+    "modality": "Tympanometry / ABR",
+    "diagnosis": "Tympanometry (Types A, As, Ad, B, C) & Auditory Brainstem Response (ABR Waves I–V)",
+    "image": "/radiology/surg-tympanometry-type-ad-b-c-summary.webp",
+    "images": [
+      {
+        "view": "Tympanogram Type A (Normal: 0.3–1.7 mmho, ±100 daPa) & Type As (Stiff/Shallow < 0.3 mmho — Otosclerosis)",
+        "src": "/radiology/surg-tympanometry-type-a-as-curves.webp"
+      },
+      {
+        "view": "Tympanogram Type Ad (> 1.7 mmho — Ossicular Discontinuity), Type B (Flat — OME/Perforation) & Type C (< -100 daPa — ETD)",
+        "src": "/radiology/surg-tympanometry-type-ad-b-c-summary.webp"
+      },
+      {
+        "view": "Auditory Brainstem Response (ABR) — Waves I–VII Latency & Anatomical Generators (E-C-O-L-I)",
+        "src": "/radiology/surg-auditory-brainstem-response-abr-waves.webp"
+      }
+    ],
+    "findings": "• **Tympanogram Cutoffs (Static Compliance & Peak Pressure)**:\n  - **Type A**: Compliance **0.3–1.7 mmho**, Peak pressure **± 100 daPa** → หูชั้นกลางปกติ หรือ SNHL\n  - **Type As (Shallow/Stiff)**: Compliance **< 0.3 mmho**, Pressure ปกติ → Otosclerosis (Ossicular fixation) / Tympanosclerosis\n  - **Type Ad (Deep/Flaccid)**: Compliance **> 1.7 mmho**, Pressure ปกติ → Ossicular chain disruption / Monomeric TM\n  - **Type B (Flat — No Peak)**: แยกด้วย Ear Canal Volume (ECV): ECV ปกติ = **Otitis Media with Effusion (OME)** | ECV สูง (> 2 mL) = **TM Perforation / Patent VT tube** | ECV ต่ำ = Impacted cerumen\n  - **Type C**: Peak pressure **< -100 daPa** (ลบมาก) → **Eustachian Tube Dysfunction (ETD)**\n• **ABR Waves (E-C-O-L-I)**: Wave I = CN VIII, II = Cochlear nucleus, III = Superior olivary complex, IV = Lateral lemniscus, V = Inferior colliculus — ใช้ตรวจคัดกรองการได้ยินทารกและประเมิน Retrocochlear pathology (Vestibular schwannoma: Interaural Wave V delay > 0.2–0.3 ms)",
+    "source_note": "Y5/ENT/Lecture/Clinical Audiometry -.pdf"
+  },
+  {
+    "id": "surg-caustic-esophageal-injury-zargar-endoscopy",
+    "ward": "SURG",
+    "modality": "Endoscopy / CT",
+    "diagnosis": "Caustic Esophageal Injury (Zargar Classification 0–IIIb) & Button Battery Liquefaction Necrosis",
+    "image": "/radiology/surg-caustic-esophageal-zargar-classification.webp",
+    "images": [
+      {
+        "view": "Zargar Endoscopic Classification (Grade 0–IIIb) of Corrosive / Caustic Esophageal Burns",
+        "src": "/radiology/surg-caustic-esophageal-zargar-classification.webp"
+      },
+      {
+        "view": "Nasal & Esophageal Button Battery Caustic Necrosis — Endoscopic Mucosal Burn & Coronal CT Impaction",
+        "src": "/radiology/surg-button-battery-caustic-necrosis-ct.webp"
+      }
+    ],
+    "findings": "• **Pathophysiology**: ด่าง (Alkali, pH > 7 เช่น น้ำยาล้างท่อ/Button battery) เกิด **Liquefactive necrosis** ซึมลึกทะลุหลอดอาหารได้ง่ายกว่ากรด (Coagulative necrosis)\n• **Zargar Endoscopic Grading (ทำ EGD ภายใน 12–24 ชม., ห้ามทำหลัง 48–96 ชม. ยกเว้นจำเป็นเพราะเสี่ยงทะลุ)**:\n  - **Grade 0**: Normal | **Grade 1**: Edema & hyperemia (ไม่ตีบ, สังเกตอาการ/กลับบ้านได้)\n  - **Grade 2A**: Superficial, non-circumferential friable exudates/ulcers (ความเสี่ยงตีบต่ำ)\n  - **Grade 2B**: **Deep or circumferential ulceration** (ความเสี่ยง Esophageal stricture สูง 70–100%!)\n  - **Grade 3A**: Small scattered areas of necrosis | **Grade 3B**: **Extensive brown-black necrosis** (เสี่ยง Perforation/Mediastinitis สูงมาก → NPO, ICU, CT chest/abd, ประเมินผ่าตัดเร่งด่วน!)\n• **DO NOT**: ห้ามทำ Gastric lavage, ห้ามให้ถ่านกัมมันต์ (Activated charcoal), ห้ามกระตุ้นอาเจียน และห้ามให้สารสะเทินกรด-ด่าง (Exothermic reaction!)",
+    "source_note": "Y5/ENT/Lecture/FB -.pdf (Zargar SA et al., Gastrointest Endosc 1991 & NEJM 2020)"
+  },
+  {
+    "id": "surg-upper-airway-stenosis-ct-vocal-cord-paralysis",
+    "ward": "SURG",
+    "modality": "CT / Laryngoscopy",
+    "diagnosis": "Subglottic / Tracheal Stenosis (Neck CT) & Vocal Cord Paralysis (Unilateral vs Bilateral)",
+    "image": "/radiology/surg-subglottic-tracheal-stenosis-neck-ct.webp",
+    "images": [
+      {
+        "view": "Neck CT (Coronal & Sagittal) — Focal Subglottic / Tracheal Stenosis Showing Length & Luminal Narrowing",
+        "src": "/radiology/surg-subglottic-tracheal-stenosis-neck-ct.webp"
+      },
+      {
+        "view": "Laryngoscopic Vocal Cord Positions — Normal vs Unilateral (Hoarseness) vs Bilateral Paramedian Paralysis (Stridor Emergency!)",
+        "src": "/radiology/surg-vocal-cord-paralysis-laryngoscopy.webp"
+      }
+    ],
+    "findings": "• **Neck CT for Upper Airway Obstruction**: ประเมินตำแหน่ง (Supraglottic / Glottic / Subglottic / Tracheal), ความยาวของส่วนที่ตีบ (Stenotic segment length) และ External compression (เช่น Goiter / Anaplastic thyroid CA / Vascular ring) เพื่อวางแผน Bronchoscopy/Tracheostomy\n• **Vocal Cord Paralysis Clinical Pitfall (หลังผ่าตัด Thyroid / Thoracic surgery)**:\n  - **Unilateral RLN Paralysis**: เสียงแหบ/ลมรั่ว (Breathy hoarseness) + สำลักน้ำ แต่ทางเดินหายใจมักยังเพียงพอ\n  - **Bilateral RLN Paralysis (Paramedian position)**: เสียงอาจเกือบปกติ แต่สายเสียงเปิดออกไม่ได้ขณะหายใจเข้า → **Acute Biphasic/Inspiratory Stridor & Impending UAO Emergency** ต้องเตรียม Intubation / Tracheostomy ทันที!",
+    "source_note": "Y5/ENT/Lecture/UAO update (3).pdf (ผศ. พญ.ดนยรัตน์ เรือนมากแก้ว)"
+  },
+  {
+    "id": "obgyn-orads-ultrasound-risk-stratification",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound (TVUS/TAUS)",
+    "diagnosis": "O-RADS Ultrasound Risk Stratification (O-RADS 0–5) & Adnexal vs Uterine Mass Differentiation",
+    "image": "/radiology/obgyn-orads-us-risk-stratification-table.webp",
+    "images": [
+      {
+        "view": "O-RADS Ultrasound Lexicon & Risk Stratification Matrix (O-RADS 0–5: Malignancy Risk < 1% to ≥ 50%)",
+        "src": "/radiology/obgyn-orads-us-risk-stratification-table.webp"
+      },
+      {
+        "view": "Transvaginal Ultrasound (TVUS) — Differentiating Uterine Leiomyoma (Continuous Myometrium) vs Adnexal Cystic Mass",
+        "src": "/radiology/obgyn-pelvic-mass-uterine-vs-adnexal-tvus.webp"
+      }
+    ],
+    "findings": "• **O-RADS Ultrasound Cutoffs (Analogous to BI-RADS for Ovary)**:\n  - **O-RADS 1**: Normal premenopausal ovary (Follicle ≤ 3 cm / Corpus luteum ≤ 3 cm) → ไม่ต้อง Follow-up\n  - **O-RADS 2 (< 1% malignancy)**: Simple unilocular cyst **< 10 cm**, Classic hemorrhagic cyst / Dermoid / Endometrioma **< 10 cm**\n  - **O-RADS 3 (1–<10% risk)**: Simple/classic cyst **≥ 10 cm**, Unilocular with irregular wall, Multilocular **< 10 cm** smooth with CS 1–3, หรือ Solid smooth mass (CS = 1)\n  - **O-RADS 4 (10–<50% risk)**: Multilocular **≥ 10 cm** หรือ irregular wall / solid component (CS 1–2), Unilocular with **1–3 papillary projections**, Solid smooth mass (CS 2–3) → ปรึกษา Gynecologic Oncologist / MRI\n  - **O-RADS 5 (≥ 50% risk)**: Unilocular with **≥ 4 papillary projections**, Solid irregular mass (any CS), Solid smooth mass with **CS = 4**, หรือ **Ascites / Peritoneal nodules** → Refer Gynecologic Oncologist!\n• **RMI Score Cutoff**: `RMI = U × M × CA-125` — **RMI > 200** บ่งชี้ความเสี่ยงมะเร็งรังไข่สูง ต้องส่งต่อ Gynecologic Oncologist",
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (Pichamon Sukkasame, M.D.)"
+  },
+  {
+    "id": "obgyn-hsg-normal-tubal-occlusion-hydrosalpinx",
+    "ward": "OBGYN",
+    "modality": "Fluoroscopy (HSG)",
+    "diagnosis": "Hysterosalpingography (HSG) — Normal Bilateral Spill vs Proximal Tubal Occlusion vs Hydrosalpinx",
+    "image": "/radiology/obgyn-hsg-normal-tubal-spillage.webp",
+    "images": [
+      {
+        "view": "Normal Hysterosalpingography (HSG) — Smooth Triangular Uterine Cavity, Patent Tubes & Bilateral Peritoneal Spill",
+        "src": "/radiology/obgyn-hsg-normal-tubal-spillage.webp"
+      },
+      {
+        "view": "Proximal Tubal Occlusion on HSG — Abrupt Contrast Cutoff at Uterotubal Junction (Rule Out Cornual Spasm)",
+        "src": "/radiology/obgyn-hsg-proximal-tubal-occlusion.webp"
+      },
+      {
+        "view": "Distal Tubal Occlusion & Hydrosalpinx on HSG — Clubbed Dilated Ampullary Tube Without Peritoneal Spillage",
+        "src": "/radiology/obgyn-hsg-distal-hydrosalpinx.webp"
+      }
+    ],
+    "findings": "• **Timing & Safety**: ทำ HSG ในช่วง **Follicular phase (Day 7–11 ของรอบเดือน หลังหมดประจำเดือนแต่ก่อนตกไข่)** และต้องคัดกรอง Pregnancy & Active PID/Chlamydia ก่อนทำเสมอ!\n• **Normal HSG**: โพรงมดลูกรูปสามเหลี่ยมขอบเรียบ ท่อนำไข่ 2 ข้างเรียวและมีสารทึบรังสีไหลกระจายอิสระในช่องท้อง (Free bilateral peritoneal spill)\n• **Proximal Tubal Occlusion**: สารทึบรังสีหยุดที่มุมมดลูก (Cornua) — อาจเกิดจาก **Tubal spasm** (ชั่วคราว) หรือ Fibrosis/PID; พิจารณา Selective tubal cannulation หรือยืนยันด้วย Laparoscopy + Chromopertubation\n• **Distal Occlusion / Hydrosalpinx**: ปลายท่อนำไข่โป่งพองเป็นกระเปาะและไม่มี Spill — **Clinical Cutoff**: ของเหลวใน Hydrosalpinx เป็นพิษต่อตัวอ่อนและลดอัตราฝังตัวของ IVF ~50% → **Laparoscopic Salpingectomy ก่อนทำ IVF** ช่วยเพิ่มอัตราการตั้งครรภ์ชัดเจน!",
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Basic infertility ปี4 update.pdf (Dr. Waranya Sirithanasarn, M.D.)"
+  },
+  {
+    "id": "obgyn-mullerian-anomalies-septate-unicornuate-asherman",
+    "ward": "OBGYN",
+    "modality": "MRI / HSG / Hysteroscopy",
+    "diagnosis": "Congenital Müllerian Uterine Anomalies (Septate / Unicornuate) & Asherman Syndrome (Synechiae)",
+    "image": "/radiology/obgyn-mullerian-unicornuate-septate-uterus.webp",
+    "images": [
+      {
+        "view": "Congenital Müllerian Anomalies — Unicornuate Uterus with Rudimentary Horn & Complete vs Partial Septate Uterus",
+        "src": "/radiology/obgyn-mullerian-unicornuate-septate-uterus.webp"
+      },
+      {
+        "view": "Acquired Uterine Cavity Defect — Asherman Syndrome (Intrauterine Synechiae) & Hysteroscopic Resection",
+        "src": "/radiology/obgyn-asherman-intrauterine-synechiae.webp"
+      }
+    ],
+    "findings": "• **Septate Uterus (พบบ่อยที่สุดและแท้งบ่อยที่สุด!)**: แยกจาก Bicornuate ด้วย **3D-US หรือ Pelvic MRI** — Septate มี External fundal contour เรียบหรือเว้า **< 10 mm** (หรือ Intercornual angle < 75°) → รักษาด้วย **Hysteroscopic Metroplasty (Septum resection)** ช่วยลดอัตราแท้งซ้ำได้อย่างมีนัยสำคัญ\n• **Unicornuate Uterus with Rudimentary Horn**: **MRI เป็น Gold Standard** ในการประเมิน Functioning endometrium ใน Rudimentary horn (ต้องผ่าตัดออกหากมี Endometrium เพราะเสี่ยง Rudimentary horn ectopic rupture รุนแรง!) + ต้องตรวจ Renal US เสมอ (พบร่วมกับ Renal agenesis ~30–40%)\n• **Asherman Syndrome (Intrauterine Synechiae)**: มักเกิดหลัง D&C/Curettage หรือ Postpartum/Post-abortal infection มาด้วย Secondary amenorrhea/Hypomenorrhea + Infertility; HSG เห็น Irregular filling defects และ **Hysteroscopy เป็น Gold Standard** ทั้งวินิจฉัยและตัดพังผืด (Adhesiolysis + Post-op Estrogen + Pediatric Foley/IUD 1–2 สัปดาห์)",
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Basic infertility ปี4 update.pdf"
+  },
+  {
+    "id": "obgyn-ovarian-fibroma-meigs-corpus-luteum-us",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound (TVUS)",
+    "diagnosis": "Ovarian Fibroma (Acoustic Shadowing / Meigs Syndrome) & Functional Corpus Luteum Cyst",
+    "image": "/radiology/obgyn-ovarian-fibroma-acoustic-shadowing-tvus.webp",
+    "images": [
+      {
+        "view": "Ovarian Fibroma — Laparoscopic Smooth Solid Mass & Classic TVUS Hypoechoic Solid Mass with Posterior Acoustic Shadowing",
+        "src": "/radiology/obgyn-ovarian-fibroma-acoustic-shadowing-tvus.webp"
+      },
+      {
+        "view": "Functional Corpus Luteum Cyst — TVUS Thickened Irregular Wall with Internal Reticular Debris (Day 20–26 Rupture Risk)",
+        "src": "/radiology/obgyn-corpus-luteum-cyst-tvus.webp"
+      }
+    ],
+    "findings": "• **Ovarian Fibroma (Benign Sex Cord-Stromal Tumor)**: บน TVUS เห็นเป็นก้อนเนื้อตันขอบเรียบ (Well-circumscribed hypoechoic solid mass) ที่มี **Posterior Acoustic Shadowing** เด่นชัด (คล้าย Pedunculated subserosal fibroid — ตรวจแยกด้วยการหา 'Bridging vessel sign' หรือตำแหน่งรังไข่ปกติ)\n  - **Meigs Syndrome Triad**: Benign ovarian fibroma + **Ascites** + **Right-sided Pleural Effusion** (± CA-125 สูงลวง คล้ายมะเร็งรังไข่ระยะลุกลาม แต่หายขาดทันทีหลังผ่าตัดเอาก้อนออก!)\n• **Functional Corpus Luteum Cyst**: เกิดใน Luteal phase (มักแตกช่วง **Day 20–26** ของรอบเดือน ทำให้ปวดท้องน้อยเฉียบพลันและมี Hemoperitoneum เลียนแบบ Ectopic pregnancy → **ต้องตรวจ UPT แยก Ectopic เสมอ!**); Cyst ปกติ < 3–5 cm มักยุบเองใน 4–8 สัปดาห์ (ผ่าตัดเมื่อ Hemodynamically unstable หรือสงสัย Torsion)",
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf"
   }
 ]

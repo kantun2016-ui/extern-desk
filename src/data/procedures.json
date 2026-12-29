@@ -1005,6 +1005,33 @@
     ],
     "review_highlights": [
       "ตรวจสอบแนวทาง ENT รพ. เรื่องเกณฑ์ส่ง Film (X-ray Nose/Neck/CXR เพื่อแยก Radio-opaque FB โดยเฉพาะ Double-ring/Halo sign ของถ่านกระดุมเทียบเหรียญ) และการให้ยาหยอดหู/ยาปฏิชีวนะหลังคีบกรณีมี External ear canal laceration หรือ Nasal vestibulitis"
+    ],
+    "figures": [
+      {
+        "step": "Step 1 — Nasal FB Assessment & Blunt Hook / Curette Extraction Behind Object",
+        "src": "/procedures/ent-fb-step1-nasal-hook-loop.webp",
+        "caption": "ประเมินตำแหน่งสิ่งแปลกปลอมในโพรงจมูก (พ่น 0.5–1% Lidocaine + Vasoconstrictor ก่อนทำเสมอ) ใช้ Blunt right-angle hook / Cerumen loop สอดข้ามไปด้านหลังก้อนแล้วกวาดดึงออกด้านหน้าเพื่อป้องกันการดันหลุดลงคอ (ห้ามชักช้าหากสงสัยถ่านกระดุม — Emergency!)"
+      },
+      {
+        "step": "Step 2 — Nasal FB Removal: Hartmann / Alligator Forceps vs Wire Loop Technique",
+        "src": "/procedures/ent-fb-step2-nasal-hartmann-forceps.webp",
+        "caption": "เลือกเครื่องมือให้เหมาะกับรูปร่างวัตถุ: (A) วัตถุแบน/นิ่ม/จับขอบได้ ใช้ Hartmann หรือ Alligator forceps คีบออกตรง ๆ | (B) วัตถุกลมเรียบแข็ง (ลูกปัด/เมล็ดพืช) ใช้ Wire loop หรือ Blunt hook คล้องหลังวัตถุแล้วดึงออก ห้ามใช้ Forceps คีบตรงกลางเพราะจะลื่นดันลึกเข้าไป"
+      },
+      {
+        "step": "Step 3 — Ear Canal FB Removal: Hard Round FB (Hook) vs Soft FB (Alligator Forceps)",
+        "src": "/procedures/ent-fb-step3-ear-hard-vs-soft-fb.webp",
+        "caption": "การนำสิ่งแปลกปลอมออกจากรูหู (EAC): (บน) วัตถุแข็งกลม สอด Right-angle hook ผ่านช่องว่างด้านบน/ข้างไปด้านหลังแล้วดึงออก (หลีกเลี่ยงผนังรูหูและแก้วหู) | (ล่าง) วัตถุนิ่ม (สำลี/กระดาษ) ใช้ Alligator forceps คีบออก; หากเป็นแมลงมีชีวิตให้หยอด 2% Lidocaine หรือ Mineral oil ให้ตายก่อนคีบ และตรวจรูหู/จมูกอีกข้างเสมอในเด็ก!"
+      },
+      {
+        "step": "Step 4 — Pharyngeal Fish Bone Visualization & Choking First Aid",
+        "src": "/procedures/ent-fb-step4-pharynx-fishbone-choking.webp",
+        "caption": "ก้างปลาติดคอ (พบบ่อยสุดที่ Tonsil, Base of tongue, Vallecula): ตรวจด้วย Headlight + Indirect laryngoscopy และคีบออกด้วย Alligator/Hartmann forceps; หากมีการอุดกั้นทางเดินหายใจเฉียบพลัน (Choking) ให้ทำ Back blows + Abdominal thrusts (Heimlich) ในผู้ใหญ่/เด็กโต หรือ 5 Back slaps + 5 Chest thrusts ในทารก"
+      },
+      {
+        "step": "Step 5 — Aerodigestive FB Removal: Rigid Bronchoscopy Optical Grasping Forceps",
+        "src": "/procedures/ent-fb-step5-bronchoscopy-optical-forceps.webp",
+        "caption": "เครื่องมือเฉพาะทาง ENT สำหรับ Rigid Bronchoscopy (กรณีสิ่งแปลกปลอมลงหลอดลม/หลอดอาหาร): เลือก Optical forceps ตามชนิดวัตถุ — Peanut grasping forceps (ถั่ว/เมล็ดพืชเปราะ), Cup grasping forceps และ Alligator grasping forceps (วัตถุแข็ง/เหรียญ/โลหะ)"
+      }
     ]
   },
   {

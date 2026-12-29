@@ -374,6 +374,28 @@
     "contraindications_red_flags": [
       "IUD: ระวัง Uterine perforation, Expulsion, PID และเพิ่มสัดส่วน Ectopic หากตั้งครรภ์ขณะใส่ห่วง",
       "Implant: ห้ามฝังลึกเข้ากล้ามเนื้อ/ร่อง Sulcus (เสี่ยงบาดเจ็บ Ulnar nerve / Brachial artery และถอดยากมาก! ต้องคลำหลอดยาได้ทันทีหลังฝัง)"
+    ],
+    "figures": [
+      {
+        "step": "Step 1 — Subdermal Implant Anatomical Site (Medial Upper Arm)",
+        "src": "/procedures/obgyn-contraception-step1-implant-site.webp",
+        "caption": "ตำแหน่งฝังยาคุมกำเนิดใต้ผิวหนัง (Subdermal Implant): ด้านในของต้นแขนข้างไม่ถนัด เหนือ Medial epicondyle 8–10 ซม. และหลีกเลี่ยงร่องระหว่าง Biceps–Triceps (Neurovascular bundle: Ulnar/Median nerve & Brachial vessels)"
+      },
+      {
+        "step": "Step 2 — Etonogestrel Single-Rod Implant Structure (40 mm × 2 mm)",
+        "src": "/procedures/obgyn-contraception-step2-etonogestrel-rod.webp",
+        "caption": "โครงสร้างยาฝังชนิด 1 หลอด (Etonogestrel 68 mg, ยาว 40 มม. × กว้าง 2 มม., คุมกำเนิดได้ 3 ปี): ฝังตื้นเฉพาะชั้น Subdermal เท่านั้นและต้องคลำยืนยันแท่งยาได้ทั้งสองปลายหลังฝังทันที"
+      },
+      {
+        "step": "Step 3 — Intrauterine Device (IUD) Types (Cu T 380A / Multiload / LNG-IUS)",
+        "src": "/procedures/obgyn-contraception-step3-iud-types.webp",
+        "caption": "ชนิดของห่วงอนามัยคุมกำเนิด: Copper IUD (Cu T 380A คุมได้ 10 ปี / ใช้คุมกำเนิดฉุกเฉินได้ภายใน 5 วัน) และ Hormonal IUS (Levonorgestrel-IUS ลดประจำเดือน/รักษา AUB-Adenomyosis) — คัดกรอง Pregnancy & Active PID/STI ก่อนใส่เสมอ"
+      },
+      {
+        "step": "Step 4 — IUD Insertion: Withdrawal Technique (Hold Plunger → Withdraw Tube)",
+        "src": "/procedures/obgyn-contraception-step4-iud-withdrawal-insertion.webp",
+        "caption": "เทคนิคการปล่อยห่วงอนามัยแบบ Withdrawal Method เพื่อป้องกันมดลูกทะลุ (Uterine Perforation): หลังวัดความลึกโพรงมดลูกด้วย Uterine sound และสอดท่อถึงยอดมดลูก ให้ (1) จับ Plunger ให้นิ่งอยู่กับที่ แล้ว (2) ถอยท่อสอด (Inserter tube) ออกมาแทนการดัน Plunger เข้าไป จากนั้นตัดสายห่วงยาว 2–3 ซม. นอกปากมดลูก"
+      }
     ]
   },
   {

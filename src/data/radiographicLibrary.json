@@ -9161,5 +9161,251 @@
       "**Management Pearls**: **Conservative**: Lifestyle + **Pelvic Floor Muscle Training (PFMT)** + **Vaginal Pessary** (**Support / Ring pessary** สำหรับ Stage I–II; **Space-filling / Gellhorn pessary** สำหรับ Stage III–IV) | **Surgical Repair**: พิจารณาในผู้ป่วย **Symptomatic >= Stage II** ที่ล้มเหลวหรือไม่ต้องการ Conservative (Sacrocolpopexy / Sacrospinous fixation / Anterior-Posterior colporrhaphy / Colpocleisis)"
     ],
     "source_note": "Y4/OB GYN/Lecture/GYNE/-Pelvic Organ Prolapse's kirana-3.pdf (Berek & Novak's Gynecology 16th Ed; p.7, 12, 15, 36, 44)"
+  },
+  {
+    "id": "neonate-neural-tube-defect-myelomeningocele-mri",
+    "ward": "NEONATE",
+    "modality": "Spine MRI (Sagittal & Axial) + Embryology Diagrams (3 Views)",
+    "diagnosis": "Neonatal Neural Tube Defects (NTDs) — Myelomeningocele, Meningocele & Conus Ascent",
+    "image": "/radiology/neonate-myelomeningocele-spine-mri.webp",
+    "images": [
+      {
+        "view": "Lumbosacral Myelomeningocele — Sagittal & Axial T2 Spine MRI (Neural Placode & CSF Sac Protrusion)",
+        "src": "/radiology/neonate-myelomeningocele-spine-mri.webp"
+      },
+      {
+        "view": "Neural Tube Defects Classification Diagram — Open (Myelomeningocele/Anencephaly/Encephalocele) vs Closed Dysraphism",
+        "src": "/radiology/neonate-ntd-embryology-classification-diagram.webp"
+      },
+      {
+        "view": "Normal Ascent of Conus Medullaris by Age (8 wk -> 24 wk -> Newborn L3 -> Adult L1–L2)",
+        "src": "/radiology/neonate-conus-medullaris-ascent-by-age.webp"
+      }
+    ],
+    "findings": [
+      "**Myelomeningocele Spine MRI Hallmark (ภาพที่ 1)**: ความพิการของกระดูกสันหลังส่วนหลัง (**Open NTD — พบบ่อยสุดที่ Lumbosacral**) โดยไม่มีผิวหนังคลุม พบ **Neural placode (ไขสันหลัง/รากประสาท)** ยื่นออกมาในถุง CSF ต่างจาก **Meningocele** ที่มีเฉพาะเยื่อหุ้มและน้ำ CSF (ไม่มีเนื้อประสาท); **เกือบ 100% พบร่วมกับ Chiari II Malformation และ 80–90% เกิด Hydrocephalus หลังปิดแผล!**",
+      "**Prenatal Screening & Prevention (ภาพที่ 2)**: ตรวจคัดกรองมารดาด้วย **Maternal Serum AFP** + **Amniotic Fluid AFP/AChE** + **Fetal US (\"Lemon Sign\" กะโหลกบุ๋ม & \"Banana Sign\" ซีรีเบลลัมโค้ง!)**; ป้องกันด้วย **Folic Acid 0.4 mg/day** (หรือ **4 mg/day** หากเคยมีบุตร NTD — ลดความเสี่ยงซ้ำได้ 50–70%!)",
+      "**Immediate Delivery-Room & Surgical Management (ภาพที่ 3)**: คลุมถุงด้วย **Sterile Saline-Soaked Gauze** (ห้ามใช้ Latex — เสี่ยงแพ้รุนแรง!), จัดทารกนอนคว่ำ/ตะแคง (Prone/Lateral), ให้ IV Antibiotic ป้องกัน Meningitis และ **ผ่าตัดปิดแผลภายใน 24–72 ชม. (Early Closure)** พร้อมติดตามเส้นรอบศีรษะและกระเพาะปัสสาวะ (Neurogenic bladder)!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Common CNS anomalies-อานุภาพ.pdf & -Pediatric neurosurgery.pdf (p.2, 4, 7–10)"
+  },
+  {
+    "id": "neonate-chiari-malformation-types-1-2-3-mri",
+    "ward": "NEONATE",
+    "modality": "Sagittal Brain & Cervical Spine MRI + Classification Diagram (3 Views)",
+    "diagnosis": "Chiari Malformations (Types I, II Arnold–Chiari & III) — Tonsillar Herniation Cutoff > 5 mm",
+    "image": "/radiology/neonate-chiari-2-arnold-chiari-mri.webp",
+    "images": [
+      {
+        "view": "Chiari II (Arnold–Chiari) Sagittal MRI & Diagram — Vermis/4th Ventricle/Brainstem Herniation & Beaked Tectum",
+        "src": "/radiology/neonate-chiari-2-arnold-chiari-mri.webp"
+      },
+      {
+        "view": "Chiari I Malformation Sagittal T1/T2 MRI — Peg-Like Cerebellar Tonsillar Herniation > 5 mm + Syringomyelia",
+        "src": "/radiology/neonate-chiari-1-tonsillar-herniation-mri.webp"
+      },
+      {
+        "view": "Chiari Malformation Types I–II Anatomical Comparison Diagram (Normal vs Chiari I vs Chiari II + Hydrocephalus)",
+        "src": "/radiology/neonate-chiari-types-1-2-3-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Chiari I Malformation Cutoff (ภาพที่ 2–3)**: ภาวะ **Peg-like Cerebellar Tonsillar Herniation ยื่นต่ำกว่า Foramen Magnum (McRae Line) > 5 mm** (ไม่มีการเลื่อนของ Brainstem); มักแสดงอาการในวัยรุ่น/ผู้ใหญ่ด้วย **Occipital headache แย่ลงเมื่อไอ/เบ่ง (Valsalva)** และพบร่วมกับ **Syringomyelia (14–75% — Cape-like loss of pain & temperature!)**",
+      "**Chiari II / Arnold–Chiari Malformation (ภาพที่ 1 & 3)**: พบร่วมกับ **Myelomeningocele เกือบ 100%** — Posterior fossa เล็ก, มีการเลื่อนลงของ **Cerebellar tonsils + Vermis + 4th ventricle + Brainstem** ร่วมกับ **Tectal beaking**, **Hydrocephalus**, และอาจทำให้ทารกมี **Inspiratory stridor / Apnea / Dysphagia** (สาเหตุการเสียชีวิตอันดับ 1 ในเด็ก Myelomeningocele!)",
+      "**Chiari III & Surgical Management**: **Chiari III** (พบได้น้อยมากแต่รุนแรงสุด) = Chiari II ร่วมกับ **Occipital / High Cervical Encephalocele**; การรักษาในรายที่มีอาการคือ **Posterior Fossa Decompression (Suboccipital craniectomy + C1 laminectomy + Duraplasty)**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Common CNS anomalies-อานุภาพ.pdf (p.15–16) & -Pediatric neurosurgery.pdf (p.28–29)"
+  },
+  {
+    "id": "neonate-congenital-hydrocephalus-aqueductal-stenosis-mri",
+    "ward": "NEONATE",
+    "modality": "Sagittal & Axial Brain MRI + CSF Diversion Diagram (2 Views)",
+    "diagnosis": "Congenital Obstructive Hydrocephalus — Aqueductal Stenosis & ETV / VP Shunt Diversion",
+    "image": "/radiology/neonate-aqueductal-stenosis-hydrocephalus-mri.webp",
+    "images": [
+      {
+        "view": "Congenital Aqueductal Stenosis (Sagittal/Axial MRI) — Triventricular Dilatation, Callosal Thinning & Funnel Aqueduct",
+        "src": "/radiology/neonate-aqueductal-stenosis-hydrocephalus-mri.webp"
+      },
+      {
+        "view": "Endoscopic Third Ventriculostomy (ETV) Anatomical Bypass — Creating CSF Stoma in Floor of 3rd Ventricle",
+        "src": "/radiology/neonate-hydrocephalus-evd-vp-shunt-etv.webp"
+      }
+    ],
+    "findings": [
+      "**Congenital Aqueductal Stenosis — สาเหตุ ~70% ของ Congenital Hydrocephalus (ภาพที่ 1)**: **MRI Brain คือ Test of Choice!** พบ **Triventricular Hydrocephalus** (Lateral & 3rd ventricles โตมาก แต่ **4th ventricle ขนาดปกติ!**), **Corpus callosum บาง**, **Funnel-shaped Aqueduct of Sylvius**, พื้น 3rd ventricle โป่งลงล่าง และ **Transependymal Interstitial Edema** (Periventricular FLAIR hyperintensity; **Evans Index > 0.30**!)",
+      "**Neonatal Clinical Red Flags**: เส้นรอบศีรษะโตเร็วผิดปกติ (**Macrocrania** ข้ามเปอร์เซ็นไทล์), กระหม่อมหน้าโป่งตึง (**Bulging tense anterior fontanelle**), รอยแยกกะโหลกถ่าง, เส้นเลือดดำหนังศีรษะโป่ง และ **Sun-Setting Eyes** (Parinaud syndrome — หนังตาบนรั้ง + ตาเหล่ลงล่างจากแรงกด Dorsal midbrain!)",
+      "**3 Neurosurgical CSF Diversions (ภาพที่ 2)**: (1) **EVD (External Ventricular Drain)** ระบายฉุกเฉินชั่วคราว (2) **VP Shunt** (ระวัง Shunt malfunction / Infection) และ (3) **Endoscopic Third Ventriculostomy (ETV — ไม่ต้องใส่สาย Hardware!)** เจาะรูที่พื้น 3rd ventricle ระบาย CSF สู่ Interpeduncular cistern — ได้ผลดีมากใน Aqueductal stenosis!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Pediatric neurosurgery.pdf (p.22, 24–27) & -Common CNS anomalies-อานุภาพ.pdf (p.18–19)"
+  },
+  {
+    "id": "neonate-craniosynostosis-scaphocephaly-trigonocephaly-ct",
+    "ward": "NEONATE",
+    "modality": "Axial & 3D CT Skull + Suture Classification Diagram (2 Views)",
+    "diagnosis": "Craniosynostosis — Scaphocephaly, Trigonocephaly, Brachycephaly & Plagiocephaly (3D CT Skull)",
+    "image": "/radiology/neonate-craniosynostosis-trigonocephaly-3dct.webp",
+    "images": [
+      {
+        "view": "Metopic Craniosynostosis (Trigonocephaly) — Axial CT & 3D Surface-Shaded CT Skull Showing Triangular Forehead",
+        "src": "/radiology/neonate-craniosynostosis-trigonocephaly-3dct.webp"
+      },
+      {
+        "view": "Premature Cranial Suture Closure Classification — Scaphocephaly (Sagittal), Trigonocephaly (Metopic), Brachycephaly & Plagiocephaly",
+        "src": "/radiology/neonate-craniosynostosis-suture-classification.webp"
+      }
+    ],
+    "findings": [
+      "**Virchow Law & 3D CT Skull — Gold Standard (ภาพที่ 1–2)**: เมื่อรอยต่อกะโหลกปิดก่อนกำหนด กะโหลกจะหยุดขยายในแนว **ตั้งฉาก** กับรอยต่อที่ปิด และโตชดเชยในแนว **ขนาน** กับรอยต่อนั้น! **3D CT Skull** ยืนยันการเชื่อมปิดของ Suture และแยกจาก **Positional Plagiocephaly** (ไม่ต้องผ่าตัด!)",
+      "**4 Classic Suture Patterns (ภาพที่ 2)**: (1) **Scaphocephaly / Dolichocephaly (พบบ่อยที่สุด ~50%)** = **Sagittal suture** ปิดก่อน -> ศีรษะยาว-แคบเหมือนท้องเรือ | (2) **Trigonocephaly (ภาพที่ 1)** = **Metopic suture** ปิดก่อน -> หน้าผากแหลมสามเหลี่ยม + Hypotelorism | (3) **Brachycephaly** = **Bilateral coronal** -> ศีรษะสั้นกว้าง | (4) **Anterior Plagiocephaly** = **Unilateral coronal** -> หน้าผากแบนข้างเดียว + **\"Harlequin Eye Sign\"** (เบ้าตาข้างที่เป็นยกสูง!)",
+      "**Syndromic Alert & Surgical Window**: หากปิดหลายรอยต่อ (**Multisuture / Cloverleaf / Turricephaly**) นึกถึง **Crouzon / Apert / Pfeiffer syndrome** (เสี่ยง **Increased ICP -> \"Beaten-copper cranium\"** และ Optic atrophy!) -> วางแผนผ่าตัด Cranial vault remodeling / Endoscopic strip craniectomy ตั้งแต่อายุ 3–12 เดือน!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Pediatric neurosurgery.pdf (p.31–35)"
+  },
+  {
+    "id": "neonate-tethered-cord-lipomyelomeningocele-mri",
+    "ward": "NEONATE",
+    "modality": "Sagittal T1 & T2 Lumbosacral Spine MRI (2 Views)",
+    "diagnosis": "Occult Spinal Dysraphism — Tethered Cord Syndrome (Low Conus) & Lipomyelomeningocele",
+    "image": "/radiology/neonate-tethered-cord-syndrome-spine-mri.webp",
+    "images": [
+      {
+        "view": "Tethered Cord Syndrome — Sagittal Spine MRI Showing Low-Lying Conus Medullaris (< L2–L3) & Tight Filum Terminale",
+        "src": "/radiology/neonate-tethered-cord-syndrome-spine-mri.webp"
+      },
+      {
+        "view": "Lipomyelomeningocele — Sagittal Spine MRI Showing T1-Hyperintense Subcutaneous Lipoma Entering Canal & Tethering Cord",
+        "src": "/radiology/neonate-lipomyelomeningocele-spine-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Tethered Cord Syndrome MRI Cutoffs (ภาพที่ 1)**: ปกติปลายไขสันหลัง (**Conus medullaris**) ในเด็กและผู้ใหญ่ควรอยู่ที่ระดับ **`L1–L2` (ไม่ต่ำกว่าขอบล่าง L2)**; ใน Tethered cord จะเห็น **Low-lying conus (`ต่ำกว่า L2–L3`)** ถูกดึงรั้งด้วย **Thickened / Fatty Filum Terminale (`> 2 mm`)** หรือพังผืดหลังผ่าตัด NTD!",
+      "**Lipomyelomeningocele MRI Hallmark (ภาพที่ 2)**: ก้อนไขมันใต้ผิวหนัง (**T1-hyperintense / Fat-suppressed dark**) แทรกผ่านรอยโหว่กระดูกสันหลัง (Spina bifida occulta) เข้าไปเชื่อมติดกับปลายไขสันหลัง (Conus) โดยตรง",
+      "**Cutaneous Stigmata & Clinical Alert**: หากพบปานแดง (Hemangioma), กระจุกขน (**Hairy patch / Faun tail**), ก้อนไขมัน (Subcutaneous lipoma), หาง (Skin tag) หรือ **Sacral dimple ที่อยู่สูงเหนือ Gluteal cleft (> 2.5 cm จากทวารหนัก / ลึกมองไม่เห็นก้น)** -> ส่ง **Spine Ultrasound** (ทารก `< 3–6 เดือน`) หรือ **Spine MRI** ทันที ก่อนเกิดขาอ่อนแรง, เท้าผิดรูป (Pes cavus), ปัสสาวะเล็ด หรือ Scoliosis!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Pediatric neurosurgery.pdf (p.11, 14) & -Common CNS anomalies-อานุภาพ.pdf (p.13–14)"
+  },
+  {
+    "id": "ped-pediatric-brain-tumors-pilocytic-medulloblastoma-craniopharyngioma-mri",
+    "ward": "PED",
+    "modality": "Multiparametric Brain MRI (T1+C, T2, FLAIR, DWI/ADC — 3 Views)",
+    "diagnosis": "Pediatric Brain Tumors — Pilocytic Astrocytoma, Medulloblastoma & Craniopharyngioma",
+    "image": "/radiology/ped-pilocytic-astrocytoma-mural-nodule-mri.webp",
+    "images": [
+      {
+        "view": "Pilocytic Astrocytoma (WHO Grade 1) — T2/T1/FLAIR/T1+C MRI Showing Cystic Cerebellar Mass with Avidly Enhancing Mural Nodule",
+        "src": "/radiology/ped-pilocytic-astrocytoma-mural-nodule-mri.webp"
+      },
+      {
+        "view": "Medulloblastoma (Posterior Fossa Midline) — Axial/Sagittal MRI + Restricted DWI/ADC & Perfusion/MRS",
+        "src": "/radiology/ped-medulloblastoma-posterior-fossa-dwi-mri.webp"
+      },
+      {
+        "view": "Craniopharyngioma (Suprasellar) — Sagittal/Coronal T1+C MRI & Optic Chiasm / Pituitary Stalk Compression Anatomy",
+        "src": "/radiology/ped-craniopharyngioma-suprasellar-mri-anatomy.webp"
+      }
+    ],
+    "findings": [
+      "**Pilocytic Astrocytoma — เนื้องอกสมองชนิดไม่ร้ายแรงที่พบบ่อยที่สุดในเด็ก (ภาพที่ 1)**: มักเกิดที่ Cerebellar hemisphere (หรือ Optic pathway ใน NF-1) -> MRI เห็น **\"Cyst with Avidly Enhancing Mural Nodule\"** (T2 สว่างในถุงน้ำ + T1+C จับสีเข้มเฉพาะก้อนเนื้อขอบเดียว — Histology: Rosenthal fibers) -> ผ่าตัด Complete resection หายขาดได้ (> 95% survival)!",
+      "**Medulloblastoma — มะเร็งสมองที่พบบ่อยที่สุดในเด็ก (ภาพที่ 2)**: ก้อนที่ **Midline Posterior Fossa (4th Ventricle / Vermis)** ทำให้เกิด **Obstructive Hydrocephalus + Truncal Ataxia**; MRI เด่นด้วย **Hypercellular Restricted Diffusion (สว่างมากบน DWI / มืดบน ADC)** และมีโอกาสแพร่กระจายทางน้ำไขสันหลัง (**CSF Drop Metastases -> ต้องส่ง Whole Spine MRI + CSF Cytology ทุกราย!**)",
+      "**Craniopharyngioma — กฎ \"90/90/90\" ที่ Suprasellar (ภาพที่ 3)**: ก้อนถุงน้ำ-เนื้อผสมที่ Suprasellar cistern (**~90% Cystic, ~90% Calcified บน CT, ~90% Enhancing**) กด **Optic Chiasm** (Bitemporal hemianopia) และ **Pituitary stalk / Hypothalamus** (Short stature, Central DI, Hypopituitarism -> ต้องตรวจ Endocrine panel & ให้ Stress-dose Hydrocortisone ก่อนผ่าตัด!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor [Autosaved].pdf (WHO CNS 2021; p.30–32)"
+  },
+  {
+    "id": "ped-urachal-anomalies-inguinal-hernia-testicular-torsion-us-xray",
+    "ward": "PED",
+    "modality": "Abdominal X-ray & Pediatric Urologic Surgical Diagrams (3 Views)",
+    "diagnosis": "Pediatric Urology & Groin Emergencies — Urachal Anomalies, Incarcerated Inguinal Hernia & Testicular Torsion",
+    "image": "/radiology/ped-incarcerated-inguinal-hernia-xray.webp",
+    "images": [
+      {
+        "view": "Incarcerated Pediatric Inguinal Hernia — Plain Abdominal X-ray Showing Distended Bowel Loops & Air-Fluid Levels (SBO)",
+        "src": "/radiology/ped-incarcerated-inguinal-hernia-xray.webp"
+      },
+      {
+        "view": "Urachal Anomalies Classification — Normal Obliteration, Urachal Cyst, Patent Urachus, Urachal Sinus & Diverticulum",
+        "src": "/radiology/ped-urachal-anomalies-classification-diagram.webp"
+      },
+      {
+        "view": "Testicular Torsion — \"Bell-Clapper Deformity\" Intravaginal Torsion Mechanism & Surgical Emergency Window (<= 6 hr)",
+        "src": "/radiology/ped-testicular-torsion-bell-clapper-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Incarcerated Inguinal Hernia X-ray & Pediatric Timing Cutoffs (ภาพที่ 1)**: ฟิล์มช่องท้องเห็น **Dilated small bowel loops + Air-fluid levels (SBO)** หรือเงาลำไส้ในถุงอัณฑะ/ขาหนีบ (พบ Incarceration บ่อยในขวบปีแรก; ในเด็กหญิงมักเป็น Ovary!); **อายุมาตรฐานในการผ่าตัด**: **Inguinal Hernia** = ผ่าตัดทันทีเมื่อวินิจฉัย | **Hydrocele** = รอถึง **`> 1 ปี`** | **Undescended Testis** = ภายใน **`6–18 เดือน (< 2 ปี)`** | **Umbilical Hernia** = รอถึง **`4–5 ปี`**!",
+      "**Urachal Anomalies (ภาพที่ 2)**: แยกจาก Patent Omphalomesenteric (Vitelline) Duct — **Patent Urachus** มีปัสสาวะใสซึมออกสะดือ (Urine pH/Cr สูง); **Urachal Cyst** คลำก้อนกลางท้องน้อยใต้สะดือ (ตรวจยืนยันด้วย US — หากติดเชื้อให้ ATB + ระบายแล้วค่อยตัดออกเพราะเสี่ยง Adenocarcinoma ในวัยผู้ใหญ่!)",
+      "**Testicular Torsion — \"Bell-Clapper Deformity\" (ภาพที่ 3)**: ปวดอัณฑะเฉียบพลัน + High-riding horizontal lie + **Absent Cremasteric Reflex** + Negative Prehn sign; Color Doppler US พบ **Absent/Decreased Intratesticular Flow** — **Golden Window <= 6 ชั่วโมง** (อัตรารอดอัณฑะ > 90% หากผ่าตัด < 6 ชม. ลดเหลือ < 10% หลัง 24 ชม. -> ห้ามรอ US หากอาการชัด! ส่ง **Emergency Scrotal Exploration + Bilateral Orchiopexy** ทันที!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Ped Sx/ped uro66.pdf (p.5, 20, 23–24, 34)"
+  },
+  {
+    "id": "surg-intra-axial-vs-extra-axial-brain-tumor-mri",
+    "ward": "SURG",
+    "modality": "Brain MRI (T1+C, T2, FLAIR — 2 Views)",
+    "diagnosis": "Brain Tumor MRI Localization — Intra-Axial vs Extra-Axial Signs & Vasogenic Edema",
+    "image": "/radiology/surg-intra-axial-vs-extra-axial-brain-tumor-mri.webp",
+    "images": [
+      {
+        "view": "Extra-Axial vs Intra-Axial Brain Mass MRI Comparison — Broad Dural Base, CSF Cleft & Gray-White Buckling",
+        "src": "/radiology/surg-intra-axial-vs-extra-axial-brain-tumor-mri.webp"
+      },
+      {
+        "view": "Brain Tumor Vasogenic Edema (T2/FLAIR/T1+C MRI) — \"Finger-Like\" White Matter Edema from BBB Disruption",
+        "src": "/radiology/surg-brain-tumor-vasogenic-edema-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Extra-Axial Mass MRI Hallmarks (ภาพที่ 1 — เช่น Meningioma, Schwannoma, Pituitary Adenoma)**: (1) **Broad Dural Base / Dural Tail Sign**, (2) **CSF Cleft Sign** (ช่องน้ำ CSF แทรกระหว่างก้อนกับเนื้อสมอง), (3) **Buckling (กดเบียด) ของ Gray–White Matter Interface** เข้าด้านใน, (4) **Adjacent Bony Hyperostosis / Remodeling** และ (5) ขยาย Ipsilateral subarachnoid cistern!",
+      "**Intra-Axial Mass MRI Hallmarks (ภาพที่ 1 — เช่น Glioma/GBM, Brain Metastasis, Lymphoma, Abscess)**: ก้อนอยู่ในเนื้อสมอง (Parenchyma) ล้อมรอบด้วยเนื้อสมอง, ขยายเบ่ง Gyrus, มี **Surrounding Vasogenic Edema** ชัดเจน และ **ไม่ทำให้เกิดกระดูกกะโหลกหนาตัว**",
+      "**Vasogenic Edema & Dexamethasone Response (ภาพที่ 2)**: เกิดจากการแตกของ **Blood–Brain Barrier (BBB)** น้ำซึมเข้า Extracellular space ใน **White matter เป็นรูปนิ้วมือ (\"Finger-like edema\")** โดยไม่ลามเข้า Cortex (ต่างจาก Cytotoxic edema ใน Acute Stroke ที่คลุมทั้ง Gray+White!) -> ตอบสนองดีมากต่อ **IV Dexamethasone** (ลดอาการปวดหัว/อ่อนแรงได้ภายใน 24–48 ชม.)!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor [Autosaved].pdf (p.17, 20)"
+  },
+  {
+    "id": "surg-brain-metastasis-multiple-ring-enhancing-mri",
+    "ward": "SURG",
+    "modality": "Contrast Brain MRI (T1+C Axial & Sagittal — 2 Views)",
+    "diagnosis": "Cerebral Metastases (Multiple Ring-Enhancing at Gray–White Junction) & Pineal Germ Cell Tumor",
+    "image": "/radiology/surg-brain-metastases-multiple-ring-enhancing-mri.webp",
+    "images": [
+      {
+        "view": "Cerebral Metastases (6-Panel T1+C Brain MRI) — Multiple Well-Circumscribed Ring-Enhancing Lesions at Gray–White Junction",
+        "src": "/radiology/surg-brain-metastases-multiple-ring-enhancing-mri.webp"
+      },
+      {
+        "view": "Pineal Region Germ Cell Tumor (Sagittal T1+C MRI) — Enhancing Pineal Mass Compressing Tectum & Aqueduct (Parinaud Syndrome)",
+        "src": "/radiology/surg-pineal-germ-cell-tumor-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Brain Metastases — เนื้องอกสมองที่พบบ่อยที่สุดในผู้ใหญ่! (ภาพที่ 1)**: T1+C MRI เห็น **Multiple well-circumscribed ring- or solid-enhancing lesions** ตำแหน่งจำเพาะที่ **Gray–White Matter Junction** (Hematogenous spread) ร่วมกับ **Disproportionate Vasogenic Edema** (ต้นตอพบบ่อยสุด: **Lung > Breast > Melanoma > RCC > Colon**; ชนิดเลือดออกง่าย \"MR CT\": **Melanoma, RCC, Choriocarcinoma, Thyroid**!)",
+      "**Ring-Enhancing DDx (\"MAGIC DR\")**: **M**etastasis, **A**bscess (DWI bright core + smooth thin rim), **G**lioblastoma (thick shaggy irregular rim), **I**nfarct (subacute), **C**ontusion, **D**emyelination (incomplete open ring), **R**adiation necrosis / **T**oxoplasmosis",
+      "**Pineal Region Germ Cell Tumor — Parinaud Syndrome (ภาพที่ 2)**: ชายวัยรุ่น/ผู้ใหญ่ตอนต้นมาด้วยปวดหัว+เห็นภาพซ้อน+กลอกตาขึ้นบนไม่ได้ (**Parinaud Dorsal Midbrain Syndrome**) + Obstructive hydrocephalus; **กฎสำคัญก่อนผ่าตัด**: ต้องเจาะ **Serum & CSF AFP + beta-hCG + PLAP** เสมอ! (AFP สูงมาก = **Yolk Sac Tumor / Non-germinomatous GCT**; Pure **Germinoma** ไวต่อรังสีรักษาและเคมีบำบัดมาก -> ผ่าตัด ETV + Biopsy ไม่ต้อง Resect ใหญ่!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor [Autosaved].pdf (p.35, 41)"
+  },
+  {
+    "id": "surg-brain-tumor-uncal-herniation-emergency-ct",
+    "ward": "SURG",
+    "modality": "Contrast Brain MRI (Uncal Herniation) & ICP / CPP Cutoffs (2 Views)",
+    "diagnosis": "Brain Tumor Emergency — Uncal Herniation, Midline Shift & Age-Specific ICP / CPP Cutoffs",
+    "image": "/radiology/surg-brain-tumor-uncal-herniation-ct.webp",
+    "images": [
+      {
+        "view": "Temporal Lobe Necrotic Tumor Causing Midline Shift & Uncal Herniation (Axial T1+C MRI Series)",
+        "src": "/radiology/surg-brain-tumor-uncal-herniation-ct.webp"
+      },
+      {
+        "view": "Intracranial Pressure (ICP) Age-Specific Cutoffs & Cerebral Perfusion Pressure Formula (CPP = MAP - ICP)",
+        "src": "/radiology/surg-icp-cpp-normal-cutoffs-formula.webp"
+      }
+    ],
+    "findings": [
+      "**Uncal (Transtentorial) Herniation MRI/CT Emergency (ภาพที่ 1)**: ก้อนขนาดใหญ่ใน Temporal lobe ดัน **Uncus** ผ่าน Tentorial incisura -> กด **CN III** (รูม่านตาขยายไม่หดต่อแสงข้างเดียว — **Ipsilateral Blown Pupil!**), กด **Cerebral peduncle** (Contralateral hemiparesis หรือ **Kernohan notch** = Ipsilateral hemiparesis!), กด **PCA** (Occipital infarct) และกด **Brainstem** (Cushing triad: HTN + Bradycardia + Irregular breathing!)",
+      "**Age-Specific Normal ICP & CPP Cutoffs (ภาพที่ 2)**: `CPP = MAP - ICP` (เป้าหมายผู้ใหญ่ **CPP 60–70 mmHg**); ค่า **ICP ปกติตามอายุ**: **Infant `< 7.5 mmHg`** | **Child `< 10 mmHg`** | **Adult `< 15 mmHg`** (รักษาเมื่อ `ICP > 20–22 mmHg`!)",
+      "**Immediate ER Stabilization (ก่อนเข้าห้องผ่าตัด!)**: ยกหัวเตียง **30°** จัดคอตรง, Intubate หาก `GCS <= 8` (Target `PaCO2 35–40 mmHg`, คุม Hyperventilation สั้น ๆ `30–35` เฉพาะช่วงวิกฤต Herniation!), ให้ **IV Dexamethasone 10 mg load -> 4 mg q6h** (ลด Tumor vasogenic edema!), **Mannitol 0.5–1 g/kg IV** หรือ **3% Hypertonic Saline**, และ Consult Neurosurgery ฉุกเฉิน!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Neuro Sx/-Brain tumor [Autosaved].pdf (p.12, 26)"
   }
 ]

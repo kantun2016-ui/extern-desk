@@ -10711,5 +10711,196 @@
       "**Myxedema Heart / Hypothyroid Pericardial Effusion (ภาพที่ 3 — Williams Endocrinology 13e)**: ภาวะ Hypothyroidism รุนแรงเรื้อรังทำให้เกิด **Pericardial effusion ขนาดใหญ่** เห็นเงาหัวใจโตแบบ Water-bottle บน CXR (มักสะสมช้าจึงไม่ค่อยเกิด Tamponade); หลังให้ **Levothyroxine replacement** เงาหัวใจและน้ำในเยื่อหุ้มหัวใจจะยุบกลับเป็นปกติได้ภายใน **3–4 เดือน**!"
     ],
     "source_note": "Y4/MED/Lecture/-thyroid for medical students อ.เกียรติภูมิ.pdf (p.25–28, 38; Williams Endocrinology 13e & ATA)"
+  },
+  {
+    "id": "obgyn-intrapartum-ctg-variability-decelerations-nichd",
+    "ward": "OBGYN",
+    "modality": "Intrapartum Cardiotocography (EFM / CTG) — NICHD 3-Tier Atlas (4 Views)",
+    "diagnosis": "Intrapartum Fetal Surveillance (CTG) — Baseline Variability, Early/Late/Variable/Prolonged Decelerations & NICHD I–III",
+    "image": "/radiology/obgyn-ctg-early-vs-late-deceleration.webp",
+    "images": [
+      {
+        "view": "Early Deceleration (Head Compression — Gradual, Mirrors Contraction) vs Late Deceleration (Uteroplacental Insufficiency — Begins After Peak)",
+        "src": "/radiology/obgyn-ctg-early-vs-late-deceleration.webp"
+      },
+      {
+        "view": "Baseline FHR Variability Categories — Absent (Undetectable), Minimal (<= 5 bpm), Moderate (Normal 6–25 bpm) & Marked (> 25 bpm)",
+        "src": "/radiology/obgyn-ctg-baseline-fhr-variability-categories.webp"
+      },
+      {
+        "view": "Variable Deceleration (Cord Compression — Abrupt Drop >= 15 bpm x >= 15s < 2m) vs Prolonged Deceleration (>= 2 min to < 10 min)",
+        "src": "/radiology/obgyn-ctg-variable-vs-prolonged-deceleration.webp"
+      },
+      {
+        "view": "NICHD 3-Tier Interpretation (Category I / II / III) & Stepwise Intrauterine Resuscitation (IUR) Management Flowchart",
+        "src": "/radiology/obgyn-ctg-nichd-category-management-iur.webp"
+      }
+    ],
+    "findings": [
+      "**Baseline FHR, Variability & Accelerations Cutoffs (ภาพที่ 2)**: ความเร็วกระดาษไทยมาตรฐาน **`1 cm/min`** (1 ช่อง = 30 วินาที, 2 ช่อง = 1 นาที): **Baseline ปกติ `110–160 bpm`** (`< 110` Bradycardia, `> 160` Tachycardia นาน >= 10 นาที) | **Moderate Variability (`6–25 bpm`)** ทำนายได้แม่นยำว่าทารกไม่มีภาวะ Metabolic acidemia! | **Acceleration**: GA **`>= 32 wk`** ขึ้น `>= 15 bpm` นาน `>= 15 วินาที` (GA **`< 32 wk`**: `>= 10 bpm` นาน `>= 10 วินาที`)!",
+      "**4 Deceleration Patterns (ภาพที่ 1 & 3)**: (1) **Early Deceleration**: ลงช้า (`onset-to-nadir >= 30s`) และจุดต่ำสุดตรงกับยอดหดรัดตัวมดลูก = **Head compression (Vagal reflex — Benign!)** | (2) **Late Deceleration**: ลงช้า (`>= 30s`) เริ่มหลังยอดหดรัดตัวและฟื้นช้าหลังมดลูกคลายตัว = **Uteroplacental insufficiency / Fetal hypoxia (Pathologic!)** | (3) **Variable Deceleration**: ลงเร็ว (`< 30s`), ลด `>= 15 bpm` นาน `>= 15s` แต่ `< 2 min` = **Umbilical cord compression** | (4) **Prolonged Deceleration**: ลดลง `>= 15 bpm` นาน **`>= 2 นาที` แต่ `< 10 นาที`** (`>= 10 นาที` = Baseline change!)",
+      "**NICHD Category III Emergency & Intrauterine Resuscitation (ภาพที่ 4)**: **Category I (Normal)**: Baseline 110–160 + Moderate variability + ไม่มี Late/Variable decel | **Category III (Abnormal — เสี่ยง Acidemia สูงมาก!)**: **Absent baseline variability** ร่วมกับ **Recurrent Late decel / Recurrent Variable decel / Bradycardia**, หรือ **Sinusoidal pattern** -> ทำ **Intrauterine Resuscitation ทันที** (1. ตะแคงซ้าย Left lateral decubitus, 2. หยุด Oxytocin, 3. IV Fluid bolus, 4. ให้ O2, 5. ตรวจ PV rule out Cord prolapse, 6. Tocolytic Terbutaline หาก Tachysystole `> 5 contractions/10 min`) และ **เตรียม Expedited Delivery ทันที** หากไม่ดีขึ้น!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/FETAL SURVEILLANCE.pdf (p.15–62; NICHD 3-Tier & ACOG)"
+  },
+  {
+    "id": "obgyn-preeclampsia-hellp-hepatic-hematoma-acog",
+    "ward": "OBGYN",
+    "modality": "Contrast CT Abdomen (HELLP) + MgSO4 Toxicity & ACOG Delivery Cutoffs (3 Views)",
+    "diagnosis": "Preeclampsia / HELLP Syndrome — Subcapsular Hepatic Hematoma CT, MgSO4 Toxicity & ACOG Delivery Cutoffs",
+    "image": "/radiology/obgyn-hellp-syndrome-subcapsular-hepatic-hematoma-ct.webp",
+    "images": [
+      {
+        "view": "HELLP Syndrome Emergency — Contrast CT Abdomen Showing Large Subcapsular Hepatic Hematoma (Rupture Mortality ~30%!)",
+        "src": "/radiology/obgyn-hellp-syndrome-subcapsular-hepatic-hematoma-ct.webp"
+      },
+      {
+        "view": "Magnesium Sulfate Therapeutic & Toxicity Cutoffs (4–8 vs >= 9–12 mg/dL, Antidote Ca Gluconate 1 g IV) & ACOG Urgent Antihypertensives",
+        "src": "/radiology/obgyn-preeclampsia-mgso4-toxicity-antihypertensives-acog.webp"
+      },
+      {
+        "view": "ACOG Delivery Timing Cutoffs for Hypertensive Disorders of Pregnancy (Chronic HTN 38–39w, GHTN/PE 37w, PE with Severe Features 34w)",
+        "src": "/radiology/obgyn-preeclampsia-acog-delivery-timing-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**HELLP Syndrome & Subcapsular Hepatic Hematoma CT (ภาพที่ 1 — Williams 26e)**: ภาวะแทรกซ้อนร้ายแรงของ Preeclampsia (`Hemolysis`, `Elevated Liver enzymes AST/ALT >= 2x ULN`, `Low Platelets < 100,000/uL`); หากหญิงตั้งครรภ์มี **ปวดจุกใต้ลิ้นปี่/RUQ รุนแรง + ความดันตก + ปวดร้าวไหล่** -> ส่ง **Bedside US / Contrast CT Abdomen** หา **Subcapsular hepatic hematoma** (หากแตกมีอัตราตาย ~30% — รักษาด้วย Resuscitation + Blood products + Emergent surgical packing / Hepatic artery embolization!)",
+      "**Severe Hypertension & MgSO4 Toxicity Cutoffs (ภาพที่ 2 — ACOG)**: เกณฑ์ **Severe-range BP `>= 160/110 mmHg`** ที่ยืนยันซ้ำใน 15 นาที -> ต้องให้ยาลดความดันฉุกเฉินภายใน **30–60 นาที** (**IV Labetalol, IV Hydralazine หรือ Oral Immediate-release Nifedipine**); **MgSO4 Seizure Prophylaxis**: **Therapeutic range `4–8 mg/dL`**, **Loss of DTR `9–12 mg/dL`**, **Respiratory arrest `15–17 mg/dL`**, **Cardiac arrest `30–35 mg/dL`** -> หากสงสัยพิษให้หยุด MgSO4 ทันทีและฉีด **10% Calcium Gluconate 1 g (10 mL) IV ช้า ๆ 3 นาที!**",
+      "**ACOG Delivery Timing Cutoffs (ภาพที่ 3)**: **Chronic HTN (คุมได้ ไม่ใช้ยา)**: `38 0/7 – 39 6/7 wk` | **Gestational HTN / Preeclampsia without severe features**: **`37 0/7 wk`** | **Preeclampsia / GHTN with severe features**: **`34 0/7 wk`** (หรือคลอดทันทีไม่ว่าอายุครรภ์เท่าใด หากมี Eclampsia, Pulmonary edema, DIC, HELLP, Abruption, Refractory severe HTN หรือ Non-reassuring fetal status!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/Hypertension  in  pregnancy 2025.pdf (p.36, 59–65; Williams 26e & ACOG)"
+  },
+  {
+    "id": "ped-precocious-puberty-bone-age-hypothalamic-hamartoma-mri",
+    "ward": "PED",
+    "modality": "Brain/Pituitary MRI + Left Hand/Wrist Bone Age X-ray + GnRH Cutoffs (3 Views)",
+    "diagnosis": "Precocious Puberty — Hypothalamic Hamartoma MRI, Greulich-Pyle Bone Age X-ray & Pituitary MRI Cutoffs",
+    "image": "/radiology/ped-precocious-puberty-hypothalamic-hamartoma-mri.webp",
+    "images": [
+      {
+        "view": "Central Precocious Puberty (CPP) — Sagittal Brain MRI Showing Hypothalamic Hamartoma at Tuber Cinereum (Most Common CNS Cause; Gelastic Seizures)",
+        "src": "/radiology/ped-precocious-puberty-hypothalamic-hamartoma-mri.webp"
+      },
+      {
+        "view": "Bone Age Radiography (Greulich & Pyle Left Hand/Wrist AP + Elbow) — Advanced Bone Age in Central & Peripheral Precocious Puberty",
+        "src": "/radiology/ped-precocious-puberty-bone-age-hand-wrist-xray.webp"
+      },
+      {
+        "view": "GnRH Stimulation Test Cutoff (Peak LH > 5 IU/L) & Mandatory Brain/Pituitary MRI Indications in Central Precocious Puberty",
+        "src": "/radiology/ped-precocious-puberty-gnrh-test-pituitary-mri-criteria.webp"
+      }
+    ],
+    "findings": [
+      "**Precocious Puberty Cutoffs & Bone Age X-ray (ภาพที่ 2)**: วินิจฉัยเป็นหนุ่มเป็นสาวก่อนวัยเมื่อมีลักษณะทางเพศก่อนอายุ **`< 8 ปี` ในเด็กหญิง (Breast Tanner II)** หรือ **`< 9 ปี` ในเด็กชาย (Testicular volume `>= 4 mL` หรือยาว `>= 2.5 cm`)**! ส่ง **AP Left Hand & Wrist X-ray ประเมิน Bone Age (Greulich & Pyle)** เป็นลำดับแรก: ใน **Central PP (CPP)** และ Peripheral PP จะพบ **Advanced Bone Age (`> 2 SD` หรือล้ำหน้าอายุจริง `> 1–2 ปี`)** ทำให้กระดูกปิดเร็วและเตี้ยเมื่อโต ส่วน **Premature Thelarche** จะมี Bone age ปกติ!",
+      "**GnRH Stimulation Test & Mandatory Brain MRI Cutoffs (ภาพที่ 1 & 3)**: ยืนยัน **Central Precocious Puberty (GnRH-dependent)** ด้วย **Basal LH `> 0.3–0.6 IU/L`** หรือ **GnRH Stimulation Test `Peak LH > 5.0 IU/L`** (ภาพที่ 3 ซ้าย)! **ข้อบ่งชี้บังคับส่ง MRI Brain with Pituitary Gland**: (1) **เด็กชายที่เป็น CPP ทุกราย** (พบ CNS lesion สูงถึง 40–70%!), (2) **เด็กหญิง CPP ที่เริ่มอาการอายุ `< 6 ปี`**, หรือ (3) **มีอาการทางระบบประสาท** (ปวดหัว, ตาพร่า, ชักหัวเราะ)! รอยโรค CNS ที่พบบ่อยที่สุดคือ **Hypothalamic Hamartoma** ที่ Tuber cinereum (ภาพที่ 1 — Pedunculated เด่น CPP, Sessile เด่น **Gelastic seizures / ชักหัวเราะ**; รักษา CPP ด้วย **GnRH agonist** ไม่ต้องผ่าตัดยกเว้นชักคุมไม่ได้!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/ENDO/-Puberty.pdf (p.13, 33, 50–53; TSPE 2020 & Pediatric Endocrinology 5e)"
+  },
+  {
+    "id": "ped-acute-transverse-myelitis-letm-spine-mri",
+    "ward": "PED",
+    "modality": "Sagittal T2 Spine MRI + Neuroanatomical Localization Matrix (2 Views)",
+    "diagnosis": "Pediatric Acute Transverse Myelitis (ATM / LETM) & Acute Flaccid Weakness (GBS / AIDP) Localization",
+    "image": "/radiology/ped-acute-transverse-myelitis-letm-spine-mri.webp",
+    "images": [
+      {
+        "view": "Pediatric Acute Transverse Myelitis — Sagittal T2 Spine MRI Showing Longitudinally Extensive T2 Cord Hyperintensity (LETM >= 3 Segments)",
+        "src": "/radiology/ped-acute-transverse-myelitis-letm-spine-mri.webp"
+      },
+      {
+        "view": "Acute Flaccid Weakness Neuroanatomical Localization Table (Brain / Cord / AHC / Peripheral Nerve / NMJ / Muscle) & GBS (AIDP) CSF Cutoffs",
+        "src": "/radiology/ped-acute-flaccid-weakness-localization-gbs-aidp.webp"
+      }
+    ],
+    "findings": [
+      "**Acute Transverse Myelitis — Emergency Spine MRI (ภาพที่ 1)**: อาการแขนขาอ่อนแรงเฉียบพลันในชั่วโมงถึงวัน (Maximal deficit ใน `4 ชม. – 21 วัน`) ร่วมกับ **Sensory level ชัดเจน + Bowel/Bladder dysfunction** -> **ส่ง Urgent MRI Whole Spine with Contrast ทันที** เพื่อ rule out Compressive myelopathy (Epidural abscess/hematoma/tumor)! ใน Transverse myelitis พบ **Intramedullary T2 hyperintensity + Cord swelling** (มักเด่นระดับ Thoracic); หากยาว **`>= 3 vertebral segments` (LETM)** ต้องส่ง **Serum Anti-AQP4 (NMOSD) & Anti-MOG (MOGAD) + Brain MRI** เพื่อแยกจาก MS! รักษาหลักด้วย **IV Pulse Methylprednisolone `30 mg/kg/dose` (max 1,000 mg) x 3–5 วัน**!",
+      "**Acute Flaccid Weakness Differential — Cord vs GBS/AIDP (ภาพที่ 2)**: แยก **Spinal Cord Lesion** (Sensory level + Bladder/Bowel + UMN signs [แต่ช่วง Acute spinal shock DTR อาจลดลงได้!]) ออกจาก **Guillain-Barré Syndrome (GBS / AIDP)** (Ascending symmetrical weakness + **Areflexia** + ไม่มี sensory level ชัด; CSF พบ **Cytoalbuminologic dissociation: `WBC < 10 cells/mm3` แต่ Protein สูงมาก!**; NCS พบ Absent F-wave / Slow conduction velocity -> รักษาด้วย **IVIG หรือ Plasma Exchange** พร้อมเฝ้าระวัง Respiratory failure!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-Limp Child Syndrome2025.pdf (p.11, 19–21, 31–32)"
+  },
+  {
+    "id": "ortho-bone-tumor-enneking-staging-chondrosarcoma-mri",
+    "ward": "ORTHO",
+    "modality": "Enneking Staging System (Benign & Malignant) + MRI Cartilage Cap Cutoff (3 Views)",
+    "diagnosis": "Musculoskeletal Bone Tumors — Enneking Staging (Benign 1–3 / Malignant IA–III) & Chondrosarcoma MRI Cap Cutoff",
+    "image": "/radiology/ortho-chondrosarcoma-vs-osteochondroma-cartilage-cap-mri.webp",
+    "images": [
+      {
+        "view": "Osteochondroma vs Secondary Chondrosarcoma MRI Cutoff — Cartilage Cap Thickness > 2 cm (Adults) or > 3 cm (Children) = Malignant Transformation!",
+        "src": "/radiology/ortho-chondrosarcoma-vs-osteochondroma-cartilage-cap-mri.webp"
+      },
+      {
+        "view": "Enneking Staging System for Benign Bone Tumors — Stage 1 (Latent), Stage 2 (Active) & Stage 3 (Aggressive / Extracompartmental e.g. GCT)",
+        "src": "/radiology/ortho-bone-tumor-enneking-benign-stages-1-2-3.webp"
+      },
+      {
+        "view": "Enneking Staging for Malignant Bone Sarcomas — Grade (G1 Low vs G2 High), Compartmental Extent (T1 Intra vs T2 Extra) & Metastasis (Stage III)",
+        "src": "/radiology/ortho-bone-tumor-enneking-malignant-sarcoma-staging.webp"
+      }
+    ],
+    "findings": [
+      "**Secondary Chondrosarcoma MRI Cutoff (ภาพที่ 1)**: ในผู้ป่วย Osteochondroma (Exostosis) ที่มีอาการ **ปวดขึ้นใหม่ หรือ ก้อนโตต่อหลังกระดูกปิด (Skeletal maturity)** -> ส่ง **MRI (T2/GRE sequences)** วัดความหนาของ **Cartilage cap** ตั้งฉากกับกระดูก: **Cutoff สงสัย Malignant Transformation เป็น Secondary Chondrosarcoma**: **ผู้ใหญ่ `> 2.0 cm`** | **เด็กที่ยังไม่หยุดสูง `> 3.0 cm`**! (โอกาสเกิด ~1% ใน Solitary osteochondroma และ ~5–10% ใน Hereditary Multiple Exostoses [HME]; ผ่าตัดต้องตัดออกทั้งก้อนรวม **Entire cartilage cap + perichondrium** เพื่อกันกลับเป็นซ้ำ!)",
+      "**Enneking Benign Bone Tumor Staging (ภาพที่ 2)**: **Stage 1 (Latent)**: โตช้า/หยุดโตเอง มีขอบ sclerotic ชัด (เช่น Non-ossifying fibroma) -> Observation | **Stage 2 (Active)**: โตต่อเนื่อง ทำให้ cortex บางโป่งแต่ยังไม่ทะลุ (เช่น Simple/Aneurysmal bone cyst) -> Intralesional curettage + bone graft | **Stage 3 (Aggressive)**: ทำลาย cortex ทะลุออกนอกกระดูก (เช่น **Giant Cell Tumor of Bone — GCT** ที่ Epiphysis) -> Extended curettage + adjuvant (PMMA/phenol) หรือ Wide excision!",
+      "**Enneking Malignant Bone Sarcoma Staging & Biopsy Rule (ภาพที่ 3)**: **Stage IA/IB** = Low-grade (`G1`, Intra- `T1` vs Extracompartmental `T2`, `M0`) | **Stage IIA/IIB** = High-grade (`G2`, `T1` vs `T2`, `M0` — Osteosarcoma ส่วนใหญ่มาด้วย **Stage IIB!**) | **Stage III** = Distant metastasis (`M1` เช่น Lung mets -> ส่ง CT Chest + Bone scan!); **กฎเหล็กของการทำ Biopsy**: ต้องทำ **Core needle biopsy** โดยทีม/ศัลยแพทย์ออร์โธปิดิกส์มะเร็งที่จะเป็นคนผ่าตัด definitive surgery เท่านั้น เพื่อวางแนวแผลให้ตัด tract ทิ้งได้ตอนผ่าตัด!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Neoplasm of bone.pdf (p.5–8, 12; Enneking MSTS Staging)"
+  },
+  {
+    "id": "ortho-ankle-trauma-ottawa-rules-radiographic-measurements",
+    "ward": "ORTHO",
+    "modality": "Ottawa Ankle Rules + 3-View Ankle Trauma Quantitative Measurements (4 Views)",
+    "diagnosis": "Ankle Fracture & Syndesmotic Injury — Ottawa Ankle Rules & AP/Mortise/Lateral Quantitative Cutoffs",
+    "image": "/radiology/ortho-ottawa-ankle-foot-rules-xray-indications.webp",
+    "images": [
+      {
+        "view": "Ottawa Ankle & Foot Rules — Clinical Indications for Ordering 3-View Ankle (AP/Mortise/Lateral) vs Foot Radiographs",
+        "src": "/radiology/ortho-ottawa-ankle-foot-rules-xray-indications.webp"
+      },
+      {
+        "view": "AP Ankle View Measurements — Tibiofibular Overlap (> 6 mm or > 42% Fibular Width) & Tibiofibular Clear Space (< 6 mm at 1 cm Above Plafond)",
+        "src": "/radiology/ortho-ankle-ap-tibiofibular-overlap-clear-space.webp"
+      },
+      {
+        "view": "Mortise View (15–20° Internal Rotation) — Medial Clear Space (<= 4 mm; Equal to Superior Space) & Talocrural Angle (83° ± 4°, Abnormal if >= 90°)",
+        "src": "/radiology/ortho-ankle-mortise-medial-clear-space-talocrural-angle.webp"
+      },
+      {
+        "view": "Lateral Ankle View — Posterior Malleolus Fracture Assessment, Tibiotalar Congruency & Anterior/Posterior Subluxation",
+        "src": "/radiology/ortho-ankle-lateral-posterior-malleolus-fracture.webp"
+      }
+    ],
+    "findings": [
+      "**Ottawa Ankle & Foot Rules (ภาพที่ 1 — Sensitivity ~98–100%)**: ส่ง **Ankle 3-view (AP, Mortise 15–20° IR, Lateral)** เมื่อปวดบริเวณ Malleolar zone ร่วมกับ >= 1 ข้อ: (1) กดเจ็บขอบหลัง/ปลาย **Lateral หรือ Medial malleolus (ระยะ 6 cm)** หรือ (2) **ลงน้ำหนักเดินไม่ได้ 4 ก้าว** (ทั้งหลังบาดเจ็บและที่ ER); ส่ง **Foot 3-view** เมื่อปวด Midfoot + กดเจ็บ **Base of 5th metatarsal** หรือ **Navicular** หรือเดินไม่ได้ 4 ก้าว!",
+      "**Quantitative Syndesmotic & Mortise Cutoffs (ภาพที่ 2–3 — วิธีวัดและค่าปกติ!)**: บน **AP View (วัดสูงจาก Tibial plafond 1 cm)**: (1) **Tibiofibular Clear Space (TFCS)** ปกติ **`< 6 mm`** (หาก `>= 6 mm` = Syndesmotic injury!), (2) **Tibiofibular Overlap (TFO)** ปกติ **`> 6 mm`** (หรือ `> 42%` ความกว้าง Fibula); บน **Mortise View (หมุนขาเข้าด้านใน 15–20°)**: (3) **Medial Clear Space (MCS)** วัดตั้งฉากลงจากโดม Talus 4 mm — ปกติ **`<= 4 mm`** และเท่ากับ Superior clear space (หาก **`> 4 mm`** หรือต่างจาก superior `> 1 mm` = **Deltoid ligament rupture / Unstable ankle -> ORIF!**), (4) **Talocrural Angle** (มุมระหว่างเส้นขนาน Tibial plafond กับเส้นเชื่อมปลาย 2 Malleoli) ปกติ **`83° ± 4°` (`79–87°`)** (ต่างจากข้างปกติ `> 2°` หรือใกล้ `90°` = Fibular shortening!)",
+      "**Lateral View & Surgical ORIF Indications (ภาพที่ 4)**: ประเมิน **Posterior malleolus fracture** และ Talar subluxation; **ข้อบ่งชี้ผ่าตัด ORIF ข้อเท้าหัก**: (1) **Bimalleolar / Trimalleolar fracture** หรือ Bimalleolar-equivalent (**Isolated Weber B/C + `MCS > 4 mm` บน Stress/Gravity Mortise view!**), (2) **Talar shift `> 1–2 mm`**, (3) **Syndesmotic diastasis (`TFCS >= 6 mm`)**, (4) **Posterior malleolus `> 25%` ของผิวข้อ หรือ Step-off `> 2 mm`**, (5) Open fracture!"
+    ],
+    "source_note": "Y5/ORTHO BAH/-Common Foot And Ankle.pdf (p.23–24, 46–52)"
+  },
+  {
+    "id": "surg-cabg-valvular-cardiac-surgery-reexploration-cutoffs",
+    "ward": "SURG",
+    "modality": "Cardiac Surgery Diagrams — CABG Conduits, AVR/MV Repair & Post-Op ICU Cutoffs (3 Views)",
+    "diagnosis": "Cardiac Surgery — CABG Conduits (LIMA-LAD vs SVG), Valve Repair/Replacement & Post-Op Re-Exploration Cutoffs",
+    "image": "/radiology/surg-cabg-lima-lad-svg-arterial-conduits.webp",
+    "images": [
+      {
+        "view": "CABG Conduits — Left Internal Mammary Artery (LIMA-to-LAD: > 90–95% 10-Year Patency) vs Saphenous Vein Graft (SVG) & Radial Artery",
+        "src": "/radiology/surg-cabg-lima-lad-svg-arterial-conduits.webp"
+      },
+      {
+        "view": "Valvular Heart Surgery Diagrams — Aortic Valve Replacement (AVR) & Mitral Valve Repair (Annuloplasty Ring / Leaflet Plasty)",
+        "src": "/radiology/surg-valvular-heart-surgery-avr-mitral-repair.webp"
+      },
+      {
+        "view": "Post-Cardiac Surgery ICU Chest Tube Bleeding & Emergency Return-to-OR Cutoffs + Cardiac Tamponade Hemodynamics",
+        "src": "/radiology/surg-post-cardiac-icu-bleeding-tamponade-return-to-or.webp"
+      }
+    ],
+    "findings": [
+      "**CABG Conduit Patency & Indications (ภาพที่ 1)**: **Left Internal Mammary Artery (LIMA -> LAD)** เป็น Gold standard มีอัตราเปิดโล่ง **10-year patency `> 90–95%`** (ช่วยลดอัตราตายชัดเจน!) ส่วน **Saphenous Vein Graft (SVG)** มักใช้ต่อ RCA / LCx (10-year patency ~50–60%; Arterial graft เหนือกว่า Venous graft ในระยะยาว); **ข้อบ่งชี้หลักทำ CABG**: Left Main stenosis `>= 50%`, Triple-vessel disease (โดยเฉพาะในเบาหวาน หรือ LVEF ต่ำ), Proximal LAD + 2-vessel disease!",
+      "**Valvular Surgery — Repair vs Replacement (ภาพที่ 2)**: ในโรคลิ้นหัวใจ **Mitral Regurgitation (MR)** ให้เลือก **Mitral Valve Repair (MVr)** ก่อนเสมอหากทำได้ เพราะลด operative mortality และไม่ต้องกิน Warfarin ตลอดชีวิต ส่วน **Aortic Stenosis/Regurgitation** มักทำ **Aortic Valve Replacement (AVR)** (Mechanical valve: ทนทาน ใช้ในอายุน้อย `< 50–60 ปี` ต้องกิน **Warfarin ตลอดชีวิต**; Bioprosthetic valve: ไม่ต้องกิน Warfarin ระยะยาว แต่เสื่อมใน ~10–15 ปี!)",
+      "**Post-Cardiac Surgery ICU Bleeding & Return-to-OR Cutoffs (ภาพที่ 3)**: เฝ้าระวัง Mediastinal chest tube output รายชั่วโมง + แก้ Coagulopathy (เช็ก ACT/PT/aPTT/Platelet/Fibrinogen + Protamine); **เกณฑ์ฉุกเฉินนำกลับเข้าห้องผ่าตัด (Re-exploration for Bleeding)**: (1) **เลือดออก `> 400 mL/hr` ใน 1–3 ชั่วโมงแรก**, หรือ (2) **`> 200 mL/hr` ติดต่อกัน `> 3–4 ชั่วโมง`**, หรือ (3) **`> 100 mL/hr` ติดต่อกัน `> 6 ชั่วโมง`**, หรือ (4) **เลือดหยุดออกกะทันหันร่วมกับ BP ตก + CVP พุ่งสูงเท่ากับ PCWP/LA pressure -> สงสัย Post-op Cardiac Tamponade (ก้อนเลือดอุดตันสาย Chest tube!)**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/CVT/-cardiac surgery (อ.นคร).pdf (p.21–30)"
   }
 ]

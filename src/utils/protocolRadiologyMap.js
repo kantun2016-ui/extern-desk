@@ -9,7 +9,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ped-febrile-seizure': ['ped-febrile-seizure-ilae-2017-childhood-epilepsy-syndromes', 'med-epilepsy-seizure-eeg-patterns'],
   'ped-asthma': ['ped-asthma-pneumomediastinum-cxr'],
   'ped-dengue': ['ped-dengue-dhf-plasma-leakage-cxr-course'],
-  'ped-cap': ['ped-lobar-viral-interstitial-pneumonia-cxr', 'ped-round-necrotizing-pneumonia-cxr', 'ped-pleural-effusion-lung-us-cxr-ct'],
+  'ped-cap': ['ped-lobar-viral-interstitial-pneumonia-cxr', 'ped-round-necrotizing-pneumonia-cxr', 'ped-lung-abscess-necrotizing-pneumonia-empyema-ultrasound-cxr', 'ped-chest-xray-systematic-approach-quality-silhouette-spine-sign', 'ped-pleural-effusion-lung-us-cxr-ct'],
   'ped-uti': ['ped-uti-rbus-vcug-dmsa-thai-cpg-2565-imaging', 'ped-vur-vcug-grading-dmsa', 'ped-hydronephrosis-renal-us'],
   'ped-functional-constipation': ['neonate-functional-gi-gerd-constipation-red-flags', 'neonate-hirschsprung-xray-barium-enema'],
   'ped-apsgn-nephrotic': ['ped-apsgn-post-streptococcal-gn-course-biopsy-pathology', 'ped-nephrotic-syndrome-kdigo-2021-steroid-relapse-algorithm', 'med-glomerular-disease-urine-microscopy-crescentic-gn'],
@@ -21,7 +21,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ped-itp-hemophilia-apcd': ['ped-itp-immune-thrombocytopenia-bleeding-scale-ash-thai-2566', 'ped-apcd-vitamin-k-deficiency-ich-ct-apde-blood-smear', 'ped-von-willebrand-disease-hemophilia-factor-targets-thai-2566', 'med-bleeding-disorders-hemophilia-severity-hemostasis-gluteal-ct', 'ped-acute-leukemia-all-aml-smear-morphology'],
 
   // === NEONATE ===
-  'ped-neonatal-jaundice': ['neonate-kernicterus-aap-2022-phototherapy-exchange', 'neonate-late-preterm-34-36wk-morbidities-ballard-discharge-cutoffs'],
+  'ped-neonatal-jaundice': ['neonate-kernicterus-aap-2022-phototherapy-exchange', 'neonate-jaundice-aap-2022-escalation-of-care-ivig-exchange-rebound', 'neonate-hemolytic-jaundice-pbs-abo-g6pd-hs-he-membrane-defects', 'neonate-late-preterm-34-36wk-morbidities-ballard-discharge-cutoffs'],
   'ped-neonatal-sepsis': ['neonate-eos-sepsis-aap-kaiser-calculator-csf-cutoffs', 'neonate-triple-i-chorioamnionitis-eos-management-algorithm', 'neonate-late-preterm-34-36wk-morbidities-ballard-discharge-cutoffs'],
   'ped-neonatal-rd': ['neonate-rds-cxr', 'neonate-rds-lung-ultrasound-snowflake-whiteout', 'neonate-ttnb-cxr', 'neonate-mas-cxr', 'neonate-pneumothorax-cxr', 'neonate-hyperoxia-hyperventilation-test-hypoxemia-differentiation'],
   'ped-cchd-emergency': ['ped-tof-boot-heart-cxr', 'ped-tga-egg-on-string-cxr', 'ped-tapvr-snowman-cxr', 'neonate-tricuspid-atresia-cxr-ekg', 'ped-coarctation-aorta-cxr-mri', 'neonate-hyperoxia-hyperventilation-test-hypoxemia-differentiation'],
@@ -33,6 +33,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
 
   // === ER ===
   'er-htn-emergency': ['med-systemic-sclerosis-scleroderma-acroosteolysis-calcinosis-ild-src', 'surg-hypertensive-ich-ct'],
+  'er-sepsis': ['med-febrile-neutropenia-invasive-aspergillosis-halo-sign-mucormycosis'],
   'er-acs': ['med-stemi-wellens-dewinter-ekg', 'med-coronary-angiography-basic-views'],
   'er-acute-stroke': ['med-stroke-aspects-score-mtici-vascular-territories-ct', 'med-stroke-arterial-vs-venous-territories-toast-rtpa-cutoffs', 'med-acute-ischemic-stroke-dwi-ht', 'med-stroke-mca-territory-aphasia-localization', 'surg-hypertensive-ich-ct', 'surg-subarachnoid-hemorrhage-ct'],
   'er-acute-abdomen': ['surg-pneumoperitoneum-cxr', 'surg-obstructed-colon-xray', 'surg-sigmoid-volvulus-coffee-bean-xray'],
@@ -41,12 +42,13 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'er-cardiac-arrest': ['med-vt-vf-ekg', 'med-ventricular-ectopy-pvc-idioventricular-torsades-ekg'],
   'er-tachyarrhythmia': ['med-svt-narrow-qrs-ekg', 'med-afib-aflutter-ekg', 'med-wpw-preexcitation-ekg', 'med-vt-vf-ekg'],
   'er-bradycardia': ['med-complete-heart-block-ekg', 'med-sinus-node-dysfunction-bradycardia-arrest-ekg'],
-  'er-toxicology': ['ped-acute-liver-failure-kings-college-transplant-criteria', 'med-myasthenia-gravis-lems-botulism-nmj-rns-decremental-waveform'],
+  'er-toxicology': ['ped-acute-liver-failure-kings-college-transplant-criteria', 'med-occupational-lung-work-related-asthma-byssinosis-inhalation', 'med-myasthenia-gravis-lems-botulism-nmj-rns-decremental-waveform'],
   'er-major-trauma': ['surg-hemothorax-massive-cxr-fast', 'surg-traumatic-pneumothorax-cxr', 'surg-blunt-thoracic-aortic-injury-cxr-cta-tevar', 'surg-maxillary-le-fort-fractures-classification-3dct'],
   'er-scape': ['ped-pulmonary-edema-cardiomegaly-ct-ratio-cxr'],
   'er-acute-pe': ['med-pulmonary-embolism-ctpa-ekg-cxr', 'med-pulmonary-hypertension-echo-signs'],
   'er-pneumothorax': ['surg-traumatic-pneumothorax-cxr', 'ped-pneumothorax-lung-us-m-mode'],
   'er-thyroid-storm': ['med-thyroid-scintigraphy-us-myxedema-pericardial-cxr'],
+  'er-oncologic-emergency': ['med-febrile-neutropenia-invasive-aspergillosis-halo-sign-mucormycosis', 'ortho-spinal-metastasis-escc-noms-mri-xray', 'surg-brain-tumor-uncal-herniation-emergency-ct'],
   'er-acute-burn': ['surg-wound-coverage-skin-graft-flaps-vascularity-monitoring'],
   'er-tbi': ['surg-edh-ct-brain', 'surg-sdh-ct-brain', 'surg-skull-base-fracture-cerebral-contusion-ct', 'surg-diffuse-axonal-injury-dai-mri', 'surg-maxillary-le-fort-fractures-classification-3dct', 'surg-orbital-blowout-fracture-waters-coronal-ct', 'surg-zygomaticomaxillary-complex-zmc-tripod-fracture-ct', 'surg-mandible-fracture-panorex-pa-towne-ct'],
   'er-aortic-dissection': ['med-acute-aortic-syndrome-dissection-stanford-debakey', 'med-aortic-dissection-calcium-cxr', 'med-aortic-imh-cta'],
@@ -61,7 +63,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'er-acute-resp-failure': ['med-myasthenia-gravis-lems-botulism-nmj-rns-decremental-waveform', 'ped-limp-child-weakness-localization-sma-smn1-gbs-aidp'],
   'er-syncope': ['med-brugada-syndrome-ekg', 'med-complete-heart-block-ekg', 'med-hcm-echo-doppler-patterns', 'med-aortic-stenosis-echo-cxr-acc-aha'],
   'er-copd-exacerbation': ['med-copd-emphysema-cxr-ct'],
-  'er-asthma-exacerbation': ['ped-asthma-pneumomediastinum-cxr'],
+  'er-asthma-exacerbation': ['ped-asthma-pneumomediastinum-cxr', 'med-occupational-lung-work-related-asthma-byssinosis-inhalation'],
   'er-pregnancy-trauma': ['obgyn-antepartum-fetal-surveillance-bpp-cst-acog828', 'obgyn-placental-abruption-couvelaire-uterus-us', 'obgyn-intrapartum-ctg-variability-decelerations-nichd'],
   'er-pediatric-trauma': ['ortho-pediatric-growth-plate-salter-harris-fractures', 'ortho-pediatric-supracondylar-humerus-gartland-xray', 'ortho-pediatric-elbow-ossification-critoe-baumann-radiographic'],
 
@@ -106,7 +108,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ent-aom-mastoiditis': ['ped-acute-otitis-media-otoscopy-stages'],
 
   // === WARD (MED & SURG) ===
-  'cap': ['med-lobar-pneumonia-air-bronchogram-cxr', 'med-lung-abscess-cxr', 'med-pleural-effusion-lights-criteria-algorithm'],
+  'cap': ['med-lobar-pneumonia-air-bronchogram-cxr', 'med-lung-abscess-cxr', 'med-pulmonary-tb-update-2026-molecular-dst-dili-rechallenge', 'med-pleural-effusion-lights-criteria-algorithm'],
   'adhf': ['ped-pulmonary-edema-cardiomegaly-ct-ratio-cxr', 'med-mitral-stenosis-cxr', 'med-aortic-stenosis-echo-cxr-acc-aha'],
   'ward-copd': ['med-copd-emphysema-cxr-ct'],
   'dka': ['ped-dka-ispad-thai-2566-severity-fluid-insulin-cerebral-edema'],
@@ -128,7 +130,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'testicular-torsion-acute-scrotum': ['ped-urachal-anomalies-inguinal-hernia-testicular-torsion-us-xray', 'surg-testicular-rupture-scrotal-us'],
   'vte-dvt-anticoagulation-ward': ['med-pulmonary-embolism-ctpa-ekg-cxr', 'surg-chronic-venous-disease-ceap-duplex-reflux', 'med-antiphospholipid-syndrome-aps-2023-acr-eular-lupus-anticoagulant'],
   'calcium-emergencies-ward': ['med-hyperparathyroidism-brown-tumor-salt-pepper-rugger-jersey', 'surg-primary-hyperparathyroidism-sestamibi-us-spect-ct'],
-  'hiv-opportunistic-infections-ward': ['med-cryptococcal-meningitis-hiv-india-ink-csf-icp-thai-dhhs-2025', 'med-hiv-cd4-opportunistic-infections-art-initiation-timing-thai', 'med-pcp-pneumonia-cxr', 'med-cerebral-toxoplasmosis-mri', 'med-cmv-retinitis-pizza-pie-fundus', 'med-immunocompromised-hrct-patterns-pneumonia-icm'],
+  'hiv-opportunistic-infections-ward': ['med-cryptococcal-meningitis-hiv-india-ink-csf-icp-thai-dhhs-2025', 'med-hiv-cd4-opportunistic-infections-art-initiation-timing-thai', 'med-pulmonary-tb-update-2026-molecular-dst-dili-rechallenge', 'med-mdr-rr-tb-who-2024-bpalm-bpal-shorter-regimens', 'med-febrile-neutropenia-invasive-aspergillosis-halo-sign-mucormycosis', 'med-pcp-pneumonia-cxr', 'med-cerebral-toxoplasmosis-mri', 'med-cmv-retinitis-pizza-pie-fundus', 'med-immunocompromised-hrct-patterns-pneumonia-icm'],
   'acute-limb-ischemia': ['surg-peripheral-arterial-occlusion-cta-dsa', 'surg-aortoiliac-occlusion-angiography', 'surg-pad-arterial-duplex-waveforms-abi-rutherford'],
 };
 

@@ -10879,5 +10879,299 @@
       "Intrauterine Insemination (IUI) Cutoffs & Indications: ใช้ density-gradient centrifugation แยกอสุจิที่เคลื่อนไหวดีฉีดเข้าโพรงมดลูกปริมาตร **0.3–0.5 mL**; ต้องมี **Minimal Total Motile Sperm (TMS) >= 5 × 10⁶/mL** (หากต่ำกว่านี้หรือ severe oligoasthenoteratozoospermia / bilateral tubal blockage -> แนะนำ **IVF / ICSI**); ข้อบ่งชี้ IUI: mild male factor, unexplained infertility, cervical factor, ejaculatory dysfunction, serodiscordant HIV+ husband (sperm wash)"
     ],
     "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Basic infertility ปี4 update.pdf (Waranya Sirithanasarn, MD — Reproductive Medicine) p.5, 21, 28, 50"
+  },
+  {
+    "id": "med-febrile-neutropenia-invasive-aspergillosis-halo-sign-mucormycosis",
+    "ward": "MED",
+    "modality": "Chest CT / Pathology / Clinical Guideline (IDSA / Thai 2024)",
+    "diagnosis": "Febrile Neutropenia (ATB < 60 min) & Invasive Mold Infections: Pulmonary Aspergillosis ('Halo Sign') vs Mucormycosis",
+    "image": "/radiology/med-ipa-invasive-pulmonary-aspergillosis-ct-halo-sign.webp",
+    "images": [
+      {
+        "view": "Thai 2024 Febrile Neutropenia Algorithm — Empirical Anti-Pseudomonal IV ATB Within 60 min",
+        "src": "/radiology/med-fn-thai-2024-empirical-atb-60min-algorithm.webp"
+      },
+      {
+        "view": "Sequence of Pathogen & Complication Events During Prolonged Neutropenia",
+        "src": "/radiology/med-fn-neutropenia-pathogen-timeline-events.webp"
+      },
+      {
+        "view": "Acute Invasive Pulmonary Aspergillosis (IPA) — Chest CT 'Halo Sign' & Serum Galactomannan",
+        "src": "/radiology/med-ipa-invasive-pulmonary-aspergillosis-ct-halo-sign.webp"
+      },
+      {
+        "view": "Invasive Fungal Histopathology (GMS/H&E) — Aspergillus (45° Septate) vs Mucorales (90° Ribbon-Like)",
+        "src": "/radiology/med-fungal-histopathology-aspergillus-vs-mucorales.webp"
+      }
+    ],
+    "findings": [
+      "Febrile Neutropenia (FN) Definition Cutoffs (IDSA): **Fever** = single oral temp **> 38.3°C** (หรือ >= 38.0°C นาน >= 1 ชม.) ร่วมกับ **Neutropenia** = **ANC < 500 cells/mL** (หรือคาดว่าจะตก < 500 ใน 48 ชม.)",
+      "Thai 2024 Empirical Antibiotic Protocol (**Door-to-Antibiotic <= 60 นาที!**): High-risk IPD -> Anti-pseudomonal β-lactam เดี่ยว (Ceftazidime / Cefepime / Piperacillin-Tazobactam; หรือ Meropenem/Imipenem ถ้าสงสัย ESBL/septic shock); เพิ่ม **Vancomycin** เฉพาะรายที่สงสัย MRSA / catheter infection / severe mucositis (Grade 3–4) / hemodynamic instability; ห้ามตรวจ PR รุนแรงในผู้ป่วย neutropenia (ให้ gentle perirectal inspection แทน!)",
+      "Acute Invasive Pulmonary Aspergillosis (IPA) Chest CT Cutoffs: ระยะแรกพบ **'Halo sign'** = ก้อน/consolidation ล้อมรอบด้วย ground-glass opacity (hemorrhagic infarction จาก angioinvasion) -> ระยะฟื้นตัวของเม็ดเลือดขาวเกิด **'Air crescent sign' (Monad's sign)**; ยืนยันด้วย **Serum/BAL Galactomannan** (Drug of choice = **Voriconazole**)",
+      "Aspergillus vs Mucormycosis Histopathology (CRITICAL — Mucor ดื้อ Voriconazole!): **Aspergillus** = narrow septate hyphae แตกกิ่งมุมแหลม **45°**; **Mucorales** (พบใน neutropenia และ uncontrolled DKA/DM -> rhinocerebral/pulmonary) = **broad, ribbon-like, pauci-septate hyphae แตกกิ่งมุมฉาก 90°** -> รีบผ่าตัด debride + **Liposomal Amphotericin B (LAmB)** ทันที!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/Infection in Immunocompromised Host_s...pdf (Pattraporn Piyapan, MD — Thai FN Guideline 2024 / IDSA / Mandell 9e) p.4–11"
+  },
+  {
+    "id": "med-pulmonary-tb-update-2026-molecular-dst-dili-rechallenge",
+    "ward": "MED",
+    "modality": "Clinical Guideline / Laboratory Algorithm (WHO / Thai TB 2026)",
+    "diagnosis": "Pulmonary Tuberculosis (Update 2026): Molecular Rapid DST (Xpert Ultra/LPA), Diagnostic Flowchart & Anti-TB DILI Rechallenge",
+    "image": "/radiology/med-tb-suspected-ptb-cxr-afb-xpert-diagnostic-algorithm.webp",
+    "images": [
+      {
+        "view": "WHO-Endorsed Molecular Rapid TB Diagnostics & DST Performance Table (Xpert Ultra / LPA)",
+        "src": "/radiology/med-tb-who-molecular-rapid-diagnostics-xpert-lpa-table.webp"
+      },
+      {
+        "view": "Suspected Pulmonary TB Diagnostic Flowchart — CXR + Sputum AFB x2 + Xpert MTB/RIF",
+        "src": "/radiology/med-tb-suspected-ptb-cxr-afb-xpert-diagnostic-algorithm.webp"
+      },
+      {
+        "view": "Anti-TB Drug-Induced Hepatitis (DILI) — AST/ALT >= 3× ULN (+Sx) / >= 5× ULN Stop Cutoffs",
+        "src": "/radiology/med-tb-drug-induced-hepatitis-dili-uln-cutoffs.webp"
+      },
+      {
+        "view": "Anti-TB Drug Rechallenge Sequence Protocol (AST/ALT < 2× ULN & TB < 1.5 mg/dL -> H -> R -> Z)",
+        "src": "/radiology/med-tb-anti-tb-dili-rechallenge-sequence-protocol.webp"
+      }
+    ],
+    "findings": [
+      "Screening & Molecular Rapid Diagnostics (Update 2026): ไอเรื้อรัง **> 2 สัปดาห์** -> ส่ง CXR (ตำแหน่งคลาสสิก apicoposterior segment of upper lobe / superior segment of lower lobe; tree-in-bud/cavitation) + Sputum AFB >= 2 ครั้ง (Sens 65–75%) + **Xpert MTB/RIF Ultra** (รู้ผล + Rifampicin resistance ใน **< 2 ชม.**, Sens 90%, Spec 96%)",
+      "Drug-Susceptible Pulmonary TB Standard Regimen & Monitoring: **2HRZE / 4HR** (หรือสูตรสั้น 4 เดือน `2HPZM / 2HPM` Rifapentine-Moxifloxacin ตาม Study 31); ติดตาม Sputum AFB ที่เดือน 2, 5, 6 (หากเดือน 2 ยัง AFB+ ให้ส่ง Xpert/DST หายาดื้อยา และพิจารณาขยายเป็น 2HRZE/4–7HR ในราย large cavity)",
+      "Anti-TB Drug-Induced Liver Injury (DILI — INH, RIF, PZA) Stop Cutoffs: หยุดยาต้านวัณโรคที่มีพิษต่อตับทันทีเมื่อ **AST/ALT >= 3× ULN ร่วมกับมีอาการ** (คลื่นไส้ อาเจียน เบื่ออาหาร ตัวเหลือง) หรือ **AST/ALT >= 5× ULN แม้ไม่มีอาการ** (Mild < 5×, Moderate 5–10×, Severe > 10× ULN); หากเกิด **Fulminant hepatitis ห้าม rechallenge ยากลุ่มนี้อีกเด็ดขาด!**",
+      "Anti-TB DILI Rechallenge Protocol: รอจน **AST/ALT < 2× ULN และ Total Bilirubin < 1.5 mg/dL** -> เริ่มทีละตัวตามลำดับ **H -> R -> Z** (หรือ R -> H -> E) โดยเริ่มขนาดปกติแล้วเจาะ LFT ภายใน **1 สัปดาห์** ก่อนเพิ่มตัวถัดไป (ระหว่างหยุดยาให้สูตรทดแทนที่ไม่เป็นพิษต่อตับ เช่น Ethambutol + Levofloxacin ± Amikacin ในรายอาการรุนแรง)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/ELECTIVE MED CHEST/Update TB 2026.pdf (Prof. Kreetha Thammakumpee, PSU — WHO / Thai NTP 2026) p.10, 21, 24–25, 35–36"
+  },
+  {
+    "id": "med-mdr-rr-tb-who-2024-bpalm-bpal-shorter-regimens",
+    "ward": "MED",
+    "modality": "Clinical Guideline (WHO 2024 / Thailand NTP 2025)",
+    "diagnosis": "Drug-Resistant Tuberculosis (MDR/RR-TB & Pre-XDR): WHO 2024 All-Oral 6-Month BPaLM / BPaL / BDLLfx & Drug Grouping",
+    "image": "/radiology/med-mdrtb-who-2024-bpalm-bpal-bdllfx-shorter-regimens.webp",
+    "images": [
+      {
+        "view": "WHO MDR/RR-TB Drug Grouping Table — Group A (LFX/MFX, Bdq, Lzd), Group B (Cfz, Cs) & Group C",
+        "src": "/radiology/med-mdrtb-who-drug-grouping-a-b-c-table.webp"
+      },
+      {
+        "view": "Thailand 2025 Drug-Resistant TB Diagnostic Pathway (Molecular DST -> 100% Culture -> WGS / pDST)",
+        "src": "/radiology/med-mdrtb-thailand-2025-molecular-dst-wgs-pathway.webp"
+      },
+      {
+        "view": "WHO 2024 MDR/RR-TB All-Oral Regimen Cutoffs — 6-Mo BPaLM/BPaL vs 6-Mo BDLLfx (Pregnancy/Child) vs 9-Mo",
+        "src": "/radiology/med-mdrtb-who-2024-bpalm-bpal-bdllfx-shorter-regimens.webp"
+      }
+    ],
+    "findings": [
+      "Drug-Resistant TB Definitions: **Mono-H Resistant TB (Hr-TB)** -> รักษาด้วยสูตร **6(H)REZ + Levofloxacin** นาน 6 เดือน; **MDR-TB** = ดื้อทั้ง INH + RIF; **Pre-XDR-TB** = MDR/RR-TB + ดื้อ Fluoroquinolones (LFX/MFX); **XDR-TB** = Pre-XDR + ดื้อ Bedaquiline หรือ Linezolid",
+      "WHO 2024 First-Choice All-Oral 6-Month Regimens (แทนสูตรเดิม 18–20 เดือน!): **6-Month BPaLM** (`Bedaquiline + Pretomanid + Linezolid 600 mg + Moxifloxacin`) สำหรับ MDR/RR-TB ที่ไวต่อ FQ; **6-Month BPaL** (`Bdq + Pa + Lzd 600 mg`) หากดื้อ FQ (Pre-XDR-TB); ข้อจำกัด = **ไม่แนะนำในเด็ก < 14 ปี, หญิงตั้งครรภ์ หรือให้นมบุตร** (เนื่องจาก Pretomanid)",
+      "WHO 2024 6-Month **BDLLfx** Regimen (`Bedaquiline + Delamanid + Linezolid + Levofloxacin`): แนะนำเป็นสูตรสั้น 6 เดือนที่ปลอดภัยสำหรับ **เด็ก (< 14 ปี), หญิงตั้งครรภ์ และหญิงให้นมบุตร**!",
+      "WHO Drug Grouping (สำหรับ Individualized Longer Regimen 18–20 เดือนใน XDR-TB/CNS-TB): **Group A (ต้องใช้ครบ 3 ตัว)** = `Levofloxacin/Moxifloxacin, Bedaquiline, Linezolid`; **Group B (เพิ่ม 1–2 ตัว)** = `Clofazimine, Cycloserine/Terizidone`; **Group C** = Ethambutol, Delamanid, PZA, Carbapenem, Amikacin"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/ELECTIVE MED CHEST/Update TB 2026.pdf (WHO Consolidated Guidelines on DR-TB 2024 / Thailand NTP 2025) p.39–42, 57, 69, 73"
+  },
+  {
+    "id": "med-occupational-lung-work-related-asthma-byssinosis-inhalation",
+    "ward": "MED",
+    "modality": "Pulmonary Function / Clinical Guideline",
+    "diagnosis": "Occupational Lung Diseases: Work-Related Asthma (OA vs RADS vs WEA), Acute Toxic Gas Inhalation & Byssinosis Grading",
+    "image": "/radiology/med-occ-acute-toxic-inhalation-ammonia-co-hcn-h2s-nox.webp",
+    "images": [
+      {
+        "view": "Work-Related Asthma Classification — Occupational Asthma (OA) vs Irritant-Induced (RADS) vs WEA",
+        "src": "/radiology/med-occ-work-related-asthma-oa-iia-wea-comparison.webp"
+      },
+      {
+        "view": "Acute Toxic Gas Inhalation Agents — Water Solubility (Ammonia/CO/HCN/H2S/NOx) & Antidotes",
+        "src": "/radiology/med-occ-acute-toxic-inhalation-ammonia-co-hcn-h2s-nox.webp"
+      },
+      {
+        "view": "Byssinosis (Cotton Dust) — Schilling Symptom Grades (B0–B2) & Cross-Shift FEV1 Decline Cutoffs",
+        "src": "/radiology/med-occ-byssinosis-cotton-dust-schilling-fev1-grading.webp"
+      }
+    ],
+    "findings": [
+      "Work-Related Asthma Diagnostic Cutoffs: **Occupational Asthma (OA)** มี latency period (sensitization) แย่ลงวันทำงานดีขึ้นวันหยุด, Gold standard คือ Specific Inhalation Challenge (SIC) พบ **FEV1 ลดลง > 15%**; **Irritant-Induced Asthma (IIA / RADS)** เกิดภายใน **<= 24 ชม.** หลังสูดดมสารระคายเคืองเข้มข้นสูง (ไม่มี latency); **Work-Exacerbated Asthma (WEA)** = หอบหืดเดิมที่กำเริบจากสิ่งแวดล้อมทำงาน",
+      "Acute Toxic Inhalation — Water Solubility Rule: **Highly Water-Soluble (Ammonia)** ระคายเคืองทางเดินหายใจส่วนบนทันที (oropharyngeal burn/stridor); **Low Solubility (Oxides of Nitrogen / Phosgene)** อาการแรกน้อยมากแต่เกิด **delayed pulmonary edema / bronchiolitis obliterans (2–6 สัปดาห์หลังสัมผัส)**!",
+      "Systemic Asphyxiants Emergency Cutoffs: **Carbon Monoxide (CO)** จับ Hb มากกว่า O2 **200 เท่า** (SpO2 pulse oximeter ปกติหลอก -> ต้องใช้ **CO-oximetry** ตรวจ COHb + Lactate, รักษาด้วย 100% O2 / HBO); **Hydrogen Cyanide (HCN)** ยับยั้ง cytochrome a3 oxidase -> severe lactic acidosis -> ยาต้านพิษ **Hydroxocobalamin**; **Hydrogen Sulfide (H2S)** กลิ่นไข่เน่า (> 500 ppm -> olfactory paralysis + knockdown apnea!)",
+      "Byssinosis (Cotton Dust — 'Monday Morning Fever'): แน่นหน้าอกวันแรกหลังกลับเข้าทำงาน (วันจันทร์) แล้วดีขึ้นปลายสัปดาห์ (Schilling Grade B1/B2); Cross-shift FEV1 decline: Mild `5–10%`, Moderate `10–20%`, Severe **`> 20%`**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/Subspecialty round occupational lung ...pdf (MDCU / BAH Pulmonology Subspecialty Round) p.6, 19, 23, 26"
+  },
+  {
+    "id": "med-high-altitude-illness-ams-hace-hape-risk-prophylaxis",
+    "ward": "MED",
+    "modality": "Clinical Guideline / Risk Stratification",
+    "diagnosis": "High-Altitude Illness (AMS, HACE & HAPE): Diagnostic Cutoffs (> 2,500 m), Ascent Risk Stratification & Pharmacotherapy",
+    "image": "/radiology/med-high-altitude-ams-hace-hape-clinical-cutoffs.webp",
+    "images": [
+      {
+        "view": "High-Altitude Illness Triad — AMS (Lake Louise Score), HACE (Ataxia/Coma) & HAPE (Pulmonary Edema)",
+        "src": "/radiology/med-high-altitude-ams-hace-hape-clinical-cutoffs.webp"
+      },
+      {
+        "view": "High-Altitude Illness Risk Stratification by Ascent Profile & Prior History (Low / Moderate / High)",
+        "src": "/radiology/med-high-altitude-illness-ascent-risk-stratification.webp"
+      },
+      {
+        "view": "High-Altitude Pharmacologic Prophylaxis & Emergency Treatment — Acetazolamide, Dex & Nifedipine",
+        "src": "/radiology/med-high-altitude-acetazolamide-dex-nifedipine-prophylaxis.webp"
+      }
+    ],
+    "findings": [
+      "Altitude Threshold & Strongest Risk Factor: มักเกิดในผู้ที่ขึ้นสู่ความสูง **> 2,500 เมตร** อย่างรวดเร็วโดยไม่ปรับตัว (acclimatization); ปัจจัยเสี่ยงสำคัญที่สุดคือ **ประวัติเคยเป็น HAI มาก่อน** (โอกาสเกิด HAPE ซ้ำสูงถึง 60%!) และอัตราการไต่ระดับนอนสูงเกิน **500 เมตร/วัน** เหนือความสูง 2,800–3,000 เมตร",
+      "Clinical Triad Differentiation: **AMS** (Lake Louise Score — ปวดศีรษะ + GI/fatigue/dizziness ภายใน 6–24 ชม.); **HACE (Fatal Cerebral Edema)** = **Ataxia + Altered consciousness/confusion** ทรุดเร็วใน 24 ชม. (vasogenic edema); **HAPE (Fatal Non-Cardiogenic Pulmonary Edema)** = เกิดวันที่ 2–4 จาก exaggerated hypoxic pulmonary vasoconstriction -> ไอแห้ง -> หอบเหนื่อย -> **เสมหะฟองสีชมพู (pink frothy sputum)**",
+      "Cornerstone Emergency Treatment: **รีบนำผู้ป่วยลงสู่ที่ต่ำทันที (Immediate Descent) + ให้ Supplemental O2** (หรือ portable hyperbaric chamber ถ้าลงไม่ได้)",
+      "Drug Specificity Cutoffs (อย่าใช้สลับกัน!): **Acetazolamide** (carbonic anhydrase inhibitor -> mild metabolic acidosis กระตุ้นการหายใจ) ใช้ป้องกัน/รักษา **AMS & HACE**; **Dexamethasone** ใช้รักษา **AMS & HACE** (ไม่ช่วย HAPE!); **Nifedipine** (ลด pulmonary vasoconstriction) ใช้ป้องกัน/รักษา **HAPE เท่านั้น** (ไม่ช่วย AMS/HACE!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/Subspecialty round occupational lung ...pdf (MDCU / BAH Occupational & Environmental Pulmonology) p.41, 44, 46"
+  },
+  {
+    "id": "ped-chest-xray-systematic-approach-quality-silhouette-spine-sign",
+    "ward": "PED",
+    "modality": "Chest X-ray (PA & Lateral)",
+    "diagnosis": "Pediatric Chest X-Ray Systematic Interpretation (2025): Film Quality, Normal Anatomy, Silhouette Sign & Lateral Spine Sign",
+    "image": "/radiology/ped-cxr-silhouette-sign-lobe-localization-table.webp",
+    "images": [
+      {
+        "view": "Pediatric CXR Quality — Optimal Inspiration (Anterior >= 6th / Posterior >= 8th Rib) vs Expiration Artifact",
+        "src": "/radiology/ped-cxr-exposure-inspiration-rotation-artifact-2025.webp"
+      },
+      {
+        "view": "Normal Pediatric PA & Lateral CXR — Tracheobronchial, Vascular & Cardiac Contour Anatomy",
+        "src": "/radiology/ped-cxr-normal-pa-lateral-mediastinal-airway-anatomy.webp"
+      },
+      {
+        "view": "Silhouette Sign Localization Table — RML, Lingula, Lower Lobes, Anterior Mediastinum & Aorta",
+        "src": "/radiology/ped-cxr-silhouette-sign-lobe-localization-table.webp"
+      },
+      {
+        "view": "Lateral CXR 'Spine Sign' — Left Lower Lobe Pneumonia Hidden Behind Heart on Frontal View",
+        "src": "/radiology/ped-cxr-lateral-spine-sign-left-lower-lobe-pneumonia.webp"
+      }
+    ],
+    "findings": [
+      "Pediatric CXR Quality Cutoffs: (1) **Exposure** เห็น intervertebral disc หลังเงาหัวใจและหลอดเลือดปอด 2/3 medial; (2) **Inspiration** ในเด็กเล็กที่กลั้นหายใจไม่ได้ นับ **Anterior rib >= 6th / Posterior rib >= 8th** เหนือยอดกระบังลมขวา (ในเด็กโต/ผู้ใหญ่ posterior rib 10th) — ฟิล์มหายใจออกจะทำให้เงาหัวใจโตหลอกและเนื้อปอดขาวหลอก!; (3) **Rotation** เช็กความกว้างซี่โครงจาก spine สองข้างเท่ากัน",
+      "Pediatric Normal Variants (ห้ามแปลผิดเป็นพยาธิสภาพ!): **Tracheal buckling** (หลอดลมเด็กอ่อนยืดหยุ่น โค้งไปทางขวาเล็กน้อยขณะหายใจออกเป็นปกติ!), **Normal Thymus** (พบถึงอายุ 2–4 ปี เห็น Sail sign / Wave sign / Notching sign), และ **Cardiothoracic Ratio Cutoff** = **< 0.60 ในทารกแรกเกิด** (< 0.50 ในเด็กโต/ผู้ใหญ่)",
+      "Silhouette Sign Localization Matrix: ขอบหัวใจขวาไม่คมชัด = **Right Middle Lobe (RML)**; ขอบหัวใจซ้ายไม่คมชัด = **Lingula**; ขอบกระบังลมไม่คมชัด = **RLL / LLL**; ขอบ descending aorta ไม่คมชัด = **Posterior mediastinum / LLL**; ขอบหัวใจ/ascending aorta ไม่คมชัด = **Anterior mediastinum**",
+      "Lateral CXR **'Spine Sign'**: ปกติเงากระดูกสันหลังอกส่วนล่างจะค่อย ๆ **ดำขึ้น (more lucent)** ลงมาด้านล่างเพราะมีอากาศในปอดมากขึ้น; หากกระดูกสันหลังส่วนล่างกลับ **ขาวขึ้น (denser)** = Positive Spine Sign บ่งชี้ **Lower lobe pneumonia (โดยเฉพาะ LLL ที่ซ่อนหลังเงาหัวใจ!)**, pleural effusion หรือ posterior mass!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (Pediatric Pulmonology 2025 / Herring Learning Radiology) p.3–12, 32, 35–37"
+  },
+  {
+    "id": "ped-lung-abscess-necrotizing-pneumonia-empyema-ultrasound-cxr",
+    "ward": "PED",
+    "modality": "Chest X-ray / Lung Ultrasound",
+    "diagnosis": "Pediatric Complicated Pneumonia: Lung Abscess vs Necrotizing Pneumonia CXR, Decubitus Effusion & Fibrinous Empyema US",
+    "image": "/radiology/ped-lung-abscess-vs-necrotizing-pneumonia-cxr-lancet.webp",
+    "images": [
+      {
+        "view": "Pediatric Pleural Effusion — Upright PA vs Lateral Decubitus CXR (Free-Flowing vs Loculated)",
+        "src": "/radiology/ped-pleural-effusion-pa-lateral-decubitus-layering-cxr.webp"
+      },
+      {
+        "view": "Lung Abscess (Thick-Walled Air-Fluid Cavity) vs Necrotizing Pneumonia (Multiple Lucencies) — Lancet 2020",
+        "src": "/radiology/ped-lung-abscess-vs-necrotizing-pneumonia-cxr-lancet.webp"
+      },
+      {
+        "view": "Complicated Parapneumonic Effusion / Empyema — Lung Ultrasound Showing Fibrin Septations & Consolidation",
+        "src": "/radiology/ped-complicated-empyema-fibrinous-adherences-lung-us.webp"
+      }
+    ],
+    "findings": [
+      "Upright vs Lateral Decubitus CXR: ท่า lateral decubitus (นอนตะแคงเอาข้างที่มีน้ำลง) ช่วยแยก **free-flowing effusion** (น้ำไหลแผ่ตามแรงโน้มถ่วง — ถ้าหนา **> 10 mm** เจาะปอดได้) vs **loculated empyema** (ขอบเงาไม่เปลี่ยนรูปเมื่อเปลี่ยนท่า)",
+      "Lung Abscess vs Necrotizing Pneumonia (Lancet 2020): **Lung Abscess** = โพรงเดี่ยวผนังหนาชัดเจน (single thick-walled irregular cavity) ร่วมกับ **air-fluid level**; **Necrotizing Pneumonia** = ปอดอักเสบทึบทั้งกลีบ/ข้างร่วมกับ **multiple small necrotic cavities/lucencies** (มักเกิดจาก *S. pneumoniae* หรือ *S. aureus* — เสี่ยง bronchopleural fistula / pneumatocele)",
+      "Lung Ultrasound in Pediatric Empyema (1st-Line Radiation-Free Tool!): ดีกว่า CXR ในการแยกน้ำออกจาก consolidation, เห็น **fibrinous septations / loculations (pockets + fibrin adherences)** ชัดเจน ช่วยตัดสินใจเลือก **ICD + intrapleural fibrinolytic (urokinase/tPA)** หรือ **VATS decortication** และช่วยนำทางทำ thoracentesis อย่างปลอดภัย!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/PULMONOARY DISEASE/-Ped chest imag_2025.pdf (Pediatric Pulmonology 2025 / Lancet 2020) p.39, 41, 46–48"
+  },
+  {
+    "id": "ped-abdominal-mass-approach-hepatoblastoma-neuroblastoma-wilms-ct",
+    "ward": "PED",
+    "modality": "Clinical Diagnostic Matrix / Oncology Staging",
+    "diagnosis": "Pediatric Abdominal Mass Workup: Hepatoblastoma (AFP > 100) vs Wilms Tumor vs Neuroblastoma (INRG Staging)",
+    "image": "/radiology/ped-abdominal-mass-hepatoblastoma-wilms-neuroblastoma-ddx.webp",
+    "images": [
+      {
+        "view": "Approach to a Child with Abdominal Mass — Anatomical Compartment Differential Map",
+        "src": "/radiology/ped-abdominal-mass-compartment-differential-map.webp"
+      },
+      {
+        "view": "Hepatoblastoma vs Wilms Tumor vs Neuroblastoma — Age, Midline Crossing & Clinical Differential Table",
+        "src": "/radiology/ped-abdominal-mass-hepatoblastoma-wilms-neuroblastoma-ddx.webp"
+      },
+      {
+        "view": "Neuroblastoma INRG Staging (L1 / L2 / M / MS) & Multimodal Risk-Stratified Management",
+        "src": "/radiology/ped-neuroblastoma-inrg-staging-multimodal-management.webp"
+      }
+    ],
+    "findings": [
+      "Key Clinical & Imaging Differentiators of Top 3 Pediatric Solid Abdominal Tumors: **Hepatoblastoma** (อายุ `< 3 ปี`, RUQ liver mass, สัมพันธ์กับ prematurity/LBW/Beckwith-Wiedemann -> **AFP สูงมาก!**); **Wilms Tumor** (อายุ `1–5 ปี`, เด็กดูแข็งแรงดี, flank mass **ไม่ข้ามแนวกลางลำตัว**, hematuria, hypertension); **Neuroblastoma** (อายุเฉลี่ย `17 เดือน`, **ก้อนแข็งตะปุ่มตะป่ำข้ามแนวกลางลำตัว + มีหินปูน calcification บน CT**, เด็กดูป่วย ซีด ตาหมีแพนด้า raccoon eyes/proptosis จาก bone marrow/orbital metastasis!)",
+      "Hepatoblastoma Diagnostic Cutoffs (ไม่ต้อง biopsy ในกลุ่มคลาสสิก!): เด็กอายุ **6 เดือน – 3 ปี** + ภาพ CT/US เข้าได้กับก้อนในตับ + **Elevated Serum AFP > 100 ng/mL** = **Definite Diagnosis** (อายุ `< 6 เดือน` หรือ `> 3 ปี` ต้องทำ tissue biopsy; ส่ง **CT Chest** ทุกรายเพื่อ staging lung metastasis!)",
+      "Neuroblastoma Diagnostic & Staging Cutoffs: วินิจฉัยจาก (1) Tissue pathology หรือ (2) **Bone marrow aspirate/biopsy พบ tumor cells + Elevated Urinary Catecholamines (VMA / HVA)**; ตรวจ **NSE, LDH, Urine VMA/Cr, MIBG scan**; **INRG Staging**: `L1` (localized ไม่มี image-defined risk factors), `L2` (locoregional + IDRF), `M` (distant metastasis), **`MS`** (อายุ `< 18 เดือน` กระจายเฉพาะผิวหนัง/ตับ/ไขกระดูก -> สามารถเกิด **spontaneous regression** ได้!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/HEMATO/-Pediatric abdominal mass.pdf (Asst.Prof. Nattaporn Phalakorngul, MD & Dr. Suphichaya Manee-khiao — Ped Heme-Onc) p.6–12, 16–22"
+  },
+  {
+    "id": "neonate-hemolytic-jaundice-pbs-abo-g6pd-hs-he-membrane-defects",
+    "ward": "NEONATE",
+    "modality": "Blood Smear / Pathophysiology / Clinical Cutoffs",
+    "diagnosis": "Neonatal Hemolytic Jaundice: ABO Microspherocytes, G6PD Bite/Ghost Cells, RBC Membrane Defects & Pathologic Rate Cutoffs",
+    "image": "/radiology/neonate-jaundice-physiologic-vs-pathologic-rate-cutoffs.webp",
+    "images": [
+      {
+        "view": "ABO Incompatibility & Immune Hemolysis — Peripheral Blood Smear Microspherocytes & Polychromasia",
+        "src": "/radiology/neonate-jaundice-abo-hemolysis-microspherocyte-smear.webp"
+      },
+      {
+        "view": "G6PD Deficiency Acute Oxidative Hemolysis — Peripheral Blood Smear 'Bite Cells' & 'Ghost Cells'",
+        "src": "/radiology/neonate-jaundice-g6pd-bite-cell-ghost-cell-smear.webp"
+      },
+      {
+        "view": "RBC Membrane Protein Defects Schematic — Hereditary Spherocytosis (MCHC > 36.5) vs Elliptocytosis",
+        "src": "/radiology/neonate-jaundice-hereditary-spherocytosis-membrane-defects.webp"
+      },
+      {
+        "view": "Physiologic vs Pathologic Neonatal Jaundice Diagnostic Cutoffs (Onset < 24h / Rate > 0.2–0.3 mg/dL/h)",
+        "src": "/radiology/neonate-jaundice-physiologic-vs-pathologic-rate-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Pathologic vs Physiologic Neonatal Jaundice Cutoffs: สงสัย **Pathologic Jaundice** เมื่อมีข้อใดข้อหนึ่ง: (1) **ตัวเหลืองภายใน 24 ชม. แรก** (Onset < 24h!), (2) **TSB พุ่งเร็ว > 0.3 mg/dL/hr ใน 24 ชม. แรก** หรือ **> 0.2 mg/dL/hr หลัง 24 ชม.** หรือ **> 5 mg/dL/day**, (3) TSB > 95th percentile ตามอายุชั่วโมง, (4) **Prolonged jaundice > 2 สัปดาห์**, (5) **Direct hyperbilirubinemia** (`DB > 1 mg/dL` เมื่อ TB < 5 หรือ `> 20%` ของ TB เมื่อ TB > 5)",
+      "ABO vs Rh Incompatibility Pearl: **ABO** เกิดเฉพาะแม่หมู่ O กับลูกหมู่ A หรือ B (อาการมักน้อยกว่า, **DAT อาจลบหรือบวกอ่อน 1+–2+**, PBS เด่น **microspherocytes + reticulocytosis**); **Rh** (แม่ Rh− ลูก Rh+) อาการรุนแรงเร็วใน 24 ชม. (เสี่ยง hydrops fetalis) และ **Strong DAT positive (3+–4+)**",
+      "G6PD Deficiency (X-Linked — พบบ่อยมากในไทย!): เกิด acute severe hemolysis หลังได้รับ oxidative stress (ลูกเหม็น naphthalene, ถั่วปากอ้า, ยาบางชนิด, infection) -> PBS เห็น **'Bite cells' (degmacytes)** และ **'Ghost cells' (hemighosts)**; ระวัง G6PD level อาจปกติหลอกในช่วง acute hemolysis (reticulocytes สูง) ต้องนัดตรวจซ้ำ!",
+      "Hereditary Spherocytosis (HS — 75% AD, Spectrin/Ankyrin/Band 3/4.2): PBS พบ uniform spherocytes ไม่มี central pallor, **MCHC > 36.5–37 g/dL**, **MCHC/MCV > 0.36**, increased osmotic fragility และยืนยันด้วย **Eosin-5-maleimide (EMA) flow cytometry**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-Neonatal jaundice-68.pdf (Phattchara Thitamethee, MD — Neonatology BAH 2568 / AAP 2022) p.13–20, 42"
+  },
+  {
+    "id": "neonate-jaundice-aap-2022-escalation-of-care-ivig-exchange-rebound",
+    "ward": "NEONATE",
+    "modality": "Clinical Guideline (AAP 2022 / Preterm < 35 wk)",
+    "diagnosis": "Neonatal Hyperbilirubinemia Emergency (AAP 2022): Preterm (< 35 wk) Cutoffs, Escalation of Care (IVIG) & Double-Volume Exchange",
+    "image": "/radiology/neonate-jaundice-aap-2022-escalation-of-care-ivig-protocol.webp",
+    "images": [
+      {
+        "view": "Preterm Infant (GA < 35 wk & LBW) Phototherapy & Exchange Transfusion TSB Cutoffs Table",
+        "src": "/radiology/neonate-jaundice-preterm-under-35wk-phototherapy-exchange-cutoffs.webp"
+      },
+      {
+        "view": "AAP 2022 Escalation of Care Medical Emergency (Within 2 mg/dL of Exchange -> Intensive Photo + IVIG)",
+        "src": "/radiology/neonate-jaundice-aap-2022-escalation-of-care-ivig-protocol.webp"
+      },
+      {
+        "view": "Double-Volume Exchange Transfusion Calculation (2 × Blood Volume, PRC 2/3 + FFP 1/3 & Blood Group Choice)",
+        "src": "/radiology/neonate-jaundice-double-volume-exchange-transfusion-formula.webp"
+      }
+    ],
+    "findings": [
+      "Preterm Infant (< 35 wk) TSB Cutoffs (Maisels / J Perinatol): **GA < 28 wk** Photo `5–6` / Exchange `11–14 mg/dL`; **28–29+6 wk** Photo `6–8` / Exchange `12–14`; **30–31+6 wk** Photo `8–10` / Exchange `13–16`; **32–33+6 wk** Photo `10–12` / Exchange `15–18`; **34–34+6 wk** Photo `12–14` / Exchange `17–19 mg/dL`",
+      "AAP 2022 **Escalation of Care** Trigger (**Medical Emergency!**): เมื่อ TSB อยู่ภายใน **<= 2 mg/dL ใต้เกณฑ์ Exchange Transfusion** (หรือมีอาการ Acute Bilirubin Encephalopathy ทุกระดับ TSB!): (1) **NPO + IV hydration**, (2) **Intensive Phototherapy ทันที** (460–490 nm), (3) STAT TSB/DB, CBC, Albumin, Electrolytes, (4) Type & Crossmatch เตรียมเลือด, (5) **Monitor TSB ทุก 2 ชม.**, (6) ให้ **IVIG 0.5–1 g/kg IV over 2 hr** ใน isoimmune hemolytic disease (DAT+) ซ้ำได้ใน 12 ชม.!",
+      "Discontinuing Phototherapy & Rebound Follow-Up (AAP 2022): หยุดส่องไฟได้เมื่อ **TSB ลดลง >= 2 mg/dL ต่ำกว่าเกณฑ์เริ่มส่องไฟ ณ ชั่วโมงที่เริ่ม**; หากมี Rebound risk (GA < 38 wk, เริ่มส่องไฟที่ DOL < 48 hr, DAT+ / hemolytic disease) -> นัดเจาะ **TSB ซ้ำภายใน 6–12 ชม. หลังหยุดส่องไฟ**!",
+      "Double-Volume Exchange Transfusion Formula: **Volume = 2 × Blood Volume** (`Term 80 mL/kg`, `Preterm 90 mL/kg`; เช่น Term 3 kg = 480 mL); ผสม **PRC 2/3 + FFP 1/3** (target Hct 50–65%); **ABO incompatibility** -> ใช้ **Group O (low-titer) PRC + Group AB Plasma**; **Rh incompatibility** -> ใช้ **Group O, Rh-Negative PRC**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-Neonatal jaundice-68.pdf (Phattchara Thitamethee, MD — AAP 2022 Hyperbilirubinemia CPG) p.64, 68–73"
   }
 ]

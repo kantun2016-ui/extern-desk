@@ -14,6 +14,23 @@ export const INITIAL_CASES = [
     creatinine: '2.2',
     baselineCr: '1.3',
     crDate: '2026-12-26',
+    initialAssessment: {
+      nonTrauma: {
+        cc: 'ไข้สูง หนาวสั่น ไอมีเสมหะเหลือง เหนื่อยหอบ 2 วัน',
+        pi: '2 วันก่อนมา รพ. มีไข้สูง หนาวสั่น ไอมีเสมหะเหลือง เหนื่อยหอบมากขึ้น แรกรับ SpO2 90% RA, CXR พบ RLL infiltration',
+        ph: 'Type 2 DM, HTN, CKD stage 3a (Base Cr 1.3)',
+        pe: {
+          vs: 'BT 38.1°C, BP 108/68, HR 98, RR 22, SpO2 95% on O2 cannula 2 LPM',
+          ga: 'Good consciousness, not pale, no jaundice',
+          heent: 'Not pale conjunctiva, anicteric sclera, pharynx not injected',
+          heart: 'Normal S1 S2, no murmur',
+          lung: 'Rt lower crepitation, decreased breath sounds at RLL',
+          abdomen: 'Soft, not tender, normoactive bowel sounds',
+          extremities: 'No pitting edema, CRT < 2 sec, pulses 2+',
+          neuro: 'E4V5M6, pupils 3mm RTLBE, motor Gr V all',
+        },
+      },
+    },
     soapDate: '2026-12-26',
     soap: {
       s: 'ไข้ลดลงเล็กน้อยแต่ยังมีไข้ต่ำๆ ไอมีเสมหะเหลือง หอบเหนื่อยน้อยลง',
@@ -59,6 +76,23 @@ export const INITIAL_CASES = [
     creatinine: '1.9',
     baselineCr: '1.6',
     crDate: '2026-12-25',
+    initialAssessment: {
+      nonTrauma: {
+        cc: 'เหนื่อยหอบ นอนราบไม่ได้ ขาบวม 2 ข้าง 3 วัน',
+        pi: '3 วันก่อนกินอาหารเค็มจัด เริ่มเหนื่อยหอบ นอนราบไม่ได้ (Orthopnea 2 pillows) ขาบวม 2 ข้าง แรกรับ SpO2 92% RA, JVP 5 cm',
+        ph: 'HFrEF (LVEF 30%), Permanent AF on Warfarin, HTN, CKD stage 3b',
+        pe: {
+          vs: 'BP 126/74, HR 82 (AF), RR 20, SpO2 97% RA',
+          ga: 'Good consciousness, not pale, no jaundice',
+          heent: 'JVP 3 cm above sternal angle (ลดลงจาก 5 cm)',
+          heart: 'Irregularly irregular rhythm, S1 S2 normal, no murmur',
+          lung: 'Fine bilateral basal crepitations ลดลง',
+          abdomen: 'Soft, not tender, normoactive bowel sounds',
+          extremities: 'Pitting edema 1+ both legs (ลดลงจาก 2+)',
+          neuro: 'E4V5M6, pupils 3mm RTLBE, motor Gr V all',
+        },
+      },
+    },
     soapDate: '2026-12-26',
     soap: {
       s: 'นอนราบได้ดีขึ้น ขาบวมลดลง ปัสสาวะออกดี',
@@ -97,6 +131,23 @@ export const INITIAL_CASES = [
     creatinine: '0.9',
     baselineCr: '0.9',
     crDate: '2026-12-25',
+    initialAssessment: {
+      nonTrauma: {
+        cc: 'ปวดท้องน้อยด้านขวา 1 วัน (Post-op Laparoscopic Appendectomy)',
+        pi: 'มาด้วยปวดท้อง RLQ 1 วัน วินิจฉัย Acute appendicitis ผ่าตัด Laparoscopic appendectomy ไม่พบ perforation',
+        ph: 'No underlying disease',
+        pe: {
+          vs: 'BT 36.8°C, BP 118/72, HR 76, RR 16, SpO2 99% RA',
+          ga: 'Good consciousness, not pale, no jaundice',
+          heent: 'Not pale conjunctiva, anicteric sclera, pharynx not injected',
+          heart: 'Normal S1 S2, no murmur',
+          lung: 'Clear, equal breath sounds, no adventitious sound',
+          abdomen: 'Soft, minimal tenderness at port sites, dressing dry & intact, active bowel sounds',
+          extremities: 'No pitting edema, CRT < 2 sec, pulses 2+',
+          neuro: 'E4V5M6, pupils 3mm RTLBE, motor Gr V all',
+        },
+      },
+    },
     soapDate: '2026-12-26',
     soap: {
       s: 'ปวดแผลลดลง ผายลมแล้ว เริ่มจิบน้ำได้ดี ไม่มีคลื่นไส้',

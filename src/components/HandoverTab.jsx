@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { Copy, AlertTriangle, Square, CheckCircle2, FileText, ChevronDown, ChevronUp, ShieldAlert, Clock } from 'lucide-react';
-import { PRIORITY_META, sortCasesByPriority, formatHandoverSummary, copyToClipboard } from '../utils/formatters';
+import { PRIORITY_META, sortCasesByPriority, formatHandoverSummary, getCaseHandoverFields, copyToClipboard } from '../utils/formatters';
 import { calculateCaseCrCl, evaluateCaseRenalAlert, evaluateAkiStatus } from '../utils/clinicalUtils';
 
 export default function HandoverTab({ cases, onToggleTask, privacyMask, showToast }) {
@@ -97,6 +97,7 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
             const pendingTasks = (c.tasks || []).filter((t) => !t.done);
             const renal = evaluateCaseRenalAlert(calculateCaseCrCl(c));
             const aki = evaluateAkiStatus(c.creatinine, c.baselineCr);
+            const hf = getCaseHandoverFields(c);
             return (
               <article key={c.id} className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2.5 shadow-xs">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -123,11 +124,16 @@ export default function HandoverTab({ cases, onToggleTask, privacyMask, showToas
                   <span className="text-xs font-medium text-slate-500">งานค้าง {pendingTasks.length} รายการ</span>
                 </div>
 
-                <div className={`space-y-1 ${maskCls}`}>
-                  <p className="text-sm font-semibold text-slate-800">{c.dx}</p>
-                  {c.underlyingDisease && <p className="text-xs text-slate-600"><span className="font-semibold">U/D:</span> {c.underlyingDisease}</p>}
-                  {c.homeMeds && <p className="text-xs text-indigo-900/90"><span className="font-semibold">ยาเดิม:</span> {c.homeMeds}</p>}
-                  {c.soap?.a && <p className="text-xs text-slate-600">Assessment: {c.soap.a}</p>}
+                <div className={`space-y-1 text-xs text-slate-700 ${maskCls}`}>
+                  <p className="text-sm font-semibold text-slate-900">{c.dx}</p>
+                  {hf.cc && <p><span className="font-semibold text-slate-800">CC:</span> {hf.cc}</p>}
+                  {hf.pi && <p><span className="font-semibold text-slate-800">PI:</span> {hf.pi}</p>}
+                  {c.underlyingDisease && <p className="text-slate-600"><span className="font-semibold">U/D:</span> {c.underlyingDisease}</p>}
+                  {c.homeMeds && <p className="text-indigo-900/90"><span className="font-semibold">ยาเดิม:</span> {c.homeMeds}</p>}
+                  {hf.positivePe && <p><span className="font-semibold text-rose-800">Positive PE:</span> {hf.positivePe}</p>}
+                  {hf.keyLabs && <p><span className="font-semibold text-blue-800">Key Labs:</span> {hf.keyLabs}</p>}
+                  {hf.mgmtDone && <p><span className="font-semibold text-teal-800">Management Done:</span> {hf.mgmtDone}</p>}
+                  {hf.currentStatus && <p><span className="font-semibold text-slate-800">อาการปัจจุบัน:</span> {hf.currentStatus}</p>}
                 </div>
 
                 <div className={`space-y-1 ${maskCls}`}>

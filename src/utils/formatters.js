@@ -1,3 +1,5 @@
+import { NON_TRAUMA_PE_FIELDS, NON_TRAUMA_PE_NORMAL, TRAUMA_PRIMARY_FIELDS } from './caseAssessmentSchema.js';
+
 const PRIORITY_ORDER = { urgent: 0, watch: 1, stable: 2 };
 
 export const PRIORITY_META = {
@@ -106,45 +108,145 @@ export function formatWardCasesMarkdown(cases) {
   return lines.join('\n').trim();
 }
 
-export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
-  const now = new Date().toLocaleString('th-TH', {
-    dateStyle: 'medium',
-    timeStyle: 'short',
+const LAB_KEYWORD_RE = /\b(cxr|ct|mri|ekg|ecg|echo|us|cbc|wbc|hb|hct|plt|bun|cr|crcl|egfr|k\+?|na\+?|cl|hco3|ca|mg|po4|abg|vbg|lactate|trop|troponin|bnp|lft|ast|alt|alp|tb|db|alb|inr|pt|ptt|ua|dtx|bs|hba1c|crp|esr|procalcitonin|net i\/o|i\/o)\b/i;
+
+function getOrderedSoapEntries(c) {
+  const list = [];
+  if (c.soap && Object.values(c.soap).some((v) => String(v || '').trim())) {
+    list.push({ date: c.soapDate || '', ...c.soap });
+  }
+  if (Array.isArray(c.soapHistory)) {
+    c.soapHistory.forEach((h) => {
+      if (h && [h.s, h.o, h.a, h.p].some((v) => String(v || '').trim())) list.push(h);
+    });
+  } else if (c.previousSoap && Object.values(c.previousSoap).some((v) => String(v || '').trim())) {
+    list.push(c.previousSoap);
+  }
+  return list;
+}
+
+function isNormalPeValue(key, rawVal) {
+  const v = String(rawVal || '').trim().toLowerCase();
+  if (!v || v === '-' || v === 'n/a' || v === 'wnl' || v === 'normal' || v === 'ปกติ') return true;
+  const preset = String(NON_TRAUMA_PE_NORMAL[key] || '').trim().toLowerCase();
+  return Boolean(preset && v === preset);
+}
+
+function extractPositivePe(c, latestSoap) {
+  const ia = c.initialAssessment;
+  if (c.caseType === 'trauma' && ia?.trauma?.primary) {
+    const pr = ia.trauma.primary;
+    const hits = TRAUMA_PRIMARY_FIELDS
+      .filter(([k]) => String(pr[k] || '').trim())
+      .map(([k, lbl]) => `${lbl.replace(/^[a-f]\.\s*/i, '')}: ${String(pr[k]).trim()}`);
+    if (hits.length > 0) return hits.join(' | ');
+  }
+  if (ia?.nonTrauma?.pe) {
+    const pe = ia.nonTrauma.pe;
+    const hits = NON_TRAUMA_PE_FIELDS
+      .filter(([k]) => String(pe[k] || '').trim() && (k === 'vs' || !isNormalPeValue(k, pe[k])))
+      .map(([k, lbl]) => `${lbl}: ${String(pe[k]).trim()}`);
+    if (hits.length > 0) return hits.join(' | ');
+  }
+  if (latestSoap?.o) {
+    const nonLabParts = String(latestSoap.o)
+      .split(/[;\n]+/)
+      .map((s) => s.trim())
+      .filter((s) => s && !/^(cr|bun|cxr|ct|cbc|k\+?|na\+?|net i\/o)\b/i.test(s));
+    if (nonLabParts.length > 0) return nonLabParts.join('; ');
+  }
+  return '';
+}
+
+function extractKeyLabs(c, soapEntries) {
+  const parts = [];
+  if (c.creatinine) {
+    parts.push(`Cr ${c.creatinine}${c.baselineCr ? ` (Base ${c.baselineCr})` : ''}`);
+  } else if (c.baselineCr) {
+    parts.push(`Base Cr ${c.baselineCr}`);
+  }
+  if (c.keyLabs && String(c.keyLabs).trim()) {
+    parts.push(String(c.keyLabs).trim());
+  }
+  const seen = new Set(parts.map((p) => p.toLowerCase()));
+  soapEntries.forEach((entry) => {
+    String(entry?.o || '')
+      .split(/[;\n]+/)
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .forEach((seg) => {
+        if (!LAB_KEYWORD_RE.test(seg)) return;
+        if (c.creatinine && /^cr\s*[:=]?\s*[\d.]+$/i.test(seg)) return;
+        const norm = seg.toLowerCase();
+        if (!seen.has(norm)) {
+          seen.add(norm);
+          parts.push(seg);
+        }
+      });
   });
+  return parts.join(' | ');
+}
+
+function extractManagementDone(c, soapEntries) {
+  const parts = [];
+  const doneTasks = (c.tasks || []).filter((t) => t.done).map((t) => String(t.text || '').trim()).filter(Boolean);
+  parts.push(...doneTasks);
+  const plans = [...soapEntries].reverse().map((e) => String(e?.p || '').trim()).filter(Boolean);
+  plans.forEach((p) => {
+    if (!parts.includes(p)) parts.push(p);
+  });
+  return parts.join(' | ');
+}
+
+export function getCaseHandoverFields(c) {
+  const soapEntries = getOrderedSoapEntries(c);
+  const latestSoap = soapEntries[0] || null;
+  const earliestSoap = soapEntries[soapEntries.length - 1] || null;
+
+  const cc = c.caseType === 'trauma'
+    ? (c.initialAssessment?.trauma?.secondary?.event || '').trim()
+    : (c.initialAssessment?.nonTrauma?.cc || '').trim();
+  const pi = c.caseType === 'trauma'
+    ? (c.initialAssessment?.trauma?.secondary?.event || '').trim()
+    : (c.initialAssessment?.nonTrauma?.pi || (earliestSoap && earliestSoap !== latestSoap ? earliestSoap.s : '') || '').trim();
+  const positivePe = extractPositivePe(c, latestSoap);
+  const keyLabs = extractKeyLabs(c, soapEntries);
+  const mgmtDone = extractManagementDone(c, soapEntries);
+  const currentStatus = [latestSoap?.s, latestSoap?.a].map((v) => String(v || '').trim()).filter(Boolean).join(' — ');
+  return { cc, pi, positivePe, keyLabs, mgmtDone, currentStatus };
+}
+
+export function formatHandoverSummary(cases, { strictLineMode = true } = {}) {
   const sorted = sortCasesByPriority(cases);
-  const lines = [
-    `=== HANDOVER / SIGN-OUT (${now}) ===`,
-    strictLineMode
-      ? `จำนวนเคส: ${sorted.length} ราย (Strict De-ID สำหรับแชท/LINE — ซ่อนเตียงและอายุ/เพศ)`
-      : `จำนวนเคส: ${sorted.length} ราย (ใช้เฉพาะช่องทางปิดที่โรงพยาบาลอนุญาตเท่านั้น)`,
-    '',
-  ];
+  const lines = [];
 
   sorted.forEach((c, idx) => {
     const pLabel = PRIORITY_META[c.priority]?.label?.toUpperCase() || 'STABLE';
     const pendingTasks = (c.tasks || []).filter((t) => !t.done);
+    const { cc, pi, positivePe, keyLabs, mgmtDone, currentStatus } = getCaseHandoverFields(c);
+
     const header = strictLineMode
       ? `${idx + 1}. [${pLabel}] ${c.code} | ${c.ward}`
       : `${idx + 1}. [${pLabel}] ${c.code} | ${c.ward} Bed ${c.bed} (${c.ageSex})`;
 
     lines.push(header);
     lines.push(`   Dx: ${c.dx || '-'}`);
+    lines.push(`   CC: ${cc || '-'}`);
+    lines.push(`   PI: ${pi || '-'}`);
     if (c.underlyingDisease) lines.push(`   U/D: ${c.underlyingDisease}`);
     if (c.homeMeds) lines.push(`   Meds: ${c.homeMeds}`);
-    if (c.creatinine) {
-      lines.push(`   Cr: ${c.creatinine}${c.baselineCr ? ` (Base ${c.baselineCr})` : ''}`);
-    }
     if (c.allergies?.length) {
       lines.push(`   Allergy: ${Array.isArray(c.allergies) ? c.allergies.join(', ') : c.allergies}`);
     }
-    if (c.soap?.a) {
-      lines.push(`   Assessment: ${c.soap.a}`);
-    }
+    lines.push(`   Positive PE: ${positivePe || '-'}`);
+    lines.push(`   Key Labs: ${keyLabs || '-'}`);
+    lines.push(`   Management Done: ${mgmtDone || '-'}`);
+    lines.push(`   Current Status: ${currentStatus || '-'}`);
     if (pendingTasks.length > 0) {
       lines.push('   Pending Tasks:');
       pendingTasks.forEach((t) => {
         const due = t.dueTime ? `[${t.dueTime}] ` : '';
-        lines.push(`   - [ ] ${due}${t.text}`);
+        lines.push(`   - ${due}${t.text}`);
       });
     } else {
       lines.push('   Pending Tasks: ไม่มีงานค้าง');

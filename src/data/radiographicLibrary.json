@@ -1138,15 +1138,16 @@
   {
     "id": "ortho-distal-radius-fx-pre-post-xray",
     "ward": "ORTHO",
-    "modality": "X-ray Wrist PA + Lateral (Pre-Op Fracture & Post-Op ORIF — 2 Views)",
+    "modality": "X-ray Wrist PA + Lateral, Acceptable Radiographic Parameters & Fernandez Classification (4 Views)",
     "diagnosis": "Distal Radius Fracture (Colles’ / Intra-Articular) — Alignment Cutoffs & ORIF",
     "image": "/radiology/ortho-distal-radius-pre-cr.webp",
     "findings": [
       "4 Radiographic Alignment Parameters (ต้องวัดบน PA + True Lateral Wrist เสมอ!): 1) **Radial Height** ปกติ ~11–13 mm (ยอมรับได้ shortening < 5 mm), 2) **Radial Inclination** ปกติ ~22–23° (ยอมรับได้เปลี่ยน < 5°), 3) **Volar Tilt** บน Lateral ปกติ ~11° (ยอมรับได้ Dorsal angulation < 5° หรือต่างจากข้างปกติไม่เกิน 20°), 4) **Articular Step-off / Gap** ต้อง < 2 mm และ **Ulnar Variance** ปกติ 0 ถึง −2 mm",
       "Pre-Op PA + Lateral (ภาพที่ 1): เห็น Extra-/Intra-articular Distal Radius Fracture มี Dorsal angulation/displacement (Dinner-fork deformity) และ Radial shortening ชัดเจน",
-      "Post-Op ORIF (ภาพที่ 2): ยึดด้วย **Volar Locking Plate & Screws ± Percutaneous K-wires** คืนค่า Volar tilt, Radial height, Radial inclination และผิวข้อเรียบ (ข้อบ่งชี้ผ่าตัด: Unacceptable alignment หลัง CR, Intra-articular step-off >= 2 mm, Volar/Dorsal Barton fracture-dislocation, หรือ Open/Neurovascular injury!)"
+      "Post-Op ORIF (ภาพที่ 2): ยึดด้วย **Volar Locking Plate & Screws ± Percutaneous K-wires** คืนค่า Volar tilt, Radial height, Radial inclination และผิวข้อเรียบ (ข้อบ่งชี้ผ่าตัด: Unacceptable alignment หลัง CR, Intra-articular step-off >= 2 mm, Volar/Dorsal Barton fracture-dislocation, หรือ Open/Neurovascular injury!)",
+      "**Fernandez Classification (ภาพที่ 4 — แบ่งตามกลไกการบาดเจ็บ 5 ชนิด)**: **Type I (Bending)** = Colles'/Smith's (Metaphyseal cortex แตกด้านหนึ่ง อีกด้านยุบ), **Type II (Shearing)** = Volar/Dorsal Barton หรือ Chauffeur fx (ไม่เสถียร มักต้องผ่าตัด ORIF!), **Type III (Compression / Intra-articular)** = Die-punch / Pilon-type, **Type IV (Avulsion)** = Radiocarpal fracture-dislocation, **Type V (Combined)** = High-energy comminuted fracture"
     ],
-    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 202... (p.33 Alignment Cutoffs & p.36 Pre/Post-Op Distal Radius)",
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (p.32 Fernandez, p.33 Acceptable Alignment, p.36 Pre/Post-Op)",
     "images": [
       {
         "view": "Pre-Op Wrist PA + Lateral (Displaced Fx)",
@@ -1155,6 +1156,14 @@
       {
         "view": "Post-Op Wrist Lateral + PA (Volar Plate + K-Wire)",
         "src": "/radiology/ortho-distal-radius-post-cr.webp"
+      },
+      {
+        "view": "Distal Radius Acceptable Alignment Parameters — Radial Height 11–13 mm, Radial Inclination 23°, Volar Tilt 11°, Ulnar Variance 0/−, Step-off < 2 mm",
+        "src": "/radiology/ortho-distal-radius-acceptable-radiographic-parameters.webp"
+      },
+      {
+        "view": "Fernandez Mechanism-Based Classification (Types I–V: Bending, Shearing/Barton, Compression/Die-punch, Avulsion, Combined)",
+        "src": "/radiology/ortho-distal-radius-fernandez-classification.webp"
       }
     ]
   },
@@ -8547,5 +8556,228 @@
       "**Radiocapitellar Line & Monteggia Rule (ภาพที่ 3)**: เส้นแกนกลางคอ Radial neck ต้องชี้ตรงกลาง **Capitellum ในทุกท่า (AP, Lateral, Oblique)** เสมอ! หากพบ **กระดูก Ulna หักหรือโค้งงอ (Plastic bowing)** ร่วมกับเส้น Radiocapitellar ไม่ชี้เข้า Capitellum = **Monteggia Fracture-Dislocation** (ต้องตรวจ **PIN / Posterior Interosseous Nerve — กระดกนิ้วโป้ง/นิ้วมือไม่ได้!** และต้องรีบ Reduce Radial head + แก้แนว Ulna ให้ตรง ไม่งั้นข้อศอกหลุดเรื้อรัง!)"
     ],
     "source_note": "Y5/ORTHO BAH/Ped/-Pediatric Orthopedics.pdf (p.5, 14, 16)"
+  },
+  {
+    "id": "ortho-rotator-cuff-tear-impingement-bigliani-mri",
+    "ward": "ORTHO",
+    "modality": "Shoulder X-ray (AP + Supraspinatus Outlet), Coronal PD Fat-Sat MRI & Arthroscopy (3 Views)",
+    "diagnosis": "Rotator Cuff Tear & Subacromial Impingement — Bigliani Acromion Types, Sourcil Sign & MRI",
+    "image": "/radiology/ortho-shoulder-bigliani-acromion-types-1-2-3.webp",
+    "images": [
+      {
+        "view": "Bigliani Acromion Morphology on Supraspinatus Outlet View — Type I Flat (3%), Type II Curved (24%), Type III Hooked (73% RC Tear!)",
+        "src": "/radiology/ortho-shoulder-bigliani-acromion-types-1-2-3.webp"
+      },
+      {
+        "view": "Rotator Cuff Tear Multimodal Correlation — X-ray Sourcil Sign & Narrowed Acromiohumeral Interval, Coronal PD Fat-Sat MRI Full-Thickness Tear & Arthroscopy",
+        "src": "/radiology/ortho-rotator-cuff-tear-sourcil-xray-mri-arthroscopy.webp"
+      },
+      {
+        "view": "Shoulder Pain Clinical & Radiographic Differential Flowchart — ROM Restriction, Impingement, RC Tendinitis/Tear, Adhesive Capsulitis & Calcific Tendinitis",
+        "src": "/radiology/ortho-shoulder-pain-differential-diagnostic-flowchart.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views ที่ต้องส่ง**: **True AP Shoulder (Grashey view) + Scapular Y / Supraspinatus Outlet View ± Axillary View** — บน Outlet view ประเมิน **Bigliani Acromion Classification (ภาพที่ 1)**: **Type I (Flat)** สัมพันธ์กับ RC tear 3%, **Type II (Curved)** 24%, และ **Type III (Hooked / Anterior-inferior acromial spur)** สูงถึง **73%**!",
+      "**X-ray & MRI Cutoffs สำหรับ Rotator Cuff Tear (ภาพที่ 2)**: (1) **X-ray**: มักปกติในระยะแรก แต่ใน Chronic massive tear จะเห็น **Superior migration of humeral head** (**Acromiohumeral distance / AHD < 7 mm**), **Sourcil sign** (Sclerosis ใต้ Acromion) และ **Acetabularization** ของ Acromion, (2) **MRI (Gold Standard — Coronal oblique T2/PD Fat-Sat)**: เห็น High-signal fluid แทรกเต็มความหนาของ **Supraspinatus tendon** (Full-thickness tear) พร้อมประเมิน Tendon retraction และ Fatty infiltration (Goutallier grade)",
+      "**แนวทางแยกโรค & ข้อบ่งชี้ผ่าตัด (ภาพที่ 3)**: แยก **Passive ROM ปกติ** (Impingement / RC tendinitis / RC tear — อ่อนแรงเมื่อทำ Empty can/External rotation) ออกจาก **Passive ROM จำกัดทุกทิศทาง** (**Adhesive capsulitis** — X-ray ปกติ) และ **ปวดเฉียบพลันไม่เคยล้ม + หินปูนบน X-ray** (**Calcific tendinitis**); ข้อบ่งชี้ **Arthroscopic RC Repair**: Acute traumatic full-thickness tear ในผู้ป่วยอายุน้อย/Active, หรือ Chronic symptomatic full-thickness tear ที่ไม่ดีขึ้นหลัง Conservative therapy (PT + NSAIDs) 3–6 เดือน"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper/-Shoulder.pdf (p.35 Bigliani, p.124 X-ray/MRI/Arthroscopy, p.179 Differential Flowchart)"
+  },
+  {
+    "id": "ortho-slap-labral-tear-adhesive-capsulitis-mra",
+    "ward": "ORTHO",
+    "modality": "Shoulder MR Arthrography (MRA), Snyder SLAP Classification & Capsular/Calcific Reference (3 Views)",
+    "diagnosis": "SLAP Lesion (Superior Labrum Anterior-to-Posterior), Adhesive Capsulitis & Calcific Tendinitis",
+    "image": "/radiology/ortho-shoulder-slap-tear-classification-types-1-4.webp",
+    "images": [
+      {
+        "view": "Snyder SLAP Lesion Classification — Types I–IV (Fraying, Biceps Anchor Detachment [Most Common], Bucket-Handle Tear & Extension into Biceps Tendon)",
+        "src": "/radiology/ortho-shoulder-slap-tear-classification-types-1-4.webp"
+      },
+      {
+        "view": "Coronal Oblique MR Arthrography (MRA) — Intra-Articular Contrast Extending Under Superior Glenoid Labrum (SLAP Tear)",
+        "src": "/radiology/ortho-shoulder-slap-lesion-mr-arthrography-mra.webp"
+      },
+      {
+        "view": "Adhesive Capsulitis (3 Clinical Phases: Freezing / Frozen / Thawing) & Calcific Tendinitis (X-ray Subacromial Calcific Deposit)",
+        "src": "/radiology/ortho-adhesive-capsulitis-calcific-tendinitis-shoulder-map.webp"
+      }
+    ],
+    "findings": [
+      "**Snyder SLAP Classification — 4 ชนิดหลัก (ภาพที่ 1)**: **Type I** = Superior labrum fraying แต่ Biceps anchor ยังติดแน่น (พบบ่อยในผู้สูงอายุ — มักแค่ Debridement), **Type II (พบบ่อยที่สุดที่ต้องรักษา!)** = Superior labrum + Biceps anchor หลุดลอกจาก Superior glenoid tubercle, **Type III** = Bucket-handle tear ของ Superior labrum แต่ Biceps anchor ยังแน่น, **Type IV** = Bucket-handle tear ฉีกลามเข้าสู่ **Long head of biceps tendon**",
+      "**Imaging ที่ดีที่สุด — MR Arthrography / MRA (ภาพที่ 2)**: Plain X-ray มักปกติ และ Standard MRI อาจพลาดได้ — **MRA (ฉีด Gadolinium เข้าข้อไหล่)** เป็น Gold standard เห็นสารทึบรังสี (High signal) แทรกโค้งไปทางด้านบน/ด้านหลังใต้ Superior labrum (ต้องระวังแยกจาก Normal variant เช่น Sublabral recess ที่ชี้เข้า Medial ตามผิวกระดูก)",
+      "**Adhesive Capsulitis vs Calcific Tendinitis (ภาพที่ 3)**: **Adhesive capsulitis (Frozen shoulder)** วินิจฉัยจากคลินิก (Loss of **both Active & Passive ROM** โดยเฉพาะ External rotation) ส่ง X-ray เพื่อ Rule out OA/Dislocation (X-ray ปกติ! ดำเนินโรค 3 ระยะ: Freezing 2–9 เดือน -> Frozen 4–12 เดือน -> Thawing 5–26 เดือน; ผ่าตัด Arthroscopic capsular release เมื่อไม่ดีขึ้นหลัง PT > 6–12 เดือน); ส่วน **Calcific tendinitis** เห็นก้อน **Well-defined amorphous calcification** เหนือ Greater tuberosity (Supraspinatus footprint) บน Shoulder AP/Internal-External rotation view!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper/-Shoulder.pdf (p.58–59 SLAP Classification, p.72 MRA, p.97 Calcific Tendinitis, p.103 Adhesive Capsulitis)"
+  },
+  {
+    "id": "ortho-proximal-humerus-fracture-neer-4part-xray",
+    "ward": "ORTHO",
+    "modality": "Shoulder Trauma Series (AP + Transcapular Y-View), Neer 4-Part Classification & Surgical Cutoffs (2 Views)",
+    "diagnosis": "Proximal Humerus Fracture — Neer 4-Part Classification & Operative Indications",
+    "image": "/radiology/ortho-proximal-humerus-neer-4part-classification.webp",
+    "images": [
+      {
+        "view": "Proximal Humerus Fracture — Neer 4-Part Anatomy (Humeral Head, Greater Tuberosity, Lesser Tuberosity, Shaft) & Displacement Diagram",
+        "src": "/radiology/ortho-proximal-humerus-neer-4part-classification.webp"
+      },
+      {
+        "view": "Imaging Views (Shoulder AP, Transcapular Y-View, CT) & Absolute vs Relative Surgical Indications (Displacement > 5 mm or Angulation > 45°)",
+        "src": "/radiology/ortho-proximal-humerus-views-surgical-indications.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views ที่ต้องส่ง (ภาพที่ 2)**: **Shoulder Trauma Series = True AP (Grashey) + Transcapular Y-view ± Axillary view** (ห้ามดูแค่ท่าเดียวเพราะจะพลาด Posterior dislocation!); ส่ง **CT Shoulder with 3D reconstruction** เมื่อหักหลายชิ้น (3-part/4-part), Head-splitting หรือสงสัย Intra-articular extension และต้องตรวจ **Axillary nerve** (ความรู้สึก Regimental badge area + Deltoid contraction) ทุกเคส!",
+      "**Neer 4-Part Classification & Cutoff การนับ 'Part' (ภาพที่ 1)**: แบ่งชิ้นส่วนกายวิภาคเป็น 4 ชิ้น ได้แก่ **Humeral head (Anatomical neck), Greater tuberosity, Lesser tuberosity และ Humeral shaft (Surgical neck)** — จะนับเป็น **Displaced part** ก็ต่อเมื่อมีการเคลื่อนที่ **`> 1 cm` หรือทำมุม `> 45°`** (ยกเว้น **Greater tuberosity** ที่ใช้เกณฑ์เข้มงวดกว่าคือเคลื่อนที่ **`> 5 mm`** เพราะจะชน Acromion ทำให้เกิด Subacromial impingement และขยับไหล่ไม่ได้!)",
+      "**ข้อบ่งชี้ผ่าตัด (ภาพที่ 2 — ORIF Locking Plate / Hemiarthroplasty / Reverse Total Shoulder Arthroplasty)**: (1) **Absolute indications**: Open fracture, Vascular/Axillary artery injury, Associated nerve injury, **Fracture-dislocation**, **Head-splitting fracture**, Pathologic fracture; (2) **Relative indications**: **Greater tuberosity displacement `> 5 mm`** หรือ **Angulation `> 45°`**, High-demand patient, **Severe varus with medial hinge/calcar instability** (ส่วน 1-part/Minimally displaced ในผู้สูงอายุ ~80% รักษาแบบ Non-operative ด้วย Arm sling + Early pendulum exercise!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (p.8 Neer 4-Part, p.9 Views & Surgical Indications)"
+  },
+  {
+    "id": "ortho-radial-head-fracture-mason-essex-lopresti-xray",
+    "ward": "ORTHO",
+    "modality": "Elbow X-ray (AP + Lateral + Greenspan View), Modified Mason Classification & Essex-Lopresti Diagram (2 Views)",
+    "diagnosis": "Radial Head & Neck Fracture — Modified Mason Classification, Greenspan View & Essex-Lopresti Injury",
+    "image": "/radiology/ortho-radial-head-fracture-greenspan-mason-classification.webp",
+    "images": [
+      {
+        "view": "Radial Head & Neck Fracture — Greenspan (Radiocapitellar) View, Modified Mason Types I–IV Classification & Treatment Thresholds",
+        "src": "/radiology/ortho-radial-head-fracture-greenspan-mason-classification.webp"
+      },
+      {
+        "view": "Essex-Lopresti Injury — Comminuted Radial Head Fracture + Interosseous Membrane (IOM) Tear + Distal Radioulnar Joint (DRUJ) Dislocation",
+        "src": "/radiology/ortho-essex-lopresti-radial-head-iom-druj-injury.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views ที่ต้องส่ง (ภาพที่ 1)**: **Elbow AP + True Lateral + Greenspan view (Radiocapitellar oblique — เอียงหลอด X-ray 45° ไปทางศีรษะ)** เพื่อเปิดช่องข้อ Radiocapitellar ไม่ให้ Ulna บัง Radial head! หากสงสัย **Essex-Lopresti** (กดเจ็บที่ข้อมือ/DRUJ หรือปวดตลอดปลายแขน) **ต้องส่ง Wrist PA + Lateral เสมอ!** และดู **Posterior fat pad sign** บน Lateral elbow ที่บ่งบอก Occult radial head fracture",
+      "**Modified Mason Classification & ข้อบ่งชี้ผ่าตัด (ภาพที่ 1)**: **Type I** = Nondisplaced หรือเคลื่อนที่ **`< 2 mm`** และไม่มี Mechanical block -> รักษา Non-operative (Sling + Early ROM ภายใน 1 สัปดาห์); **Type II** = Displaced **`>= 2 mm`** หรือทำมุม **`> 30°`** หรือมี **Mechanical block to forearm pronation/supination** (ทดสอบหลังฉีด Lidocaine เข้าข้อ!) -> **ORIF (Headless compression screw / Mini-plate)**; **Type III** = Comminuted & displaced (> 3 fragments, ไม่สามารถซ่อมได้) -> **Radial head arthroplasty** (ห้ามตัด Radial head ทิ้งเฉยๆ หากมี MCL หรือ Essex-Lopresti!); **Type IV** = Radial head fx ร่วมกับ **Elbow dislocation**",
+      "**Essex-Lopresti Triad — ห้ามพลาด! (ภาพที่ 2)**: ประกอบด้วย (1) **Radial head fracture** + (2) **Interosseous membrane (IOM) rupture** + (3) **DRUJ dislocation** (Radial head รับแรง ~60% ของข้อศอก เมื่อแตกและ IOM ฉีก กระดูก Radius จะเลื่อนขึ้นด้านบน [Proximal migration] ทำให้เกิด Ulnar impaction ที่ข้อมือเรื้อรัง!) — **ต้องตรึง Radial head (ORIF หรือ Prosthesis) + Reduce & Pin DRUJ ห้ามทำ Radial head excision เด็ดขาด!**"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (p.22 Essex-Lopresti, p.23–24 Greenspan View & Mason Classification)"
+  },
+  {
+    "id": "ortho-metacarpal-boxers-fracture-angulation-cutoffs",
+    "ward": "ORTHO",
+    "modality": "Hand X-ray (PA + Oblique + True Lateral), Rotational Scissoring Exam & Acceptable Angulation Cutoffs (2 Views)",
+    "diagnosis": "Metacarpal (Boxer’s) Fracture & Mallet Finger — Acceptable Angulation Cutoffs & Doyle Classification",
+    "image": "/radiology/ortho-metacarpal-fracture-rotational-scissoring-exam.webp",
+    "images": [
+      {
+        "view": "Metacarpal Fracture Clinical Red Flag — Finger Flexion Scissoring / Malrotation Assessment (Zero Tolerance for Rotational Deformity!)",
+        "src": "/radiology/ortho-metacarpal-fracture-rotational-scissoring-exam.webp"
+      },
+      {
+        "view": "Metacarpal Acceptable Shaft/Neck Angulation & Shortening Cutoffs (Index/Long/Ring/Little Finger) + Mallet Finger Doyle Types I–IV",
+        "src": "/radiology/ortho-metacarpal-acceptable-angulation-mallet-doyle-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views ที่ต้องส่ง**: **Hand 3 Views = PA + Oblique + True Lateral** (วัดมุม Apex-dorsal angulation บน **True Lateral** หรือ Oblique 30°); **ข้อห้ามเด็ดขาด (ภาพที่ 1)**: ต้องตรวจ **Rotational deformity (Scissoring)** โดยให้ผู้ป่วยงอนิ้วเข้าหา Scaphoid tubercle — **Rotational malalignment ยอมรับได้ `0°` เท่านั้น!** (แม้หมุนเพียง 5° ปลายนิ้วจะไขว้ทับกัน ~1.5 cm -> **ข้อบ่งชี้ผ่าตัด CRPP/ORIF ทันที!**)",
+      "**Metacarpal Acceptable Angulation & Shortening Cutoffs (ภาพที่ 2 ซ้าย — ไล่ตามความคล่องตัวของ CMC joint!)**: (1) **Metacarpal Neck (Boxer's fx)**: Index & Long (`2nd–3rd`) ยอมรับได้ **`<= 10–15°`**, Ring (`4th`) **`<= 30–40°`**, Little (`5th`) **`<= 40–70°`** (บางตำราใช้ 40–50° หากไม่มี Pseudoclawing); (2) **Metacarpal Shaft**: Index & Long **`<= 10–20°`**, Ring **`<= 30°`**, Little **`<= 40°`**; (3) **Shortening**: ต้อง **`<= 2–5 mm`** (หากเกินเกณฑ์ มี Scissoring, Open fx หรือ Intra-articular step-off > 1–2 mm -> ผ่าตัด K-wire / Plate!)",
+      "**Mallet Finger — Doyle Classification & Surgical Cutoffs (ภาพที่ 2 ขวา — ส่ง True Lateral DIP!)**: **Type I** = Closed tendon rupture ± Small dorsal avulsion (รักษาด้วย **Extension splint ตลอด 24 ชม. นาน 6–8 สัปดาห์** ห้ามงอ DIP แม้แต่วินาทีเดียว!), **Type II** = Open laceration, **Type III** = Open with skin/tendon loss, **Type IV** = Bony Mallet (`IV-A` Physeal injury ในเด็ก, `IV-B` ผิวข้อแตก **20–50%**, `IV-C` ผิวข้อแตก **`> 50%`** หรือมี **Volar subluxation ของ Distal phalanx** -> ข้อบ่งชี้ผ่าตัด **Extension-block K-wire / Ishiguro**!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper Extremities for student BAH 2026 yr5.pdf (p.46 Scissoring Exam, p.47 Acceptable Angulation Cutoffs, p.54 Doyle Mallet Classification)"
+  },
+  {
+    "id": "neonate-sga-iugr-fenton-ponderal-index-idm",
+    "ward": "NEONATE",
+    "modality": "Fenton Growth Curve, Ponderal Index (PI) Formula & IDM Cardiac Echocardiography Findings (2 Views)",
+    "diagnosis": "SGA / IUGR (Symmetrical vs Asymmetrical) & Infant of Diabetic Mother (IDM) — Ponderal Index & Cardiac Screening",
+    "image": "/radiology/neonate-sga-iugr-symmetrical-vs-asymmetrical-ponderal-index.webp",
+    "images": [
+      {
+        "view": "Symmetrical vs Asymmetrical SGA/IUGR on Fenton Growth Curves — BW/HC Percentile Cutoffs (< P10) & Ponderal Index Formula (PI < 2 vs 2–2.5)",
+        "src": "/radiology/neonate-sga-iugr-symmetrical-vs-asymmetrical-ponderal-index.webp"
+      },
+      {
+        "view": "Infant of Diabetic Mother (IDM) — Asymmetric Septal Hypertrophy (HOCM) & Conotruncal CHD (TGA, VSD, Truncus Arteriosus)",
+        "src": "/radiology/neonate-idm-hypertrophic-cardiomyopathy-conotruncal-chd.webp"
+      }
+    ],
+    "findings": [
+      "**Symmetrical vs Asymmetrical SGA/IUGR Cutoffs (ภาพที่ 1)**: วินิจฉัย **SGA** เมื่อ Birth Weight **`< 10th percentile (P10)`** บน Fenton/WHO growth chart; คำนวณ **Ponderal Index (`PI = [Wt (g) × 100] / [Lt (cm)]³`)**: (1) **Symmetrical IUGR** (`BW < P10` และ `HC < P10`, **`PI = 2.0–2.5` [Proportionate]**) เกิดเร็วตั้งแต่ไตรมาส 1–2 -> สงสัย **TORCH infection, Chromosomal anomaly (Trisomy 13/18/21), Genetic syndrome**; (2) **Asymmetrical IUGR** (`BW < P10` แต่ `HC > P10` [Head-sparing effect!], **`PI < 2.0` [Disproportionate]**) เกิดช้าในไตรมาส 3 -> สงสัย **Placental insufficiency / Preeclampsia / Maternal HTN**",
+      "**Imaging Workup ที่ต้องพิจารณาใน SGA/IUGR**: หากเป็น Symmetrical IUGR ร่วมกับ Microcephaly/Hepatosplenomegaly -> ส่ง **Cranial Ultrasound (CUS)** หา **Periventricular calcification (CMV)** หรือ Ventriculomegaly; และเฝ้าระวัง **Hypoglycemia (DTX), Polycythemia (Hct > 65%), Hypothermia**",
+      "**Infant of Diabetic Mother (IDM) — Cardiac & CXR/Echo Findings (ภาพที่ 2)**: (1) **Asymmetric Septal Hypertrophy / Hypertrophic Cardiomyopathy (HOCM)** พบได้ถึง **~30%** (คล้าย Cardiomegaly บน CXR; ยืนยันด้วย **Echocardiogram** เห็น Interventricular septum หนาตัวและอาจมี LVOT obstruction — **ข้อควรระวัง: ห้ามให้ Digoxin/Inotropes!** ให้ IV fluid + Beta-blocker และมักยุบเองใน 6–12 เดือน), (2) **Congenital Heart Disease (3–5 เท่าของปกติ)**: โดยเฉพาะ **Transposition of the Great Arteries (TGA), VSD, Truncus arteriosus, CoA** — ส่ง CXR + Echo ทุกรายที่มี Murmur, Cyanosis หรือ Tachypnea!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-High risk NB 68.pdf (p.36 Symmetrical vs Asymmetrical SGA & PI, p.48 IDM Cardiac Manifestations)"
+  },
+  {
+    "id": "neonate-brachial-plexus-palsy-erbs-klumpke-diagram",
+    "ward": "NEONATE",
+    "modality": "Neonatal Birth Trauma Anatomical Diagrams — Brachial Plexus (Erb’s vs Klumpke’s) & Skull Fracture Hemorrhage (2 Views)",
+    "diagnosis": "Neonatal Birth Trauma — Brachial Plexus Palsy (Erb’s C5–C6 / Klumpke’s C8–T1) & Skull Fracture",
+    "image": "/radiology/neonate-brachial-plexus-palsy-erbs-c5c6-klumpke-c8t1.webp",
+    "images": [
+      {
+        "view": "Neonatal Brachial Plexus Palsy — Erb-Duchenne Palsy (C5–C6 Waiter's Tip ± Phrenic C4) vs Klumpke Palsy (C8–T1 Claw Hand ± Horner Syndrome)",
+        "src": "/radiology/neonate-brachial-plexus-palsy-erbs-c5c6-klumpke-c8t1.webp"
+      },
+      {
+        "view": "Neonatal Skull Fracture & Intracranial Birth Hemorrhage — Linear vs Depressed (Ping-Pong) vs Occipital Osteodiastasis / Basal Fracture",
+        "src": "/radiology/neonate-base-of-skull-birth-fracture-hemorrhage-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Erb-Duchenne vs Klumpke Brachial Plexus Palsy (ภาพที่ 1)**: (1) **Erb’s Palsy (`C5–C6`, พบบ่อยที่สุด ~90%)**: แขน **Adduction + Internal rotation, ข้อศอกเหยียด, Forearm pronation, ข้อมืองอ ('Waiter’s tip' position)**, **Moro reflex หายข้างที่เป็น แต่ Grasp reflex ปกติ!** — **ต้องส่ง CXR เสมอ** เพื่อตรวจ **Clavicle/Humerus fracture** และ **Diaphragmatic paralysis (Elevated hemidiaphragm)** หากบาดเจ็บลามถึง **C4 (Phrenic nerve)**!; (2) **Klumpke’s Palsy (`C8–T1`, < 2%)**: อ่อนแรงกล้ามเนื้อมือ (**Claw hand**), **Grasp reflex หาย**, หากลามถึง T1 sympathetic chain จะพบ **Horner syndrome** (Ptosis, Miosis, Anhidrosis)",
+      "**Imaging ใน Neonatal Birth Trauma — Skull Fracture (ภาพที่ 2)**: (1) **Linear skull fracture** (พบบ่อยสุดที่ Parietal bone): มักไม่ยุบและหายเองใน 3–6 เดือน แต่ต้องเฝ้าระวัง **Growing skull fracture (Leptomeningeal cyst)** หากเยื่อหุ้มสมองฉีก, (2) **Depressed ('Ping-Pong') fracture**: เห็นกะโหลกบุ๋มเข้าด้านในโดยไม่มีรอยแตกทะลุ — ส่ง **CT Brain** เมื่อมี Neurologic deficit, ชัก หรือสงสัย EDH/SDH ร่วมด้วย, (3) **Basal / Occipital osteodiastasis** (สัมพันธ์กับ Breech/Forceps delivery): เสี่ยง **Posterior fossa hemorrhage** สูงมาก -> ส่ง **Emergency CT Brain**!",
+      "**เกณฑ์ส่งต่อและติดตาม (Brachial Plexus Palsy)**: ส่วนใหญ่เป็น Neuropraxia ฟื้นตัวได้เอง 80–90% ภายใน 3–6 เดือน; เริ่ม **Gentle passive ROM หลังอายุ 7–10 วัน** (หลังพ้นระยะ Neuritis); **เกณฑ์ส่งต่อ Orthopedic/Microsurgery**: หาก **Biceps function (การงอศอก) ยังไม่ฟื้นตัวเมื่ออายุ 3–6 เดือน** -> พิจารณา **MRI Brachial plexus** เพื่อประเมิน Nerve root avulsion และวางแผน Nerve grafting!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-High risk NB 68.pdf (p.57 Erb's & Klumpke's Palsy, p.68 Neonatal Skull Fracture & Hemorrhage)"
+  },
+  {
+    "id": "med-sinus-node-dysfunction-bradycardia-arrest-ekg",
+    "ward": "MED",
+    "modality": "12-Lead / Rhythm Strip EKG — Sinus Bradycardia, Sinus Arrest (> 3 s Pause) & Sinus Arrhythmia (3 Views)",
+    "diagnosis": "Sinus Node Dysfunction & Sinus Rhythms — Sinus Bradycardia, Sinus Arrest/Pause & Sinus Arrhythmia",
+    "image": "/radiology/med-ekg-sinus-bradycardia-strip.webp",
+    "images": [
+      {
+        "view": "Sinus Bradycardia Rhythm Strip — Regular Narrow-Complex Rhythm < 60 bpm with Upright P Wave Preceding Every QRS",
+        "src": "/radiology/med-ekg-sinus-bradycardia-strip.webp"
+      },
+      {
+        "view": "Sinus Arrest / Sinus Pause (> 3.0 Seconds) — Prolonged Isoelectric Pause Whose R–R Interval Is NOT a Multiple of Baseline P–P!",
+        "src": "/radiology/med-ekg-sinus-arrest-pause-3sec-strip.webp"
+      },
+      {
+        "view": "Respiratory Sinus Arrhythmia — Normal P-Wave Morphology & Constant PR Interval with Cyclic P–P Variation > 0.12 s (Benign Vagotonic Variant)",
+        "src": "/radiology/med-ekg-sinus-arrhythmia-respiratory-strip.webp"
+      }
+    ],
+    "findings": [
+      "**Sinus Bradycardia (ภาพที่ 1)**: Rate **`< 60 bpm`** (Symptomatic มัก `< 50 bpm`), Regular rhythm, มี Upright P wave ใน Lead I/II/aVF นำหน้าทุก QRS (1:1 conduction), PR interval คงที่ `0.12–0.20 s` — แยก Physiologic (นักกีฬา/ขณะหลับ) ออกจาก Pathologic (Inferior MI, Beta-blocker/CCB/Digoxin toxicity, Hypothyroidism, Hyperkalemia, Increased ICP); **ACLS Symptomatic Bradycardia**: **Atropine `1 mg IV` q3–5 min (Max `3 mg`)** -> หากไม่ตอบสนองเริ่ม **Transcutaneous pacing** หรือ Dopamine/Epinephrine infusion!",
+      "**Sinus Arrest / Sinus Pause Cutoff (ภาพที่ 2)**: SA node หยุดสร้างสัญญาณชั่วคราว เกิด **Isoelectric pause ที่ระยะ P–P ใหม่ 'ไม่เป็นพหุคูณ (Not a multiple)' ของ P–P เดิม** (ต่างจาก SA Exit Block Type II ที่ Pause = `2×` ของ P–P เดิมพอดี!) — **Red Flag Cutoff**: **Pause `> 3.0 วินาที` ขณะตื่น** หรือมีอาการ Syncope/Presyncope สัมพันธ์กับ Pause = **Sick Sinus Syndrome (SND)** (ข้อบ่งชี้ใส่ **Permanent Pacemaker / PPM** เมื่อตัด Reversible causes แล้ว!)",
+      "**Respiratory Sinus Arrhythmia (ภาพที่ 3)**: P wave รูปร่างเหมือนกันทุกตัวและ PR interval คงที่ แต่ระยะ **P–P interval ยาว-สั้นสลับกัน `> 0.12 วินาที` (หรือ `> 10%`)** ตามจังหวะหายใจ (เร็วขึ้นตอนหายใจเข้า ช้าลงตอนหายใจออก) — เป็น **Normal benign finding** พบบ่อยในเด็กและวัยรุ่น **ไม่ต้องรักษา!**"
+    ],
+    "source_note": "Y4/MED/Lecture/EKG Y4.pdf (p.60 Sinus Bradycardia, p.70 Sinus Arrhythmia, p.74 Sinus Arrest/Pause)"
+  },
+  {
+    "id": "med-ventricular-ectopy-pvc-idioventricular-torsades-ekg",
+    "ward": "MED",
+    "modality": "12-Lead / Rhythm Strip EKG — PVCs, Idioventricular Escape Rhythm, Torsades de Pointes & Asystole (3 Views)",
+    "diagnosis": "Ventricular Arrhythmias — Premature Ventricular Contractions (PVC), Idioventricular Rhythm, Torsades de Pointes & Asystole",
+    "image": "/radiology/med-ekg-premature-ventricular-contractions-pvc-strip.webp",
+    "images": [
+      {
+        "view": "Premature Ventricular Contractions (PVCs) — Early Wide Bizarre QRS (>= 120 ms) Without Preceding P Wave, Discordant T Wave & Full Compensatory Pause",
+        "src": "/radiology/med-ekg-premature-ventricular-contractions-pvc-strip.webp"
+      },
+      {
+        "view": "Idioventricular Escape Rhythm — Slow Regular Wide-Complex Rhythm (20–40 bpm) Without Sinus P Waves (Do NOT Give Antiarrhythmics!)",
+        "src": "/radiology/med-ekg-idioventricular-escape-rhythm-strip.webp"
+      },
+      {
+        "view": "Torsades de Pointes (Polymorphic VT Twisting Around Baseline with Prolonged QTc > 500 ms) vs Ventricular Asystole (Flatline — Verify in >= 2 Leads!)",
+        "src": "/radiology/med-ekg-torsades-de-pointes-vs-asystole-strips.webp"
+      }
+    ],
+    "findings": [
+      "**Premature Ventricular Contractions / PVCs (ภาพที่ 1)**: เกิดก่อนจังหวะปกติ (Premature), **Wide bizarre QRS (`>= 120 ms` / `>= 3 ช่องเล็ก`)**, ไม่มี P wave นำหน้า, ST–T ชี้ทิศตรงข้าม QRS (Discordant), และตามด้วย **Full compensatory pause** — **High-Risk PVC Patterns**: Frequent (`> 6/min` หรือ Burden `> 10–15%` เสี่ยง PVC-induced cardiomyopathy), Multifocal, **Couplets / Triplets (NSVT >= 3 beats)**, หรือ **R-on-T phenomenon** (เสี่ยงกระตุ้น VF/TdP! ต้องตรวจ K+/Mg2+ และ Ischemia ทันที!)",
+      "**Idioventricular Escape Rhythm (ภาพที่ 2)**: Ventricular pacemaker ทำงานเป็นตัวสำรอง Rate **`20–40 bpm`** (หาก **`40–100 bpm` = Accelerated Idioventricular Rhythm / AIVR** พบบ่อยเป็น Reperfusion arrhythmia หลังเปิดหลอดเลือดใน STEMI!), QRS กว้าง `>= 120 ms` — **ข้อห้ามสำคัญทางคลินิก**: **ห้ามให้ Lidocaine หรือ Amiodarone กด Escape rhythm เด็ดขาด** เพราะจะทำให้ผู้ป่วยกลายเป็น Asystole! ให้รักษาสาเหตุ / Atropine / Pacing แทน",
+      "**Torsades de Pointes (TdP) vs Asystole (ภาพที่ 3)**: (1) **TdP**: Polymorphic VT ที่แกน QRS บิดหมุนรอบ Isoelectric line ('Twisting of the points') บนพื้นฐานของ **Long QT (`QTc > 480–500 ms`, Hypokalemia/Hypomagnesemia/Drugs)** -> **Drug of Choice = `MgSO4 2 g IV` over 1–2 min** (หาก Unstable/Pulseless -> **Immediate Defibrillation!** และหยุดยาที่ยืด QT + Overdrive pacing/Isoproterenol); (2) **Asystole (Non-shockable!)**: เส้นเรียบไม่มี QRS -> **ตรวจเช็กสาย Lead + เพิ่ม Gain + ดูอย่างน้อย 2 Leads (แยกจาก Fine VF!)** -> **High-quality CPR + Epinephrine `1 mg IV` q3–5 min + แก้ H's & T's!**"
+    ],
+    "source_note": "Y4/MED/Lecture/EKG Y4.pdf (p.110 PVCs, p.116 Idioventricular Rhythm, p.146 Asystole, p.168 Torsades de Pointes)"
   }
 ]

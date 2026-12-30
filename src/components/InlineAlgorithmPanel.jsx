@@ -2,6 +2,7 @@ import { AlertTriangle, Sparkles } from 'lucide-react';
 import algorithmsData from '../data/clinicalAlgorithms.json';
 import CopdAlgorithmView from './CopdAlgorithmView';
 import AsthmaAlgorithmView from './AsthmaAlgorithmView';
+import KawasakiAlgorithmView from './KawasakiAlgorithmView';
 import { getCpgAgeInfo } from '../utils/clinicalUtils';
 
 export default function InlineAlgorithmPanel({ disease, section }) {
@@ -9,8 +10,8 @@ export default function InlineAlgorithmPanel({ disease, section }) {
   if (!activeData) return null;
 
   const ageInfo = getCpgAgeInfo(activeData.verified_date);
-  const highlights = disease === 'copd' ? activeData.highlights_2027 : activeData.highlights_2026;
-  const initialSection = section || (disease === 'copd' ? 'exacerbation' : 'exacerbation');
+  const highlights = activeData.highlights_2027 || activeData.highlights_2026 || activeData.highlights_2024 || [];
+  const initialSection = section || (disease === 'kawasaki' ? 'pathway' : 'exacerbation');
 
   return (
     <div className="space-y-4">
@@ -50,6 +51,8 @@ export default function InlineAlgorithmPanel({ disease, section }) {
 
       {disease === 'copd' ? (
         <CopdAlgorithmView key={`copd-${initialSection}`} data={algorithmsData.copd} initialSection={initialSection} />
+      ) : disease === 'kawasaki' ? (
+        <KawasakiAlgorithmView key={`kawasaki-${initialSection}`} data={algorithmsData.kawasaki} initialSection={initialSection} />
       ) : (
         <AsthmaAlgorithmView key={`asthma-${initialSection}`} data={algorithmsData.asthma} initialSection={initialSection} />
       )}

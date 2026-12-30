@@ -6549,25 +6549,42 @@
   {
     "id": "ped-kawasaki-disease-coronary-aneurysm-aha-2024",
     "ward": "PED",
-    "modality": "Echocardiography Z-Score Algorithm & Coronary Aneurysm Classification (2 Views — 2024 AHA)",
+    "modality": "AHA 2024 Diagnostic Criteria, Complete vs Incomplete KD Algorithm & Coronary Aneurysm Z-Score Atlas (6 Views)",
     "diagnosis": "Kawasaki Disease (2024 AHA) — Incomplete KD Algorithm & Coronary Artery Aneurysm Z-Score Cutoffs",
-    "image": "/radiology/ped-kawasaki-aha-2024-echo-algorithm.webp",
+    "image": "/radiology/ped-kawasaki-aha-2024-clean-algorithm.webp",
     "images": [
       {
-        "view": "2024 AHA Kawasaki Disease Evaluation & Management Algorithm (Complete vs Incomplete KD & Echo Z-Score)",
-        "src": "/radiology/ped-kawasaki-aha-2024-echo-algorithm.webp"
+        "view": "AHA 2024 Figure 1 — Complete vs Incomplete Kawasaki Disease Evaluation & Management Algorithm (Clean Official Chart)",
+        "src": "/radiology/ped-kawasaki-aha-2024-clean-algorithm.webp"
       },
       {
-        "view": "Coronary Artery Aneurysm Morphology — Saccular vs Fusiform vs Giant/Ruptured Aneurysm",
+        "view": "Complete Kawasaki Disease Criteria (Box C) & 5 Principal Clinical Features (Rash, Conjunctivitis, Oral Changes, Extremity Erythema, Cervical Node >= 1.5 cm)",
+        "src": "/radiology/ped-kawasaki-complete-kd-criteria-diagram.webp"
+      },
+      {
+        "view": "Suspected Incomplete (Atypical) KD Diagnostic Criteria (Box D) & Stepwise Lab/Echo Evaluation Flowchart (CRP >= 3 / ESR >= 40 -> >= 3 Labs or Echo+)",
+        "src": "/radiology/ped-kawasaki-incomplete-kd-evaluation-algorithm.webp"
+      },
+      {
+        "view": "AHA 2024 Figure 2 — Evolving Coronary Artery Aneurysm Antithrombotic Management by Z-Score (Small 2.5–<5 ASA | Medium 5–<10 DAPT | Giant >= 10 / >= 8 mm Anticoag)",
+        "src": "/radiology/ped-kawasaki-aha-2024-aneurysm-zscore-antithrombotic.webp"
+      },
+      {
+        "view": "Coronary Artery Aneurysm Morphology — Saccular vs Fusiform vs Ruptured Aneurysm",
         "src": "/radiology/ped-kawasaki-coronary-aneurysm-types.webp"
+      },
+      {
+        "view": "Annotated AHA 2024 KD Workup & Clinical Lecture Notes (Lab Panel, High-Risk & Live Vaccine Delay 11 Months)",
+        "src": "/radiology/ped-kawasaki-aha-2024-echo-algorithm.webp"
       }
     ],
     "findings": [
-      "**2024 AHA Complete vs Incomplete KD & Echo Z-Score Cutoffs (ภาพที่ 1 — Circulation 2024)**: ไข้ `>= 4–5 วัน` + `>= 4/5` อาการหลัก (CRASH & Burn); หากเป็น **Incomplete KD** (`2–3 ข้อ` หรือทารกไข้ไม่ทราบสาเหตุ `>= 7 วัน`) + `CRP >= 3 mg/dL` หรือ `ESR >= 40 mm/h` ให้ดู Lab เสริม `>= 3 ข้อ` หรือ **Echocardiogram ผิดปกติ (`Z-score LAD หรือ RCA >= 2.5`!)**",
-      "**Coronary Aneurysm Severity & Antithrombotic Cutoffs (ภาพที่ 2)**: การให้ **IVIG 2 g/kg ภายใน 10 วันแรก** ลดความเสี่ยง Coronary aneurysm จาก **25% เหลือ 4–5%**; **Small aneurysm (`Z 2.5 to < 5`)** -> Low-dose Aspirin | **Medium (`Z 5 to < 10`, `< 8 mm`)** -> Aspirin + Clopidogrel | **Giant Aneurysm (`Z >= 10` หรือ `>= 8 mm`!)** -> **Systemic Anticoagulation (Warfarin / LMWH / DOAC) + Aspirin** เพื่อป้องกัน Coronary thrombosis / MI!",
-      "**Follow-Up & Vaccination Pearl**: ทำ Serial Echo ที่ Baseline, 1–2 สัปดาห์ และ 4–6 สัปดาห์ (รวม Advanced coronary CTA/MRI หากมี Aneurysm); **ต้องเลื่อนวัคซีนเชื้อเป็น (MMR, Varicella) ออกไป 11 เดือนหลังได้รับ IVIG!**"
+      "**Complete KD Criteria (AHA 2024 Box C — ภาพที่ 1–2)**: ไข้ `>= 4 วัน` (วันที่เริ่มไข้ = Day 1; ตำราเดิมใช้ >= 5 วัน แต่ AHA 2024 ให้วินิจฉัยได้ตั้งแต่ Day 4 หากครบเกณฑ์!) + อาการหลัก **`>= 4/5` ข้อ** (ไม่จำเป็นต้องเกิดพร้อมกัน!): (1) Polymorphous rash, (2) Bilateral bulbar conjunctival injection ไม่มีขี้ตา, (3) Oral changes (ริมฝีปากแดงแตก / Strawberry tongue / คอแดง), (4) Palmar/plantar erythema & swelling (ลอกปลายนิ้วในระยะ Subacute), (5) Cervical lymphadenopathy `>= 1.5 cm` (มักข้างเดียว)",
+      "**Incomplete (Atypical) KD Pathway (AHA 2024 Box D — ภาพที่ 3)**: ไข้ไม่ทราบสาเหตุนาน `>= 5 วัน` + อาการหลัก **`2–3 ข้อ`** (หรือทารกอายุ `<= 6 เดือน` ไข้ไม่ทราบสาเหตุ **`>= 7 วัน`**!) -> ตรวจ **`CRP >= 3.0 mg/dL` และ/หรือ `ESR >= 40 mm/hr`** -> หากผ่านเกณฑ์ ให้ดู **(A) Supplemental Lab `>= 3/6` ข้อ**: Anemia for age, Platelets `>= 450,000` (หลัง Day 7), Albumin `<= 3.0 g/dL`, Elevated ALT, WBC `>= 15,000/mm³`, Urine WBC `>= 10/hpf` (Sterile pyuria) **หรือ (B) Positive Echo** (`Z-score LAD/RCA >= 2.5` หรือพบ `>= 3` suggestive Echo features: LV dysfunction, MR, Pericardial effusion, Z-score 2–2.5) -> **รักษาด้วย IVIG + ASA ทันที!**",
+      "**High-Risk Intensification & Coronary Aneurysm Z-Score Cutoffs (AHA 2024 Fig. 2 — ภาพที่ 4–5)**: High-Risk (`อายุ <= 6 เดือน`, `Z-score >= 2.5`, `KDSS`, `KD-MAS`) -> **IVIG 2 g/kg + IV Methylprednisolone**; แนวทาง Antithrombotic ตาม Z-score: **Small (`Z 2.5 to < 5`)** -> Low-dose ASA | **Medium (`Z 5 to < 10`, `< 8 mm`)** -> **DAPT (ASA + Clopidogrel)** | **Large/Giant (`Z >= 10` หรือ `>= 8 mm`!)** -> **DAPT + Systemic Anticoagulation (Warfarin / LMWH / DOAC)** ± Beta-blocker!",
+      "**Serial Echo & Live Vaccine Rule (ภาพที่ 6)**: นัด Echo ที่ Baseline, 1–2 สัปดาห์ และ 4–6 สัปดาห์ (Giant aneurysm: Echo ทุกสัปดาห์ใน 45 วันแรก + สอนอาการ MI & CPR); **ห้ามฉีดวัคซีนเชื้อเป็น (MMR, Varicella) นาน 11 เดือนหลังได้รับ IVIG!**"
     ],
-    "source_note": "Y5/TheHeart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (AHA Scientific Statement, Circulation 2024; p.8, 13–15, 18, 23–25)"
+    "source_note": "Y5/The Heart/PED CVS/-ped acquired heart dz june อ.รัฐวัลลภ.pdf (AHA Scientific Statement, Circulation 2024; p.8, 13–15, 18, 22–24)"
   },
   {
     "id": "ped-cardiac-tamponade-pulsus-paradoxus-hemodynamics",

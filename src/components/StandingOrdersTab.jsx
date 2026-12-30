@@ -8,11 +8,18 @@ import OpenFractureHelper from './OpenFractureHelper';
 import NeonateFeedGirHelper from './NeonateFeedGirHelper';
 import AclsAlgorithmPanel, { ACLS_PROTOCOL_IDS } from './AclsAlgorithmPanel';
 import InlineAlgorithmPanel from './InlineAlgorithmPanel';
+import StandingOrderDiagnosticGallery from './StandingOrderDiagnosticGallery';
 import StandingOrderChecklistGrid, { CATEGORY_META } from './StandingOrderChecklistGrid';
 import { ALL_PROTOCOLS, DEFAULT_PROTOCOL_ID, SETTING_TABS, PILL_ACTIVE_CLS } from '../utils/standingOrdersCatalog';
 import { classifyOrderSchedule, getOrderItemText } from '../utils/orderScheduleClassifier';
 import { formatStandingOrderDraft, copyToClipboard } from '../utils/formatters';
 import { checkAllergyConflict, normalizeAllergies, calculateCaseCrCl, evaluateCaseRenalAlert, resolveProtocolForOnset } from '../utils/clinicalUtils';
+
+const ALGO_META = {
+  copd: { tag: 'GOLD 2027', label: 'COPD Algorithm (GOLD 2027)', on: 'bg-teal-600 text-white shadow-2xs', off: 'text-teal-700 hover:bg-teal-50' },
+  asthma: { tag: 'GINA 2026', label: 'Asthma Algorithm (GINA 2026)', on: 'bg-indigo-600 text-white shadow-2xs', off: 'text-indigo-700 hover:bg-indigo-50' },
+  kawasaki: { tag: 'AHA 2024', label: 'Kawasaki Algorithm (Complete / Incomplete)', on: 'bg-rose-600 text-white shadow-2xs', off: 'text-rose-700 hover:bg-rose-50' },
+};
 
 export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, showToast }) {
   const [settingFilter, setSettingFilter] = useState('ER');
@@ -27,11 +34,8 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   const visibleProtocols = useMemo(() => {
     const q = query.trim().toLowerCase();
     return ALL_PROTOCOLS.filter((p) => {
-      if (settingFilter === 'ACLS') {
-        if (!ACLS_PROTOCOL_IDS.includes(p.id)) return false;
-      } else if (settingFilter !== 'ALL' && p.setting !== settingFilter) {
-        return false;
-      }
+      if (settingFilter === 'ACLS') { if (!ACLS_PROTOCOL_IDS.includes(p.id)) return false; }
+      else if (settingFilter !== 'ALL' && p.setting !== settingFilter) return false;
       if (!q) return true;
       return `${p.title} ${p.subtitle} ${p.source_note || ''} ${p.evidence_basis || ''} ${(p.key_labs || []).join(' ')} ${(p.pediatric_dose_caution || []).join(' ')} ${p.ortho_guide ? JSON.stringify(p.ortho_guide) : ''}`.toLowerCase().includes(q);
     });
@@ -53,10 +57,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
 
   const flatSelectedItems = useMemo(() => {
     const onsetTag = activeWindow ? `•${activeWindow.label}` : '';
-    return Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((raw) => {
-      const sideTag = classifyOrderSchedule(cat, raw) === 'one_day' ? 'ONE DAY' : 'CONTINUE';
-      return `[${protocol.setting}•${sideTag}•${cat.toUpperCase()}${onsetTag}] ${getOrderItemText(raw)}`;
-    }));
+    return Object.entries(selectedItemsByCategory).flatMap(([cat, items]) => items.map((raw) => `[${protocol.setting}•${classifyOrderSchedule(cat, raw) === 'one_day' ? 'ONE DAY' : 'CONTINUE'}•${cat.toUpperCase()}${onsetTag}] ${getOrderItemText(raw)}`));
   }, [protocol.setting, activeWindow, selectedItemsByCategory]);
 
   const targetAllergies = targetCase ? normalizeAllergies(targetCase.allergies) : [];
@@ -69,20 +70,12 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
   const handleSwitchSetting = (next) => {
     setSettingFilter(next);
     setPendingAllergyConfirm(null);
-    if (next === 'ACLS') {
-      setSelectedId('er-cardiac-arrest');
-      setProtocolView('algorithm');
-      return;
-    }
+    if (next === 'ACLS') { setSelectedId('er-cardiac-arrest'); setProtocolView('algorithm'); return; }
     setProtocolView('order');
     const first = ALL_PROTOCOLS.find((p) => next === 'ALL' || p.setting === next);
     if (first) setSelectedId(first.id);
   };
-
-  const toggleItem = (catKey, idx) => {
-    setCheckedKeys((prev) => ({ ...prev, [`${protocol.id}:${catKey}:${idx}`]: !prev[`${protocol.id}:${catKey}:${idx}`] }));
-    setPendingAllergyConfirm(null);
-  };
+  const toggleItem = (catKey, idx) => { setCheckedKeys((prev) => ({ ...prev, [`${protocol.id}:${catKey}:${idx}`]: !prev[`${protocol.id}:${catKey}:${idx}`] })); setPendingAllergyConfirm(null); };
   const selectAllCurrent = (checked, scheduleFilter = null) => {
     const next = { ...checkedKeys };
     CATEGORY_META.forEach(({ key }) => (protocol.categories[key] || []).forEach((raw, idx) => {
@@ -107,17 +100,18 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
     selectAllCurrent(false);
   };
 
-  const algoTabLabel = isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'รูป NRP 2025 Algorithm (AHA/AAP)' : 'รูป ACLS 2025 Algorithm (AHA)') : (inlineAlgo?.disease === 'copd' ? 'COPD Algorithm (GOLD 2027)' : 'Asthma Algorithm (GINA 2026)');
+  const inlineCfg = ALGO_META[inlineAlgo?.disease] || ALGO_META.asthma;
+  const algoTabLabel = isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'รูป NRP 2025 Algorithm (AHA/AAP)' : 'รูป ACLS 2025 Algorithm (AHA)') : inlineCfg.label;
   const algoBtnCls = protocolView === 'algorithm'
-    ? (isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'bg-sky-600 text-white shadow-2xs' : 'bg-red-600 text-white shadow-2xs') : (inlineAlgo?.disease === 'copd' ? 'bg-teal-600 text-white shadow-2xs' : 'bg-indigo-600 text-white shadow-2xs'))
-    : (isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'text-sky-700 hover:bg-sky-50' : 'text-red-700 hover:bg-red-50') : (inlineAlgo?.disease === 'copd' ? 'text-teal-700 hover:bg-teal-50' : 'text-indigo-700 hover:bg-indigo-50'));
+    ? (isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'bg-sky-600 text-white shadow-2xs' : 'bg-red-600 text-white shadow-2xs') : inlineCfg.on)
+    : (isAclsProtocol ? (rawProtocol.id === 'ped-nrp-2025' ? 'text-sky-700 hover:bg-sky-50' : 'text-red-700 hover:bg-red-50') : inlineCfg.off);
 
   return (
     <section className="space-y-4">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div>
           <h1 className="text-xl font-bold text-slate-900">Standing Orders (ER • ACLS/NRP 2025 • Eye/ENT • กุมาร • Neonate • สูติฯ • อายุรกรรม • ศัลยกรรม • ออโธฯ)</h1>
-          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Algorithm ในตัว (COPD GOLD 2027, Asthma GINA 2026, ACLS/NRP 2025), Time-Dependent Stroke/ACS &amp; ออโธฯ</p>
+          <p className="text-xs text-slate-500">รวม {ALL_PROTOCOLS.length} โรคพบบ่อย พร้อม Algorithm ในตัว (COPD GOLD 2027, Asthma GINA 2026, Kawasaki AHA 2024, ACLS/NRP) &amp; รูปตัวอย่างช่วยวินิจฉัย</p>
         </div>
         <div className="flex flex-wrap rounded-xl bg-white border border-slate-200 p-1 self-start shadow-2xs gap-0.5">
           {SETTING_TABS.map(({ id, label, icon: Icon, activeCls }) => (
@@ -131,14 +125,14 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
       <div className="space-y-2.5">
         <div className="relative max-w-md">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น COPD, GOLD 2027, Asthma, GINA 2026, Stroke, ACS, Ankle, Arrest..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
+          <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="ค้นหา เช่น Kawasaki, COPD, Asthma, Stroke, ACS, Ankle, Arrest..." className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-white text-xs focus:outline-none focus:border-teal-500" />
         </div>
         <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto pr-1">
           {visibleProtocols.map((p) => (
             <button key={p.id} type="button" id={`order-pill-${p.id}`} onClick={() => { setSelectedId(p.id); setPendingAllergyConfirm(null); if (!ACLS_PROTOCOL_IDS.includes(p.id) && !p.algorithm_link) setProtocolView('order'); }} className={`px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${p.id === rawProtocol.id ? `${PILL_ACTIVE_CLS[p.setting]} shadow-xs` : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
               {settingFilter === 'ALL' && <span className="mr-1 opacity-75">[{({ EYE_ENT: 'Eye/ENT', NEONATE: 'Neonate', MED: 'อายุรกรรม', SURG: 'ศัลยกรรม', ORTHO: 'ออโธฯ' }[p.setting] || p.setting)}]</span>}
               {ACLS_PROTOCOL_IDS.includes(p.id) && <span className="mr-1 text-[10px] font-bold opacity-90">[{p.id === 'ped-nrp-2025' ? 'NRP 2025' : 'ACLS 2025'}]</span>}
-              {p.algorithm_link && <span className="mr-1 text-[10px] font-bold opacity-90">[{p.algorithm_link.disease === 'copd' ? 'GOLD 2027' : 'GINA 2026'}]</span>}
+              {p.algorithm_link && <span className="mr-1 text-[10px] font-bold opacity-90">[{(ALGO_META[p.algorithm_link.disease] || ALGO_META.asthma).tag}]</span>}
               {p.title}
             </button>
           ))}
@@ -166,6 +160,7 @@ export default function StandingOrdersTab({ cases, onSendToCase, privacyMask, sh
         <>
           <TimeWindowSelector protocol={rawProtocol} activeWindow={activeWindow} onSelectWindow={(winId) => { setSelectedOnsetByProtocol((prev) => ({ ...prev, [rawProtocol.id]: winId })); setPendingAllergyConfirm(null); }} />
           <ErQuickWorkupBanner protocol={rawProtocol} onOpenAlgorithm={inlineAlgo ? () => setProtocolView('algorithm') : undefined} />
+          <StandingOrderDiagnosticGallery protocolId={rawProtocol.id} />
           {rawProtocol.id === 'er-dog-bite' && <RabiesTetanusHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
           {rawProtocol.id === 'er-open-fracture' && <OpenFractureHelper targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}
           {settingFilter === 'NEONATE' && <NeonateFeedGirHelper protocolId={rawProtocol.id} targetCase={targetCase} onSendOrders={(lines) => effectiveTargetCaseId && onSendToCase(effectiveTargetCaseId, lines)} showToast={showToast} />}

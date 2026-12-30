@@ -3,7 +3,7 @@
     "last_verified_date": "2026-12-27",
     "verification_status": "needs_hospital_check",
     "source_org": "PENDING_VERIFY",
-    "disclaimer": "ข้อมูลเพื่อช่วยทบทวน/ฝึกหัดตาม GOLD 2027 Report และ GINA 2026 Summary Guide เท่านั้น ต้องตรวจสอบกับบัญชียา/แนวทางของโรงพยาบาลและแพทย์ผู้ควบคุมก่อนสั่งการรักษาจริงเสมอ"
+    "disclaimer": "ข้อมูลเพื่อช่วยทบทวน/ฝึกหัดตาม GOLD 2027, GINA 2026 และ AHA 2024 Kawasaki Disease Scientific Statement เท่านั้น ต้องตรวจสอบกับบัญชียา/แนวทางของโรงพยาบาลและแพทย์ผู้ควบคุมก่อนสั่งการรักษาจริงเสมอ"
   },
   "copd": {
     "id": "copd",
@@ -393,6 +393,146 @@
       "ย้ำให้ใช้ Reliever เฉพาะเมื่อมีอาการ (As-needed) ไม่พ่นเป็นประจำ",
       "ตรวจและสอนเทคนิคพ่นยา + ใช้ Spacer หากเป็น pMDI + มอบ Written Asthma Action Plan + ให้ยา OCS ครบกำหนด",
       "นัดตรวจติดตาม (In-person): ผู้ใหญ่ภายใน 2–7 วัน | เด็กภายใน 2–5 วัน (และส่งต่อผู้เชี่ยวชาญหากต้องใช้ OCS >1 ครั้งในปีที่ผ่านมา)"
+    ]
+  },
+  "kawasaki": {
+    "id": "kawasaki",
+    "name": "Kawasaki Disease (AHA 2024 Update)",
+    "source_label": "AHA Scientific Statement on Diagnosis and Management of Kawasaki Disease (Circulation 2024)",
+    "published_label": "AHA 2024 Update + MDCU Ped Cardio",
+    "verified_date": "2026-12-30",
+    "linked_orders": [
+      "ped-kawasaki"
+    ],
+    "highlights_2024": [
+      "Complete KD วินิจฉัยได้ตั้งแต่ไข้ >= 4 วัน (Day 1 = วันเริ่มไข้) ร่วมกับ >= 4/5 อาการหลัก (ไม่จำเป็นต้องเกิดพร้อมกัน!)",
+      "Incomplete (Atypical) KD: ไข้ >= 5 วัน + 2–3 ข้อ (หรือทารก <= 6 เดือนไข้ไม่ทราบสาเหตุ >= 7 วัน) -> ใช้เกณฑ์ CRP >= 3.0 mg/dL หรือ ESR >= 40 mm/hr -> >= 3/6 Supplemental Labs หรือ Positive Echo (Z >= 2.5)",
+      "High-Risk Intensification (อายุ <= 6 เดือน, LAD/RCA Z-score >= 2.5, KDSS, KD-MAS): เพิ่ม IV Methylprednisolone (หรือ Infliximab/Pulse Steroid) ตั้งแต่การรักษาครั้งแรก!",
+      "Evolving Coronary Aneurysm (AHA 2024 Fig. 2): Small (Z 2.5–<5) = ASA | Medium (Z 5–<10) = DAPT | Giant (Z >= 10 หรือ >= 8 mm) = DAPT + Anticoagulation (Warfarin/LMWH/DOAC) + เลื่อนวัคซีนเชื้อเป็น 11 เดือน!"
+    ],
+    "principal_criteria": [
+      {
+        "id": "rash",
+        "label": "Polymorphous rash (ผื่นหลายรูปแบบ — ไม่ใช่ตุ่มน้ำพอง/Vesicular)"
+      },
+      {
+        "id": "eyes",
+        "label": "Bilateral bulbar conjunctival injection ไม่มีขี้ตา (Limbal sparing)"
+      },
+      {
+        "id": "oral",
+        "label": "Oral changes: ริมฝีปากแดงแตก, Strawberry tongue, หรือ Erythema of oral/pharyngeal mucosa"
+      },
+      {
+        "id": "extremity",
+        "label": "Extremity changes: ฝ่ามือ/ฝ่าเท้าแดงบวม (ระยะ Subacute ลอกปลายนิ้ว)"
+      },
+      {
+        "id": "node",
+        "label": "Cervical lymphadenopathy >= 1.5 cm (มักข้างเดียว ไม่เป็นหนอง)"
+      }
+    ],
+    "supplemental_labs": [
+      {
+        "id": "anemia",
+        "label": "Anemia for age"
+      },
+      {
+        "id": "plt",
+        "label": "Platelets >= 450,000 /mm³ (หลัง Day 7 ของไข้)"
+      },
+      {
+        "id": "alb",
+        "label": "Serum Albumin <= 3.0 g/dL"
+      },
+      {
+        "id": "alt",
+        "label": "Elevated ALT"
+      },
+      {
+        "id": "wbc",
+        "label": "WBC >= 15,000 /mm³"
+      },
+      {
+        "id": "ua",
+        "label": "Urine WBC >= 10 /hpf (Sterile pyuria)"
+      }
+    ],
+    "echo_positive_criteria": [
+      "LAD หรือ RCA Z-score >= 2.5 หรือพบ Coronary Artery Aneurysm (CAA)",
+      "หรือพบ >= 3 suggestive Echo features: Decreased LV function, Mitral regurgitation, Pericardial effusion, หรือ LAD/RCA Z-score 2.0–2.5"
+    ],
+    "high_risk_criteria": [
+      "อายุ <= 6 เดือน (เสี่ยง Incomplete KD & Coronary Aneurysm สูงมาก)",
+      "Baseline Echocardiogram พบ LAD หรือ RCA Z-score >= 2.5",
+      "Kawasaki Disease Shock Syndrome (KDSS) หรือ Myocarditis",
+      "Macrophage Activation Syndrome (KD-MAS)"
+    ],
+    "intensification_table": [
+      {
+        "group": "Standard First-Line (Complete / Incomplete KD)",
+        "regimen": "IVIG 2 g/kg IV (10–12 ชม.) + Moderate-dose ASA 30–50 mg/kg/d (÷ q6h) -> ลดเป็น 3–5 mg/kg/d OD หลังไข้ลง 48–72 ชม.",
+        "note": "ให้ภายใน Day 10; Re-evaluate ที่ 36 ชม. หลัง IVIG จบ"
+      },
+      {
+        "group": "High-Risk KD Intensification (AHA 2024)",
+        "regimen": "IVIG 2 g/kg + IV Methylprednisolone 2 mg/kg/d (÷ q8–12h) × 5 วัน -> Taper Oral Prednisolone 15 วัน (2 -> 1 -> 0.5 mg/kg/d อย่างละ 5 วัน)",
+        "note": "หรือ Infliximab 5–10 mg/kg IV / Cyclosporine ตาม Ped Cardio"
+      },
+      {
+        "group": "KDSS / Myocarditis / KD-MAS",
+        "regimen": "IVIG 2 g/kg + Pulse IV Methylprednisolone 10–30 mg/kg/d (Max 1 g/d) × 1–3 วัน + PICU Hemodynamic support",
+        "note": "Repeat Echo q2–3d; คัดกรอง Ferritin/Fibrinogen/Troponin"
+      },
+      {
+        "group": "IVIG-Resistant KD (ไข้ >= 38°C ค้าง/กลับ >= 36 ชม.)",
+        "regimen": "2nd-dose IVIG 2 g/kg IV (เฝ้าระวัง Hemolysis!) ± IV Methylprednisolone หรือ Infliximab 5–10 mg/kg IV",
+        "note": "Refractory: Cyclosporine / Anakinra + ทบทวน Differential diagnosis"
+      }
+    ],
+    "zscore_tiers": [
+      {
+        "tier": "No Involvement / Dilation Only",
+        "cutoff": "Z-score < 2.5 (Dilation 2.0 to < 2.5)",
+        "therapy": "Low-dose ASA 3–5 mg/kg/day OD นาน 6–8 สัปดาห์ (หยุดได้เมื่อ Echo ปกติ)",
+        "followup": "Echo ที่ 1–2 สัปดาห์ และ 4–6 สัปดาห์ | งดวัคซีนเชื้อเป็น 11 เดือน"
+      },
+      {
+        "tier": "Small Aneurysm (Risk Level 3)",
+        "cutoff": "Z-score >= 2.5 to < 5",
+        "therapy": "Single Antiplatelet: Low-dose Aspirin 3–5 mg/kg/day OD",
+        "followup": "Repeat Echo q2–3d ช่วง Acute จนคงที่ -> นัด Ped Cardio ภายใน 1 สัปดาห์"
+      },
+      {
+        "tier": "Medium Aneurysm (Risk Level 4)",
+        "cutoff": "Z-score >= 5 to < 10 (ขนาด < 8 mm)",
+        "therapy": "Dual Antiplatelet Therapy (DAPT): Low-dose Aspirin + Clopidogrel",
+        "followup": "Repeat Echo q2–3d จนคงที่ >= 2 ครั้ง -> ติดตามใกล้ชิด + พิจารณา CTA/EST"
+      },
+      {
+        "tier": "Large / Giant Aneurysm (Risk Level 5)",
+        "cutoff": "Z-score >= 10 หรือขนาด >= 8 mm!",
+        "therapy": "DAPT + Systemic Anticoagulation (Warfarin / LMWH / DOAC) ± Beta-blocker!",
+        "followup": "Echo อย่างน้อยสัปดาห์ละ 1 ครั้งใน 45 วันแรก -> ทุกเดือนจนครบ 3 เดือน + สอนอาการ MI & CPR!"
+      }
+    ],
+    "reference_images": [
+      {
+        "title": "AHA 2024 Figure 1 — Complete vs Incomplete KD Algorithm",
+        "src": "/radiology/ped-kawasaki-aha-2024-clean-algorithm.webp"
+      },
+      {
+        "title": "Complete KD Criteria (Box C) & 5 Principal Clinical Signs",
+        "src": "/radiology/ped-kawasaki-complete-kd-criteria-diagram.webp"
+      },
+      {
+        "title": "Incomplete KD Criteria (Box D) & Lab/Echo Flowchart",
+        "src": "/radiology/ped-kawasaki-incomplete-kd-evaluation-algorithm.webp"
+      },
+      {
+        "title": "AHA 2024 Figure 2 — Coronary Aneurysm Z-Score Management",
+        "src": "/radiology/ped-kawasaki-aha-2024-aneurysm-zscore-antithrombotic.webp"
+      }
     ]
   }
 }

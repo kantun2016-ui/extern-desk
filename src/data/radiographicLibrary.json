@@ -237,7 +237,9 @@
     "findings": [
       "Left CDH (พบบ่อย ~85% — Bochdalek posterolateral): Multiple cystic air-filled bowel loops อยู่ในอกซ้าย + สาย OG tube วกขึ้นในทรวงอกซ้าย + หัวใจถูกดันไปขวา + Scaphoid abdomen (ลมในท้องน้อย)",
       "Right CDH (~15%): ตับ (Liver herniation) และลำไส้เลื่อนขึ้นอกขวา เห็นเป็นก้อนทึบ/เงาลำไส้ในอกขวาดัน Mediastinum ไปซ้าย",
-      "Prenatal Cut-off (Observed/Expected Lung-to-Head Ratio — LHR): LHR > 1.35 พยากรณ์โรคดี (Survival ~100%) vs LHR < 1.0 พยากรณ์โรคแย่ (Severe pulmonary hypoplasia/PPHN) — แรกคลอดห้าม Bag-Mask! ต้อง Intubate + OG decompression ทันที"
+      "Prenatal Cut-off (Observed/Expected Lung-to-Head Ratio — LHR): LHR > 1.35 พยากรณ์โรคดี (Survival ~100%) vs LHR < 1.0 พยากรณ์โรคแย่ (Severe pulmonary hypoplasia/PPHN) — แรกคลอดห้าม Bag-Mask! ต้อง Intubate + OG decompression ทันที",
+      "Prenatal LHR Survival Cutoffs: LHR > 1.35 = ~100% survival; LHR 0.6–1.35 = ~61% survival; LHR < 0.6 = ~0% survival; o/e LHR < 25% = severe CDH และ o/e LHR < 15% ร่วมกับ liver-up มีอัตราเสียชีวิต ~100%",
+      "Postnatal Emergency Management: ห้ามทำ Bag-Mask Ventilation (PPV) เด็ดขาด -> รีบใส่ ETT ทันที + ใส่ OG tube decompress กระเพาะอาหาร/ลำไส้ + คุม PPHN (iNO/ECMO) ก่อนผ่าตัดซ่อมกระบังลมเมื่อ hemodynamic คงที่"
     ],
     "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf",
     "images": [
@@ -248,6 +250,18 @@
       {
         "view": "Left vs Right CDH Comparison (CXR)",
         "src": "/radiology/neo-cdh-left-right-cxr.webp"
+      },
+      {
+        "view": "CDH Anatomical Defect Sites — Posterolateral Bochdalek (75–85% Left) vs Anterior Morgagni (23%)",
+        "src": "/radiology/neonate-cdh-bochdalek-morgagni-defect-sites.webp"
+      },
+      {
+        "view": "Prenatal Ultrasound Prognosis — Lung-to-Head Ratio (LHR > 1.35 vs < 0.6) & Liver Herniation Cutoffs",
+        "src": "/radiology/neonate-cdh-prenatal-lhr-survival-ultrasound-cutoffs.webp"
+      },
+      {
+        "view": "Postnatal CDH CXR — Intrathoracic Bowel Loops, OG Tube Tip & Contralateral Mediastinal Shift",
+        "src": "/radiology/neonate-cdh-postnatal-cxr-bowel-mediastinal-shift.webp"
       }
     ]
   },
@@ -10230,5 +10244,323 @@
       "Vacuum Pressure & Traction Axis Protocol: ลดความดันทีละ 0.2 kg/cm² ทุก 2 นาที (หรือ 0.1 ทุก 1 นาที) จนถึง **−0.8 ถึง −0.9 kg/cm²** (≈ 500–600 mmHg); ดึงตามแกนอุ้งเชิงกรานเฉพาะช่วงมดลูกหดรัดตัว: Mid-pelvis ดึงลงด้านล่าง/หลัง -> Pelvic floor แนวนอน -> Outlet ยกขึ้น -> Crowning ยกขึ้น **45°**; หยุดทันทีหาก cup หลุดเกิน 2–3 ครั้ง หรือไม่มี descent หลังดึง 3 pulls!"
     ],
     "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/VACUUM EXTRACTION 2025.pdf (OBGYN BAH 2025) p.3–4, 11, 18, 20, 24–27"
+  },
+  {
+    "id": "neonate-hypoglycemia-aap-pes-gir-algorithm-cutoffs",
+    "ward": "NEONATE",
+    "modality": "Clinical Guideline / Laboratory Algorithm",
+    "diagnosis": "Neonatal Hypoglycemia (AAP / PES 2568): Glucose Thresholds (0–4h vs 4–24h), 10% DW Bolus & GIR Formula",
+    "image": "/radiology/neonate-hypoglycemia-aap-screening-management-algorithm.webp",
+    "images": [
+      {
+        "view": "Postnatal Glucose Homeostasis Nadir Curve (1st Hour Nadir 20–25 mg/dL -> Gluconeogenesis)",
+        "src": "/radiology/neonate-hypoglycemia-postnatal-glucose-nadir-curve.webp"
+      },
+      {
+        "view": "AAP Screening & Management Algorithm — Late Preterm, SGA, IDM & LGA (0–4h vs 4–24h Cutoffs)",
+        "src": "/radiology/neonate-hypoglycemia-aap-screening-management-algorithm.webp"
+      },
+      {
+        "view": "Symptomatic Neonatal Hypoglycemia (< 40 mg/dL) — 10% DW 2 mL/kg IV Push & GIR 5–8 mg/kg/min Formula",
+        "src": "/radiology/neonate-hypoglycemia-symptomatic-d10w-gir-formula.webp"
+      }
+    ],
+    "findings": [
+      "At-Risk Infants Requiring Screening (AAP/PES): Late preterm (34–36+6 wk), SGA/IUGR, IDM, LGA, perinatal stress/asphyxia, polycythemia, hypothermia, sepsis และ congenital syndromes (เช่น Beckwith-Wiedemann syndrome)",
+      "Asymptomatic AAP Glucose Cutoffs (Birth to 4 hr — ให้นมภายใน 1 ชม. แรก, เจาะ POCT หลังกินนม 30 นาที): **< 25 mg/dL** หลัง refeed 1 ชม. -> **IV glucose**; **25–40 mg/dL** -> refeed / IV glucose ตามอาการ (เป้าหมาย >= 45 mg/dL)",
+      "Asymptomatic AAP Glucose Cutoffs (4 to 24 hr — ให้นมทุก 2–3 ชม., เจาะก่อนมื้อนม): **< 35 mg/dL** หลัง refeed 1 ชม. -> **IV glucose**; **35–45 mg/dL** -> refeed / IV glucose ตามอาการ; เป้าหมายก่อนมื้อนม **>= 45 mg/dL** (PES >= 50 mg/dL ใน 48 ชม. แรก, >= 60 mg/dL หลัง 48 ชม.)",
+      "Symptomatic Hypoglycemia (< 40 mg/dL — jitteriness, lethargy, hypotonia, apnea, seizure): ให้ **10% DW 2 mL/kg IV slowly push (200 mg/kg)** ทันที ตามด้วย continuous IV infusion **GIR 5–8 mg/kg/min** (Total Volume 80–100 mL/kg/day; Peripheral IV ไม่เกิน 12.5% DW)",
+      "Glucose Infusion Rate (GIR) Formula: **GIR (mg/kg/min) = (% Dextrose × IV rate [mL/hr]) ÷ (6 × BW [kg])**; หากต้องการ GIR > 12 mg/kg/min -> สงสัย congenital hyperinsulinism / metabolic disorder!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-High risk NB 68.pdf (Napas Sripirom, MD — AAP / PES / Semin Fetal Neonatal Med) p.4, 11–12"
+  },
+  {
+    "id": "neonate-polycythemia-hyperviscosity-partial-exchange-transfusion",
+    "ward": "NEONATE",
+    "modality": "Clinical Guideline / Laboratory Algorithm",
+    "diagnosis": "Neonatal Polycythemia & Hyperviscosity (Venous Hct >= 65%): IV Hydration vs Partial Exchange Transfusion (PET) Cutoffs",
+    "image": "/radiology/neonate-polycythemia-management-hct-75-cutoffs.webp",
+    "images": [
+      {
+        "view": "Neonatal Polycythemia Definition — Venous Hct >= 65% or Hb >= 22 g/dL (Confirm Venous, Not Capillary)",
+        "src": "/radiology/neonate-polycythemia-venous-hct-65-definition.webp"
+      },
+      {
+        "view": "Polycythemia Management Cutoffs — Asymptomatic Hct 70–75% vs > 75% & Symptomatic Hyperviscosity",
+        "src": "/radiology/neonate-polycythemia-management-hct-75-cutoffs.webp"
+      },
+      {
+        "view": "Partial Exchange Transfusion (PET) Volume Formula with NSS / RLS (Target Hct 50–55%)",
+        "src": "/radiology/neonate-polycythemia-partial-exchange-transfusion-formula.webp"
+      }
+    ],
+    "findings": [
+      "Diagnostic Cutoff (ต้องยืนยันจาก **Peripheral Venous Sample** เสมอ — ห้ามวินิจฉัยจาก capillary heelstick เพราะสูงหลอก!): **Venous Hct >= 65%** หรือ **Hb >= 22 g/dL** ในทารกครบกำหนด",
+      "High-Risk Infants to Screen: SGA/IUGR (chronic intrauterine hypoxia), IDM, LGA, Monochorionic twins (recipient twin ใน TTTS/TAPS), Birth before arrival (BBA / delayed cord clamping), และ Trisomy 13/18/21 หรือ BWS",
+      "Clinical & Metabolic Complications: Plethora, lethargy/irritability/seizure (stroke), respiratory distress/PPHN, poor feeding/NEC, renal vein thrombosis/oliguria, ร่วมกับ **Hypoglycemia, Hypocalcemia และ Hyperbilirubinemia**",
+      "Management Cutoffs: Asymptomatic Hct 65–70% -> ดูแล oral intake + ตรวจ Hct ซ้ำใน 12–24 ชม.; **Asymptomatic Hct 70–75%** -> พิจารณา **IV hydration** (TV 100 mL/kg/d, GIR 6–8); **Asymptomatic Hct > 75%** หรือ **Symptomatic ที่ไม่ดีขึ้นหลัง IV hydration** -> ทำ **Partial Exchange Transfusion (PET)**!",
+      "Partial Exchange Transfusion (PET) Formula (ใช้ NSS หรือ RLS แทนที่เลือดผ่าน UVC หรือ peripheral line): **Volume (mL) = Blood Volume × (Observed Hct − Desired Hct) ÷ Observed Hct** โดยใช้ Blood Volume = **80 mL/kg (Term)** / **90 mL/kg (Preterm)** และ **Desired Hct = 50–55%**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-High risk NB 68.pdf (Napas Sripirom, MD — Neonatology 2568) p.16, 21–22"
+  },
+  {
+    "id": "neonate-hyperoxia-hyperventilation-test-hypoxemia-differentiation",
+    "ward": "NEONATE",
+    "modality": "Clinical Diagnostic Test / Arterial Blood Gas",
+    "diagnosis": "Neonatal Hypoxemia Differentiation: Hyperoxia Test (PaO2 150 mmHg), Hyperventilation Test & Lung vs CCHD vs PPHN Matrix",
+    "image": "/radiology/neonate-hypoxemia-lung-vs-cchd-vs-pphn-table.webp",
+    "images": [
+      {
+        "view": "Hyperoxia Test (FiO2 1.0 x 10 min) — PaO2 > 150 mmHg (Pulmonary) vs < 150 mmHg (PPHN / CCHD)",
+        "src": "/radiology/neonate-hyperoxia-test-fio2-100-pao2-150-cutoff.webp"
+      },
+      {
+        "view": "Hyperventilation Test (Rate 100–120/min) — PPHN (PaO2 > 150) vs Fixed Cyanotic CHD (< 150)",
+        "src": "/radiology/neonate-hyperventilation-test-pphn-vs-cchd.webp"
+      },
+      {
+        "view": "Differential Diagnosis of Hypoxemia in Newborn Infants — Lung Disease vs Cyanotic CHD vs PPHN",
+        "src": "/radiology/neonate-hypoxemia-lung-vs-cchd-vs-pphn-table.webp"
+      }
+    ],
+    "findings": [
+      "Bedside Clinical Clue: หากมี Respiratory distress เด่น (retraction, grunting, nasal flaring) -> นึกถึง **Lung parenchymal disease / airway**; หากมี **Tachypnea เด่นโดยไม่เหนื่อยหอบมาก ('Comfortable tachypnea') + เขียว** -> นึกถึง **Cyanotic CHD**!",
+      "Hyperoxia Test Cutoff (ให้ FiO2 1.0 นาน >= 10 นาที แล้วเจาะ ABG เทียบก่อนให้): **PaO2 > 150 mmHg** (หรือเพิ่ม > 20 mmHg / SpO2 ขึ้นถึง 100%) = **Pulmonary parenchymal disease**; **PaO2 < 150 mmHg** (SpO2 < 90% หรือแทบไม่ขยับ) = **Fixed right-to-left shunt (Cyanotic CHD หรือ PPHN รุนแรง)**",
+      "Hyperventilation Test (ช่วยแยก PPHN vs CCHD เมื่อไม่มี Echo): ให้ FiO2 1.0 + PPV rate 100–120/min จน PaCO2 ลดเหลือ 25–30 mmHg เพื่อขยายหลอดเลือดปอด -> **PaO2 > 150 mmHg** = **PPHN**; **PaO2 < 150 mmHg (ไม่ตอบสนอง)** = **Cyanotic CHD** (ปัจจุบันใช้ **Echocardiogram เป็น Gold Standard** แทนเพื่อลดพิษออกซิเจนและ hypocarbia)",
+      "Pre- vs Post-Ductal Saturation Differential (ขวาบน vs ขาล่าง): หาก **Pre-ductal − Post-ductal SpO2 > 3%** (และมัก > 10% ใน PPHN) ร่วมกับ labile hypoxemia -> บ่งชี้ right-to-left shunt ผ่าน PDA (PPHN หรือ ductal-dependent systemic obstruction!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf (Phattchara Thitamethee, MD — Avery's 11e / Fanaroff) p.21, 23–24, 74"
+  },
+  {
+    "id": "neonate-late-preterm-34-36wk-morbidities-ballard-discharge-cutoffs",
+    "ward": "NEONATE",
+    "modality": "Clinical Guideline / Risk Matrix",
+    "diagnosis": "Late Preterm Infants (GA 34+0 to 36+6 Weeks): 6 Major Morbidities, Admission Cutoffs & AAP Safe Discharge Criteria",
+    "image": "/radiology/neonate-late-preterm-six-major-morbidities.webp",
+    "images": [
+      {
+        "view": "Late Preterm Gestational Age Definition Timeline (GA 34+0 to 36+6 wk vs Early Term 37–38+6 wk)",
+        "src": "/radiology/neonate-late-preterm-34-36wk-gestation-timeline.webp"
+      },
+      {
+        "view": "Late Preterm 6 Core Physiological Morbidities — Hypothermia, Hypoglycemia, RD, Jaundice, Sepsis & Feeding",
+        "src": "/radiology/neonate-late-preterm-six-major-morbidities.webp"
+      },
+      {
+        "view": "AAP Safe Discharge Criteria Checklist (12h Stable V/S, Wt Loss <= 7%, Bhutani Risk & CCHD Screen)",
+        "src": "/radiology/neonate-late-preterm-aap-safe-discharge-criteria.webp"
+      }
+    ],
+    "findings": [
+      "Late Preterm Definition & NICU Admission Cutoffs: ทารกเกิดที่ **GA 34+0 ถึง 36+6 สัปดาห์** (ประเมิน New Ballard Score ภายใน 12 ชม.); แนะนำรับไว้ดูแลใกล้ชิด/Admit ทารกที่ **GA < 35 wk** หรือ **BW < 2,300 g**",
+      "6 Core Late Preterm Morbidities (มักดูตัวโตใกล้เคียงทารกครบกำหนดแต่สรีรวิทยายังไม่สมบูรณ์!): (1) **Hypothermia** (brown fat น้อย, BSA:Wt สูง -> คุมอุณหภูมิรักแร้ 36.5–37.5°C), (2) **Hypoglycemia** (glycogen ต่ำ -> คัดกรองตาม AAP 24 ชม.), (3) **Respiratory Distress** (RDS/TTNB/apnea), (4) **Hyperbilirubinemia** (รุนแรงและยาวนานกว่า term!), (5) **Feeding difficulties** (ดูด-กลืน-หายใจไม่ประสานกัน), (6) **Sepsis**",
+      "AAP Safe Discharge Criteria Cutoffs (ต้องผ่านครบก่อนกลับบ้าน): (1) Vital signs คงที่ **>= 12 ชม.**, (2) ถ่ายอุจจาระ >= 1 ครั้ง + ปัสสาวะพอเพียง, (3) กินนมได้ดีครบ **24 ชม.**, (4) น้ำหนักลด **<= 7% ใน 48 ชม.** (หาก > 7% ต้องประเมินซ้ำก่อนจำหน่าย!), (5) ประเมินความเสี่ยงตัวเหลืองตาม Bhutani Nomogram + นัดติดตามใน 24–48 ชม. หากจำหน่ายก่อน 72 ชม., (6) ฉีด HBV + คัดกรอง **Hearing, CCHD (Pulse Ox) และ Metabolic (TSH/PKU)** ครบ!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-High risk NB 68.pdf (Napas Sripirom, MD — Pediatrics AAP / J Perinatol) p.24, 26–31"
+  },
+  {
+    "id": "surg-hand-infections-kanavel-felon-deep-palmar-spaces-anatomy",
+    "ward": "SURG",
+    "modality": "Clinical Anatomy / Surgical Guideline",
+    "diagnosis": "Acute Hand Infections: Felon Safe Incision, Deep Palmar Spaces Anatomy & Pyogenic Flexor Tenosynovitis (Kanavel's 4 Signs)",
+    "image": "/radiology/surg-hand-deep-palmar-spaces-cross-section-anatomy.webp",
+    "images": [
+      {
+        "view": "Felon (Distal Pulp Space Abscess) — Vertical Fibrous Septa & High-Lateral Drainage Incision",
+        "src": "/radiology/surg-hand-felon-septa-safe-incision-principles.webp"
+      },
+      {
+        "view": "Deep Palmar Spaces Cross-Sectional Anatomy — Thenar, Midpalmar & Hypothenar Spaces",
+        "src": "/radiology/surg-hand-deep-palmar-spaces-cross-section-anatomy.webp"
+      },
+      {
+        "view": "Pyogenic Flexor Tenosynovitis & Radial/Ulnar Bursa Horseshoe Abscess Spread Anatomy",
+        "src": "/radiology/surg-hand-flexor-tenosynovitis-kanavel-horseshoe-bursa.webp"
+      }
+    ],
+    "findings": [
+      "Felon (Closed Pulp Space Infection — ปวดตุบ ๆ ตึงมากเสี่ยง osteomyelitis ปลายนิ้ว): ต้องกรีดระบายหนองด้วย **Unilateral High-Lateral (Mid-Axial) Incision** โดยหลีกเลี่ยง digital neurovascular bundle และ **ห้ามกรีดทะลุเข้าไปใน flexor tendon sheath** (หลีกเลี่ยง fish-mouth incision ที่ทำให้ปลายนิ้วขาดเลือด/แผลเป็นเจ็บ); แยกจาก **Herpetic whitlow** (ตุ่มน้ำใส — ห้ามกรีดเด็ดขาด!)",
+      "Pyogenic Flexor Tenosynovitis — **Kanavel's 4 Cardinal Signs** (Surgical Emergency — ต้องผ่าล้างใน 24 ชม.!): (1) **Fusiform (uniform) swelling** ตลอดทั้งนิ้ว, (2) **Flexed posture** ของนิ้ว, (3) **Tenderness along the flexor tendon sheath**, (4) **Severe pain on passive extension** (sensitive ที่สุดในระยะแรก!)",
+      "Horseshoe Abscess Spread (Radial & Ulnar Bursae): การติดเชื้อที่ปลอกเอ็นนิ้วหัวแม่มือ (FPL -> Radial bursa) และนิ้วก้อย (FDP -> Ulnar bursa) สามารถลามเชื่อมต่อกันเป็นรูปเกือกม้าข้ามข้อมือเข้าสู่ **Parona space** ได้",
+      "Deep Palmar Space Infections (Midpalmar vs Thenar): Midpalmar space infection ทำให้ **ฝ่ามือสูญเสียความเว้า (loss of normal palmar concavity)** + หลังมือบวมมาก (dorsal edema จาก lymphatic drainage); Collar-button web space abscess ทำให้สองนิ้วข้างเคียงกางออก (abducted digits) ต้องระบายทั้งด้านฝ่ามือและหลังมือ",
+      "Fight Bite (Human Bite over MCP — *Eikenella corrodens* + *S. aureus*): ห้ามเย็บปิดแผลปฐมภูมิเด็ดขาด! ต้องล้างแผลเปิด/debride ใน OR (ตรวจหา joint capsule penetration) + ให้ Amoxicillin-Clavulanate / Ampicillin-Sulbactam"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Hand infections.pdf (Nattawat Chomchalao, MD, FRCST — Plastic Surgery) p.9, 13, 17, 19–20"
+  },
+  {
+    "id": "surg-hand-tendon-injury-flexor-zones-pulleys-kessler-safe-splint",
+    "ward": "SURG",
+    "modality": "Clinical Anatomy / Surgical Guideline",
+    "diagnosis": "Hand Tendon Injuries: Flexor Tendon Pulleys (A2/A4), Verdan Zones I–V ('No Man's Land') & Intrinsic-Plus Safe Splint Angles",
+    "image": "/radiology/surg-hand-flexor-tendon-verdan-zones-i-to-v.webp",
+    "images": [
+      {
+        "view": "Flexor Tendon Anatomy — FDS (PIP) vs FDP (DIP) & Annular Pulleys A1–A5 (Crucial A2 & A4)",
+        "src": "/radiology/surg-hand-flexor-tendon-fds-fdp-a2-a4-pulleys.webp"
+      },
+      {
+        "view": "Verdan Flexor Tendon Zones I–V (Zone II 'No Man's Land' — FDS & FDP Inside Fibro-Osseous Sheath)",
+        "src": "/radiology/surg-hand-flexor-tendon-verdan-zones-i-to-v.webp"
+      },
+      {
+        "view": "Intrinsic-Plus ('Safe Position' / Edinburgh) Immobilization Splint Angles & Post-Repair Splinting",
+        "src": "/radiology/surg-hand-intrinsic-plus-safe-position-splint-angles.webp"
+      }
+    ],
+    "findings": [
+      "FDS vs FDP Bedside Testing & Crucial Pulleys: ตรวจ **FDP** โดยตรึงข้อ PIP ให้อยู่นิ่งแล้วให้ผู้ป่วยงอ **DIP**; ตรวจ **FDS** โดยตรึงนิ้วอื่นทั้งหมดเหยียดตรง (เพื่อตัดการทำงานของ FDP ซึ่งมีกล้ามเนื้อร่วมกัน) แล้วให้ผู้ป่วยงอ **PIP** ของนิ้วที่ตรวจ; **A2 และ A4 Annular Pulleys** สำคัญที่สุดในการป้องกัน bowstringing ห้ามตัดทำลาย!",
+      "Verdan Flexor Tendon Zones I–V: **Zone I** = distal ต่อ FDS insertion (มีเฉพาะ FDP); **Zone II ('No Man's Land')** = ตั้งแต่ distal palmar crease (A1 pulley) ถึงจุดเกาะ FDS ที่ middle phalanx มีทั้ง FDS+FDP อยู่ในปลอกแคบ เสี่ยงพังผืดยึดติดสูงที่สุด; **Zone III** = ฝ่ามือ (lumbrical origin); **Zone IV** = carpal tunnel; **Zone V** = proximal ต่อ carpal tunnel",
+      "Surgical Repair & Immobilization Timing: เย็บซ่อมด้วย **Modified Kessler core suture** (non-absorbable 3-0/4-0 nylon) + epitendinous suture; หากทำ primary repair ไม่ได้ให้ delayed primary ภายใน 3 สัปดาห์; Flexor tendon ซ่อมแล้วใส่ **Dorsal blocking slab นาน 4 สัปดาห์** (Extensor ซ่อมแล้วใส่ Volar slab 4–6 สัปดาห์)",
+      "Intrinsic-Plus ('Safe Position') Splint Cutoffs (ป้องกันข้อติดยึดถาวรโดยดึง collateral ligaments ให้ตึงเต็มที่!): **Wrist 30–50° extension**, **MCP joint 50–90° flexion**, **IP joints 0–10° flexion (เหยียดตรง)**, และ **Thumb palmar abduction**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Lect 51 Hand Injury.pdf (Division of Plastic Surgery, BAH) p.13, 15, 24–25, 29–30"
+  },
+  {
+    "id": "surg-peripheral-nerve-palsy-hand-radial-median-ulnar-replantation",
+    "ward": "SURG",
+    "modality": "Clinical Anatomy / Surgical Guideline",
+    "diagnosis": "Hand Peripheral Nerve Palsy (Radial, Median, Ulnar Sensory/Motor Maps) & Digit/Limb Replantation Golden Period (6h / 24h)",
+    "image": "/radiology/surg-hand-cutaneous-sensory-nerve-zones-volar-dorsal.webp",
+    "images": [
+      {
+        "view": "Cutaneous Sensory Autonomous Zones of Hand — Median, Ulnar & Radial Nerves (Volar & Dorsal)",
+        "src": "/radiology/surg-hand-cutaneous-sensory-nerve-zones-volar-dorsal.webp"
+      },
+      {
+        "view": "Median Nerve Palsy Above Elbow ('Hand of Benediction') vs Carpal Tunnel ('Ape Hand')",
+        "src": "/radiology/surg-hand-median-nerve-palsy-benediction-vs-ape-hand.webp"
+      },
+      {
+        "view": "Ulnar Nerve Palsy — 'Claw Hand' (4th–5th Digits), Interossei Wasting & Froment's Sign",
+        "src": "/radiology/surg-hand-ulnar-nerve-palsy-claw-hand-froment.webp"
+      },
+      {
+        "view": "Replantation Golden Period Cutoffs — Major Limb 6 hr vs Digit 24 hr Cold Preservation Protocol",
+        "src": "/radiology/surg-hand-replantation-golden-period-6hr-24hr-protocol.webp"
+      }
+    ],
+    "findings": [
+      "Autonomous Sensory Check Points (ตรวจก่อนฉีดยาชาทุกครั้ง!): **Median nerve** = ปลายนิ้วชี้ด้านฝ่ามือ (radial 3.5 digits); **Ulnar nerve** = ปลายนิ้วก้อย (ulnar 1.5 digits); **Radial nerve** = หลังง่ามนิ้วหัวแม่มือ-นิ้วชี้ (dorsal 1st web space)",
+      "Classic Motor Deformities: **Radial nerve** (spiral groove/humeral shaft fx) = **Wrist drop** (triceps ยังดีถ้าบาดเจ็บที่ spiral groove); **High Median nerve** (supracondylar) = **Hand of Benediction** เมื่อสั่งกำมือ (งอนิ้ว 1–3 ไม่ได้); **Low Median nerve (CTS)** = **Ape hand** (thenar wasting, loss of thumb opposition); **Ulnar nerve** = **Claw hand** นิ้วนาง–ก้อย (resting posture) + **Positive Froment's sign** (ใช้ FPL ชดเชย adductor pollicis ที่อ่อนแรง)",
+      "Replantation Indications (Good Candidates): **นิ้วหัวแม่มือ (Thumb — คิดเป็น 40% ของการทำงานมือ!)**, **Multiple digits**, Partial hand / wrist / forearm amputation, **ผู้ป่วยเด็กทุกราย**, และ Single digit ที่ขาด distal ต่อ FDS insertion (Zone I); **Poor Candidates**: severely crushed/avulsed, prolonged warm ischemia, single digit Zone II",
+      "Replantation Golden Period & Pre-Hospital Preservation Cutoffs: **Major limb (มีกล้ามเนื้อมาก) <= 6 ชั่วโมง**; **Digit (ไม่มีกล้ามเนื้อ) <= 24 ชั่วโมง (cold ischemia)**; **วิธีเก็บรักษาชิ้นส่วนที่ถูกต้อง**: ล้างด้วย NSS (ห้าม debride/ห้าม clamp เส้นเลือดที่ stump!), ห่อด้วยผ้าก๊อซชุบ NSS หมาด ๆ -> ใส่ถุงพลาสติกปิดสนิท -> แช่ในถุงน้ำผสมน้ำแข็ง (4°C — **ห้ามให้นิ้วสัมผัสน้ำแข็งโดยตรง** ป้องกัน frostbite!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Lect 51 Hand Injury.pdf (Division of Plastic Surgery, BAH) p.12, 35–40, 45–47"
+  },
+  {
+    "id": "med-myasthenia-gravis-lems-botulism-nmj-rns-decremental-waveform",
+    "ward": "MED",
+    "modality": "Electrophysiology (NCS/RNS) / Pathophysiology",
+    "diagnosis": "Neuromuscular Junction Disorders: Myasthenia Gravis (RNS Decremental > 10%), LEMS (VGCC / SCLC) & Botulism (SNARE)",
+    "image": "/radiology/med-nmj-myasthenia-gravis-rns-decremental-waveform.webp",
+    "images": [
+      {
+        "view": "Botulism — Presynaptic SNARE Protein Cleavage (24–72h Descending Ocular -> Bulbar -> Respiratory)",
+        "src": "/radiology/med-nmj-botulism-presynaptic-snare-cleavage.webp"
+      },
+      {
+        "view": "Lambert-Eaton Myasthenic Syndrome (LEMS) — Presynaptic VGCC Antibodies (50% SCLC, Exercise Augmentation)",
+        "src": "/radiology/med-nmj-lems-presynaptic-vgcc-sclc-mechanism.webp"
+      },
+      {
+        "view": "Myasthenia Gravis (MG) — Postsynaptic Nicotinic AChR Autoantibodies & Receptor Downregulation",
+        "src": "/radiology/med-nmj-myasthenia-gravis-postsynaptic-nachr-antibody.webp"
+      },
+      {
+        "view": "Repetitive Nerve Stimulation (RNS 3–5 Hz) — Normal vs Classic MG Decremental Response Waveform",
+        "src": "/radiology/med-nmj-myasthenia-gravis-rns-decremental-waveform.webp"
+      }
+    ],
+    "findings": [
+      "Myasthenia Gravis (MG — Postsynaptic nAChR / Anti-MuSK): อาการเด่นคือ **Fatigable weakness ที่แย่ลงตอนเย็นและดีขึ้นหลังพัก** (ptosis, diplopia, bulbar dysphagia/dysarthria, proximal limb & respiratory muscle weakness — ไม่มี sensory loss และ DTR ปกติ); ตรวจ **Ice-pack test**, **Anti-AChR Ab**, และส่ง **CT Chest ทุกรายเพื่อคัดกรอง Thymoma**!",
+      "Repetitive Nerve Stimulation (RNS — Low Rate 3–5 Hz) Cutoff: ใน MG พบ **Decremental CMAP response > 10%** ระหว่างกระตุ้นครั้งที่ 1 กับครั้งที่ 4–5 (แสดง safety factor ที่ NMJ ลดลง); หากสงสัย **Myasthenic Crisis** ให้ประเมิน Single-Breath Count (< 20) / FVC (< 15–20 mL/kg) / NIF (< 20–30 cmH2O) และใส่ท่อช่วยหายใจก่อน CO2 คั่ง + ให้ **IVIG หรือ PLEX**!",
+      "Lambert-Eaton Myasthenic Syndrome (LEMS — Presynaptic VGCC): อ่อนแรงกล้ามเนื้อต้นขา/สะโพก + **hyporeflexia** + อาการ autonomic (ปากแห้ง) แต่ **แรงและ reflex ดีขึ้นหลังออกแรงซ้ำ (Post-exercise facilitation / Incremental response > 100% บน High-frequency RNS)**; **~50% พบร่วมกับ Small-Cell Lung Cancer (SCLC)** ต้องส่ง CT Chest ค้นหามะเร็งเสมอ!",
+      "Botulism (Presynaptic SNARE Cleavage — อาหารกระป๋อง/หน่อไม้ปี๊บ/น้ำผึ้งในทารก): เกิดเฉียบพลันใน **24–72 ชม.** อ่อนแรงจากบนลงล่าง (**descending paralysis**: ตาพร่า/รูม่านตาขยายไม่ตอบสนองแสง -> กลืนลำบาก -> แขนขา -> หยุดหายใจ) ต้องให้ **Botulinum Antitoxin** เร็วที่สุด!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/Subround neuromuscular dis.pdf (MDCU / BAH Neurology Subspecialty Round) p.12, 21, 33, 39, 41"
+  },
+  {
+    "id": "med-bleeding-disorders-hemophilia-severity-hemostasis-gluteal-ct",
+    "ward": "MED",
+    "modality": "CT / Laboratory Algorithm",
+    "diagnosis": "Bleeding Disorders & Hemophilia A/B: Primary vs Secondary Hemostasis, Factor Severity Cutoffs (< 1% / 1–5% / 6–30%) & Deep Hematoma CT",
+    "image": "/radiology/med-hemophilia-deep-gluteal-hematoma-contrast-ct.webp",
+    "images": [
+      {
+        "view": "Primary (Platelet/Vascular — Mucocutaneous) vs Secondary Hemostasis (Coagulation — Deep Hematoma)",
+        "src": "/radiology/med-bleeding-primary-vs-secondary-hemostasis-comparison.webp"
+      },
+      {
+        "view": "Hemophilia A/B Clinical Severity Classification by Factor VIII / IX Activity (< 1%, 1–5%, 6–30%)",
+        "src": "/radiology/med-hemophilia-severity-factor-level-cutoffs.webp"
+      },
+      {
+        "view": "Contrast CT Pelvis & Upper Thigh — Massive Deep Gluteal Hematoma in Severe Hemophilia B",
+        "src": "/radiology/med-hemophilia-deep-gluteal-hematoma-contrast-ct.webp"
+      }
+    ],
+    "findings": [
+      "Primary vs Secondary Hemostasis Differentiation: **Primary (Platelet/vWF/Vascular)** -> เลือดออกทันที, ผิวตื้น/เยื่อบุ (petechiae, purpura, epistaxis, bleeding per gum, hypermenorrhea); **Secondary (Coagulation factors — Hemophilia)** -> เลือดออกช้าหลังบาดเจ็บ, เลือดออกลึกในกล้ามเนื้อ (**deep tissue/gluteal/iliopsoas hematoma**) และในข้อ (**hemarthrosis**)",
+      "Hemophilia A (Factor VIII) & B (Factor IX) Severity Cutoffs: **Severe (< 1%)** = เลือดออกเองในข้อ/กล้ามเนื้อตั้งแต่วัยเด็ก + เสี่ยงเลือดออกในสมอง (ICH) สูงสุด; **Moderate (1–5%)** = เลือดออกหลังบาดเจ็บเล็กน้อย/ทำฟัน; **Mild (6–30%)** = เลือดออกหลังผ่าตัด/อุบัติเหตุรุนแรง",
+      "Coagulogram & Mixing Study Pearl: Isolated prolonged **aPTT** (PT/INR และ Platelet ปกติ) -> ส่ง **1:1 Mixing Study**: หากแก้ไขกลับมาปกติ = **Factor deficiency (VIII, IX, XI, XII)**; หากไม่แก้ไข = **Inhibitor (Lupus anticoagulant หรือ Acquired Factor VIII inhibitor)**",
+      "Contrast CT Deep Tissue Hematoma & Factor Replacement Formula: CT แสดงก้อนเลือดขนาดใหญ่ในชั้นกล้ามเนื้อสะโพก/ต้นขา (ประเมิน active extravasation และ compartment syndrome!); **Factor VIII Dose (IU) = (Target − Baseline %) × BW (kg) × 0.5** (t½ ~8–12 hr); **Factor IX Dose (IU) = (Target − Baseline %) × BW (kg) × 1.0** (t½ ~18–24 hr); ห้ามฉีดยา IM และห้ามให้ NSAIDs/Aspirin!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/SubRound_Approach to bleeding.pdf (MDCU / BAH Hematology Subspecialty Round) p.7–12"
+  },
+  {
+    "id": "ped-limp-child-weakness-localization-sma-smn1-gbs-aidp",
+    "ward": "PED",
+    "modality": "Clinical Diagnostic Matrix / Neuro-Localization",
+    "diagnosis": "Pediatric Weakness & Limp Child Syndrome: Neuro-Axis Localization, SMA Type I (SMN1) & Guillain-Barré Syndrome (AIDP)",
+    "image": "/radiology/ped-limp-child-weakness-neuro-axis-localization-table.webp",
+    "images": [
+      {
+        "view": "Pediatric Weakness Neuro-Anatomical Localization Matrix (Brain / Cord / AHC / Nerve / NMJ / Muscle)",
+        "src": "/radiology/ped-limp-child-weakness-neuro-axis-localization-table.webp"
+      },
+      {
+        "view": "Spinal Muscular Atrophy (SMA Type I Werdnig-Hoffmann) — Clinical Hallmarks & SMN1 Deletion (95%)",
+        "src": "/radiology/ped-sma-type-1-werdnig-hoffmann-clinical-smn1.webp"
+      },
+      {
+        "view": "Guillain-Barré Syndrome (AIDP) — CSF Cyto-Albuminologic Dissociation, NCS & IVIG/PLEX",
+        "src": "/radiology/ped-gbs-aidp-csf-cytoalbuminologic-dissociation-ivig.webp"
+      }
+    ],
+    "findings": [
+      "Neuro-Axis Localization Matrix: **Brain/Cord (UMN)** = hyperreflexia + Babinski/clonus (+ sensory level/bowel-bladder ใน spinal cord); **Anterior Horn Cell (SMA/Polio)** = proximal > distal weakness, **absent DTRs**, **tongue/muscle fasciculations**, normal sensation; **Peripheral Nerve (GBS)** = distal/ascending weakness, **areflexia**, sensory loss; **NMJ (MG)** = fatigable ocular/bulbar, normal DTRs; **Muscle (DMD)** = proximal weakness, normal/reduced DTRs, high CK",
+      "Spinal Muscular Atrophy (SMA — Autosomal Recessive `SMN1` Deletion 95%): **Type I (Werdnig-Hoffmann)** อ่อนปวกเปียกก่อนอายุ 6 เดือน (ไม่เคยนั่งได้), **absent DTRs**, **tongue fasciculations**, bell-shaped chest, normal cognition; การรักษาจำเพาะด้วย **SMN-modifying therapy** (Nusinersen, Risdiplam, Onasemnogene abeparvovec [Zolgensma] สำหรับอายุ < 2 ปี)",
+      "Guillain-Barré Syndrome / AIDP (มักตามหลังติดเชื้อ *Campylobacter jejuni* > 50%): กล้ามเนื้ออ่อนแรงสมมาตรไล่จากขาขึ้นบน (ascending paralysis) + **areflexia** (จุดต่ำสุดใน <= 2–4 สัปดาห์) + เสี่ยง autonomic instability & respiratory failure (50% มี bilateral facial weakness); Miller Fisher variant = **Ophthalmoplegia + Ataxia + Areflexia**",
+      "GBS Diagnostic & Emergency Management Cutoffs: **LP CSF** พบ **Cyto-albuminologic dissociation** (**WBC < 10 cells/mm³** แต่ protein สูงชัดหลังสัปดาห์แรก — หาก WBC > 50 ให้สงสัย polio/transverse myelitis/HIV!); NCS พบ absent F-wave & slow conduction velocity -> รักษาด้วย **IVIG 2 g/kg (แบ่งให้ 2–5 วัน) หรือ PLEX** + เฝ้าระวังการหายใจใกล้ชิด (ห้ามให้ steroid เดี่ยวในการรักษา GBS!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NEURO/-Limp Child Syndrome2025.pdf (Pediatric Neurology 2025) p.11, 23–25, 30–32"
+  },
+  {
+    "id": "ped-duchenne-muscular-dystrophy-dmd-gower-sign-pseudohypertrophy",
+    "ward": "PED",
+    "modality": "Clinical Diagnostic Atlas / Genetic Screening",
+    "diagnosis": "Duchenne Muscular Dystrophy (DMD): Clinical Hallmarks, Gower's Sign Maneuver & Calf Pseudohypertrophy (CK / Dystrophin MLPA)",
+    "image": "/radiology/ped-dmd-gower-sign-sequential-maneuver-diagram.webp",
+    "images": [
+      {
+        "view": "Duchenne Muscular Dystrophy (DMD) — Proximal Weakness, Lumbar Lordosis & Clinical Hallmarks",
+        "src": "/radiology/ped-dmd-duchenne-muscular-dystrophy-clinical-signs.webp"
+      },
+      {
+        "view": "Gower's Sign Sequential Maneuver — Climbing Up Own Legs Due to Hip/Thigh Extensor Weakness",
+        "src": "/radiology/ped-dmd-gower-sign-sequential-maneuver-diagram.webp"
+      },
+      {
+        "view": "Bilateral Calf Pseudohypertrophy (Fat & Fibrous Tissue Replacement in Gastrocnemius)",
+        "src": "/radiology/ped-dmd-calf-pseudohypertrophy-clinical-sign.webp"
+      }
+    ],
+    "findings": [
+      "Epidemiology & Presentation (X-Linked Recessive — Dystrophin Gene Mutation): พบในเด็กชาย เริ่มอาการช่วง **3–5 ปี** ด้วยพัฒนาการกล้ามเนื้อมัดใหญ่ช้า, เดินเขย่งปลายเท้า (toe walking), ล้มบ่อย, ลุกขึ้น/ขึ้นบันไดลำบาก, **Waddling gait (Trendelenburg)**, และ **lumbar hyperlordosis**; มักต้องใช้รถเข็นช่วงอายุ **7–12 ปี**",
+      "Gower's Sign (Pathognomonic Bedside Maneuver): เมื่อให้เด็กนอนหงายหรือนั่งกับพื้นแล้วลุกยืน เด็กต้องพลิกคว่ำตั้งเข่า เหยียดขา แล้วใช้มือสองข้างค่อย ๆ \"ไต่ขึ้นตามหน้าแข้งและต้นขา\" เพื่อดันลำตัวให้ตั้งตรง เนื่องจากกล้ามเนื้อเหยียดสะโพกและต้นขา (gluteus maximus / quadriceps) อ่อนแรง",
+      "Bilateral Calf Pseudohypertrophy: น่องโตแข็งดูเหมือนมีกล้ามเนื้อใหญ่ แต่แท้จริงเกิดจากกล้ามเนื้อเสื่อมสลายและถูกแทนที่ด้วย **ไขมันและพังผืด (fibrofatty infiltration)**",
+      "Diagnostic Cutoffs & Multidisciplinary Surveillance: คัดกรองเบื้องต้นด้วย **Serum Creatine Kinase (CK) สูงมากผิดปกติ** (มัก **> 10–100 เท่าของค่าปกติ / > 10,000 U/L**!) -> ยืนยันด้วย **Dystrophin gene MLPA mutation analysis**; การรักษาหลักคือ **Corticosteroids (Prednisolone / Deflazacort)** เพื่อชะลอการเสื่อม + ตรวจติดตาม **Pulmonary function test (FVC)** และ **Echocardiogram** (คัดกรอง dilated cardiomyopathy) สม่ำเสมอ"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NEURO/-Limp Child Syndrome2025.pdf (Pediatric Neurology 2025) p.39–44"
   }
 ]

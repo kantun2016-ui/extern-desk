@@ -9032,5 +9032,236 @@
       "**Imaging Surveillance & Approved Pediatric Antivirals**: ส่ง **Liver Ultrasound + AFP** ติดตาม Cirrhosis/HCC และ **Transient Elastography (FibroScan)** ประเมิน Fibrosis (`Cirrhosis >= 11 kPa` หรือ `APRI >= 2.0`); ยาหลักในเด็ก: **Entecavir** (`>= 2 ปี`), **Tenofovir / TDF** (`>= 12 ปี`), หรือ Peg-IFN-alpha (ห้ามหยุดยาเองเพราะเสี่ยง Severe Hepatitis Flare!)"
     ],
     "source_note": "Y4/PED/LECTURE/GI/-liver disease in children.pdf (Wyllie 5e & Hepatol Int; p.43, 45, 47–48)"
+  },
+  {
+    "id": "med-stroke-aspects-score-mtici-vascular-territories-ct",
+    "ward": "MED",
+    "modality": "Acute Stroke Brain CT/MRI & Angiography Atlas — Arterial Territories, 10-Point ASPECTS & mTICI Reperfusion (3 Views)",
+    "diagnosis": "Acute Ischemic Stroke Neuroradiology — Arterial Territories, 10-Point ASPECTS & mTICI Mechanical Thrombectomy Cutoffs",
+    "image": "/radiology/med-stroke-aspects-10point-ganglionic-supraganglionic-ct.webp",
+    "images": [
+      {
+        "view": "10-Point ASPECTS (Alberta Stroke Program Early CT Score) — Ganglionic (M1–M3, C, I, IC, L) & Supraganglionic (M4–M6) Regions (Cutoff >= 6!)",
+        "src": "/radiology/med-stroke-aspects-10point-ganglionic-supraganglionic-ct.webp"
+      },
+      {
+        "view": "Axial Brain CT/MRI Vascular Territories Map — ICA, MCA, ACA, Cerebellar (SCA/AICA/PICA), Thalamic & PCA Infarct Patterns",
+        "src": "/radiology/med-stroke-arterial-territories-ica-mca-aca-pca-ct-mri.webp"
+      },
+      {
+        "view": "Modified TICI (mTICI 0–3) Cerebral Angiographic Reperfusion Score & AHA/ASA Mechanical Thrombectomy Eligibility Cutoffs",
+        "src": "/radiology/med-stroke-mtici-reperfusion-thrombectomy-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**10-Point ASPECTS Score บน Non-Contrast CT Brain (ภาพที่ 1)**: เริ่มต้น **10 คะแนน** ลบออก **1 คะแนน** ต่อทุกเขตที่พบ Early ischemic change (Hypodensity / Loss of gray-white differentiation / Sulcal effacement) ใน 2 ระดับ: (1) **Ganglionic level (7 เขต)**: **C**audate, **I**nsular ribbon, **I**nternal **C**apsule, **L**entiform nucleus และ **M1–M3**; (2) **Supraganglionic level (3 เขต)**: **M4–M6** — **Cutoff สำคัญ**: **`ASPECTS >= 6`** เป็นเกณฑ์มาตรฐาน Mechanical Thrombectomy (และ `< 6` หรือ `> 1/3 MCA territory` เพิ่มความเสี่ยง Hemorrhagic transformation หลัง IV rt-PA!)",
+      "**การแยกเขตหลอดเลือดสมองบน CT/MRI (ภาพที่ 2)**: แยก **MCA** (หน้า-แขนอ่อนแรงมากกว่าขา, Aphasia/Neglect), **ACA** (ขาอ่อนแรงมากกว่าแขน, Abulia), **PCA** (Contralateral homonymous hemianopia ± Macular sparing), **ICA** (Pan-hemispheric), และ **Posterior fossa / Cerebellar (PICA/AICA/SCA)** (Ataxia, Vertigo, Crossed signs — ระวัง Cerebellar edema กด Fourth ventricle ต้องส่ง Neuro Sx ทำ Suboccipital decompression!)",
+      "**mTICI Reperfusion & Mechanical Thrombectomy Cutoffs (ภาพที่ 3)**: เกณฑ์ส่งทำ **Endovascular Thrombectomy (< 6 ชม.)**: **Pre-stroke `mRS 0–1`**, **Large Vessel Occlusion (ICA หรือ Proximal M1 MCA)** บน CTA, **`NIHSS >= 6`**, และ **`ASPECTS >= 6`** (ขยายได้ถึง **6–24 ชม.** หากผ่านเกณฑ์ **DAWN / DEFUSE-3** perfusion mismatch!); เป้าหมายการเปิดหลอดเลือดสำเร็จคือ **`mTICI 2b–3`** (`>= 50%` ถึง Complete reperfusion!)"
+    ],
+    "source_note": "Y4/MED/Lecture/-Cerebrovascular disease ปี 4 100625.pdf (AHA/ASA & Thai Ischemic Stroke CPG; p.53, 61–62, 70)"
+  },
+  {
+    "id": "med-stroke-arterial-vs-venous-territories-toast-rtpa-cutoffs",
+    "ward": "MED",
+    "modality": "Stroke & Coma Localization Atlas — Arterial vs Venous Territories, Brainstem Postures & rt-PA Contraindications (3 Views)",
+    "diagnosis": "Stroke & Coma Bedside Localization — Arterial vs Venous Territories, Brainstem Signs & IV rt-PA Time/Safety Cutoffs",
+    "image": "/radiology/med-stroke-arterial-vs-venous-territories-homunculus.webp",
+    "images": [
+      {
+        "view": "Arterial vs Venous Cerebral Territories Comparison (Crossing Arterial Boundaries = Suspect CVST!) & Cortical Sensory/Motor Homunculus",
+        "src": "/radiology/med-stroke-arterial-vs-venous-territories-homunculus.webp"
+      },
+      {
+        "view": "Comatose Patient Brainstem Localization — Respiratory Patterns (Cheyne-Stokes / Hyperventilation / Apneusis / Ataxic) & Decorticate vs Decerebrate Postures",
+        "src": "/radiology/med-coma-brainstem-respiratory-patterns-decorticate-decerebrate.webp"
+      },
+      {
+        "view": "Acute Stroke 'Time-Is-Brain' Door-to-Needle (< 60 min / 4.5h rt-PA) Timeline & Class III Absolute Contraindications Cutoffs",
+        "src": "/radiology/med-stroke-time-is-brain-timeline-rtpa-contraindications.webp"
+      }
+    ],
+    "findings": [
+      "**Arterial vs Venous Infarction & Homunculus (ภาพที่ 1)**: หากพบรอยโรค/เลือดออกบน CT/MRI ที่ **ไม่ตรงตามเขต Arterial territory เดียว (Crosses arterial boundaries)** หรือเป็น Bilateral parasagittal / Hemorrhagic venous infarct ในคนอายุน้อย/ตั้งครรภ์ -> **สงสัย Cerebral Venous Sinus Thrombosis (CVST) และส่ง CTV/MRV ทันที!**",
+      "**Brainstem Localization ในผู้ป่วยซึม/โคม่า (ภาพที่ 2)**: (1) **Decorticate posturing** (แขนงอ ขาเหยียด) = พยาธิสภาพ **เหนือ Red nucleus** (Cerebral hemispheres / Internal capsule) vs **Decerebrate posturing** (แขนเหยียดหมุนเข้าใน ขาเหยียด) = **ใต้ Red nucleus** (Midbrain / Upper pons — พยากรณ์โรคแย่กว่า!); (2) **Respiratory patterns**: **Cheyne-Stokes** (Forebrain/Diencephalon) -> **Central neurogenic hyperventilation** (Midbrain/Upper pons) -> **Apneustic** (Mid/Lower pons) -> **Ataxic/Biot's** (Medulla -> เสี่ยง Respiratory arrest ทันที!)",
+      "**IV rt-PA Time-Target & Class III Safety Cutoffs (ภาพที่ 3)**: Door-to-CT **`<= 25 นาที`**, Door-to-Needle **`<= 60 นาที`** ภายใน **`<= 4.5 ชม.`** (Last Seen Normal!); **ห้ามให้ IV rt-PA (Class III Harm)** เมื่อ: **`BP > 185/110 mmHg`** ที่ลดไม่ได้, **`Plt < 100,000`**, **`INR > 1.7` / `aPTT > 40 s` / `PT > 15 s`**, **`Glucose < 50 mg/dL`**, กิน **DOACs** ภายใน 48 ชม., มีประวัติ **ICH/SAH/Intracranial neoplasm**, **Aortic arch dissection**, หรือ **Acute head trauma / Ischemic stroke / Major intracranial-spine Sx ภายใน 3 เดือน**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Cerebrovascular disease ปี 4 100625.pdf (p.8, 11, 38–39, 63, 68)"
+  },
+  {
+    "id": "obgyn-postpartum-hemorrhage-tamponade-blynch-ligation-rtcog",
+    "ward": "OBGYN",
+    "modality": "Postpartum Hemorrhage (PPH) Procedural & Surgical Diagrams — Balloon Tamponade, B-Lynch Suture & Vessel Ligation (3 Views)",
+    "diagnosis": "Postpartum Hemorrhage (PPH — RTCOG 2565) — Balloon Tamponade, B-Lynch Compression Suture & Genital Tract Laceration",
+    "image": "/radiology/obgyn-pph-bakri-condom-balloon-tamponade-rtcog.webp",
+    "images": [
+      {
+        "view": "Intrauterine Balloon Tamponade for Refractory Atonic PPH — Bakri Balloon (300–500 mL) & Double Condom Catheter Balloon (500–700 mL, Keep 12–24h — RTCOG)",
+        "src": "/radiology/obgyn-pph-bakri-condom-balloon-tamponade-rtcog.webp"
+      },
+      {
+        "view": "Conservative Surgical Hemostasis — B-Lynch Uterine Compression Suture & Stepwise Pelvic Vessel Ligation (Uterine / Utero-Ovarian / Internal Iliac Artery)",
+        "src": "/radiology/obgyn-pph-blynch-compression-suture-vessel-ligation.webp"
+      },
+      {
+        "view": "Genital Tract Trauma (20% of PPH) — Deep Perineal/Vulvovaginal Laceration (Anal Sphincter) & Deep Cervical Laceration Repair Diagrams",
+        "src": "/radiology/obgyn-pph-perineal-vulvovaginal-cervical-laceration-repair.webp"
+      }
+    ],
+    "findings": [
+      "**RTCOG 2565 / ACOG PPH Cutoffs & Balloon Tamponade (ภาพที่ 1)**: นิยาม PPH = เสียเลือด **`>= 1,000 mL`** หรือเสียเลือดร่วมกับอาการ Hypovolemia ภายใน 24 ชม. (เฝ้าระวังทันทีตั้งแต่ `> 500 mL` หลังคลอดทางช่องคลอด!); ให้ **Tranexamic acid `1 g IV` ภายใน 3 ชม.** + First-line Oxytocin -> Second-line Methergine (ห้ามใน HTN/Preeclampsia!), Misoprostol, Nalador; หากไม่ตอบสนองต่อ Uterotonics -> ทำ **Bimanual compression** และใส่ **Bakri balloon (`300–500 mL` NSS)** หรือ **Double Condom Balloon (`500–700 mL` NSS)** คาไว้นาน **`12–24 ชม.`** + Pack vaginal gauze + คาสาย Foley!",
+      "**Surgical Hemostasis เมื่อล้มเหลวต่อ Tamponade (ภาพที่ 2)**: (1) **B-Lynch Compression Suture** (เย็บรัดตัวมดลูกแนวตั้งเพื่อบีบ Myometrium หยุดเลือดใน Atonic PPH ที่ต้องการมีบุตรต่อ), (2) **Stepwise Pelvic Vessel Ligation** (Uterine artery -> Utero-ovarian artery -> Internal iliac artery ligation), หรือ **Uterine Artery Embolization (UAE)** หาก Hemodynamically stable -> และ **Peripartum Hysterectomy** เป็นทางเลือกสุดท้ายช่วยชีวิต!",
+      "**Trauma (20% of PPH) & Massive Transfusion Targets (ภาพที่ 3)**: หากมดลูกหดรัดตัวดีแต่เลือดยังไหลแดงสด -> ตรวจหา **Cervical laceration (`> 2 cm` หรือเลือดออกต้องเย็บซ่อม!)** และ **Deep vulvovaginal / 3rd–4th degree perineal tear** (ประเมิน Anal sphincter & Rectal mucosa); เกณฑ์ให้เลือดใน Massive PPH (RTCOG 2565): **`PRC : FFP : Platelet = 1 : 1 : 1`**, คุม **`Plt > 75,000`**, **`Fibrinogen > 200 mg/dL`**, **`PT/aPTT < 1.5× normal`**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Postpartum hemorrhage.pdf (RTCOG 2565 & Williams Obstetrics; p.32, 41–45)"
+  },
+  {
+    "id": "obgyn-preterm-labor-cervical-length-ffn-pprom-algorithms",
+    "ward": "OBGYN",
+    "modality": "Preterm Labor & PPROM Ultrasound/Algorithm Atlas — TVS Cervical Length, fFN, Cerclage & ACOG PPROM Management (3 Views)",
+    "diagnosis": "Preterm Labor & PPROM — TVS Cervical Length Cutoffs (< 20 / < 25 mm), fFN, Antenatal Steroids & GA-Based Management",
+    "image": "/radiology/obgyn-preterm-labor-tvs-cervical-length-ffn-algorithm.webp",
+    "images": [
+      {
+        "view": "Transvaginal Ultrasound Cervical Length (TVS CL) Measurement Technique (Empty Bladder, Internal to External Os) & Threatened Preterm Labor Algorithm with fFN",
+        "src": "/radiology/obgyn-preterm-labor-tvs-cervical-length-ffn-algorithm.webp"
+      },
+      {
+        "view": "Antenatal Corticosteroid GA Recommendations (24–33+6 & Late Preterm 34–36+6 wks) & Cervical Cerclage Indications (Prior PTB < 34w + CL < 25 mm)",
+        "src": "/radiology/obgyn-preterm-antenatal-corticosteroids-cerclage-cutoffs.webp"
+      },
+      {
+        "view": "Universal vs Selective Cervical Length Screening Flowchart & ACOG GA-Based Management of Preterm PROM (PPROM)",
+        "src": "/radiology/obgyn-preterm-cl-screening-pprom-ga-management.webp"
+      }
+    ],
+    "findings": [
+      "**TVS Cervical Length (CL) Cutoffs ใน Threatened Preterm Labor `< 34 wks` (ภาพที่ 1)**: วัด TVS CL ขณะกระเพาะปัสสาวะว่างจาก Internal os -> External os (บันทึกค่าที่สั้นที่สุดจาก 3 ครั้ง): (1) **`CL < 20 mm`** (หรือ **`< 15 mm`** หากไม่มี fFN) -> **Treat ทันที!** (Antenatal steroid + Tocolysis + GBS prophylaxis + MgSO4 neuroprotection หาก `< 32 wks`); (2) **`CL 20–29 mm`** -> ส่ง **Fetal Fibronectin (fFN)** (fFN+ -> Treat | fFN− -> Discharge/Observe); (3) **`CL >= 30 mm`** -> โอกาสคลอดใน 7 วันต่ำมาก -> Discharge/Expectant!",
+      "**Antenatal Steroids, MgSO4 & Prevention Cutoffs (ภาพที่ 2–3)**: (1) **Antenatal Corticosteroid** (Dexamethasone `6 mg IM q12h × 4` หรือ Betamethasone `12 mg IM q24h × 2`): แนะนำทุกรายที่ **`GA 24–33+6 wks`** (และพิจารณาใน Late preterm **`34–36+6 wks`** ที่ยังไม่เคยได้ยา); (2) **MgSO4 Neuroprotection**: แนะนำที่ **`GA 24–31+6 wks`** (`NNT = 63` ป้องกัน Cerebral palsy!); (3) **Short Cervix Prevention (`GA 16–24 wks`)**: หากไม่มีประวัติ PTB แต่ **`CL <= 25 mm`** -> **Vaginal Micronized Progesterone `200 mg` OD จนถึง 36 wks** | หากมีประวัติ **Prior spontaneous PTB `< 34 wks` + `CL < 25 mm` ที่ `< 24 wks`** -> พิจารณา **Cervical Cerclage**!",
+      "**ACOG GA-Based Management of PPROM (ภาพที่ 3 ขวา)**: **`>= 34+0 wks`** -> Deliver (Induction/C-section + GBS prophylaxis) | **`24–33+6 wks`** -> **Expectant management** + **Latency antibiotics** (Ampicillin + Erythromycin/Azithromycin × 7 วัน) + Single-course Corticosteroid + MgSO4 (`< 32 wks`) — **ห้ามให้ Tocolysis ใน PPROM** และรีบยุติการตั้งครรภ์ทันทีหากมี **Chorioamnionitis / Abruption / Non-reassuring FHR**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-Preterm-PROM.pdf (ACOG & RTCOG; p.28, 30, 35, 45, 47, 50)"
+  },
+  {
+    "id": "obgyn-menopause-straw10-bmd-tscore-mht-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Menopause & Postmenopausal Osteoporosis Atlas — STRAW +10 Staging, Hormone Cutoffs & WHO/ISCD DEXA T-Score (2 Views)",
+    "diagnosis": "Menopause, POI & Postmenopausal Osteoporosis — STRAW +10 Staging, DEXA BMD T-Score Cutoffs & MHT Indications",
+    "image": "/radiology/obgyn-menopause-dexa-bmd-tscore-thai-mht-indications.webp",
+    "images": [
+      {
+        "view": "WHO / ISCD DEXA Bone Mineral Density (BMD) T-Score Cutoffs (Osteopenia -1.0 to -2.5 | Osteoporosis <= -2.5) & Thai Menopause Society 2564 MHT Indications",
+        "src": "/radiology/obgyn-menopause-dexa-bmd-tscore-thai-mht-indications.webp"
+      },
+      {
+        "view": "STRAW +10 Staging System for Reproductive Aging & Postmenopausal Hormone Profile (FSH 10–20x Rise, Estradiol 10–20 pg/mL)",
+        "src": "/radiology/obgyn-menopause-straw10-staging-hormone-profile.webp"
+      }
+    ],
+    "findings": [
+      "**WHO / ISCD DEXA BMD T-Score Cutoffs (ภาพที่ 1 ซ้าย)**: ใช้ **T-score** ในหญิงวัยหมดประจำเดือนและชายอายุ `>= 50 ปี` (วัด Lumbar spine L1–L4, Femoral neck & Total hip — ใช้ค่าที่ต่ำที่สุด!): **Normal** = **`T-score >= -1.0`** | **Osteopenia (Low bone mass)** = **`-1.0 ถึง -2.5`** | **Osteoporosis** = **`T-score <= -2.5`** | **Severe/Established Osteoporosis** = **`T-score <= -2.5` ร่วมกับ Fragility fracture** (ในหญิงก่อนหมดประจำเดือนใช้ **Z-score `<= -2.0`** = 'Below expected range for age'!)",
+      "**Menopause, Early Menopause & POI Diagnostic Cutoffs (ภาพที่ 2)**: **Natural Menopause** = ขาดประจำเดือนต่อเนื่อง **`>= 12 เดือน`** ในหญิงอายุ `> 45 ปี` (อายุเฉลี่ย ~51–52 ปี, **วินิจฉัยจากคลินิกไม่ต้องเจาะ FSH ทุกราย!**); **Early Menopause** = อายุ **`40–45 ปี`**; **Primary Ovarian Insufficiency (POI)** = อายุ **`< 40 ปี`** (ต้องยืนยันด้วย **FSH สูงระดับวัยหมดประจำเดือนซ้ำ 2 ครั้งห่างกัน `>= 4 สัปดาห์`** + Estradiol ต่ำ `10–20 pg/mL`!)",
+      "**Thai Menopause Society (TMS 2564) & FDA MHT Indications (ภาพที่ 1 ขวา)**: (1) **Moderate-to-severe Vasomotor Symptoms (VMS)** (ร้อนวูบวาบ/เหงื่อออกกลางคืน — MHT มีประสิทธิภาพดีที่สุด เริ่มภายใน **Window of Opportunity**: อายุ `< 60 ปี` หรือหมดประจำเดือน `< 10 ปี`!), (2) **Genitourinary Syndrome of Menopause (GSM / Vaginal atrophy)** (เลือก Low-dose **Local vaginal estrogen** หากมีอาการเฉพาะช่องคลอด), (3) **POI / Early menopause (`< 45 ปี`)** (ต้องให้ MHT จนถึงอายุ ~51 ปีเพื่อป้องกันกระดูกพรุนและ CVD!), (4) **ป้องกัน Osteoporosis** ในผู้มีความเสี่ยงสูง (*จำไว้: หญิงที่ยังมีมดลูก ต้องให้ Estrogen + Progestogen เสมอเพื่อป้องกัน Endometrial cancer!*)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Menopause Student 18-08-2568.pdf (Speroff 9e, Novak 16e, TOPF 2021 & TMS 2564; p.10, 19, 44, 50)"
+  },
+  {
+    "id": "ped-apsgn-post-streptococcal-gn-course-biopsy-pathology",
+    "ward": "PED",
+    "modality": "Pediatric APSGN Multimodal Diagnostic Atlas — Urine RBC Casts, Renal US, C3 Recovery Curve, Biopsy Indications & Pathology (3 Views)",
+    "diagnosis": "Pediatric Acute Post-Streptococcal Glomerulonephritis (APSGN) — Urine Microscopy, C3 Course, Biopsy Cutoffs & Pathology",
+    "image": "/radiology/ped-apsgn-pathology-lm-if-starry-sky-em-humps.webp",
+    "images": [
+      {
+        "view": "APSGN Renal Biopsy Pathology — LM (Mesangial & Endocapillary Hypercellularity), IF ('Starry-Sky' Granular C3/IgG) & EM (Subepithelial 'Humps')",
+        "src": "/radiology/ped-apsgn-pathology-lm-if-starry-sky-em-humps.webp"
+      },
+      {
+        "view": "Glomerular Urine Microscopy (Dysmorphic RBCs & RBC Casts) & Pediatric Renal Ultrasound (Enlarged Echogenic Kidneys vs Shrunken CKD)",
+        "src": "/radiology/ped-apsgn-urine-rbc-cast-microscopy-renal-us.webp"
+      },
+      {
+        "view": "APSGN Clinical Resolution Timeline (HTN 1–2w, Gross Hematuria 4w, C3 Normalizes 4–6w) & Exact Indications for Renal Biopsy",
+        "src": "/radiology/ped-apsgn-clinical-course-c3-renal-biopsy-indications.webp"
+      }
+    ],
+    "findings": [
+      "**Urine Microscopy & Renal Ultrasound ใน Glomerular Disease (ภาพที่ 2)**: ปัสสาวะสีน้ำล้างเนื้อ/โคล่า (**Gross hematuria — 30%**) พบ **Dysmorphic RBCs / Acanthocytes** และ **RBC casts** (Pathognomonic ของ Glomerulonephritis!), **Low C3 (`> 90%`)** แต่ **C4 ปกติ** (Alternative pathway activation — ต่างจาก SLE/MPGN ที่ต่ำทั้ง C3 และ C4!), **ASO titer** สูงหลังคออักเสบ (`1–2 wks`) หรือ **Anti-DNase B** สูงหลังผิวหนังติดเชื้อ (`3–5 wks`); **Renal US** ใช้ยืนยันว่ามีไต 2 ข้าง, ตัด Obstruction และแยก Acute GN (ไตโตปกติ) ออกจาก CKD (ไตฝ่อเล็ก Cortical thinning)",
+      "**APSGN Resolution Timeline & ข้อบ่งชี้เจาะ Renal Biopsy (ภาพที่ 3)**: อาการปกติจะค่อยๆ ดีขึ้น: **HTN/Edema หายใน `1–2 สัปดาห์`**, **Gross hematuria หายใน `4 สัปดาห์`**, **C3 กลับสู่ปกติใน `4–6 สัปดาห์`**, **Microscopic hematuria หายภายใน `1 ปี`**; **ข้อบ่งชี้ Renal Biopsy (Red Flags!)**: (1) **Rapidly progressive renal failure (RPGN)**, (2) **HTN หรือ Depressed GFR นาน `> 2–4 สัปดาห์`**, (3) **Hypocomplementemia (Low C3) นาน `> 8–12 สัปดาห์`** (สงสัย C3G/MPGN/Lupus!), (4) **Persistent proteinuria `> 6 เดือน`** หรือมี **Nephrotic syndrome / Extra-renal vasculitis**!",
+      "**Renal Pathology Hallmark ของ APSGN (ภาพที่ 1)**: **Light Microscopy (LM)** = Diffuse endocapillary & mesangial hypercellularity (นิวโทรฟิลแทรกแน่น), **Immunofluorescence (IF)** = Granular **'Starry-sky' / Garland C3 & IgG deposits**, **Electron Microscopy (EM)** = **Subepithelial electron-dense 'Humps'!**"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-Common glomerular disease in childhood.pdf (Nature Reviews 2020 & Pediatric Nephrology; p.9–10, 27, 31–32)"
+  },
+  {
+    "id": "ped-nephrotic-syndrome-kdigo-2021-steroid-relapse-algorithm",
+    "ward": "PED",
+    "modality": "KDIGO 2021 Pediatric Nephrotic Syndrome Diagnostic Cutoffs & Treatment Algorithms (SSNS / FRNS / SDNS / SRNS — 2 Views)",
+    "diagnosis": "Pediatric Nephrotic Syndrome (KDIGO 2021) — UPCR Cutoffs, Steroid Response Definitions & Relapse/SRNS Algorithms",
+    "image": "/radiology/ped-nephrotic-syndrome-kdigo-2021-treatment-algorithms.webp",
+    "images": [
+      {
+        "view": "KDIGO 2021 Pediatric Nephrotic Syndrome Treatment Algorithms — Initial Therapy (8–12 wks), SRNS (Biopsy/Genetic + CNI) & FRNS/SDNS Steroid-Sparing Options",
+        "src": "/radiology/ped-nephrotic-syndrome-kdigo-2021-treatment-algorithms.webp"
+      },
+      {
+        "view": "Pediatric Nephrotic Syndrome Biochemical Cutoffs (Urine Protein > 40 mg/m²/hr or UPCR >= 2,000 mg/g + Alb < 3.0 g/dL) & SSNS/FRNS/SDNS/SRNS Definitions",
+        "src": "/radiology/ped-nephrotic-syndrome-upcr-cutoffs-steroid-definitions.webp"
+      }
+    ],
+    "findings": [
+      "**เกณฑ์วินิจฉัย Pediatric Nephrotic Syndrome (ภาพที่ 2 ซ้าย)**: **Nephrotic-range proteinuria** = **`24-hr urine protein > 40 mg/m²/hr`** หรือ **First-morning spot `UPCR >= 2,000 mg/g Cr` (`>= 2.0 mg/mg`)** หรือ Dipstick `>= 3+` ร่วมกับ **Hypoalbuminemia (`Alb < 3.0 g/dL`)** หรือ **Edema** (พบ Minimal Change Disease 85–90% ในเด็กอายุ `< 6 ปี`, ตอบสนองดีต่อ Steroid ~80–90%!); การรักษาครั้งแรก (KDIGO 2021): **Prednisolone `60 mg/m²/day` (`2 mg/kg/d`, max `60 mg`) × 4–6 สัปดาห์ -> `40 mg/m²` (`1.5 mg/kg`) วันเว้นวัน × 4–6 สัปดาห์ (รวม 8–12 สัปดาห์)**",
+      "**KDIGO 2021 Definitions of Steroid Response (ภาพที่ 2 ขวา)**: **Complete remission** = `UPCR < 200 mg/g` หรือ Dipstick negative/trace 3 วันติด | **Relapse** = Dipstick `>= 3+` 3 วันติด | **SSNS** = Remission ภายใน 4 สัปดาห์ | **FRNS** = Relapse `>= 2 ครั้งใน 6 เดือน` หรือ `>= 4 ครั้งใน 12 เดือน` | **SDNS** = Relapse 2 ครั้งติดกันระหว่างลดยาหรือภายใน `<= 14 วัน` หลังหยุดยา | **SRNS** = ไม่ Remission หลังได้ Prednisolone เต็มขนาดครบ **4 สัปดาห์**!",
+      "**KDIGO 2021 Treatment Algorithms & Biopsy Indications (ภาพที่ 1)**: (1) **SRNS (5%)**: ส่ง **Renal Biopsy + Genetic testing** + เริ่ม **Calcineurin Inhibitor (Tacrolimus/Cyclosporine)** + ACEi/ARB; (2) **FRNS**: เลือก **Cyclophosphamide / Levamisole** (หรือ MMF/Rituximab/CNI); (3) **SDNS**: เลือก **MMF / Rituximab / CNI / Cyclophosphamide**; (4) **ข้อบ่งชี้เจาะ Renal Biopsy ตั้งแต่แรก**: อายุ **`>= 12 ปี`**, **SRNS**, **Gross hematuria / Low C3 / Sustained HTN / AKI ไม่ใช่จาก Hypovolemia** — *ระวังภาวะแทรกซ้อน: SBP จาก S. pneumoniae, Venous thromboembolism (RVT/CVST/PE)!*"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-Common glomerular disease in childhood.pdf (KDIGO 2021 Pediatric Glomerular Diseases; p.38, 57, 59–60)"
+  },
+  {
+    "id": "ped-dka-ispad-thai-2566-severity-fluid-insulin-cerebral-edema",
+    "ward": "PED",
+    "modality": "Thai Pediatric Endo CPG 2566 / ISPAD 2022 DKA Management Atlas — Severity Cutoffs, Fluid Limit, K+ & Cerebral Edema (3 Views)",
+    "diagnosis": "Pediatric Diabetic Ketoacidosis (DKA — Thai CPG 2566 / ISPAD 2022) — Severity, Fluid Limit (<= 2.5x MT), K+ & Cerebral Edema",
+    "image": "/radiology/ped-dka-thai-2566-ispad-diagnostic-severity-cutoffs.webp",
+    "images": [
+      {
+        "view": "Thai Pediatric Endo 2566 / ISPAD 2022 DKA Biochemical Criteria (BG > 200, pH < 7.3 / HCO3 < 18, BOHB > 3) & Mild/Moderate/Severe Dehydration Table",
+        "src": "/radiology/ped-dka-thai-2566-ispad-diagnostic-severity-cutoffs.webp"
+      },
+      {
+        "view": "Pediatric DKA Fluid Resuscitation & 36–48h Rehydration Algorithm (Shock 20 mL/kg vs Non-Shock 10 mL/kg, Max First 24h <= 2.5x Maintenance!)",
+        "src": "/radiology/ped-dka-thai-2566-fluid-rehydration-deficit-protocol.webp"
+      },
+      {
+        "view": "Pediatric DKA Potassium Replacement Cutoffs (K < 3 -> Hold RI & KCl 0.5 mEq/kg/hr!) & Cerebral Edema Emergency Protocol (Mannitol / 3% NaCl)",
+        "src": "/radiology/ped-dka-potassium-replacement-cerebral-edema-protocol.webp"
+      }
+    ],
+    "findings": [
+      "**เกณฑ์วินิจฉัย & ระดับความรุนแรง DKA (Thai CPG 2566 / ISPAD 2022 — ภาพที่ 1)**: ครบ 3 ข้อ: (1) **`BG > 200 mg/dL`**, (2) **Venous `pH < 7.3` หรือ `HCO3 < 18 mEq/L`** (ปรับขึ้นจาก 15 เป็น **18** ตาม ISPAD 2022!), (3) **Serum BOHB `> 3 mmol/L`** หรือ Urine ketone `>= 2+`; ระดับความรุนแรง & % Dehydration: **Mild** (`pH 7.2–7.29`, `HCO3 10–17.9`, `3–5%`), **Moderate** (`pH 7.1–7.19`, `HCO3 5–9.9`, `5–7%`), **Severe** (`pH < 7.1`, `HCO3 < 5`, `7–10%`!)",
+      "**Fluid Resuscitation & Insulin Safety Cutoffs (ภาพที่ 2)**: **Shock**: `NSS/RLS 20 mL/kg IV` ใน 15 นาที | **Non-Shock**: `NSS 10 mL/kg IV` ใน 30–60 นาที (Max 1 L); **Subsequent Fluid**: `MT + (Deficit − Initial fluid)` แบ่งให้ครึ่งแรกใน 12 ชม. และครึ่งหลังใน 24 ชม. (**ห้ามเกิน `2.5× MT` ใน 24 ชม. แรก เพื่อลดเสี่ยง Cerebral edema!**); **เริ่ม Continuous IV Regular Insulin (`0.05–0.1 U/kg/hr`, ห้าม IV bolus!) หลังให้น้ำไปแล้ว `1–2 ชม.`** และเปลี่ยนเป็น **5%D** เมื่อ `DTX < 250 mg/dL` หรือลดเร็ว `> 100 mg/dL/hr`!",
+      "**Potassium Cutoffs & Cerebral Edema Emergency (ภาพที่ 3)**: (1) **Potassium**: **`K < 3.0`** -> **Hold RI ชั่วคราว!** + ให้ `KCl 0.5 mEq/kg/hr` + Monitor EKG จน `K > 3` | **`K 3.0–5.5`** -> ใส่ **`KCl 40 mEq/L`** (เมื่อปัสสาวะออกแล้ว) | **`K > 5.5`** -> ยังไม่ใส่ K; (2) **Cerebral Edema** (ปวดศีรษะรุนแรง, ซึมลง, Cushing triad — พบบ่อยในเด็ก `< 5 ปี`, `High BUN`, `Low pCO2`, หรือให้ `NaHCO3`!): **ยกหัวสูง + ลด IV fluid + ให้ `20% Mannitol 0.25–1 g/kg IV` ใน 20 นาที หรือ `3% NaCl 5–10 mL/kg IV` ใน 30 นาที ทันที!** (ห้ามรอ CT ก่อนให้ยา!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/ENDO/-DKA CAH.pdf (Thai Pediatric Endocrine Society CPG 2566 & ISPAD 2022; p.16, 35, 45, 47, 57, 77)"
+  },
+  {
+    "id": "ped-cah-21-hydroxylase-adrenal-crisis-steroid-pathway",
+    "ward": "PED",
+    "modality": "Pediatric CAH (21-Hydroxylase Deficiency) & Adrenal Crisis Atlas — Steroidogenesis Pathway, Diagnostic Cutoffs & Steroid Potency (2 Views)",
+    "diagnosis": "Congenital Adrenal Hyperplasia (CAH — 21-Hydroxylase Deficiency) & Pediatric Adrenal Crisis — Lab Cutoffs & Steroid Dosing",
+    "image": "/radiology/ped-cah-21-hydroxylase-steroidogenesis-pathway-block.webp",
+    "images": [
+      {
+        "view": "Adrenal Cortex Steroidogenesis Pathway & 21-Hydroxylase (CYP21A2 — 95% of CAH) Enzyme Block (Low Aldosterone/Cortisol -> High 17-OHP & Androgens)",
+        "src": "/radiology/ped-cah-21-hydroxylase-steroidogenesis-pathway-block.webp"
+      },
+      {
+        "view": "Adrenal Crisis Diagnostic Cutoffs (Hyponatremia + Hyperkalemia + Hypoglycemia + Stress Cortisol < 20 mcg/dL) & Glucocorticoid/Mineralocorticoid Potency Table",
+        "src": "/radiology/ped-adrenal-crisis-diagnostic-cutoffs-steroid-potency.webp"
+      }
+    ],
+    "findings": [
+      "**21-Hydroxylase Deficiency (CYP21A2 — 95% ของ CAH — ภาพที่ 1)**: ขาดเอนไซม์เปลี่ยน Progesterone -> DOC และ 17-OHP -> 11-Deoxycortisol ทำให้ขาดทั้ง **Aldosterone** (Salt-wasting!) และ **Cortisol** (Hypoglycemia / Shock + ACTH พุ่งสูงทำให้ผิวคล้ำและกระตุ้นต่อมหมวกไตสร้าง **Androgens** มากเกินไป -> **Ambiguous genitalia / Virilization ในทารกหญิง 46,XX** — *ทารกชายอวัยวะเพศปกติจึงมักมาด้วย Salt-wasting crisis ที่อายุ ~2 สัปดาห์!*)",
+      "**Salt-Wasting Adrenal Crisis Classic Triad & Lab Cutoffs (ภาพที่ 2 ซ้าย)**: ทารกอายุ **1–3 สัปดาห์** กินนมน้อย น้ำหนักลด อาเจียน ซึม ช็อก + Lab Classic: **Hyponatremia (`Na < 130`) + Hyperkalemia (`K > 5.5–6.5`) + Metabolic Acidosis + Hypoglycemia!** — **ต้องเจาะ Serum Cortisol + 17-OHP (+ ACTH/Renin) เก็บไว้ก่อนฉีด Hydrocortisone ทันที!** (เกณฑ์: ในภาวะ Severe stress ค่า **`Cortisol < 20 mcg/dL`** = Adrenal insufficiency!)",
+      "**Emergency Hydrocortisone Loading & Steroid Potency Table (ภาพที่ 2 ขวา)**: **Acute Adrenal Crisis**: **IV Hydrocortisone Loading `100 mg/m²` STAT** (หรือจำง่าย: **Newborn `25 mg`**, **Infant `50 mg`**, **Children `100–150 mg`** IV/IM) ตามด้วย `100 mg/m²/day` ÷ q6h + **NSS bolus `20 mL/kg`** + แก้ Hypoglycemia (`10% DW 2 mL/kg`) + แก้ Hyperkalemia (`10% Ca gluconate` หาก EKG ผิดปกติ) — **Hydrocortisone** มีฤทธิ์ Salt-retaining (`1.0`) สูงกว่า Dexamethasone (`0` — ห้ามใช้ Dexamethasone เดี่ยวใน Salt-wasting crisis!); ระยะยาวให้ **Hydrocortisone `15–20 mg/m²/day` + Fludrocortisone `0.05–0.2 mg/day` + NaCl `2–4 g/day`**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/ENDO/-DKA CAH.pdf (p.91, 95, 100–101, 107)"
   }
 ]

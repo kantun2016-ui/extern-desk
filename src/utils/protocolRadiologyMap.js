@@ -11,7 +11,8 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ped-cap': ['ped-lobar-viral-interstitial-pneumonia-cxr', 'ped-round-necrotizing-pneumonia-cxr', 'ped-pleural-effusion-lung-us-cxr-ct'],
   'ped-uti': ['ped-uti-rbus-vcug-dmsa-thai-cpg-2565-imaging', 'ped-vur-vcug-grading-dmsa', 'ped-hydronephrosis-renal-us'],
   'ped-functional-constipation': ['neonate-functional-gi-gerd-constipation-red-flags', 'neonate-hirschsprung-xray-barium-enema'],
-  'ped-apsgn-nephrotic': ['med-glomerular-disease-urine-microscopy-crescentic-gn'],
+  'ped-apsgn-nephrotic': ['ped-apsgn-post-streptococcal-gn-course-biopsy-pathology', 'ped-nephrotic-syndrome-kdigo-2021-steroid-relapse-algorithm', 'med-glomerular-disease-urine-microscopy-crescentic-gn'],
+  'ped-dka': ['ped-dka-ispad-thai-2566-severity-fluid-insulin-cerebral-edema'],
   'ped-gi-bleed-volvulus': ['neonate-midgut-volvulus-ugi', 'ped-foreign-body-ingestion-endoscopy-timing-button-battery', 'ped-caustic-ingestion-obscure-gib-tc99-rbc-scan', 'ped-meckel-diverticulum-tc99m-scan'],
   'ped-intussusception': ['ped-intussusception-us'],
   'ped-pyloric-stenosis': ['ped-pyloric-stenosis-us', 'neonate-hps-single-bubble-us'],
@@ -31,7 +32,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
 
   // === ER ===
   'er-acs': ['med-stemi-wellens-dewinter-ekg', 'med-coronary-angiography-basic-views'],
-  'er-acute-stroke': ['med-acute-ischemic-stroke-dwi-ht', 'med-stroke-mca-territory-aphasia-localization', 'surg-hypertensive-ich-ct', 'surg-subarachnoid-hemorrhage-ct'],
+  'er-acute-stroke': ['med-stroke-aspects-score-mtici-vascular-territories-ct', 'med-stroke-arterial-vs-venous-territories-toast-rtpa-cutoffs', 'med-acute-ischemic-stroke-dwi-ht', 'med-stroke-mca-territory-aphasia-localization', 'surg-hypertensive-ich-ct', 'surg-subarachnoid-hemorrhage-ct'],
   'er-acute-abdomen': ['surg-pneumoperitoneum-cxr', 'surg-obstructed-colon-xray', 'surg-sigmoid-volvulus-coffee-bean-xray'],
   'er-status-epilepticus': ['med-epilepsy-seizure-eeg-patterns'],
   'er-hyperkalemia': ['med-hyperkalemia-progressive-ekg'],
@@ -61,8 +62,9 @@ export const PROTOCOL_RADIOLOGY_MAP = {
 
   // === OBGYN ===
   'ob-preeclampsia': ['obgyn-preeclampsia-hellp-hepatic-hematoma-acog', 'obgyn-fetal-doppler-ua-mca-uterine'],
-  'ob-preterm-labor': ['obgyn-cervical-length-preterm-tvus', 'obgyn-intrapartum-ctg-variability-decelerations-nichd'],
-  'ob-pprom': ['obgyn-amniotic-fluid-afi-dvp-us'],
+  'ob-pph': ['obgyn-postpartum-hemorrhage-tamponade-blynch-ligation-rtcog'],
+  'ob-preterm-labor': ['obgyn-preterm-labor-cervical-length-ffn-pprom-algorithms', 'obgyn-cervical-length-preterm-tvus', 'obgyn-intrapartum-ctg-variability-decelerations-nichd'],
+  'ob-pprom': ['obgyn-preterm-labor-cervical-length-ffn-pprom-algorithms', 'obgyn-amniotic-fluid-afi-dvp-us'],
   'ob-ectopic': ['obgyn-ectopic-ring-of-fire-us', 'obgyn-nontubal-ectopic-cervical-interstitial-heterotopic-us', 'obgyn-cs-scar-pregnancy-us'],
   'ob-aph': ['obgyn-placenta-previa-us', 'obgyn-placental-abruption-couvelaire-uterus-us', 'obgyn-placenta-accreta-spectrum-us', 'obgyn-vasa-previa-doppler-us'],
   'ob-pid': ['obgyn-pid-toa-fitz-hugh-curtis-us-laparoscopy'],
@@ -98,6 +100,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'cap': ['med-lobar-pneumonia-air-bronchogram-cxr', 'med-lung-abscess-cxr', 'med-pleural-effusion-lights-criteria-algorithm'],
   'adhf': ['ped-pulmonary-edema-cardiomegaly-ct-ratio-cxr', 'med-mitral-stenosis-cxr', 'med-aortic-stenosis-echo-cxr-acc-aha'],
   'ward-copd': ['med-copd-emphysema-cxr-ct'],
+  'dka': ['ped-dka-ispad-thai-2566-severity-fluid-insulin-cerebral-edema'],
   'ugib': ['med-peptic-ulcer-forrest-classification-endoscopy', 'surg-gastric-cancer-ulcer-ugi-dieulafoy-endoscopy', 'ped-esophageal-varices-portal-hypertension-endoscopy'],
   'acute-pancreatitis': ['surg-acute-pancreatitis-atlanta-ct', 'surg-pancreatic-pseudocyst-ct-endoscopic-drainage'],
   'acute-biliary-tg18': ['surg-acute-cholecystitis-us', 'surg-choledocholithiasis-mrcp-ercp'],
@@ -105,7 +108,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'acute-sbo': ['surg-obstructed-colon-xray', 'surg-sigmoid-volvulus-coffee-bean-xray'],
   'acute-diverticulitis': ['surg-colonic-diverticulosis-diverticulitis-hinchey'],
   'kub-trauma': ['surg-bladder-rupture-cystogram-ct', 'surg-urethral-injury-rug', 'surg-ureteral-injury-ct-ivp'],
-  'tia-minor-stroke': ['med-acute-ischemic-stroke-dwi-ht', 'med-stroke-mca-territory-aphasia-localization'],
+  'tia-minor-stroke': ['med-stroke-aspects-score-mtici-vascular-territories-ct', 'med-stroke-arterial-vs-venous-territories-toast-rtpa-cutoffs', 'med-acute-ischemic-stroke-dwi-ht', 'med-stroke-mca-territory-aphasia-localization'],
   'atrial-fibrillation-ward': ['med-afib-aflutter-ekg'],
   'hypokalemia-ward': ['med-hypokalemia-dyskalemia-ekg-management'],
   'pleural-effusion-ward': ['med-pleural-effusion-lights-criteria-algorithm', 'med-malignant-pleural-effusion-lung-ca-cxr-ct-bone'],

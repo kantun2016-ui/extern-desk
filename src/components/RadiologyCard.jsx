@@ -7,8 +7,18 @@ export function getRadiologyViews(item) {
   return item.image ? [{ view: item.modality || 'View 1', src: item.image }] : [];
 }
 
+export function getRadiologyFindings(item) {
+  const raw = item?.findings;
+  if (Array.isArray(raw)) return raw.filter((f) => typeof f === 'string' && f.trim());
+  if (typeof raw === 'string' && raw.trim()) {
+    return raw.split(/\n+/).map((s) => s.replace(/^\s*[•●]\s*/, '').trim()).filter(Boolean);
+  }
+  return [];
+}
+
 export default function RadiologyCard({ item, wardMeta, quizMode, isRevealed, onToggleReveal, onZoom }) {
   const views = getRadiologyViews(item);
+  const findings = getRadiologyFindings(item);
   const [viewIdx, setViewIdx] = useState(0);
   const safeIdx = viewIdx < views.length ? viewIdx : 0;
   const current = views[safeIdx] || { view: item.modality, src: item.image };
@@ -124,7 +134,7 @@ export default function RadiologyCard({ item, wardMeta, quizMode, isRevealed, on
             <div className="space-y-1 flex-1">
               <div className="text-[11px] font-bold uppercase tracking-wider text-teal-700">Key Findings &amp; Cut-offs</div>
               <ul className="space-y-1 text-xs text-slate-700 leading-relaxed">
-                {(item.findings || []).map((f, idx) => (
+                {findings.map((f, idx) => (
                   <li key={idx} className="flex items-start gap-1.5">
                     <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0" />
                     <span>{f}</span>

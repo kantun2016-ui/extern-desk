@@ -12,8 +12,10 @@ import {
   Bone,
 } from 'lucide-react';
 import libraryData from '../data/radiographicLibrary.json';
-import RadiologyCard from './RadiologyCard';
+import RadiologyCard, { getRadiologyFindings } from './RadiologyCard';
 import RadiologyZoomModal from './RadiologyZoomModal';
+
+const PAGE_SIZE = 24;
 
 const WARD_TABS = [
   { id: 'ALL', label: 'ทั้งหมด', icon: null, activeCls: 'bg-slate-800 text-white border-slate-800', badgeCls: 'bg-slate-100 text-slate-700' },
@@ -33,6 +35,7 @@ export default function RadiographicLibraryTab() {
   const [quizMode, setQuizMode] = useState(false);
   const [revealedIds, setRevealedIds] = useState({});
   const [activeModal, setActiveModal] = useState(null);
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const countsByWard = useMemo(() => {
     const counts = { ALL: libraryData.length, MED: 0, OBGYN: 0, PED: 0, NEONATE: 0, SURG: 0, ORTHO: 0 };
@@ -48,14 +51,19 @@ export default function RadiographicLibraryTab() {
       if (selectedWard !== 'ALL' && item.ward !== selectedWard) return false;
       if (!q) return true;
       return (
-        item.diagnosis.toLowerCase().includes(q) ||
-        item.modality.toLowerCase().includes(q) ||
-        (item.images || []).some((v) => (v.view || '').toLowerCase().includes(q)) ||
-        (item.findings || []).some((f) => f.toLowerCase().includes(q)) ||
+        (item.diagnosis || '').toLowerCase().includes(q) ||
+        (item.modality || '').toLowerCase().includes(q) ||
+        (Array.isArray(item.images) ? item.images : []).some((v) => (v.view || '').toLowerCase().includes(q)) ||
+        getRadiologyFindings(item).some((f) => f.toLowerCase().includes(q)) ||
         (item.source_note || '').toLowerCase().includes(q)
       );
     });
   }, [selectedWard, query]);
+
+  const visibleItems = useMemo(
+    () => filteredItems.slice(0, visibleCount),
+    [filteredItems, visibleCount],
+  );
 
   const toggleReveal = (id) => {
     setRevealedIds((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -96,7 +104,7 @@ export default function RadiographicLibraryTab() {
               <button
                 key={id}
                 type="button"
-                onClick={() => setSelectedWard(id)}
+                onClick={() => { setSelectedWard(id); setVisibleCount(PAGE_SIZE); }}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
                   active ? activeCls : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
                 }`}
@@ -116,7 +124,7 @@ export default function RadiographicLibraryTab() {
           <input
             type="text"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => { setQuery(e.target.value); setVisibleCount(PAGE_SIZE); }}
             placeholder="ค้นหาชื่อโรค, finding, cut-off หรือ modality (เช่น AVN, free air, ring of fire, RDS, EKG, CTA)..."
             className="w-full pl-9 pr-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
           />
@@ -128,19 +136,39 @@ export default function RadiographicLibraryTab() {
           ไม่พบภาพที่ตรงกับคำค้นหา "{query}"
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredItems.map((item) => (
-            <RadiologyCard
-              key={item.id}
-              item={item}
-              wardMeta={WARD_MAP[item.ward]}
-              quizMode={quizMode}
-              isRevealed={!!revealedIds[item.id]}
-              onToggleReveal={toggleReveal}
-              onZoom={(target, viewIndex = 0) => setActiveModal({ item: target, viewIndex })}
-            />
-          ))}
-        </div>
+        <>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {visibleItems.map((item) => (
+              <RadiologyCard
+                key={item.id}
+                item={item}
+                wardMeta={WARD_MAP[item.ward]}
+                quizMode={quizMode}
+                isRevealed={!!revealedIds[item.id]}
+                onToggleReveal={toggleReveal}
+                onZoom={(target, viewIndex = 0) => setActiveModal({ item: target, viewIndex })}
+              />
+            ))}
+          </div>
+          {visibleItems.length < filteredItems.length && (
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                className="px-4 py-2 rounded-xl bg-teal-600 text-white text-xs font-semibold hover:bg-teal-700 transition-colors shadow-sm"
+              >
+                โหลดเพิ่มอีก {Math.min(PAGE_SIZE, filteredItems.length - visibleItems.length)} โรค (แสดง {visibleItems.length} / {filteredItems.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setVisibleCount(filteredItems.length)}
+                className="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs font-semibold hover:bg-slate-50 transition-colors"
+              >
+                แสดงทั้งหมด ({filteredItems.length})
+              </button>
+            </div>
+          )}
+        </>
       )}
 
       <RadiologyZoomModal

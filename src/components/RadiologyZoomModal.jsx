@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react';
 import { X, ZoomIn, ZoomOut, RotateCcw, Contrast, FileImage, ChevronLeft, ChevronRight, Images } from 'lucide-react';
-import { getRadiologyViews } from './RadiologyCard';
+import { getRadiologyViews, getRadiologyFindings } from './RadiologyCard';
 
 export default function RadiologyZoomModal({ item, initialViewIndex = 0, wardMeta, onClose }) {
   const views = getRadiologyViews(item);
+  const findings = getRadiologyFindings(item);
   const [viewIdx, setViewIdx] = useState(initialViewIndex);
   const [zoom, setZoom] = useState(1);
   const [inverted, setInverted] = useState(false);
@@ -140,7 +141,7 @@ export default function RadiologyZoomModal({ item, initialViewIndex = 0, wardMet
         <div className="p-4 bg-white border-t border-slate-200 space-y-2 overflow-y-auto max-h-[28vh]">
           <div className="text-xs font-bold uppercase tracking-wider text-teal-700">Key Findings &amp; Cut-offs</div>
           <ul className="space-y-1.5 text-sm text-slate-800">
-            {(item.findings || []).map((f, idx) => (
+            {findings.map((f, idx) => (
               <li key={idx} className="flex items-start gap-2">
                 <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-600 shrink-0" />
                 <span>{f}</span>

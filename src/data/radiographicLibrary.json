@@ -10475,5 +10475,241 @@
       "**Sphincter-Preserving Cutoff & Modified Hanley's Procedure (ภาพที่ 3)**: **Simple low fistula** (เกี่ยวข้องกับ External anal sphincter **`< 30%`**) -> ทำ **Fistulotomy** ได้เลย! **Complex / High transsphincteric (`> 30%` EAS) / Anterior fistula ในผู้หญิง / Crohn's disease** -> **ห้ามทำ Fistulotomy ตรง ๆ (เสี่ยงกลั้นอุจจาระไม่ได้!)** ให้ใส่ **Draining Seton** หรือทำ **LIFT / Advancement flap**; สำหรับ **Deep postanal Horseshoe abscess** ใช้ **Modified Hanley's I&D** (เปิดระบาย midline posterior + counterdrainage ด้านข้างทั้งสองฝั่ง — ภาพที่ 3)!"
     ],
     "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Sx GI - Anorectal ds.pdf (p.25, 28, 32, 35, 38; Schwartz's Surgery)"
+  },
+  {
+    "id": "neonate-kernicterus-aap-2022-phototherapy-exchange",
+    "ward": "NEONATE",
+    "modality": "Brain T2 MRI + AAP 2022 Hour-Specific Phototherapy & Exchange Threshold Curves (3 Views)",
+    "diagnosis": "Neonatal Hyperbilirubinemia & Kernicterus (CBE) — Globus Pallidus MRI & AAP 2022 Threshold Nomograms",
+    "image": "/radiology/neonate-kernicterus-globus-pallidus-t2-mri.webp",
+    "images": [
+      {
+        "view": "Brain Coronal T2-Weighted MRI — Chronic Bilirubin Encephalopathy (Kernicterus): Bilateral Symmetrical Globus Pallidus Hyperintensity",
+        "src": "/radiology/neonate-kernicterus-globus-pallidus-t2-mri.webp"
+      },
+      {
+        "view": "AAP 2022 Phototherapy Threshold Curves (GA >= 35–40 wk: Left = No Neurotoxicity Risk Factors | Right = >= 1 Risk Factor)",
+        "src": "/radiology/neonate-aap-2022-phototherapy-threshold-curves.webp"
+      },
+      {
+        "view": "AAP 2022 Exchange Transfusion Threshold Curves (GA >= 35–38+ wk: Escalation of Care Cutoff = Within 2 mg/dL of Exchange Threshold!)",
+        "src": "/radiology/neonate-aap-2022-exchange-transfusion-curves.webp"
+      }
+    ],
+    "findings": [
+      "**Kernicterus / Chronic Bilirubin Encephalopathy MRI (ภาพที่ 1)**: Unconjugated bilirubin ที่ผ่าน Blood-Brain Barrier ไปจับที่ Basal ganglia ทำให้เกิด **Bilateral symmetrical high signal intensity ที่ Globus pallidus & Subthalamic nuclei** (T1 hyperintense ในระยะ Acute 1–3 สัปดาห์แรก และ **T2 hyperintense ถาวรในระยะ Chronic — ภาพที่ 1**!) ส่งผลให้เกิด Choreoathetoid cerebral palsy, Sensorineural hearing loss (Auditory neuropathy) และ Upward gaze palsy!",
+      "**AAP 2022 Phototherapy & Neurotoxicity Risk Cutoffs (ภาพที่ 2)**: เจาะ **TSB/TcB ทันที** หากเหลืองภายใน **`< 24 ชั่วโมง`** หลังคลอด! ใช้กราฟฝั่งขวา (เกณฑ์ต่ำลง!) เมื่อมี **Neurotoxicity Risk Factors >= 1 ข้อ**: **GA `< 38 wk`**, **Albumin `< 3.0 g/dL`**, **Isoimmune hemolytic disease (DAT+)**, **G6PD deficiency**, **Sepsis**, หรือ Clinical instability ใน 24 ชม. ที่ผ่านมา; แสงส่องไฟ Intensive phototherapy ใช้คลื่น **`460–490 nm` (peak 475 nm)** irradiance `>= 30 uW/cm2/nm`!",
+      "**AAP 2022 Escalation of Care & Exchange Transfusion Cutoffs (ภาพที่ 3)**: เมื่อ TSB ขึ้นมาอยู่ในช่วง **`<= 2 mg/dL` ต่ำกว่าเกณฑ์ Exchange transfusion** -> เข้าสู่ **Escalation of Care ทันที!** (Continuous intensive phototherapy, IV hydration, ตรวจ TSB ทุก 2 ชม., เตรียมเลือดและพิจารณา **IVIG 0.5–1 g/kg** ใน Isoimmune hemolysis) และทำ **Double-Volume Exchange Transfusion (`160 mL/kg`) ทันที** หาก TSB ถึงเกณฑ์หรือมีอาการ **Acute Bilirubin Encephalopathy (ABE: Opisthotonus, Retrocollis, High-pitched cry)** ไม่ว่า TSB เท่าใด!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Neonatal jaundice-68.pdf (p.40, 59–62; AAP 2022 Clinical Practice Guideline)"
+  },
+  {
+    "id": "neonate-hie-perinatal-asphyxia-sarnat-hypothermia",
+    "ward": "NEONATE",
+    "modality": "Modified Sarnat Clinical Staging + HIE Injury Patterns & Therapeutic Hypothermia Criteria (2 Views)",
+    "diagnosis": "Neonatal Hypoxic-Ischemic Encephalopathy (HIE) — Modified Sarnat Staging & Therapeutic Hypothermia Cutoffs",
+    "image": "/radiology/neonate-hie-modified-sarnat-staging-table.webp",
+    "images": [
+      {
+        "view": "Modified Sarnat Clinical Staging of Neonatal HIE (Stage I Mild / Stage II Moderate / Stage III Severe — Consciousness, Tone, Reflexes & EEG)",
+        "src": "/radiology/neonate-hie-modified-sarnat-staging-table.webp"
+      },
+      {
+        "view": "Selective Neuronal Necrosis (Watershed vs Basal Ganglia-Thalamus) & Therapeutic Hypothermia Eligibility Criteria (Start <= 6 h, Target 33.5°C)",
+        "src": "/radiology/neonate-hie-watershed-injury-therapeutic-hypothermia.webp"
+      }
+    ],
+    "findings": [
+      "**Modified Sarnat Staging & EEG Correlation (ภาพที่ 1 — Fanaroff & Martin 10e)**: ประเมินความรุนแรง HIE แบ่งเป็น 3 ระดับ: **Stage I (Mild)**: Alert/Hyperalert, Normal tone, Hyperreflexia, **No seizures, Normal EEG** (พยากรณ์โรคดีมาก!) | **Stage II (Moderate)**: Lethargy, Mild hypotonia, **Common seizures, Low-voltage / Periodic paroxysmal EEG** | **Stage III (Severe)**: **Coma, Flaccidity, Absent Moro/Suck, Frequent seizures, Periodic/Isoelectric (Burst-suppression) EEG** (พยากรณ์โรคแย่!)",
+      "**Therapeutic Hypothermia Eligibility Cutoffs (ภาพที่ 2)**: การรักษาหลักสำหรับ **Moderate-to-Severe HIE (Sarnat Stage II–III)** เพื่อลดการตายและความพิการ: เกณฑ์เข้าเกณฑ์ (1) **GA `>= 34–36 wk`** & **BW `>= 1,800 g`**, (2) **ต้องเริ่มภายใน `<= 6 ชั่วโมง` หลังคลอด!**, (3) หลักฐาน Perinatal asphyxia (**Cord/1st-hr ABG `pH <= 7.0` หรือ `Base Deficit >= 16 mmol/L`**, หรือ `pH 7.01–7.15` / `BD 10–15.9` + Apgar 10 นาที `<= 5` หรือต้อง PPV >= 10 นาที) + Moderate-to-Severe Encephalopathy -> ลดอุณหภูมิแกนกลางที่ **`33.5°C` ต่อเนื่อง `72 ชั่วโมง`** แล้วค่อย ๆ Rewarm ช้า ๆ **`0.2–0.5°C/hr`** จนถึง `36.5°C`!",
+      "**Brain MRI Injury Patterns & Timing**: ส่ง **Brain MRI (DWI + T1/T2) ที่อายุ 4–7 วัน (หรือหลัง rewarming)** เพื่อประเมินพยากรณ์โรค: (1) **Prolonged partial asphyxia** -> **Watershed (Parasagittal cortical/subcortical) injury**; (2) **Acute profound asphyxia** -> **Deep gray matter (Basal ganglia, Thalami, Posterior limb of internal capsule [PLIC] loss of normal T1 hyperintensity)**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-L asphyxia.pdf (p.12, 17, 27–30; Fanaroff & Martin 10e)"
+  },
+  {
+    "id": "neonate-pphn-differential-saturation-echo-shunt",
+    "ward": "NEONATE",
+    "modality": "PPHN Hemodynamic Shunt + Echocardiography Diagram + Prenatal CDH LHR Ultrasound (3 Views)",
+    "diagnosis": "Persistent Pulmonary Hypertension of the Newborn (PPHN) & Prenatal CDH Lung-to-Head Ratio (LHR)",
+    "image": "/radiology/neonate-pphn-differential-saturation-shunt.webp",
+    "images": [
+      {
+        "view": "PPHN Pathophysiology — Right-to-Left Shunting Across PDA Causing Pre-Ductal (Right Hand) vs Post-Ductal (Foot) Differential Cyanosis",
+        "src": "/radiology/neonate-pphn-differential-saturation-shunt.webp"
+      },
+      {
+        "view": "Echocardiography (Gold Standard for PPHN) — TR Jet Velocity (sPAP), Septal Flattening & Bidirectional / Right-to-Left PDA & PFO Shunt",
+        "src": "/radiology/neonate-pphn-echocardiography-tr-shunt-diagram.webp"
+      },
+      {
+        "view": "Prenatal Congenital Diaphragmatic Hernia (CDH) Prognostic Ultrasound — Lung-to-Head Ratio (LHR) & Observed/Expected O/E LHR Cutoffs",
+        "src": "/radiology/neonate-cdh-prenatal-lung-head-ratio-lhr-us.webp"
+      }
+    ],
+    "findings": [
+      "**PPHN Differential Saturation & Hyperoxia Test Cutoffs (ภาพที่ 1)**: เกิดจาก PVR ไม่ลดลงหลังคลอด ทำให้เกิด **Right-to-Left shunt ผ่าน PDA & PFO** -> ภาวะ **Hypoxemia out of proportion to CXR / Labile SpO2**! เกณฑ์คัดกรองข้างเตียง: **Pre-ductal SpO2 (มือขวา) สูงกว่า Post-ductal SpO2 (เท้า) `>= 5–10%`** (ในสไลด์ชี้ `> 3–5%` ให้สงสัย; หมายเหตุ: หาก shunt ระดับ PFO อย่างเดียวอาจไม่พบ differential cyanosis!); **Hyperoxia Test (`FiO2 1.0` นาน 10 นาที)**: โรคปอดมักมี `PaO2 > 150 mmHg` แต่ PPHN/CCHD มัก **`PaO2 < 100 mmHg`**!",
+      "**Echocardiography — Gold Standard (ภาพที่ 2)**: ต้องทำ **Echo ทุกราย** เพื่อแยก Cyanotic CHD (เช่น Obstructed TAPVR) และประเมินความรุนแรงของ PPHN: (1) วัด **TR jet velocity** คำนวณ `RVSP = 4V^2 + RAP` (เทียบกับ Systemic BP — หาก `>= Systemic` = Suprasytemic PPHN!), (2) **Interventricular septum flattening / bowing เข้า LV**, (3) **Right-to-left หรือ Bidirectional shunt ผ่าน PDA / PFO**; เป้าหมายรักษา: Minimal stimulation, Target Pre-ductal SpO2 `91–95%`, Oxygenation Index **`OI >= 15–20`** -> เริ่ม **Inhaled Nitric Oxide (iNO 20 ppm)**!",
+      "**Prenatal CDH Prognostic Ultrasound Cutoffs (ภาพที่ 3)**: ประเมินความรุนแรงของ Pulmonary hypoplasia ในทารก CDH ด้วย **Lung-to-Head Ratio (LHR)** และ **Observed-to-Expected (O/E) LHR**: **`LHR > 1.35`** (อัตรารอด ~100%) | **`LHR 0.6–1.35`** (รอด ~61%) | **`LHR < 0.6`** (รอดต่ำมาก!) | **`O/E LHR < 25%` (Severe CDH)** ร่วมกับ **Liver herniation into thorax (Liver-up)** -> พิจารณา **Fetoscopic Endoluminal Tracheal Occlusion (FETO)**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf (p.21, 69–78, 84)"
+  },
+  {
+    "id": "neonate-rds-lung-ultrasound-snowflake-whiteout",
+    "ward": "NEONATE",
+    "modality": "Neonatal Bedside Lung Ultrasound — B-Mode Perpendicular & Parallel Scanning (2 Views)",
+    "diagnosis": "Neonatal Respiratory Distress Syndrome (RDS) — Bedside Lung Ultrasound (Ground-Glass White Lung & Snowflake Sign)",
+    "image": "/radiology/neonate-rds-lung-us-ground-glass-whiteout.webp",
+    "images": [
+      {
+        "view": "Neonatal Lung Ultrasound (RDS) — Ground-Glass Opacity Sign (GOS): Thickened Blurred Pleural Line & Confluent B-Lines (\"White Lung\")",
+        "src": "/radiology/neonate-rds-lung-us-ground-glass-whiteout.webp"
+      },
+      {
+        "view": "Neonatal Lung Ultrasound (Severe RDS) — Subpleural Lung Consolidation with Punctate / Linear Air Bronchograms (\"Snowflake Sign\" / SFS)",
+        "src": "/radiology/neonate-rds-lung-us-snowflake-consolidation.webp"
+      }
+    ],
+    "findings": [
+      "**Radiation-Free Bedside RDS Diagnosis (ภาพที่ 1)**: ปัจจุบัน **Neonatal Lung Ultrasound (LUS)** มีความไวและความจำเพาะ `> 95%` ในการวินิจฉัย RDS (มักเกิดในทารกคลอดก่อนกำหนด **GA `< 34 wk`** ที่ขาด Surfactant): ลักษณะเด่นคือ (1) **Pleural line หนา เบลอ และไม่เรียบ (Thickened, blurred, coarse pleural line)**, (2) **หายไปของ A-lines ปกติ**, และ (3) **Confluent B-lines ขาวโพลนทั่วช่องซี่โครง (\"White Lung\" / Ground-Glass Opacity Sign — GOS)** โดยไม่พบ \"Double Lung Point\" (ซึ่งจำเพาะต่อ TTNB!)",
+      "**Subpleural Consolidation & \"Snowflake Sign\" (ภาพที่ 2)**: ใน RDS ระดับปานกลางถึงรุนแรง พบ **Subpleural consolidation** ร่วมกับจุดหรือเส้นขาวกระจายของ **Air bronchograms คล้ายเกล็ดหิมะ (\"Snowflake-like Sign\" — SFS)** มักเป็นเท่ากัน 2 ข้าง (Bilateral symmetrical); ใช้ **Lung Ultrasound Score (LUS score 0–18; Cutoff `> 8` ในทารก `< 30–34 wk`)** ช่วยทำนายความจำเป็นในการให้ **Early Rescue Surfactant (INSURE / LISA)** ได้แม่นยำกว่า CXR เพียงอย่างเดียว!"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Lecture Respiratory distress-68.pdf (p.28–35)"
+  },
+  {
+    "id": "surg-mediastinal-mass-compartments-ct-mri-extrapleural",
+    "ward": "SURG",
+    "modality": "Chest X-ray + Contrast CT Chest + Coronal T2 MRI + Compartment Diagram (4 Views)",
+    "diagnosis": "Mediastinal Masses — Anatomical Compartments, Extrapleural/Hilum Overlay Sign, Anterior 4Ts & Bronchogenic Cyst CT/MRI",
+    "image": "/radiology/surg-mediastinal-mass-extrapleural-hilum-overlay-cxr.webp",
+    "images": [
+      {
+        "view": "Chest X-ray — Classic Extrapleural Sign (Sharp Outer Margin, Obtuse/Concave Angles) & Hilum Overlay Sign Confirming Mediastinal Origin",
+        "src": "/radiology/surg-mediastinal-mass-extrapleural-hilum-overlay-cxr.webp"
+      },
+      {
+        "view": "Mediastinal Anatomical Compartments (Anterior/Prevascular, Middle/Visceral & Posterior/Paravertebral) — Differential Localization",
+        "src": "/radiology/surg-mediastinal-compartments-anatomical-divisions.webp"
+      },
+      {
+        "view": "Contrast CT Chest — Anterior Mediastinal Masses: Right Cardiophrenic Pericardial/Thymic Cyst (Left) vs Large Anterior Mediastinal Mass (Right)",
+        "src": "/radiology/surg-anterior-mediastinal-cyst-lymphoma-ct.webp"
+      },
+      {
+        "view": "Middle/Posterior Mediastinal Cysts — Contrast CT Paraesophageal Cyst (Left) & Coronal T2 MRI Bright Hyperintense Bronchogenic Cyst (Right)",
+        "src": "/radiology/surg-middle-posterior-mediastinal-bronchogenic-cyst-ct-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Chest X-ray Signs Confirming Mediastinal Mass (ภาพที่ 1)**: (1) **Extrapleural sign**: ขอบด้านนอกเรียบคมชัด (Sharp outer margin), มุมที่สัมผัสผนังอก/ประจันอกเป็นมุมป้านเว้า (**Obtuse/Concave angles**), ขอบด้านในกลืนหายไปใน Mediastinum และไม่มี Air bronchogram; (2) **Hilum Overlay Sign**: ยังเห็นเส้นเลือดขั้วปอด (Pulmonary artery) ซ้อนทับอยู่ด้านหลัง/หน้าก้อนชัดเจน แสดงว่าก้อนไม่ได้อยู่ที่ขั้วปอดจริง (มักอยู่ที่ Anterior หรือ Posterior mediastinum!)",
+      "**3-Compartment Differential Diagnosis (ภาพที่ 2–4)**: **Anterior/Prevascular (พบบ่อยสุดในผู้ใหญ่!)** — **4Ts**: **T**hymoma (เช็ก Myasthenia gravis / Anti-AChR Ab; ห้ามทำ percutaneous biopsy หากก้อน resectable ดีเพราะเสี่ยง tumor seeding!), **T**eratoma / Germ Cell Tumor (ส่ง **AFP, Beta-hCG, LDH** เสมอ!), **T**errible Lymphoma, **T**hyroid (Retrosternal goiter) | **Middle/Visceral**: Foregut cysts (**Bronchogenic cyst** — T2 MRI ขาวสว่างชัด ภาพที่ 4 ขวา!, Pericardial cyst), Lymphadenopathy, Vascular aneurysm | **Posterior/Paravertebral (พบบ่อยสุดในเด็ก!)**: **Neurogenic tumors** (Schwannoma, Neurofibroma, Ganglioneuroma, Neuroblastoma — ต้องส่ง **Spine MRI** เช็ก \"Dumbbell\" intraspinal extension ก่อนผ่าตัดเสมอ!)"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/CVT/-Mediastinal mass.pdf (p.2, 34, 38, 42, 52, 65)"
+  },
+  {
+    "id": "surg-lung-cancer-spn-malignancy-risk-tnm-ldct",
+    "ward": "SURG",
+    "modality": "Solitary Pulmonary Nodule CT Risk Matrix + LDCT/PET Algorithm + TNM Staging (3 Views)",
+    "diagnosis": "Solitary Pulmonary Nodule (SPN) & Surgical Lung Cancer — CT Malignancy Cutoffs, LDCT/PET Algorithm & TNM Resectability",
+    "image": "/radiology/surg-spn-benign-vs-malignant-ct-mayo-risk.webp",
+    "images": [
+      {
+        "view": "Solitary Pulmonary Nodule (SPN) — Benign vs Malignant CT Radiologic Features (Size, Border, Calcification, Doubling Time) & Mayo Clinic Odds Ratios",
+        "src": "/radiology/surg-spn-benign-vs-malignant-ct-mayo-risk.webp"
+      },
+      {
+        "view": "Solid & Part-Solid Pulmonary Nodule LDCT Follow-Up, PET-CT (>= 8 mm) & Surgical Excision Algorithm",
+        "src": "/radiology/surg-spn-solid-partsolid-ldct-pet-algorithm.webp"
+      },
+      {
+        "view": "Primary Lung Cancer TNM Classification & Stage IA–IV Resectability Matrix (Lobectomy + Mediastinal Lymph Node Dissection)",
+        "src": "/radiology/surg-lung-cancer-tnm-stage-resectability-table.webp"
+      }
+    ],
+    "findings": [
+      "**SPN Size, Calcification & Doubling Time Cutoffs (ภาพที่ 1)**: นิยาม SPN = ก้อนเดี่ยวในเนื้อปอดขนาด **`<= 3 cm`** (`> 3 cm` เรียก Lung mass — โอกาสมะเร็งสูงมาก!): **อัตราเป็นมะเร็งตามขนาด**: `< 5 mm` (< 1%), `5–10 mm` (6–28%), `> 20 mm` (64–82%)! **Benign Calcification Patterns**: Central, Diffuse homogeneous, Concentric/Laminated (Granuloma), **\"Popcorn\" (Hamartoma)**; **Malignant Features**: Spiculated/Corona radiata border (`OR 2.8`), Upper lobe (`OR 2.2`), Eccentric/Stippled calcification, และ **Volume Doubling Time `1 เดือน – 1 ปี`** (โตเร็ว `< 1 เดือน` มักติดเชื้อ; คงที่ `> 2 ปี` บน CT มัก Benign!)",
+      "**LDCT Screening & >= 8 mm PET-CT / Biopsy Cutoff (ภาพที่ 2)**: กลุ่มเสี่ยงสูงสูบบุหรี่หนัก (**USPSTF ปัจจุบัน: อายุ `50–80 ปี`, `>= 20 pack-years`**) แนะนำคัดกรองด้วย **Annual Low-Dose CT (LDCT)**; แนวทางจัดการ Solid nodule: **`< 6 mm`** -> Annual LDCT | **`6–8 mm`** -> Repeat LDCT ใน 3–6 เดือน | **`>= 8 mm`** -> ประเมินความเสี่ยงส่ง **FDG PET-CT, CT-guided/Bronchoscopic Biopsy หรือ Surgical Excision (VATS Wedge -> Lobectomy)**!",
+      "**Surgical Resectability & TNM Cutoffs (ภาพที่ 3)**: NSCLC คิดเป็น ~85% (Adenocarcinoma 50%, Squamous 30%); **Stage I–II (และ Selected Stage IIIA)** เป็นกลุ่ม **Resectable** -> มาตรฐานผ่าตัดคือ **Anatomic Lobectomy + Mediastinal LN Dissection/Sampling** (ต้องเช็ก **PFT: `FEV1 / DLCO`** และ **EBUS-TBNA / Mediastinoscopy** เพื่อ rule out N2/N3 ก่อนผ่าตัด!); **Stage IIIB / IV (M1)** -> Systemic therapy (Targeted EGFR/ALK/ROS1, Immunotherapy, Chemotherapy) / Chemoradiation!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/CVT/-Lung mass.pdf (p.13–39; Am Fam Physician & NCCN/ACCP)"
+  },
+  {
+    "id": "med-takayasu-arteritis-mra-aortography-aortic-root",
+    "ward": "MED",
+    "modality": "Arch MRA + 3D CTA + Renal Angiography + Thoracic Aortic MRI (3 Views)",
+    "diagnosis": "Takayasu Arteritis (Large-Vessel Vasculitis) — Arch MRA Stenosis, Renal Artery Stenosis & Aortic Root Dilatation",
+    "image": "/radiology/med-takayasu-arteritis-arch-mra-stenosis.webp",
+    "images": [
+      {
+        "view": "MRA of Aortic Arch & Great Vessels — Classic Bilateral Common Carotid & Subclavian Artery Stenosis / Occlusion (\"Pulseless Disease\")",
+        "src": "/radiology/med-takayasu-arteritis-arch-mra-stenosis.webp"
+      },
+      {
+        "view": "3D CTA Extensive Collateral Network (Left) & Conventional Angiography Showing Bilateral Renal Artery Stenosis in Young Hypertension (Right)",
+        "src": "/radiology/med-takayasu-arteritis-cta-collaterals-renal-stenosis.webp"
+      },
+      {
+        "view": "Thoracic T1 MRI — Ascending Aorta & Aortic Root Dilatation (5.0 cm) Complicated by Aortic Regurgitation (~20% of Takayasu Patients)",
+        "src": "/radiology/med-takayasu-arteritis-aortic-root-dilatation-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Clinical & MRA/CTA Arch Hallmarks (ภาพที่ 1)**: Large-vessel granulomatous vasculitis ที่พบเด่นใน **หญิงเอเชียอายุน้อย (`< 40 ปี`, F:M = 8:1)**; หลอดเลือดที่พบบ่อยที่สุดคือ **Subclavian artery (~93%)**, Common carotid (~58%), Abdominal aorta (~47%), Renal artery (~38%)! ตรวจร่างกายพบ **คลำชีพจรแขนเบา/หาย (Pulseless disease), ความดันโลหิตแขน 2 ข้างต่างกัน `> 10 mmHg`, Vascular bruits, Limb claudication** + ESR/CRP สูง; **MRA / CTA** พบ **Smooth long-segment concentric wall thickening (\"Macaroni sign\" บน Carotid US) + Luminal stenosis / Occlusion**!",
+      "**Secondary Hypertension & Aortic Root Complications (ภาพที่ 2–3)**: **Bilateral Renal Artery Stenosis** (ภาพที่ 2 ขวา) เป็นสาเหตุสำคัญของ **Renovascular hypertension ในคนอายุน้อย**; ส่วน **Aortitis ของ Ascending aorta / Aortic root** (ภาพที่ 3 — ขยายถึง `5.0 cm`) ทำให้เกิด **Aortic Regurgitation (AR ~20%) -> LV failure**; การรักษาหลัก: **High-dose Glucocorticoids + Steroid-sparing DMARDs (Methotrexate / Azathioprine / Anti-TNF / Tocilizumab)** และรอให้โรคสงบก่อนทำ Endovascular/Surgical revascularization!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Vasculitis 07_2025 yr 4.pdf (p.27–30; NEJM 2017 & Kelley & Firestein 10e)"
+  },
+  {
+    "id": "med-gca-anca-vasculitis-halo-sign-pulmonary-renal",
+    "ward": "MED",
+    "modality": "Temporal Artery Duplex US + ANCA Immunofluorescence Matrix + Alveolar Hemorrhage CXR (3 Views)",
+    "diagnosis": "Giant Cell Arteritis (GCA Halo Sign) & ANCA-Associated Vasculitis (GPA / MPA / EGPA Pulmonary-Renal Syndrome)",
+    "image": "/radiology/med-gca-temporal-artery-us-halo-sign-biopsy.webp",
+    "images": [
+      {
+        "view": "Giant Cell Arteritis (GCA / Temporal Arteritis) — Color Duplex Ultrasound Dark \"Halo Sign\" Around Temporal Artery Lumen & Granulomatous Pathology",
+        "src": "/radiology/med-gca-temporal-artery-us-halo-sign-biopsy.webp"
+      },
+      {
+        "view": "Small- & Medium-Vessel Vasculitis Matrix (PAN vs MPA vs EGPA vs GPA) with c-ANCA (Anti-PR3) & p-ANCA (Anti-MPO) Immunofluorescence",
+        "src": "/radiology/med-anca-vasculitis-gpa-mpa-egpa-pan-eular-matrix.webp"
+      },
+      {
+        "view": "Microscopic Polyangiitis (MPA / Anti-MPO) — Chest X-ray Bilateral Diffuse Alveolar Hemorrhage in \"Pulmonary-Renal Syndrome\" (DAH + RPGN)",
+        "src": "/radiology/med-mpa-pulmonary-renal-alveolar-hemorrhage-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Giant Cell Arteritis (GCA) — Temporal Artery US \"Halo Sign\" & Emergency Steroid Rule (ภาพที่ 1)**: พบในผู้สูงอายุ **`> 50 ปี`** (New-onset temporal headache, **Jaw claudication**, Scalp tenderness, Polymyalgia rheumatica, **ESR/CRP สูงมาก**); **Color Duplex US** พบ **Non-compressible hypoechoic dark \"Halo sign\" รอบ lumen** (Specificity > 90%!); **ภาวะฉุกเฉินทางตา**: 10–30% เกิด **Arteritic AION ตาบอดถาวรฉับพลัน!** -> **ต้องเริ่ม High-dose Glucocorticoids ทันที (IV Methylprednisolone 500–1,000 mg/day x 3 วัน หากมีอาการทางตา) โดยห้ามรอผล Temporal Artery Biopsy** (ผล Biopsy ยังคงบวกได้ภายใน 1–2 สัปดาห์หลังเริ่ม steroid!)",
+      "**ANCA-Associated Vasculitis Matrix (ภาพที่ 2 — EULAR)**: **GPA (Wegener's)**: **`c-ANCA / Anti-PR3 (90%)`**, Destructive ENT (Sinusitis, Saddle-nose), **Cavitary pulmonary nodules + Alveolar hemorrhage**, Pauci-immune RPGN, Granuloma+ | **MPA**: **`p-ANCA / Anti-MPO (60–80%)`**, ไม่มี ENT/Granuloma, เด่น **Pulmonary-Renal Syndrome (DAH + RPGN — ภาพที่ 3)** | **EGPA (Churg-Strauss)**: **Asthma 100% + Eosinophilia (`> 1,500–3,000/mm3`)** + Mononeuritis multiplex (`p-ANCA 30–40%`) | **PAN (Medium vessel)**: ANCA-negative, สัมพันธ์กับ HBV, **Microaneurysms on Renal/Mesenteric Angiography (~65%)**, ไม่มี Glomerulonephritis!",
+      "**Pulmonary-Renal Syndrome Emergency Workup (ภาพที่ 3)**: เมื่อพบ **Hemoptysis / Diffuse bilateral alveolar infiltrates บน CXR + Hb ตก** ร่วมกับ **AKI + Active urine sediment (Dysmorphic RBCs / RBC casts)** -> ส่ง **ANCA (PR3/MPO), Anti-GBM, ANA/dsDNA, C3/C4** ทันที และเริ่ม **IV Pulse Methylprednisolone + Rituximab หรือ Cyclophosphamide (+/- Plasma exchange ใน Severe RPGN/Anti-GBM)**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-Vasculitis 07_2025 yr 4.pdf (p.31–38; EULAR 2018)"
+  },
+  {
+    "id": "med-thyroid-scintigraphy-us-myxedema-pericardial-cxr",
+    "ward": "MED",
+    "modality": "Thyroid Scintigraphy (Tc-99m/I-123) + Thyroid Ultrasound Anatomy + Myxedema CXR (3 Views)",
+    "diagnosis": "Thyroid Disorders Imaging — Thyroid Scintigraphy Patterns (Graves / Hot Nodule / Thyroiditis), Thyroid US & Myxedema Heart CXR",
+    "image": "/radiology/med-thyroid-scintigraphy-graves-hot-cold-thyroiditis.webp",
+    "images": [
+      {
+        "view": "Thyroid Scintigraphy (Tc-99m / I-123) Atlas — Graves' Diffuse Hyperuptake, Cold Nodule, Toxic Adenoma (\"Hot Nodule\"), Toxic MNG & Suppressed Uptake",
+        "src": "/radiology/med-thyroid-scintigraphy-graves-hot-cold-thyroiditis.webp"
+      },
+      {
+        "view": "Thyroid Ultrasound Cross-Sectional Anatomy — Thyroid Lobes, Isthmus, Trachea, Strap Muscles, Common Carotid Artery, IJV & Esophagus",
+        "src": "/radiology/med-thyroid-ultrasound-cross-sectional-anatomy.webp"
+      },
+      {
+        "view": "Severe Hypothyroidism (Myxedema Heart) — Massive Pericardial Effusion Cardiomegaly on CXR (Before vs 4 Months After Levothyroxine)",
+        "src": "/radiology/med-myxedema-hypothyroid-pericardial-effusion-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Thyroid Scintigraphy & RAIU Differential Cutoffs (ภาพที่ 1)**: ส่งในผู้ป่วย **Suppressed TSH (`Low TSH, High FT4/FT3`)** เพื่อแยกสาเหตุของ Thyrotoxicosis (ห้ามทำในหญิงตั้งครรภ์/ให้นมบุตร!): (1) **Diffuse homogeneous increased uptake** = **Graves' disease** (ยืนยันด้วย TRAb+); (2) **Focal \"Hot\" autonomous nodule** (เนื้อไทรอยด์ส่วนอื่นถูกกด) = **Toxic Adenoma** (โอกาสเป็นมะเร็ง `< 1%` **ไม่ต้อง FNA!**); (3) **Heterogeneous patchy uptake** = **Toxic Multinodular Goiter (TMNG)**; (4) **Diffusely decreased / Absent uptake (`< 5%`)** = **Subacute / Painless / Postpartum Thyroiditis** (ห้ามให้ ATD เช่น MMI/PTU!) หรือ Thyrotoxicosis factitia / Jod-Basedow!",
+      "**Thyroid Ultrasound & FNA Cutoffs (ภาพที่ 2 — ATA / ACR TI-RADS)**: US เป็นการตรวจมาตรฐานสำหรับก้อนที่ไทรอยด์ทุกรายเพื่อประเมินลักษณะเสี่ยงมะเร็ง (Solid, Hypoechoic, Taller-than-wide, Microcalcifications, Irregular margins): **\"Cold\" nodule** มีโอกาสเป็นมะเร็ง ~5–15% -> ส่ง **US-guided FNA** ตามขนาด/ความเสี่ยง (**High suspicion `>= 1.0 cm`**, **Intermediate `>= 1.0–1.5 cm`**, **Low suspicion `>= 1.5–2.5 cm`**)!",
+      "**Myxedema Heart / Hypothyroid Pericardial Effusion (ภาพที่ 3 — Williams Endocrinology 13e)**: ภาวะ Hypothyroidism รุนแรงเรื้อรังทำให้เกิด **Pericardial effusion ขนาดใหญ่** เห็นเงาหัวใจโตแบบ Water-bottle บน CXR (มักสะสมช้าจึงไม่ค่อยเกิด Tamponade); หลังให้ **Levothyroxine replacement** เงาหัวใจและน้ำในเยื่อหุ้มหัวใจจะยุบกลับเป็นปกติได้ภายใน **3–4 เดือน**!"
+    ],
+    "source_note": "Y4/MED/Lecture/-thyroid for medical students อ.เกียรติภูมิ.pdf (p.25–28, 38; Williams Endocrinology 13e & ATA)"
   }
 ]

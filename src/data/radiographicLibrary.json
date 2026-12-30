@@ -8335,5 +8335,217 @@
       "**Post-Cardiac Surgery ICU Bleeding & Return-to-OR Cutoffs (ภาพที่ 3)**: เฝ้าระวัง Mediastinal chest tube output รายชั่วโมง + แก้ Coagulopathy (เช็ก ACT/PT/aPTT/Platelet/Fibrinogen + Protamine); **เกณฑ์ฉุกเฉินนำกลับเข้าห้องผ่าตัด (Re-exploration for Bleeding)**: (1) **เลือดออก `> 400 mL/hr` ใน 1–3 ชั่วโมงแรก**, หรือ (2) **`> 200 mL/hr` ติดต่อกัน `> 3–4 ชั่วโมง`**, หรือ (3) **`> 100 mL/hr` ติดต่อกัน `> 6 ชั่วโมง`**, หรือ (4) **เลือดหยุดออกกะทันหันร่วมกับ BP ตก + CVP พุ่งสูงเท่ากับ PCWP/LA pressure -> สงสัย Post-op Cardiac Tamponade (ก้อนเลือดอุดตันสาย Chest tube!)**!"
     ],
     "source_note": "Y4/SURGERY/Lecture/CVT/-cardiac surgery (อ.นคร).pdf (p.21–30)"
+  },
+  {
+    "id": "obgyn-early-pregnancy-loss-abortion-tvus-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Transvaginal Ultrasound (SRU/ACOG Cutoffs) & Spontaneous Abortion Diagrams (3 Views)",
+    "diagnosis": "Early Pregnancy Loss (Missed / Incomplete / Complete Abortion) — SRU & ACOG Diagnostic TVUS Cutoffs",
+    "image": "/radiology/obgyn-early-pregnancy-loss-sru-acog-tvus-cutoffs.webp",
+    "images": [
+      {
+        "view": "SRU / ACOG Definitive Diagnostic TVUS Cutoffs for Early Pregnancy Loss (CRL >= 7 mm No FHB, MSD >= 25 mm Empty GS, 11-Day / 14-Day Rules)",
+        "src": "/radiology/obgyn-early-pregnancy-loss-sru-acog-tvus-cutoffs.webp"
+      },
+      {
+        "view": "Spontaneous Abortion Clinical Spectrum — Threatened (Closed Os), Inevitable (Dilated Os / ROM) & Incomplete Abortion (Retained POC)",
+        "src": "/radiology/obgyn-spontaneous-abortion-threatened-inevitable-incomplete.webp"
+      },
+      {
+        "view": "Decidual Basalis Hemorrhage Pathology & Complete Abortion Criteria (Closed Os + Empty Cavity Endometrial Thickness < 15 mm)",
+        "src": "/radiology/obgyn-abortion-decidual-pathology-complete-et-cutoff.webp"
+      }
+    ],
+    "findings": [
+      "**SRU / ACOG Definitive TVUS Diagnostic Cutoffs — ห้ามวินิจฉัยผิดเพื่อป้องกันยุติครรภ์ปกติ! (ภาพที่ 1)**: ใช้ **Transvaginal US (TVUS)** + M-mode (เลี่ยง spectral Doppler ช่วงตัวอ่อนเล็ก) วินิจฉัย **Early Pregnancy Loss แน่นอน** เมื่อพบอย่างน้อย 1 ข้อ: (1) **`CRL >= 7 mm` และไม่พบ Fetal Heartbeat**, (2) **`Mean Sac Diameter (MSD) >= 25 mm` และไม่พบ Embryo** (Blighted ovum / Anembryonic gestation), (3) **ไม่พบ Embryo with heartbeat หลังตรวจพบ Gestational sac + Yolk sac ผ่านไป `>= 11 วัน`**, หรือ (4) **ไม่พบ Embryo with heartbeat หลังตรวจพบ Empty GS (ไม่มี Yolk sac) ผ่านไป `>= 14 วัน`!**",
+      "**Spontaneous Abortion Clinical Differentiation & Complete ET Cutoff (ภาพที่ 2–3)**: แยกประเภทจากอาการเลือดออก < 20 wk + การตรวจภายในดู **Cervical Os**: **Threatened** (Os ปิด + มีตัวอ่อนยังมีชีวิต) | **Inevitable** (Os เปิด / ถุงน้ำแตก แต่ยังไม่มีชิ้นเนื้อหลุด) | **Incomplete** (Os เปิด + มีชิ้นเนื้อหลุดบางส่วน เหลือ Retained POC -> พิจารณา **MVA** หรือ Misoprostol) | **Complete** (ชิ้นเนื้อหลุดหมด + Os ปิด + TVUS พบโพรงมดลูกว่าง **`Endometrial thickness < 15 mm`** — หากไม่เคยยืนยัน IUP มาก่อน ต้องแยก **Pregnancy of Unknown Location / Ectopic Pregnancy** ด้วย serial Beta-hCG เสมอ และอย่าลืมให้ **Anti-D Ig** ในมารดา Rh-negative!)"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-abortion.pdf (p.5, 10, 17, 19; SRU Doubilet 2013 & Williams 26e)"
+  },
+  {
+    "id": "obgyn-pcos-polycystic-ovarian-morphology-tvus-rotterdam",
+    "ward": "OBGYN",
+    "modality": "TVUS Polycystic Ovarian Morphology + Clinical Scoring + Hyperprolactinemia Flowchart (3 Views)",
+    "diagnosis": "Polycystic Ovary Syndrome (PCOS / PCOM) & Hyperprolactinemia — TVUS Cutoffs & Pituitary Workup",
+    "image": "/radiology/obgyn-pcos-pcom-string-of-pearls-tvus.webp",
+    "images": [
+      {
+        "view": "TVUS Polycystic Ovarian Morphology (PCOM) — Normal Ovary vs Classic Peripheral \"String of Pearls\" (OV >= 10 cm3, FNPO >= 20, FNPS >= 10)",
+        "src": "/radiology/obgyn-pcos-pcom-string-of-pearls-tvus.webp"
+      },
+      {
+        "view": "Clinical Hyperandrogenism Visual Scoring — Modified Ferriman-Gallwey (mFG) Hirsutism Chart & Ludwig Alopecia Scale",
+        "src": "/radiology/obgyn-pcos-ferriman-gallwey-hirsutism-ludwig-scoring.webp"
+      },
+      {
+        "view": "Hyperprolactinemia & Pituitary Adenoma (Microadenoma < 1 cm vs Macroadenoma >= 1 cm) MRI & Dopamine Agonist Management Algorithm",
+        "src": "/radiology/obgyn-hyperprolactinemia-pituitary-adenoma-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "**Rotterdam / 2023 International PCOS TVUS Cutoffs (ภาพที่ 1)**: วินิจฉัย PCOS เมื่อเข้าเกณฑ์ `>= 2 ใน 3 ข้อ` (หลังแยกโรคอื่น: TSH, Prolactin, 17-OHP): (1) Ovulatory dysfunction (Oligo-/Anovulation), (2) Clinical/Biochemical Hyperandrogenism, (3) **Polycystic Ovarian Morphology (PCOM) บน TVUS** (ข้างเดียวหรือสองข้าง): **`Ovarian Volume (OV) >= 10 cm3`** หรือ **`Follicle Number Per Ovary (FNPO) >= 20 follicles`** (ขนาด 2–9 mm ด้วยหัวตรวจ >= 8 MHz; หรือ **`FNPS >= 10 follicles/section`**)! **ข้อควรระวัง**: ห้ามใช้ PCOM วินิจฉัย PCOS ในวัยรุ่น **`< 8 ปี` หลังมีประจำเดือนครั้งแรก** เพราะพบได้ปกติถึง ~70%!",
+      "**Clinical Hyperandrogenism & Endometrial Cancer Risk (ภาพที่ 2)**: ประเมินขนดกด้วย **Modified Ferriman-Gallwey (mFG) Score** (เกณฑ์สากล `>= 4–6` ในเอเชีย; สิว/ผมบางเดี่ยว ๆ ไม่จำเพาะเท่าขนดก!); ผู้ป่วย PCOS ที่มี Chronic anovulation เสี่ยง **Endometrial hyperplasia/cancer สูงขึ้น 2–6 เท่า** -> ต้องป้องกันเยื่อบุโพรงมดลูกด้วย **Combined OCP หรือ Cyclic Progestin** และคัดกรอง OGTT/Lipid!",
+      "**Hyperprolactinemia & Pituitary MRI Cutoffs (ภาพที่ 3)**: ค่าปกติ Prolactin `5–27 ng/mL` (เจาะสาย ๆ ~9:00 น. ไม่เครียด); แยก **Pregnancy, Primary Hypothyroidism (TRH สูง!), ยา Antipsychotics/Metoclopramide และ CKD** ก่อนเสมอ! หาก Prolactin สูงจริงไม่ทราบสาเหตุ -> ส่ง **Pituitary MRI**: แบ่งเป็น **Microadenoma (`< 1 cm`)** vs **Macroadenoma (`>= 1 cm` — ต้องตรวจ Visual field หา Bitemporal hemianopia!)**; ยาหลักคือ **Dopamine agonists (Cabergoline / Bromocriptine)** ผ่าตัดเฉพาะดื้อยาหรือลานสายตาแย่ลง!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/Amenorrhea Y4.pdf (p.56–57, 60, 75–89; 2023 International PCOS Guideline)"
+  },
+  {
+    "id": "obgyn-urinary-incontinence-urodynamics-uroflowmetry-cystometry",
+    "ward": "OBGYN",
+    "modality": "Office Urogynecology (Q-Tip / PVRU) + Uroflowmetry + Multichannel Cystometry (4 Views)",
+    "diagnosis": "Female Urinary Incontinence (SUI vs UUI/OAB) — Q-Tip Test, PVRU, Uroflowmetry & Multichannel Urodynamics",
+    "image": "/radiology/obgyn-urodynamics-filling-cystometry-vlpp-pdet.webp",
+    "images": [
+      {
+        "view": "Multichannel Filling Cystometry — Pdet (= Pves - Pabd), Detrusor Overactivity & Valsalva Leak Point Pressure (VLPP > 60 vs < 60 cmH2O)",
+        "src": "/radiology/obgyn-urodynamics-filling-cystometry-vlpp-pdet.webp"
+      },
+      {
+        "view": "Office Urogynecology Tests — Q-Tip Test (Urethral Hypermobility > 30°) & Postvoid Residual Urine Volume (PVRU < 50 vs > 150 mL)",
+        "src": "/radiology/obgyn-ui-qtip-hypermobility-pvru-bladder-scan.webp"
+      },
+      {
+        "view": "Uroflowmetry Curves — Normal Smooth Bell-Shaped Flow (Qmax > 15 mL/s) vs Obstructed / Intermittent Abdominal-Straining Voiding Curve",
+        "src": "/radiology/obgyn-urodynamics-uroflowmetry-normal-vs-obstructed.webp"
+      },
+      {
+        "view": "Normal Female Urodynamic Bladder Function Reference Cutoffs (Berek & Novak's Gynecology 16e)",
+        "src": "/radiology/obgyn-urodynamics-normal-female-bladder-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**Office Urogynecology Cutoffs (ภาพที่ 2 — Berek & Novak 16e)**: (1) **Cough Stress Test** (กระเพาะปัสสาวะเต็ม 250–300 mL ท่ายืน) ปัสสาวะพุ่งตรงจังหวะไอ = SUI; (2) **Q-Tip Test**: มุมก้านสำลีขณะพักหรือเบ่ง **`> 30°`** = **Urethral Hypermobility** (หากไม่ขยับเลยใน SUI สงสัย Intrinsic Sphincter Deficiency / \"Stove-pipe urethra\"!); (3) **Postvoid Residual Urine (PVRU)** วัดภายใน 10 นาทีหลังปัสสาวะ: **`< 50 mL` = ปกติ**, **`> 150–200 mL` = ผิดปกติ (Bladder emptying abnormality / Overflow incontinence!)**",
+      "**Uroflowmetry & Multichannel Filling Cystometry Cutoffs (ภาพที่ 1, 3 & 4)**: **Uroflowmetry ปกติ**: เส้นโค้งรูประฆังคว่ำเรียบ **`Qmax > 15 mL/s`** ที่ **`Pdet < 50 cmH2O`** (หากกราฟหยักฟันปลา/ต่ำยาว = Outlet obstruction หรือ Detrusor underactivity!); **Filling Cystometry** คำนวณ **`Pdet = Pves - Pabd`**: ค่าปกติ First desire `150–250 mL`, Cystometric capacity `400–600 mL`, Compliance `20–100 mL/cmH2O`, ไม่มี Uninhibited detrusor contraction (หาก `Pdet` พุ่งขึ้นเองช่วงเติมน้ำ = **Detrusor Overactivity / UUI** -> รักษาด้วย Bladder training + PFMT + Anticholinergics / Beta-3 agonist Mirabegron!); **Valsalva Leak Point Pressure (VLPP)**: **`> 60 cmH2O`** ปกติ / Urethral hypermobility, **`< 60 cmH2O`** = **Intrinsic Sphincter Deficiency (ISD)**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Urinary Incontinence's Kirana-2.pdf (p.23–34; Berek & Novak 16e)"
+  },
+  {
+    "id": "obgyn-endometrial-cancer-tvus-surgical-staging-adjuvant",
+    "ward": "OBGYN",
+    "modality": "TVUS Cutoffs + Macroscopic Pathology + FIGO Surgical Staging & Adjuvant RT Matrix (2 Views)",
+    "diagnosis": "Endometrial Carcinoma — TVUS Endometrial Stripe Cutoff, Surgical Staging & Adjuvant Radiotherapy Matrix",
+    "image": "/radiology/obgyn-endometrial-cancer-tvus-stripe-surgical-staging.webp",
+    "images": [
+      {
+        "view": "Endometrial Carcinoma — Suspicious TVUS Findings (Postmenopausal Stripe > 4–5 mm / Polypoid Mass / Fluid) & Surgical Staging Resection",
+        "src": "/radiology/obgyn-endometrial-cancer-tvus-stripe-surgical-staging.webp"
+      },
+      {
+        "view": "Endometrial Carcinoma Post-Operative Adjuvant Radiotherapy & Chemotherapy Risk-Stratification Matrix (FIGO Stage & Grade)",
+        "src": "/radiology/obgyn-endometrial-cancer-figo-adjuvant-radiation-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**Diagnostic Workup & TVUS Cutoffs (ภาพที่ 1)**: อาการหลักคือ **Postmenopausal bleeding (~90%)**; **Pap smear ไม่ใช่การตรวจคัดกรองมะเร็งเยื่อบุโพรงมดลูก** (พบผิดปกติเพียง 30–50% แต่ถ้าพบ **AGC/AGUS** ต้องทำ Endometrial biopsy!); **TVUS Postmenopausal Cutoff**: **`Endometrial stripe > 4–5 mm`**, ก้อน Polypoid หรือมีน้ำในโพรงมดลูก -> ส่ง **Office Endometrial Biopsy (Pipelle — False negative 5–10%)** หรือ **Fractional Curettage / Hysteroscopy** หากอาการยังอยู่!",
+      "**Surgical Staging & Myometrial Invasion / Adjuvant RT Cutoffs (ภาพที่ 2)**: ชนิดที่พบบ่อยที่สุดคือ **Endometrioid adenocarcinoma (~80%)**; **Standard Treatment = Comprehensive Surgical Staging (TAH + BSO + Peritoneal cytology + Sentinel/Pelvic-Paraaortic LN evaluation)**! เกณฑ์แบ่งความเสี่ยงและให้รังสีรักษาเสริม: **Low-risk (`Stage IA`, Myometrial invasion `< 50%`, `Grade 1–2`)** -> **No Adjuvant Therapy (Observation)** | **Intermediate / High-Intermediate (`Myometrial invasion >= 50% [Stage IB]`, `Grade 3`, LVSI+)** -> **Vaginal Vault Brachytherapy หรือ Pelvic EBRT** | **Node-positive (`Stage IIIC`: Pelvic / Para-aortic LN+) หรือ Stage IV** -> **Chemoradiation / Systemic Platinum-Taxane Chemotherapy**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Gynecologic Malignancy.pdf (p.91–125)"
+  },
+  {
+    "id": "ped-foreign-body-ingestion-endoscopy-timing-button-battery",
+    "ward": "PED",
+    "modality": "AP & Lateral Chest/Abdomen X-ray + ESPGHAN/NASPGHAN Endoscopic Timing Matrix (3 Views)",
+    "diagnosis": "Pediatric Foreign Body Ingestion — Button Battery \"Step-Off\" Sign & Endoscopic Removal Timing Cutoffs",
+    "image": "/radiology/ped-button-battery-ap-double-halo-lateral-step-off-xray.webp",
+    "images": [
+      {
+        "view": "AP & Lateral Radiographs of Esophageal Button Battery — Subtle \"Double-Halo\" Sign (AP) & Pathognomonic \"Step-Off\" Sign (Lateral; Anode Posterior)",
+        "src": "/radiology/ped-button-battery-ap-double-halo-lateral-step-off-xray.webp"
+      },
+      {
+        "view": "ESPGHAN / NASPGHAN Pediatric Foreign Body Endoscopic Removal Timing Matrix (Emergent < 2 hr vs Urgent < 24 hr vs Elective)",
+        "src": "/radiology/ped-foreign-body-endoscopic-removal-timing-matrix.webp"
+      },
+      {
+        "view": "Pediatric Suspected Foreign Body Ingestion Clinical Triage, X-ray & Endoscopist Alert Workflow",
+        "src": "/radiology/ped-foreign-body-ingestion-triage-evaluation-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Button Battery Emergency X-ray Signs — ต้องส่งทั้ง AP และ Lateral เสมอ! (ภาพที่ 1)**: ~72% ของเด็กกลืนสิ่งแปลกปลอมอายุน้อยกว่า 5 ปี! แยกถ่านกระดุมออกจากเหรียญด้วย (1) **AP View**: **\"Double-Halo / Double-Ring\" sign** (วงแหวนซ้อนขอบใน) และ (2) **Lateral View**: **\"Step-Off\" sign** (ขอบขั้นบันไดชัด — ด้านที่แคบกว่าคือ **ขั้วลบ Negative pole** ซึ่งเป็นด้านที่สร้างด่างทำลายเนื้อเยื่อทะลุหลอดอาหาร/Aorta ได้ภายใน **2 ชั่วโมง**!); **ต้องส่องกล้องคีบออกฉุกเฉิน `< 2 ชั่วโมง`!** (เด็กอายุ `> 1 ปี` ที่เพิ่งกลืน `< 12 ชม.` สามารถให้กิน **น้ำผึ้ง 10 mL ทุก 10 นาที** ระหว่างรอส่องกล้องเพื่อเคลือบลดความเป็นด่าง!)",
+      "**ESPGHAN / NASPGHAN Endoscopic Timing Cutoffs (ภาพที่ 2–3)**: **EMERGENT (`< 2 ชั่วโมง`)**: (1) **Esophageal button battery**, (2) **Esophageal sharp-pointed object**, (3) **Esophageal food bolus / blunt object ที่กลืนน้ำลายไม่ได้ (Drooling / Airway compromise)**, (4) **Gastric button battery ที่มีอาการ หรืออายุน้อยกว่า 5 ปี + ถ่าน >= 20 mm หรือกลืนร่วมกับแม่เหล็ก** | **URGENT (`< 24 ชั่วโมง`)**: **Multiple magnets** (แม่เหล็ก >= 2 อันหรือแม่เหล็ก+โลหะ เสี่ยงหนีบผนังลำไส้ทะลุ/Fistula!), **Sharp object ในกระเพาะ/Duodenum**, **Blunt object ขนาด `> 2.5 cm` หรือยาว `> 6 cm`** | **ELECTIVE / OBSERVE**: Blunt object เล็กในกระเพาะที่ไม่เคลื่อนผ่านใน **4 สัปดาห์**!"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-Emergency ped GI.pdf (p.32–35; Surg Clin N Am 2022 & Dig Liver Dis 2020)"
+  },
+  {
+    "id": "ped-caustic-ingestion-obscure-gib-tc99-rbc-scan",
+    "ward": "PED",
+    "modality": "Tc-99m Tagged RBC Scintigraphy + NEJM 2020 Caustic Algorithm + Age-Stratified LGIB (3 Views)",
+    "diagnosis": "Pediatric Obscure GI Bleeding (Tc-99m RBC Scan) & Caustic Ingestion Endoscopy Algorithm (NEJM 2020)",
+    "image": "/radiology/ped-obscure-gib-tc99m-rbc-scintigraphy-scan.webp",
+    "images": [
+      {
+        "view": "Obscure Pediatric GI Bleeding — Tc-99m Labeled RBC Scintigraphy Showing Focal Extravasation (Detects Slow Intermittent Bleeding 0.05–0.1 mL/min)",
+        "src": "/radiology/ped-obscure-gib-tc99m-rbc-scintigraphy-scan.webp"
+      },
+      {
+        "view": "Caustic Ingestion (Alkali Liquefaction vs Acid Coagulation) — NEJM 2020 Endoscopy Timing (12–48 hr) & Grade-Based Management Algorithm",
+        "src": "/radiology/ped-caustic-ingestion-nejm-2020-endoscopy-algorithm.webp"
+      },
+      {
+        "view": "Age-Stratified Differential Diagnosis of Pediatric Lower GI Bleeding (Infant vs Child vs Adolescent — Mild vs Severe)",
+        "src": "/radiology/ped-lower-gi-bleeding-age-stratified-differential.webp"
+      }
+    ],
+    "findings": [
+      "**Obscure Pediatric GI Bleeding — Modality Detection Cutoffs (ภาพที่ 1)**: เมื่อ EGD + Colonoscopy ปกติแต่ยังมีเลือดออก: **Tc-99m Labeled RBC Scan** มีความไวสูงสุด ตรวจจับเลือดออกช้า ๆ หรือเป็นพัก ๆ ได้ต่ำถึง **`0.05–0.1 mL/min`** (ไม่ต้องฉีดสารทึบรังสี ปลอดภัยในไตวาย; ติดตามถ่ายภาพได้ถึง 24 ชม.)! หากเลือดออกรุนแรงกว่า **`>= 0.5–1.0 mL/min`** ส่ง **CTA Abdomen** หรือ **Selective Mesenteric Angiography** เพื่อ Embolization ได้ทันที (และอย่าลืม **Meckel's Tc-99m Pertechnetate Scan** ในเด็กเลือดออก painless!)!",
+      "**NEJM 2020 Caustic Ingestion Cutoffs (ภาพที่ 2)**: **Alkali (`pH > 12`)** -> **Liquefaction necrosis** (ซึมลึกทำลายหลอดอาหารรุนแรง!) vs **Acid (`pH < 2`)** -> **Coagulation necrosis** (มักทำลายกระเพาะอาหาร); **ห้ามล้างท้อง / ห้ามทำให้อาเจียน / ห้ามให้สารสะเทินกรด-ด่าง!** ส่ง **Upper Endoscopy ภายใน `12–48 ชั่วโมง`** (ในเด็กที่กินโดยไม่ตั้งใจและไม่มีอาการใด ๆ เลยอาจสังเกต 4–6 ชม. ไม่ต้องส่องกล้อง; แต่ถ้า **Intentional ingestion / Drooling / Vomiting / Stridor / Oral burns** ต้องส่องกล้องทุกราย!): **Grade 0–2A** -> ลองจิบน้ำและกลับบ้านได้ | **Grade 2B** -> NPO + PPI + พิจารณาสเตียรอยด์ลดตีบ (Usta protocol) | **Grade 3A/3B** -> **CT Scan หา Transmural necrosis + ปรึกษาศัลยแพทย์ด่วน!**",
+      "**Age-Stratified Pediatric LGIB Clues (ภาพที่ 3)**: **Infant**: Anal fissure, Cow's milk protein allergy (Mild) vs NEC, **Malrotation with Midgut Volvulus**, Hirschsprung enterocolitis (Severe) | **Child**: Anal fissure, **Juvenile polyp** (Painless!) vs **Meckel's diverticulum**, **Intussusception**, HSP/IgA vasculitis | **Adolescent**: Infectious colitis, IBD, Meckel's, Polyps!"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-Emergency ped GI.pdf (p.23, 30, 36–38; NEJM 2020 & GI Endosc Clin N Am)"
+  },
+  {
+    "id": "ortho-pediatric-growth-plate-salter-harris-fractures",
+    "ward": "ORTHO",
+    "modality": "Salter-Harris Classification + Pediatric Incomplete Fracture X-rays + Physis Zones (3 Views)",
+    "diagnosis": "Pediatric Physeal Growth Plate Fractures (Salter-Harris I–V) & Incomplete Fractures (Torus / Greenstick / Bowing)",
+    "image": "/radiology/ortho-salter-harris-physeal-fracture-classification.webp",
+    "images": [
+      {
+        "view": "Salter-Harris Classification (Types I–V \"SALTER\" Mnemonic), Transitional Ankle Fractures (Tillaux / Triplane) & Reduction Principles",
+        "src": "/radiology/ortho-salter-harris-physeal-fracture-classification.webp"
+      },
+      {
+        "view": "Pediatric-Specific Incomplete Fractures on X-ray — Torus (Buckle), Greenstick & Plastic Bowing Deformity",
+        "src": "/radiology/ortho-pediatric-torus-greenstick-plastic-bowing-xray.webp"
+      },
+      {
+        "view": "Physeal Growth Plate Histologic Zones (Hypertrophic Zone = Weakest Shear Plane!) & Remodeling Potential Principles",
+        "src": "/radiology/ortho-physeal-growth-plate-histology-remodeling-zones.webp"
+      }
+    ],
+    "findings": [
+      "**Salter-Harris Types I–V & Surgical Cutoffs (ภาพที่ 1)**: จำด้วย **\"SALTER\"**: **Type I (Straight across physis)** — ฟิล์มอาจดูปกติต้องดูการกดเจ็บที่ physis | **Type II (Above — ผ่าน Metaphysis สร้าง Thurston-Holland fragment — พบบ่อยที่สุด ~75%!)** | **Type III (Lower — ผ่าน Epiphysis เข้าข้อ!)** | **Type IV (Through Everything — ผ่าน Metaphysis + Physis + Epiphysis เข้าข้อ!)** | **Type V (ERasure / Crush injury ของ physis — เสี่ยง Growth arrest สูงสุด!)**; **หลักการรักษา**: **Type I & II** -> Gentle Closed Reduction + Cast (ห้ามดัดซ้ำแรง ๆ หากเกิน **`7–10 วัน`** เพราะจะทำลาย physis!) | **Type III & IV (Intra-articular!)** -> ต้องได้ **Anatomic Reduction (`Step-off / Gap <= 1–2 mm`)** มิฉะนั้น **ต้องผ่าตัด ORIF (ยึดด้วย Smooth K-wire หรือ Screw ขนานกับ physis ไม่พาดข้ามแผ่นเจริญเติบโต!)**",
+      "**Pediatric Incomplete Fractures (ภาพที่ 2)**: (1) **Torus / Buckle fracture**: ย่นของ cortex ด้านรับแรงอัด (Stable มาก -> ใส่ Short arm splint/cast 3 wk!), (2) **Greenstick fracture**: หักทะลุ cortex ด้านเดียว อีกด้านโค้งงอ -> ดัดให้ตรงและใส่ cast, (3) **Plastic bowing**: กระดูกโค้งผิดรูปโดยไม่เห็นรอยแตกชัด (มักพบใน Radius/Ulna ต้องเช็กข้อศอก rule out Monteggia!)",
+      "**Physis Anatomy & Remodeling Cutoffs (ภาพที่ 3)**: รอยแตกมักผ่าน **Zone of Hypertrophy (Provisional calcification)** ซึ่งอ่อนแอที่สุด; **Remodeling เกิดได้ดี** เมื่อ: อายุน้อย (`> 2 ปี` ก่อนกระดูกปิด), ใกล้แผ่นเจริญเติบโตที่โตเร็ว (เช่น Proximal humerus, Distal radius, รอบข้อเข่า) และมุมงออยู่ใน **ระนาบการขยับข้อ (Plane of joint motion)** — **แต่ Rotational deformity (การบิดหมุน) และ Intra-articular displacement จะไม่ remodel เองเลย!**"
+    ],
+    "source_note": "Y5/ORTHO BAH/Ped/-Pediatric Orthopedics.pdf (p.4, 11–13)"
+  },
+  {
+    "id": "ortho-pediatric-elbow-ossification-critoe-baumann-radiographic",
+    "ward": "ORTHO",
+    "modality": "Pediatric Elbow Radiographic Atlas — CRITOE, Baumann's Angle & Monteggia X-ray (3 Views)",
+    "diagnosis": "Pediatric Elbow Trauma Landmarks — CRITOE Ossification Centers, Baumann's Angle & Monteggia Dislocation",
+    "image": "/radiology/ortho-pediatric-elbow-critoe-baumann-radiographic-landmarks.webp",
+    "images": [
+      {
+        "view": "Pediatric Elbow Landmarks — CRITOE Ossification Ages (1–3–5–7–9–11 yr), Baumann's Angle (64–81°), Teardrop, AHL & Radiocapitellar Line",
+        "src": "/radiology/ortho-pediatric-elbow-critoe-baumann-radiographic-landmarks.webp"
+      },
+      {
+        "view": "Pediatric Elbow X-ray Evaluation — CRITOE Sequence Chart, AP Baumann's Angle Measurement & Lateral Fat Pad / AHL Alignment",
+        "src": "/radiology/ortho-pediatric-elbow-critoe-sequence-baumann-angle-xray.webp"
+      },
+      {
+        "view": "Pediatric Monteggia Fracture-Dislocation — Proximal Ulnar Fracture / Bowing with Anterior Radial Head Dislocation (Broken Radiocapitellar Line!)",
+        "src": "/radiology/ortho-pediatric-monteggia-radial-head-dislocation-xray.webp"
+      }
+    ],
+    "findings": [
+      "**CRITOE Ossification Sequence — ห้ามสับสนกับกระดูกหัก! (ภาพที่ 1–2)**: ศูนย์สร้างกระดูกข้อศอกเด็กปรากฏตามลำดับ **C-R-I-T-O-E** (อายุเฉลี่ยประมาณ **1–3–5–7–9–11 ปี**): **C**apitellum (~1 yr) -> **R**adial head (~3 yr) -> **I**nternal/Medial epicondyle (~5 yr) -> **T**rochlea (~7 yr) -> **O**lecranon (~9 yr) -> **E**xternal/Lateral epicondyle (~11 yr)! **Red Flag**: หากเห็น Trochlea แต่ไม่เห็น Internal/Medial epicondyle ในตำแหน่งปกติ -> **สงสัย Medial Epicondyle Avulsion หลุดเข้าไปติดในข้อศอก (Entrapped fragment) ทันที!**",
+      "**Quantitative Pediatric Elbow Alignment Cutoffs (ภาพที่ 1–2)**: ส่ง **AP + True Lateral Elbow** (ถ้าสงสัยส่ง Comparison view ข้างปกติ): (1) **Baumann's Angle (AP view)**: มุมระหว่างแกน Humeral shaft กับแผ่นเจริญเติบโตของ Capitellum — ปกติ **`64–81°` (เฉลี่ย ~70–75°)** และต้องต่างจากข้างปกติ **`<= 5°`** (มุมกว้างขึ้น = Cubitus varus / Malreduction!), (2) **Anterior Humeral Line (Lateral)**: ต้องลากผ่าน **Middle 1/3 ของ Capitellum** (หากตกหน้า Capitellum = Extension-type Supracondylar fx!), (3) **Posterior Fat Pad Sign**: เห็นเงาดำหลัง Distal humerus = **Occult intra-articular fracture (ต้องใส่ Splint เสมอแม้ไม่เห็นรอยแตก!)**",
+      "**Radiocapitellar Line & Monteggia Rule (ภาพที่ 3)**: เส้นแกนกลางคอ Radial neck ต้องชี้ตรงกลาง **Capitellum ในทุกท่า (AP, Lateral, Oblique)** เสมอ! หากพบ **กระดูก Ulna หักหรือโค้งงอ (Plastic bowing)** ร่วมกับเส้น Radiocapitellar ไม่ชี้เข้า Capitellum = **Monteggia Fracture-Dislocation** (ต้องตรวจ **PIN / Posterior Interosseous Nerve — กระดกนิ้วโป้ง/นิ้วมือไม่ได้!** และต้องรีบ Reduce Radial head + แก้แนว Ulna ให้ตรง ไม่งั้นข้อศอกหลุดเรื้อรัง!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Ped/-Pediatric Orthopedics.pdf (p.5, 14, 16)"
   }
 ]

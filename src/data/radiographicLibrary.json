@@ -9263,5 +9263,286 @@
       "**Emergency Hydrocortisone Loading & Steroid Potency Table (ภาพที่ 2 ขวา)**: **Acute Adrenal Crisis**: **IV Hydrocortisone Loading `100 mg/m²` STAT** (หรือจำง่าย: **Newborn `25 mg`**, **Infant `50 mg`**, **Children `100–150 mg`** IV/IM) ตามด้วย `100 mg/m²/day` ÷ q6h + **NSS bolus `20 mL/kg`** + แก้ Hypoglycemia (`10% DW 2 mL/kg`) + แก้ Hyperkalemia (`10% Ca gluconate` หาก EKG ผิดปกติ) — **Hydrocortisone** มีฤทธิ์ Salt-retaining (`1.0`) สูงกว่า Dexamethasone (`0` — ห้ามใช้ Dexamethasone เดี่ยวใน Salt-wasting crisis!); ระยะยาวให้ **Hydrocortisone `15–20 mg/m²/day` + Fludrocortisone `0.05–0.2 mg/day` + NaCl `2–4 g/day`**!"
     ],
     "source_note": "Y4/PED/LECTURE/ENDO/-DKA CAH.pdf (p.91, 95, 100–101, 107)"
+  },
+  {
+    "id": "ortho-spinal-cord-injury-incomplete-syndromes-asia-scale",
+    "ward": "ORTHO",
+    "modality": "Spinal Cord Injury (SCI) Neuroanatomical Atlas — Spinal Shock Algorithm, Incomplete Cord Syndromes & ASIA A–E (3 Views)",
+    "diagnosis": "Acute Spinal Cord Injury (SCI) — Incomplete Cord Syndromes, Spinal Shock (Bulbocavernosus Reflex) & ASIA A–E",
+    "image": "/radiology/ortho-sci-spinal-shock-incomplete-cord-syndromes.webp",
+    "images": [
+      {
+        "view": "Complete vs Incomplete SCI & Spinal Shock Decision Flowchart (Sacral Sparing & Bulbocavernosus Reflex) + 4 Incomplete Cord Syndromes",
+        "src": "/radiology/ortho-sci-spinal-shock-incomplete-cord-syndromes.webp"
+      },
+      {
+        "view": "Central Cord Syndrome ('Man in a Barrel' — Upper > Lower Extremity Weakness) vs Brown-Séquard Hemisection Syndrome (> 90% Ambulation Prognosis)",
+        "src": "/radiology/ortho-sci-central-cord-brown-sequard-syndromes.webp"
+      },
+      {
+        "view": "ASIA / ISNCSCI Key Myotomes (C5–T1 & L2–S1) & ASIA Impairment Scale Categories (A Complete -> E Normal)",
+        "src": "/radiology/ortho-sci-key-myotomes-asia-impairment-scale.webp"
+      }
+    ],
+    "findings": [
+      "**Complete vs Incomplete SCI & Spinal Shock Rule (ภาพที่ 1)**: ห้ามวินิจฉัย Complete SCI จนกว่า **Spinal Shock จะหาย** (ยืนยันด้วยการกลับมาของ **Bulbocavernosus reflex / Anal wink**, มักภายใน 24–48 ชม.!); การมี **Sacral sparing** (Perianal sensation, Voluntary anal sphincter contraction, หรือ Great toe flexion) = **Incomplete SCI** (พยากรณ์โรคดีกว่า Complete SCI มาก — ฟื้นตัว 70–80% vs < 5% และมีข้อบ่งชี้ Early decompression!)",
+      "**4 Incomplete Spinal Cord Syndromes (ภาพที่ 1–2)**: (1) **Central Cord Syndrome (พบบ่อยที่สุด!)**: ผู้สูงอายุที่มี Cervical stenosis หกล้มหน้ากระแทก (**Hyperextension**) -> **แขนอ่อนแรงมากกว่าขา ('Man in a barrel')**; (2) **Brown-Séquard Syndrome (พยากรณ์โรคดีที่สุด > 90% เดินได้!)**: ไขสันหลังขาดครึ่งซีก -> อ่อนแรง + เสีย Proprioception/Vibration **ข้างเดียวกัน (Ipsilateral)** แต่เสีย Pain/Temp **ข้างตรงข้าม (Contralateral)**; (3) **Anterior Cord Syndrome (พยากรณ์โรคแย่ที่สุดในกลุ่ม Incomplete ~10–15%)**: เสีย Motor + Pain/Temp ทั้งหมด แต่ **เหลือ Posterior column (Vibration/Proprioception)**; (4) **Posterior Cord Syndrome**: เสียเฉพาะ Proprioception/Vibration",
+      "**ASIA Key Myotomes & Neurogenic Shock Cutoff (ภาพที่ 3)**: **C5** Elbow flexor, **C6** Wrist extensor, **C7** Elbow extensor, **C8** Finger flexor, **T1** Finger abductor | **L2** Hip flexor, **L3** Knee extensor, **L4** Ankle dorsiflexor, **L5** Big toe extensor (EHL), **S1** Ankle plantar flexor; **Neurogenic Shock** (บาดเจ็บเหนือ T6): **Hypotension + Bradycardia** -> คุม **`MAP >= 85 mmHg`** เพื่อป้องกัน Secondary cord ischemia (แยกจาก Hemorrhagic shock ที่มี Tachycardia!)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (ASIA / ATLS; p.12, 16, 18–19, 31, 34)"
+  },
+  {
+    "id": "ortho-cervical-spine-clearance-nexus-canadian-lines-xray",
+    "ward": "ORTHO",
+    "modality": "Cervical Spine Trauma Clearance & Imaging Atlas — NEXUS / Canadian C-Spine Rule, Lateral 4 Lines, Open-Mouth & SCIWORA MRI (3 Views)",
+    "diagnosis": "Cervical Spine Trauma Clearance & Imaging — NEXUS / Canadian Rules, Prevertebral Cutoffs (< 7 / < 21 mm) & SCIWORA MRI",
+    "image": "/radiology/ortho-cspine-lateral-lines-prevertebral-open-mouth-xray.webp",
+    "images": [
+      {
+        "view": "Lateral C-Spine 4 Alignment Lines + Prevertebral Soft Tissue Cutoffs (C2–C3 < 7 mm, C6–C7 < 21 mm) & Open-Mouth Odontoid C1–C2 View",
+        "src": "/radiology/ortho-cspine-lateral-lines-prevertebral-open-mouth-xray.webp"
+      },
+      {
+        "view": "Cervical Spine Clinical Clearance Algorithms — NEXUS Low-Risk Criteria (5 Items, 99% Sens) vs Canadian C-Spine Rule (100% Sens)",
+        "src": "/radiology/ortho-cspine-nexus-canadian-c-spine-clearance-rules.webp"
+      },
+      {
+        "view": "SCIWORA (Spinal Cord Injury Without Radiologic Abnormality) — Sagittal & Axial T2 MRI Showing Severe Cervical Stenosis & Cord Compression",
+        "src": "/radiology/ortho-cspine-sciwora-cervical-cord-compression-mri.webp"
+      }
+    ],
+    "findings": [
+      "**Standard C-Spine Views & Prevertebral Cutoffs (ภาพที่ 1)**: **3-View Trauma Series = Lateral (ต้องเห็นครบตั้งแต่ Occiput ถึง `C7–T1`! ถ้าไม่เห็นทำ Swimmer's view หรือ CT!) + AP + Open-Mouth Odontoid** (CT C-spine แทนที่ X-ray ในผู้ป่วย High-risk / Multi-trauma); ตรวจ **4 เส้นแนวกระดูก**: Anterior vertebral line, Posterior vertebral line, Spinolaminar line, Posterior spinous line; **Prevertebral Soft Tissue Cutoffs (Rule of 7–21)**: **`C2–C3 < 7 mm`** และ **`C6–C7 < 21 mm`** (หนาขึ้น = Prevertebral hematoma / Occult fracture!); บน Open-mouth ดู **Spence's rule** (C1 lateral mass overhang รวม `>= 6.9–8.1 mm` = Transverse ligament rupture ใน Jefferson fx!)",
+      "**NEXUS vs Canadian C-Spine Clearance Rules (ภาพที่ 2)**: ไม่ต้องส่งภาพรังสีเมื่อผ่าน **NEXUS ครบทั้ง 5 ข้อ** (Sensitivity 99%): (1) ไม่มี Midline posterior C-spine tenderness, (2) Alertness ปกติ, (3) ไม่มี Intoxication, (4) ไม่มี Focal neurologic deficit, (5) ไม่มี Painful distracting injury — หรือใช้ **Canadian C-Spine Rule** (Sensitivity 100%, Specificity 42.5%): ไม่มี High-risk factor (`อายุ >= 65`, Dangerous mechanism, Paresthesias) + มี Low-risk factor + หมุนคอซ้าย-ขวาได้เอง `>= 45°`!",
+      "**SCIWORA & บทบาทของ MRI (ภาพที่ 3)**: **Spinal Cord Injury Without Radiologic Abnormality** (X-ray และ CT ปกติแต่มีอาการทางระบบประสาท — พบบ่อยในเด็กและผู้สูงอายุที่มี Cervical stenosis + Hyperextension -> Central cord syndrome!) -> **ต้องส่ง MRI C-spine ด่วน** เพื่อดู Cord compression, Traumatic disc herniation, Epidural hematoma และ Ligamentous/PLC disruption!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (NEXUS, Canadian C-Spine Rule & ATLS; p.40–41, 44, 48, 60–61)"
+  },
+  {
+    "id": "ortho-thoracolumbar-denis-3column-chance-kyphosis-cutoffs",
+    "ward": "ORTHO",
+    "modality": "Thoracolumbar Spine Trauma Radiographic Atlas — PLC Instability Cutoffs (>= 30° / >= 50%), Denis 3-Column & Chance Fracture (3 Views)",
+    "diagnosis": "Thoracolumbar Spine Fractures — Denis 3-Column Instability, PLC Kyphosis/Height Loss Cutoffs & Chance Fracture",
+    "image": "/radiology/ortho-thoracolumbar-plc-kyphosis-30deg-height-loss-cutoffs.webp",
+    "images": [
+      {
+        "view": "Lateral Thoracolumbar X-ray PLC Instability & Surgical Cutoffs — Segmental Kyphosis >= 30° (Cobb Angle), Translation > 2.5 mm & Height Loss >= 50%",
+        "src": "/radiology/ortho-thoracolumbar-plc-kyphosis-30deg-height-loss-cutoffs.webp"
+      },
+      {
+        "view": "Denis 3-Column Spine Concept (Anterior / Middle / Posterior Columns — Middle Column Involvement = Unstable!) & 4 Injury Mechanisms Table",
+        "src": "/radiology/ortho-thoracolumbar-denis-3column-instability-table.webp"
+      },
+      {
+        "view": "Flexion-Distraction (Chance / Seatbelt) Fracture at T12–L2 — Classic 'Empty Vertebral Body Sign' & Widened Interspinous Distance on AP X-ray",
+        "src": "/radiology/ortho-thoracolumbar-chance-flexion-distraction-empty-body-xray.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views & Surgical Instability Cutoffs (ภาพที่ 1)**: ส่ง **AP + Lateral Thoracolumbar X-ray + CT Scan (Axial/Sagittal/Coronal)** (ส่ง **MRI** เมื่อมี Neuro deficit หรือสงสัย PLC injury!); **เกณฑ์สงสัย PLC Disruption / Unstable & ข้อบ่งชี้ผ่าตัด (Decompression + Posterior Stabilization)**: (1) **Neurological deficit**, (2) **Segmental Kyphosis (Cobb angle) `>= 30°`** (วัดมุมระหว่าง Superior endplate ของกระดูกเหนือรอยหัก กับ Inferior endplate ของกระดูกใต้รอยหัก), (3) **Anterior Vertebral Body Height Loss `>= 50%`**, (4) **Translation `> 2.5 mm`** หรือ **Fracture-dislocation**, (5) **Widened interpedicular distance** (Burst fx) หรือ **Widened interspinous distance** (PLC tear)!",
+      "**Denis 3-Column Concept (ภาพที่ 2)**: แบ่งเป็น **Anterior** (ALL + Anterior 2/3 body/disc), **Middle** (Posterior 1/3 body/disc + PLL — **สำคัญที่สุด: บาดเจ็บ Middle column = Unstable!**), **Posterior** (Pedicles, Facets, Laminae, Spinous process, PLC): **Compression fx** = Anterior เท่านั้น (Stable หากยุบ `< 50%` & Kyphosis `< 30°` -> TLSO/Jewett brace!) | **Burst fx** = Anterior + Middle (ระวัง Retropulsed fragment กดไขสันหลัง!) | **Chance fx** = Middle + Posterior ± Anterior | **Fracture-dislocation** = ทั้ง 3 Columns (Unstable สูงสุด -> ผ่าตัดทุกราย!)",
+      "**Flexion-Distraction / Chance ('Seatbelt') Fracture (ภาพที่ 3)**: มักเกิดที่ **T12–L2** จากแรงดึง Posterior column ในอุบัติเหตุคาดเข็มขัดนิรภัยแบบคาดเอว — บน AP X-ray เห็น **'Empty Vertebral Body Sign'** + Transverse split ผ่าน Pedicles/Spinous process และ Widened interspinous space; **Red Flag**: พบร่วมกับ **Blunt hollow viscus / Mesenteric / Pancreatic injury สูงมาก (~30–50%)** ต้องตรวจท้องและพิจารณา CT Abdomen เสมอ!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Spine Trauma.pdf (Denis 3-Column & McAfee; p.87–88, 90, 92, 99–100)"
+  },
+  {
+    "id": "ortho-congenital-degenerative-scoliosis-lenke-surgery-cutoffs",
+    "ward": "ORTHO",
+    "modality": "Scoliosis Radiographic & Classification Atlas — Congenital Anomalies, Lenke 1–6 Standing PA X-ray & Surgical Cutoffs (3 Views)",
+    "diagnosis": "Scoliosis (Congenital, Adolescent Idiopathic Lenke 1–6 & Degenerative) — Cobb Angle, Bracing & Surgical Cutoffs",
+    "image": "/radiology/ortho-scoliosis-standing-pa-cobb-lenke-types-1-6.webp",
+    "images": [
+      {
+        "view": "Standing PA Whole-Spine X-ray Cobb Angle Measurement (Upper/Lower End Vertebrae, Apex) & Lenke Classification Types 1–6 Table",
+        "src": "/radiology/ortho-scoliosis-standing-pa-cobb-lenke-types-1-6.webp"
+      },
+      {
+        "view": "Congenital Scoliosis Classification — Failure of Formation (Hemivertebra / Wedge) vs Failure of Segmentation (Block / Unilateral Unsegmented Bar)",
+        "src": "/radiology/ortho-congenital-scoliosis-hemivertebra-unilateral-bar.webp"
+      },
+      {
+        "view": "Adolescent Idiopathic Scoliosis Surgical Cutoffs (> 40–45° Immature / > 50–55° Mature) & Adult Degenerative Lumbar Scoliosis X-ray",
+        "src": "/radiology/ortho-scoliosis-surgical-cutoffs-degenerative-lumbar-xray.webp"
+      }
+    ],
+    "findings": [
+      "**Standard Views & วิธีวัด Cobb Angle / Lenke Classification (ภาพที่ 1)**: นิยาม Scoliosis = **Cobb Angle `> 10°`** บน **Standing Whole-Spine PA + Lateral X-ray** (เพิ่ม Side-bending views เพื่อแยก Structural vs Non-structural curve สำหรับ **Lenke Types 1–6** + Lumbar modifier A/B/C จากเส้น CSVL + Thoracic sagittal T5–T12 `-/N/+`); **วิธีวัด Cobb Angle**: หา Upper & Lower end vertebrae ที่เอียงมากที่สุด -> ลากเส้นขนาน Superior endplate ด้านบน และ Inferior endplate ด้านล่าง -> วัดมุมตัดกัน!",
+      "**เกณฑ์รักษา AIS — Observation vs Bracing vs Surgery (ภาพที่ 3 ซ้าย)**: (1) **Observation**: Cobb `< 25°` นัด X-ray ทุก 4–6 เดือน; (2) **Brace (Boston / Milwaukee)**: เฉพาะผู้ป่วยที่ยังโตไม่เต็มที่ (**Risser `0–2`**) ที่มี Cobb **`25–40°`** (ใส่ Full-time `>= 18–23 ชม./วัน` และหยุดเมื่อ **Risser `4–5`**); (3) **Indications for Surgery (Posterior Spinal Fusion)**: Cobb **`> 40–45°` ในผู้ป่วย Immature (`Risser 0–2`)** หรือ **`> 50–55°` ในผู้ป่วย Mature (`Risser 5+`)**, Curve โตต่อแม้ใส่ Brace, หรือ Severe thoracic lordosis (Curve `> 60–70°` เริ่มลด Pulmonary function; `> 100°` เสี่ยง Cor pulmonale!)",
+      "**Congenital vs Adult Degenerative Scoliosis (ภาพที่ 2 & 3 ขวา)**: (1) **Congenital Scoliosis**: แบ่งเป็น Failure of Formation (**Hemivertebra**) vs Failure of Segmentation (**Unilateral Unsegmented Bar** — **Unilateral bar + Contralateral hemivertebra** โตเร็วและรุนแรงที่สุด! **Bracing ไม่ได้ผล** และต้องส่ง **Renal US [GU anomaly 20–40%] + Echo [CHD 25%] + Spine MRI [Neural axis anomaly 35%]!**); (2) **Degenerative Scoliosis** (อายุ `> 40 ปี`, เด่นที่ Lumbar + Spinal stenosis): ผ่าตัดเมื่อปวดหลังรบกวนชีวิตประจำวัน, Progressive neuro deficit หรือ Bowel/bladder dysfunction!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Spine/-Scoliosis.pdf (SRS & Lenke Classification; p.8, 33, 37, 41–42, 45)"
+  },
+  {
+    "id": "obgyn-labor-dystocia-friedman-acog-arrest-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Labor Progression & Dystocia Diagnostic Algorithms — Friedman vs ACOG 6 cm Active Phase, Arrest Cutoffs & Bandl's Ring (3 Views)",
+    "diagnosis": "Labor Dystocia & Arrest Disorders (ACOG / Williams 26e) — Active Phase 6 cm, First/Second Stage Arrest & MVU Cutoffs",
+    "image": "/radiology/obgyn-labor-dystocia-friedman-vs-acog-active-6cm-cutoffs.webp",
+    "images": [
+      {
+        "view": "Friedman Historic (3–4 cm) vs Contemporary ACOG / Zhang Active Phase (>= 6 cm, No Deceleration Phase) & Abnormal Labor Criteria Table",
+        "src": "/radiology/obgyn-labor-dystocia-friedman-vs-acog-active-6cm-cutoffs.webp"
+      },
+      {
+        "view": "ACOG First-Stage Protraction/Arrest Flowchart (>= 6 cm + ROM + >= 4h Adequate / >= 6h Inadequate) & Prolonged Second Stage Cutoffs (3h Nullip / 2h Multip)",
+        "src": "/radiology/obgyn-labor-arrest-first-second-stage-acog-algorithm.webp"
+      },
+      {
+        "view": "Pathological Retraction Ring (Bandl's Ring — Obstructed Labor Warning!) & Hypocontractile Uterine Activity (Montevideo Units < 200 MVU)",
+        "src": "/radiology/obgyn-labor-bandls-ring-montevideo-units-mvu-200.webp"
+      }
+    ],
+    "findings": [
+      "**Active Phase Cutoff ใหม่ (ACOG / Zhang vs Friedman — ภาพที่ 1)**: ปัจจุบันใช้ **`Cervical dilation >= 6 cm`** เป็นจุดเริ่ม Active Phase (ไม่ใช้ 3–4 cm แบบ Friedman แล้ว!) — **ห้ามผ่าคลอดด้วยข้อบ่งชี้ Failure to progress ใน Latent phase (`< 6 cm`)!** และนิยาม **Failed Induction** ต้องให้ Oxytocin นานอย่างน้อย **`12–18 ชั่วโมง` หลังถุงน้ำคร่ำแตก (ROM)** โดยไม่เข้าสู่ Active phase!",
+      "**First-Stage & Second-Stage Arrest Cutoffs (ACOG — ภาพที่ 2)**: (1) **First-Stage Arrest (ข้อบ่งชี้ C-section!)**: ปากมดลูกเปิด **`>= 6 cm` + ถุงน้ำคร่ำแตกแล้ว** และปากมดลูกไม่เปิดเพิ่มเลยนาน **`>= 4 ชั่วโมง` ที่มี Adequate contractions (`>= 200 MVU`)** หรือ **`>= 6 ชั่วโมง` หลังให้ Oxytocin** ที่ยัง Inadequate; (2) **Prolonged Second Stage**: **Nulliparous `>= 3 ชั่วโมง`** หรือ **Multiparous `>= 2 ชั่วโมง`** ของการเบ่ง (อนุญาตเพิ่มได้อีก **`+1 ชม.` หากทำ Epidural analgesia** ตราบใดที่ยังมีความก้าวหน้าและ FHR ปกติ!)",
+      "**Power Assessment (MVU) & Bandl's Ring Red Flag (ภาพที่ 3)**: ประเมิน **3Ps** (Power / Passage / Passenger): **Adequate Uterine Contractions** = **`>= 200 Montevideo Units (MVU)`** (ผลรวมความดันยอดลบฐานใน 10 นาทีจาก IUPC, หรือคลำได้ `>= 3–4 ครั้ง/10 นาที` นาน `>= 50 วินาที`); หากพบ **Pathological Retraction Ring (Bandl's Ring)** เป็นร่องคอดบนหน้าท้อง = **Obstructed Labor เสี่ยง Uterine Rupture สูงมาก -> Emergency C-Section ทันที!**"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-dystocia.pdf (Williams Obstetrics 26e & ACOG/SMFM Consensus; p.6–7, 15, 17, 29, 32)"
+  },
+  {
+    "id": "obgyn-shoulder-dystocia-pelvimetry-occiput-transverse-maneuvers",
+    "ward": "OBGYN",
+    "modality": "Clinical Pelvimetry Cutoffs & Shoulder Dystocia Emergency Maneuver Diagrams (McRoberts / Suprapubic / Posterior Arm — 2 Views)",
+    "diagnosis": "Clinical Pelvimetry Cutoffs (Inlet / Midpelvis) & Shoulder Dystocia Emergency Maneuvers",
+    "image": "/radiology/obgyn-shoulder-dystocia-mcroberts-suprapubic-posterior-arm.webp",
+    "images": [
+      {
+        "view": "Shoulder Dystocia Emergency Maneuvers — First-Line McRoberts Maneuver + Suprapubic Pressure (NEVER Fundal Pressure!) & Second-Line Posterior Arm / Woods / Rubin / Gaskin",
+        "src": "/radiology/obgyn-shoulder-dystocia-mcroberts-suprapubic-posterior-arm.webp"
+      },
+      {
+        "view": "Clinical Pelvimetry Anatomical Cutoffs — Pelvic Inlet (Obstetric Conjugate >= 10 cm = Diagonal Conjugate - 1.5–2 cm) & Midpelvis (Interspinous Diameter >= 10 cm)",
+        "src": "/radiology/obgyn-clinical-pelvimetry-inlet-midpelvis-conjugate-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**Clinical Pelvimetry Cutoffs สำหรับประเมิน Passage (ภาพที่ 2)**: (1) **Pelvic Inlet**: วัด **Diagonal Conjugate** (ขอบล่าง Symphysis pubis -> Sacral promontory, ปกติ `>= 11.5–12 cm`) -> ลบออก `1.5–2 cm` ได้ **Obstetric Conjugate (ปกติ `>= 10 cm`)**; (2) **Midpelvis (ช่องที่แคบที่สุด!)**: **Interspinous Diameter (ปกติ `>= 10 cm`)** — หาก Ischial spines แหลมยื่น (Prominent spines) เสี่ยง Midpelvic arrest / Deep transverse arrest; (3) **Pelvic Outlet**: **Intertuberous Diameter (ปกติ `>= 8 cm`)** + Subpubic arch `>= 90°`",
+      "**Shoulder Dystocia — ภาวะฉุกเฉินทางสูติกรรม (ภาพที่ 1)**: ศีรษะคลอดแล้วเกิด **Turtle sign** และไหล่หน้าติด Symphysis pubis -> **เรียกทีมช่วย + ห้ามดึงคอทารกแรง + ห้ามกดยอดมดลูก (NO Fundal Pressure!)**: (1) **First-Line (สำเร็จ > 90%)**: **McRoberts Maneuver** (พับสะโพกชิดหน้าอกมารดาเพื่อหมุน Sacral promontory และขยายมุม Symphysis) **ร่วมกับ Suprapubic Pressure** (กดเฉียงลงด้านหลังทารกเหนือหัวหน่าวเพื่อปลดไหล่หน้า); (2) **Second-Line**: **Delivery of Posterior Arm** (ล้วงคลอดแขนหลัง), **Internal Rotational Maneuvers** (**Rubin II / Woods Corkscrew**), **Gaskin All-Fours**!",
+      "**Complications ที่ต้องตรวจหลังคลอด**: ตรวจทารกหา **Brachial Plexus Palsy (Erb's C5–C6)**, **Clavicle / Humerus fracture**, **Perinatal asphyxia / HIE** และตรวจมารดาหา **PPH (Atony/Laceration)** และ **3rd–4th Degree Perineal Tear**!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-dystocia.pdf (Williams Obstetrics 26e; p.44–45, 69–70)"
+  },
+  {
+    "id": "obgyn-thalassemia-pregnancy-alpha-beta-genotypes-thai-screening",
+    "ward": "OBGYN",
+    "modality": "Thalassemia in Pregnancy Genetic & Screening Atlas — Alpha/Beta Globin Genotypes & Thai Prenatal Target Syndromes (2 Views)",
+    "diagnosis": "Thalassemia in Pregnancy (Thai National Screening) — Alpha/Beta Genotypes & 3 Severe Target Syndromes (Bart's, Homozygous β, β/HbE)",
+    "image": "/radiology/obgyn-thalassemia-alpha-beta-globin-genotypes-barts-hbh.webp",
+    "images": [
+      {
+        "view": "Alpha-Globin (Chr 16: α-Thal 1/2, Hb H, Hb Bart's --/--) & Beta-Globin (Chr 11: β-Thal Trait/Major, Hb E, β-Thal/Hb E) Genotypes Reference Chart",
+        "src": "/radiology/obgyn-thalassemia-alpha-beta-globin-genotypes-barts-hbh.webp"
+      },
+      {
+        "view": "Thai National Thalassemia Severity Spectrum (Severe Hb < 7 / Moderate Hb 7–9 / Mild Hb > 9 g/dL) & 3 Target Severe Syndromes for Prenatal Diagnosis",
+        "src": "/radiology/obgyn-thalassemia-severity-spectrum-thai-prenatal-targets.webp"
+      }
+    ],
+    "findings": [
+      "**3 โรคธาลัสซีเมียชนิดรุนแรงเป้าหมายของประเทศไทย (ภาพที่ 1–2)**: หญิงตั้งครรภ์ไทยพบพาหะสูงถึง **30–40%** (α-thal 20–30%, Hb E 10–53%, β-thal 3–9%) — คู่เสี่ยงที่ต้องส่ง **Prenatal Diagnosis (CVS / Amniocentesis / Cordocentesis)** ได้แก่: (1) **Hb Bart's Hydrops Fetalis (`--/--`, α-thal 1 + α-thal 1)** -> ทารกบวมน้ำเสียชีวิตในครรภ์และมารดาเสี่ยง **Mirror Syndrome / Severe Preeclampsia**!, (2) **Homozygous β-Thalassemia (`β0/β0`)** -> ซีดรุนแรงตั้งแต่อายุ `< 2 ปี` (`Hb < 7 g/dL`) ต้องรับเลือดตลอดชีวิต, (3) **β-Thalassemia / Hb E Disease (`β0/βE`)** -> 50–60% รุนแรงต้องรับเลือดตลอดชีวิต!",
+      "**Thai National ANC Screening Cutoffs**: คัดกรองเบื้องต้นด้วย **OF / MCV (`< 80 fL`) / MCH (`< 27 pg`)** ร่วมกับ **DCIP** (คัดกรอง Hb E): หากบวกอย่างใดอย่างหนึ่ง -> ตรวจสามีและส่งยืนยันด้วย **Hb Typing** (`Hb A2 > 3.5%` = β-thal trait; `Hb E 25–30%` = Hb E trait; `Hb E > 80%` = Homozygous Hb E) + **PCR for α-thal 1 (`SEA / THAI deletion`)** เมื่อ MCV/MCH ต่ำแต่ Hb Typing ปกติ (ห้ามลืมตรวจคู่เสี่ยง α-thal 1 ในคู่ที่เป็น Hb E trait เพราะอาจมี α-thal 1 แฝง!)",
+      "**Fetal Ultrasound Surveillance สำหรับคู่เสี่ยง Hb Bart's (`--/--`)**: ใช้ **Serial Obstetric US** ตั้งแต่ไตรมาส 2 ติดตาม **Cardiothoracic Ratio (`CTR > 0.50`)**, **Placental Thickness (`> 18 mm` ที่ 12–15w / `> 30 mm` ที่ 18–21w)** และ **Fetal MCA-PSV Doppler (`> 1.5 MoM` = Severe Fetal Anemia!)** ก่อนเกิด Hydrops fetalis!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/thalassemia in pregnancy 15-08-2025.pdf (Thai Ministry of Public Health / RTCOG; p.18, 20, 25–26)"
+  },
+  {
+    "id": "neonate-congenital-hypothyroidism-thyroid-scan-thai-cpg-2566",
+    "ward": "NEONATE",
+    "modality": "Thai Pediatric Endo CPG 2566 Congenital Hypothyroidism Atlas — Tc-99m Thyroid Scan, Newborn TSH Screening & LT4 Dosing (3 Views)",
+    "diagnosis": "Congenital Hypothyroidism (Thai CPG 2566) — Tc-99m Thyroid Scan, Newborn TSH Screening Cutoffs & Levothyroxine Dosing",
+    "image": "/radiology/neonate-congenital-hypothyroidism-tc99m-athyreosis-lingual-scan.webp",
+    "images": [
+      {
+        "view": "Tc-99m Pertechnetate Thyroid Scintigraphy — Normal Butterfly Gland vs Athyreosis (No Uptake) vs Ectopic Lingual Thyroid (Midline Base of Tongue)",
+        "src": "/radiology/neonate-congenital-hypothyroidism-tc99m-athyreosis-lingual-scan.webp"
+      },
+      {
+        "view": "Thai Society for Pediatric Endocrinology CPG 2566 — Newborn Dried-Blood-Spot TSH Screening Algorithm (48–72h, >= 40 vs 25–39.9 mIU/L) & Confirmatory Cutoffs",
+        "src": "/radiology/neonate-congenital-hypothyroidism-thai-2566-tsh-screening-algorithm.webp"
+      },
+      {
+        "view": "Thai CPG 2566 Levothyroxine (L-T4) Initial Dosing by FT4 Severity (10–15 / 8–10 / 5–8 mcg/kg/d) & Target FT4 Monitoring Schedule",
+        "src": "/radiology/neonate-congenital-hypothyroidism-thai-2566-lt4-dosing-ft4.webp"
+      }
+    ],
+    "findings": [
+      "**Thai CPG 2566 Newborn TSH Screening Cutoffs (ภาพที่ 2)**: ทารก 95% ไม่มีอาการตอนแรกเกิด! เจาะส้นเท้า **Dried blood spot TSH ที่อายุ `48–72 ชม.`** (ทารก Preterm `< 37w` / LBW `< 2,500 g` / Sick newborn / แฝด ต้องเจาะ **Second screening ซ้ำที่อายุ 2 สัปดาห์** เพื่อกัน False negative!): **`TSH >= 40 mIU/L`** -> เจาะ Confirmatory serum FT4/TSH และ **เริ่ม Levothyroxine ทันทีไม่ต้องรอผล!** | **`TSH 25–39.9 mIU/L`** -> เจาะ Confirmatory ภายใน 1 วัน (**Confirmatory Serum `FT4 ต่ำ` หรือ `TSH > 20 mIU/L`** -> เริ่ม L-T4 ทันที!)",
+      "**Thyroid Imaging — Tc-99m Scan & Ultrasound (ภาพที่ 1)**: แยกสาเหตุ **Thyroid Dysgenesis (85% — Ectopic lingual thyroid พบบ่อยสุด 1:5,000, Athyreosis 1:15,000)** ออกจาก **Dyshormonogenesis (15% — ต่อมโต/Normal position)** — ควรทำ **Thyroid US / Tc-99m scan ก่อนเริ่มยา หรือภายใน `7 วัน` หลังเริ่ม L-T4** (*ห้ามชะลอการเริ่ม L-T4 เพื่อรอคิว Imaging!* — ต้องเริ่มยาให้เร็วที่สุดภายในอายุ **`<= 2 สัปดาห์`** เพื่อป้องกันภาวะปัญญาอ่อน!)",
+      "**Thai CPG 2566 Levothyroxine Dosing & Target (ภาพที่ 3)**: ปรับขนาดเริ่มต้นตามความรุนแรงของ Confirmatory FT4: **รุนแรง (`FT4 < 0.4 ng/dL`)** = **`10–15 mcg/kg/day`** | **ปานกลาง (`FT4 0.4–0.8`)** = **`8–10 mcg/kg/day`** | **น้อย (`FT4 > 0.8`)** = **`5–8 mcg/kg/day`** (บดเม็ดผสมน้ำ/นมแม่เล็กน้อย **ห้ามผสมนมถั่วเหลือง/ธาตุเหล็ก/แคลเซียม!**); **Target**: คง **FT4 ใน Upper half ของค่าปกติตามอายุ** + TSH ปกติ (ติดตามครั้งแรกที่ 1–2 สัปดาห์ แล้วทุก 1–2 เดือนในปีแรก!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/ENDO/-Common thyroid disorder อจ อัมภาพรรณ์_67.pdf (Thai Society for Pediatric Endocrinology CPG 2566; p.20–21, 26, 28–30)"
+  },
+  {
+    "id": "ped-aki-urine-casts-microscopy-fena-prerenal-atn-ain",
+    "ward": "PED",
+    "modality": "Pediatric AKI Urine Microscopy & Differential Atlas — Muddy Brown Casts (ATN), RBC vs WBC Casts & Postrenal PUV VCUG (3 Views)",
+    "diagnosis": "Pediatric AKI Urine Sediment Microscopy & Etiology Differentiation — Prerenal, ATN (Muddy Brown Casts), AGN (RBC Casts) & AIN (WBC Casts)",
+    "image": "/radiology/ped-aki-atn-muddy-brown-granular-casts-rtec-microscopy.webp",
+    "images": [
+      {
+        "view": "Acute Tubular Necrosis (ATN) Urine Sediment Microscopy — Classic Multiple Muddy Brown Granular Casts & Renal Tubular Epithelial Cells (RTECs)",
+        "src": "/radiology/ped-aki-atn-muddy-brown-granular-casts-rtec-microscopy.webp"
+      },
+      {
+        "view": "Urine Cast Comparison — Glomerulonephritis (AGN/RPGN) RBC Cast vs Acute Pyelonephritis / Interstitial Nephritis (AIN) WBC Cast",
+        "src": "/radiology/ped-aki-rbc-cast-vs-wbc-cast-urine-microscopy.webp"
+      },
+      {
+        "view": "Pediatric AKI Etiology Matrix (Prerenal / HUS / AGN / ATN / AIN by Urine Osm & FENa) & Postrenal AKI Posterior Urethral Valves (PUV) VCUG",
+        "src": "/radiology/ped-aki-prerenal-atn-agn-ain-fena-puv-vcug.webp"
+      }
+    ],
+    "findings": [
+      "**Urine Sediment Microscopy Hallmark สำหรับแยกชนิดของ AKI (ภาพที่ 1–2)**: (1) **Prerenal AKI**: Normal sediment / **Hyaline casts** เท่านั้น; (2) **Acute Tubular Necrosis (ATN)**: **Muddy brown granular casts** + **Renal tubular epithelial cells (RTECs)**; (3) **Acute Glomerulonephritis (AGN / RPGN / HUS)**: **RBC casts** + Dysmorphic RBCs + Proteinuria; (4) **Acute Interstitial Nephritis (AIN) / Pyelonephritis**: **WBC casts** + Pyuria (± Eosinophiluria ใน Drug-induced AIN!)",
+      "**Urine Indices Cutoffs — Prerenal vs ATN vs Postrenal (ภาพที่ 3 ซ้าย)**: (1) **Prerenal (และ Acute GN ระยะแรก)**: **`Urine Osm > 400–500 mOsm/kg`** (`> 350` ใน Neonate), **`Urine Na < 20 mEq/L`**, **`FENa < 1%`** (**`< 2.5%` ใน Neonate!**), **`BUN/Cr > 20`**; (2) **Intrinsic ATN / AIN**: **`Urine Osm < 350`** (`< 300` ใน Neonate), **`Urine Na > 40`**, **`FENa > 2%`** (**`> 2.5–3%` ใน Neonate!**); (*หากได้รับ Diuretic ให้ใช้ **`FEUrea < 35%` = Prerenal vs `> 50%` = ATN** แทน FENa!*)",
+      "**Postrenal AKI Imaging (ภาพที่ 3 ขวา)**: ส่ง **Renal & Bladder Ultrasound (RBUS)** เพื่อคัดกรอง **Bilateral hydronephrosis / Bladder outlet obstruction / Neurogenic bladder** และส่ง **VCUG** ในทารกชายที่สงสัย **Posterior Urethral Valves (PUV — Dilated posterior urethra 'Keyhole sign'!)** เพื่อรีบใส่สายสวนระบายปัสสาวะทันที!"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-Acute kidney injury อจ สธนา_67.pdf (p.10, 12, 16, 18–19, 21)"
+  },
+  {
+    "id": "ped-graves-disease-neonatal-hyperthyroidism-management-algorithm",
+    "ward": "PED",
+    "modality": "Pediatric & Neonatal Graves' Disease Management Algorithms — Risk Stratification, RAI/Surgery Cutoffs & Maternal TRAb Flowchart (2 Views)",
+    "diagnosis": "Pediatric & Neonatal Graves' Disease — Remission Stratification, RAI/Thyroidectomy Cutoffs & Maternal TRAb Monitoring",
+    "image": "/radiology/ped-neonatal-graves-maternal-trab-monitoring-treatment-algorithm.webp",
+    "images": [
+      {
+        "view": "Neonatal Graves' Disease / Infant Born to Maternal Graves' Disease Algorithm — Cord Blood TRAb, DOL 3–5 & 10–14 FT4/TSH & Methimazole/Propranolol Therapy",
+        "src": "/radiology/ped-neonatal-graves-maternal-trab-monitoring-treatment-algorithm.webp"
+      },
+      {
+        "view": "Pediatric Graves' Disease Risk Stratification (Methimazole >= 24 mo) & Definitive Therapy Cutoffs (RAI I-131 > 10y vs Total Thyroidectomy < 5y / Goiter > 80 g)",
+        "src": "/radiology/ped-graves-disease-remission-stratification-rai-thyroidectomy.webp"
+      }
+    ],
+    "findings": [
+      "**Pediatric Graves' Disease — Diagnosis & First-Line ATD (ภาพที่ 2)**: พบมากที่สุดของ Hyperthyroidism ในเด็ก (`↑FT4/↑FT3`, `↓TSH`, **`(+) TRAb`**, Thyroid US Hypervascularity, Tc-99m `↑Diffuse uptake`); **First-Line = Methimazole (MMI) `0.2–0.5 mg/kg/day`** (*ห้ามใช้ PTU ในเด็กเป็นตัวแรกเพราะเสี่ยง Fulminant hepatotoxicity!*) + **Propranolol `1–2 mg/kg/day`** คุมใจสั่น; เจาะ **Baseline CBC + LFT** ก่อนเริ่มยา และเตือน **Agranulocytosis (`ANC < 500`, ไข้สูงเจ็บคอ -> หยุดยาทันที!)**",
+      "**Definitive Therapy Cutoffs — RAI (I-131) vs Total Thyroidectomy (ภาพที่ 2)**: รักษาด้วย MMI นานอย่างน้อย **2–3 ปี** (โอกาส Remission 20–30% ที่ 2 ปี และ 40–50% ที่ 5–6 ปี); หาก Relapse / ดื้อยา / แพ้ยา: (1) **RAI (I-131)**: แนะนำในเด็กอายุ **`> 10 ปี`** (**ห้ามทำในเด็ก `< 5 ปี`, ตั้งครรภ์, ให้นมบุตร, หรือ Active Graves' orbitopathy!**); (2) **Total Thyroidectomy**: เลือกเมื่อ **เด็กอายุน้อย `< 5 ปี`**, **คอพอกใหญ่ `> 80 g`**, หรือมี **Severe ophthalmopathy** (ต้องคุม Euthyroid + Lugol's solution ก่อนผ่าตัด!)",
+      "**Neonatal Graves' Disease (ทารกจากมารดาเป็น Graves' — ภาพที่ 1)**: Transplacental **Maternal TRAb** ผ่านรกได้ (แม้แม่เคยผ่าตัดหรือกลืนแร่แล้ว!) -> ตรวจ **Cord blood TRAb** และเจาะ **FT4 / TSH ที่อายุ `DOL 3–5` และซ้ำที่ `DOL 10–14`** (อาการอาจเกิดช้าหลังยา ATD จากแม่หมดฤทธิ์!): หาก Hyperthyroid (Tachycardia, Irritability, Poor weight gain, Goiter, Craniosynostosis) -> เริ่ม **Methimazole `0.2–0.5 mg/kg/day`** (`÷ q12h`) ± **Propranolol `2 mg/kg/day`** ± **Lugol's 1 drop q8h** (อาการมักเป็นชั่วคราว 1–3 เดือนตามค่าครึ่งชีวิต TRAb!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/ENDO/-Common thyroid disorder อจ อัมภาพรรณ์_67.pdf (ATA/ETA Pediatric Graves' Guidelines; p.71, 75, 81–82)"
+  },
+  {
+    "id": "ped-aki-prifle-kdigo-staging-fluid-hyperkalemia-rrt-aeiou",
+    "ward": "PED",
+    "modality": "Pediatric AKI Staging & Management Algorithms — pRIFLE/KDIGO Criteria, Fluid Balance (IWL 400 mL/m²/d) & RRT AEIOU (2 Views)",
+    "diagnosis": "Pediatric AKI Staging (pRIFLE / KDIGO), Fluid Balance Management & Emergency RRT (AEIOU) Indications",
+    "image": "/radiology/ped-aki-prifle-kdigo-staging-fena-feurea-cutoffs.webp",
+    "images": [
+      {
+        "view": "Pediatric AKI Staging Cutoffs (pRIFLE / KDIGO: SCr 1.5x / 2x / 3x or GFR Drop >25/50/75%, UO < 0.5 / < 0.3 mL/kg/hr) & Prerenal vs ATN vs Postrenal Table",
+        "src": "/radiology/ped-aki-prifle-kdigo-staging-fena-feurea-cutoffs.webp"
+      },
+      {
+        "view": "Pediatric AKI Volume-Status Fluid Management (Hypovolemic / Euvolemic IWL 400 mL/m²/d + UO / Hypervolemic) & Emergency RRT (AEIOU) Indications",
+        "src": "/radiology/ped-aki-fluid-balance-iwl-rrt-aeiou-indications.webp"
+      }
+    ],
+    "findings": [
+      "**Pediatric AKI Staging (pRIFLE / KDIGO) & Modified Schwartz eGFR (ภาพที่ 1)**: คำนวณ eGFR เด็กด้วย **Modified Schwartz Formula = `0.413 × Height (cm) / SCr (mg/dL)`**; เกณฑ์ Staging: **Stage 1 / Risk**: `SCr ↑ 1.5×` (eGFR ลด `> 25%`) หรือ `UO < 0.5 mL/kg/hr × 6–8 ชม.` | **Stage 2 / Injury**: `SCr ↑ 2×` (eGFR ลด `> 50%`) หรือ `UO < 0.5 mL/kg/hr × 12 ชม.` | **Stage 3 / Failure**: `SCr ↑ 3×` (หรือ `>= 4 mg/dL` / eGFR ลด `> 75%`) หรือ `UO < 0.3 mL/kg/hr × 24 ชม.` หรือ **Anuria `>= 12 ชม.`!**",
+      "**Volume-Guided Fluid Management Cutoffs (ภาพที่ 2 ซ้าย)**: (1) **Hypovolemic**: Isotonic crystalloid **`10–20 mL/kg IV`** (ไม่เกิน 60–80 mL/kg, ประเมินปอด/ตับทุกครั้ง); (2) **Euvolemic (Oliguric/Anuric AKI)**: คำนวณ **`Total Fluid Intake = IWL (400 mL/m²/day` หรือ `30–40 mL/kg/day` ใน Neonate) + Urine Output (cc-per-cc) + Ongoing Loss`**; (3) **Hypervolemic (`Fluid Overload % = [In − Out] / BW × 100`)**: จำกัดน้ำ + โซเดียม `< 2 mEq/kg/d` + ทดลอง **Furosemide `1–4 mg/kg/dose IV`** (ห้ามใช้ Low-dose Dopamine เพราะไม่มีหลักฐานลดการล้างไตหรืออัตราตาย!)",
+      "**Hyperkalemia Emergency & RRT 'AEIOU' Cutoffs (ภาพที่ 2 ขวา)**: **Hyperkalemia (`K > 6.5` หรือมี EKG change)**: `10% Ca gluconate 0.5–1 mL/kg IV` (5–15 นาที) -> `RI 0.1 U/kg + Glucose 0.5 g/kg IV` -> Nebulized Albuterol -> `NaHCO3 1 mEq/kg IV` -> Kayexalate `1 g/kg`; **ข้อบ่งชี้ Emergency RRT (PD / HD / CRRT) — AEIOU**: **A**cidosis (`pH < 7.1–7.2` refractory), **E**lectrolyte (`K > 6.5–7` refractory), **I**ntoxication, **O**verload (Pulmonary edema / `FO > 10–15%` / Refractory HTN), **U**remia (Encephalopathy / Pericarditis / Bleeding)!"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-Acute kidney injury อจ สธนา_67.pdf (KDIGO / pRIFLE; p.67, 69–70, 85)"
   }
 ]

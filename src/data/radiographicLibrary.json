@@ -5595,7 +5595,7 @@
   {
     "id": "neonate-biliary-atresia-triangular-cord-disida-ioc",
     "ward": "NEONATE",
-    "modality": "Ultrasound / Nuclear Scintigraphy / Cholangiogram",
+    "modality": "Abdominal US (Triangular Cord / GB Ghost Triad), DISIDA, IOC, Stool Color Card & Kasai HPE (5 Views)",
     "diagnosis": "Biliary Atresia — US 'Triangular Cord Sign' & GB Ghost Triad, DISIDA Scan & Intraoperative Cholangiogram",
     "image": "/radiology/neonate-biliary-atresia-triangular-cord-gb-ghost-us.webp",
     "images": [
@@ -5610,13 +5610,22 @@
       {
         "view": "Intraoperative Cholangiogram (IOC — Gold Standard) — Non-Visualization / Obliteration of Extrahepatic Bile Ducts",
         "src": "/radiology/neonate-biliary-atresia-intraoperative-cholangiogram.webp"
+      },
+      {
+        "view": "Neonatal Cholestasis Stool Color Card — Acholic Pale Stools (#1–3) vs Normal Pigmented Stools (#4–7) & Conjugated Bilirubin Cutoffs",
+        "src": "/radiology/neonate-biliary-atresia-stool-color-card-acholic.webp"
+      },
+      {
+        "view": "Kasai Hepatic Portoenterostomy (HPE) Anatomical Diagram & Surgical Timing Cutoffs (< 30–45 Days = 80% Bile Flow vs > 90–120 Days < 20%!)",
+        "src": "/radiology/neonate-biliary-atresia-kasai-hpe-timing-diagram.webp"
       }
     ],
     "findings": [
       "**Red-Flag Screening Rule**: ทารกตัวเหลืองนาน **> 2 สัปดาห์** ต้องเจาะ **Direct/Conjugated Bilirubin** (Cholestasis = Direct Bilirubin **> 1.0 mg/dL** เสมอ!) + ดูสีอุจจาระซีด (Acholic pale stool) และ ↑ GGT",
       "**Fasting Abdominal Ultrasound Cutoffs (Initial Tool of Choice)**:\n  1. **'Triangular Cord Sign'**: แถบเนื้อเยื่อพังผืดสีขาวหน้า Portal vein bifurcation หนา **> 3.4–4 mm** (Specificity ~95–98%!)\n  2. **Gallbladder Ghost Triad**: ถุงน้ำดียาว **< 19 mm**, ผนังขรุขระไม่เรียบ และไม่เห็น Lumen หลังงดนม 4 ชม.",
       "**DISIDA Scintigraphy**: มีความไวสูง (~98%) — หากมีสารรังสีออกลำไส้จะ **ตัดโรค Biliary Atresia ออกได้**, แต่หากไม่ออกที่ 24 ชม. ต้องยืนยันด้วย **Gold Standard: Intraoperative Cholangiogram (IOC) + Liver Biopsy**",
-      "**CRITICAL SURGICAL TIME CUTOFF (Kasai HPE)**: ผ่าตัดที่อายุ **< 30–45 วัน** (ไม่เกิน 60 วัน) → ~80% ระบายน้ำดีสำเร็จ! หากช้ากว่า **90–120 วัน** โอกาสสำเร็จลดลงเหลือ < 20% และนำไปสู่ Cirrhosis/Liver transplant"
+      "**CRITICAL SURGICAL TIME CUTOFF (Kasai HPE)**: ผ่าตัดที่อายุ **< 30–45 วัน** (ไม่เกิน 60 วัน) → ~80% ระบายน้ำดีสำเร็จ! หากช้ากว่า **90–120 วัน** โอกาสสำเร็จลดลงเหลือ < 20% และนำไปสู่ Cirrhosis/Liver transplant",
+      "**Stool Color Card & Kasai HPE Timing Cutoffs (ภาพเพิ่มเติม)**: คัดกรอง **Neonatal Cholestasis** ในทารกที่ยังเหลืองหลัง **2 สัปดาห์** (Formula-fed) หรือ **3 สัปดาห์** (Breast-fed) โดยใช้เกณฑ์ **Direct/Conjugated Bilirubin `> 1.0 mg/dL`** (หรือ `>= 20%` ของ TB หาก `TB > 5 mg/dL`) ร่วมกับ **อุจจาระสีซีด (Acholic stool เบอร์ 1–3)**; **Golden Window ผ่าตัด Kasai HPE**: ทำก่อนอายุ **`< 30–45 วัน` สำเร็จสร้างน้ำดีได้สูงถึง `80%`** แต่หากช้ากว่า **`90–120 วัน` เหลือ `< 20%`** และจะเกิด Cirrhosis/เสียชีวิตภายใน 3 ปีหากไม่ปลูกถ่ายตับ!"
     ],
     "source_note": "Y4/PED/LECTURE/GI/-liver disease in children.pdf (NASPGHAN/ESPGHAN JPGN 2017 & World J Hepatol 2016)"
   },
@@ -8796,5 +8805,232 @@
       "**Torsades de Pointes (TdP) vs Asystole (ภาพที่ 3)**: (1) **TdP**: Polymorphic VT ที่แกน QRS บิดหมุนรอบ Isoelectric line ('Twisting of the points') บนพื้นฐานของ **Long QT (`QTc > 480–500 ms`, Hypokalemia/Hypomagnesemia/Drugs)** -> **Drug of Choice = `MgSO4 2 g IV` over 1–2 min** (หาก Unstable/Pulseless -> **Immediate Defibrillation!** และหยุดยาที่ยืด QT + Overdrive pacing/Isoproterenol); (2) **Asystole (Non-shockable!)**: เส้นเรียบไม่มี QRS -> **ตรวจเช็กสาย Lead + เพิ่ม Gain + ดูอย่างน้อย 2 Leads (แยกจาก Fine VF!)** -> **High-quality CPR + Epinephrine `1 mg IV` q3–5 min + แก้ H's & T's!**"
     ],
     "source_note": "Y4/MED/Lecture/EKG Y4.pdf (p.110 PVCs, p.116 Idioventricular Rhythm, p.146 Asystole, p.168 Torsades de Pointes)"
+  },
+  {
+    "id": "ortho-carpal-cubital-tunnel-nerve-compression-anatomy",
+    "ward": "ORTHO",
+    "modality": "Upper Extremity Nerve Compression Diagrams — Carpal Tunnel Cross-Section, Intracarpal Pressure Matrix & Cubital Tunnel Tests (3 Views)",
+    "diagnosis": "Carpal Tunnel Syndrome (Median Nerve) & Cubital Tunnel Syndrome (Ulnar Nerve) — Pressure Cutoffs & Surgical Indications",
+    "image": "/radiology/ortho-carpal-tunnel-cross-section-anatomy.webp",
+    "images": [
+      {
+        "view": "Carpal Tunnel Cross-Sectional Anatomy — Transverse Carpal Ligament Roof, Median Nerve + 9 Flexor Tendons vs Adjacent Guyon's Canal (Ulnar Nerve)",
+        "src": "/radiology/ortho-carpal-tunnel-cross-section-anatomy.webp"
+      },
+      {
+        "view": "Intracarpal Pressure Multiplier Matrix (Neutral 32 vs Volar Flexion 94 vs Dorsiflexion 110 mmHg) & Gelberman 5 Poor-Prognosis Surgical Criteria",
+        "src": "/radiology/ortho-carpal-tunnel-pressure-matrix-prognostic-cutoffs.webp"
+      },
+      {
+        "view": "Cubital Tunnel Syndrome (Ulnar Nerve Entrapment at Elbow) — 60-Second Elbow Flexion Test, 30-Second Pressure Test & Double Crush Check",
+        "src": "/radiology/ortho-cubital-tunnel-ulnar-nerve-provocative-tests.webp"
+      }
+    ],
+    "findings": [
+      "**Carpal Tunnel Anatomy & Intracarpal Pressure Cutoffs (ภาพที่ 1–2)**: อุโมงค์ข้อมือมีโครงสร้างทั้งหมด **10 ชิ้น** (**Median nerve 1 เส้น + 9 Flexor tendons** [4 FDS + 4 FDP + 1 FPL]) ใต้ Transverse carpal ligament (ส่วน Ulnar nerve อยู่นอกอุโมงค์ใน **Guyon's canal**); ความดันในอุโมงค์ต่ำสุดในท่า **Neutral (`0°`, ~32 mmHg)** และพุ่งสูงถึง **`94 mmHg` เมื่อ Volar flexion** และ **`110 mmHg` เมื่อ Dorsiflexion** -> จึงต้องใส่ **Neutral Wrist Splint (`0°`)** โดยเฉพาะเวลานอน (ปลอดภัยในหญิงตั้งครรภ์ไตรมาส 3!)",
+      "**การตรวจวินิจฉัย & 5 สัญญาณเตือนผ่าตัดใน CTS (ภาพที่ 2)**: ใช้ **Combined Durkan (Carpal compression 30s) + Phalen test (60s)** ให้ความไวและความจำเพาะสูงสุด (*ระวัง: ใน Long-standing severe CTS ที่มี Thenar/APB atrophy แล้ว Provocative test มักให้ผล Negative!*); **5 ปัจจัยที่ Conservative มักไม่ได้ผล (Gelberman / ข้อบ่งชี้ส่ง Electrodiagnosis [NCS/EMG] & Carpal Tunnel Release)**: (1) อายุ `> 50 ปี`, (2) อาการต่อเนื่อง `> 10 เดือน`, (3) ชาตลอดเวลา (**Constant paresthesia**), (4) มี Stenosing tenosynovitis ร่วม, (5) Phalen test บวกเร็ว `< 30 วินาที` หรือมี **Thenar (APB) weakness/atrophy**",
+      "**Cubital Tunnel Syndrome — Ulnar Nerve ที่ข้อศอก (ภาพที่ 3)**: ชานิ้วนางซีกด้านในและนิ้วก้อย + **Intrinsic hand muscle atrophy** (Wartenberg/Froment sign); ยืนยันด้วย **Elbow Flexion Test (งอศอกค้าง `60 วินาที`)** + **Pressure Provocative Test (กดเหนือ Cubital tunnel `30 วินาที`)** + Tinel's sign และต้องตรวจ **Double Crush Syndrome (Cervical radiculopathy C8–T1)** เสมอ!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper/-Common Hand.pdf (p.4, 6, 13, 18)"
+  },
+  {
+    "id": "ortho-trigger-finger-dequervain-ganglion-hand-oa",
+    "ward": "ORTHO",
+    "modality": "Hand Tendon & Joint Disorders Atlas — Trigger Finger A1 Pulley, De Quervain's 1st Compartment & Hand OA X-ray (3 Views)",
+    "diagnosis": "Trigger Finger (A1 Pulley), De Quervain's Tenosynovitis & Hand Osteoarthritis (DIP/PIP/1st CMC)",
+    "image": "/radiology/ortho-dequervain-tenosynovitis-1st-compartment-anatomy.webp",
+    "images": [
+      {
+        "view": "De Quervain's Stenosing Tenosynovitis — 1st Dorsal Compartment (APL & EPB) & Anatomical Variants (50% Separate EPB Subcompartment, 40% Multiple APL Slips)",
+        "src": "/radiology/ortho-dequervain-tenosynovitis-1st-compartment-anatomy.webp"
+      },
+      {
+        "view": "Trigger Finger (Stenosing Tenosynovitis at A1 Pulley) — Steroid Injection Indications (> 3 wks / Triggering) vs Surgical A1 Pulley Release Criteria",
+        "src": "/radiology/ortho-trigger-finger-a1-pulley-injection-surgery-criteria.webp"
+      },
+      {
+        "view": "Hand Osteoarthritis Radiographic Distribution — DIP (Heberden's), PIP (Bouchard's) & 1st CMC (Thumb Base) Joint Space Narrowing vs RA (Spares DIP!)",
+        "src": "/radiology/ortho-hand-osteoarthritis-dip-pip-cmc-xray.webp"
+      }
+    ],
+    "findings": [
+      "**De Quervain's Tenosynovitis — Anatomy & Surgical Pitfall (ภาพที่ 1)**: ปลอกหุ้มเอ็นช่องที่ 1 ด้านหลังข้อมืออักเสบ (**APL + EPB**); ยืนยันด้วย **Finkelstein's / Eichhoff's test** ปวดจี๊ดที่ Radial styloid; **ข้อควรระวังตอนฉีด Steroid / ผ่าตัด Release**: พบ **Separate subcompartment ของ EPB สูงถึง `50%`** และ **Multiple slips ของ APL `40%`** (หากปล่อยไม่ครบจะไม่หาย!) และต้องระวัง **Superficial radial sensory nerve**",
+      "**Trigger Finger — เกณฑ์ฉีดยา & ข้อบ่งชี้ผ่าตัด A1 Pulley Release (ภาพที่ 2)**: (1) **Steroid Injection**: อาการนาน **`> 3 สัปดาห์`** หรือมีนิ้วสะดุดชัดเจน (Triggering); (2) **Surgical Criteria (A1 Pulley Release)**: ฉีด Steroid ล้มเหลว **`>= 2 ครั้ง`**, มี **นิ้วล็อกค้าง (Locked digit)**, หรือมี **PIP joint flexion contracture** — ลงมีดเหนือ **A1 pulley** และแยก **Digital neurovascular bundle** ให้ชัดเจนก่อน Release!",
+      "**Hand Osteoarthritis X-ray vs Rheumatoid Arthritis (ภาพที่ 3)**: ส่ง **Hand PA + Oblique + Lateral** (เพิ่ม **Robert's / Bett's view** เมื่อสงสัย 1st CMC OA): OA เด่นที่ **DIP (`Heberden's nodes`)**, **PIP (`Bouchard's nodes`)** และ **1st CMC (Thumb base)** เห็น **LOSS** (Joint space narrowing, Osteophytes, Subchondral sclerosis, Cysts) — ต่างจาก **RA ที่มักเว้น DIP joint (Spares DIP!)** และเด่นที่ MCP/PIP/Wrist พร้อม Marginal erosions!"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper/-Common Hand.pdf (p.23–25, 40)"
+  },
+  {
+    "id": "ortho-lateral-medial-epicondylitis-tennis-golfers-elbow",
+    "ward": "ORTHO",
+    "modality": "Elbow Tendinopathy Clinical & Pathophysiology Atlas — Tennis Elbow, Golfer's Elbow & 4 Tendinosis Stages (2 Views)",
+    "diagnosis": "Lateral Epicondylitis (Tennis Elbow / ECRB) & Medial Epicondylitis (Golfer's Elbow) — Provocative Tests & Tendinosis Stages",
+    "image": "/radiology/ortho-lateral-epicondylitis-tennis-elbow-tests.webp",
+    "images": [
+      {
+        "view": "Lateral Epicondylitis (Tennis Elbow — ECRB Origin) & 4 Provocative Clinical Tests (Cozen's, Mill's, Maudsley's & Chair Lift Test)",
+        "src": "/radiology/ortho-lateral-epicondylitis-tennis-elbow-tests.webp"
+      },
+      {
+        "view": "Medial Epicondylitis (Golfer's Elbow — Flexor-Pronator Origin, Reverse Mill's Test) & 4 Histologic Stages of Angiofibroblastic Tendinosis",
+        "src": "/radiology/ortho-medial-epicondylitis-golfers-elbow-tendinosis-stages.webp"
+      }
+    ],
+    "findings": [
+      "**Lateral Epicondylitis / Tennis Elbow (ภาพที่ 1)**: พบบ่อยกว่า Medial 5–10 เท่า เกิดจากการเสื่อม (**Tendinosis — Angiofibroblastic degeneration**, ไม่ใช่แค่การอักเสบเฉียบพลัน!) ของจุดเกาะต้น **ECRB (Extensor Carpi Radialis Brevis)**; ยืนยันด้วย 4 การทดสอบ: **Cozen's test** (ต้านแรงกระดกข้อมือ), **Mill's test** (เหยียดศอก + คว่ำมือ + งอข้อมือ), **Maudsley's test** (ต้านแรงเหยียดนิ้วกลาง), และ **Chair Lift test** (ยกพนักเก้าอี้ด้วย 3 นิ้ว)",
+      "**Medial Epicondylitis / Golfer's Elbow & 4 Stages (ภาพที่ 2)**: ปวดจุดเกาะต้น Flexor-pronator mass (Pronator teres / FCR) ด้านในข้อศอก; ทดสอบด้วย **Reverse Mill's test** (หงายมือ + เหยียดศอก + กระดกข้อมือลง) และตรวจ **Ulnar nerve** ร่วมเสมอ! แบ่งพยาธิสภาพ 4 ระยะ (ระยะ 1 Early inflammatory -> ระยะ 2 Angiofibroblastic degeneration -> ระยะ 3 Structural failure -> ระยะ 4 Fibrosis/Calcification)",
+      "**Imaging & Management Pearls**: ส่ง **Elbow AP + Lateral X-ray** เมื่ออาการเรื้อรัง/สงสัย OA หรือหินปูนเกาะเอ็น (ส่ง **US / MRI** หากไม่ตอบสนองต่อการรักษาหรือสงสัย Radial tunnel syndrome / Tear); การรักษาหลัก 90% หายด้วย **Non-operative** (พักใช้งาน + **Counterforce brace** + Eccentric exercise + Cold pack — **ห้ามบีบนวดคลึงแรงๆ!** และจำกัด Steroid injection เพราะเพิ่มอัตราเป็นซ้ำในระยะยาว; ผ่าตัด Debridement เฉพาะเมื่อไม่ดีขึ้นหลัง Conservative `6–12 เดือน`)"
+    ],
+    "source_note": "Y5/ORTHO BAH/Upper/-Common Hand.pdf (p.32–35)"
+  },
+  {
+    "id": "neonate-functional-gi-gerd-constipation-red-flags",
+    "ward": "NEONATE",
+    "modality": "Neonatal GI Diagnostic Algorithms — Constipation Red Flags (History & Exam), GERD Flowchart & Thai CPG 2564 Disimpaction (2 Views)",
+    "diagnosis": "Neonatal & Infant GI Disorders — Organic Constipation Red Flags (Hirschsprung / Spinal Dysraphism) & GERD Management",
+    "image": "/radiology/neonate-constipation-red-flags-history-exam.webp",
+    "images": [
+      {
+        "view": "Neonatal & Infant Constipation 'Red Flags' on History & Physical Exam — Delayed Meconium > 48h, Bilious Vomiting, Ribbon Stools & Sacral Dimple",
+        "src": "/radiology/neonate-constipation-red-flags-history-exam.webp"
+      },
+      {
+        "view": "Infant GERD Pharmacotherapy Decision Flowchart (Fanaroff & Martin's 12e) & Thai Pediatric GI CPG 2564 Fecal Disimpaction Medication Dosing",
+        "src": "/radiology/neonate-gerd-flowchart-thai-cpg-disimpaction-dosing.webp"
+      }
+    ],
+    "findings": [
+      "**Red Flags แยก Organic Constipation ออกจาก Functional ในทารกแรกเกิด (ภาพที่ 1)**: ต้องส่ง Workup (Abdominal X-ray / Contrast enema / Spine US-MRI) ทันทีเมื่อพบ: (1) **ถ่ายขี้เทาช้า `> 48 ชั่วโมง` หลังคลอด** หรือท้องผูกตั้งแต่ `< 1 เดือน` / **Ribbon stools** / **Explosive stool on PR** -> สงสัย **Hirschsprung disease**!, (2) **อาเจียนมีน้ำดี (Bilious vomiting)** / ท้องอืดมาก -> **Intestinal obstruction / Malrotation-Volvulus**, (3) **เลือดปนอุจจาระโดยไม่มี Anal fissure** -> **NEC / CMPA / Intussusception**, (4) **Sacral dimple / Tuft of hair / Lower extremity weakness / Absent anal wink** -> **Spinal dysraphism / Tethered cord**, (5) **ตำแหน่งรูทวารผิดปกติ (Anterior ectopic / Imperforate anus)**",
+      "**Physiologic GER vs GERD & Infant Dyschezia (ภาพที่ 2 ซ้าย)**: แยก **Happy Spitter (GER — Rome IV: แหวะ >= 2 ครั้ง/วัน >= 3 สัปดาห์ ไม่มี Red flag)** ออกจาก **GERD** (Failure to thrive, Sandifer posturing, Hematemesis, Apnea, Aspiration) — **รักษา GER ด้วย Reassurance + Supine flat position (ห้ามนอนคว่ำเพราะเสี่ยง SIDS!) + พิจารณานมข้น (Thickened feed)**; **ห้ามใช้ Metoclopramide / Domperidone ในทารกแรกเกิด** (เสี่ยง Extrapyramidal / Prolonged QT!) และหยุด PPI หากไม่ดีขึ้น!",
+      "**Thai Pediatric GI CPG 2564 — Fecal Disimpaction (ภาพที่ 2 ขวา)**: เมื่อตัด Organic/Red flags แล้วและมี Fecal impaction -> Oral **PEG 4000 `1–2 g/kg/day`** (3–7 วัน) หรือ **Lactulose `4–6 mL/kg/day`** (6 วัน) หรือ Rectal **Sodium chloride enema (`< 5 kg: 5 mL`, `> 1 yr: 6 mL/kg`)** แล้วต่อ Maintenance อย่างน้อย **2 เดือน** (และอาการปกติอย่างน้อย 1 เดือนก่อนค่อยๆ Taper)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/Common gastrointestinal disorder in newborns.pdf (p.18, 28–29, 35)"
+  },
+  {
+    "id": "neonate-eos-sepsis-aap-kaiser-calculator-csf-cutoffs",
+    "ward": "NEONATE",
+    "modality": "Neonatal Early-Onset Sepsis (EOS) Cutoffs & Algorithms — CSF Reference Ranges, PCT/CRP/ANC Nomograms & AAP/Kaiser Calculator (3 Views)",
+    "diagnosis": "Neonatal Early-Onset Sepsis (EOS < 72h) — AAP Risk Algorithms, Kaiser Calculator, CSF & ANC Cutoffs",
+    "image": "/radiology/neonate-eos-aap-preterm-term-kaiser-calculator-algorithm.webp",
+    "images": [
+      {
+        "view": "AAP Early-Onset Sepsis (EOS) Management Algorithms — Preterm <= 34 6/7 wks (Low vs High Risk) & Term/Late Preterm >= 35 wks (Categorical / Kaiser Calculator / Enhanced Observation)",
+        "src": "/radiology/neonate-eos-aap-preterm-term-kaiser-calculator-algorithm.webp"
+      },
+      {
+        "view": "Normal Newborn CSF Reference Ranges (Term vs Preterm < 37 wks vs VLBW 24–33 wks — WBC < 25, Protein < 150 Term / < 180 Preterm, Sugar > 2/3)",
+        "src": "/radiology/neonate-csf-reference-ranges-term-preterm-vlbw.webp"
+      },
+      {
+        "view": "Neonatal Sepsis Biomarker Kinetics (IL-6 -> PCT Peak 12h -> CRP Peak 24h) & Manroe / Schmutz ANC Lower-Limit Reference Nomograms",
+        "src": "/radiology/neonate-sepsis-biomarker-kinetics-pct-crp-anc-nomogram.webp"
+      }
+    ],
+    "findings": [
+      "**AAP EOS Algorithm (>= 35 wks & <= 34 6/7 wks — ภาพที่ 1)**: เลือกใช้ **Kaiser Permanente Neonatal EOS Calculator** (ลดการใช้ ATB ได้ 48% และลดการเจาะเลือด 66%!): **EOS Risk `>= 1 per 1,000 live births`** -> **Hemoculture (`>= 1 mL`!) + Enhanced clinical observation** | **EOS Risk `>= 3 per 1,000` หรือมี Clinical illness** -> **Hemoculture + Empiric IV Ampicillin + Gentamicin ทันที** (ใน Preterm `<= 34 6/7 wks` ที่คลอดจาก Preterm labor/PROM/IAI -> H/C + Empiric ATB และหยุดที่ **36–48 ชม.** หาก H/C Negative และอาการดี!)",
+      "**Neonatal CSF Cutoffs สำหรับ Neonatal Meningitis (ภาพที่ 2)**: เจาะ LP เมื่อมี Clinical/Lab suggestive of sepsis, **Positive blood culture** (พบร่วมกับ Meningitis สูงถึง **23%!**), หรืออาการแย่ลงหลังได้ ATB — ค่าปกติในทารกแรกเกิด: **CSF WBC `< 25 cells/mm³` (No PMN)**, **Protein `< 150 mg/dL` (Term)** หรือ **`< 180 mg/dL` (Preterm)**, **CSF/Blood Glucose ratio `> 2/3`**",
+      "**CBC / ANC & Biomarker Kinetics Cutoffs (ภาพที่ 3)**: ควรเจาะ CBC ที่อายุ **6–12 ชม.** หลังคลอด (ความไวสูงสุด!): **GA `>= 34 wks`**: `WBC < 5,000`, `ANC < 2,000`, `I/T ratio > 0.3` (หรือ Schmutz 6–12h lower ANC limit: `7,500` [>36w], `3,500` [28–36w], `1,500` [<28w]); **CRP** ขึ้นหลัง 6–8 ชม. และ Peak ที่ **24 ชม.** (**NPV 99.7% หาก Serial CRP `< 1 mg/dL`**!); **Procalcitonin (PCT)** ขึ้นเร็วกว่าที่ 2 ชม. และ Peak ที่ **12 ชม.** (แต่ขึ้นได้เองทางสรีรวิทยาใน 24 ชม. แรก!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Neonatal sepsis 2568.pdf (AAP 2018–2024; p.19–20, 22, 26, 39, 41)"
+  },
+  {
+    "id": "neonate-triple-i-chorioamnionitis-eos-management-algorithm",
+    "ward": "NEONATE",
+    "modality": "ACOG / NICHD Triple I (Intraamniotic Infection) Diagnostic Criteria & Neonatal Sepsis Duration Algorithm (2 Views)",
+    "diagnosis": "Maternal Triple I (Chorioamnionitis) & Neonatal Sepsis Management — GA-Based Algorithm & Antibiotic Duration",
+    "image": "/radiology/neonate-triple-i-chorioamnionitis-diagnostic-criteria.webp",
+    "images": [
+      {
+        "view": "ACOG / NICHD Triple I (Intrauterine Inflammation / Infection) vs Isolated Maternal Fever Diagnostic Criteria (T >= 39°C or 38.0–38.9°C + >= 1 Feature)",
+        "src": "/radiology/neonate-triple-i-chorioamnionitis-diagnostic-criteria.webp"
+      },
+      {
+        "view": "Neonatal Management Flowchart for Maternal Triple I by GA (< 34 vs >= 34 wks) & Antibiotic Duration (Proven 10–14d / Meningitis 14–21d / Unlikely Stop 36–48h)",
+        "src": "/radiology/neonate-triple-i-management-algorithm-sepsis-duration.webp"
+      }
+    ],
+    "findings": [
+      "**ACOG Triple I (Chorioamnionitis) Diagnostic Cutoffs (ภาพที่ 1)**: แยก **Isolated Maternal Fever** (`T 38.0–38.9°C` ไม่มีอาการอื่น) ออกจาก **Suspected Triple I**: ไข้มารดา **`>= 39.0°C` (102.2°F)** หรือ **`38.0–38.9°C` ซ้ำที่ 30 นาที** ร่วมกับอย่างน้อย **1 ข้อ**: (1) **Baseline Fetal Tachycardia `> 160 bpm`** นาน `>= 10 นาที`, (2) **Maternal WBC `> 15,000/mm³`** (ไม่ได้รับ Steroid), (3) **Definite purulent fluid จาก Cervical os** (ส่วน **Confirmed Triple I** ยืนยันจาก Amniocentesis Gram stain/Culture/Low glucose หรือ Placental pathology)",
+      "**Neonatal Management ตาม GA & Clinical Appearance (ภาพที่ 2 ซ้าย)**: (1) **Confirmed Triple I** หรือ **Preterm `< 34 wks`** ที่มารดามี Suspected Triple I -> **Workup (H/C >= 1 mL + CBC/CRP ที่ 6–12 ชม. ± LP) + เริ่ม Empiric ATB ทันที!**, (2) **Term / Late Preterm `>= 34 wks` ที่ Well-appearing** ใน Isolated maternal fever -> **Observe + Re-evaluate 48 ชม.** (หรือประเมินด้วย Kaiser EOS Calculator ไม่ต้องให้ ATB เกินจำเป็น!)",
+      "**Empiric ATB & Duration of Treatment Cutoffs (ภาพที่ 2 ขวา)**: First-line EOS = **IV Ampicillin + Gentamicin** (เปลี่ยน/เพิ่ม **Cefotaxime** หากสงสัย **E. coli / Gram-negative meningitis**!); ระยะเวลาให้ยา: **Proven Sepsis (H/C+)** = **`10–14 วัน`**, **Neonatal Meningitis** = **`14–21 วัน`** (GBS 14d / Gram-neg 21d!), **Probable Sepsis (H/C− แต่คลินิก/Lab ชัด)** = **`7–10 วัน`**, **Unlikely Sepsis (H/C− & อาการปกติ)** = **หยุด ATB ภายใน `36–48 ชั่วโมง`!**"
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Neonatal sepsis 2568.pdf (ACOG / NICHD Triple I; p.11–12, 51, 56)"
+  },
+  {
+    "id": "ped-uti-rbus-vcug-dmsa-thai-cpg-2565-imaging",
+    "ward": "PED",
+    "modality": "Pediatric UTI Imaging Atlas — Renal/Bladder US (APD), VCUG/MCUG (VUR/PUV) & DMSA Scintigraphy + Thai CPG 2565 (3 Views)",
+    "diagnosis": "Pediatric UTI & VUR Workup — RBUS (APD Cutoff), VCUG/PUV, DMSA Renal Scarring & Thai CPG 2565 Indications",
+    "image": "/radiology/ped-uti-rbus-hydronephrosis-apd-hydroureter-us.webp",
+    "images": [
+      {
+        "view": "Renal & Bladder Ultrasound (RBUS) — Renal Pelvic Anteroposterior Diameter (APD) Measurement, Hydronephrosis & Distal Hydroureter",
+        "src": "/radiology/ped-uti-rbus-hydronephrosis-apd-hydroureter-us.webp"
+      },
+      {
+        "view": "Voiding Cystourethrogram (VCUG / MCUG) — High-Grade Vesicoureteral Reflux (VUR) & Posterior Urethral Valves (PUV) in Male Infant",
+        "src": "/radiology/ped-uti-vcug-mcug-high-grade-vur-puv.webp"
+      },
+      {
+        "view": "DMSA Renal Scintigraphy (Decreased Left Cortical Uptake / Renal Scarring) & Thai Pediatric Nephrology UTI CPG 2565 Exact Imaging Indications",
+        "src": "/radiology/ped-uti-dmsa-renal-scarring-thai-cpg-2565-indications.webp"
+      }
+    ],
+    "findings": [
+      "**Renal & Bladder Ultrasound (RBUS — ภาพที่ 1 & 3)**: ตาม **แนวทางเวชปฏิบัติโรคติดเชื้อทางเดินปัสสาวะในเด็ก พ.ศ. 2565 (ชมรมโรคไตเด็กแห่งประเทศไทย)** แนะนำส่ง **USG KUB ในเด็กอายุ 2 เดือน – 5 ปีที่มี Febrile UTI ครั้งแรกทุกราย!** เพื่อคัดกรอง **CAKUT / Obstruction / Hydronephrosis** (วัด **Renal Pelvic Anteroposterior Diameter [APD]**, Hydroureter และ Bladder wall thickening — *หมายเหตุ: RBUS ปกติไม่ได้ตัด VUR ออกได้ 100% แต่ตรวจจับ High-grade VUR/Obstruction ได้ดี!*)",
+      "**VCUG / MCUG Indications & Findings (ภาพที่ 2 & 3)**: ทำเมื่อปัสสาวะปลอดเชื้อแล้ว (Sterile urine!) เพื่อดู **VUR Grade I–V** และ **Posterior Urethral Valves (PUV)** ในเด็กชาย; **ข้อบ่งชี้ส่ง VCUG ตาม Thai CPG 2565 (6 ข้อ)**: (1) ประวัติขับถ่ายปัสสาวะผิดปกติ (Poor stream / Dribbling), (2) คลำได้ก้อนในท้อง/กระเพาะปัสสาวะ หรือพบความผิดปกติบริเวณ Lumbosacral spine, (3) **Abnormal USG KUB**, (4) **Recurrent Febrile UTI (`>= 2 ครั้ง`)**, (5) **Non-E. coli UTI**, (6) ไม่สามารถนัดติดตามการรักษาได้ในระยะ 2 ปี!",
+      "**DMSA Renal Scintigraphy & Urine Culture Cutoffs (ภาพที่ 3)**: **Late DMSA (ทำหลังติดเชื้อ `4–12 เดือน`)** ใช้ประเมิน **Permanent Renal Scarring** (เห็น Photopenic cortical defect — พบเสี่ยงสูงใน **VUR Grade IV–V**, ไข้ `> 72 ชม.` ก่อนได้ ATB, และ Recurrent UTI); **Thai CPG 2565 Culture Cutoffs**: **SPA** = ขึ้นเชื้อเดียวจำนวนเท่าใดก็ได้ | **Urethral Cath** = **`>= 5×10⁴ CFU/mL`** (หรือ `>= 10⁴` ถ้าร่วมกับ Pyuria `WBC > 5/HPF`) | **Midstream Clean-Catch** = **`>= 10⁵ CFU/mL`**"
+    ],
+    "source_note": "Y4/PED/LECTURE/KUB/-UTI.pdf (Thai Pediatric Nephrology CPG 2565, AAP & NICE; p.45–46, 48–50, 61)"
+  },
+  {
+    "id": "ped-acute-liver-failure-kings-college-transplant-criteria",
+    "ward": "PED",
+    "modality": "Pediatric Acute Liver Failure (PALF) Diagnostic Criteria, HE Grading, King's College Transplant & Rumack-Matthew Nomogram (3 Views)",
+    "diagnosis": "Pediatric Acute Liver Failure (PALF) & Acetaminophen Hepatotoxicity — INR Cutoffs, King's College & Rumack-Matthew Nomogram",
+    "image": "/radiology/ped-acetaminophen-hepatotoxicity-rumack-matthew-nomogram.webp",
+    "images": [
+      {
+        "view": "Acetaminophen Hepatotoxicity NAPQI Pathway & Rumack-Matthew Nomogram (150 mcg/mL at 4 Hours Treatment Line & N-Acetylcysteine [NAC] Criteria)",
+        "src": "/radiology/ped-acetaminophen-hepatotoxicity-rumack-matthew-nomogram.webp"
+      },
+      {
+        "view": "Pediatric Acute Liver Failure (PALF) Diagnostic Criteria (INR > 1.5 with HE or INR > 2.0 Without HE Uncorrected by Vit K) & Systemic Organ Effects",
+        "src": "/radiology/ped-acute-liver-failure-palf-criteria-systemic-effects.webp"
+      },
+      {
+        "view": "Pediatric Hepatic Encephalopathy Grades 0–4 Table & King's College Liver Transplantation Criteria (Paracetamol vs Non-Paracetamol ALF)",
+        "src": "/radiology/ped-hepatic-encephalopathy-grades-kings-college-transplant.webp"
+      }
+    ],
+    "findings": [
+      "**Pediatric Acute Liver Failure (PALF) Diagnostic Cutoffs (ภาพที่ 2)**: ตับวายเฉียบพลันภายใน 8 สัปดาห์โดย**ไม่มีโรคตับเรื้อรังมาก่อน** + **Coagulopathy ที่ไม่ดีขึ้นหลังให้ Vitamin K**: **`INR > 1.5` ร่วมกับ Hepatic Encephalopathy (HE)** หรือ **`INR > 2.0` แม้ยังไม่มี HE!** (ส่ง Ultrasound Abdomen with Doppler, Ammonia, Lactate, Coagulogram, Blood sugar และ Workup สาเหตุตามอายุ: Neonates = HSV/Galactosemia/GALD; Older children = Acetaminophen/HAV/Wilson's/AIH!)",
+      "**King's College Liver Transplant Criteria & HE Management (ภาพที่ 3)**: (1) **Paracetamol ALF**: **`Arterial pH < 7.30`** หรือครบทั้ง 3 ข้อ (`INR > 6.5 [PT > 100s]` + `Cr > 300 µmol/L [> 3.4 mg/dL]` + `HE Grade 3–4`); (2) **Non-Paracetamol ALF**: **`INR > 6.5`** หรือครบ `>= 3/5` ข้อ (`อายุ < 11 หรือ > 40 ปี`, `Non-A/Non-B/Idiosyncratic drug`, `Jaundice -> HE > 7 วัน`, `INR > 3.5`, `TB > 300 µmol/L [> 17.5 mg/dL]`) — คุม **Cerebral edema** (ยกหัว `20–30°`, Normothermia `36–37°C`, Hypertonic saline/Mannitol, Lactulose, Intubate ใน HE Gr 3–4)",
+      "**Acetaminophen Overdose — Rumack-Matthew Nomogram & NAC (ภาพที่ 1)**: พิษเมื่อกินครั้งเดียว **`>= 150 mg/kg`** ในเด็ก (หรือ `>= 7.5 g` ในผู้ใหญ่); เจาะ **Serum APAP level ที่ `>= 4 ชั่วโมง` หลังกิน** เทียบ **Rumack-Matthew '150 Line'** (`150 mcg/mL` ที่ 4 ชม. -> `75` ที่ 8 ชม. -> `37.5` ที่ 12 ชม.) -> หากอยู่เหนือเส้น ให้ **IV N-Acetylcysteine (NAC)** ทันที (ดีที่สุดภายใน **6–8 ชม.**: Three-bag `150 mg/kg` ใน 1 ชม. -> `50 mg/kg` ใน 4 ชม. -> `100 mg/kg` ใน 16 ชม., หรือ Two-bag `200 mg/kg` ใน 4 ชม. -> `100 mg/kg` ใน 16 ชม.!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-liver disease in children.pdf (JPGN 2017 & Pediatr Rev 2018; p.24, 27, 29, 31, 60, 62)"
+  },
+  {
+    "id": "ped-chronic-hbv-serology-phases-treatment-algorithm",
+    "ward": "PED",
+    "modality": "Pediatric Chronic Hepatitis B Atlas — Serologic Markers, 4 Immunological Phases & Antiviral Treatment Algorithms (2 Views)",
+    "diagnosis": "Pediatric Chronic Hepatitis B (HBV) — Serology Interpretation, 4 Immunological Phases & HBV DNA/ALT Treatment Cutoffs",
+    "image": "/radiology/ped-chronic-hbv-serology-immunological-phases.webp",
+    "images": [
+      {
+        "view": "HBV Serologic Markers Interpretation Table (HBsAg, Anti-HBs, HBeAg, Anti-HBe, IgM/Total Anti-HBc, HBV DNA) & 4 Immunological Phases Curve",
+        "src": "/radiology/ped-chronic-hbv-serology-immunological-phases.webp"
+      },
+      {
+        "view": "Chronic HBV Antiviral Treatment Decision Algorithms — Non-Cirrhotic HBeAg-Positive (HBV DNA > 20,000 + ALT > 2x ULN) vs HBeAg-Negative (HBV DNA > 2,000)",
+        "src": "/radiology/ped-chronic-hbv-antiviral-treatment-algorithms-hbeag.webp"
+      }
+    ],
+    "findings": [
+      "**Chronic HBV Definition & Vertical Transmission Risk (ภาพที่ 1)**: นิยาม **Chronic HBV** = **`HBsAg Positive >= 6 เดือน`**; ทารกติดเชื้อปริกำเนิดเสี่ยงเป็น Chronic สูงถึง **`> 90%`** (การให้ **HBV Vaccine + HBIG ภายใน 24 ชม. แรกเกิด** ลดการติดเชื้อได้ 90–95% — ต้องนัดเจาะ **HBsAg + Anti-HBs ที่อายุ `9–12 เดือน`** เพื่อยืนยันผล!); **4 Immunological Phases**: (1) Immune-tolerant (`HBeAg+, DNA สูงมาก, ALT ปกติ`), (2) Immune-reactive (`HBeAg+, DNA สูง, ALT สูง` -> ระยะที่เริ่มรักษา!), (3) Low-replicative (`HBeAg−, Anti-HBe+, DNA ต่ำ, ALT ปกติ`), (4) Reactivation (`HBeAg−, DNA > 2,000, ALT สูง`)",
+      "**Antiviral Treatment Cutoffs (ภาพที่ 2)**: (1) **Cirrhosis (Compensated/Decompensated) หรือ Severe reactivation**: รักษาทันทีเมื่อ **HBV DNA Detectable**!; (2) **Non-cirrhotic HBeAg-Positive**: เริ่มรักษาเมื่อ **`HBV DNA > 20,000 IU/mL` ร่วมกับ `ALT > 2× ULN`** (หลังติดตาม 3–6 เดือนไม่เกิด spontaneous HBeAg seroconversion) หรือมี Moderate-to-severe inflammation/fibrosis (`F >= 2` / Liver stiffness `>= 8 kPa`); (3) **Non-cirrhotic HBeAg-Negative**: ใช้เกณฑ์ต่ำกว่าคือ **`HBV DNA > 2,000 IU/mL` ร่วมกับ `ALT > 2× ULN`** หรือ Fibrosis `>= F2`!",
+      "**Imaging Surveillance & Approved Pediatric Antivirals**: ส่ง **Liver Ultrasound + AFP** ติดตาม Cirrhosis/HCC และ **Transient Elastography (FibroScan)** ประเมิน Fibrosis (`Cirrhosis >= 11 kPa` หรือ `APRI >= 2.0`); ยาหลักในเด็ก: **Entecavir** (`>= 2 ปี`), **Tenofovir / TDF** (`>= 12 ปี`), หรือ Peg-IFN-alpha (ห้ามหยุดยาเองเพราะเสี่ยง Severe Hepatitis Flare!)"
+    ],
+    "source_note": "Y4/PED/LECTURE/GI/-liver disease in children.pdf (Wyllie 5e & Hepatol Int; p.43, 45, 47–48)"
   }
 ]

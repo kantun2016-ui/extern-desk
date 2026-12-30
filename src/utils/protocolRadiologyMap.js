@@ -9,7 +9,8 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ped-asthma': ['ped-asthma-pneumomediastinum-cxr'],
   'ped-dengue': ['ped-dengue-dhf-plasma-leakage-cxr-course'],
   'ped-cap': ['ped-lobar-viral-interstitial-pneumonia-cxr', 'ped-round-necrotizing-pneumonia-cxr', 'ped-pleural-effusion-lung-us-cxr-ct'],
-  'ped-uti': ['ped-vur-vcug-grading-dmsa', 'ped-hydronephrosis-renal-us'],
+  'ped-uti': ['ped-uti-rbus-vcug-dmsa-thai-cpg-2565-imaging', 'ped-vur-vcug-grading-dmsa', 'ped-hydronephrosis-renal-us'],
+  'ped-functional-constipation': ['neonate-functional-gi-gerd-constipation-red-flags', 'neonate-hirschsprung-xray-barium-enema'],
   'ped-apsgn-nephrotic': ['med-glomerular-disease-urine-microscopy-crescentic-gn'],
   'ped-gi-bleed-volvulus': ['neonate-midgut-volvulus-ugi', 'ped-foreign-body-ingestion-endoscopy-timing-button-battery', 'ped-caustic-ingestion-obscure-gib-tc99-rbc-scan', 'ped-meckel-diverticulum-tc99m-scan'],
   'ped-intussusception': ['ped-intussusception-us'],
@@ -19,6 +20,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
 
   // === NEONATE ===
   'ped-neonatal-jaundice': ['neonate-kernicterus-aap-2022-phototherapy-exchange'],
+  'ped-neonatal-sepsis': ['neonate-eos-sepsis-aap-kaiser-calculator-csf-cutoffs', 'neonate-triple-i-chorioamnionitis-eos-management-algorithm'],
   'ped-neonatal-rd': ['neonate-rds-cxr', 'neonate-rds-lung-ultrasound-snowflake-whiteout', 'neonate-ttnb-cxr', 'neonate-mas-cxr', 'neonate-pneumothorax-cxr'],
   'ped-cchd-emergency': ['ped-tof-boot-heart-cxr', 'ped-tga-egg-on-string-cxr', 'ped-tapvr-snowman-cxr', 'neonate-tricuspid-atresia-cxr-ekg', 'ped-coarctation-aorta-cxr-mri'],
   'ped-neonatal-nec': ['neonate-nec-pneumatosis-free-air'],
@@ -36,6 +38,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'er-cardiac-arrest': ['med-vt-vf-ekg', 'med-ventricular-ectopy-pvc-idioventricular-torsades-ekg'],
   'er-tachyarrhythmia': ['med-svt-narrow-qrs-ekg', 'med-afib-aflutter-ekg', 'med-wpw-preexcitation-ekg', 'med-vt-vf-ekg'],
   'er-bradycardia': ['med-complete-heart-block-ekg', 'med-sinus-node-dysfunction-bradycardia-arrest-ekg'],
+  'er-toxicology': ['ped-acute-liver-failure-kings-college-transplant-criteria'],
   'er-major-trauma': ['surg-hemothorax-massive-cxr-fast', 'surg-traumatic-pneumothorax-cxr', 'surg-blunt-thoracic-aortic-injury-cxr-cta-tevar'],
   'er-scape': ['ped-pulmonary-edema-cardiomegaly-ct-ratio-cxr'],
   'er-acute-pe': ['med-pulmonary-embolism-ctpa-ekg-cxr', 'med-pulmonary-hypertension-echo-signs'],
@@ -63,6 +66,7 @@ export const PROTOCOL_RADIOLOGY_MAP = {
   'ob-ectopic': ['obgyn-ectopic-ring-of-fire-us', 'obgyn-nontubal-ectopic-cervical-interstitial-heterotopic-us', 'obgyn-cs-scar-pregnancy-us'],
   'ob-aph': ['obgyn-placenta-previa-us', 'obgyn-placental-abruption-couvelaire-uterus-us', 'obgyn-placenta-accreta-spectrum-us', 'obgyn-vasa-previa-doppler-us'],
   'ob-pid': ['obgyn-pid-toa-fitz-hugh-curtis-us-laparoscopy'],
+  'ob-chorioamnionitis': ['neonate-triple-i-chorioamnionitis-eos-management-algorithm'],
   'ob-induction-of-labor': ['obgyn-intrapartum-ctg-variability-decelerations-nichd', 'obgyn-nst-ctg-sinusoidal-tracing'],
   'ob-acute-aub': ['obgyn-aub-endometrial-polyp-hyperplasia-sis-hysteroscopy', 'obgyn-uterine-fibroid-figo-uae', 'obgyn-adenomyosis-mri-tvus', 'obgyn-endometrial-cancer-tvus-surgical-staging-adjuvant'],
   'ob-ovarian-torsion': ['obgyn-iota-simple-rules-ovarian-mass-us', 'obgyn-hemorrhagic-corpus-luteum-cyst-us', 'obgyn-mature-cystic-teratoma-dermoid-functional-cysts'],

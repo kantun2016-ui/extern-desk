@@ -10562,5 +10562,322 @@
       "Diagnostic Cutoffs & Multidisciplinary Surveillance: คัดกรองเบื้องต้นด้วย **Serum Creatine Kinase (CK) สูงมากผิดปกติ** (มัก **> 10–100 เท่าของค่าปกติ / > 10,000 U/L**!) -> ยืนยันด้วย **Dystrophin gene MLPA mutation analysis**; การรักษาหลักคือ **Corticosteroids (Prednisolone / Deflazacort)** เพื่อชะลอการเสื่อม + ตรวจติดตาม **Pulmonary function test (FVC)** และ **Echocardiogram** (คัดกรอง dilated cardiomyopathy) สม่ำเสมอ"
     ],
     "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NEURO/-Limp Child Syndrome2025.pdf (Pediatric Neurology 2025) p.39–44"
+  },
+  {
+    "id": "surg-wound-coverage-skin-graft-flaps-vascularity-monitoring",
+    "ward": "SURG",
+    "modality": "Clinical Anatomy / Surgical Guideline",
+    "diagnosis": "Reconstructive Ladder & Skin Flaps: Random vs Axial Vascularity, Advancement Flaps & Arterial vs Venous Flap Monitoring",
+    "image": "/radiology/surg-wound-flap-monitoring-arterial-vs-venous-table.webp",
+    "images": [
+      {
+        "view": "Skin Flap Vascularity Classification — Random Pattern (Subdermal Plexus) vs Axial Pattern / Free Flap",
+        "src": "/radiology/surg-wound-flap-vascularity-random-vs-axial.webp"
+      },
+      {
+        "view": "Advancement Flap Geometry — V-Y, Y-V, Single/Bipedicle & Burow's Triangles",
+        "src": "/radiology/surg-wound-advancement-flap-vy-burow-geometry.webp"
+      },
+      {
+        "view": "Post-Op Flap Vascularity Monitoring Table — Arterial Occlusion vs Venous Congestion Cutoffs",
+        "src": "/radiology/surg-wound-flap-monitoring-arterial-vs-venous-table.webp"
+      }
+    ],
+    "findings": [
+      "Reconstructive Ladder (เรียงจากง่ายไปซับซ้อน): (1) Primary closure, (2) Secondary intention, (3) Skin graft (STSG / FTSG — ต้องมี vascularized bed; **ห้ามแปะบน bare bone / bare tendon / bare cartilage / irradiated tissue!**), (4) Local flap (advancement, rotation, transposition, interpolation), (5) Regional/Distant flap, (6) Free tissue transfer (microvascular)",
+      "Skin Graft Take 3 Phases & Contraction Pearl: **Plasmatic imbibition (24–48 hr)** -> **Inosculation (48–72 hr)** -> **Revascularization/Neovascularization (> 72 hr)**; สาเหตุหลักของ graft failure คือ **hematoma/seroma**, infection (*β-hemolytic strep* / *Pseudomonas*) และ shearing; **STSG** มี primary contraction น้อยกว่าแต่ **secondary contraction มากกว่า FTSG** (ติดง่ายกว่าในแผลขนาดใหญ่)",
+      "Random vs Axial Pattern Flaps: **Random flap** เลี้ยงด้วย subdermal plexus (length:width ratio จำกัด); **Axial flap** มี named artery วิ่งตามยาว (เช่น direct cutaneous, fasciocutaneous, musculocutaneous) ทำให้ยาวได้มากกว่าและวางคลุม bare bone/tendon ได้",
+      "Post-Op Flap Vascularity Emergency Monitoring Table: **Arterial Occlusion** = สีซีด/ขาว/ลาย (pale/mottled), **Capillary refill ช้า/หาย (sluggish)**, **ผิวเหี่ยว (prune-like)**, เจาะเข็มเลือดออกน้อยหรือมีแต่ serum; **Venous Congestion** = สีคล้ำม่วง (cyanotic/dusky), **Capillary refill เร็วกว่าปกติ (brisker)**, **บวมตึง (tense/swollen)**, เจาะเข็มมี **เลือดดำไหลพุ่งเร็ว (rapid dark blood)** -> รีบแจ้งแพทย์ผ่าตัด re-explore ทันที!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Wound coverage.pdf (Division of Plastic Surgery, BAH) p.18–25, 33–39, 50"
+  },
+  {
+    "id": "surg-skin-cancer-bcc-scc-histology-excision-margins",
+    "ward": "SURG",
+    "modality": "Pathology / Surgical Oncology Guideline",
+    "diagnosis": "Non-Melanoma Skin Cancer (BCC & SCC): Epidermal Origin, BCC Palisading Clefting, Bowen's Disease & Surgical Margin Cutoffs",
+    "image": "/radiology/surg-bcc-histology-basaloid-palisading-clefting.webp",
+    "images": [
+      {
+        "view": "Pathobiology of Skin Cancer — Epidermal Layer of Origin (BCC Basal Layer vs SCC Keratinocytes vs Melanoma)",
+        "src": "/radiology/surg-skin-cancer-epidermal-pathobiology-origin.webp"
+      },
+      {
+        "view": "Basal Cell Carcinoma (BCC) Histology — Basaloid Nests, Peripheral Palisading & Retraction Clefting",
+        "src": "/radiology/surg-bcc-histology-basaloid-palisading-clefting.webp"
+      },
+      {
+        "view": "Squamous Cell Carcinoma In Situ (Bowen's Disease) — Full-Thickness Epidermal Atypia Histology",
+        "src": "/radiology/surg-scc-bowens-disease-histology-margins.webp"
+      }
+    ],
+    "findings": [
+      "Basal Cell Carcinoma (BCC — พบบ่อยที่สุด, โตช้า, แพร่กระจายน้อยมากยกเว้น basosquamous): ลักษณะเด่น **rolled pearly border + shiny telangiectasia + central rodent ulcer**; Histology พบ **basaloid cells เรียงตัวแบบ peripheral palisading + retraction cleft แยกจาก blue myxoid mucinous stroma**; **Surgical Excision Margin = 0.5–1.0 cm** (หรือ Mohs micrographic surgery บริเวณใบหน้า/morpheaform)",
+      "Squamous Cell Carcinoma (SCC — รุกรานและกระจายต่อมน้ำเหลืองมากกว่า BCC): SCC in situ = **Bowen's disease** (ผิวหนัง) และ **Erythroplasia of Queyrat** (องคชาต) ยังไม่ทะลุ basement membrane; **Marjolin's ulcer** = SCC ที่เกิดบนแผลเป็นไฟไหม้เรื้อรัง / chronic osteomyelitis มีความดุร้ายและแพร่กระจายเร็ว!",
+      "Invasive SCC High-Risk Cutoffs & Surgical Margin: **Tumor thickness > 4 mm** เสี่ยง recurrence สูง; **Tumor diameter >= 10 mm** เสี่ยง metastasis สูง; **Surgical Margin = >= 1.0 cm** ของเนื้อเยื่อปกติพร้อมยืนยัน tumor-free histologic margin + ตรวจคลำ regional lymph nodes ทุกราย (ทำ therapeutic lymphadenectomy หากคลำได้ต่อมน้ำเหลืองโต)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Malignant Skin Tumors.pdf (Division of Plastic Surgery, BAH) p.15, 28, 33, 41–43, 54–58"
+  },
+  {
+    "id": "surg-malignant-melanoma-abcde-clark-breslow-nccn-margins",
+    "ward": "SURG",
+    "modality": "Dermoscopy / Pathology / NCCN Guideline",
+    "diagnosis": "Malignant Melanoma: ABCDE Screening, Clark's Levels vs Breslow Depth Survival & NCCN Surgical Margin Cutoffs",
+    "image": "/radiology/surg-melanoma-nccn-surgical-excision-margin-cutoffs.webp",
+    "images": [
+      {
+        "view": "Melanoma Clinical Screening — ABCDE Criteria & Benign Nevus vs Melanoma Dermoscopy",
+        "src": "/radiology/surg-melanoma-abcde-screening-dermoscopic-criteria.webp"
+      },
+      {
+        "view": "Clark's Anatomical Levels (I–V) vs Breslow Tumor Thickness (mm) Depth Diagram",
+        "src": "/radiology/surg-melanoma-clark-levels-breslow-depth-diagram.webp"
+      },
+      {
+        "view": "Breslow Depth & Clark's Levels vs 10-Year Survival Rate Prognosis Chart",
+        "src": "/radiology/surg-melanoma-breslow-thickness-10yr-survival-chart.webp"
+      },
+      {
+        "view": "NCCN Cutaneous Melanoma — Recommended Wide Excision Surgical Margin Cutoffs",
+        "src": "/radiology/surg-melanoma-nccn-surgical-excision-margin-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Clinical Screening & Asian Subtype Pearl: ใช้เกณฑ์ **ABCDE** (Asymmetry, Border irregularity, Color variegation, Diameter > 6 mm, Evolving); สำหรับ **Nodular Melanoma** ที่อาจไม่เข้าเกณฑ์ ABCDE ให้ใช้ **EFG** (Elevated, Firm, Growing); ในคนเอเชีย/ผิวคล้ำ **Acral Lentiginous Melanoma (ALM)** ที่ฝ่ามือ/ฝ่าเท้า/ใต้เล็บ (ตรวจหา **Hutchinson's sign** = เม็ดสีดำลามเข้า proximal nail fold) พบได้ถึง 30–70%!",
+      "Single Most Important Prognostic Factor — **Breslow Tumor Thickness (mm)**: วัดความลึกด้วย ocular micrometer จาก granular layer ถึงเซลล์มะเร็งที่ลึกที่สุด (10-year survival: `< 0.76 mm` ~94%, `1–2 mm` ~82%, `2–4 mm` ~63%, `> 4 mm` ~40%); Ulceration และ LN metastasis เป็นตัวบ่งชี้พยากรณ์โรคเลว",
+      "Biopsy Principle: ทำ **Excisional biopsy (full-thickness, narrow margin 1–3 mm)** เป็นมาตรฐานเพื่อวัด Breslow depth ที่แม่นยำ (ห้าม shave biopsy!); ใช้ incisional/punch biopsy เฉพาะรอยโรคขนาดใหญ่มากหรืออยู่บนใบหน้า/ฝ่ามือฝ่าเท้า",
+      "NCCN Wide Local Excision Margin Cutoffs (ตาม Breslow Thickness): **Melanoma In Situ -> 0.5–1.0 cm**; **<= 1.0 mm -> 1.0 cm** (Category 1); **> 1.0–2.0 mm -> 1.0–2.0 cm** (Category 1); **> 2.0–4.0 mm -> 2.0 cm** (Category 1); **> 4.0 mm -> 2.0 cm** (Category 1) + พิจารณา Sentinel LN Biopsy ในราย thickness >= 0.8–1.0 mm!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Malignant Skin Tumors.pdf (NCCN Cutaneous Melanoma Guidelines) p.61, 75–76, 81–90"
+  },
+  {
+    "id": "med-cryptococcal-meningitis-hiv-india-ink-csf-icp-thai-dhhs-2025",
+    "ward": "MED",
+    "modality": "Microscopy / Clinical Guideline (Thai CPG & DHHS 2025)",
+    "diagnosis": "HIV Cryptococcal Meningitis: India Ink Microscopy, CSF Profile vs TBM, DHHS 2025 Induction & CSF Opening Pressure Cutoffs",
+    "image": "/radiology/med-hiv-cryptococcal-meningitis-india-ink-csf-vs-tbm.webp",
+    "images": [
+      {
+        "view": "Cryptococcal Meningitis — India Ink Encapsulated Budding Yeast & CSF Profile (CM vs TBM)",
+        "src": "/radiology/med-hiv-cryptococcal-meningitis-india-ink-csf-vs-tbm.webp"
+      },
+      {
+        "view": "DHHS 2025 & WHO Induction Therapy — Single High-Dose LAmB 10 mg/kg + 5FC + FLC Regimen",
+        "src": "/radiology/med-hiv-cryptococcal-meningitis-dhhs-2025-induction.webp"
+      },
+      {
+        "view": "Consolidation (FLC 800 -> 400 mg/d x 8 wk) & Secondary Prophylaxis Stop Cutoffs",
+        "src": "/radiology/med-hiv-cryptococcal-meningitis-consolidation-maintenance.webp"
+      },
+      {
+        "view": "Thai National HIV Guideline — CSF Opening Pressure Management (OP >= 25 -> Target < 20 cmH2O)",
+        "src": "/radiology/med-hiv-cryptococcal-csf-opening-pressure-thai-cpg.webp"
+      }
+    ],
+    "findings": [
+      "Epidemiology & Microscopy (90% เกิดเมื่อ **CD4 < 100 cells/mm³**): อาการปวดศีรษะกึ่งเฉียบพลัน 7–14 วัน (stiff neck พบเพียง 45%!); **CSF India Ink** เห็น encapsulated budding yeast (Sens ~50–80%), **CSF Cryptococcal Antigen (CrAg)** มี Sens & Spec สูงสุด > 95%; CSF มักมี WBC ต่ำมาก (< 20–50) + **Opening Pressure สูงมาก (> 25 cmH2O พบ 80%)**",
+      "Induction Therapy (2 wk — DHHS 2025 / WHO / Thai CPG): Preferred = **LAmB 3–4 mg/kg IV OD + 5FC 25 mg/kg PO QID x 2 wk** หรือ **WHO Single High-Dose LAmB 10 mg/kg IV Day 1 + 5FC 25 mg/kg QID + FLC 1,200 mg/d x 2 wk**; Thai CPG (หากไม่มี LAmB) = **AmB-d 1 mg/kg/d + 5FC 100 mg/kg/d x 1 wk ตามด้วย FLC 1,200 mg/d x 1 wk** (หรือ AmB-d 0.7–1 mg/kg/d + FLC 800–1,200 mg/d x 2 wk)",
+      "Consolidation & Secondary Prophylaxis Cutoffs: Consolidation = **Fluconazole 400–800 mg/d นาน 8–10 สัปดาห์**; Maintenance = **Fluconazole 200 mg/d อย่างน้อย 1 ปี** และหยุดยาได้เมื่อ **CD4 >= 100 cells/mm³ นาน >= 3 เดือน + Suppressed HIV VL + ไม่มีอาการ** (เริ่มใหม่ถ้า CD4 ตก <= 100)",
+      "CSF Opening Pressure Emergency Protocol (สำคัญเท่ากับยาฆ่าเชื้อ!): หาก **OP >= 25 cmH2O** หรือมีอาการความดันในกะโหลกสูง -> **เจาะระบาย CSF (Therapeutic LP) ทุกวัน** ลด OP ให้เหลือ **< 20 cmH2O หรือลดลง 50% จากค่าตั้งต้น** จน OP < 20 คงที่อย่างน้อย 2 วันติดต่อกัน (ห้ามใช้ Acetazolamide / Mannitol / Steroid ลด ICP ใน CM!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/HIV subround.pdf.pdf (Thai National HIV Guidelines 2021/2022 & DHHS 2025) p.14–20"
+  },
+  {
+    "id": "med-hiv-cd4-opportunistic-infections-art-initiation-timing-thai",
+    "ward": "MED",
+    "modality": "Clinical Guideline / Risk Stratification Chart",
+    "diagnosis": "Newly Diagnosed HIV: CD4-Stratified Opportunistic Infections & Thai National ART Initiation Timing (Preventing CNS IRIS)",
+    "image": "/radiology/med-hiv-art-initiation-timing-by-oi-thai-cpg.webp",
+    "images": [
+      {
+        "view": "Thai National HIV Guideline — ART Initiation Timing by Opportunistic Infection (TB / TBM / Cryptococcal)",
+        "src": "/radiology/med-hiv-art-initiation-timing-by-oi-thai-cpg.webp"
+      },
+      {
+        "view": "Opportunistic Infections Distribution by CD4 Cell Count Chart",
+        "src": "/radiology/med-hiv-opportunistic-infections-cd4-distribution-chart.webp"
+      },
+      {
+        "view": "CD4 Threshold Summary Table (Any CD4 / < 200 / < 100 / < 50 cells/mm³)",
+        "src": "/radiology/med-hiv-cd4-thresholds-opportunistic-infections-table.webp"
+      }
+    ],
+    "findings": [
+      "CD4-Stratified Opportunistic Infection Thresholds: **Any CD4** = Pulmonary TB, Non-Hodgkin Lymphoma, Bacterial pneumonia, Herpes zoster; **CD4 < 200** = *Pneumocystis jirovecii* pneumonia (PCP), Oral/Esophageal candidiasis; **CD4 < 100** = Cryptococcosis, Cerebral toxoplasmosis, Histoplasmosis, *Talaromyces marneffei* (Penicilliosis); **CD4 < 50** = Disseminated MAC, CMV retinitis/colitis",
+      "Thai National Guideline — ART Initiation Timing Cutoffs (เพื่อป้องกัน Fatal CNS IRIS!): ไม่มี OI -> เริ่ม ART ทันที (Same-day/Rapid ART); **Pulmonary TB (CD4 < 50)** -> เริ่ม ART **ภายใน 2 สัปดาห์** (หาก CD4 >= 50 เริ่มภายใน 2–8 สัปดาห์)",
+      "CNS Opportunistic Infections Delay Cutoffs (ห้ามเริ่ม ART ทันที!): **Tuberculous Meningitis (TBM)** -> ชะลอเริ่ม ART ที่ **4–8 สัปดาห์** หลังเริ่มยาต้านวัณโรค; **Cryptococcal Meningitis** -> ชะลอเริ่ม ART ที่ **4–6 สัปดาห์** หลังเริ่มยาฆ่าเชื้อรา (Non-CNS cryptococcosis เริ่มที่ 2–4 wk); **Cerebral Toxoplasmosis** -> **2–4 สัปดาห์**; **CMV Retinitis** -> ชะลอ ~2 สัปดาห์",
+      "Mandatory Screening at HIV Diagnosis when CD4 < 100: ส่ง **Serum CrAg** (แม้ยังไม่มีอาการปวดศีรษะ — ถ้าบวกต้อง LP ทุกราย!), CXR/TB symptom screen, Syphilis (RPR/TPHA), HBsAg/Anti-HCV และให้ primary prophylaxis (**TMP-SMX** เมื่อ CD4 < 200)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/SUB ROUND/HIV subround.pdf.pdf (Thai National Guidelines on HIV/AIDS Treatment and Prevention 2021/2022) p.21–23"
+  },
+  {
+    "id": "ped-itp-immune-thrombocytopenia-bleeding-scale-ash-thai-2566",
+    "ward": "PED",
+    "modality": "Clinical Guideline / Severity Scale (ASH / Thai CPG 2566)",
+    "diagnosis": "Pediatric Immune Thrombocytopenia (ITP): Disease Phases, Bleeding Grades 1–4 & First-Line Steroid/IVIG Cutoffs",
+    "image": "/radiology/ped-itp-pediatric-bleeding-severity-scale-grades-1-4.webp",
+    "images": [
+      {
+        "view": "Pediatric ITP Disease Phases — Newly Diagnosed (< 3 mo), Persistent (3–12 mo) & Chronic (> 1 yr)",
+        "src": "/radiology/ped-itp-disease-phases-newly-persistent-chronic.webp"
+      },
+      {
+        "view": "Pediatric ITP Bleeding Severity Scale (Grades 1–4) — Watchful Observation vs Active Intervention",
+        "src": "/radiology/ped-itp-pediatric-bleeding-severity-scale-grades-1-4.webp"
+      },
+      {
+        "view": "First-Line Pediatric ITP Pharmacotherapy Cutoffs (Prednisolone vs IVIG vs Anti-D — Thai CPG 2566)",
+        "src": "/radiology/ped-itp-firstline-prednisolone-ivig-thai-cpg-2566.webp"
+      }
+    ],
+    "findings": [
+      "Diagnostic Definition & Natural History: Isolated thrombocytopenia (**Platelet < 100,000/mm³** — RBC, WBC และ PBS ปกติ, พบ large/giant platelets, **ไม่มี hepatosplenomegaly หรือ lymphadenopathy**); มักเกิดหลังติดเชื้อไวรัส 2–21 วัน (พีคอายุ 3–5 ปี) และ **85–90% ในเด็กหายเองภายใน 1 ปี**! Phase Cutoffs: Newly diagnosed `< 3 mo`, Persistent `3–12 mo`, Chronic `> 1 yr`",
+      "Pediatric ITP Bleeding Scale (Grades 1–4 — รักษาตามอาการเลือดออก ไม่ใช่ตัวเลขเกล็ดเลือดอย่างเดียว!): **Grade 1–2** (จุดเลือดออกผิวหนัง/ฟกช้ำ ไม่มี mucosal bleeding) -> **Consent for Observation**; **Grade 3** (mucosal bleeding เช่น wet purpura ในปาก, เลือดกำเดา, ปัสสาวะเป็นเลือด) หรือ **Grade 4** (severe bleeding / สงสัย ICH / Hb ลด > 2 g/dL) -> **ต้องให้ยารักษาทันที!**",
+      "Risk Factors for Intracranial Hemorrhage (ICH ~0.1–1%): **75% เกิดเมื่อ Plt < 10,000** และ **90% เมื่อ Plt < 20,000**, ประวัติ head trauma, Grade 3 bleeding / gross hematuria, หรือได้ NSAIDs",
+      "First-Line Treatment Cutoffs (ASH / Thai CPG 2566): **Oral Prednisolone 4 mg/kg/day (max 200 mg) x 4 วัน** หรือ **1–2 mg/kg/day (max 80 mg) x 1–2 สัปดาห์** (หากยังไม่แน่ใจว่าเป็นมะเร็งเม็ดเลือดขาว **ห้ามให้ steroid ก่อนทำ Bone Marrow Aspiration!**); **IVIG 0.8–1 g/kg single dose** (เกล็ดเลือดขึ้นเร็วที่สุดภายใน 24–48 ชม. — เหมาะกับ wet purpura/ICH emergency); Platelet transfusion เฉพาะ life-threatening bleeding/ICH ร่วมกับ IVIG + IV Methylprednisolone!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/HEMATO/-Hand out Bleeding Yr4 681016.pdf (Asst.Prof. Nattaporn Phalakorngul, MD — ASH 2019 / Thai Pediatric ITP CPG 2566) p.13–19"
+  },
+  {
+    "id": "ped-apcd-vitamin-k-deficiency-ich-ct-apde-blood-smear",
+    "ward": "PED",
+    "modality": "CT Brain / Blood Smear / Emergency Protocol",
+    "diagnosis": "Pediatric APCD (Vitamin K Deficiency Bleeding — Subdural ICH CT) & APDE (Giant Pale Platelets + Eosinophilia)",
+    "image": "/radiology/ped-apcd-vitamin-k-deficiency-subdural-ich-brain-ct.webp",
+    "images": [
+      {
+        "view": "APDE (Acquired Platelet Dysfunction with Eosinophilia) — Giant Pale Platelets & Eosinophilia Smear",
+        "src": "/radiology/ped-apde-giant-pale-platelets-eosinophilia-smear.webp"
+      },
+      {
+        "view": "APCD (Late VKDB, Age 2 wk–2 mo) — Non-Contrast Brain CT Massive Subdural/Intracranial Hemorrhage",
+        "src": "/radiology/ped-apcd-vitamin-k-deficiency-subdural-ich-brain-ct.webp"
+      },
+      {
+        "view": "APCD Acute Emergency Management — IV Vitamin K1, FFP & Bilateral Subdural Tapping Landmark",
+        "src": "/radiology/ped-apcd-emergency-vitamin-k-ffp-subdural-tap-landmark.webp"
+      }
+    ],
+    "findings": [
+      "APCD / Late Vitamin K Deficiency Bleeding (VKDB — ค้นพบโดย ศ.พญ.ภัทรพร อิศรางกูร ณ อยุธยา): พบบ่อยในทารกอายุ **2 สัปดาห์ – 2 เดือน** ที่กินนมแม่ล้วน (> 90%) และ **ไม่ได้ฉีด Vitamin K1 1 mg IM แรกเกิด** (> 95%); อาการเด่นคือ **ซีดเฉียบพลัน กระหม่อมหน้าโป่งตึง ซึม ชัก จาก Intracranial Hemorrhage (Subdural/Subarachnoid)**!",
+      "APCD Laboratory Hallmarks: **Prolonged PT และ aPTT ชัดเจน** แต่ **Platelet count และ Thrombin Time (TT) ปกติ**, Factor II, VII, IX, X ต่ำมาก, **Positive PIVKA-II**, ซีด normochromic normocytic + reticulocytosis",
+      "APCD Emergency Management Cutoffs: (1) **Vitamin K1 1–5 mg IV ทันที** (ออกฤทธิ์ใน 2–3 ชม., PT กลับมาปกติใน 24 ชม.), (2) **FFP 10–20 mL/kg IV** (ทดแทน clotting factors ทันที!), (3) **PRC 10 mL/kg** ถ้าซีดมาก, (4) Antiepileptic IV + Dexamethasone, (5) **Bilateral Subdural Tapping** ที่มุมข้างของ anterior fontanelle ภายใน 2–3 ชม. หลังให้ Vitamin K/FFP (หรือ stat ในรายที่อาการวิกฤต!)",
+      "APDE (Acquired Platelet Dysfunction with Eosinophilia — พบบ่อยในเด็กไทยอายุ 2–10 ปี): จ้ำเลือด/เลือดกำเดาเฉียบพลันในเด็กแข็งแรงดี; Lab เด่น = **Normal Platelet count** แต่ **Prolonged Bleeding Time** + **Eosinophilia** + **Giant pale-staining (degranulated) platelets บน PBS** + Platelet aggregation **normal to ristocetin** (50% พบพยาธิในอุจจาระ -> รักษาแบบประคับประคอง + ยาถ่ายพยาธิ หายเองใน 2–6 เดือน!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/HEMATO/-Hand out Bleeding Yr4 681016.pdf (Asst.Prof. Nattaporn Phalakorngul, MD — Chula/Thai Ped Heme 2568) p.24–32"
+  },
+  {
+    "id": "ped-von-willebrand-disease-hemophilia-factor-targets-thai-2566",
+    "ward": "PED",
+    "modality": "Clinical Guideline (WFH 3e / Thai CPG 2566)",
+    "diagnosis": "Pediatric Hemophilia A/B (Thai 2566 Target Factor % & Product Yield Table) & Von Willebrand Disease Types 1–3",
+    "image": "/radiology/ped-hemophilia-target-factor-percent-by-bleed-site.webp",
+    "images": [
+      {
+        "view": "Thai 2566 / WFH Hemophilia — Target Factor VIII/IX % by Bleeding Site (20–30% / 40–60% / 80–100%)",
+        "src": "/radiology/ped-hemophilia-target-factor-percent-by-bleed-site.webp"
+      },
+      {
+        "view": "Blood Products & Factor Concentrate Yield Table (FFP, Cryo, CRP, FVIII/FIX & DDAVP 0.3 mcg/kg)",
+        "src": "/radiology/ped-hemophilia-blood-products-factor-yield-table.webp"
+      },
+      {
+        "view": "Von Willebrand Disease (vWD) Classification — Type 1 (70–80%), Types 2A/2B/2M/2N & Type 3",
+        "src": "/radiology/ped-von-willebrand-disease-types-1-2a-2b-2m-2n-3.webp"
+      }
+    ],
+    "findings": [
+      "Hemophilia Target Factor % Cutoffs by Bleeding Site (Thai CPG 2566 / WFH 3rd Ed — **Early Treatment ภายใน 2 ชม.!**): (1) เลือดออกกล้ามเนื้อตื้น/เยื่อบุ/ทำฟัน = **20–30%** (Epistaxis 30–40%); (2) กล้ามเนื้อมัดใหญ่ (ยกเว้น iliopsoas) / Hemarthrosis / Hematuria = **Initial 40–60%, Maintenance 20–30% นาน 3–7 วัน**; (3) **CNS / คอ / GI / Iliopsoas / ผ่าตัดใหญ่ (Life-Threatening!) = Initial 80–100%, Maintenance 40–50% นาน >= 1 สัปดาห์**!",
+      "Blood Products & Factor Yield Cutoffs: **FFP 10 mL/kg** เพิ่ม FVIII 15–20% / FIX 7–10%; **Cryoprecipitate 0.1 U/kg** เพิ่ม FVIII 10% (ไม่มี FIX!); **Cryo-removed plasma (CRP) 10 mL/kg** เพิ่ม FIX 7–10%; **FVIII concentrate 1 U/kg -> เพิ่ม 2%**; **FIX concentrate 1 U/kg -> เพิ่ม 1%**; **DDAVP 0.3 mcg/kg** (max 28 mcg) ใช้ใน Mild Hemophilia A / Type 1 vWD",
+      "Von Willebrand Disease (vWD — โรคเลือดออกง่ายทางพันธุกรรมที่พบบ่อยที่สุด 0.1–1%): เลือดออกเยื่อบุเด่น (epistaxis, gum bleeding, menorrhagia) + Prolonged Bleeding Time ± Prolonged aPTT (vWF เป็น carrier ป้องกันการสลาย FVIII!)",
+      "vWD Subtypes: **Type 1 (70–80%, AD)** = partial quantitative deficiency (ตอบสนองต่อ DDAVP); **Type 2 (Qualitative)** = 2A (multimer defect), **2B (gain-of-function GPIb -> thrombocytopenia, ห้ามให้ DDAVP!)**, 2M (decreased GPIb adhesion), 2N (Normandy — FVIII binding defect คล้าย Hemophilia A); **Type 3 (1–3%, AR)** = virtually complete deficiency (เลือดออกรุนแรงคล้าย severe hemophilia ต้องให้ vWF/FVIII concentrate)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/HEMATO/-Hand out Bleeding Yr4 681016.pdf (WFH 3rd Ed / Thai CPG Hemophilia & vWD 2566) p.46–47, 52–59"
+  },
+  {
+    "id": "ped-febrile-seizure-ilae-2017-childhood-epilepsy-syndromes",
+    "ward": "PED",
+    "modality": "Clinical Guideline (AAP / ILAE 2017)",
+    "diagnosis": "Pediatric Febrile Seizures (Simple vs Complex, AAP LP Cutoffs) & ILAE 2017 Childhood Epilepsy Syndromes",
+    "image": "/radiology/ped-febrile-seizure-simple-vs-complex-status-cutoffs.webp",
+    "images": [
+      {
+        "view": "Simple vs Complex Febrile Seizure & Febrile Status Epilepticus (>= 30 min) Cutoffs",
+        "src": "/radiology/ped-febrile-seizure-simple-vs-complex-status-cutoffs.webp"
+      },
+      {
+        "view": "AAP & Thai CPG Lumbar Puncture Indications in Children with Febrile Seizures",
+        "src": "/radiology/ped-febrile-seizure-aap-lumbar-puncture-indications.webp"
+      },
+      {
+        "view": "ILAE 2017 Expanded Classification of Seizure Types (Focal / Generalized / Unknown Onset)",
+        "src": "/radiology/ped-epilepsy-ilae-2017-expanded-seizure-classification.webp"
+      },
+      {
+        "view": "Common Pediatric Epilepsy Syndromes Matrix — CAE (3-Hz), BECTS, Infantile Spasms & LGS",
+        "src": "/radiology/ped-epilepsy-common-childhood-syndromes-cae-bects-is.webp"
+      }
+    ],
+    "findings": [
+      "Febrile Seizure Criteria & Simple vs Complex Cutoffs (อายุ **3 เดือน – 5 ปี**, ไข้ **> 38°C**, ไม่ใช่ CNS infection/electrolyte abnormality): **Simple FS** = Generalized tonic-clonic, นาน **< 15 นาที**, ไม่ชักซ้ำใน 24 ชม., ไม่มี focal features (ไม่ต้องทำ CT/MRI หรือ EEG!); **Complex FS** = นาน **> 15 นาที**, หรือ **focal / postictal Todd's paresis**, หรือ **ชักซ้ำใน 24 ชม.**; **Febrile Status Epilepticus** = นาน **>= 30 นาที**",
+      "AAP & Thai Lumbar Puncture (LP) Cutoffs in Febrile Seizures: (1) มี meningeal signs / สงสัย meningitis, (2) อายุ **6–12 เดือน** ที่วัคซีน Hib / *S. pneumoniae* ไม่ครบหรือไม่ทราบประวัติ, (3) ได้รับ **antibiotics มาก่อน** (อาจบดบังอาการ meningitis!), (4) เด็กอายุ **< 1 ปี** (แนวทางไทยพิจารณา LP ทุกราย!), หรือชักหลังไข้เกินวันที่ 2 / febrile status",
+      "Epilepsy Operational Definition (ILAE): ชักโดยไม่มีสิ่งกระตุ้น (unprovoked) **>= 2 ครั้ง ห่างกัน >= 24 ชม.**, หรือชัก 1 ครั้งแต่มีความเสี่ยงชักซ้ำ >= 60% ใน 10 ปี, หรือเข้าเกณฑ์ epilepsy syndrome",
+      "High-Yield Pediatric Epilepsy Syndromes: **Childhood Absence Epilepsy (CAE, 6–8 yr)** = เหม่อลอย 5–10 วินาที วันละหลายสิบครั้ง (กระตุ้นด้วย hyperventilation) -> EEG **3-Hz spike-and-wave** -> Rx: Ethosuximide / Valproate; **BECTS (Benign Rolandic, 3–13 yr)** = ชักมุมปาก/น้ำลายไหลตอนหลับ, EEG **centrotemporal spikes**, หายเองก่อนอายุ 14 ปี -> Carbamazepine ถ้าชักบ่อย"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NEURO/-FSandEpilepsy-update.pdf (AAP Febrile Seizure Guideline / ILAE 2017) p.12–13, 21, 31–43"
+  },
+  {
+    "id": "obgyn-male-infertility-who-2021-semen-analysis-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Laboratory Guideline (WHO 6th Ed 2021)",
+    "diagnosis": "Infertility Workup & Male Factor: WHO 2021 (6th Ed) Normal Semen Analysis Reference Cutoffs & Terminology",
+    "image": "/radiology/obgyn-who-2021-normal-semen-analysis-cutoffs-table.webp",
+    "images": [
+      {
+        "view": "Infertility Initial Evaluation Flowchart (1-Year Cutoff -> Ovulatory / Tubal HSG / Uterine / Male)",
+        "src": "/radiology/obgyn-infertility-initial-evaluation-flowchart.webp"
+      },
+      {
+        "view": "WHO 2010 vs WHO 2021 (6th Ed) Normal Semen Analysis Lower Reference Cutoffs",
+        "src": "/radiology/obgyn-who-2021-normal-semen-analysis-cutoffs-table.webp"
+      },
+      {
+        "view": "Semen Analysis Diagnostic Terminology (Oligo-, Astheno-, Terato-, Azoo-, Aspermia & Leukocytospermia)",
+        "src": "/radiology/obgyn-semen-analysis-terminology-oligo-astheno-azoo.webp"
+      }
+    ],
+    "findings": [
+      "Infertility Definition & Workup Trigger Cutoffs: ไม่ตั้งครรภ์หลังมีเพศสัมพันธ์สม่ำเสมอไม่คุมกำเนิด **>= 12 เดือน** (หรือ **>= 6 เดือน** ในสตรีอายุ >= 35 ปี!) ต้องประเมินทั้งคู่พร้อมกัน 4 แกน: Ovulatory (ประจำเดือน/AMH/AFC), Tubal (HSG), Uterine (TVUS/SHG/Hysteroscopy), และ Male (Semen Analysis)",
+      "WHO 2021 (6th Edition) Normal Semen Analysis Lower Reference Cutoffs (งดหลั่ง **2–7 วัน**, ส่งตรวจภายใน 1 ชม.): **Volume >= 1.4 mL** (เดิม 1.5), **Sperm Concentration >= 16 × 10⁶/mL** (เดิม 15), **Total Sperm Count >= 39 × 10⁶/ejaculate**, **Total Motility >= 42%** (เดิม 40%), **Progressive Motility >= 30%** (เดิม 32%), **Vitality >= 54%** (เดิม 58%), **Normal Morphology >= 4%**",
+      "Semen Terminology Cutoffs: **Oligozoospermia** (< 16×10⁶/mL; Severe **< 5×10⁶/mL** -> ตรวจ Endocrine FSH/Testosterone & Karyotype/Y-microdeletion!), **Asthenozoospermia** (progressive < 30%), **Teratozoospermia** (normal forms < 4%), **Azoospermia** (ไม่พบตัวอสุจิหลังปั่นเหวี่ยง 2 ครั้ง), **Aspermia** (ไม่มีน้ำอสุจิ), **Leukocytospermia** (WBC > 1×10⁶/mL -> ตรวจการติดเชื้อ!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Basic infertility ปี4 update.pdf (Waranya Sirithanasarn, MD — WHO 6th Ed 2021 / Berek & Novak's 16e) p.2, 6, 14, 18"
+  },
+  {
+    "id": "obgyn-infertility-workup-varicocele-iui-ivf-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Clinical Anatomy / Reproductive Medicine Guideline",
+    "diagnosis": "Infertility Etiologies, Left Varicocele Anatomy & Intrauterine Insemination (IUI) Total Motile Sperm Cutoffs",
+    "image": "/radiology/obgyn-iui-sperm-preparation-total-motile-cutoff.webp",
+    "images": [
+      {
+        "view": "Relative Prevalence of Infertility Etiologies (Female 33–40%, Male 17–28%, Combined & Unexplained)",
+        "src": "/radiology/obgyn-infertility-etiologies-prevalence-breakdown.webp"
+      },
+      {
+        "view": "Male Factor Treatment & Left Varicocele Anatomy (90° Left Renal Vein Insertion -> IUI / IVF / ICSI)",
+        "src": "/radiology/obgyn-male-infertility-varicocele-anatomy-treatment.webp"
+      },
+      {
+        "view": "Intrauterine Insemination (IUI) — Density-Gradient Sperm Preparation & Minimal TMS >= 5×10⁶ Cutoff",
+        "src": "/radiology/obgyn-iui-sperm-preparation-total-motile-cutoff.webp"
+      }
+    ],
+    "findings": [
+      "Infertility Etiology Breakdown (Berek & Novak's): **Female factor 33–40%** (Ovulatory dysfunction 21–36%, Tubal/Peritoneal factor 30–40%, Uterine/Cervical 5–12%), **Male factor 17–28%**, **Combined male + female 8–39%**, และ **Unexplained infertility 8–28%**",
+      "Varicocele & Ovarian Reserve Cutoffs: **Varicocele พบบ่อยข้างซ้าย** (หลอดเลือดดำอัณฑะซ้ายเทเข้า left renal vein ทำมุม 90° เกิดแรงดันย้อนกลับ -> ผ่าตัด varicocelectomy ช่วยเพิ่มคุณภาพอสุจิในรายคลำได้ + semen ผิดปกติ); Ovarian reserve cutoff: **AMH < 1.0 ng/mL** = diminished ovarian reserve (AMH > 3.5 ng/mL นึกถึง PCOS), Day-3 FSH > 10–15 IU/L = poor response",
+      "Intrauterine Insemination (IUI) Cutoffs & Indications: ใช้ density-gradient centrifugation แยกอสุจิที่เคลื่อนไหวดีฉีดเข้าโพรงมดลูกปริมาตร **0.3–0.5 mL**; ต้องมี **Minimal Total Motile Sperm (TMS) >= 5 × 10⁶/mL** (หากต่ำกว่านี้หรือ severe oligoasthenoteratozoospermia / bilateral tubal blockage -> แนะนำ **IVF / ICSI**); ข้อบ่งชี้ IUI: mild male factor, unexplained infertility, cervical factor, ejaculatory dysfunction, serodiscordant HIV+ husband (sperm wash)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Basic infertility ปี4 update.pdf (Waranya Sirithanasarn, MD — Reproductive Medicine) p.5, 21, 28, 50"
   }
 ]

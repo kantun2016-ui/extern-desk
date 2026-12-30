@@ -9867,5 +9867,368 @@
       "Absolute Indications for Open Reduction of Condylar Neck Fracture (Zide & Kent): (1) Displacement of condyle into middle cranial fossa, (2) Impossibility of obtaining adequate occlusion by closed reduction, (3) Lateral extracapsular displacement of condyle, (4) Invasion by foreign body (เช่น gunshot pellet in joint)"
     ],
     "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Facial trauma.pdf (Division of Plastic Surgery, BAH) p.82–97"
+  },
+  {
+    "id": "med-rheumatoid-arthritis-hand-erosions-baker-cyst-ild-xray-mri",
+    "ward": "MED",
+    "modality": "X-ray / MRI / HRCT",
+    "diagnosis": "Rheumatoid Arthritis (RA): Bilateral Hand Marginal Erosions, Baker's Cyst MRI & RA-ILD (CXR/HRCT)",
+    "image": "/radiology/med-ra-hand-bilateral-erosions-osteopenia-xray.webp",
+    "images": [
+      {
+        "view": "Arthritis Erosion Pattern Schematic — Bare-Area Marginal (RA) vs OA, Erosive OA, PsA & Gout",
+        "src": "/radiology/med-ra-marginal-erosions-vs-oa-psa-gout-diagram.webp"
+      },
+      {
+        "view": "Bilateral Hands PA X-ray — Juxta-Articular Osteopenia, Marginal Erosions & MCP Ulnar Deviation",
+        "src": "/radiology/med-ra-hand-bilateral-erosions-osteopenia-xray.webp"
+      },
+      {
+        "view": "Baker's (Popliteal) Cyst of Knee — Anatomical Diagram & Sagittal/Axial Knee MRI",
+        "src": "/radiology/med-ra-bakers-popliteal-cyst-knee-mri.webp"
+      },
+      {
+        "view": "RA-Associated Interstitial Lung Disease (RA-ILD) — PA CXR & Chest HRCT",
+        "src": "/radiology/med-ra-interstitial-lung-disease-cxr-hrct.webp"
+      }
+    ],
+    "findings": [
+      "Bare-Area Marginal Bone Erosions (RA Hallmark): เกิดจาก synovitis กัดกร่อนขอบกระดูกบริเวณ bare area ที่ไม่มีกระดูกอ่อนคลุม ต่างจาก Osteoarthritis (subchondral sclerosis/osteophytes), Erosive OA (central gull-wing), Psoriatic arthritis (pencil-in-cup + bone proliferation), และ Gout (punched-out overhanging edge)",
+      "Bilateral Symmetrical Hand X-ray: พบที่ข้อมือ (intercarpal, radiocarpal, ulnar styloid erosion), MCP และ PIP (มักเว้น DIP!) ร่วมกับ juxta-articular -> generalized osteopenia, uniform joint space narrowing, carpal ankylosis, MCP subluxation และ ulnar deviation (ระยะแรกอาจยังไม่เห็น erosion บน X-ray)",
+      "Baker's (Popliteal) Cyst Knee MRI: ถุงน้ำยื่นออกด้านหลังข้อเข่าระหว่าง medial head of gastrocnemius และ semimembranosus (T2 hyperintense fluid collection); หากแตก (ruptured Baker's cyst) ทำให้ขาบวมคล้าย DVT ร่วมกับรอยช้ำรูปเสี้ยวจันทร์ใต้ตาตุ่ม (Crescent sign)",
+      "RA-ILD (CXR & HRCT): พบ UIP หรือ NSIP pattern (basal reticular opacities / traction bronchiectasis / honeycombing) เป็น extra-articular manifestation สำคัญที่เพิ่มอัตราเสียชีวิต",
+      "ACR/EULAR 2010 Classification Cutoffs: วินิจฉัย RA เมื่อคะแนน >= 6/10 (Joint involvement สูงสุด 5 คะแนน, RF/ACPA สูงสุด 3 คะแนน [high > 3× ULN], CRP/ESR ผิดปกติ 1 คะแนน, Duration >= 6 สัปดาห์ 1 คะแนน); Pre-op ต้องส่ง C-spine Flex-Ext X-ray คัดกรอง C1–C2 subluxation (ADI > 3 mm / PADI < 14 mm)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (Wg.Cdr. Indhira Urailert, MD — Rheumatology, BAH) p.8, 11–14"
+  },
+  {
+    "id": "med-sle-organ-imaging-serositis-npsle-lupus-nephritis-eular-2023",
+    "ward": "MED",
+    "modality": "CXR / CT / MRI / Echo / Pathology",
+    "diagnosis": "Systemic Lupus Erythematosus (SLE): Serositis, DAH/Libman-Sacks, NPSLE MRI & 2019 EULAR/ACR Criteria",
+    "image": "/radiology/med-sle-npsle-myelitis-vasculitis-cvst-pres-mri.webp",
+    "images": [
+      {
+        "view": "SLE Serositis (Pleural/Pericardial Effusion, Ascites) & Lupus Nephritis Biopsy (Class III/IV vs V)",
+        "src": "/radiology/med-sle-serositis-cxr-ct-lupus-nephritis-biopsy.webp"
+      },
+      {
+        "view": "SLE Cardiopulmonary Emergencies — DAH (BAL/CT), Lupus Pneumonitis, PHT & Libman-Sacks Endocarditis",
+        "src": "/radiology/med-sle-dah-pneumonitis-pht-libman-sacks-echo.webp"
+      },
+      {
+        "view": "Neuropsychiatric SLE (NPSLE) MRI — Transverse Myelitis, Cerebral Vasculitis, Stroke, CVST & PRES",
+        "src": "/radiology/med-sle-npsle-myelitis-vasculitis-cvst-pres-mri.webp"
+      },
+      {
+        "view": "2019 EULAR/ACR Classification Criteria for SLE (ANA >= 1:80 Entry + >= 10 Points)",
+        "src": "/radiology/med-sle-eular-acr-2019-classification-criteria.webp"
+      }
+    ],
+    "findings": [
+      "2019 EULAR/ACR Classification Cutoffs (Sens & Spec > 90%): ต้องมี Entry Criterion **ANA >= 1:80 (HEp-2)** ร่วมกับคะแนนรวม **>= 10 คะแนน** โดยมีอย่างน้อย 1 clinical domain (เช่น Class III/IV Lupus Nephritis = 10 คะแนน, Class II/V = 8, Anti-dsDNA/Anti-Sm = 6, Low C3+C4 = 4, Acute pericarditis = 6)",
+      "SLE Serositis & Lupus Nephritis (~50%): CXR/CT พบ pleural effusion, pericardial effusion หรือ ascites; ส่ง UPCR/24-hr urine protein + UA phase contrast + C3/C4 + Anti-dsDNA (correlate with disease activity & nephritis, Spec 95%); Renal biopsy แยก Class III/IV (endocapillary proliferation / fibrous crescent -> nephritic) vs Class V (membranous -> nephrotic)",
+      "Cardiopulmonary Emergencies: Diffuse Alveolar Hemorrhage (DAH — sequential BAL สีแดงเข้มขึ้นเรื่อย ๆ + diffuse alveolar infiltrates บน CXR/CT, Hb ตกเฉียบพลัน), Pulmonary Hypertension (enlarged central PA + peripheral pruning), และ Libman-Sacks sterile verrucous endocarditis (ตรวจแยกจาก IE เสมอ!)",
+      "Neuropsychiatric SLE (NPSLE) Brain & Spine MRI: ตรวจหา longitudinally extensive transverse myelitis (LETM), CNS vasculitis, ischemic stroke/CVST (ตรวจ aPL/APS ร่วม!), premature cerebral atrophy และ PRES (posterior parieto-occipital vasogenic edema)",
+      "Autoantibody Pearl: Anti-dsDNA (70%, Spec 95% — บอก flare/nephritis), Anti-Sm (30%, Spec 97% — ไม่สัมพันธ์กับ activity), Anti-Ro/La (ตรวจ fetal echo ตั้งแต่ GA 16 wk ป้องกัน neonatal lupus/CHB)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (Wg.Cdr. Indhira Urailert, MD — Rheumatology, BAH) p.25, 27–28, 38"
+  },
+  {
+    "id": "med-antiphospholipid-syndrome-aps-2023-acr-eular-lupus-anticoagulant",
+    "ward": "MED",
+    "modality": "Clinical Guideline / Laboratory Algorithm",
+    "diagnosis": "Antiphospholipid Syndrome (APS): Multi-Organ Thrombosis Map, 2023 ACR/EULAR Criteria & Lupus Anticoagulant 3-Step Algorithm",
+    "image": "/radiology/med-aps-acr-eular-2023-classification-criteria.webp",
+    "images": [
+      {
+        "view": "Antiphospholipid Syndrome (APS) — Multi-Organ Thrombosis & Two-Hit Pathogenesis Map",
+        "src": "/radiology/med-aps-thrombosis-organ-manifestations-map.webp"
+      },
+      {
+        "view": "2023 ACR/EULAR APS Classification Criteria (>= 3 Clinical + >= 3 Lab Points, Spec 99%)",
+        "src": "/radiology/med-aps-acr-eular-2023-classification-criteria.webp"
+      },
+      {
+        "view": "Lupus Anticoagulant (LA) 3-Step Testing & Interpretation Algorithm (Screen -> Mix -> Confirm)",
+        "src": "/radiology/med-aps-lupus-anticoagulant-testing-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "2023 ACR/EULAR APS Classification Criteria (Specificity เพิ่มจาก 86% -> 99%): ต้องมี >= 1 positive aPL test ภายใน 3 ปีหลัง clinical criterion และได้คะแนน **>= 3 คะแนนด้าน Clinical** + **>= 3 คะแนนด้าน Laboratory** (ครอบคลุม 6 clinical domains: Macrovascular VTE, Arterial Thrombosis, Microvascular, Obstetric, Cardiac Valve, Hematology Thrombocytopenia 20–130k)",
+      "Non-Criteria & Microvascular Manifestations ที่รวมใน 2023 Criteria: Livedo racemosa/livedoid vasculopathy, APS nephropathy, pulmonary hemorrhage, adrenal hemorrhage, cardiac valve thickening/vegetation, และ moderate thrombocytopenia",
+      "Lupus Anticoagulant (LA) 3-Step Diagnostic Algorithm: (1) **Screen** = phospholipid-dependent clotting time (dRVVT หรือ aPTT) ยาวขึ้น, (2) **Mixing (1:1 normal pooled plasma)** = ไม่แก้ให้ปกติ (rule out factor deficiency), (3) **Confirm** = เติม excess phospholipid แล้ว clotting time สั้นลงชัดเจน -> ยืนยัน LA (ระวัง false-positive ในผู้ป่วยที่ได้รับ warfarin, heparin หรือ DOAC!)",
+      "Persistence & Risk Stratification Cutoff: ผล aPL (LA, IgG/IgM aCL, IgG/IgM anti-β2GPI) ต้องบวกซ้ำอย่างน้อย 2 ครั้งห่างกัน **>= 12 สัปดาห์**; Triple-positive หรือ persistent LA เป็น high-risk profile เสี่ยงลิ่มเลือดซ้ำสูงสุด (ใช้ VKA/Warfarin แทน DOAC ใน triple-positive / arterial APS!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (2023 ACR/EULAR APS Criteria / NEJM 2018) p.31–33"
+  },
+  {
+    "id": "med-systemic-sclerosis-scleroderma-acroosteolysis-calcinosis-ild-src",
+    "ward": "MED",
+    "modality": "X-ray / HRCT / Clinical Guideline",
+    "diagnosis": "Systemic Sclerosis (SSc): Acro-Osteolysis & Calcinosis X-ray, SSc-ILD HRCT, Limited vs Diffuse & Scleroderma Renal Crisis (EULAR 2023)",
+    "image": "/radiology/med-ssc-interstitial-lung-disease-pah-cxr-hrct.webp",
+    "images": [
+      {
+        "view": "Systemic Sclerosis Hand X-ray — Digital Tuft Resorption (Acro-Osteolysis) & Calcinosis Cutis",
+        "src": "/radiology/med-ssc-acroosteolysis-calcinosis-cutis-hand-xray.webp"
+      },
+      {
+        "view": "SSc-ILD & Pulmonary Hypertension — CXR & Chest HRCT (Leading Cause of Mortality)",
+        "src": "/radiology/med-ssc-interstitial-lung-disease-pah-cxr-hrct.webp"
+      },
+      {
+        "view": "Limited Cutaneous (CREST / Anti-Centromere) vs Diffuse Cutaneous SSc (Anti-Scl-70 / Anti-RNA Pol III)",
+        "src": "/radiology/med-ssc-limited-vs-diffuse-antibodies-comparison.webp"
+      },
+      {
+        "view": "EULAR 2023 Scleroderma Renal Crisis (SRC) Emergency Management — Immediate Short-Acting ACEi",
+        "src": "/radiology/med-ssc-scleroderma-renal-crisis-acei-eular-2023.webp"
+      }
+    ],
+    "findings": [
+      "Hand Radiograph Classic Findings: **Acro-osteolysis** (การละลายตัวของกระดูกปลายนิ้ว distal phalangeal tuft resorption จาก chronic digital ischemia) และ **Calcinosis cutis** (หินปูนสะสมในเนื้อเยื่ออ่อนบริเวณปลายนิ้วและข้อศอก)",
+      "SSc-ILD & Pulmonary Arterial Hypertension (สาเหตุการเสียชีวิตอันดับ 1 ของ SSc): HRCT พบ NSIP (ground-glass + reticulation เด่นที่ฐานปอด) หรือ UIP; ข้อบ่งชี้เริ่มยากดภูมิ (MMF/CYC ± Nintedanib) คือ HRCT > 20% และ FVC < 70% predicted หรือ FVC ลดลง > 10% ใน 12 เดือน",
+      "Limited (lcSSc) vs Diffuse Cutaneous SSc (dcSSc): **lcSSc** ผิวหนังแข็งไม่เกินข้อศอก/เข่า, สัมพันธ์กับ **Anti-centromere (20–40%)**, CREST syndrome, และ **PAH (15%)**; **dcSSc** ผิวหนังแข็งลามถึงต้นแขน/ลำตัว, สัมพันธ์กับ **Anti-Scl-70 (20–40% -> ILD สูง 65%)** และ **Anti-RNA Polymerase III (4–20% -> เสี่ยง Scleroderma Renal Crisis สูงสุด!)**",
+      "Scleroderma Renal Crisis (SRC — Emergency!): เสี่ยงสูงใน early dcSSc (< 2–4 ปี), Anti-RNA Pol III+, และผู้ที่ได้ **Prednisolone > 15 mg/day**! อาการ: BP พุ่งสูง > 150/85 mmHg + AKI รวดเร็ว + MAHA/thrombocytopenia -> **EULAR 2023 แนะนำเริ่ม Short-Acting ACE Inhibitor (Captopril) ทันที** titrate ลด SBP <= 20 mmHg/24 ชม. (แม้ Cr จะขึ้นชั่วคราวก็ห้ามหยุด ACEi!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (EULAR 2023 SSc Recommendations / Harrison's 20e) p.75–76, 80, 85"
+  },
+  {
+    "id": "med-autoimmune-myositis-ild-nsip-uip-mda5-muscle-mri",
+    "ward": "MED",
+    "modality": "HRCT / MRI / Laboratory Algorithm",
+    "diagnosis": "Autoimmune Inflammatory Myositis (DM/PM/IBM/NAM): NSIP vs UIP HRCT, Anti-MDA5 RP-ILD, Thigh Muscle MRI & Autoantibodies",
+    "image": "/radiology/med-myositis-ild-nsip-vs-uip-hrct.webp",
+    "images": [
+      {
+        "view": "Myositis-Associated ILD HRCT — NSIP (Ground-Glass + Reticulation) vs UIP (Honeycombing)",
+        "src": "/radiology/med-myositis-ild-nsip-vs-uip-hrct.webp"
+      },
+      {
+        "view": "Anti-MDA5 Dermatomyositis — Rapidly Progressive ILD (RP-ILD) CXR/HRCT & CADM Phenotype",
+        "src": "/radiology/med-myositis-anti-mda5-rpild-cxr-hrct.webp"
+      },
+      {
+        "view": "Myositis-Specific Autoantibodies (MDA5, Jo-1, Mi-2, TIF1-γ, NXP2, SRP, HMGCR) & Clinical Phenotypes",
+        "src": "/radiology/med-myositis-autoantibodies-clinical-phenotypes-table.webp"
+      },
+      {
+        "view": "Thigh Muscle MRI (STIR Edema / Inflammation) & Diagnostic Workup (CK, EMG, Biopsy)",
+        "src": "/radiology/med-myositis-thigh-muscle-mri-investigations.webp"
+      }
+    ],
+    "findings": [
+      "Myositis-Associated ILD (HRCT): แยก **NSIP** (bilateral basal ground-glass opacities + reticulation ตอบสนองต่อยากดภูมิดีกว่า) vs **UIP** (bilateral traction bronchiectasis + subpleural honeycombing)",
+      "Anti-MDA5 Overlap/Dermatomyositis (CRITICAL EMERGENCY ในเอเชีย!): มักเป็น Clinically Amyopathic DM (CADM — กล้ามเนื้อแทบไม่อ่อนแรงแต่มีแผลผิวหนัง/inverse Gottron/palmar papules) ร่วมกับ **Rapidly Progressive ILD (RP-ILD)** พบ 50–100%, ทรุดเร็วใน 1–3 เดือน, **อัตราเสียชีวิตสูงถึง 40%** -> ต้องรีบตรวจ HRCT + เริ่ม triple immunosuppression!",
+      "High-Yield Myositis Autoantibody Cutoffs: **Anti-Jo-1 / Antisynthetase** (subacute ILD, mechanic's hands, arthritis, fever, Raynaud's), **Anti-TIF1-γ & Anti-NXP2** (เสี่ยงมะเร็งซ่อนเร้นสูงมาก Cancer-Associated Myositis — ในเอเชียต้องคัดกรอง CA lung & CA nasopharynx!), **Anti-HMGCR** (statin-triggered necrotizing myopathy, CK 4,000–20,000 U/L), **Anti-Mi-2** (classic DM พยากรณ์โรคดี)",
+      "Thigh Muscle MRI (STIR / T2 Fat-Sat): เห็น bilateral symmetrical proximal muscle edema/hyperintensity ช่วยยืนยันการอักเสบและชี้เป้าตำแหน่งทำ **Muscle biopsy** ให้แม่นยำ (แยก DM/PM/IBM/NAM)",
+      "SLE vs Dermatomyositis Hand Rash Pearl: ผื่น **SLE** เป็น interknuckle/interarticular (เว้นข้อ MCP/PIP) แต่ **Dermatomyositis (Gottron papules)** เกิดบนข้อนิ้วโดยตรง (over knuckles)!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (Wg.Cdr. Indhira Urailert, MD — Rheumatology, BAH) p.99, 102, 112–113"
+  },
+  {
+    "id": "med-sle-lupus-nephritis-treatment-eular-2023-acr-2024-hcq-maculopathy",
+    "ward": "MED",
+    "modality": "Fundoscopy / Clinical Guideline",
+    "diagnosis": "SLE & Lupus Nephritis Management (EULAR 2023 Targets) + Hydroxychloroquine Bull's-Eye Maculopathy Screening",
+    "image": "/radiology/med-sle-hcq-bulls-eye-maculopathy-fundus-risk.webp",
+    "images": [
+      {
+        "view": "Hydroxychloroquine (HCQ/CQ) Retinal Toxicity — Bull's-Eye Maculopathy Fundus & Dose Cutoffs",
+        "src": "/radiology/med-sle-hcq-bulls-eye-maculopathy-fundus-risk.webp"
+      },
+      {
+        "view": "EULAR 2023 Treatment of Non-Renal SLE — Mild/Moderate/Severe & GC <= 5 mg/d Target",
+        "src": "/radiology/med-sle-nonrenal-eular-2023-treatment-algorithm.webp"
+      },
+      {
+        "view": "EULAR 2023 Lupus Nephritis Management — Initial Triple Therapy & 3/6/12-Month UPCR Targets",
+        "src": "/radiology/med-sle-lupus-nephritis-eular-2023-treatment-targets.webp"
+      }
+    ],
+    "findings": [
+      "Hydroxychloroquine (HCQ) Universal Anchor & Retinal Toxicity Cutoffs: แนะนำให้ผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม (ลด flare 2–6 เท่า, ลด preeclampsia); ขนาดเป้าหมาย **<= 5 mg/kg real body weight/day** (ไม่เกิน 400 mg/d); จอตาพิษแบบ **Bull's-eye maculopathy** ไม่สามารถย้อนกลับได้ (พบ ~10% หลังใช้ 20 ปี) -> ตรวจตา (fundoscopy, VF, widefield OCT) ภายในปีแรกและซ้ำทุก 1–3 ปีในคนเอเชีย (หรือทุกปีหลังใช้ > 5 ปี / CKD)",
+      "EULAR 2023 Non-Renal SLE Targets: มุ่งสู่ **DORIS Remission** (Clinical SLEDAI = 0, GC <= 5 mg/d) หรือ **LLDAS** (SLEDAI <= 4, GC <= 7.5 mg/d); ลด Prednisolone ให้เหลือ **<= 5 mg/day** (และหยุดให้เร็วที่สุด) โดยเพิ่ม MTX/AZA/MMF/CNI หรือ Biologics (Belimumab / Anifrolumab / Rituximab) เป็น steroid-sparing",
+      "EULAR 2023 / ACR 2024 Lupus Nephritis (Class III/IV ± V) Paradigm Shift: ให้ IV Pulse Methylprednisolone (250–1,000 mg/d x 3 วัน) ร่วมกับยากดภูมิแนวหน้า **MMF หรือ Low-dose Euro-Lupus CYC** และพิจารณา **Upfront Combination / Triple Therapy** (เพิ่ม Belimumab หรือ CNI เช่น Voclosporin/Tacrolimus) + RAAS inhibitor (ACEi/ARB) + SGLT2i",
+      "Lupus Nephritis Proteinuria Response Cutoffs: 3 เดือน -> UPCR ลดลง **>= 25%**; 6 เดือน -> UPCR ลดลง **>= 50%** และ **< 3 g/day**; 12–24 เดือน -> **UPCR < 0.5–0.7 g/day** โดย eGFR อยู่ในเกณฑ์ <= 10% จาก baseline"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-CTD Yr 4 2025.pdf (EULAR 2023 SLE Recommendations / ACR 2024 LN Guideline) p.17, 48–49, 54–55"
+  },
+  {
+    "id": "ped-acute-appendicitis-pas-score-mesenteric-adenitis-us-ct",
+    "ward": "PED",
+    "modality": "Ultrasound / CT / Clinical Scoring",
+    "diagnosis": "Pediatric Acute Appendicitis (PAS Score >= 8, US-First Pathway) & Mesenteric Adenitis Mimic (Lymph Node >= 8 mm)",
+    "image": "/radiology/ped-appendicitis-pas-score-cutoffs-table.webp",
+    "images": [
+      {
+        "view": "Pediatric Appendicitis Score (PAS — 10-Point Cutoffs: <= 4 Low, 4–7 Equivocal, >= 8 High)",
+        "src": "/radiology/ped-appendicitis-pas-score-cutoffs-table.webp"
+      },
+      {
+        "view": "Pediatric Acute Appendicitis Imaging Pathway — Ultrasound First Choice vs CT (97%/99%)",
+        "src": "/radiology/ped-appendicitis-us-vs-ct-imaging-pathway.webp"
+      },
+      {
+        "view": "Mesenteric Adenitis Mimic — Abdominal Ultrasound Cutoff (Short-Axis Node >= 8 mm)",
+        "src": "/radiology/ped-mesenteric-adenitis-ultrasound-8mm-cutoff.webp"
+      }
+    ],
+    "findings": [
+      "Pediatric Appendicitis Score (PAS — เต็ม 10 คะแนน): RLQ tenderness (2), Cough/percussion/hopping tenderness (2), Migration of pain (1), Anorexia (1), Nausea/vomiting (1), Fever > 38°C (1), WBC > 10,000 (1), PMN > 7,500 (1)",
+      "PAS Clinical Decision Cutoffs: **<= 4 คะแนน** = โอกาสเป็นไส้ติ่งอักเสบต่ำมาก; **4–7 คะแนน** = กลุ่มก้ำกึ่ง (Intermediate) -> ส่ง Abdominal Ultrasound + observe; **>= 8 คะแนน** = sensitivity และ specificity สูง -> ปรึกษาศัลยแพทย์เด็กทันที; หากวินิจฉัยช้ากว่า **48 ชม.** โอกาสไส้ติ่งแตกสูง **> 65%**!",
+      "Imaging Modality Choice in Children: **Abdominal Ultrasound เป็น 1st choice** (ไม่มีรังสี; ตรวจหา non-compressible appendix > 6 mm, target sign, appendicolith); ใช้ **CT Abdomen** (Sens 97%, Spec 99%) เฉพาะรายที่ US ไม่ชัดเจนหรือเด็กอ้วนมาก",
+      "Mesenteric Adenitis (ตัวหลอกสำคัญของไส้ติ่งอักเสบในเด็ก): มีไข้ ปวดรอบสะดือ/RLQ และ rebound tenderness คล้ายไส้ติ่งอักเสบได้; **Ultrasound Cutoff** = พบต่อมน้ำเหลืองใน mesentery โตโดย **short-axis diameter >= 8 mm** อย่างน้อย 1 ต่อม ร่วมกับไส้ติ่งปกติ -> หายได้เองใน 2–3 สัปดาห์ รักษาแบบประคับประคอง"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/GI/-Common GI ped.pdf (Korppong Plubjang, MD — Nelson 22nd ed / Wyllie 6th ed) p.8–12"
+  },
+  {
+    "id": "ped-acute-pancreatitis-children-etiologies-diagnostic-cutoffs",
+    "ward": "PED",
+    "modality": "X-ray / Clinical Guideline",
+    "diagnosis": "Pediatric Acute Pancreatitis (INSPPIRE >= 2/3 Criteria, Etiologies) & Multiple Magnet Ingestion Bowel Necrosis X-ray",
+    "image": "/radiology/ped-multiple-magnet-ingestion-bowel-necrosis-xray.webp",
+    "images": [
+      {
+        "view": "Pediatric Acute Pancreatitis — INSPPIRE Diagnostic Criteria (>= 2 of 3 Features)",
+        "src": "/radiology/ped-acute-pancreatitis-insppire-diagnostic-criteria.webp"
+      },
+      {
+        "view": "Adult vs Pediatric Acute Pancreatitis Etiology Comparison (Trauma/Systemic/Drugs/Structural)",
+        "src": "/radiology/ped-acute-pancreatitis-pediatric-vs-adult-etiologies.webp"
+      },
+      {
+        "view": "Multiple Magnet Foreign Body Ingestion — Abdominal X-ray & Bowel Wall Pressure Necrosis Mechanism",
+        "src": "/radiology/ped-multiple-magnet-ingestion-bowel-necrosis-xray.webp"
+      }
+    ],
+    "findings": [
+      "Pediatric Acute Pancreatitis Diagnostic Cutoffs (INSPPIRE — ต้องครบ >= 2 ใน 3 ข้อ): (1) ปวดท้องเข้าได้กับตับอ่อนอักเสบ, (2) Serum amylase และ/หรือ lipase **> 3 เท่าของค่าปกติสูงสุด (ULN)**, (3) ผลภาพรังสี (US/CT) เข้าได้กับตับอ่อนอักเสบ",
+      "Adult vs Pediatric Etiology Pearl: ในผู้ใหญ่สาเหตุหลักคือ gallstones (40%) + alcohol (40%) แต่ในเด็กแตกต่างสิ้นเชิง -> **Idiopathic (24%), Trauma (17%), Systemic disease (15%), Structural/Anatomic (14%), Drugs เช่น valproate/L-asparaginase (10%), Infection (8%), Gallstones เพียง 5%**!",
+      "Multiple Magnet Ingestion Emergency (Abdominal X-ray): การกลืนแม่เหล็กแรงสูง >= 2 ชิ้น (หรือแม่เหล็ก 1 ชิ้น + โลหะ) ทำให้แม่เหล็กดูดติดกันข้ามผนังลำไส้คนละขด (เช่น กระเพาะกับลำไส้เล็ก) ก่อให้เกิด **ischemia, pressure necrosis, perforation และ enteroenteric fistula**",
+      "Multiple Magnet Management Cutoff: หากเห็นแม่เหล็กหลายชิ้นบน X-ray ยังอยู่ในกระเพาะอาหาร -> **Emergent Endoscopic Removal**; หากเลยกระเพาะแล้วแต่ไม่เคลื่อนที่หรือมีอาการปวดท้อง/อาเจียน -> **Emergency Surgery ทันที** (ห้ามรอถ่ายเองแบบเหรียญ!)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/GI/-Common GI ped.pdf (Korppong Plubjang, MD — Wyllie 6th ed / Nelson 22nd ed) p.19–20, 23"
+  },
+  {
+    "id": "ped-cows-milk-protein-allergy-cmpa-comiss-espghan-gerd-endoscopy",
+    "ward": "PED",
+    "modality": "Endoscopy / Clinical Scoring / Guideline",
+    "diagnosis": "Pediatric GERD (Erosive Esophagitis Endoscopy) & Cow's Milk Protein Allergy (CoMiSS >= 10, ESPGHAN Algorithm & Formula Ladder)",
+    "image": "/radiology/ped-cmpa-espghan-diagnosis-management-algorithm.webp",
+    "images": [
+      {
+        "view": "Pediatric GERD — Endoscopy Normal Esophagus vs Erosive Peptic Esophagitis",
+        "src": "/radiology/ped-gerd-erosive-peptic-esophagitis-endoscopy.webp"
+      },
+      {
+        "view": "Cow's Milk-Related Symptom Score (CoMiSS 2022 Update — Cutoff >= 10 Suggestive / <= 6 Unlikely)",
+        "src": "/radiology/ped-cmpa-comiss-2022-symptom-score-cutoffs.webp"
+      },
+      {
+        "view": "ESPGHAN Position Paper — CMPA Diagnosis, Elimination Diet (2–4 wk) & Oral Food Challenge Algorithm",
+        "src": "/radiology/ped-cmpa-espghan-diagnosis-management-algorithm.webp"
+      },
+      {
+        "view": "Infant Formula Allergenicity Ladder — Intact Protein vs pHF vs eHF vs Amino Acid Formula (AAF)",
+        "src": "/radiology/ped-cmpa-hydrolyzed-amino-acid-formula-ladder.webp"
+      }
+    ],
+    "findings": [
+      "Pediatric GER vs GERD Endoscopy: Happy spitters (infant regurgitation) หายเอง 80% ที่ 6 เดือน และ 90% ที่ 12 เดือน ไม่ต้องให้ยา; หากมี warning signs (failure to thrive, hematemesis, feeding refusal, refractory) ส่องกล้อง EGD แยก **erosive peptic esophagitis** และ eosinophilic esophagitis",
+      "CoMiSS 2022 Update Cutoffs (ประเมิน 5 ด้าน: Crying, Regurgitation, Stools [Brussels Infant Scale], Skin, Respiratory — คะแนนเต็ม 33): **>= 10 คะแนน** (เดิม >= 12) = บ่งชี้ความเสี่ยง CMPA (ต้องยืนยันด้วยการงดนมวัว + oral food challenge); **<= 6 คะแนน** = โอกาสเป็น CMPA ต่ำมาก",
+      "ESPGHAN CMPA Management Cutoffs: ทารกกินนมแม่ -> **ให้นมแม่ต่อ** โดยแม่ลด/งดผลิตภัณฑ์นมวัว + เสริมแคลเซียม 2–4 สัปดาห์แล้ว reintroduce ยืนยัน; ทารกกินนมผสมอาการน้อย–ปานกลาง -> **Extensively Hydrolyzed Formula (eHF)** 2–4 สัปดาห์; อาการรุนแรง/Anaphylaxis/FPIES/ไม่ดีขึ้นด้วย eHF -> **Amino Acid-Based Formula (AAF)** (ห้ามใช้ pHF หรือนมแพะรักษา CMPA!)",
+      "Allergic Proctocolitis vs FPIES: Allergic proctocolitis = ทารกนมแม่ที่ดูแข็งแรงดีอายุ 1–4 สัปดาห์ถ่ายมีมูกเลือด -> หายเมื่อแม่งดนมวัว; **FPIES** = อาเจียนพุ่งรุนแรงภายใน 1–4 ชม. หลังกินอาหารกระตุ้นโดยไม่มีผื่นลมพิษ IgE เสี่ยงซึม ซีด ช็อก/ความดันต่ำ ต้องให้ IV fluid ฉุกเฉิน!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/GI/-Common GI ped.pdf (ESPGHAN 2024 / CoMiSS 2022 / Wyllie 6th ed) p.39, 47–48, 50"
+  },
+  {
+    "id": "obgyn-down-syndrome-screening-nt-quad-cfdna-nipt-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Ultrasound / Laboratory Algorithm",
+    "diagnosis": "Down Syndrome (Trisomy 21) Prenatal Screening: NT Caliper Cutoffs (>= 3 mm), Combined/Quad Rates, Soft Markers LR & cfDNA NIPT",
+    "image": "/radiology/obgyn-ds-nt-measurement-caliper-crl-cutoffs.webp",
+    "images": [
+      {
+        "view": "First-Trimester Nuchal Translucency (NT) Measurement — Correct Caliper Placement & CRL 45–84 mm",
+        "src": "/radiology/obgyn-ds-nt-measurement-caliper-crl-cutoffs.webp"
+      },
+      {
+        "view": "Trisomy 21 Screening Protocols Comparison — Quad, Combined, Integrated (94–96%) & Sequential",
+        "src": "/radiology/obgyn-ds-quad-combined-integrated-detection-rates.webp"
+      },
+      {
+        "view": "Second-Trimester Ultrasound Soft Markers — Likelihood Ratios (Nuchal Fold LR 11–17, >= 3 LR 80–115)",
+        "src": "/radiology/obgyn-ds-second-trimester-soft-markers-lr-table.webp"
+      },
+      {
+        "view": "Cell-Free DNA (NIPT) Performance Cutoffs — T21 99.7% Detection, 0.04% FP & Low Fetal Fraction (< 4%)",
+        "src": "/radiology/obgyn-ds-cell-free-dna-nipt-performance-table.webp"
+      }
+    ],
+    "findings": [
+      "Nuchal Translucency (NT) Cutoffs: ตรวจที่ **GA 11–13+6 wk (CRL 45–84 mm)** ท่า midsagittal เป็นกลาง วาง caliper ขอบใน-ขอบใน (inner-to-inner) แยก amniotic membrane ชัดเจน; ผิดปกติเมื่อ **NT >= 3.0 mm** หรือ **>= 95th percentile** (แม้โครโมโซมปกติยังต้องทำ anomaly scan + fetal echo!)",
+      "First- & Second-Trimester Serum Patterns & Detection Rates (FP ~5%): First-trimester combined (NT + low PAPP-A < 0.4 MoM + high free β-hCG > 1.8 MoM) จับได้ **80–84%**; Quadruple test (GA 15–22 wk: **High β-hCG, High Inhibin A, Low uE3, Low AFP**) จับได้ **80–82%**; Integrated screening จับได้สูงสุด **94–96%**",
+      "Second-Trimester Soft Markers Likelihood Ratios (LR): **Nuchal skinfold thickening** (LR 11–17), **Echogenic bowel** (LR 6.1–6.7), **Short humerus** (LR 5.1–7.5), Renal pelvis dilation (1.5–1.9), Echogenic intracardiac focus (1.4–2.8); หากพบ **>= 3 markers -> LR พุ่งเป็น 80–115**!",
+      "Cell-Free DNA (NIPT) Cutoffs (เริ่มที่ **GA > 10 wk**): Detection rate สูงสุด (T21 **99.7%**, T18 **97.9%**, T13 **99.0%**, False Positive เพียง **0.04%**); **No-call** มักเกิดจาก **Low fetal fraction (< 4%)** ซึ่งสัมพันธ์กับ BMI > 40 และความเสี่ยง aneuploidy สูงขึ้น; **NIPT เป็นเพียง screening — หากผลบวกต้องยืนยันด้วย Diagnostic test เสมอ!** (CVS 10–13 wk หรือ Amniocentesis 15–20 wk — procedure loss rate 0.1–0.3%)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/-DS screening.pdf (Natrada Ounphamornlah, MD — Creasy 9e / Williams) p.7, 11, 16, 19"
+  },
+  {
+    "id": "obgyn-anemia-in-pregnancy-ida-ferritin-cutoffs-parenteral-iron",
+    "ward": "OBGYN",
+    "modality": "Laboratory Algorithm / Clinical Guideline",
+    "diagnosis": "Anemia in Pregnancy & Iron Deficiency Anemia (IDA): Trimester Hb Cutoffs, Elemental Iron Table & Ferritin/Parenteral Iron Algorithm",
+    "image": "/radiology/obgyn-anemia-pregnancy-ida-ferritin-iv-iron-algorithm.webp",
+    "images": [
+      {
+        "view": "Physiologic Hemodilution & WHO/ACOG Pregnancy Anemia Hb Cutoffs by Trimester",
+        "src": "/radiology/obgyn-anemia-pregnancy-hemodilution-hb-cutoffs.webp"
+      },
+      {
+        "view": "Oral Iron Formulations — Elemental Iron Content Comparison (Ferrous Sulfate 20% vs Fumarate 32%)",
+        "src": "/radiology/obgyn-anemia-pregnancy-elemental-iron-content-table.webp"
+      },
+      {
+        "view": "IDA in Pregnancy Screening & Treatment Algorithm (Ferritin < 30 ug/L & 5 Parenteral IV Iron Indications)",
+        "src": "/radiology/obgyn-anemia-pregnancy-ida-ferritin-iv-iron-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "Pregnancy Anemia Cutoffs (WHO/ACOG — ปรับตาม physiologic hemodilution ที่ plasma volume เพิ่ม 40–45% มากกว่า RBC mass): **1st trimester Hb < 11.0 g/dL**, **2nd trimester Hb < 10.5 g/dL**, **3rd trimester Hb < 11.0 g/dL**, และ **Postpartum Hb < 10.0 g/dL**",
+      "Iron Requirement & Oral Elemental Iron Cutoffs: การตั้งครรภ์ปกติต้องการธาตุเหล็กเพิ่มรวม ~1,000 mg (แนะนำเสริม elemental iron **30–60 mg/day**); สัดส่วน elemental iron: **Ferrous fumarate = 32%** (~65 mg/เม็ด 200 mg), **Ferrous sulfate = 20%**, **Ferrous gluconate = 10%**; Folic acid ปกติ 400 mcg/d (1 mg/d ถ้าขาดโฟเลต; **4 mg/d** หากเคยมีบุตร NTD)",
+      "Screening & Ferritin Cutoff: ส่ง CBC ที่ 1st ANC และซ้ำที่ GA 24–28 wk; หากสงสัย IDA ส่ง serum ferritin -> **Ferritin < 30 ug/L** (หรือ < 15 ug/L ชัดเจน) = ขาดธาตุเหล็ก -> รักษาด้วย Oral Iron และประเมินการตอบสนองใน **2–3 สัปดาห์**",
+      "5 Indications for Parenteral (IV) Iron in Pregnancy: (1) **Hb < 10 g/dL**, (2) ทนผลข้างเคียง oral iron ไม่ได้, (3) ดูดซึมทางเดินอาหารผิดปกติ (IBD, GI bypass), (4) อายุครรภ์มากแล้ว (Advanced GA), (5) ไม่ตอบสนองต่อ oral iron; หาก acute blood loss massive hemorrhage -> เติมเลือดรักษา **Hct >= 21%** (หรือ **> 25%** ถ้ายังเลือดออกอยู่)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/-Anemia in Pregnancy.pdf (WHO / ACOG / Williams Obstetrics) p.3, 9, 11"
+  },
+  {
+    "id": "obgyn-operative-vaginal-delivery-vacuum-flexion-point-traction-axis",
+    "ward": "OBGYN",
+    "modality": "Clinical Procedure / Anatomy Schematic",
+    "diagnosis": "Operative Vaginal Delivery (Vacuum Extraction): Pudendal Nerve Block Anatomy, Flexion Point (3 cm/6 cm) & Pelvic Traction Axis",
+    "image": "/radiology/obgyn-vacuum-cup-flexion-point-3cm-6cm-diagram.webp",
+    "images": [
+      {
+        "view": "Pudendal Nerve Block Anatomy — Ischial Spine & Sacrospinous Ligament Landmarks",
+        "src": "/radiology/obgyn-vacuum-pudendal-nerve-block-anatomy.webp"
+      },
+      {
+        "view": "Vacuum Cup Placement — Flexion Point (3 cm Anterior to Posterior Fontanelle / 6 cm from Anterior)",
+        "src": "/radiology/obgyn-vacuum-cup-flexion-point-3cm-6cm-diagram.webp"
+      },
+      {
+        "view": "Vacuum Traction Axis Vectors — 1. Mid-Pelvis -> 2. Pelvic Floor -> 3. Outlet -> 4. Crowning (45° Upward)",
+        "src": "/radiology/obgyn-vacuum-traction-axis-midpelvis-outlet-crowning.webp"
+      }
+    ],
+    "findings": [
+      "Prerequisites (FORCEPS Mnemonic): **F**ully dilated cervix, **O**A/OP vertex presentation (ห้ามทำใน breech/face/brow!), **R**uptured membranes, **C**PD ruled out, **E**mpty bladder, **P**udendal nerve block / analgesia, **S**tation **>= +2**; **Contraindication เด็ดขาด**: **GA < 34 weeks** (เสี่ยง IVH / subgaleal hemorrhage สูง!), Absolute CPD, Abnormal presentation",
+      "Pudendal Nerve Block Landmark: คลำ **Ischial spine** -> แทงเข็มผ่าน sacrospinous ligament ด้าน posteromedial ต่อ tip ของ ischial spine ลึก ~1 cm ดูดเช็กไม่ให้เข้าหลอดเลือดแล้วฉีดยาชาข้างละ 5–10 mL",
+      "Correct Cup Placement — Flexion Point Cutoff: วางศูนย์กลาง cup บน sagittal suture ที่ **Flexion Point** = ห่างมาทางด้านหน้าของ **posterior fontanelle 3 cm** (หรือด้านหลัง anterior fontanelle **6 cm**) โดย indicator knob ชี้ไปทาง posterior fontanelle และกวาดนิ้วรอบขอบ cup ทุกครั้งเพื่อไม่ให้หนีบผนังช่องคลอด/ปากมดลูก!",
+      "Vacuum Pressure & Traction Axis Protocol: ลดความดันทีละ 0.2 kg/cm² ทุก 2 นาที (หรือ 0.1 ทุก 1 นาที) จนถึง **−0.8 ถึง −0.9 kg/cm²** (≈ 500–600 mmHg); ดึงตามแกนอุ้งเชิงกรานเฉพาะช่วงมดลูกหดรัดตัว: Mid-pelvis ดึงลงด้านล่าง/หลัง -> Pelvic floor แนวนอน -> Outlet ยกขึ้น -> Crowning ยกขึ้น **45°**; หยุดทันทีหาก cup หลุดเกิน 2–3 ครั้ง หรือไม่มี descent หลังดึง 3 pulls!"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/VACUUM EXTRACTION 2025.pdf (OBGYN BAH 2025) p.3–4, 11, 18, 20, 24–27"
   }
 ]

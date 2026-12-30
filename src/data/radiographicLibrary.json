@@ -10225,5 +10225,255 @@
       "**Burst-Suppression & Diffuse Voltage Attenuation (ภาพที่ 3)**: ช่วงคลื่นไฟฟ้าสมองความสูงสูงสลับกับช่วงแบนราบ (**Suppression `< 10 uV`** ต่อเนื่องหลายวินาที) — พบใน **Severe Post-Anoxic Encephalopathy**, Hypothermia รุนแรง, หรือเป็น **เป้าหมายการให้ยา Anesthetic infusion (Propofol / Midazolam / Pentobarbital) ใน Refractory Status Epilepticus (RSE)**!"
     ],
     "source_note": "Y4/MED/Lecture/Sz yr4 pdf.pdf (p.37, 41, 43–46; ILAE Status Epilepticus Criteria)"
+  },
+  {
+    "id": "ped-patent-ductus-arteriosus-pda-cxr-ekg-echo",
+    "ward": "PED",
+    "modality": "Chest X-ray + 12-Lead EKG + Echo/Krichenko + Device Closure Fluoroscopy (4 Views)",
+    "diagnosis": "Patent Ductus Arteriosus (PDA) — CXR, EKG, Krichenko Classification & Transcatheter Device Closure",
+    "image": "/radiology/ped-pda-cxr-lae-lvh-increased-pbf.webp",
+    "images": [
+      {
+        "view": "PA & Lateral Chest X-ray — Cardiomegaly (LAE + LVH), Prominent MPA & Increased Pulmonary Blood Flow (Myung Park 6e)",
+        "src": "/radiology/ped-pda-cxr-lae-lvh-increased-pbf.webp"
+      },
+      {
+        "view": "12-Lead EKG — Normal/Left Axis Deviation, Left Atrial Enlargement & LVH (or BVH in Large Hemodynamically Significant PDA)",
+        "src": "/radiology/ped-pda-ekg-lae-lvh-bvh.webp"
+      },
+      {
+        "view": "Echocardiography (Continuous Left-to-Right Ductal Jet) & Krichenko Angiographic Classification of PDA (Types A–F)",
+        "src": "/radiology/ped-pda-echo-krichenko-classification.webp"
+      },
+      {
+        "view": "PDA Transcatheter Device Closure (Amplatzer Duct Occluder) — Fluoroscopy & Dramatic Reduction in Cardiomegaly 1 Day Post-Closure",
+        "src": "/radiology/ped-pda-device-closure-fluoroscopy-cxr.webp"
+      }
+    ],
+    "findings": [
+      "**Chest X-ray & Physical Exam (ภาพที่ 1)**: Left-to-right shunt ตลอดทั้ง Systole & Diastole -> ตรวจร่างกายพบ **Continuous \"Machinery\" murmur ที่ LUPSB + Bounding pulse + Wide pulse pressure**; CXR พบ **Cardiomegaly (เด่นที่ LAE & LVH), Prominent Main Pulmonary Artery (MPA), Enlarged Ascending Aorta และ Increased Pulmonary Blood Flow (PBF)** (PDA ขนาดเล็ก CXR อาจปกติ!)",
+      "**12-Lead EKG & Echocardiography / Krichenko Types (ภาพที่ 2–3)**: EKG พบ **LAE + LVH** (หรือ BVH หากมี Pulmonary hypertension ร่วม); Echo ยืนยันด้วย Color/CW Doppler เห็น continuous turbulent jet จาก Descending aorta เข้า MPA; **Krichenko Classification (ภาพที่ 3)**: **Type A (Conical — พบบ่อยสุด!)**, Type B (Window), Type C (Tubular), Type D (Complex/Saccular), Type E (Elongated), Type F (Fetal/Preterm)!",
+      "**Closure Indications & Cutoffs (ภาพที่ 4)**: ปิด PDA ทุกรายที่มี **Moderate-to-large PDA** (`LA/Ao ratio >= 1.5`, LV volume overload, CHF, Failure to thrive) หรือ **Small audible PDA** (เพื่อลดความเสี่ยง Infective Endocarditis; Silent PDA ไม่ต้องปิด!); การรักษาหลักในเด็กโตคือ **Transcatheter Device Closure** (มักทำเมื่อน้ำหนัก `>= 6–8 kg` หรืออายุ `>= 6–12 เดือน`), ส่วนใน Preterm hsPDA ใช้ยา **Paracetamol / Ibuprofen / Indomethacin** (และห้ามปิดหากเป็น **Eisenmenger syndrome** ที่ PVR สูงคงที่!)"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (p.74–81; Myung Park 6e)"
+  },
+  {
+    "id": "ped-congenital-aortic-stenosis-cxr-ekg-echo-cath",
+    "ward": "PED",
+    "modality": "Chest X-ray + 12-Lead EKG + Echo + JASE Grading & Cath Pullback (4 Views)",
+    "diagnosis": "Congenital Aortic Stenosis (Valvular / Subvalvular / Supravalvular) — CXR, EKG, Echo & Severity Cutoffs",
+    "image": "/radiology/ped-congenital-as-cxr-poststenotic-aorta.webp",
+    "images": [
+      {
+        "view": "Chest X-ray — Enlarged Left Ventricle (LV Prominence) & Post-Stenotic Dilatation of the Ascending Aorta",
+        "src": "/radiology/ped-congenital-as-cxr-poststenotic-aorta.webp"
+      },
+      {
+        "view": "12-Lead EKG — Severe Left Ventricular Hypertrophy (LVH) with Strain Pattern (ST Depression & T-Inversion in V5–V6, I, aVL)",
+        "src": "/radiology/ped-congenital-as-ekg-lvh-strain.webp"
+      },
+      {
+        "view": "Echocardiography — Bicuspid Aortic Valve (\"Fish-Mouth\" Systolic Doming), Subaortic Discrete Membrane & Supravalvular Hourglass Narrowing",
+        "src": "/radiology/ped-congenital-as-echo-bicuspid-subvalvar.webp"
+      },
+      {
+        "view": "JASE 2017 AS Severity Grading Cutoffs (Vmax >= 4.0 m/s, Mean PG >= 40 mmHg, AVA < 1.0 cm2) & Cardiac Catheterization Pullback Curves",
+        "src": "/radiology/ped-congenital-as-jase-grading-cath-pullback.webp"
+      }
+    ],
+    "findings": [
+      "**Anatomy & Chest X-ray (ภาพที่ 1 & 3)**: พบบ่อยที่สุดคือ **Valvular AS จาก Bicuspid Aortic Valve (ชาย:หญิง = 4:1)**; **Supravalvular AS** สัมพันธ์กับ **Williams syndrome (Elfin facies + Hypercalcemia)**; CXR ในรายปานกลางถึงรุนแรงพบ **LV prominence + Post-stenotic dilatation ของ Ascending aorta** (ปกติ PBF!)",
+      "**12-Lead EKG & Echo Severity Cutoffs (ภาพที่ 2 & 4 — JASE 2017)**: EKG ในรายรุนแรงพบ **LVH with strain pattern** (ST depression / T-wave inversion ใน V5–V6 — เป็นสัญญาณเตือนของ Myocardial ischemia!); **เกณฑ์ Echo Severity**: **Mild** (`Vmax 2.6–2.9 m/s`, `Mean PG < 20 mmHg`, `AVA > 1.5 cm2`) | **Moderate** (`Vmax 3.0–4.0 m/s`, `Mean PG 20–40 mmHg`, `AVA 1.0–1.5 cm2`) | **Severe** (**`Vmax >= 4.0 m/s`**, **`Mean PG >= 40 mmHg`**, **`AVA < 1.0 cm2`** หรือ Indexed AVA **`< 0.6 cm2/m2`**)!",
+      "**Intervention Cutoffs (Balloon Aortic Valvuloplasty vs Surgery)**: **Newborn Critical AS (Ductal-dependent)** -> ให้ **PGE1** + ทำ **Emergency Balloon Aortic Valvuloplasty (BAV)**! ในเด็กโต: แนะนำ **BAV** เมื่อ **Cath Peak-to-Peak Gradient `>= 50 mmHg` ร่วมกับมีอาการ (Syncope, Angina, Dyspnea) หรือ EKG strain**, หรือ **`>= 60–70 mmHg` แม้ไม่มีอาการ**; ส่ง **ผ่าตัด (Ross procedure / Subaortic resection)** หากมี Severe AR ร่วมด้วย, BAV ล้มเหลว หรือเป็น Subvalvular / Supravalvular AS!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (p.94–110; JASE 2017)"
+  },
+  {
+    "id": "ped-congenital-pulmonary-stenosis-cxr-ekg-echo-cath",
+    "ward": "PED",
+    "modality": "Chest X-ray + 12-Lead EKG + Echo & Doppler Severity Cutoffs (4 Views)",
+    "diagnosis": "Congenital Pulmonary Stenosis (PS) — Post-Stenotic MPA Dilatation CXR, RVH Strain EKG & Doppler Cutoffs",
+    "image": "/radiology/ped-congenital-ps-cxr-poststenotic-mpa.webp",
+    "images": [
+      {
+        "view": "PA Chest X-ray — Classic Post-Stenotic Dilatation of Main Pulmonary Artery (MPA) with Normal Pulmonary Blood Flow",
+        "src": "/radiology/ped-congenital-ps-cxr-poststenotic-mpa.webp"
+      },
+      {
+        "view": "12-Lead EKG — Right Axis Deviation (RAD), RAE & Severe RVH with Right Precordial Strain Pattern (Pure R in V1; RV Pressure Estimate)",
+        "src": "/radiology/ped-congenital-ps-ekg-rad-rvh-strain.webp"
+      },
+      {
+        "view": "Echocardiography — Thickened Dome-Shaped Pulmonary Valve Leaflets & Turbulent Color Doppler Acceleration Across RVOT/MPA",
+        "src": "/radiology/ped-congenital-ps-echo-doming-valve-doppler.webp"
+      },
+      {
+        "view": "Doppler Severity Grading Cutoffs (Mild < 36, Moderate 36–64, Severe > 64 mmHg) & Valvular (Symmetrical) vs Infundibular (Dagger-Shaped) Envelopes",
+        "src": "/radiology/ped-congenital-ps-doppler-severity-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "**Chest X-ray & Clinical Exam (ภาพที่ 1)**: Valvular PS (Dome-shaped valve 80–90%, Dysplastic valve สัมพันธ์กับ **Noonan syndrome**!); ฟังหัวใจได้ **Pulmonary ejection click (ชัดช่วงหายใจออก!) + Wide split S2 + Soft P2 + SEM ที่ LUPSB**; CXR พบ **Prominent MPA (Post-stenotic dilatation)** ร่วมกับ **Normal PBF** (ยกเว้น Critical PS ในทารกแรกเกิดที่จะมี Decreased PBF + Cardiomegaly!)",
+      "**12-Lead EKG RV Pressure Estimation (ภาพที่ 2)**: พบ **Right-axis deviation (RAD), RAE, Pure R / qR ใน V1 + Right precordial strain (Inverted T ใน V4R, V1)**; สูตรประเมินความดัน RV อย่างคร่าวในเด็กโต: **`R wave height ใน V1 (mm) × 5 ≈ RV Systolic Pressure (mmHg)`**!",
+      "**Echo Doppler Severity & Balloon Valvuloplasty Cutoffs (ภาพที่ 3–4)**: แยกตำแหน่งด้วย CW Doppler: **Valvular PS** = Symmetrical envelope | **Infundibular / Subvalvular PS** = Late-peaking **\"Dagger-shaped\" envelope**! **เกณฑ์ความรุนแรง (Peak Doppler Gradient)**: **Mild `< 36 mmHg` (`< 3 m/s`)** | **Moderate `36–64 mmHg` (`3–4 m/s`)** | **Severe `> 64 mmHg` (`> 4 m/s`, Mean `> 40 mmHg`)** -> **Indication ทำ Balloon Pulmonary Valvuloplasty (BPV — Treatment of Choice!)**: ทารก Critical PS (Ductal-dependent -> ให้ PGE1 ก่อน!), หรือเด็กที่มี **Peak Doppler Gradient `>= 60–64 mmHg`** (หรือ Cath peak-to-peak `>= 40–50 mmHg` / มีอาการ)!"
+    ],
+    "source_note": "Y5/TheHeart/PED CVS/ped acyanotic CHD May 2026.pdf (p.111–129)"
+  },
+  {
+    "id": "ortho-acetabular-fracture-ap-judet-oblique-views",
+    "ward": "ORTHO",
+    "modality": "3-View Acetabular Trauma Series — AP Pelvis + Judet Obturator & Iliac Obliques (3 Views)",
+    "diagnosis": "Acetabular Fracture — Standard 3-View Series (AP Pelvis 6 Lines + 45° Judet Obturator & Iliac Oblique Views)",
+    "image": "/radiology/ortho-acetabular-ap-pelvis-six-landmarks.webp",
+    "images": [
+      {
+        "view": "AP Pelvis / Both Hips — 6 Classic Letournel-Judet Acetabular Lines (Iliopectineal, Ilioischial, Teardrop, Roof, Ant/Post Walls), Shenton's & Klein's Lines",
+        "src": "/radiology/ortho-acetabular-ap-pelvis-six-landmarks.webp"
+      },
+      {
+        "view": "Judet Obturator Oblique (Anterior Oblique 45° — Affected Hip Elevated) — Visualizes Anterior Column (Iliopectineal Line), Posterior Wall & Obturator Ring",
+        "src": "/radiology/ortho-acetabular-judet-obturator-oblique-view.webp"
+      },
+      {
+        "view": "Judet Iliac Oblique (Posterior Oblique 45° — Unaffected Hip Elevated) — Visualizes Posterior Column (Ilioischial Line), Anterior Wall & Iliac Wing",
+        "src": "/radiology/ortho-acetabular-judet-iliac-oblique-view.webp"
+      }
+    ],
+    "findings": [
+      "**Standard 3-View Order & 6 Acetabular Lines on AP Pelvis (ภาพที่ 1)**: สั่งส่ง **AP Pelvis + 45° Judet Views (Obturator Oblique + Iliac Oblique) + Thin-Cut CT Pelvis with 3D Reconstruction**! ไล่ดู 6 เส้นหลักบน AP: (1) **Iliopectineal line** (Anterior column), (2) **Ilioischial line** (Posterior column), (3) **Radiographic Teardrop** (Medial wall), (4) **Acetabular roof (Weight-bearing dome)**, (5) **Anterior rim/wall** (อยู่ด้านในกว่า), (6) **Posterior rim/wall** (อยู่ด้านนอกกว่า); พร้อมเช็ก **Shenton's line**, **Pubic symphysis `< 5 mm`**, และ **Neck-Shaft Angle `125–135°`**!",
+      "**Judet 45° Oblique Views Rule (ภาพที่ 2–3 — ห้ามจำสลับ!)**: **Obturator Oblique (Affected hip ยกสูง 45° — ภาพที่ 2)** เห็นรู Obturator foramen กว้างเต็มวง -> ประเมิน **Anterior Column (Iliopectineal line)** + **Posterior Acetabular Wall**! | **Iliac Oblique (Unaffected hip ยกสูง 45° — ภาพที่ 3)** เห็นปีกกระดูก Iliac wing แผ่กว้างเต็มใบ -> ประเมิน **Posterior Column (Ilioischial line)** + **Anterior Acetabular Wall** + Greater/Lesser sciatic notches!",
+      "**Letournel-Judet Classification & Surgical Cutoffs (ORIF)**: แบ่งเป็น 5 Elementary (Posterior wall — พบบ่อยสุด!, Posterior column, Anterior wall, Anterior column, Transverse) + 5 Associated patterns; **ข้อบ่งชี้ผ่าตัด ORIF**: (1) **Articular step-off / Displacement `> 2 mm` ใน Weight-bearing dome** (**Roof-Arc Angle `< 45°`** บน AP/Judet views!), (2) **Hip Joint Instability / Subluxation** (เช่น Posterior wall fracture **`> 40–50%`** ของผนังหลัง หรือ Posterior wall `20–40%` ที่ตรวจ EUA แล้วหลุด!), (3) **Retained intra-articular fragment**, หรือ (4) **Marginal impaction**! (ต้องตรวจ **Sciatic nerve** ก่อนและหลัง reduction เสมอ!)"
+    ],
+    "source_note": "Y5/Orthopedics CU/A Break-Broke-Broken.pdf (p.17–19; Letournel-Judet Acetabular Series)"
+  },
+  {
+    "id": "obgyn-mature-cystic-teratoma-dermoid-functional-cysts",
+    "ward": "OBGYN",
+    "modality": "Pelvic Ultrasound + Gross Pathology + RMI Malignancy Scoring (3 Views)",
+    "diagnosis": "Benign Adnexal Masses — Mature Cystic Teratoma (Dermoid Cyst), Functional Ovarian Cysts & RMI Cutoff",
+    "image": "/radiology/obgyn-mature-cystic-teratoma-dermoid-us-gross.webp",
+    "images": [
+      {
+        "view": "Mature Cystic Teratoma (Dermoid Cyst) — Most Common Ovarian Neoplasm in Reproductive Age (US Rokitansky Nodule / Acoustic Shadowing & Gross)",
+        "src": "/radiology/obgyn-mature-cystic-teratoma-dermoid-us-gross.webp"
+      },
+      {
+        "view": "Non-Neoplastic Functional Ovarian Cysts — Simple Follicular Cyst (<= 8 cm, Expectant 4–8 wk) vs Hemorrhagic Corpus Luteum Cyst (Rupture Day 20–26)",
+        "src": "/radiology/obgyn-functional-ovarian-follicular-corpus-luteum-cyst.webp"
+      },
+      {
+        "view": "Risk of Malignancy Index (RMI 1 & RMI 2 = U × M × CA-125; High-Risk Cutoff > 200) & IOTA Logistic Regression Predictors",
+        "src": "/radiology/obgyn-rmi-risk-of-malignancy-index-scoring.webp"
+      }
+    ],
+    "findings": [
+      "**Mature Cystic Teratoma / Dermoid Cyst (ภาพที่ 1)**: เนื้องอกรังไข่ชนิด Germ cell ที่พบบ่อยที่สุดในวัยเจริญพันธุ์และวัยรุ่น (`> 25%` ของ Ovarian neoplasm ในอายุ `< 20 ปี`, Bilateral ~10–15%, โอกาสกลายเป็นมะเร็ง `< 2%` มักพบในอายุ `> 40 ปี`); US พบ **Hyperechoic Rokitansky nodule (Dermoid plug)**, **\"Tip of the iceberg\" posterior acoustic shadowing**, **Dot-dash / Dermoid mesh (เส้นผม)** และ **Fat-fluid level**; เสี่ยงเกิด **Ovarian torsion สูงมาก (~15%)** -> รักษาด้วย **Ovarian cystectomy** (เก็บเนื้อรังไข่ปกติ) เมื่อขนาด **`>= 5–6 cm`** หรือมีอาการ!",
+      "**Functional Ovarian Cysts Cutoff (ภาพที่ 2)**: **Follicular cyst** (Unilocular thin-walled anechoic cyst มัก **`<= 8 cm`**) -> **Expectant management & Repeat TVUS ใน 4–8 สัปดาห์** (ส่วนใหญ่มักยุบเอง!); **Corpus luteum cyst** (ผนังหนา ขอบหยักคล้ายเฟือง + Color Doppler \"Ring of fire\") -> มักแตกช่วง **Luteal phase (Cycle day 20–26)** ทำให้เกิด Hemoperitoneum (หาก Hemodynamically stable รักษาประคับประคอง; หาก Unstable / Active bleeding ทำ Laparoscopic hemostasis)!",
+      "**Risk of Malignancy Index — RMI Cutoff (ภาพที่ 3)**: คำนวณ **`RMI = U (Ultrasound score) × M (Menopausal score) × CA-125 (U/mL)`** (RMI 1: U=0/1/3, M=1 pre / 3 post) — **Cutoff `RMI > 200`** บ่งชี้ความเสี่ยงมะเร็งรังไข่สูง (Sensitivity ~78%, Specificity ~87%) -> **ส่งต่อ Gynecologic Oncologist** เพื่อวางแผนผ่าตัด Comprehensive surgical staging!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (p.14, 26–27)"
+  },
+  {
+    "id": "obgyn-epithelial-ovarian-cancer-serous-mucinous-us-ct",
+    "ward": "OBGYN",
+    "modality": "Pelvic US + Macroscopic Pathology + Adolescent Adnexal Mass Algorithm (3 Views)",
+    "diagnosis": "Epithelial Ovarian Tumors (Serous vs Mucinous), Krukenberg Metastasis & Adolescent Adnexal Mass Algorithm",
+    "image": "/radiology/obgyn-epithelial-ovarian-serous-vs-mucinous-tumor.webp",
+    "images": [
+      {
+        "view": "Epithelial Ovarian Tumors — Serous Cystadenoma/Carcinoma (Papillary Projections, BRCA 1/2) vs Large Multilocular Mucinous Ovarian Tumor",
+        "src": "/radiology/obgyn-epithelial-ovarian-serous-vs-mucinous-tumor.webp"
+      },
+      {
+        "view": "Differential Adnexal Masses — Endometrioma, Ovarian Fibroma & Bilateral Solid Metastatic Ovarian Tumors (Krukenberg from GI/Breast CA)",
+        "src": "/radiology/obgyn-ovarian-metastasis-krukenberg-fibroma-us.webp"
+      },
+      {
+        "view": "Pediatric & Adolescent Adnexal Mass & Suspected Ovarian Torsion Clinical Management Algorithm (Detorsion & Ovary-Sparing Surgery)",
+        "src": "/radiology/obgyn-pediatric-adolescent-adnexal-mass-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "**Serous vs Mucinous Epithelial Ovarian Tumors (ภาพที่ 1)**: **Serous** พบบ่อยที่สุดในกลุ่ม Epithelial (สัมพันธ์กับ **BRCA 1/2** & Lynch syndrome) มักเห็น **Papillary projections / Solid nodules** ในถุงน้ำ (CA-125 สูง); **Mucinous** มักมีลักษณะ **Multilocular \"Stained-glass\"ขนาดใหญ่มาก (> 10–20 cm)** (Bilateral ~10%, 5–10% เป็นมะเร็ง; **ระวัง**: หากเป็น Bilateral mucinous ขนาด `< 10 cm` ต้องแยก **Metastatic GI / Appendiceal / Colon cancer** ด้วย EGD/Colonoscopy & CEA/CA 19-9!)",
+      "**Postmenopausal Simple Cyst & Krukenberg Metastasis Cutoffs (ภาพที่ 2)**: ในสตรีวัยหมดประจำเดือนที่พบ **Asymptomatic unilocular thin-walled cyst ขนาด `< 10 cm` + Normal CA-125 + ไม่มีประวัติครอบครัวมะเร็ง** -> ความเสี่ยงมะเร็งต่ำมาก (< 1%) **สามารถติดตามด้วย US ได้โดยไม่ต้องผ่าตัด!** ส่วนก้อน **Solid bilateral lobulated ovarian masses (Krukenberg tumor)** ต้องหา Primary tumor ที่ **Stomach (Signet-ring cell), Colon, Breast**!",
+      "**Adolescent Adnexal Mass & Torsion Cutoff (ภาพที่ 3)**: ในเด็กและวัยรุ่น **<= 80% ของมะเร็งรังไข่เป็น Germ cell tumors** (ส่ง **AFP, Beta-hCG, LDH, CA-125, Inhibin A**); หากสงสัย **Ovarian Torsion** -> ทำ **Urgent Laparoscopic Detorsion + Ovary-sparing cystectomy** ทันทีแม้รังไข่ดูคล้ำ (ห้ามตัดรังไข่ทิ้งโดยไม่จำเป็น!); สำหรับ Simple cyst **ขนาด `> 3–4 cm`** นัด US ซ้ำ 6–8 สัปดาห์, แต่ถ้า **Mass `> 8 cm` / Solid / Papillary / Elevated markers** ให้ส่งทีม Multidisciplinary วางแผนผ่าตัด!"
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-pelvic mass slide 2025 pdf.pdf (p.18, 28–31)"
+  },
+  {
+    "id": "surg-colorectal-cancer-staging-colonoscopy-mri-ct",
+    "ward": "SURG",
+    "modality": "Colonoscopy + Rectal MRI/TRUS/CT Staging + Haggitt/Kikuchi & AJCC TNM (3 Views)",
+    "diagnosis": "Colorectal Polyps & Colorectal Cancer — Haggitt/Kikuchi Depth, Multimodal Staging (Colonoscopy/MRI/CT) & AJCC T1–T4",
+    "image": "/radiology/surg-colorectal-cancer-colonoscopy-mri-trus-staging.webp",
+    "images": [
+      {
+        "view": "Colorectal Cancer Multimodal Workup — Colonoscopy (Gold Standard), Pelvic MRI (Rectal T/CRM), TRUS, Barium Apple-Core & CT Chest/Abdomen",
+        "src": "/radiology/surg-colorectal-cancer-colonoscopy-mri-trus-staging.webp"
+      },
+      {
+        "view": "Colorectal Polyps & Invasive Cancer Depth Cutoffs — Haggitt Levels 0–4 (Pedunculated) & Kikuchi sm1–sm3 (Sessile) for ESD vs Resection",
+        "src": "/radiology/surg-colorectal-polyp-haggitt-kikuchi-depth.webp"
+      },
+      {
+        "view": "AJCC TNM Depth Staging Diagrams (T1 Submucosa, T2 Muscularis Propria, T3 Subserosa/Mesorectum, T4 Visceral Peritoneum/Adjacent Organ)",
+        "src": "/radiology/surg-colorectal-cancer-tnm-depth-staging-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Complete Staging Workup (ภาพที่ 1)**: **Complete Colonoscopy with Biopsy** (ตรวจตลอดลำไส้ใหญ่เพื่อหา Synchronous lesions ~3–5%) + **Baseline CEA** + **CT Chest & Whole Abdomen with contrast** (หา Liver/Lung metastasis); สำหรับ **Rectal Cancer** ต้องส่ง **Pelvic MRI (Rectal protocol)** หรือ **Endorectal US (TRUS)** เพิ่มเติมเพื่อประเมิน **T-stage, Mesorectal lymph nodes, Extramural venous invasion (EMVI)** และ **Circumferential Resection Margin (CRM — Threatened เมื่อระยะห่าง `<= 1 mm`!)**",
+      "**Malignant Polyp Cutoffs — Endoscopic Resection vs Colectomy (ภาพที่ 2)**: แยกความลึกการลุกลามด้วย **Haggitt (Pedunculated)** และ **Kikuchi (Sessile: sm1/sm2/sm3)**: สามารถเฝ้าติดตามหลัง **Endoscopic Polypectomy/ESD** ได้เฉพาะเมื่อ **Margin `>= 1–2 mm`, Well/Mod diff, ไม่มี LVI/Tumor budding และความลึก <= Haggitt 3 หรือ Kikuchi `sm1 (< 1,000 um)`**; หากเป็น **Haggitt 4 (Stalk invasion) / Kikuchi sm2–sm3 (`>= 1,000 um`) / Margin positive / Poorly diff / LVI+** -> **ต้องผ่าตัด Oncologic Bowel Resection + Lymphadenectomy (`>= 12 lymph nodes`)!**",
+      "**AJCC TNM & Neoadjuvant Cutoff (ภาพที่ 3)**: **Colon CA**: Stage I–III ผ่าตัด R0 resection (`>= 5 cm` margin + `>= 12 LNs`); **Stage III (`Any T, N1–2, M0`)** และ High-risk Stage II ให้ **Adjuvant Chemotherapy (FOLFOX / CAPEOX)** | **Locally Advanced Rectal CA (`cT3–T4` หรือ `N+` หรือ Threatened CRM `<= 1 mm`)** -> ให้ **Neoadjuvant Chemoradiation / Total Neoadjuvant Therapy (TNT)** ก่อนผ่าตัด **Total Mesorectal Excision (TME)**!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.8–13)"
+  },
+  {
+    "id": "surg-colonic-diverticulosis-diverticulitis-hinchey",
+    "ward": "SURG",
+    "modality": "Colonoscopy + Hinchey CT Staging Classification (2 Views)",
+    "diagnosis": "Colonic Diverticulosis (LGIB) & Acute Diverticulitis — Colonoscopy & Hinchey CT Staging (Stages I–IV)",
+    "image": "/radiology/surg-colonic-diverticulosis-bleeding-colonoscopy.webp",
+    "images": [
+      {
+        "view": "Colonoscopy — Colonic Diverticulosis (Multiple Outpouching Ostia) & Active Painless Lower GI Diverticular Bleeding",
+        "src": "/radiology/surg-colonic-diverticulosis-bleeding-colonoscopy.webp"
+      },
+      {
+        "view": "Acute Diverticulitis — Hinchey Classification (Grades I–IV) & CT Abdomen with IV/Rectal Contrast Diagnostic Features",
+        "src": "/radiology/surg-acute-diverticulitis-hinchey-ct-staging.webp"
+      }
+    ],
+    "findings": [
+      "**Diverticular Bleeding vs Diverticulitis (ภาพที่ 1)**: **Diverticulosis** เป็นสาเหตุที่พบบ่อยที่สุดของ **Painless hematochezia / LGIB รุนแรง** (มักออกจาก **Right-sided diverticula** เพราะผนังบางและคอเปิดกว้าง! ~75–80% หยุดเองได้ หากเลือดออกต่อเนื่องส่ง **CTA Abdomen -> Transcatheter Embolization หรือ Colonoscopy Hemoclip**); ส่วน **Diverticulitis** ในคนตะวันตกพบบ่อยที่ Sigmoid (LLQ pain) แต่ในคนเอเชียพบ **Right-sided (Cecal/Ascending) diverticulitis** ได้บ่อยมาก (คล้าย Acute appendicitis!)",
+      "**CT Abdomen & Modified Hinchey Staging Cutoffs (ภาพที่ 2)**: **CT Abdomen + Pelvis with Contrast** เป็น Gold standard (ความไว > 95%; **ห้ามทำ Colonoscopy ช่วง Acute diverticulitis** เพราะเสี่ยงทะลุ — นัดทำ Colonoscopy หลังหาย **6–8 สัปดาห์** เพื่อ rule out Colon cancer!); **Hinchey Classification & Management**: **Uncomplicated (Stage 0/Ia)** -> IV/Oral Antibiotics (หรือคัดเลือก observation) | **Stage Ib / II (Pericolic / Pelvic Abscess)**: ขนาด **`< 3–4 cm`** -> IV Antibiotics; ขนาด **`>= 3–4 cm`** -> **CT/US-Guided Percutaneous Drainage (PCD) + IV Antibiotics**! | **Stage III (Purulent peritonitis) & Stage IV (Feculent peritonitis)** -> **Emergency Surgery (Hartmann's procedure หรือ Primary resection +/- diverting loop ileostomy)!**"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Colon Rectum.pdf (p.16–17)"
+  },
+  {
+    "id": "surg-anorectal-abscess-fistula-parks-goodsall",
+    "ward": "SURG",
+    "modality": "Anorectal Surgical Anatomy & Fistula-in-Ano Diagrams — Parks / Modified Hanley (3 Views)",
+    "diagnosis": "Anorectal Abscess & Fistula-in-Ano — Perianal Spaces, Parks Classification, Goodsall's Rule & Modified Hanley I&D",
+    "image": "/radiology/surg-anorectal-spaces-cryptoglandular-abscess-diagram.webp",
+    "images": [
+      {
+        "view": "Anorectal Anatomical Spaces — Cryptoglandular Abscess Locations (Perianal, Ischioanal/Ischiorectal, Intersphincteric & Supralevator)",
+        "src": "/radiology/surg-anorectal-spaces-cryptoglandular-abscess-diagram.webp"
+      },
+      {
+        "view": "Parks Classification of Fistula-in-Ano — Transsphincteric vs Suprasphincteric Tracts (Schwartz's Principles of Surgery)",
+        "src": "/radiology/surg-fistula-in-ano-parks-classification-diagrams.webp"
+      },
+      {
+        "view": "Horseshoe Anorectal Abscess (Deep Postanal Space) — Modified Hanley's Incision & Counterdrainage Principle",
+        "src": "/radiology/surg-horseshoe-abscess-modified-hanley-drainage-diagram.webp"
+      }
+    ],
+    "findings": [
+      "**Anorectal Abscess Spaces & Urgent I&D Rule (ภาพที่ 1)**: ~90% เกิดจาก **Cryptoglandular infection** ที่ Dentate line ลุกลามเข้า 4 ช่องว่าง: **Perianal (พบบ่อยสุด ~60%)**, **Ischiorectal/Ischioanal (~20%)**, **Intersphincteric (~5%)**, และ **Supralevator (< 5% — อาจต้องตรวจ Pelvic MRI/CT!)**; **หลักการรักษา**: **Incision & Drainage (I&D) โดยเปิดแผลให้ใกล้ขอบทวารมากที่สุด** (เพื่อให้หากเกิด Fistula ตามมาจะมี tract สั้นที่สุด!); ให้ Antibiotics เพิ่มเฉพาะรายที่ **Immunocompromised, เบาหวาน, Cellulitis กว้าง หรือ Valvular heart disease** และระวัง **Fournier's gangrene** (ฉุกเฉินต้อง Emergency surgical debridement ทันที!)",
+      "**Parks Classification & Goodsall's Rule (ภาพที่ 2)**: ~30–50% ของ Anorectal abscess พัฒนาเป็น **Fistula-in-Ano**; ส่ง **Pelvic MRI (Gold standard สำหรับ Complex/Recurrent fistula)** หรือ Endoanal US (EAUS); **Parks 4 Types**: (1) **Intersphincteric (~45%)**, (2) **Transsphincteric (~30%)**, (3) **Suprasphincteric (~20%)**, (4) **Extrasphincteric (~5%)**! **Goodsall's Rule**: รูเปิดด้านนอกอยู่ **Anterior ต่อเส้นขวางทวาร (และห่าง `< 3 cm`)** -> วิ่งตรงเข้า Internal opening แบบ Radial; รูเปิดอยู่ **Posterior** (หรือ Anterior ที่ห่าง **`> 3 cm`**) -> วิ่งโค้งเข้า **Posterior midline crypt**!",
+      "**Sphincter-Preserving Cutoff & Modified Hanley's Procedure (ภาพที่ 3)**: **Simple low fistula** (เกี่ยวข้องกับ External anal sphincter **`< 30%`**) -> ทำ **Fistulotomy** ได้เลย! **Complex / High transsphincteric (`> 30%` EAS) / Anterior fistula ในผู้หญิง / Crohn's disease** -> **ห้ามทำ Fistulotomy ตรง ๆ (เสี่ยงกลั้นอุจจาระไม่ได้!)** ให้ใส่ **Draining Seton** หรือทำ **LIFT / Advancement flap**; สำหรับ **Deep postanal Horseshoe abscess** ใช้ **Modified Hanley's I&D** (เปิดระบาย midline posterior + counterdrainage ด้านข้างทั้งสองฝั่ง — ภาพที่ 3)!"
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Gen Sx/-Sx GI - Anorectal ds.pdf (p.25, 28, 32, 35, 38; Schwartz's Surgery)"
   }
 ]

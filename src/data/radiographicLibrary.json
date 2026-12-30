@@ -9544,5 +9544,328 @@
       "**Hyperkalemia Emergency & RRT 'AEIOU' Cutoffs (ภาพที่ 2 ขวา)**: **Hyperkalemia (`K > 6.5` หรือมี EKG change)**: `10% Ca gluconate 0.5–1 mL/kg IV` (5–15 นาที) -> `RI 0.1 U/kg + Glucose 0.5 g/kg IV` -> Nebulized Albuterol -> `NaHCO3 1 mEq/kg IV` -> Kayexalate `1 g/kg`; **ข้อบ่งชี้ Emergency RRT (PD / HD / CRRT) — AEIOU**: **A**cidosis (`pH < 7.1–7.2` refractory), **E**lectrolyte (`K > 6.5–7` refractory), **I**ntoxication, **O**verload (Pulmonary edema / `FO > 10–15%` / Refractory HTN), **U**remia (Encephalopathy / Pericarditis / Bleeding)!"
     ],
     "source_note": "Y4/PED/LECTURE/KUB/-Acute kidney injury อจ สธนา_67.pdf (KDIGO / pRIFLE; p.67, 69–70, 85)"
+  },
+  {
+    "id": "obgyn-monochorionic-twin-trap-cord-entanglement-conjoined-us",
+    "ward": "OBGYN",
+    "diagnosis": "Monochorionic Twin Complications: Monoamniotic Cord Entanglement, TRAP Sequence (Acardiac Twin) & ACOG Delivery Timing",
+    "modality": "Ultrasound / Color Doppler / Clinical Guideline",
+    "image": "/radiology/obgyn-mc-twin-cord-entanglement-us-doppler.webp",
+    "images": [
+      {
+        "view": "Monoamniotic Twin Umbilical Cord Entanglement (US & Color Doppler)",
+        "src": "/radiology/obgyn-mc-twin-cord-entanglement-us-doppler.webp"
+      },
+      {
+        "view": "TRAP Sequence (Acardiac Twin) — Retrograde A-A Perfusion Anatomy",
+        "src": "/radiology/obgyn-mc-twin-trap-acardiac-anatomy.webp"
+      },
+      {
+        "view": "ACOG Multifetal Delivery Timing Cutoffs & Antenatal Corticosteroids",
+        "src": "/radiology/obgyn-mc-twin-acog-delivery-timing.webp"
+      }
+    ],
+    "findings": [
+      "Monoamniotic (MCMA) Twin Cord Entanglement: ภาพอัลตราซาวด์และ Color Doppler เห็นสายสะดือของทารกทั้ง 2 คนพันกันเป็นก้อน (braided/knotted cord mass) เสี่ยงสายสะดือกดเบียดและทารกเสียชีวิตเฉียบพลันในครรภ์",
+      "TRAP Sequence (Twin Reversed-Arterial-Perfusion / Acardiac Twin): พบ ~1% ของครรภ์แฝดไข่ใบเดียว (1:35,000 births) เกิดจาก A-A anastomosis ทำให้ทารกปกติ (pump twin) สูบฉีดเลือดย้อนกลับเข้าสู่แฝดไร้หัวใจ (acardiac/perfused twin) เสี่ยง high-output heart failure และ hydrops ใน pump twin",
+      "TAPS (Twin Anemia-Polycythemia Sequence) Cutoffs: วินิจฉัยเมื่อ MCA PSV > 1.5 MoM ในแฝดซีด (donor) และ < 1.0 MoM ในแฝดเลือดข้น (recipient) โดยไม่มีความต่างของปริมาณน้ำคร่ำแบบ TTTS",
+      "Discordant Growth / sFGR Cutoffs: EFW discordance >= 20% (คำนวณจาก [Big − Small]/Big) หรือ AC ต่างกัน > 20 mm; แนะนำอัลตราซาวด์ติดตามทุก 2 สัปดาห์เริ่มตั้งแต่ GA 16 wk ใน MCDA และทุก 4 สัปดาห์ใน DCDA",
+      "ACOG Uncomplicated Twin Delivery Timing Cutoffs: DCDA คลอดที่ 38+0–38+6 wk, MCDA คลอดที่ 34+0–37+6 wk, MCMA คลอดที่ 32+0–34+0 wk (ผ่าตัดคลอด), และให้ Antenatal Corticosteroids หากเสี่ยงคลอดใน 7 วัน (GA 24–34 wk) + MgSO4 neuroprotection หาก < 32 wk"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/-Multifetal gestation 12-9.pdf (Williams Obstetrics 26th ed / ACOG / ISUOG) p.43, 57, 83"
+  },
+  {
+    "id": "obgyn-antepartum-fetal-surveillance-bpp-cst-acog828",
+    "ward": "OBGYN",
+    "diagnosis": "Antepartum Fetal Surveillance: Biophysical Profile (BPP 10-Point Score), Contraction Stress Test (CST) & Stillbirth Risk Cutoffs",
+    "modality": "Ultrasound / CTG / Clinical Scoring",
+    "image": "/radiology/obgyn-bpp-components-scoring-table.webp",
+    "images": [
+      {
+        "view": "Contraction Stress Test (CST) — Negative, Positive (>= 50% Late Decels) & Equivocal",
+        "src": "/radiology/obgyn-cst-interpretation-table-acog.webp"
+      },
+      {
+        "view": "Biophysical Profile (BPP) — 5 Components & 2 vs 0 Point Scoring Criteria",
+        "src": "/radiology/obgyn-bpp-components-scoring-table.webp"
+      },
+      {
+        "view": "BPP Score Interpretation & Delivery Management Cutoffs (8–10, 6, 4, 0–2)",
+        "src": "/radiology/obgyn-bpp-interpretation-management-cutoffs.webp"
+      },
+      {
+        "view": "Antepartum Testing Performance — Stillbirth Rate/1,000 & False-Negative/Positive",
+        "src": "/radiology/obgyn-antepartum-testing-stillbirth-comparison.webp"
+      }
+    ],
+    "findings": [
+      "Contraction Stress Test (CST) Cutoffs (ต้องมีมดลูกหดรัดตัว >= 3 ครั้งใน 10 นาที นาน >= 40 วินาที): Positive CST = Late decelerations >= 50% ของการหดรัดตัว (แม้ < 3 ครั้งใน 10 นาที); Negative = ไม่มี late หรือ significant variable decelerations",
+      "Biophysical Profile (BPP) 5 องค์ประกอบ (องค์ประกอบละ 2 คะแนน รวม 10 คะแนน ใน 30 นาที): (1) Reactive NST (>= 2 accelerations >= 15 bpm นาน >= 15 s ใน 20–40 นาที), (2) Fetal breathing >= 1 ครั้ง นาน >= 30 s, (3) Fetal movement >= 3 ครั้ง, (4) Fetal tone >= 1 episode flexion-extension, (5) Amniotic fluid DVP >= 2 cm (2×2 cm pocket)",
+      "BPP Management Cutoffs: 8–10/10 (น้ำคร่ำปกติ) = ปกติ ติดตามรายสัปดาห์; 8/10 แต่ Oligohydramnios (DVP < 2 cm) = สงสัย chronic asphyxia -> คลอดถ้า >= 36 wk; 6/10 (Equivocal) -> คลอดถ้า >= 37 wk หรือตรวจซ้ำใน 24 ชม. ถ้า < 37 wk; 4/10 -> คลอดถ้า >= 32 wk; 0–2/10 -> พิจารณาคลอดทันที",
+      "Modified BPP = NST (ประเมินภาวะปัจจุบัน) + AFI/DVP (ประเมิน uteroplacental function ระยะยาว): อัตราการเสียชีวิตในครรภ์ภายใน 1 สัปดาห์หลังผลปกติ (Stillbirth rate/1,000) ต่ำมากเทียบเท่า Full BPP (0.8 vs 0.8/1,000; CST 0.3/1,000; NST เดี่ยว 1.9/1,000)",
+      "Decreased Fetal Movement Alarm Limit: นับลูกดิ้น < 10 ครั้งใน 2 ชม. (ขณะพัก) หรือ < 10 ครั้งใน 12 ชม. -> ประเมิน FHR + NST + Ultrasound/BPP ภายใน 24 ชม."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/Lecture Resident Antepartum Fetal Assessment (Williams 26th ed / Creasy 9th ed / ACOG PB #145 & CO #828) p.26, 65, 67, 77"
+  },
+  {
+    "id": "obgyn-hiv-pmtct-viral-load-cutoffs-neonatal-pep-thai",
+    "ward": "OBGYN",
+    "diagnosis": "HIV Perinatal PMTCT Prevention (Thai National Guideline) — Maternal Viral Load Cutoffs, Delivery Mode & Neonatal PEP",
+    "modality": "Clinical Guideline / Laboratory Algorithm",
+    "image": "/radiology/obgyn-hiv-pmtct-thai-regimen-vl-cutoffs.webp",
+    "images": [
+      {
+        "view": "HIV Vertical Transmission Risk by Period (In Utero vs Intrapartum vs Breastfeeding)",
+        "src": "/radiology/obgyn-hiv-pmtct-transmission-risk-periods.webp"
+      },
+      {
+        "view": "Thai PMTCT Guideline — Antepartum & Intrapartum ARV Regimens by Scenario",
+        "src": "/radiology/obgyn-hiv-pmtct-thai-regimen-vl-cutoffs.webp"
+      },
+      {
+        "view": "Neonatal ARV Prophylaxis (Low vs High Risk) & HIV DNA PCR Schedule",
+        "src": "/radiology/obgyn-hiv-pmtct-neonatal-arv-pep-pcr.webp"
+      }
+    ],
+    "findings": [
+      "ช่วงเสี่ยงถ่ายทอดเชื้อ HIV จากแม่สู่ลูกสูงสุดคือระยะคลอด (Intrapartum 36 wk–labor 12% + Delivery 8% รวม 20%); หากไม่รักษาโอกาสติดเชื้อรวม 15–30% (ไม่ให้นมแม่) และ 30–45% (ให้นมแม่ 18–24 เดือน)",
+      "Maternal First-Line ART (Thai Guideline): เริ่มยาทันทีโดยไม่รอผล CD4 ด้วย TDF (หรือ TAF) + (3TC หรือ FTC) + DTG; ตรวจ HIV Viral Load (VL) ที่ GA 32–36 wk เพื่อวางแผนช่องทางคลอด",
+      "Delivery Mode & Intrapartum AZT Cutoffs: หาก VL ที่ GA 36 wk <= 50 copies/mL -> คลอดทางช่องคลอดได้ (หลีกเลี่ยง ARM/หัตถการที่เกิดแผล); หาก VL > 1,000 copies/mL หรือไม่ทราบผล/No ANC -> นัดผ่าตัดคลอด (Elective C/S) ที่ GA 38 wk + ให้ AZT 600 mg PO single dose (หรือ IV) ก่อนผ่าคลอด 3–4 ชม. (ในกรณี No ANC ให้ TDF/TAF + 3TC/FTC + DTG + AZT 600 mg stat)",
+      "Neonatal PEP Regimen Cutoffs (เริ่มภายใน 6 ชม. หลังคลอด และงดนมแม่ 100% ใช้นมผสมแทน): Low-risk infant (แม่กินยาดี VL < 50) -> AZT 4 mg/kg/dose x 4 wk + ส่ง HIV DNA PCR ที่อายุ 1 และ 2–4 เดือน",
+      "High-risk infant (แม่ VL ไม่กดที่ 36 wk / poor compliance / กิน ART < 12 wk / No ANC): ให้ 3-drug PEP (AZT + 3TC + NVP นาน 4 wk) + ส่ง HIV DNA PCR ที่อายุ 0 (แรกเกิด), 1, 2 และ 4 เดือน"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/HIV MTCT Prevention.pdf (Sinart Prommas, MD — Thai National HIV/AIDS Guidelines 2563/2564) p.14, 27, 29"
+  },
+  {
+    "id": "obgyn-anc-gdm-screening-ogtt-cutoffs-dating-acog",
+    "ward": "OBGYN",
+    "diagnosis": "Antenatal Care: ACOG Ultrasound Redating Cutoffs & Gestational Diabetes Mellitus (GDM) 1-Step vs 2-Step OGTT Cutoffs",
+    "modality": "Ultrasound / Laboratory Algorithm",
+    "image": "/radiology/obgyn-anc-gdm-onestep-twostep-ogtt-cutoffs.webp",
+    "images": [
+      {
+        "view": "ACOG Guidelines for Ultrasound Redating vs LMP (CRL & 2nd/3rd Trimester Cutoffs)",
+        "src": "/radiology/obgyn-anc-ultrasound-redating-acog-table.webp"
+      },
+      {
+        "view": "GDM Diagnostic Thresholds — Carpenter-Coustan, NDDG (2-Step) & IADPSG (1-Step)",
+        "src": "/radiology/obgyn-anc-gdm-onestep-twostep-ogtt-cutoffs.webp"
+      },
+      {
+        "view": "Two-Step GDM Screening Flowchart (50g GCT >= 140 -> 100g OGTT) & Overt DM Cutoffs",
+        "src": "/radiology/obgyn-anc-gdm-twostep-algorithm-overt-dm.webp"
+      }
+    ],
+    "findings": [
+      "ACOG Ultrasound Redating Cutoffs เทียบ LMP: CRL <= 8+6 wk ปรับอายุครรภ์เมื่อต่าง > 5 วัน; CRL 9+0–13+6 wk ต่าง > 7 วัน (แม่นยำที่สุด ±3–7 วัน); 14+0–15+6 wk ต่าง > 7 วัน; 16+0–21+6 wk ต่าง > 10 วัน; 22+0–27+6 wk ต่าง > 14 วัน; >= 28+0 wk ต่าง > 21 วัน",
+      "Two-Step GDM Screening: ทำ 50g GCT ที่ 1st ANC (ถ้ามีปัจจัยเสี่ยง) และซ้ำที่ GA 24–28 wk; หาก 1-hr plasma glucose >= 140 mg/dL (หรือ >= 130 mg/dL เพื่อเพิ่ม sensitivity) -> ส่ง 100g OGTT; หาก 50g GCT >= 200 mg/dL หรือ FBS >= 126 mg/dL หรือ RPG >= 200 mg/dL -> วินิจฉัย Overt DM/GDM ได้เลย",
+      "100g OGTT Cutoffs (วินิจฉัย GDM เมื่อผิดปกติ >= 2 ค่า): Carpenter & Coustan = Fasting 95 / 1-hr 180 / 2-hr 155 / 3-hr 140 mg/dL; NDDG = 105 / 190 / 165 / 145 mg/dL",
+      "One-Step IADPSG 75g OGTT Cutoffs (วินิจฉัย GDM เมื่อผิดปกติ >= 1 ค่า): Fasting >= 92 / 1-hr >= 180 / 2-hr >= 153 mg/dL (Overt DM ที่ 1st ANC: FPG >= 126 mg/dL หรือ HbA1c >= 6.5%)",
+      "ANC Screening Schedule: First ANC ส่ง CBC/Blood group/Rh/VDRL/HIV/HBsAg/Thalassemia + GDM (high risk); Second trimester GA 18–22 wk ส่ง US anomaly + TVCL, GA 24–28 wk Universal GDM + Tdap (27–36 wk); Third trimester GA 36–37+6 wk ส่ง GBS rectovaginal swab"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/-ANC.pdf (Krongkeaw Sakulpiyatawan, MD — ACOG / Williams) p.30, 40, 42"
+  },
+  {
+    "id": "ortho-spinal-infection-spondylodiscitis-epidural-abscess-mri",
+    "ward": "ORTHO",
+    "diagnosis": "Spinal Infection: Pyogenic vs Tuberculous Spondylodiscitis & Spinal Epidural Abscess (X-ray, MRI & Emergency Surgical Cutoffs)",
+    "modality": "X-ray / MRI",
+    "image": "/radiology/ortho-spondylodiscitis-xray-endplate-erosion.webp",
+    "images": [
+      {
+        "view": "Spondylodiscitis Workup — Plain X-ray (Disc Narrowing & Endplate Erosion) & Labs",
+        "src": "/radiology/ortho-spondylodiscitis-xray-endplate-erosion.webp"
+      },
+      {
+        "view": "Spondylodiscitis & Epidural Abscess — AP X-ray & Sagittal Contrast MRI",
+        "src": "/radiology/ortho-spinal-infection-sagittal-mri-abscess.webp"
+      },
+      {
+        "view": "Spinal Infection Treatment Regimens & Emergency Decompression Indications",
+        "src": "/radiology/ortho-spinal-infection-treatment-surgical-indications.webp"
+      }
+    ],
+    "findings": [
+      "Plain Radiograph (AP + Lateral Spine): ระยะแรกอาจปกติ (2–4 สัปดาห์แรก) ต่อมาพบ disc space narrowing, endplate erosion/irregularity, osteolytic destruction หรือ paravertebral soft-tissue shadow (fusiform shadow ใน TB spine)",
+      "MRI with Contrast (Investigation of Choice — ควรทำ Whole Spine เพื่อหา skip lesions): พบ T1 hypointensity และ T2/STIR hyperintensity ที่หมอนรองกระดูกและ endplate 2 ระดับติดกัน ร่วมกับ rim-enhancing epidural หรือ paravertebral/psoas abscess และ spinal cord compression",
+      "Pyogenic (S. aureus พบบ่อยสุด) vs Tuberculous Spondylodiscitis (Pott Disease): Pyogenic มักทำลายหมอนรองกระดูกเร็ว + ESR/CRP สูงชัด + hemoculture positive ~50%; TB มักค่อยเป็นค่อยไป ทำลาย anterior vertebral body เกิด gibbus deformity และ subligamentous spread ข้ามหลายระดับ (skip lesions)",
+      "Microbiologic Diagnosis: Gold standard คือ CT-guided bone/disc biopsy + culture/PCR (AFB, GeneXpert) ก่อนเริ่มยาปฏิชีวนะ ยกเว้นผู้ป่วย sepsis/unstable หรือมี clinical + MRI ชัดเจนร่วมกับ positive hemoculture",
+      "Surgical Indications (4 ข้อหลัก + ภาวะฉุกเฉิน): (1) Neurological deficit -> neural decompression, (2) Spinal instability -> stabilization/fusion, (3) Progressive deformity -> deformity correction, (4) Failed medical therapy (IV antibiotics ~6 wk สำหรับ pyogenic; 2IRZE + 7–10IR รวม 9–12 เดือน สำหรับ TB); **Spinal Epidural Abscess ที่มี sepsis + neurological deficit = Emergency Surgical Drainage!**"
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ORTHO BAH/Spine/-Spine Surgery.pdf (Panin Khemaprapa, MD — Bhumibol Adulyadej Hospital) p.138–139"
+  },
+  {
+    "id": "ortho-rheumatoid-arthritis-cervical-instability-aas-basilar-invagination",
+    "ward": "ORTHO",
+    "diagnosis": "Rheumatoid Arthritis Cervical Spine Instability: Atlantoaxial Subluxation (ADI > 3 mm), Cranial Settling & Subaxial Subluxation",
+    "modality": "X-ray / MRI",
+    "image": "/radiology/ortho-ra-atlantoaxial-subluxation-flex-ext-xray.webp",
+    "images": [
+      {
+        "view": "Atlantoaxial (C1–C2) Instability — Flexion/Extension Lateral X-ray (ADI > 3 mm)",
+        "src": "/radiology/ortho-ra-atlantoaxial-subluxation-flex-ext-xray.webp"
+      },
+      {
+        "view": "C1–C2 Pannus & Spinal Cord Compression — Sagittal T2 MRI",
+        "src": "/radiology/ortho-ra-atlantoaxial-pannus-cord-compression-mri.webp"
+      },
+      {
+        "view": "Cranial Settling (Basilar Invagination) MRI & Subaxial Step-Ladder Subluxation X-ray",
+        "src": "/radiology/ortho-ra-basilar-invagination-subaxial-subluxation.webp"
+      }
+    ],
+    "findings": [
+      "Recommended Film Views (MANDATORY Pre-op Screening ในผู้ป่วย RA ก่อนดมยาสลบ): Cervical Spine AP, Lateral, Open-mouth odontoid และ **Flexion-Extension Lateral views** เพื่อคัดกรอง cervical instability ก่อนใส่ท่อช่วยหายใจ (ห้าม hyperextend คอเด็ดขาด!)",
+      "Atlantoaxial Subluxation (AAS, C1–C2 — พบบ่อยที่สุดใน RA ~65%): วัด **Anterior Atlantodental Interval (ADI)** จากขอบหลังของ anterior arch C1 ถึงขอบหน้าของ dens บนภาพ lateral flexion -> ผิดปกติเมื่อ **ADI > 3 mm** ในผู้ใหญ่ (หรือ > 3.5–5 mm ถือว่า unstable; หาก **PADI / Space Available for Cord < 14 mm** เสี่ยง cord compression สูงมาก)",
+      "MRI Cervical Spine (Sagittal T2): ประเมิน retro-odontoid inflammatory **pannus** และการกดทับไขสันหลังระดับ cervicomedullary junction (cord signal change / myelomalacia)",
+      "Cranial Settling (Basilar Invagination / Vertical Subluxation — อันตรายที่สุด เสี่ยง brainstem compression/sudden death): ยอด odontoid เคลื่อนขึ้นเหนือ McGregor line > 4.5 mm หรือเกิน Chamberlain line > 3 mm (Redlund-Johnell < 34 mm ชาย / < 29 mm หญิง)",
+      "Subaxial Subluxation (C3–C7): เกิด \"Step-ladder deformity\" บน lateral X-ray; ข้อบ่งชี้ผ่าตัด (C1–C2 fusion / occipitocervical fusion): neurological deficit/myelopathy, intractable pain, PADI < 14 mm, ADI > 8–10 mm, หรือ cranial settling ที่มี cord compression"
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ORTHO BAH/Spine/-Spine Surgery.pdf (Panin Khemaprapa, MD — BAH) p.153–155"
+  },
+  {
+    "id": "ortho-csm-nurick-mjoa-surgical-cutoffs-flex-ext-xray",
+    "ward": "ORTHO",
+    "diagnosis": "Cervical Spondylotic Myelopathy (CSM) & Dynamic C-Spine Instability — Flexion-Extension X-ray, Nurick Grade & mJOA Surgical Cutoffs",
+    "modality": "X-ray / Clinical Scoring",
+    "image": "/radiology/ortho-cspine-flexion-extension-dynamic-xray.webp",
+    "images": [
+      {
+        "view": "Cervical Spine Dynamic Flexion-Extension Lateral X-ray (Instability Assessment)",
+        "src": "/radiology/ortho-cspine-flexion-extension-dynamic-xray.webp"
+      },
+      {
+        "view": "Nurick Classification Scale (Grades 0–5: Conservative vs Surgical Threshold)",
+        "src": "/radiology/ortho-csm-nurick-classification-scale.webp"
+      },
+      {
+        "view": "CSM Operative vs Nonoperative Management Cutoffs (mJOA < 13 / Nurick 3–5)",
+        "src": "/radiology/ortho-csm-mjoa-operative-indication-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Recommended Film Views: Cervical Spine AP, Lateral, Oblique (ดู neural foramen) และ **Flexion-Extension Lateral views** เพื่อประเมิน dynamic translational instability (> 3.5 mm translation หรือ > 11° angulation ระหว่างระดับติดกัน) ก่อนวางแผนผ่าตัด",
+      "Clinical Red Flags ของ CSM: มือซุ่มซ่ามทำของหล่น/ติดกระดุมยาก (clumsy hand / myelopathy hand — Grip & Release test < 20 ครั้งใน 10 วินาที), เดินเซ spastic broad-based gait, hyperreflexia, positive Hoffmann sign, inverted radial reflex (C5–C6), Lhermitte sign, Babinski/clonus",
+      "Nurick Classification Scale (Grades 0–5): Grade 0–2 (เดินได้ปกติหรือลำบากเล็กน้อยแต่ยังทำงานเต็มเวลาได้) = พิจารณารักษาแบบประคับประคองถ้าอาการคงที่; **Grade 3–5** (เดินลำบากมากต้องใช้เครื่องช่วย/ทำงานไม่ได้จนถึงติดเตียง) = **ข้อบ่งชี้ผ่าตัด decompression**",
+      "Modified JOA (mJOA) Score Cutoffs (เต็ม 18 คะแนน): Mild >= 15 (บางเกณฑ์ >= 13), Moderate 12–14, Severe <= 11; ข้อบ่งชี้ผ่าตัดเร่งด่วน/ชัดเจนคือ **Moderate-to-Severe CSM (mJOA < 13 หรือ Nurick Grade 3–5)** หรือ **Progressive neurological deficit**",
+      "Surgical Principle: ผ่าตัด Decompression (± fusion: ACDF/corpectomy กรณี 1–2 ระดับหรือ kyphosis; Laminoplasty/laminectomy+fusion กรณี >= 3 ระดับและคง lordosis) เพื่อหยุดการเสื่อมถาวรของไขสันหลัง (Natural history เป็น stepwise progression)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ORTHO BAH/Spine/-Spine Surgery.pdf (Panin Khemaprapa, MD — BAH) p.67, 131–133"
+  },
+  {
+    "id": "surg-orbital-blowout-fracture-waters-coronal-ct",
+    "ward": "SURG",
+    "diagnosis": "Orbital Floor Blowout Fracture — Waters View ('Teardrop Sign'), Coronal/Sagittal CT & Surgical Cutoffs",
+    "modality": "X-ray / CT",
+    "image": "/radiology/surg-orbital-blowout-coronal-ct-teardrop.webp",
+    "images": [
+      {
+        "view": "Waters View X-ray — Maxillary Sinus Air-Fluid Level & 'Teardrop Sign'",
+        "src": "/radiology/surg-orbital-blowout-waters-xray.webp"
+      },
+      {
+        "view": "Coronal Facial CT — Orbital Floor Defect & Soft-Tissue Herniation into Maxillary Sinus",
+        "src": "/radiology/surg-orbital-blowout-coronal-ct-teardrop.webp"
+      },
+      {
+        "view": "Coronal & Sagittal CT — Inferior Rectus Muscle Entrapment Evaluation",
+        "src": "/radiology/surg-orbital-blowout-coronal-sagittal-ct-entrapment.webp"
+      }
+    ],
+    "findings": [
+      "Waters View X-ray (Occipitomental view): เห็นเงาเนื้อเยื่อห้อยลงมาจากพื้นเบ้าตาเข้าสู่โพรงไซนัสแก้ม (**\"Teardrop sign\"**) ร่วมกับ air-fluid level หรือ opacification ใน maxillary sinus และ orbital emphysema",
+      "Coronal & Sagittal Facial Bone CT (Gold Standard — 100% sensitive/specific): แสดงรอยแตกของ orbital floor / medial wall, การยื่นของ orbital fat และ **inferior rectus muscle** (ตรวจหา rounding/entrapment ของกล้ามเนื้อตาและ trapdoor fracture ในเด็ก)",
+      "Clinical Signs & Ocular Emergency Check: ต้องตรวจ Visual acuity, pupils (RAPD), globe integrity และ extraocular movement (EOM) ทุกราย! อาการเด่นคือ diplopia โดยเฉพาะเมื่อมองขึ้นบน (restricted upward gaze), enophthalmos, และชาใต้ตา (infraorbital nerve V2); ระวัง **oculocardiac reflex** (bradycardia/nausea ใน trapdoor fracture = ผ่าตัดฉุกเฉิน!)",
+      "Indications for Surgery (Cutoffs): (1) Persistent diplopia ร่วมกับหลักฐาน mechanical entrapment (positive **forced duction test** หรือ CT พบ muscle entrapment), (2) Significant **enophthalmos > 2 mm**, (3) Large orbital floor defect **> 1 cm²** (หรือ > 50% ของพื้นเบ้าตา)",
+      "Complications ต้องเฝ้าระวัง: Retrobulbar hematoma (orbital compartment syndrome -> lateral canthotomy ฉุกเฉิน), Superior Orbital Fissure Syndrome (CN III, IV, VI, V1), และ Orbital Apex Syndrome (SOFS + CN II ตาบอด)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Facial trauma.pdf (Division of Plastic Surgery, BAH) p.48–50"
+  },
+  {
+    "id": "surg-zygomaticomaxillary-complex-zmc-tripod-fracture-ct",
+    "ward": "SURG",
+    "diagnosis": "Zygomaticomaxillary Complex (ZMC / Tripod) & Isolated Zygomatic Arch Fracture — Waters, Submentovertex ('Jug-Handle') & Axial CT",
+    "modality": "X-ray / CT",
+    "image": "/radiology/surg-zmc-tripod-axial-ct-displacement.webp",
+    "images": [
+      {
+        "view": "Waters & Submentovertex ('Jug-Handle') X-ray — ZMC Buttress & Zygomatic Arch",
+        "src": "/radiology/surg-zmc-tripod-waters-submentovertex-xray.webp"
+      },
+      {
+        "view": "Isolated Depressed Zygomatic Arch Fracture — SMV X-ray & Axial CT",
+        "src": "/radiology/surg-zygomatic-arch-smv-axial-ct.webp"
+      },
+      {
+        "view": "ZMC (Tripod / Tetrapod) Fracture — Axial CT Showing 4-Buttress Displacement",
+        "src": "/radiology/surg-zmc-tripod-axial-ct-displacement.webp"
+      }
+    ],
+    "findings": [
+      "ZMC (Tripod / Tetrapod) 4 Articulations: (1) Zygomaticofrontal (ZF) suture, (2) Infraorbital rim (zygomaticomaxillary), (3) Zygomaticosphenoid (lateral orbital wall — สำคัญที่สุดในการเช็ก alignment ระหว่างผ่าตัด), และ (4) Zygomatic arch (zygomaticotemporal)",
+      "Radiographic Views: **Waters view** ประเมิน infraorbital rim, lateral maxillary wall และ maxillary sinus haziness; **Submentovertex (SMV / Jug-handle view)** แสดงความโค้งและการยุบตัวของ zygomatic arch (M-shaped depression); **Axial + Coronal + 3D Facial CT** เป็นมาตรฐานในการวางแผนผ่าตัด",
+      "Clinical Hallmarks: โหนกแก้มยุบ (depressed malar eminence), คลำได้ step deformity ที่ infraorbital rim/ZF suture, subconjunctival hemorrhage แบบไม่เห็นขอบหลัง, ชาใต้ตา/ริมฝีปากบน (infraorbital nerve V2), **trismus / อ้าปากจำกัด** (zygomatic arch ยุบกด coronoid process ของขากรรไกรล่าง), และ **anti-mongoloid slant**",
+      "Surgical Indications (ORIF vs Gillies Elevation): Isolated zygomatic arch fracture ผ่าตัดเมื่อมี contour deformity หรือ **limited mouth opening (trismus)**; Displaced ZMC fracture ผ่าตัด ORIF เมื่อมี malar depression, diplopia/EOM restriction, enophthalmos, trismus หรือ step deformity ชัดเจน",
+      "Non-displaced ZMC / Arch Fracture: รักษาแบบประคับประคอง (soft diet, งดสั่งน้ำมูก, ติดตาม 6 สัปดาห์) และต้องประเมิน CT orbital floor ร่วมเสมอเพื่อไม่ให้พลาด blowout fracture ที่ซ่อนอยู่"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Facial trauma.pdf (Division of Plastic Surgery, BAH) p.51–61"
+  },
+  {
+    "id": "surg-maxillary-le-fort-fractures-classification-3dct",
+    "ward": "SURG",
+    "diagnosis": "Maxillary Midface Fractures (Le Fort I, II & III) — Classification Diagram, Facial X-ray & 3D Reconstructed CT",
+    "modality": "X-ray / CT",
+    "image": "/radiology/surg-lefort-complex-midface-3dct.webp",
+    "images": [
+      {
+        "view": "Le Fort II (Pyramidal) & Le Fort III (Craniofacial Dysjunction) Fracture Line Diagrams",
+        "src": "/radiology/surg-lefort-i-ii-iii-classification-diagram.webp"
+      },
+      {
+        "view": "Caldwell / Waters & Lateral Facial X-ray — Le Fort Midface Buttress Disruption",
+        "src": "/radiology/surg-lefort-caldwell-lateral-facial-xray.webp"
+      },
+      {
+        "view": "3D Reconstructed Facial CT — Le Fort I & Complex Panfacial Fracture Alignment",
+        "src": "/radiology/surg-lefort-complex-midface-3dct.webp"
+      }
+    ],
+    "findings": [
+      "ทุกประเภทของ Le Fort Fracture ต้องมีรอยแตกผ่าน **Pterygoid Plates** เสมอ (ประเมินชัดที่สุดบน Axial/Coronal CT) และมักเกิดร่วมกับภาวะฉุกเฉินทางเดินหายใจ (airway compromise) และเลือดออกรุนแรงจาก internal maxillary artery",
+      "Le Fort I (Horizontal / Guérin — 'Floating Palate'): รอยแตกแนวขวางเหนือรากฟันบนผ่าน piriform aperture, anterior/lateral maxillary walls และ pterygoid plates -> โยกฟันหน้าบนแล้วขยับเฉพาะ maxillopalatal arch (จมูกไม่ขยับ) + malocclusion",
+      "Le Fort II (Pyramidal): รอยแตกทรงพีระมิดผ่าน nasofrontal suture (nasal bridge), medial orbital wall, **infraorbital rim** (คลำได้ step deformity + V2 numbness), lateral maxillary wall และ pterygoid plates -> โยกฟันบนแล้วดั้งจมูกขยับตาม + raccoon eyes",
+      "Le Fort III (Transverse / Craniofacial Dysjunction — 'Floating Face'): รอยแตกแยกใบหน้าทั้งหมดออกจากฐานกะโหลก ผ่าน nasofrontal suture, medial/floor/lateral orbital walls (**ZF suture**), **zygomatic arch** และ pterygoid plates -> dish-face deformity, เสี่ยง CSF rhinorrhea สูง",
+      "Primary Survey & Management: คุม Airway (ระวัง C-spine injury พบร่วม ~10% ใน facial trauma; ห้ามใส่ NG tube ทางจมูกถ้าสงสัย skull base/Le Fort II–III -> ใช้ OG tube!), ห้ามเลือด (nasal packing / embolization), และผ่าตัด **MMF (maxillomandibular fixation) + ORIF miniplates** ตาม vertical & horizontal facial buttresses"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Facial trauma.pdf (Division of Plastic Surgery, BAH) p.70–79"
+  },
+  {
+    "id": "surg-mandible-fracture-panorex-pa-towne-ct",
+    "ward": "SURG",
+    "diagnosis": "Mandible Fractures (Condyle, Angle, Body & Symphysis) — Anatomical Zones, Panorex, PA/Towne X-ray & Axial CT",
+    "modality": "X-ray / CT",
+    "image": "/radiology/surg-mandible-fracture-panorex-lateral-xray.webp",
+    "images": [
+      {
+        "view": "Mandible Fracture Anatomical Zones & Muscle Pull Schematic",
+        "src": "/radiology/surg-mandible-fracture-zones-schematic.webp"
+      },
+      {
+        "view": "Panoramic (Panorex) & Lateral Oblique X-ray — Mandibular Angle & Parasymphysis Fractures",
+        "src": "/radiology/surg-mandible-fracture-panorex-lateral-xray.webp"
+      },
+      {
+        "view": "Panorex & Axial CT — Mandibular Symphysis/Condyle Ring Fracture Displacement",
+        "src": "/radiology/surg-mandible-fracture-panorex-axial-ct.webp"
+      }
+    ],
+    "findings": [
+      "Ring Bone Rule (> 50% หัก >= 2 ตำแหน่ง!): เพราะ mandible เป็นรูปวงแหวน (U-shaped ring) เมื่อพบรอยหัก 1 ตำแหน่ง (เช่น parasymphysis ขวา) ต้องมองหาตำแหน่งที่ 2 เสมอ (เช่น subcondylar หรือ angle ด้านตรงข้าม); ระวัง **bilateral parasymphyseal ('Flail mandible')** ทำให้ลิ้นตกอุดกั้นทางเดินหายใจ!",
+      "Recommended Radiographic Series: **Panoramic radiograph (Panorex)** เป็นฟิล์มคัดกรองที่ดีที่สุด (เห็นตั้งแต่ condyle ถึง symphysis) ร่วมกับ Mandible series (PA view, Lateral oblique, **Reverse Towne view** สำหรับดู condylar neck) และ **Facial CT** ในรายที่หักซับซ้อนหรือนอนราบไม่ได้",
+      "Clinical Hallmarks: **Malocclusion (อาการบ่งชี้หลักของผู้ป่วย)**, กดเจ็บ/ขยับผิดปกติ, **ecchymosis at floor of mouth** (pathognomonic ของ mandible fracture), คางเบี้ยวเข้าหาข้างที่หักเมื่ออ้าปาก (condylar fracture), และชาริมฝีปากล่าง/คาง (inferior alveolar / mental nerve V3)",
+      "Conservative vs Operative Management: Nondisplaced/minimal fracture ที่สบฟันปกติ (pretraumatic occlusion) -> รักษาแบบอนุรักษ์นิยม (soft/liquid diet 4–6 wk, oral hygiene, นัดติดตาม); Symphysis/Body/Angle ที่เคลื่อน -> MMF ± ORIF with miniplates/reconstruction plate",
+      "Absolute Indications for Open Reduction of Condylar Neck Fracture (Zide & Kent): (1) Displacement of condyle into middle cranial fossa, (2) Impossibility of obtaining adequate occlusion by closed reduction, (3) Lateral extracapsular displacement of condyle, (4) Invasion by foreign body (เช่น gunshot pellet in joint)"
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Plastic Sx/-Facial trauma.pdf (Division of Plastic Surgery, BAH) p.82–97"
   }
 ]

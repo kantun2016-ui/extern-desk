@@ -11173,5 +11173,476 @@
       "Double-Volume Exchange Transfusion Formula: **Volume = 2 × Blood Volume** (`Term 80 mL/kg`, `Preterm 90 mL/kg`; เช่น Term 3 kg = 480 mL); ผสม **PRC 2/3 + FFP 1/3** (target Hct 50–65%); **ABO incompatibility** -> ใช้ **Group O (low-titer) PRC + Group AB Plasma**; **Rh incompatibility** -> ใช้ **Group O, Rh-Negative PRC**"
     ],
     "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/NB/-Neonatal jaundice-68.pdf (Phattchara Thitamethee, MD — AAP 2022 Hyperbilirubinemia CPG) p.64, 68–73"
+  },
+  {
+    "id": "neonate-cpr-nrp-2021-mr-sopa-ett-uvc-uac-depth-cutoffs",
+    "ward": "NEONATE",
+    "modality": "Clinical Algorithm & Cutoffs (NRP / Neonatal Resuscitation)",
+    "diagnosis": "Neonatal Resuscitation (NRP): Golden Minute PPV, MR. SOPA Corrective Steps, Target Preductal SpO₂ & ETT/UVC/UAC Depth Cutoffs",
+    "image": "/radiology/neonate-nrp-2021-initial-steps-golden-minute-algorithm.webp",
+    "images": [
+      {
+        "view": "Neonatal CPR Golden Minute Algorithm — Warm/Dry/Stimulate, PPV (40–60/min, PIP 20–25, PEEP 5) & FiO₂ by GA",
+        "src": "/radiology/neonate-nrp-2021-initial-steps-golden-minute-algorithm.webp"
+      },
+      {
+        "view": "MR. SOPA Ventilation Corrective Steps (Mask, Reposition, Suction, Open Mouth, Pressure +5–10 cmH₂O max 40, Alternative Airway)",
+        "src": "/radiology/neonate-nrp-2021-mr-sopa-ventilation-corrective-steps.webp"
+      },
+      {
+        "view": "HR < 60/min Escalation — Intubate + 100% FiO₂ + 3:1 Chest Compression (90:30/min) & Low-Lying UVC (2–4 cm)",
+        "src": "/radiology/neonate-nrp-2021-chest-compression-epinephrine-algorithm.webp"
+      },
+      {
+        "view": "Target Preductal SpO₂ (1–10 min), IV/ETT Epinephrine Dosing, ETT Size/Depth (NTL + 1 cm) & UAC/UVC Depth Formulas",
+        "src": "/radiology/neonate-nrp-2021-target-spo2-ett-uvc-uac-depth-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Golden Minute (0–60 sec): Start PPV (40–60 breaths/min, PIP 20–25 cmH₂O, PEEP 5 cmH₂O) if apneic/gasping or HR < 100/min; initial FiO₂ 0.21 for GA ≥ 35 wk vs 0.21–0.30 for GA < 35 wk.",
+      "MR. SOPA Ventilation Check: Reassess HR after 15 sec PPV; if HR not rising and chest not moving, execute Mask → Reposition → Suction → Open mouth → Pressure (+5–10 cmH₂O increments, max 40 term / 30 preterm) → Alternative airway (ETT/LMA).",
+      "Chest Compressions & Epinephrine (HR < 60/min after 30 sec effective PPV via ETT/LMA): 3:1 ratio (90 compressions + 30 breaths/min) at 1/3 AP chest depth on 100% O₂; IV/IO Epinephrine (1:10,000) 0.2 mL/kg (0.02 mg/kg) + 3 mL NS flush (or ETT 1 mL/kg = 0.1 mg/kg).",
+      "Target Preductal SpO₂ Cutoffs: 1 min 60–65% → 2 min 65–70% → 3 min 70–75% → 4 min 75–80% → 5 min 80–85% → 10 min 85–95%.",
+      "Airway & Umbilical Line Depth Cutoffs: ETT size 2.5 (<1 kg / <28 wk), 3.0 (1–2 kg / 28–34 wk), 3.5 (>2 kg / >34 wk), depth = NTL + 1 cm; UAC = 3×BW(kg) + 9 cm; UVC = (UAC/2) + 1 cm (or emergency low UVC 2–4 cm)."
+    ],
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (Intensive Review in Pediatrics — Royal College of Pediatricians of Thailand / NRP)"
+  },
+  {
+    "id": "neonate-mechanical-ventilation-hfov-cxr-lung-inflation-niv-extubation",
+    "ward": "NEONATE",
+    "modality": "Chest X-Ray & Ventilator Waveforms (Conventional / HFOV / NIV)",
+    "diagnosis": "Neonatal Mechanical Ventilation & HFOV Lung Recruitment: Disease-Specific Settings, CXR Rib-Count MAP Titration & NIV Modes",
+    "image": "/radiology/neonate-hfov-adjusted-map-cxr-lung-inflation-rib-count.webp",
+    "images": [
+      {
+        "view": "Conventional Ventilation (VT / SIMV+PS / AC) Disease-Specific Initial Settings — RDS, MAS, CDH, BPD & PPHN",
+        "src": "/radiology/neonate-conventional-ventilation-settings-rds-mas-cdh-pphn.webp"
+      },
+      {
+        "view": "High-Frequency Oscillatory Ventilation (HFOV) Settings — Frequency (Hz), MAP, Amplitude (dP) & I:E by Disease",
+        "src": "/radiology/neonate-hfov-settings-hz-map-dp-by-disease-table.webp"
+      },
+      {
+        "view": "HFOV MAP Adjustment by Supine Chest X-Ray Posterior Rib Count (Target 8–9.5 Ribs) & FiO₂ Cutoffs",
+        "src": "/radiology/neonate-hfov-adjusted-map-cxr-lung-inflation-rib-count.webp"
+      },
+      {
+        "view": "Non-Invasive Ventilation (NIV) Pressure-Time Waveforms — HHHFNC, CPAP, BiPAP, NIPPV & nHFOV",
+        "src": "/radiology/neonate-non-invasive-ventilation-niv-waveforms-extubation-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Conventional Ventilation Targets (Goldsmith's Assisted Ventilation 7e): RDS (Rate 30–60, Vt 4–6 mL/kg, Ti 0.30–0.35 s, PEEP 5–8); MAS (Rate < 30, Vt 5–6, PEEP 4–7 to avoid air trapping); Lung Hypoplasia/CDH (Rate 40–60, Vt 4–5, PEEP 3–5).",
+      "HFOV Initial Settings: RDS (8–12 Hz, MAP 10–16 cmH₂O); MAS (6–8 Hz, target 9 ribs); CDH/Lung Hypoplasia (8–10 Hz, MAP 10–13); PPHN (10 Hz, MAP 13–17, dP 30–40); dP adjusted to visible chest-to-umbilicus wiggle (I:E 1:2).",
+      "CXR Optimal Lung Inflation Cutoff on HFOV: Target diaphragm at 8th–9.5th posterior ribs — < 7th rib increase MAP +20%; < 8th rib increase MAP +10%; 10th–11th rib decrease MAP -10%; > 11th rib (overdistension) decrease MAP -20%.",
+      "FiO₂-Guided MAP Titration: FiO₂ > 0.40 increase MAP by 1 cmH₂O steps until FiO₂ drops; FiO₂ 0.30–0.40 maintain or adjust by lung inflation; FiO₂ < 0.30 wean MAP by 1 cmH₂O until FiO₂ starts rising.",
+      "Non-Invasive Ventilation (NIV) Hierarchy: Primary RDS support favors nCPAP / n(s)IPPV / nHFOV over HHHFNC; HHHFNC is equivalent to nCPAP post-extubation and preferred when nasal trauma/septal injury occurs."
+    ],
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (Goldsmith's Assisted Ventilation of the Neonate 7e / Intensive Review in Pediatrics)"
+  },
+  {
+    "id": "neonate-apnea-of-prematurity-aop-tracing-caffeine-methylxanthine",
+    "ward": "NEONATE",
+    "modality": "Cardiorespiratory Tracing & Clinical Cutoffs (AOP)",
+    "diagnosis": "Apnea of Prematurity (AOP): Central vs Obstructive vs Mixed Polygraphic Tracing, Secondary Etiologies & Caffeine/Theophylline Cutoffs",
+    "image": "/radiology/neonate-aop-central-obstructive-mixed-tracing-hypoxic-rolloff.webp",
+    "images": [
+      {
+        "view": "Apnea of Prematurity (AOP) Diagnostic Cutoff (> 15–20 sec or SpO₂ < 80–85% / HR < 100 bpm) & Secondary Etiology Table",
+        "src": "/radiology/neonate-aop-apnea-of-prematurity-definition-etiology-table.webp"
+      },
+      {
+        "view": "Central vs Obstructive vs Mixed Apnea (ECG, Airflow & Chest Wall Movement Tracing) & Hypoxic Roll-Off Reflex Loop",
+        "src": "/radiology/neonate-aop-central-obstructive-mixed-tracing-hypoxic-rolloff.webp"
+      },
+      {
+        "view": "Methylxanthine Mechanism & Therapeutic Serum Level Cutoffs — Caffeine (5–25 mcg/mL) vs Aminophylline/Theophylline (6–12 mcg/mL)",
+        "src": "/radiology/neonate-aop-methylxanthine-caffeine-theophylline-serum-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Diagnostic Cutoff for Pathologic Apnea: Respiratory pause > 15–20 seconds, OR shorter pause accompanied by oxygen desaturation (SpO₂ < 80–85%), bradycardia (HR < 100 bpm), or pallor/cyanosis.",
+      "Polygraphic Waveform Differentiation: Central apnea = simultaneous cessation of airflow and chest/abdominal effort; Obstructive apnea = absent airflow despite continued chest wall movement; Mixed apnea (most common in preterms) = central pause followed by obstructed effort.",
+      "Exclude Secondary Causes First: Always rule out sepsis/meningitis/NEC, IVH/seizure, RDS/pneumothorax/airway obstruction, PDA/HF, hypoglycemia, hypocalcemia, hyponatremia, hypothermia/hyperthermia, and anemia.",
+      "Methylxanthine Drug Cutoffs: Caffeine citrate is first-line (wider therapeutic index 5–25 mcg/mL, toxic > 40–50 mcg/mL; CAP trial reduces BPD and improves neurodevelopmental outcome) vs Aminophylline/Theophylline (narrower therapeutic range 6–12 mcg/mL).",
+      "Escalation Ladder: Gentle tactile stimulation → nasal CPAP (3–5 cmH₂O) or HHHFNC (1–4 L/min) for mixed/obstructive episodes → Caffeine/methylxanthine for recurrent AOP."
+    ],
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (Nelson Pediatrics 2020 / Neofax / Intensive Review in Pediatrics)"
+  },
+  {
+    "id": "neonate-nec-bell-staging-vs-sip-spontaneous-intestinal-perforation",
+    "ward": "NEONATE",
+    "modality": "Clinical Staging & Differential Table (NEC vs SIP)",
+    "diagnosis": "Necrotizing Enterocolitis (Modified Bell Stage I–III) vs Spontaneous Intestinal Perforation (SIP) & Preterm Enteral Feeding Evidence",
+    "image": "/radiology/neonate-nec-bell-staging-vs-sepsis-feeding-intolerance-table.webp",
+    "images": [
+      {
+        "view": "Modified Bell Staging (Stage IA/IB, IIA/IIB, IIIA/IIIB) Differentiated from Clinical Sepsis & Feeding Intolerance",
+        "src": "/radiology/neonate-nec-bell-staging-vs-sepsis-feeding-intolerance-table.webp"
+      },
+      {
+        "view": "NEC vs Spontaneous Intestinal Perforation (SIP) — Age of Onset, Pneumatosis Intestinalis vs Isolated Pneumoperitoneum Table",
+        "src": "/radiology/neonate-nec-vs-sip-spontaneous-intestinal-perforation-table.webp"
+      },
+      {
+        "view": "Preterm Enteral Feeding Advancement & Gastric Residual Evidence for NEC Prevention (Cochrane Systematic Reviews)",
+        "src": "/radiology/neonate-preterm-enteral-feeding-advancement-nec-evidence.webp"
+      }
+    ],
+    "findings": [
+      "Modified Bell Staging Cutoffs: Stage I (Suspected — temperature instability, apnea/bradycardia, feeding intolerance, occult/gross heme stool; NPO + ATB 3 days); Stage II (Definite — pneumatosis intestinalis IIA, portal venous gas ± ascites/metabolic acidosis/thrombocytopenia IIB; NPO + ATB 7–14 days); Stage III (Advanced — shock/DIC IIIA, pneumoperitoneum IIIB; NPO + ATB 14 days + surgical intervention).",
+      "NEC vs Spontaneous Intestinal Perforation (SIP): SIP occurs predominantly in ELBW (< 1,000 g) during the first 1–2 weeks (associated with early postnatal steroids + indomethacin/ibuprofen), presenting with bluish discolored distended abdomen and isolated pneumoperitoneum WITHOUT pneumatosis intestinalis or portal venous gas.",
+      "Distinguishing Feeding Intolerance vs Sepsis vs NEC: Feeding intolerance presents with mild residuals/distension without systemic instability; clinical sepsis shares T-instability/apnea/bradycardia/lethargy but lacks pneumatosis intestinalis.",
+      "Evidence-Based Preterm Feeding (Cochrane): Standardized feeding regimens and Mother's Own Milk (MOM) reduce NEC; delaying enteral feeds > 4 days, advancing slowly (< 24 mL/kg/d) vs faster (> 24–40 mL/kg/d), or routine gastric residual checks do NOT reduce NEC and delay full enteral feeding by 3–4 days."
+    ],
+    "source_note": "Y4/PED/Material/PPHN AOP NEC.pdf (Gordon PV et al. J Perinatol / Cochrane / Intensive Review in Pediatrics)"
+  },
+  {
+    "id": "neonate-gbs-iap-acog-2019-los-empirical-antibiotic-regimens",
+    "ward": "NEONATE",
+    "modality": "Clinical Guideline & Algorithm (ACOG 2019 / Neonatal Sepsis 2568)",
+    "diagnosis": "Neonatal Sepsis Prevention & Therapy: ACOG 2019 GBS Intrapartum Prophylaxis (IAP > 4h) & Empirical EOS/LOS Antimicrobial Regimens",
+    "image": "/radiology/neonate-gbs-iap-acog-2019-indications-planned-cs-exemption.webp",
+    "images": [
+      {
+        "view": "ACOG 2019 GBS Guideline — Maternal Indications for Intrapartum Antibiotic Prophylaxis (IAP) & Planned C/S Exemption",
+        "src": "/radiology/neonate-gbs-iap-acog-2019-indications-planned-cs-exemption.webp"
+      },
+      {
+        "view": "ACOG 2019 Adequate GBS IAP (> 4 Hours Before Delivery) — Penicillin G / Ampicillin / Cefazolin / Clindamycin / Vancomycin",
+        "src": "/radiology/neonate-gbs-iap-acog-2019-adequate-4hr-regimen-allergy.webp"
+      },
+      {
+        "view": "Newborn Clinical Sepsis Workup & Antibiotic Duration Algorithm (Proven 10–14d, Meningitis 14–21d, Probable 7–10d, Unlikely Off 36–48h)",
+        "src": "/radiology/neonate-clinical-sepsis-workup-proven-probable-duration-algorithm.webp"
+      },
+      {
+        "view": "Empirical Antimicrobial Regimens for Early-Onset (< 7d) vs Community & Hospital-Acquired Late-Onset (≥ 7d) Neonatal Sepsis",
+        "src": "/radiology/neonate-eos-los-empirical-antimicrobial-regimens-table.webp"
+      }
+    ],
+    "findings": [
+      "ACOG 2019 GBS IAP Indications: Antenatal GBS colonization (screen at 36 0/7–37 6/7 wk), GBS bacteriuria in current pregnancy, prior infant with invasive GBS, positive intrapartum NAAT, or unknown GBS status with preterm labor < 37 wk, ROM ≥ 18 h, or maternal T ≥ 38.0°C; planned C/S before labor/ROM requires NO GBS IAP.",
+      "Adequate IAP Cutoff: IV Penicillin G (preferred), Ampicillin, or Cefazolin (low-risk penicillin allergy) administered ≥ 4 hours before delivery; high-risk anaphylaxis allergy uses Clindamycin (only if susceptibility confirmed) or weight-based Vancomycin.",
+      "Treatment Duration Algorithm: Full workup (hemoculture ≥ 1 mL, CBC at 6–12 h ± CRP, LP if symptomatic/positive H/C) → Proven sepsis 10–14 days; Neonatal meningitis 14–21 days; Probable sepsis (H/C negative) 7–10 days; Unlikely sepsis stop ATB at 36–48 hours.",
+      "Empirical EOS vs LOS Antimicrobial Selection: EOS (< 72 h–7 d) = Ampicillin + Gentamicin (switch Gentamicin to Cefotaxime if meningitis suspected); Community LOS = Ampicillin + Gentamicin (or 3rd-gen cephalosporin); Hospital/NICU LOS (CoNS/MRSA/Gram-neg risk) = Vancomycin + Gentamicin (or Cefepime/Cefotaxime if meningitis); Add Metronidazole or Clindamycin for NEC/intra-abdominal source."
+    ],
+    "source_note": "Y4/PED/LECTURE/NB/-Neonatal sepsis 2568.pdf (ACOG 2019 / AAP / Bhumibol Adulyadej Hospital Neonatology)"
+  },
+  {
+    "id": "obgyn-forceps-delivery-acog-classification-blade-application",
+    "ward": "OBGYN",
+    "modality": "Obstetric Procedure Anatomy & ACOG Classification",
+    "diagnosis": "Operative Vaginal Delivery (Forceps Delivery): Simpson Blade Anatomy, ACOG Station/Rotation Classification & 3-Point Safety Check",
+    "image": "/radiology/obgyn-forceps-acog-outlet-low-midpelvic-classification-table.webp",
+    "images": [
+      {
+        "view": "Simpson Forceps Anatomy — Fenestrated Blade, Cephalic/Pelvic Curve, Parallel Shanks, English Lock & Finger Guard",
+        "src": "/radiology/obgyn-forceps-simpson-fenestrated-blade-anatomy-diagram.webp"
+      },
+      {
+        "view": "ACOG Operative Vaginal Delivery Classification (Outlet / Low / Midforceps) & Mandatory Prerequisites Table",
+        "src": "/radiology/obgyn-forceps-acog-outlet-low-midpelvic-classification-table.webp"
+      },
+      {
+        "view": "Outlet Forceps Blade Application — Left Blade First (4–5 O'clock), Right Blade Second & Handle Locking",
+        "src": "/radiology/obgyn-forceps-left-right-blade-application-locking-diagram.webp"
+      },
+      {
+        "view": "Three-Point Correct Cephalic Application Check — Posterior Fontanel, Sagittal Suture & Fenestration Clearance",
+        "src": "/radiology/obgyn-forceps-three-point-correct-application-safety-check.webp"
+      }
+    ],
+    "findings": [
+      "ACOG Classification Cutoffs: Outlet forceps = scalp visible at introitus without separating labia, skull on pelvic floor, sagittal suture in AP/OA/OP with rotation ≤ 45°; Low forceps = leading skull point ≥ +2 cm station (subdivided into rotation ≤ 45° vs > 45°); Midforceps = station 0 to +2 cm.",
+      "Mandatory Prerequisites Before Application: Engaged vertex head, known exact fetal head position, completely dilated cervix, ruptured membranes, emptied maternal bladder, adequate analgesia (pudendal/regional), no suspected CPD, and willingness to abandon OVD.",
+      "Blade Application Sequence ('Left blade, Left hand, Left side of mother'): Lubricate blades, insert left blade first between fetal scalp and operator's index/middle fingers at 4–5 o'clock, then apply right blade and lock handles cleanly; check FHR immediately after locking (if handles fail to lock or FHR drops, withdraw and reapply).",
+      "Mandatory 3-Point Safety Check ('Position for Safety'): (1) Posterior fontanel lies 1 fingerbreadth above the plane of the shanks; (2) Sagittal suture is perpendicular and equidistant between both blades; (3) Fenestration of both blades admits no more than 1 fingertip."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/Ob_Procedure_Forceps_Delivery.pdf (Williams Obstetrics 26e / ACOG Practice Bulletin)"
+  },
+  {
+    "id": "obgyn-placental-umbilical-cord-anomalies-velamentous-succenturiate",
+    "ward": "OBGYN",
+    "modality": "Gross Pathology & Color Doppler Ultrasound (Placenta & Cord)",
+    "diagnosis": "Placental & Umbilical Cord Structural Anomalies: Schultze vs Duncan Separation, Succenturiate Lobe, SUA, True Knot & Velamentous Insertion",
+    "image": "/radiology/obgyn-umbilical-cord-marginal-furcate-velamentous-insertion.webp",
+    "images": [
+      {
+        "view": "Third Stage Placental Separation Mechanisms — Schultze (Central, 70%) vs Duncan (Marginal, 30%)",
+        "src": "/radiology/obgyn-placental-separation-schultze-vs-duncan-mechanism.webp"
+      },
+      {
+        "view": "Placental Structural Anomalies — Bilobed Placenta, Succenturiate Lobe (Retained Tissue / PPH Risk) & Placenta Membranacea",
+        "src": "/radiology/obgyn-placental-anomalies-bilobed-succenturiate-membranacea.webp"
+      },
+      {
+        "view": "Umbilical Cord Anomalies — Single Umbilical Artery (SUA), 4-Vessel Cord, True Knot & Color Doppler 'Hanging Noose' Sign",
+        "src": "/radiology/obgyn-umbilical-cord-sua-true-knot-hanging-noose-doppler.webp"
+      },
+      {
+        "view": "Abnormal Cord Insertions — Marginal (Battledore), Furcate & Velamentous Insertion (Unprotected Vessels / Vasa Previa Risk)",
+        "src": "/radiology/obgyn-umbilical-cord-marginal-furcate-velamentous-insertion.webp"
+      }
+    ],
+    "findings": [
+      "Normal Placenta & Cord Reference Cutoffs: Term placenta ~470 g (~1/6 fetal birth weight), diameter ~22 cm, thickness 2–4 cm; normal umbilical cord length 40–70 cm (short < 30 cm linked to anomalies/distress; long > 100 cm linked to nuchal cord/true knot) with 2 arteries + 1 vein.",
+      "Placental Separation Mechanisms: Schultze mechanism (70%) separates centrally first showing the glistening fetal amnion side; Duncan mechanism (30%) separates marginally showing the maternal cotyledon surface with earlier bleeding.",
+      "High-Risk Placental Variants: Succenturiate (accessory) lobe carries high risk of retained placental tissue, postpartum hemorrhage (PPH), and vasa previa — always inspect membranes for torn vessels running off the placental margin.",
+      "Umbilical Cord & Insertion Pathologies: Velamentous insertion (cord inserts into fetal membranes lacking Wharton's jelly) risks fatal fetal exsanguination (vasa previa) upon membrane rupture; True knot shows characteristic 3D/Color Doppler 'hanging noose' sign; Single Umbilical Artery (SUA) warrants targeted fetal renal/cardiac anomaly screening."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-2-3 Labor Stage.pdf (Williams Obstetrics 26e)"
+  },
+  {
+    "id": "obgyn-episiotomy-perineal-laceration-oasis-repair-rtcog-2024",
+    "ward": "OBGYN",
+    "modality": "Obstetric Surgical Anatomy & Repair Guide (Williams 26e / RTCOG 2024)",
+    "diagnosis": "Episiotomy, Pudendal Nerve Block & Perineal Laceration (OASIS 3rd/4th Degree) Repair: End-to-End vs Overlapping Technique (RTCOG 2024)",
+    "image": "/radiology/obgyn-oasis-3rd-degree-eas-overlapping-vs-end-to-end-rtcog-2024.webp",
+    "images": [
+      {
+        "view": "Episiotomy Types & Angle Cutoffs — Median (6 O'clock) vs Mediolateral (45–60° Off Midline) vs Lateral",
+        "src": "/radiology/obgyn-episiotomy-median-vs-mediolateral-45-60deg-anatomy.webp"
+      },
+      {
+        "view": "Transvaginal Pudendal Nerve Block Anatomy — Ischial Spine Landmark & Sacrospinous Ligament Injection",
+        "src": "/radiology/obgyn-pudendal-nerve-block-ischial-spine-sacrospinous-diagram.webp"
+      },
+      {
+        "view": "3rd-Degree Perineal Tear (OASIS) External Anal Sphincter (EAS) Repair — Overlapping (3c Complete Tear) vs End-to-End (RTCOG 2024)",
+        "src": "/radiology/obgyn-oasis-3rd-degree-eas-overlapping-vs-end-to-end-rtcog-2024.webp"
+      },
+      {
+        "view": "4th-Degree Perineal Tear Repair — Anal Mucosa Continuous/Interrupted Suture (PDS/Vicryl; Avoid Figure-of-Eight)",
+        "src": "/radiology/obgyn-oasis-4th-degree-anal-mucosa-repair-williams-26e.webp"
+      }
+    ],
+    "findings": [
+      "Episiotomy Cutoffs (Selective Only — NOT Routine): Mediolateral episiotomy starts at midline of posterior fourchette and deviates 45–60° off midline (lower OASIS risk than median 6 o'clock incision); indicated selectively for shoulder dystocia, OVD, breech, macrosomia, or fetal distress.",
+      "Pudendal Nerve Block Landmark: Palpate ischial spine transvaginally, advance needle via Iowa trumpet guide through the sacrospinous ligament (1 mL vaginal mucosa + 3 mL posterior to sacrospinous ligament; aspirate before injecting to avoid pudendal artery).",
+      "3rd-Degree OASIS Sphincter Repair (RTCOG 2024 OB 67-036): Always perform PR exam before AND after repair to confirm integrity and rule out sutures penetrating rectal lumen; repair IAS separately with continuous/interrupted PDS/Vicryl; repair EAS via end-to-end (3a/3b) or overlapping technique (preferred for full-thickness 3c tear).",
+      "4th-Degree Anal Mucosa Repair & Post-Op Care: Close anal mucosa with continuous or interrupted 3-0/4-0 PDS/Vicryl (NEVER figure-of-eight sutures — risk of tissue ischemia/rectovaginal fistula); give single-dose IV prophylactic antibiotic + stool softener + pelvic floor follow-up."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-2-3 Labor Stage.pdf (Williams Obstetrics 26e / RTCOG 2024 OB 67-036)"
+  },
+  {
+    "id": "obgyn-puerperium-postpartum-endometritis-urinary-retention-symphysis",
+    "ward": "OBGYN",
+    "modality": "Clinical Algorithm & Antimicrobial Table (Williams 26e)",
+    "diagnosis": "Puerperal Complications: Postpartum Urinary Retention (200 mL Cutoff), Symphysis Pubis Diastasis (> 1 cm) & Post-Cesarean Metritis Regimens",
+    "image": "/radiology/obgyn-postpartum-metritis-clindamycin-gentamicin-williams-table.webp",
+    "images": [
+      {
+        "view": "Postpartum Urinary Retention Management Algorithm — 4-Hour Voiding Trial & > 200 mL Post-Void Residual Catheter Cutoff",
+        "src": "/radiology/obgyn-postpartum-urinary-retention-200ml-catheter-algorithm.webp"
+      },
+      {
+        "view": "Postpartum Symphysis Pubis Separation (Diastasis) — Normal 0.4–0.5 cm vs Diagnostic Cutoff > 1 cm & Binder Care",
+        "src": "/radiology/obgyn-postpartum-symphysis-pubis-diastasis-1cm-cutoff.webp"
+      },
+      {
+        "view": "Antimicrobial Regimens for Postpartum Pelvic Infection / Metritis Following Cesarean Delivery (Williams Table 37-2)",
+        "src": "/radiology/obgyn-postpartum-metritis-clindamycin-gentamicin-williams-table.webp"
+      }
+    ],
+    "findings": [
+      "Postpartum Urinary Retention Cutoffs: If unable to void within 4 hours after delivery, examine for perineal/genital hematoma and place indwelling Foley catheter for ≥ 24 hours; after removal, if unable to void within 4 hours OR post-void residual > 200 mL, re-catheterize for another 24 hours (< 200 mL remove and monitor).",
+      "Symphysis Pubis Diastasis Cutoff: Normal pubic symphysis width is 0.4–0.5 cm; separation > 1 cm on pelvic X-ray confirms diastasis causing suprapubic pain and waddling/inability to ambulate — treat conservatively with lateral decubitus rest, analgesia, and pelvic binder.",
+      "Postpartum Metritis Gold-Standard Regimen (Williams Table 37-2): IV Clindamycin + Gentamicin (90–97% clinical cure; once-daily gentamicin acceptable); add Ampicillin for sepsis syndrome or suspected Enterococcus; substitute Aztreonam for Gentamicin in renal insufficiency.",
+      "Refractory Puerperal Fever (> 48–72 h on IV ATB): Evaluate for parametrial phlegmon, pelvic/incisional abscess, infected hematoma, septic pelvic thrombophlebitis, or mastitis/breast abscess (suspect abscess if no defervescence within 48–72 h of Dicloxacillin)."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/OB/-หลังคลอด.pdf (Williams Obstetrics 26e — The Puerperium & Puerperal Infection)"
+  },
+  {
+    "id": "med-pah-esc-2022-risk-stratification-vasoreactivity-treatment-algorithm",
+    "ward": "MED",
+    "modality": "Echocardiography & Clinical Guideline (2022 ESC/ERS PH)",
+    "diagnosis": "Pulmonary Arterial Hypertension (2022 ESC/ERS): Echo TRV Probability Cutoffs, Diagnostic Algorithm, 3-Strata Risk Table & Therapy",
+    "image": "/radiology/med-ph-esc-2022-echo-probability-trv-cutoffs-algorithm.webp",
+    "images": [
+      {
+        "view": "2022 ESC/ERS Echocardiographic Probability of PH Algorithm — Peak TRV Cutoffs (≤ 2.8 / 2.9–3.4 / > 3.4 m/s)",
+        "src": "/radiology/med-ph-esc-2022-echo-probability-trv-cutoffs-algorithm.webp"
+      },
+      {
+        "view": "2022 ESC/ERS Diagnostic Algorithm for Unexplained Exertional Dyspnea & Suspected PH (Fast-Track PH Centre Referral)",
+        "src": "/radiology/med-ph-esc-2022-unexplained-dyspnea-diagnostic-algorithm.webp"
+      },
+      {
+        "view": "2022 ESC/ERS Comprehensive 3-Strata PAH Risk Assessment Table — Low (< 5%), Intermediate (5–20%) & High (> 20%) 1-Year Mortality",
+        "src": "/radiology/med-pah-esc-2022-three-strata-risk-assessment-cutoffs-table.webp"
+      },
+      {
+        "view": "2022 ESC/ERS Evidence-Based PAH Treatment Algorithm — Initial Dual ERA+PDE5i vs Triple Therapy + 4-Strata Follow-Up",
+        "src": "/radiology/med-pah-esc-2022-evidence-based-treatment-algorithm.webp"
+      }
+    ],
+    "findings": [
+      "Echocardiographic Probability Cutoffs (2022 ESC/ERS Fig 5): Peak TRV ≤ 2.8 m/s without other echo PH signs = Low probability; TRV ≤ 2.8 m/s WITH echo signs OR TRV 2.9–3.4 m/s without signs = Intermediate; TRV 2.9–3.4 m/s WITH signs OR TRV > 3.4 m/s = High probability → proceed to RHC (Class I).",
+      "Hemodynamic RHC Diagnostic Cutoffs (2022 Revised): PH = mPAP > 20 mmHg; Pre-capillary PH (PAH/Group 1, 3, 4) = mPAP > 20 mmHg + PAWP ≤ 15 mmHg + PVR > 2 WU; Isolated post-capillary PH (Group 2) = mPAP > 20 + PAWP > 15 + PVR ≤ 2 WU.",
+      "3-Strata Baseline Risk Assessment Cutoffs (Table 16): Low risk (< 5% 1-yr mortality): WHO-FC I–II, 6MWD > 440 m, BNP < 50 / NT-proBNP < 300 ng/L, RA area < 18 cm², TAPSE/sPAP > 0.32 mm/mmHg, RAP < 8 mmHg, CI ≥ 2.5, SvO₂ > 65%; High risk (> 20%): WHO-FC IV, 6MWD < 165 m, BNP > 800 / NT-proBNP > 1,100, TAPSE/sPAP < 0.19, RAP > 14, CI < 2.0, SvO₂ < 60%.",
+      "Initial PAH Treatment Pathway (Non-Vasoreactive, Fig 9): No cardiopulmonary comorbidities → Low/Intermediate risk gets Initial Dual Oral ERA + PDE5i (Class I), High risk gets Initial ERA + PDE5i + IV/SC Prostacyclin (Class IIa); With cardiopulmonary comorbidities → Initial Oral Monotherapy (PDE5i or ERA, Class IIa)."
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/2022 ESC PHT.pdf (2022 ESC/ERS Guidelines for Pulmonary Hypertension, Eur Heart J 2022;43:3618–3731)"
+  },
+  {
+    "id": "med-acute-ischemic-stroke-2025-wakeup-mri-tenecteplase-dawn-defuse3",
+    "ward": "MED",
+    "modality": "Brain MRI (DWI/FLAIR) & CT Perfusion Cutoffs (Stroke Update 2025)",
+    "diagnosis": "Acute Ischemic Stroke Reperfusion Update (Thai CPG 2566 / ESO): WAKE-UP DWI-FLAIR Mismatch, Tenecteplase 0.25 mg/kg & DEFUSE-3/DAWN 6–24h CTP",
+    "image": "/radiology/med-stroke-wakeup-trial-dwi-positive-flair-negative-mri-mismatch.webp",
+    "images": [
+      {
+        "view": "Thai CPG Stroke 2566 — Wake-Up Stroke (< 4.5h Recognition) & Extended 4.5–9h Perfusion Thrombolysis Cutoffs (EXTEND)",
+        "src": "/radiology/med-stroke-thai-cpg-2566-wakeup-extend-perfusion-cutoffs.webp"
+      },
+      {
+        "view": "WAKE-UP Trial Brain MRI — DWI-Positive / FLAIR-Negative Mismatch Identifying Onset < 4.5 Hours",
+        "src": "/radiology/med-stroke-wakeup-trial-dwi-positive-flair-negative-mri-mismatch.webp"
+      },
+      {
+        "view": "ESO Expedited Recommendation on Tenecteplase (TNK 0.25 mg/kg Single Bolus vs Alteplase 0.9 mg/kg) in AIS & LVO",
+        "src": "/radiology/med-stroke-eso-2023-tenecteplase-025mgkg-lvo-recommendations.webp"
+      },
+      {
+        "view": "DEFUSE-3 & DAWN Extended-Window (6–24h) Mechanical Thrombectomy CT Perfusion Core/Penumbra Cutoffs (NNT ~3–5)",
+        "src": "/radiology/med-stroke-defuse3-dawn-6-24hr-ctp-core-penumbra-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "WAKE-UP Trial MRI DWI-FLAIR Mismatch (Unknown Onset / Wake-Up Stroke): Hyperintense acute infarct on DWI with NO corresponding hyperintensity on FLAIR predicts stroke onset < 4.5 hours → eligible for IV thrombolysis (Thai CPG 2566 Class IIa, B; 90-day good outcome OR 1.61).",
+      "EXTEND Trial 4.5–9 Hour IV Thrombolysis CT/MRI Perfusion Cutoffs: Infarct core volume < 70 mL (rCBF < 30% on CTP or ADC < 620 μm²/s on MRI), mismatch ratio (Tmax > 6 sec / core) > 1.2, and absolute mismatch volume > 10 mL.",
+      "Tenecteplase (TNK) 0.25 mg/kg Single IV Bolus (Thai CPG 2566 / ESO 2023): Safe and effective alternative to Alteplase 0.9 mg/kg within 4.5 h, and RECOMMENDED over Alteplase in Large Vessel Occlusion (LVO) before thrombectomy (EXTEND-IA TNK higher early reperfusion 22% vs 10% and lower mortality).",
+      "DEFUSE-3 / DAWN Tissue-Based Thrombectomy (6–24 Hours): ICA or M1 occlusion with salvageable penumbra — DEFUSE-3 CTP cutoffs: Ischemic core < 70 mL, mismatch ratio > 1.8, and penumbra volume ≥ 15 mL (NNT 3–5 for 90-day functional independence mRS 0–2)."
+    ],
+    "source_note": "Y4/MED/ELECTIVE MED CHEST/stroke update 2025 อ.ธัญลักษณ์.pdf (Thai CPG Stroke 2566 / ESO 2023 / WAKE-UP / EXTEND / DEFUSE-3)"
+  },
+  {
+    "id": "med-cholangiocarcinoma-hepatic-metastasis-target-sign-us-ct",
+    "ward": "MED",
+    "modality": "Liver Ultrasound & Multiphase Contrast CT",
+    "diagnosis": "Intrahepatic Cholangiocarcinoma (CCA) & Hepatic Metastases: Delayed Centripetal Enhancement, Capsular Retraction CT & Target Sign US",
+    "image": "/radiology/med-cca-cholangiocarcinoma-delayed-centripetal-ct-bile-duct.webp",
+    "images": [
+      {
+        "view": "Intrahepatic Cholangiocarcinoma (CCA) Multiphase CT — Hypoattenuated Mass, Peripheral Enhancement, Bile Duct Dilatation & Delayed Centripetal Fill",
+        "src": "/radiology/med-cca-cholangiocarcinoma-delayed-centripetal-ct-bile-duct.webp"
+      },
+      {
+        "view": "Intrahepatic CCA Multiphase CT — Classic Overlying Hepatic Subcapsular Retraction Due to Dense Fibrous Stroma",
+        "src": "/radiology/med-cca-cholangiocarcinoma-fibrous-subcapsular-retraction-ct.webp"
+      },
+      {
+        "view": "Hepatic Metastases Liver Ultrasound — Multiple Varying-Size Hypoechoic (Lung/Breast/Pancreas/Lymphoma) vs Hyperechoic (CRC/RCC/NET) Lesions",
+        "src": "/radiology/med-hepatic-metastasis-hypoechoic-vs-hyperechoic-ultrasound.webp"
+      },
+      {
+        "view": "Hepatic Metastasis Liver Ultrasound — Classic 'Target' or 'Bull's-Eye' Sign (Echogenic Center with Surrounding Hypoechoic Halo)",
+        "src": "/radiology/med-hepatic-metastasis-target-bulls-eye-sign-ultrasound.webp"
+      }
+    ],
+    "findings": [
+      "Intrahepatic Cholangiocarcinoma (CCA) CT Triad: Hypoattenuated liver mass with mild peripheral rim enhancement in arterial phase, progressive delayed centripetal enhancement (retaining contrast in fibrous stroma — opposite of HCC arterial hyperenhancement + portal washout), and upstream intrahepatic bile duct dilatation.",
+      "Pathognomonic CCA Fibrous Sign: Dense desmoplastic fibrous stroma causes focal retraction of the overlying liver capsule ('subcapsular retraction'), a key differentiating feature from HCC.",
+      "Hepatic Metastases Ultrasound Patterns: Multiple lesions of varying sizes; Hypoechoic metastases classically arise from lung/breast/pancreatic adenocarcinoma, lymphoma, or sarcoma; Hyperechoic metastases arise from colorectal cancer, RCC, or neuroendocrine/carcinoid tumors.",
+      "Target / Bull's-Eye Sign on Liver US: Echogenic or isoechoic tumor core surrounded by a peripheral hypoechoic halo (viable proliferating tumor rim or compressed parenchyma) — highly suggestive of hepatic metastasis (especially GI/colon primary)."
+    ],
+    "source_note": "Y4/MED/SUB ROUND/Subspecialty Round Liver cancer 3.pdf (MDCU Subspecialty Round — Focal Liver Lesions)"
+  },
+  {
+    "id": "ped-coma-brainstem-localization-pupils-respiratory-cerebral-edema-ct",
+    "ward": "PED",
+    "modality": "Brain CT, Fundoscopy & Neurologic Localization Diagrams",
+    "diagnosis": "Pediatric Coma & Increased ICP: Papilledema Fundus, Brainstem Pupillary/Respiratory Localization & Vasogenic vs Cytotoxic Cerebral Edema CT",
+    "image": "/radiology/ped-cerebral-edema-vasogenic-brain-ct-white-matter-fingers.webp",
+    "images": [
+      {
+        "view": "Optic Fundi Comparison — Normal Sharp Optic Disc vs Papilledema (Blurred Disc Margin) vs Retinal Hemorrhage (NAT / Elevated ICP)",
+        "src": "/radiology/ped-coma-optic-fundi-normal-papilledema-retinal-hemorrhage.webp"
+      },
+      {
+        "view": "Brainstem Pupillary Localization Pathways — Diencephalic (Small Reactive), Midbrain (Mid-Fixed), CN III (Dilated Fixed) & Pontine (Pinpoint)",
+        "src": "/radiology/ped-coma-brainstem-pupillary-pathways-localization-diagram.webp"
+      },
+      {
+        "view": "Five Abnormal Respiratory Patterns in Coma — Cheyne-Stokes, Central Neurogenic Hyperventilation, Apneustic, Cluster & Ataxic Breathing",
+        "src": "/radiology/ped-coma-five-abnormal-respiratory-patterns-localization.webp"
+      },
+      {
+        "view": "Vasogenic Cerebral Edema (Brain CT) — Finger-Like White Matter Hypodensity Sparing Cortex (Tumor / Abscess — Steroid Responsive)",
+        "src": "/radiology/ped-cerebral-edema-vasogenic-brain-ct-white-matter-fingers.webp"
+      },
+      {
+        "view": "Cytotoxic Cerebral Edema (Brain CT) — Diffuse Loss of Gray-White Differentiation, Effaced Sulci & 'White Cerebellum' Sign (Hypoxia / Ischemia)",
+        "src": "/radiology/ped-cerebral-edema-cytotoxic-brain-ct-loss-gray-white-diff.webp"
+      }
+    ],
+    "findings": [
+      "Normal ICP & Treatment Thresholds: Normal ICP is 10–15 mmHg (8–20 cmH₂O); ICP > 20 mmHg defines intracranial hypertension; maintain CPP > 40–50 mmHg in children, PaCO₂ 35–40 mmHg, head elevation 15–30° midline, and euvolemia/normonatremia.",
+      "Pupillary Localization Cutoffs: Diencephalon = small (1–3 mm) reactive; Midbrain = midposition (4–5 mm) fixed; Tectum = dilated fixed; Uncal CN III compression = unilateral dilated fixed pupil; Pons = bilateral pinpoint (< 1–2 mm) pupils.",
+      "Rostrocaudal Respiratory Pattern Localization: Cheyne-Stokes (bilateral hemisphere/diencephalon) → Central neurogenic hyperventilation (midbrain/upper pons) → Apneustic (mid/lower pons) → Cluster (lower pons/upper medulla) → Ataxic/gasping (medullary reticular formation — impending arrest).",
+      "Vasogenic vs Cytotoxic Cerebral Edema on Brain CT: Vasogenic edema (capillary BBB breakdown in tumor/abscess) tracks selectively along white matter ('finger-like' hypodensity sparing gray cortex, responds to Dexamethasone); Cytotoxic edema (Na⁺/K⁺-ATPase failure in hypoxia/ischemia/stroke) obliterates gray-white differentiation with effaced sulci and 'white cerebellum' sign (treat with hyperosmolar therapy 3% NaCl/Mannitol, NOT steroids)."
+    ],
+    "source_note": "Y4/PED/LECTURE/NEURO/-coma and increase ICP นสพ.pdf (MDCU Pediatric Neurology)"
+  },
+  {
+    "id": "ped-all-aml-thai-pog-2566-risk-stratification-tls-cairo-bishop",
+    "ward": "PED",
+    "modality": "Clinical Protocol & Diagnostic Cutoffs (ThaiPOG 2566 / Cairo-Bishop)",
+    "diagnosis": "Pediatric Acute Leukemia (ThaiPOG 2566): ALL & AML Risk Stratification (MRD/Cytogenetics) & Tumor Lysis Syndrome (Cairo-Bishop Cutoffs)",
+    "image": "/radiology/ped-tumor-lysis-syndrome-cairo-bishop-lab-clinical-cutoffs.webp",
+    "images": [
+      {
+        "view": "ThaiPOG 2566 National Protocol — Pediatric ALL Risk Stratification (Standard / High / Very High Risk & Day 29 MRD Cutoffs)",
+        "src": "/radiology/ped-all-thaipog-2566-risk-stratification-sr-hr-vhr-mrd-cutoffs.webp"
+      },
+      {
+        "view": "ThaiPOG 2566 National Protocol — Pediatric AML Risk Stratification (Low Risk inv(16)/t(8;21) vs High Risk FLT3-ITD > 0.4)",
+        "src": "/radiology/ped-aml-thaipog-2566-risk-stratification-inv16-flt3-itd-cutoffs.webp"
+      },
+      {
+        "view": "Tumor Lysis Syndrome (TLS) Cairo-Bishop Laboratory (≥ 2 Criteria) & Clinical (≥ 1 Criterion) Diagnostic Cutoffs & Hyperleukocytosis",
+        "src": "/radiology/ped-tumor-lysis-syndrome-cairo-bishop-lab-clinical-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "ThaiPOG 2566 ALL Risk Cutoffs: Standard Risk (SR) = Pre-B ALL, age 1–9 yr, initial WBC < 50,000/μL, Day 29 BM MRD < 0.01%, no unfavorable genetics; High Risk (HR) = T-ALL OR Pre-B with age 10–13 yr or WBC ≥ 50,000/μL or testicular disease or Day 29 MRD ≥ 0.01% with favorable t(12;21)/trisomy 4,10; Very High Risk (VHR) = age ≥ 14 yr, CNS-3, induction failure (M2/M3 at D29), Ph+ t(9;22), MLL rearrangement, hypodiploidy (< 44 chr), or iAMP21.",
+      "ThaiPOG 2566 AML Risk Cutoffs: Low Risk (LR) = inv(16) or t(8;21) with MRD < 0.1% (or M1 marrow < 5% blasts) post-induction I; High Risk (HR) = FLT3-ITD allelic ratio > 0.4, monosomy 5/7, -5q, MLL rearrangement, or post-induction I MRD ≥ 0.1% / M2-M3 marrow.",
+      "Cairo-Bishop Laboratory TLS Cutoffs (≥ 2 criteria within 3 d before to 7 d after chemo): Uric acid ≥ 8 mg/dL (or +25%), Potassium ≥ 6.0 mmol/L (or +25%), Phosphorus ≥ 6.5 mg/dL in children (≥ 4.5 mg/dL in adults, or +25%), Calcium ≤ 7.0 mg/dL (or -25%).",
+      "Clinical TLS & Hyperleukocytosis Emergencies: Lab TLS + ≥ 1 clinical criterion (Creatinine > 1.5× ULN, cardiac arrhythmia/sudden death, or seizure); WBC > 100,000/μL signals hyperleukocytosis/hyperviscosity risk — avoid PRBC transfusion until WBC cytoreduced unless life-threatening anemia."
+    ],
+    "source_note": "Y4/PED/LECTURE/HEMATO/-Hand out 681103 LEUKEMIA.pdf (ThaiPOG 2566 National Protocol / Cairo-Bishop TLS)"
+  },
+  {
+    "id": "surg-oral-cavity-scc-neck-node-levels-tnm-salivary-gland-tumors",
+    "ward": "SURG",
+    "modality": "Surgical Oncology Anatomy & TNM Staging (Head & Neck)",
+    "diagnosis": "Head & Neck Surgical Oncology: Cervical Lymph Node Levels I–V Drainage Map, Oral Cavity SCC TNM Cutoffs & Parotid/Facial Nerve Anatomy",
+    "image": "/radiology/surg-head-neck-lymph-node-levels-i-v-anatomy-drainage-map.webp",
+    "images": [
+      {
+        "view": "Cervical Lymph Node Levels I–V Anatomical Plate & Primary Oral/Pharyngeal Drainage Map (Strong & Spiro)",
+        "src": "/radiology/surg-head-neck-lymph-node-levels-i-v-anatomy-drainage-map.webp"
+      },
+      {
+        "view": "Oral Cavity & Lip Squamous Cell Carcinoma TNM Primary Tumor (T1–T4b) Size & Invasion Cutoffs",
+        "src": "/radiology/surg-oral-cavity-scc-tnm-t1-t4b-staging-cutoffs.webp"
+      },
+      {
+        "view": "Parotid Gland & Facial Nerve (CN VII) Surgical Anatomy — Pleomorphic Adenoma (Most Common Benign Salivary Tumor)",
+        "src": "/radiology/surg-salivary-gland-parotid-facial-nerve-pleomorphic-adenoma.webp"
+      },
+      {
+        "view": "Parotidectomy Surgical Principles — Facial Nerve Preservation vs Sacrifice (Direct Invasion) & Adjuvant RT (5,000–6,000 cGy)",
+        "src": "/radiology/surg-salivary-gland-parotidectomy-facial-nerve-anatomy-rt.webp"
+      }
+    ],
+    "findings": [
+      "Cervical Lymph Node Drainage Levels (Strong & Spiro): Level I (submental/submandibular) drains lip, floor of mouth, anterior oral tongue & buccal mucosa; Level II (upper jugular) drains tongue, tonsil, retromolar trigone & posterior gingiva; Levels III–IV (mid/lower jugular) & Level V (posterior triangle — rarely first-echelon in oral SCC).",
+      "Oral Cavity SCC T-Stage Size Cutoffs: T1 ≤ 2 cm; T2 > 2 cm to ≤ 4 cm; T3 > 4 cm; T4a (moderately advanced resectable) invades cortical bone, deep extrinsic tongue muscles, maxillary sinus, or facial skin; T4b (very advanced unresectable) invades masticator space, pterygoid plates, skull base, or encases ICA.",
+      "Indications for Neck Dissection & Post-Op RT: Perform neck dissection for clinically N+ nodes or elective dissection in large T3–T4 primary tumors; give adjuvant RT (5,000–6,000 cGy) for large primary, close/positive margins, or extensive nodal metastasis/extracapsular spread.",
+      "Salivary Gland Tumors & Parotidectomy: Pleomorphic adenoma is the most common benign tumor (superficial parotidectomy preserving CN VII — NEVER enucleate due to pseudocapsule recurrence); Mucoepidermoid carcinoma is the most common malignant major salivary tumor (total parotidectomy + post-op RT; sacrifice CN VII ONLY if directly invaded)."
+    ],
+    "source_note": "Y4/SURGERY/Lecture/Plastic Sx/-HEAD AND NECK TUMOR.pdf (Bhumibol Adulyadej Hospital Plastic & Reconstructive Surgery)"
   }
 ]

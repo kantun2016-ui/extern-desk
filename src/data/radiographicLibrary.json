@@ -11644,5 +11644,392 @@
       "Salivary Gland Tumors & Parotidectomy: Pleomorphic adenoma is the most common benign tumor (superficial parotidectomy preserving CN VII — NEVER enucleate due to pseudocapsule recurrence); Mucoepidermoid carcinoma is the most common malignant major salivary tumor (total parotidectomy + post-op RT; sacrifice CN VII ONLY if directly invaded)."
     ],
     "source_note": "Y4/SURGERY/Lecture/Plastic Sx/-HEAD AND NECK TUMOR.pdf (Bhumibol Adulyadej Hospital Plastic & Reconstructive Surgery)"
+  },
+  {
+    "id": "ortho-pediatric-hip-scfe-perthes-lcpd-ddh-hilgenreiner-xray",
+    "ward": "ORTHO",
+    "modality": "Pelvic X-Ray & Infant Hip Ultrasound (Pediatric Orthopedics)",
+    "diagnosis": "Pediatric Hip Disorders (SCFE, Legg-Calvé-Perthes & DDH): Pelvic AP/Frog-Leg X-Ray, Hilgenreiner/Perkin Lines & Graf Ultrasound",
+    "image": "/radiology/ortho-ped-hip-scfe-vs-legg-calve-perthes-lcpd-pelvic-xray.webp",
+    "images": [
+      {
+        "view": "Childhood Hip Pain Diagnostic Algorithm — Acute/Chronic SCFE vs LCPD vs Septic Arthritis / Transient Synovitis",
+        "src": "/radiology/ortho-ped-hip-pain-childhood-scfe-lcpd-septic-algorithm.webp"
+      },
+      {
+        "view": "Pelvic AP X-Ray Comparison — Slipped Capital Femoral Epiphysis (SCFE, Posteroinferior Slip) vs Legg-Calvé-Perthes Disease (LCPD, Pediatric AVN)",
+        "src": "/radiology/ortho-ped-hip-scfe-vs-legg-calve-perthes-lcpd-pelvic-xray.webp"
+      },
+      {
+        "view": "DDH Pelvic AP Radiograph (> 4–6 mo Ossific Nucleus) — Hilgenreiner, Perkin, Shenton Lines & Acetabular Index (> 30° Abnormal)",
+        "src": "/radiology/ortho-ped-ddh-pelvic-xray-hilgenreiner-perkin-shenton-lines.webp"
+      },
+      {
+        "view": "DDH Infant Hip Ultrasound (Preferred at 4–6 wk Before Ossification) — Transverse & Coronal Dynamic Views (Graf Alpha Angle ≥ 60° Normal)",
+        "src": "/radiology/ortho-ped-ddh-infant-hip-ultrasound-graf-alpha-beta-angle.webp"
+      }
+    ],
+    "findings": [
+      "Required Radiographic Views: Order BOTH Hips AP + Frog-Leg Lateral (use Cross-Table Lateral instead of frog-leg in unstable acute SCFE to avoid displacing the physis); in infants < 4–6 months (before femoral head ossific nucleus appears), Hip Ultrasound is the modality of choice for DDH.",
+      "Slipped Capital Femoral Epiphysis (SCFE — Obese Adolescent 10–16 yr): Klein's line drawn along superior femoral neck fails to intersect lateral femoral epiphysis (Trethowan sign) with widened physis ('ice cream falling off the cone'); surgical urgency — in-situ single cannulated screw pinning (Loder unstable SCFE carries high AVN risk).",
+      "Legg-Calvé-Perthes Disease (LCPD — Ages 4–8 yr): Idiopathic femoral head AVN showing crescent sign (subchondral lucency), dense sclerotic/flattened epiphysis, fragmentation, and reossification (Herring Lateral Pillar A/B/C; surgical containment osteotomy considered if age > 8 yr or Lateral Pillar B/B-C border).",
+      "DDH Radiographic & Ultrasound Cutoffs: On AP pelvis (> 4–6 mo), ossific nucleus must sit in the inferomedial quadrant of Hilgenreiner (horizontal through triradiate cartilages) and Perkin (vertical from lateral acetabular edge) lines with unbroken Shenton arc and Acetabular Index < 30° (newborn) / < 25° (1 yr); on Graf US (< 4–6 mo), alpha angle ≥ 60° is normal (Type I), < 60° indicates dysplasia/subluxation/dislocation → Pavlik harness (< 6 mo)."
+    ],
+    "source_note": "Y5/Orthopedics CU/03 Approach to back pain, hip pain.pdf & 5. Ped/Childern's Fracture and Orthopaedics.pdf (MDCU Orthopedics)"
+  },
+  {
+    "id": "ortho-shoulder-instability-bankart-hill-sachs-ct-axillary-views",
+    "ward": "ORTHO",
+    "modality": "Shoulder Trauma Series (AP / Y / Axillary) & CT Arthrogram",
+    "diagnosis": "Anterior Shoulder Instability: Bankart Labral Tear, Hill-Sachs Impaction CT Arthrogram, Trauma Series & Post-Reduction Sling Cutoffs",
+    "image": "/radiology/ortho-shoulder-bankart-labral-tear-hill-sachs-ct-arthrogram.webp",
+    "images": [
+      {
+        "view": "Anterior Shoulder Instability Pathology — Anteroinferior Bankart Labral Tear Diagram & Posterolateral Hill-Sachs Humeral Impaction Axial CT",
+        "src": "/radiology/ortho-shoulder-bankart-labral-tear-hill-sachs-ct-arthrogram.webp"
+      },
+      {
+        "view": "Anterior Shoulder Dislocation — True AP & Transscapular Y-View Confirming Humeral Head Anterior to Glenoid",
+        "src": "/radiology/ortho-shoulder-anterior-dislocation-ap-transscapular-y-xray.webp"
+      },
+      {
+        "view": "Axillary Lateral Shoulder Radiograph — Direct Assessment of Anterior vs Posterior Glenohumeral Articulation & Glenoid Rim",
+        "src": "/radiology/ortho-shoulder-axillary-lateral-view-glenoid-humeral-xray.webp"
+      },
+      {
+        "view": "Post-Reduction Immobilization Age Cutoffs — 3 Weeks Sling (< 30 yr) vs 1 Week (> 30 yr Stiffness Risk) & Avoid Abduction/External Rotation",
+        "src": "/radiology/ortho-shoulder-dislocation-post-reduction-sling-age-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Mandatory Shoulder Trauma Radiograph Series: True AP (Grashey) + Transscapular Y-View + Axillary Lateral (or Velpeau view if unable to abduct) BOTH pre- and post-reduction to confirm concentric reduction and detect bony Bankart/greater tuberosity fractures.",
+      "Bankart & Hill-Sachs Lesions: Bankart lesion = anteroinferior glenoid labral tear (± bony rim avulsion); Hill-Sachs lesion = posterolateral humeral head compression defect from impacting the anterior glenoid rim — both drive recurrent instability.",
+      "Surgical Indications (Arthroscopic Bankart Repair / Latarjet): Recurrent anterior dislocation, glenoid bone loss > 20–25% (or subcritical > 13.5% in athletes → Latarjet), off-track engaging Hill-Sachs lesion, displaced bony Bankart, or young overhead athlete after first-time traumatic dislocation.",
+      "Neurovascular & Age-Specific Post-Reduction Protocol: Always document axillary nerve (regimental badge sensation + deltoid) and radial/vascular status pre- and post-reduction; immobilize in arm sling 3 weeks if age < 30 yr vs 1 week if age > 30 yr (prevent frozen shoulder/rotator cuff tear evaluation in age > 40 yr), avoiding abduction + external rotation for 3 weeks."
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (MDCU Sports Medicine & Orthopedics)"
+  },
+  {
+    "id": "ortho-knee-pcl-tibial-avulsion-fixation-meniscus-t2-mri",
+    "ward": "ORTHO",
+    "modality": "Knee X-Ray, Sagittal CT & Sagittal T2 MRI",
+    "diagnosis": "Knee Sports Injuries: PCL Posterior Tibial Avulsion Fracture (CT & Lag Screw Fixation), Segond Avulsion & Medial Meniscus Tear MRI",
+    "image": "/radiology/ortho-knee-pcl-avulsion-lag-screw-fixation-ct-xray.webp",
+    "images": [
+      {
+        "view": "PCL Posterior Tibial Avulsion Fracture (Sagittal CT) — Bony Avulsion Functionally Equivalent to Complete PCL Tear",
+        "src": "/radiology/ortho-knee-pcl-posterior-tibial-avulsion-fracture-sagittal-ct.webp"
+      },
+      {
+        "view": "Radiographic Clues Around the Knee — Segond Lateral Capsular Avulsion (ACL Pathognomonic), PCL Tibial Avulsion & Physeal Injury",
+        "src": "/radiology/ortho-knee-segond-pcl-avulsion-epiphyseal-injury-xray-ct.webp"
+      },
+      {
+        "view": "Operative Management of Displaced PCL Tibial Avulsion — Pre-Op Sagittal CT & Post-Op Dual Lag Screw Fixation Lateral X-Ray",
+        "src": "/radiology/ortho-knee-pcl-avulsion-lag-screw-fixation-ct-xray.webp"
+      },
+      {
+        "view": "Medial Meniscus Posterior Horn Horizontal Tear (Sagittal T2 MRI) — Linear Hyperintense Joint Fluid Extending to Articular Surface",
+        "src": "/radiology/ortho-knee-medial-meniscus-posterior-horn-horizontal-tear-mri.webp"
+      }
+    ],
+    "findings": [
+      "Required Knee Trauma/Sports Imaging: Plain X-ray Knee AP + Lateral (always scrutinize for Segond lateral tibial avulsion, PCL posterior tibial avulsion, arcuate fibular head avulsion, and physeal fractures in adolescents) → CT for bony avulsion fragment size/displacement → MRI for ligament/meniscus/cartilage tears.",
+      "PCL Tibial Avulsion Surgical Cutoff: Functionally equal to complete Grade III PCL rupture causing posterior sag/instability; displaced bony PCL avulsion (> 3–5 mm displacement or > 10 mm posterior sag) is a clear indication for ORIF (lag screw/suture bridge) with excellent union and stability.",
+      "Segond Fracture Sign: Small vertical avulsion off the lateral tibial plateau rim (anterolateral ligament / lateral capsule) on AP knee X-ray is > 75–90% associated with complete ACL rupture.",
+      "Meniscal Tear MRI Criteria (Grade 3): Linear T2/PD hyperintense signal unambiguously contacting the superior or inferior articular surface of the meniscus (e.g., posterior horn medial meniscus horizontal/bucket-handle tear); urgent arthroscopic repair/debridement if mechanical locked knee."
+    ],
+    "source_note": "Y5/Orthopedics CU/16 Sport Injuries II.pdf (MDCU Sports Medicine & Orthopedics)"
+  },
+  {
+    "id": "ortho-low-back-pain-red-flags-cauda-equina-winking-owl-xray-mri",
+    "ward": "ORTHO",
+    "modality": "Lumbar Spine X-Ray, Sagittal MRI & Triage Algorithm",
+    "diagnosis": "Low Back Pain Red Flags & Emergencies: Cauda Equina Syndrome (S2–S4 Saddle), Pedicle Osteolysis ('Winking Owl' Sign) & Spinal Metastasis",
+    "image": "/radiology/ortho-spinal-tumor-absent-pedicle-winking-owl-sign-ap-xray.webp",
+    "images": [
+      {
+        "view": "Low Back Pain Clinical Triage Algorithm — Red Flags (Infection/Trauma/Tumor) vs Cauda Equina Urgency vs Mechanical Back Pain",
+        "src": "/radiology/ortho-low-back-pain-red-flag-triage-algorithm-cu.webp"
+      },
+      {
+        "view": "Cauda Equina Syndrome (CES) Emergency Diagram — S2–S4 Saddle Anesthesia, Bowel/Bladder Retention & Urgent Surgical Decompression",
+        "src": "/radiology/ortho-cauda-equina-syndrome-s2-s4-saddle-anesthesia-diagram.webp"
+      },
+      {
+        "view": "Spinal Metastasis Radiographic & MRI Red Flags — Pedicle Destruction on AP X-Ray & Multilevel Vertebral Body/Canal Invasion on Sagittal MRI",
+        "src": "/radiology/ortho-spinal-metastasis-pedicle-osteolysis-xray-sagittal-mri.webp"
+      },
+      {
+        "view": "Absent Pedicle ('Winking Owl' Sign) on AP Lumbar Spine X-Ray — Classic Radiographic Marker of Osteolytic Spinal Metastasis",
+        "src": "/radiology/ortho-spinal-tumor-absent-pedicle-winking-owl-sign-ap-xray.webp"
+      }
+    ],
+    "findings": [
+      "Low Back Pain Red Flags Requiring Immediate Imaging (AP/Lateral Spine X-Ray + Urgent MRI): Age < 20 or > 50 yr with new pain, night/rest pain, fever/constitutional symptoms, history of malignancy, significant trauma, progressive motor deficit, or bowel/bladder dysfunction.",
+      "Cauda Equina Syndrome (Surgical Emergency — Decompress < 24–48 h): Compression of lumbosacral nerve roots below L1/L2 conus medullaris causing bilateral sciatica/leg weakness, S2–S4 perineal 'saddle' anesthesia, urinary retention (PVR > 200 mL) / overflow incontinence, and reduced anal sphincter tone.",
+      "Winking Owl Sign (AP Lumbar X-Ray): Unilateral absence of an ovoid pedicle ring ('one eye missing') from osteolytic cortical destruction (requires ~30–50% trabecular bone loss to become visible on plain X-ray) — classic early plain-film sign of spinal metastasis.",
+      "Infection vs Metastasis on Spine MRI: Pyogenic/TB spondylodiscitis destroys the intervertebral disc and adjacent endplates, whereas spinal metastasis classically involves the posterior vertebral body and pedicles while SPARING the intervertebral disc space."
+    ],
+    "source_note": "Y5/Orthopedics CU/03 Approach to back pain, hip pain.pdf (MDCU Orthopedics)"
+  },
+  {
+    "id": "ortho-medial-tibial-stress-syndrome-mtss-tibial-stress-fracture-xray",
+    "ward": "ORTHO",
+    "modality": "Tibia AP/Lateral X-Ray & Anatomical Differentiation",
+    "diagnosis": "Medial Tibial Stress Syndrome (Shin Splints) vs Tibial Stress Fracture: Cortical Lucency X-Ray, 'Dreaded Black Line' & Vibratory Test",
+    "image": "/radiology/ortho-tibial-stress-fracture-xray-vibratory-tuning-fork-test.webp",
+    "images": [
+      {
+        "view": "Medial Tibial Stress Syndrome (MTSS / Distal 1/3 Posteromedial Cortex) vs Anterior Tibial Stress Fracture Anatomical Pain Zones",
+        "src": "/radiology/ortho-medial-tibial-stress-syndrome-mtss-vs-anterior-stress-fx.webp"
+      },
+      {
+        "view": "Tibial Stress Fracture Plain Radiograph (Focal Cortical Thickening / Lucent Line) & 128-Hz Tuning Fork Vibratory Stress Test",
+        "src": "/radiology/ortho-tibial-stress-fracture-xray-vibratory-tuning-fork-test.webp"
+      }
+    ],
+    "findings": [
+      "Required Imaging Protocol: Order Tibia-Fibula AP + Lateral X-rays initially (often normal in first 2–3 weeks; late films show focal periosteal reaction, endosteal callus, or cortical fracture line); MRI is the gold standard (sensitivity ~100%) for early stress reaction vs stress fracture when plain X-ray is negative.",
+      "MTSS (Shin Splints) vs Stress Fracture Differentiation: MTSS presents with diffuse tenderness (> 5 cm length) along the distal one-third posteromedial tibial border with 'starting pain' that improves during exercise; Stress fracture causes pinpoint (< 5 cm) focal bony tenderness, hop-test/128-Hz tuning fork pain, and progressive pain persisting at rest/night.",
+      "High-Risk vs Low-Risk Tibial Stress Fracture Surgical Cutoffs: Posteromedial (compression-side) tibial stress fractures are LOW-RISK → conservative rest/activity modification 4–8 weeks; Anterior tibial midshaft cortex (tension-side, 'dreaded black line' on lateral X-ray) is HIGH-RISK for nonunion/complete fracture → consider intramedullary nailing or tension-band plating if persistent lucent line > 3–6 mo or displaced."
+    ],
+    "source_note": "Y5/Orthopedics CU/03 Approach to back pain, hip pain.pdf (MDCU Orthopedics)"
+  },
+  {
+    "id": "obgyn-vaginitis-sti-wet-mount-microscopy-amsel-clue-tv-candida-gnid",
+    "ward": "OBGYN",
+    "modality": "Wet Mount / Gram Stain Microscopy & Diagnostic Criteria (CDC STI)",
+    "diagnosis": "Vaginitis & Cervicitis Point-of-Care Microscopy: BV Amsel/Clue Cells, Motile Trichomonas, VVC Classification & Gonorrhea GNID Gram Stain",
+    "image": "/radiology/obgyn-bv-saline-wet-mount-clue-cells-microscopy.webp",
+    "images": [
+      {
+        "view": "Bacterial Vaginosis (BV) Amsel Diagnostic Criteria (≥ 3 of 4: Thin Gray Discharge, Clue Cells, pH > 4.5, Positive 10% KOH Whiff Test)",
+        "src": "/radiology/obgyn-bv-amsel-diagnostic-criteria-ph-whiff-clue-cells.webp"
+      },
+      {
+        "view": "Bacterial Vaginosis 0.9% Saline Wet Mount — Classic 'Clue Cells' (Vaginal Epithelial Cells with Stippled Bacteria Obscuring Cell Borders)",
+        "src": "/radiology/obgyn-bv-saline-wet-mount-clue-cells-microscopy.webp"
+      },
+      {
+        "view": "Trichomoniasis (TV) 0.9% Saline Wet Mount — Pear-Shaped Flagellated Motile Protozoa ('Jerky' Motility) with Abundant PMNs",
+        "src": "/radiology/obgyn-trichomoniasis-motile-flagellate-wet-mount-microscopy.webp"
+      },
+      {
+        "view": "Vulvovaginal Candidiasis (VVC) — Uncomplicated (≤ 4/yr, C. albicans) vs Complicated (Recurrent > 4/yr, Severe, Non-albicans, DM/HIV)",
+        "src": "/radiology/obgyn-vvc-uncomplicated-vs-complicated-classification-table.webp"
+      },
+      {
+        "view": "Gonococcal Cervicitis/Urethritis Gram Stain — Intracellular Gram-Negative Diplococci (GNID) Within PMNs",
+        "src": "/radiology/obgyn-gonorrhea-gnid-intracellular-diplococci-gram-stain.webp"
+      }
+    ],
+    "findings": [
+      "Bacterial Vaginosis (Amsel Criteria — ≥ 3/4 Required): Homogeneous thin gray-white discharge, vaginal fluid pH > 4.5, positive amine ('fishy') Whiff test with 10% KOH, and > 20% Clue cells on 0.9% saline wet mount; First-line Rx: Metronidazole 500 mg PO BID × 7 days (partner treatment NOT needed).",
+      "Trichomoniasis (TV): Vaginal pH > 4.5, frothy yellow-green discharge, 'strawberry cervix', and motile flagellated protozoa on saline wet mount (sensitivity ~50–65%; NAAT gold standard); Rx in women: Metronidazole 500 mg PO BID × 7 days + MUST treat sex partner(s) and retest within 3 months.",
+      "Vulvovaginal Candidiasis (VVC): Normal vaginal pH (< 4.5), curdy white discharge, budding yeast/pseudohyphae on 10% KOH mount; Uncomplicated → Fluconazole 150 mg PO single dose or short topical azole (pregnancy = TOPICAL azole only × 7 days); Recurrent VVC (> 4 episodes/yr) → induction + Fluconazole 150 mg weekly × 6 months.",
+      "Gonococcal vs Chlamydial Cervicitis/Urethritis (CDC STI): Gram stain showing intracellular Gram-negative diplococci (GNID) confirms *N. gonorrhoeae* → Ceftriaxone 500 mg IM single dose (< 150 kg; 1 g if ≥ 150 kg) + Doxycycline 100 mg PO BID × 7 days if Chlamydia not excluded (or Azithromycin 1 g PO single dose in pregnancy)."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/STI LEUCORRHREA.pdf (CDC STI Guidelines / Bhumibol Adulyadej Hospital OB-GYN)"
+  },
+  {
+    "id": "obgyn-primary-secondary-amenorrhea-mrkh-ais-progestin-challenge",
+    "ward": "OBGYN",
+    "modality": "Endocrine Diagnostic Algorithms & Genetic Comparison (Berek & Novak 16e)",
+    "diagnosis": "Primary & Secondary Amenorrhea Workup: Breast/Uterus 4-Quadrant Flowchart, MRKH (46,XX) vs Complete AIS (46,XY) & Progestin Challenge",
+    "image": "/radiology/obgyn-primary-amenorrhea-breast-uterus-four-quadrant-algorithm.webp",
+    "images": [
+      {
+        "view": "Primary Amenorrhea 4-Quadrant Diagnostic Flowchart — Stratified by Breast Development (Estrogen) & Uterus Presence on Pelvic Imaging",
+        "src": "/radiology/obgyn-primary-amenorrhea-breast-uterus-four-quadrant-algorithm.webp"
+      },
+      {
+        "view": "Secondary Amenorrhea Diagnostic Algorithm — Exclude Pregnancy (hCG) → TSH / Prolactin / FSH & Progestin Challenge Test (PCT)",
+        "src": "/radiology/obgyn-secondary-amenorrhea-progestin-challenge-algorithm.webp"
+      },
+      {
+        "view": "Müllerian Agenesis (MRKH, 46,XX) vs Complete Androgen Insensitivity Syndrome (CAIS, 46,XY) — Hormones, Pubic Hair & Anomalies Table",
+        "src": "/radiology/obgyn-mrkh-46xx-vs-complete-ais-46xy-comparison-table.webp"
+      },
+      {
+        "view": "Progestin Challenge Test (PCT) Regimens (MPA 10 mg × 7–10 d), Withdrawal Bleeding Cutoffs (Within 14 d) & Serum E₂ > 40 pg/mL",
+        "src": "/radiology/obgyn-amenorrhea-progestin-challenge-test-estrogen-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Amenorrhea Definition Cutoffs: Primary = no menses by age 13 without secondary sexual characteristics OR by age 15 with normal secondary sexual characteristics; Secondary = absence of menses for ≥ 3 cycles (or 6 months in oligomenorrheic women) — ALWAYS rule out pregnancy (UPT/hCG) first.",
+      "Primary Amenorrhea 4-Quadrant Approach: Breast(+) / Uterus(-) → Karyotype distinguishes MRKH (46,XX) vs Complete AIS (46,XY); Breast(-) / Uterus(+) → FSH distinguishes Hypergonadotropic Gonadal Dysgenesis (Turner 45,XO) vs Hypogonadotropic Hypogonadism (Kallmann/constitutional delay); Breast(+) / Uterus(+) → rule out outflow obstruction (imperforate hymen/transverse septum) then follow secondary amenorrhea workup.",
+      "MRKH (46,XX) vs Complete AIS (46,XY): Both have normal breasts and blind vaginal pouch with absent uterus; MRKH has normal female testosterone, normal pubic/axillary hair, and 15–50% renal / 10–15% skeletal anomalies; CAIS has male-range testosterone, absent/scant pubic hair, and intra-abdominal testes requiring gonadectomy AFTER puberty (malignancy risk).",
+      "Progestin Challenge Test (PCT) Interpretation: Give MPA 10 mg/d or Norethisterone 10 mg/d × 7–10 days; positive withdrawal bleeding within 14 days confirms adequate estrogen (> 40 pg/mL) and patent outflow tract (anovulation/PCOS); negative bleeding indicates hypoestrogenic state OR outflow tract obstruction (Asherman syndrome → confirm with hysteroscopy)."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/Amenorrhea Y4.pdf (Berek & Novak's Gynecology 16e)"
+  },
+  {
+    "id": "obgyn-hyperprolactinemia-pituitary-adenoma-poi-workup-cutoffs",
+    "ward": "OBGYN",
+    "modality": "Endocrine Curve, Pituitary MRI Cutoffs & POI Algorithm",
+    "diagnosis": "Hyperprolactinemia (Micro vs Macroadenoma PRL > 100 ng/mL & Pituitary MRI) & Premature Ovarian Insufficiency (POI) Workup Cutoffs",
+    "image": "/radiology/obgyn-hyperprolactinemia-micro-vs-macroadenoma-algorithm.webp",
+    "images": [
+      {
+        "view": "Normal Serum Prolactin Cutoff (5–27 ng/mL), Pulsatile Secretion & Diurnal Peak (5–7 AM — Draw Midmorning Fasting at 9 AM)",
+        "src": "/radiology/obgyn-hyperprolactinemia-normal-5-27-pulsatile-diurnal-curve.webp"
+      },
+      {
+        "view": "Pituitary Prolactinoma Size-PRL Correlation — PRL > 100 ng/mL Macroadenoma (> 1 cm) vs < 100 ng/mL Microadenoma & Gadolinium Pituitary MRI",
+        "src": "/radiology/obgyn-hyperprolactinemia-prl-100-macroadenoma-mri-indications.webp"
+      },
+      {
+        "view": "Hyperprolactinemia Management Algorithm — Dopamine Agonist (Cabergoline / Bromocriptine) Titration & Transsphenoidal Surgery Indications",
+        "src": "/radiology/obgyn-hyperprolactinemia-micro-vs-macroadenoma-algorithm.webp"
+      },
+      {
+        "view": "Premature Ovarian Insufficiency (POI, Age < 40 yr) Diagnostic Cutoffs (FSH > 25–40 Repeat > 4 wk Apart) & Genetic/Autoimmune Workup",
+        "src": "/radiology/obgyn-poi-premature-ovarian-insufficiency-fsh-fmr1-workup.webp"
+      }
+    ],
+    "findings": [
+      "Serum Prolactin Sampling & Cutoffs: Normal serum PRL is 5–27 ng/mL (peaks 5–7 AM during sleep); draw midmorning (~9 AM) fasting without recent breast stimulation/stress; always exclude pregnancy, primary hypothyroidism (check TSH), and antidopaminergic drugs first.",
+      "Pituitary Adenoma Size & MRI Cutoffs: PRL > 100 ng/mL strongly predicts pituitary macroadenoma (> 1 cm) whereas PRL < 100 ng/mL suggests microadenoma (< 1 cm) or 'stalk effect' compression; Gadolinium-enhanced Pituitary MRI is the gold standard (not needed if clear drug-induced cause without headache/visual field deficit).",
+      "Prolactinoma Treatment Thresholds: Dopamine agonist (Cabergoline or Bromocriptine) is first-line even for macroadenomas; transsphenoidal surgery is reserved for medical resistance/intolerance, persistent visual field loss (bitemporal hemianopsia), or pituitary apoplexy.",
+      "Premature Ovarian Insufficiency (POI) Cutoffs: Age < 40 yr with ≥ 4 months amenorrhea/oligomenorrhea + elevated FSH > 25–40 mIU/mL on TWO measurements ≥ 4 weeks apart (with low E₂/AMH); mandatory workup includes Karyotype (Turner/Y-chromosome), FMR1 Fragile-X premutation, 21-OH/TPO antibodies, and baseline DEXA BMD + systemic HRT until average menopause age (~50–51 yr)."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/Amenorrhea Y4.pdf (Berek & Novak's Gynecology 16e / Endocrine Society)"
+  },
+  {
+    "id": "obgyn-urogynecology-qtip-pvr-bladder-cutoffs-pessary-pop-surgery",
+    "ward": "OBGYN",
+    "modality": "Urogynecology Diagnostic Cutoffs, Pessary Atlas & Surgical Compartments",
+    "diagnosis": "Pelvic Organ Prolapse & Urogynecology Evaluation: Q-Tip Angle (> 30°), PVR (< 50 vs > 150 mL), Support/Space-Filling Pessaries & Compartment Surgery",
+    "image": "/radiology/obgyn-urogynecology-qtip-test-30deg-urethral-hypermobility.webp",
+    "images": [
+      {
+        "view": "Q-Tip Test Anatomical Cutoff — Resting or Maximal Strain Urethral Angle > 30° (Urethral Hypermobility vs 'Stove-Pipe' ISD)",
+        "src": "/radiology/obgyn-urogynecology-qtip-test-30deg-urethral-hypermobility.webp"
+      },
+      {
+        "view": "Post-Void Residual Urine (PVR) Bladder Scan Cutoffs — < 50 mL Normal vs > 150 mL Abnormal Voiding Dysfunction / Overflow",
+        "src": "/radiology/obgyn-urogynecology-pvr-50-150ml-bladder-emptying-cutoffs.webp"
+      },
+      {
+        "view": "Mechanical Vaginal Pessaries — Support Types (Ring Pessary: Stage I–II) vs Space-Filling Types (Gellhorn / Cube: Stage III–IV)",
+        "src": "/radiology/obgyn-pop-pessaries-support-ring-vs-space-filling-gellhorn.webp"
+      },
+      {
+        "view": "Vaginal Compartment-Specific POP Surgical Procedures — Apical (SSLF/USLS), Anterior Colporrhaphy & Posterior Colporrhaphy",
+        "src": "/radiology/obgyn-pop-vaginal-surgical-procedures-apical-anterior-posterior.webp"
+      }
+    ],
+    "findings": [
+      "Q-Tip Urethral Hypermobility Cutoff: Resting urethral axis angle > 30° OR maximal straining deflection > 30° from horizontal confirms urethral hypermobility; minimal/zero deflection in a patient with stress urinary incontinence (SUI) points to intrinsic sphincter deficiency ('stove-pipe urethra').",
+      "Post-Void Residual (PVR) Cutoffs (Measured Within 10 Min of Voiding): PVR < 50 mL indicates adequate bladder emptying (normal); PVR > 150–200 mL is abnormally elevated signaling voiding dysfunction, detrusor underactivity, or urethral kinking from advanced anterior/apical POP.",
+      "Pessary Selection by POP-Q Stage: Support pessaries (e.g., Ring pessary — allows sexual intercourse) are first-line for Stage I–II prolapse; Space-filling pessaries (e.g., Gellhorn, Cube, Donut) are used for Stage III–IV prolapse when support pessaries fall out; contraindicated in severe vaginal ulceration or undiagnosed bleeding.",
+      "Compartment-Specific POP Surgery (Berek & Novak 16e): Apical compartment = Sacrospinous ligament fixation (SSLF), Uterosacral ligament suspension (USLS), or Abdominal Sacrocolpopexy; Anterior compartment (cystocele) = Anterior colporrhaphy / paravaginal repair; Posterior compartment (rectocele) = Posterior colporrhaphy; Obliterative (LeFort colpocleisis) for non-sexually active frail elderly."
+    ],
+    "source_note": "Y4/OB GYN/Lecture/GYNE/-Pelvic Organ Prolapse's kirana-3.pdf (Berek & Novak's Gynecology 16e)"
+  },
+  {
+    "id": "ped-hiv-2025-pcp-lip-basal-ganglia-cxr-ct-cd4-age-cutoffs-thai-art",
+    "ward": "PED",
+    "modality": "Pediatric CXR, Brain CT & Thai Pediatric HIV Cutoffs (2025)",
+    "diagnosis": "Pediatric HIV (Thai Guidelines 2025): PCP vs LIP Chest X-Ray, Basal Ganglia Calcification CT, Age-Specific CD4% & OI Prophylaxis Cutoffs",
+    "image": "/radiology/ped-hiv-lip-reticulonodular-cxr-basal-ganglia-calcification-ct.webp",
+    "images": [
+      {
+        "view": "Pediatric HIV Immunologic CD4 Count & Percentage Cutoffs by Age (< 12 mo, 1–5 yr & 6–12 yr — Severe Suppression < 15%)",
+        "src": "/radiology/ped-hiv-immunologic-cd4-age-cutoffs-under12m-1to5y-6to12y.webp"
+      },
+      {
+        "view": "Pneumocystis jirovecii Pneumonia (PCP) in HIV-Infected Infant — Bilateral Diffuse Perihilar Interstitial Infiltrates CXR (Hypoxia Without Hypercapnia)",
+        "src": "/radiology/ped-hiv-pcp-diffuse-interstitial-pneumonia-infant-cxr.webp"
+      },
+      {
+        "view": "Pediatric HIV Pulmonary & CNS Imaging — Bilateral Reticulonodular LIP CXR & Bilateral Symmetric Basal Ganglia Calcification Brain CT",
+        "src": "/radiology/ped-hiv-lip-reticulonodular-cxr-basal-ganglia-calcification-ct.webp"
+      },
+      {
+        "view": "Acute HIV Diagnostic Biomarker Kinetics & 1st–4th Generation Ag/Ab Assay Window Period Comparison (2 wk 4th-Gen vs 10–14 d NAAT)",
+        "src": "/radiology/ped-hiv-acute-infection-window-1st-to-4th-gen-assays.webp"
+      },
+      {
+        "view": "Thai National HIV Guidelines — Pediatric Primary & Secondary Prophylaxis Start/Stop CD4 Cutoffs (PCP & Toxoplasmosis)",
+        "src": "/radiology/ped-hiv-thai-oi-primary-secondary-prophylaxis-cd4-cutoffs.webp"
+      }
+    ],
+    "findings": [
+      "Age-Specific Pediatric Severe Immunosuppression Cutoffs (Stage 3): Age < 12 mo = CD4 < 750 cells/mm³ or < 15%; Age 1–5 yr = CD4 < 500 or < 15%; Age 6–12 yr = CD4 < 200 or < 15% (ALWAYS use CD4% in children < 5 yr because absolute lymphocyte counts are physiologically higher).",
+      "Pediatric HIV Diagnostic Imaging Signatures: Infant PCP presents with acute hypoxemia and diffuse bilateral perihilar/interstitial infiltrates on CXR; Lymphoid Interstitial Pneumonitis (LIP, older children) shows chronic bilateral reticulonodular infiltrates with hilar lymphadenopathy; HIV encephalopathy shows bilateral symmetric basal ganglia calcification and cortical atrophy on non-contrast Brain CT.",
+      "Infant (< 18 Months) HIV Diagnosis Protocol: Maternal transplacental IgG persists up to 18 months — MUST diagnose using 2 positive HIV DNA PCR assays (High-risk infant: birth, 1, 2, 4 mo; Low-risk infant: 1, 4 mo); confirm negative HIV antibody at 18–24 months.",
+      "Thai National PCP & Toxoplasmosis Prophylaxis Cutoffs: Start TMP-SMX primary PCP prophylaxis in ALL HIV-exposed infants at 4–6 weeks of age, age 1–5 yr if CD4 < 15% or < 500, and age ≥ 6 yr if CD4 < 200; NEVER stop before age 1 year — discontinue only when CD4 ≥ 15% (or ≥ 500 for 1–5 yr / ≥ 200 for ≥ 6 yr) sustained for > 3 months on ART."
+    ],
+    "source_note": "Y4/PED/LECTURE/INFECTIOUS/Pediatric HIV 2025_1.pdf.pdf (Thai National HIV Guidelines / Feigin & Cherry's Pediatric ID)"
+  },
+  {
+    "id": "ped-rabies-who-pep-wound-category-rig-id-bleb-algorithm",
+    "ward": "PED",
+    "modality": "WHO Clinical Decision Trees & Intradermal Administration Verification",
+    "diagnosis": "Rabies Post-Exposure Prophylaxis (WHO PEP): Category I–III Wound Assessment, 10-Day Observation Tree, RIG Infiltration & 1-Week ID Bleb",
+    "image": "/radiology/ped-rabies-who-wound-category-i-ii-iii-risk-decision-tree.webp",
+    "images": [
+      {
+        "view": "WHO Rabies Wound Risk Assessment Decision Tree — Category I (No PEP), Category II (Vaccine Only) & Category III (Vaccine + RIG)",
+        "src": "/radiology/ped-rabies-who-wound-category-i-ii-iii-risk-decision-tree.webp"
+      },
+      {
+        "view": "WHO Rabies PEP Animal Observation Decision Tree — > 10-Day Alive Rule, Immunocompromised RIG Override & Previous-Vaccination Booster",
+        "src": "/radiology/ped-rabies-who-pep-10-day-animal-observation-decision-tree.webp"
+      },
+      {
+        "view": "WHO Recommended 1-Week 2-Site Intradermal (ID) PEP Schedule — Day 0, 3, 7 (Never-Vaccinated) vs Day 0, 3 Booster (Previously Vaccinated)",
+        "src": "/radiology/ped-rabies-who-1-week-2-site-intradermal-pep-schedule.webp"
+      },
+      {
+        "view": "Intradermal (ID) Rabies Vaccine Technique Confirmation — Distinct 3–6 mm 'Orange-Peel' Bleb Over Deltoid / Infant Lateral Thigh",
+        "src": "/radiology/ped-rabies-intradermal-vaccine-orange-peel-bleb-confirmation.webp"
+      }
+    ],
+    "findings": [
+      "WHO Exposure Category Cutoffs: Category I (touching/feeding or licks on intact skin) → wash with soap & water 15 min, NO PEP; Category II (nibbling/minor scratches/abrasions without bleeding) → wash + Rabies Vaccine (add RIG if immunocompromised); Category III (transdermal bites/scratches, licks on broken skin/mucosa, ANY bat exposure) → wash + Rabies Vaccine + RIG infiltrated into/around wound.",
+      "RIG Dosing & Administration Cutoffs: Maximum dose HRIG 20 IU/kg or ERIG 40 IU/kg (do NOT exceed max dose); infiltrate as much as anatomically possible directly into and around ALL wounds (never inject vaccine into gluteal muscle or same anatomical site as RIG); RIG is NOT needed if > 7 days after 1st vaccine dose or in previously vaccinated immunocompetent patients.",
+      "WHO 1-Week Intradermal (2-2-2) Schedule: Never-vaccinated = 0.1 mL ID at 2 sites (both deltoids or anterolateral thighs in children < 2 yr) on Days 0, 3, and 7 (confirm visible 3–6 mm 'orange-peel' bleb); Previously vaccinated (> 3 mo ago) = booster 1-site ID on Days 0 & 3 (or 4-site ID Day 0 only) WITHOUT RIG (if full PEP < 3 mo ago, wound care only).",
+      "10-Day Animal Observation & Rodent Rule: If the biting dog/cat/domestic ferret remains healthy and alive > 10 days post-exposure, PEP is not indicated or can be discontinued; bites from small rodents (mice/rats) do NOT carry rabies risk (verify tetanus toxoid status for all wounds)."
+    ],
+    "source_note": "Y4/PED/LECTURE/INFECTIOUS/RABIES.pdf (WHO Rabies Post-Exposure Prophylaxis Protocol & Decision Trees)"
+  },
+  {
+    "id": "ped-childhood-tb-2568-mantoux-tst-xpert-ultra-thai-2566-ltbi",
+    "ward": "PED",
+    "modality": "Diagnostic Cutoffs, Xpert Ultra Table & Thai DDC 2566 LTBI Algorithm",
+    "diagnosis": "Childhood Tuberculosis & LTBI (Thai DDC 2566 / 2568): Mantoux TST Cutoffs, 3-Criteria Action Matrix, Xpert Ultra (16 CFU/mL) & Pediatric TPT",
+    "image": "/radiology/ped-tb-three-criteria-diagnostic-action-matrix-thai.webp",
+    "images": [
+      {
+        "view": "Childhood TB Spectrum Comparison Table — TB Exposure vs Latent TB Infection (LTBI) vs Active TB Disease",
+        "src": "/radiology/ped-tb-exposure-vs-ltbi-vs-tb-disease-comparison-table.webp"
+      },
+      {
+        "view": "Mantoux Tuberculin Skin Test (TST) Interpretation Cutoffs — ≥ 10 mm Active Dx, ≥ 5 mm HIV/Steroids/Malnutrition & ≥ 15 mm Contact TPT",
+        "src": "/radiology/ped-tb-mantoux-tst-induration-10mm-5mm-15mm-cutoffs.webp"
+      },
+      {
+        "view": "Thai Pediatric TB 3-Criteria Diagnostic Action Matrix (Chronic Fever/Cough + Exposure/TST/IGRA + Compatible CXR)",
+        "src": "/radiology/ped-tb-three-criteria-diagnostic-action-matrix-thai.webp"
+      },
+      {
+        "view": "Xpert MTB/RIF (131 CFU/mL) vs Xpert MTB/RIF Ultra (16 CFU/mL, 85 min) Sensitivity & Rifampicin Resistance Comparison Table",
+        "src": "/radiology/ped-tb-xpert-mtb-rif-vs-ultra-16-cfu-sensitivity-table.webp"
+      },
+      {
+        "view": "Thai DDC 2566 Pediatric LTBI Preventive Therapy (TPT) Regimens — 3HR / 3HP / 6–9H / 4R Stratified by Age (< 2 yr / ≥ 2 yr) & HIV Status",
+        "src": "/radiology/ped-tb-thai-ddc-2566-pediatric-ltbi-tpt-regimens-3hr-3hp-6h.webp"
+      }
+    ],
+    "findings": [
+      "Mantoux TST (5 TU PPD 0.1 mL ID, Read Transverse Induration at 48–72 h) Cutoffs: Supportive of TB disease if ≥ 10 mm (≥ 5 mm if HIV, severe malnutrition, or systemic steroid ≥ 2 mg/kg/d > 2 wk); For asymptomatic contact TPT screening: age < 5 yr ALWAYS treat LTBI after ruling out active TB regardless of TST (high progression risk 40–50% in infants < 1 yr); age 5–18 yr treat TPT if TST ≥ 15 mm (or IGRA+; avoid IGRA in age < 2 yr).",
+      "3-Criteria Childhood Pulmonary TB Action Matrix: All 3 positive (Chronic symptoms > 7–14 d + Contact/TST/IGRA + Compatible CXR) → collect sputum/gastric aspirate (×3 mornings) for AFB/Xpert/TB culture AND start 2IRZE/4IR; Symptoms(+) + Exposure(+) + CXR(-) → evaluate extrapulmonary TB; Symptoms(+) + CXR(+) + Exposure(-) → trial bacterial/Mycoplasma ATB & reassess (except Miliary TB → start anti-TB immediately).",
+      "Molecular Rapid Diagnostics Cutoffs (NTP Thailand 2564): Xpert MTB/RIF detects ≥ 131 CFU/mL (smear-negative sensitivity 66.1%) whereas Xpert MTB/RIF Ultra lowers detection limit to 16 CFU/mL in 85 min (smear-negative sensitivity 78.9%, overall sensitivity 87.5%, Rifampicin resistance specificity 98%).",
+      "Thai DDC 2566 Pediatric LTBI (TPT) Regimens: HIV-negative < 2 yr = 3HR (daily INH+RIF × 3 mo) or 6–9H (alt 4R); HIV-negative ≥ 2 yr = 3HR or 3HP (weekly INH+Rifapentine × 12 doses) or 6–9H (alt 4R); HIV-positive < 13 yr = 6–9H (alt 3HR/3HP if on EFV); HIV-positive ≥ 13 yr = 3HP (with TDF/EFV/DTG/RAL) or 6–9H."
+    ],
+    "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Childhood Pulm TB for ปี 4_68.pdf (Thai DDC 2566 LTBI Guideline / NTP Thailand 2564)"
   }
 ]

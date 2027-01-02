@@ -321,6 +321,16 @@
     ],
     "review_highlights": [
       "การช่วยคลอดท่าก้นต้องทำภายใต้สูติแพทย์ผู้เชี่ยวชาญและมีความพร้อมผ่าตัดคลอดฉุกเฉินทันทีตามเกณฑ์ CTA 8"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/cta8-breech-frank-and-complete-presentation.webp",
+        "caption": "ชนิดของท่าก้น (Frank Breech & Complete Breech): Frank Breech (พบบ่อยสุด 50–70% สะโพกงอ เข่าเหยียด เสี่ยงสายสะดือย้อยต่ำสุด) และ Complete Breech (สะโพกและเข่างอทั้งคู่) — ตรวจยืนยันชนิดท่าก้นและปากมดลูกเปิดหมดก่อนเริ่มช่วยคลอดท่าก้น (Source: Williams Obstetrics / OB-GYN Board Review)"
+      },
+      {
+        "src": "/procedures/cta8-breech-footling-presentation.webp",
+        "caption": "ท่าก้นชนิด Incomplete / Footling Breech: เท้าข้างใดข้างหนึ่งหรือทั้งสองข้างยื่นต่ำกว่าก้น มีความเสี่ยงสายสะดือย้อย (Umbilical cord prolapse) สูงสุด (~10%) และเสี่ยงศีรษะติดค้าง (Aftercoming head entrapment) — ต้องเฝ้าระวัง FHR ใกล้ชิดและเตรียมพร้อมทำ Mauriceau-Smellie-Veit / Piper forceps (Source: Williams Obstetrics / OB-GYN Board Review)"
+      }
     ]
   },
   {
@@ -825,6 +835,16 @@
     ],
     "review_highlights": [
       "ตรวจสอบแนวทางการให้ Prophylactic Antibiotic (เช่น Doxycycline ในกรณีทำแท้ง/ขูดมดลูกทางสูติกรรม) และการเลือกทำ Endometrial sampling (Endocell/Pipelle) แทน Fractional curettage ในผู้ป่วย OPD AUB ตามแนวทาง รพ."
+    ],
+    "figures": [
+      {
+        "src": "/procedures/cta2-fractional-curettage-biopsy-instruments.webp",
+        "caption": "ชุดเครื่องมือตรวจและตัด/ขูดชิ้นเนื้อปากมดลูก-โพรงมดลูก (Vaginal speculum, Punch biopsy / Tischler forceps, Uterine curette, Sponge forceps, Monsel's solution) — ตรวจเตรียมอุปกรณ์และคัดกรองข้อห้าม (การตั้งครรภ์, ภาวะเลือดออกง่าย) ก่อนเริ่มหัตถการ (Source: MDCU Y4 OB-GYN Manikin Slide)"
+      },
+      {
+        "src": "/procedures/cta2-fractional-curettage-endocervical-sites-diagram.webp",
+        "caption": "ตำแหน่งกายวิภาคของการขูดคอมดลูก (Endocervical Curettage — ECC) และตัดชิ้นเนื้อบริเวณ Transformation Zone: ใน Fractional Curettage ให้ขูด Endocervical canal ก่อนการวัดความลึก/ขยายปากมดลูกและขูดโพรงมดลูก (Endometrial curettage) พร้อมแยกขวดสิ่งส่งตรวจชัดเจน (Source: MDCU Y4 OB-GYN Manikin Slide)"
+      }
     ]
   },
   {

@@ -13539,5 +13539,529 @@
       "CAUTI (CDC criteria): Indwelling urinary catheter >2 calendar days + ≥1 clinical sign/symptom (fever >38°C, suprapubic tenderness, CVA pain, dysuria after removal) + urine culture ≥10³ CFU/mL (≤2 organisms); NEVER treat asymptomatic bacteriuria in catheterized patients unless pregnant or undergoing mucosal-bleeding urologic surgery."
     ],
     "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Uro Sx/Urinary Tract Infection.pdf (p.46, 62, 65, 67, 78)"
+  },
+  {
+    "id": "surg-ent-epos2020-rhinosinusitis-ars-crs-biologics-pathways",
+    "ward": "SURG",
+    "modality": "EPOS 2020 European Position Paper Clinical Practice Guideline Algorithms",
+    "diagnosis": "Rhinosinusitis & Nasal Polyps (EPOS 2020 CPG): Acute Viral vs Post-Viral vs ABRS, Diffuse CRS, Pediatric CRS & Biologics Criteria",
+    "image": "/radiology/surg-ent-epos2020-ars-integrated-care-pathway.webp",
+    "images": [
+      {
+        "view": "EPOS 2020 Figure 1.4.1 — Integrated Care Pathway for Acute Rhinosinusitis (Viral <10 d, Post-Viral >10 d, ABRS ≥3 Criteria)",
+        "src": "/radiology/surg-ent-epos2020-ars-integrated-care-pathway.webp"
+      },
+      {
+        "view": "EPOS 2020 Figure 1.6.1 — Adult Chronic Rhinosinusitis (CRS >12 wk) Care Pathway & Red-Flag Alarm Symptoms",
+        "src": "/radiology/surg-ent-epos2020-adult-crs-care-pathway.webp"
+      },
+      {
+        "view": "EPOS 2020 Figure 1.6.2 — Diffuse / Bilateral CRS Management Scheme (Type 2 vs Non-Type 2 Endotype & AFRS)",
+        "src": "/radiology/surg-ent-epos2020-diffuse-crs-management-scheme.webp"
+      },
+      {
+        "view": "EPOS 2020 Figure 1.6.3 — Biologic Therapy Indications in CRSwNP (≥3 of 5 Criteria) & 16-Week / 1-Year Response",
+        "src": "/radiology/surg-ent-epos2020-crswnp-biologics-indications-response.webp"
+      },
+      {
+        "view": "EPOS 2020 Figure 1.7.1 — Pediatric CRS Integrated Care Pathway (Saline + INCS -> Adenoidectomy -> FESS)",
+        "src": "/radiology/surg-ent-epos2020-pediatric-crs-care-pathway.webp"
+      },
+      {
+        "view": "EPOS 2020 Figure 2.2.1 — Primary vs Secondary CRS Classification (Localized Unilateral vs Diffuse Bilateral Endotypes)",
+        "src": "/radiology/surg-ent-epos2020-primary-secondary-crs-classification.webp"
+      }
+    ],
+    "findings": [
+      "Acute Bacterial Rhinosinusitis (ABRS, EPOS 2020) requires ≥3 of 5 criteria: discolored mucus, severe local pain, fever >38°C, double sickening (worsening after initial improvement), or elevated ESR/CRP; routine antibiotics are AVOIDED in viral (<10 days) and uncomplicated post-viral ARS.",
+      "Immediate referral Alarm Symptoms (orbital/intracranial complications): periorbital edema/erythema, displaced globe, diplopia, ophthalmoplegia, reduced visual acuity, severe headache, frontal swelling, signs of meningitis, or focal neurologic deficits.",
+      "Chronic Rhinosinusitis (CRS ≥12 weeks) is classified into Primary vs Secondary and Localized (unilateral — rule out odontogenic, fungal ball, neoplasm) vs Diffuse (bilateral — Type 2 eosinophilic CRSwNP/AFRS vs Non-Type 2).",
+      "Biologic therapy in CRSwNP after ESS requires ≥3 of 5 criteria: Type 2 inflammation (tissue eos ≥10/HPF, blood eos ≥250, or IgE ≥100), ≥2 oral steroid courses/yr, SNOT-22 ≥40, anosmia, or comorbid asthma; evaluate response at 16 weeks and 1 year.",
+      "First-line CRS & pediatric CRS therapy is intranasal corticosteroids (INCS) + saline nasal irrigation (avoid routine antibiotics/antihistamines without allergic rhinitis); consider adenoidectomy before FESS in young children."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/EPOS2020.pdf (Figures 1.4.1, 1.6.1–1.6.3, 1.7.1, 2.2.1; p.25, 29–30, 33, 38, 49)"
+  },
+  {
+    "id": "surg-ent-facial-nerve-palsy-house-brackmann-temporal-fx-bells",
+    "ward": "SURG",
+    "modality": "ENT Facial Nerve Anatomy, House-Brackmann Scale & Temporal Bone Fracture Atlas",
+    "diagnosis": "Facial Nerve Palsy (CN VII): UMN vs LMN Pathway, Intratemporal/Parotid Branches, House-Brackmann Grade I–VI, Longitudinal vs Transverse Temporal Fx & Bell's Palsy",
+    "image": "/radiology/surg-ent-facial-nerve-house-brackmann-grading-scale-i-vi.webp",
+    "images": [
+      {
+        "view": "House-Brackmann Facial Nerve Grading Scale (Grade I Normal -> Grade IV Incomplete Eye Closure -> Grade VI Total Paralysis)",
+        "src": "/radiology/surg-ent-facial-nerve-house-brackmann-grading-scale-i-vi.webp"
+      },
+      {
+        "view": "LMN (Bell's Palsy — Ipsilateral Upper + Lower Face) vs UMN (Stroke — Forehead Spared) CN VII Pathway Diagram",
+        "src": "/radiology/surg-ent-facial-nerve-lmn-vs-umn-pathway-diagram.webp"
+      },
+      {
+        "view": "Intratemporal Facial Nerve Segments (Meatal -> Labyrinthine -> Tympanic -> Mastoid) & GSPN / Stapedius / Chorda Tympani",
+        "src": "/radiology/surg-ent-facial-nerve-intratemporal-axial-lateral-anatomy.webp"
+      },
+      {
+        "view": "Extracranial Facial Nerve Five Motor Branches in Parotid Gland (Temporal, Zygomatic, Buccal, Marginal Mandibular, Cervical)",
+        "src": "/radiology/surg-ent-facial-nerve-extracranial-five-parotid-branches.webp"
+      },
+      {
+        "view": "Temporal Bone Trauma — Longitudinal (Otic-Sparing) vs Transverse (Otic-Disrupting) Fracture Anatomical Diagram",
+        "src": "/radiology/surg-ent-temporal-bone-longitudinal-vs-transverse-fx-diagram.webp"
+      },
+      {
+        "view": "Longitudinal (70–90%, CHL, 10–20% Delayed FN Palsy) vs Transverse (10–30%, SNHL/Vertigo, 50% Sudden FN Palsy) Comparison Table",
+        "src": "/radiology/surg-ent-temporal-bone-fracture-otic-sparing-vs-disrupting-table.webp"
+      },
+      {
+        "view": "Idiopathic Bell's Palsy Management (Oral Prednisolone 1 mg/kg/d Within 72 h + Eye Protection) & MRI IAC Red Flags",
+        "src": "/radiology/surg-ent-bells-palsy-steroid-72h-mri-iac-indications.webp"
+      }
+    ],
+    "findings": [
+      "UMN (supranuclear/stroke) spares the ipsilateral forehead due to bilateral cortical innervation of the upper facial nucleus; LMN (nuclear/infranuclear/Bell's palsy) causes weakness of BOTH upper (forehead/eye closure) and lower face.",
+      "House-Brackmann Grading Scale: Grade I = normal; Grade II = mild, complete eye closure with minimal effort; Grade III = moderate, complete eye closure with maximum effort + synkinesis; Grade IV = moderately severe, INCOMPLETE eye closure; Grade V = barely perceptible motion; Grade VI = total paralysis.",
+      "Temporal bone fractures: Longitudinal (70–90%, otic capsule sparing) -> TM perforation, bloody otorrhea, CHL, delayed FN palsy in 10–20%; Transverse (10–30%, otic capsule disrupting) -> hemotympanum, severe SNHL + vertigo, IMMEDIATE FN palsy in 50%.",
+      "Bell's palsy first-line treatment: Oral corticosteroids (Prednisolone 1 mg/kg/day × 5 days then taper 5 days) started within 72 hours of onset (age ≥16 yr) ± antiviral in severe cases (HB IV–VI) + mandatory corneal lubrication/taping to prevent exposure keratitis.",
+      "Red flags requiring MRI IAC / Gadolinium to exclude tumor (vestibular schwannoma, facial neuroma, parotid malignancy): progression beyond 3 weeks, no recovery by 3–6 months, recurrent ipsilateral palsy, isolated branch palsy, or concomitant CN deficits."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/Facial Nerve -.pdf (p.5, 7, 9, 15, 24–25, 36)"
+  },
+  {
+    "id": "surg-ent-middle-ear-anatomy-ossicles-aom-ome-tympanometry",
+    "ward": "SURG",
+    "modality": "ENT Middle Ear Anatomy, Ossicular Chain & Tympanometry Reference Atlas",
+    "diagnosis": "Middle Ear Disease (AOM & OME): Tympanic Cavity Subdivisions, Auditory Ossicles, Stapedius Reflex, Type B Flat Tympanogram & Antibiotic Criteria",
+    "image": "/radiology/surg-ent-middle-ear-tympanic-cavity-epitympanum-anatomy.webp",
+    "images": [
+      {
+        "view": "Middle Ear Tympanic Cavity Anatomy — Epitympanum (Attic), Mesotympanum & Hypotympanum with Eustachian Tube",
+        "src": "/radiology/surg-ent-middle-ear-tympanic-cavity-epitympanum-anatomy.webp"
+      },
+      {
+        "view": "Auditory Ossicular Chain — Malleus (Handle/Umbo), Incus & Stapes (Footplate at Oval Window)",
+        "src": "/radiology/surg-ent-middle-ear-auditory-ossicles-malleus-incus-stapes.webp"
+      },
+      {
+        "view": "Stapedius Muscle (Pyramidal Eminence -> Stapes Neck, Innervated by CN VII) & Acoustic Reflex Physiology",
+        "src": "/radiology/surg-ent-middle-ear-stapedius-muscle-cn7-acoustic-reflex.webp"
+      },
+      {
+        "view": "Tympanometry Type B Flat Curve — Diagnostic Confirmation of Middle Ear Effusion (OME / AOM) in Children ≥6 Months",
+        "src": "/radiology/surg-ent-middle-ear-aom-ome-tympanogram-type-b-curve.webp"
+      },
+      {
+        "view": "Acute Otitis Media (AOM) Immediate Antibiotic Indications — Age <6 Months, Severe Otalgia, or Fever ≥39°C",
+        "src": "/radiology/surg-ent-middle-ear-aom-severe-antibiotic-criteria-6mo.webp"
+      }
+    ],
+    "findings": [
+      "Tympanic cavity divides into Epitympanum (attic — contains malleus head & incus body, classic site of primary acquired cholesteatoma), Mesotympanum (opposite pars tensa), and Hypotympanum (overlies jugular bulb).",
+      "Ossicular chain (Malleus -> Incus -> Stapes footplate in oval window) transmits mechanical impedance matching; Stapedius muscle (CN VII) dampens loud sounds (acoustic reflex), while Tensor tympani (CN V3) attaches to malleus neck.",
+      "Type B (flat) tympanogram confirms reduced tympanic membrane compliance from middle ear effusion (OME/AOM) with normal ear canal volume (0.4–1.0 mL); large canal volume + flat curve indicates TM perforation or patent ventilation tube.",
+      "Immediate systemic antibiotics in AOM (high-dose Amoxicillin 80–90 mg/kg/day): mandatory for infants <6 months, severe symptoms (moderate-to-severe otalgia >48 h or temperature ≥39°C), bilateral AOM in <2 yr, or otorrhea; decongestants/antihistamines/steroids offer NO benefit.",
+      "Recurrent AOM (≥3 episodes in 6 months or ≥4 episodes in 12 months) or persistent OME with hearing loss (>3 months) warrants ENT evaluation for myringotomy with tympanostomy tube insertion."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/MiddleEar2026 -.pdf (p.4, 7, 13, 33, 42)"
+  },
+  {
+    "id": "med-vertigo-inner-ear-hints-bppv-epley-menieres-schwannoma",
+    "ward": "MED",
+    "modality": "Neuro-Otology & Inner Ear Vertigo, HINTS Exam, Audiometry & CPA MRI Atlas",
+    "diagnosis": "Vertigo & Inner Ear Disorders: Central vs Peripheral, HINTS to INFARCT, BPPV (Dix-Hallpike / Epley Maneuver), 4-kHz Noise Notch, Meniere's & Vestibular Schwannoma MRI",
+    "image": "/radiology/med-vertigo-hints-to-infarct-peripheral-vs-central-table.webp",
+    "images": [
+      {
+        "view": "HINTS to INFARCT Bedside Exam (Head Impulse, Nystagmus, Test of Skew) — Peripheral vs Central Acute Vestibular Syndrome",
+        "src": "/radiology/med-vertigo-hints-to-infarct-peripheral-vs-central-table.webp"
+      },
+      {
+        "view": "Central vs Peripheral Vertigo Clinical Differentiation Table (Imbalance, Nystagmus Direction, Fixation Suppression, Hearing)",
+        "src": "/radiology/med-vertigo-central-vs-peripheral-differentiation-table.webp"
+      },
+      {
+        "view": "BPPV Subtypes Table (Posterior / Horizontal / Anterior Canal) — Dix-Hallpike vs Supine Roll Test & Repositioning",
+        "src": "/radiology/med-vertigo-bppv-subtypes-dix-hallpike-supine-roll-table.webp"
+      },
+      {
+        "view": "Epley Canalith Repositioning Maneuver — Step-by-Step 5-Position Bedside Treatment for Posterior Canal BPPV",
+        "src": "/radiology/med-vertigo-bppv-epley-canalith-repositioning-maneuver.webp"
+      },
+      {
+        "view": "Meniere's Disease Diagnostic Criteria (20 min–12 h Attacks) & Progressive Low-Frequency SNHL ('Inverted V') Audiogram",
+        "src": "/radiology/med-vertigo-menieres-disease-criteria-low-freq-audiogram.webp"
+      },
+      {
+        "view": "Vestibular Schwannoma (Acoustic Neuroma) T1 / T1+Gd / T2 MRI IAC & Cerebellopontine Angle (CPA) Mass Differential Table",
+        "src": "/radiology/med-vertigo-vestibular-schwannoma-cpa-mri-differential-table.webp"
+      },
+      {
+        "view": "Occupational Noise-Induced Hearing Loss — Classic Bilateral Symmetrical 4-kHz Notch on Pure-Tone Audiogram",
+        "src": "/radiology/med-vertigo-noise-induced-hearing-loss-bilateral-4khz-notch.webp"
+      },
+      {
+        "view": "Inner Ear Bony & Membranous Labyrinth Anatomy (Cochlea, Utricle/Saccule, Semicircular Canals, Endolymph vs Perilymph)",
+        "src": "/radiology/med-vertigo-inner-ear-bony-membranous-labyrinth-anatomy.webp"
+      },
+      {
+        "view": "Inner Ear Arterial Supply — Basilar Artery -> AICA -> Labyrinthine Artery (Posterior Circulation Stroke Correlation)",
+        "src": "/radiology/med-vertigo-inner-ear-aica-labyrinthine-vascular-supply.webp"
+      }
+    ],
+    "findings": [
+      "HINTS to INFARCT (for continuous Acute Vestibular Syndrome with spontaneous nystagmus — >96% sensitivity for posterior fossa stroke): Central/Stroke warning = Impulse Normal (NO corrective saccade), Fast-phase Alternating (direction-changing gaze-evoked nystagmus), or Refixation on Cover Test (vertical skew deviation).",
+      "Posterior canal BPPV (most common, brief <1 min positional vertigo): Diagnosed by Dix-Hallpike (upbeating torsional geotropic nystagmus with 1–5 s latency & fatigue) and cured immediately with Epley canalith repositioning maneuver (avoid routine vestibular suppressants).",
+      "Meniere's disease (endolymphatic hydrops): ≥2 spontaneous vertigo attacks lasting 20 min–12 h + audiometrically documented low-to-mid frequency SNHL + fluctuating tinnitus/aural fullness.",
+      "Vestibular schwannoma (CN VIII CPA tumor): Asymmetric progressive SNHL/tinnitus disproportionate to speech discrimination -> MRI IAC with Gadolinium shows avidly enhancing 'ice-cream cone' IAC/CPA mass (differentiate from meningioma dural tail & epidermoid DWI restriction).",
+      "Noise-induced hearing loss (>85 dBA chronic 8-h TWA exposure) classically produces a bilateral symmetrical 4-kHz (3–6 kHz) audiometric notch with recovery at 8 kHz."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/inner ear for med students -.pdf (p.8, 19, 26, 31, 42, 57, 59, 62, 66)"
+  },
+  {
+    "id": "surg-eye-lens-cataract-phacomorphic-phacolytic-ectopia-lentis",
+    "ward": "SURG",
+    "modality": "Ophthalmology Slit-Lamp & Crystalline Lens Pathology Atlas",
+    "diagnosis": "Diseases of the Lens & Cataract: Nuclear/Cortical/PSC/Morgagnian Cataracts, Phacomorphic & Phacolytic Glaucoma, and Ectopia Lentis",
+    "image": "/radiology/surg-eye-phacomorphic-glaucoma-intumescent-lens-slitlamp.webp",
+    "images": [
+      {
+        "view": "Phacomorphic Glaucoma — Intumescent Swollen Cataractous Lens Causing Pupillary Block & Shallow Anterior Chamber (Secondary ACG)",
+        "src": "/radiology/surg-eye-phacomorphic-glaucoma-intumescent-lens-slitlamp.webp"
+      },
+      {
+        "view": "Phacolytic Glaucoma — Mature/Hypermature Cataract Leaking Liquefied Lens Protein -> Macrophage-Clogged Open-Angle Trabecular Meshwork",
+        "src": "/radiology/surg-eye-phacolytic-glaucoma-hypermature-protein-slitlamp.webp"
+      },
+      {
+        "view": "Ectopia Lentis (Lens Subluxation) — Marfan Syndrome (Superotemporal), Homocystinuria (Inferonasal) & Monocular Diplopia",
+        "src": "/radiology/surg-eye-ectopia-lentis-marfan-homocystinuria-subluxation.webp"
+      },
+      {
+        "view": "Nuclear Sclerotic Cataract — Central Yellowing/Brunescent Opacity & Myopic Shift ('Second Sight' Reading Improvement)",
+        "src": "/radiology/surg-eye-nuclear-sclerotic-cataract-brunescent-slitlamp.webp"
+      },
+      {
+        "view": "Cortical Cataract — Peripheral Wedge-Shaped / Spoke-Like Opacities on Retroillumination Causing Glare",
+        "src": "/radiology/surg-eye-cortical-cataract-wedge-spoke-opacities.webp"
+      },
+      {
+        "view": "Hypermature (Wrinkled Capsule) & Morgagnian Cataract (Sunken Dense Nucleus in Liquefied Cortex)",
+        "src": "/radiology/surg-eye-hypermature-morgagnian-cataract-slitlamp.webp"
+      },
+      {
+        "view": "Posterior Subcapsular Cataract (PSC) — Central Posterior Plaque Causing Severe Near-Vision Glare (Steroids / DM / Trauma)",
+        "src": "/radiology/surg-eye-posterior-subcapsular-cataract-psc-steroid-dm.webp"
+      },
+      {
+        "view": "Crystalline Lens Gross Anatomy — 9 mm Equatorial Diameter, 3.5–4 mm AP Thickness (+0.02 mm/yr) & Capsule/Zonules",
+        "src": "/radiology/surg-eye-lens-gross-anatomy-dimensions-diagram.webp"
+      }
+    ],
+    "findings": [
+      "Phacomorphic glaucoma (secondary ANGLE-CLOSURE): Swollen intumescent cataract pushes iris anteriorly causing pupillary block & very shallow AC -> acutely lower IOP (acetazolamide, topical beta-blocker/alpha-agonist, hyperosmotic), laser peripheral iridotomy (LPI), then definitive cataract extraction.",
+      "Phacolytic glaucoma (secondary OPEN-ANGLE): Hypermature cataract leaks denatured lens proteins through an intact capsule; macrophages engorged with protein clog the trabecular meshwork (deep AC with flare/white particles) -> lower IOP + topical steroids + urgent lens extraction.",
+      "Three main age-related cataracts: Nuclear sclerotic (slow central yellowing, distance > near impairment, myopic shift/'second sight'), Cortical (wedge/spoke opacities, glare), Posterior Subcapsular / PSC (younger patients, steroid/DM/uveitis/trauma, severe glare in bright light & near-vision loss).",
+      "Ectopia lentis (lens subluxation -> monocular diplopia, iridodonesis, high astigmatism): Marfan syndrome typically displaces superotemporally; Homocystinuria typically displaces inferonasally; Weill-Marchesani presents with microspherophakia.",
+      "Hypermature/Morgagnian cataract (liquefied cortex with inferiorly sunken dense brown nucleus) risks phacolytic glaucoma and lens-induced uveitis."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Diseases of the lens.pdf (p.2, 15–16, 18, 20–21, 23–24)"
+  },
+  {
+    "id": "surg-eye-eyelid-lacrimal-orbit-ct-tao-orbital-cellulitis",
+    "ward": "SURG",
+    "modality": "Ophthalmology Eyelid/Lacrimal Anatomy & Orbital CT Pathology Atlas",
+    "diagnosis": "Eyelid, Lacrimal & Orbital Emergencies: Orbital Septum Anatomy, Hordeolum (Zeis/Meibomian), Lacrimal System, Thyroid Orbitopathy CT (Tendon-Sparing) & Orbital Cellulitis CT",
+    "image": "/radiology/surg-eye-orbital-cellulitis-axial-ct-sinusitis-abscess.webp",
+    "images": [
+      {
+        "view": "Orbital Cellulitis Axial CT Orbit — Ethmoid Sinusitis with Intraorbital Subperiosteal Abscess & Proptosis (Urgent IV Antibiotics + ENT)",
+        "src": "/radiology/surg-eye-orbital-cellulitis-axial-ct-sinusitis-abscess.webp"
+      },
+      {
+        "view": "Thyroid-Associated Orbitopathy (TAO / Graves) CT Orbit — Fusiform Extraocular Muscle Belly Enlargement SPARING Tendon (I'M SLOw: IR/MR)",
+        "src": "/radiology/surg-eye-thyroid-orbitopathy-tao-ct-sparing-tendon.webp"
+      },
+      {
+        "view": "Upper & Lower Eyelid Cross-Sectional Anatomy — Orbital Septum Boundary Separating Preseptal vs Orbital Cellulitis",
+        "src": "/radiology/surg-eye-upper-lower-eyelid-orbital-septum-anatomy.webp"
+      },
+      {
+        "view": "Eyelid Gland Anatomy — Meibomian Gland (Tarsal Plate), Gland of Zeis (Sebaceous) & Gland of Moll (Apocrine Sweat)",
+        "src": "/radiology/surg-eye-eyelid-glands-meibomian-zeis-moll-anatomy.webp"
+      },
+      {
+        "view": "External Hordeolum (Zeis/Moll Stye at Lash Margin) vs Internal Hordeolum (Acute Suppurative Meibomian Gland)",
+        "src": "/radiology/surg-eye-hordeolum-external-vs-internal-gland-diagram.webp"
+      },
+      {
+        "view": "Lacrimal Drainage System Anatomy — Punctum -> Superior/Inferior Canaliculi -> Common Canaliculus -> Lacrimal Sac -> Nasolacrimal Duct",
+        "src": "/radiology/surg-eye-lacrimal-drainage-system-punctum-nld-anatomy.webp"
+      }
+    ],
+    "findings": [
+      "Orbital septum is the critical fascial landmark dividing Preseptal cellulitis (anterior to septum: lid erythema/swelling ONLY, normal VA/EOM/pupils) from Orbital cellulitis (posterior to septum: pain on eye movement, restricted EOM, proptosis, chemosis, ↓VA or RAPD — vision/life-threatening emergency!).",
+      "Orbital cellulitis CT findings: adjacent ethmoid/frontal sinusitis, orbital fat stranding, and subperiosteal/intraorbital abscess -> admit for emergent IV broad-spectrum antibiotics, urgent Ophthalmology + ENT consult, and surgical drainage if abscess/vision threat.",
+      "Thyroid-Associated Orbitopathy (TAO) classic CT hallmark: fusiform enlargement of extraocular muscle BELLIES with TENDON SPARING (most frequently Inferior Rectus -> Medial Rectus -> Superior Rectus -> Lateral Rectus, 'I'M SLOw'); differentiate from orbital myositis (involves tendon).",
+      "Hordeolum (acute painful Staph abscess: External = Zeis/Moll gland; Internal = Meibomian gland -> warm compress + topical antibiotic) vs Chalazion (chronic painless lipogranuloma of Meibomian gland -> warm compress or I&C).",
+      "Nasolacrimal duct obstruction (NLDO) causes epiphora & acute dacryocystitis (medial canthal tender swelling below medial canthal tendon -> systemic antibiotics; avoid probing during acute infection)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Disease of the eyelid.pdf (p.2, 4, 9, 24, 31–32)"
+  },
+  {
+    "id": "ped-eye-eom-innervation-refractive-error-rop-screening",
+    "ward": "PED",
+    "modality": "Pediatric Ophthalmology EOM Mechanics, Optics & ROP Screening Atlas",
+    "diagnosis": "Pediatric Ophthalmology, Extraocular Muscles & ROP: 6 EOM Primary/Secondary/Tertiary Actions, CN III/IV/VI, Refractive Errors & Retinopathy of Prematurity (ROP)",
+    "image": "/radiology/ped-eye-extraocular-muscles-primary-secondary-tertiary-table.webp",
+    "images": [
+      {
+        "view": "Extraocular Muscles (EOM) Primary, Secondary & Tertiary Action Table (MR/LR/SR/IR/SO/IO — SINRAD Mnemonic)",
+        "src": "/radiology/ped-eye-extraocular-muscles-primary-secondary-tertiary-table.webp"
+      },
+      {
+        "view": "Orbit & Extraocular Muscle Gross Anatomy — 4 Rectus Muscles (Annulus of Zinn) & 2 Oblique Muscles (Trochlea)",
+        "src": "/radiology/ped-eye-extraocular-muscles-4rectus-2oblique-anatomy.webp"
+      },
+      {
+        "view": "Vertical & Oblique EOM Vector Geometry (SR 23° / IR 23° / SO 51° / IO 51° Relative to Visual Axis)",
+        "src": "/radiology/ped-eye-extraocular-muscles-sr-ir-so-io-vector-diagrams.webp"
+      },
+      {
+        "view": "Cranial Nerve Innervation of EOM (LR6 SO4 R3 — CN III Oculomotor, CN IV Trochlear, CN VI Abducens)",
+        "src": "/radiology/ped-eye-extraocular-muscles-cn3-cn4-cn6-innervation.webp"
+      },
+      {
+        "view": "Pediatric Refractive Errors — Emmetropia vs Myopia (Focal Point Anterior) vs Hyperopia (Posterior) vs Astigmatism",
+        "src": "/radiology/ped-eye-refractive-error-myopia-hyperopia-astigmatism.webp"
+      },
+      {
+        "view": "Retinopathy of Prematurity (ROP) Screening Criteria (BW ≤1,500 g or GA ≤30–33 wk) & Fundus Progression Stages",
+        "src": "/radiology/ped-eye-retinopathy-of-prematurity-rop-screening-fundus.webp"
+      }
+    ],
+    "findings": [
+      "Extraocular muscle innervation rule (LR6 SO4 R3): Lateral Rectus = CN VI (abduction); Superior Oblique = CN IV (intorsion, depression in adduction); SR, IR, MR, IO & Levator palpebrae = CN III.",
+      "EOM action mechanics ('SINRAD' — Superiors Intort, Recti Adduct): SR elevates/intorts/adducts (best elevator in abduction); IR depresses/extorts/adducts (best depressor in abduction); SO intorts/depresses/abducts (best depressor in adduction); IO extorts/elevates/abducts (best elevator in adduction).",
+      "Superior Oblique (CN IV) palsy is the most common isolated vertical muscle palsy -> hypertropia of affected eye worse on ipsilateral head tilt and contralateral gaze -> child adopts contralateral head tilt (abnormal head posture).",
+      "Retinopathy of Prematurity (ROP) screening indications: Birth weight ≤1,500 g OR gestational age ≤30–33 weeks, plus selected larger/older unstable preterm infants exposed to supplemental O₂, sepsis, or NEC; untreated high-stage ROP progresses to tractional retinal detachment.",
+      "Urgent pediatric ophthalmology referral red flags: ANY leukocoria or asymmetric Brückner red reflex (rule out retinoblastoma & congenital cataract!), constant strabismus or esodeviation persisting >4 months, nystagmus, or anisometropic/deprivation amblyopia risk (treat early before age 6–7 yr)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Pediatric and strabismus.pdf (p.4, 6–7, 9, 41, 51)"
+  },
+  {
+    "id": "ortho-rehab-peripheral-nerve-injury-electrodiagnosis-ncs-emg",
+    "ward": "ORTHO",
+    "modality": "Rehabilitation Medicine Peripheral Nerve Injury & Electrodiagnosis (NCS/EMG) Atlas",
+    "diagnosis": "Peripheral Nerve Injury & Basic Electrodiagnosis (NCS/EMG): Seddon/Sunderland Grade 1–6, Wallerian Degeneration, CTS Tests, Conduction Block vs Axonal Loss, Pre/Post-Ganglionic SNAP & EMG",
+    "image": "/radiology/ortho-edx-seddon-sunderland-grade-1-6-classification-table.webp",
+    "images": [
+      {
+        "view": "Seddon & Sunderland Peripheral Nerve Injury Classification Table (Neurapraxia Grade 1 -> Axonotmesis 2–4 -> Neurotmesis 5–6)",
+        "src": "/radiology/ortho-edx-seddon-sunderland-grade-1-6-classification-table.webp"
+      },
+      {
+        "view": "Peripheral Nerve Cross-Sectional Anatomy — Epineurium, Perineurium, Endoneurium, Schwann Cell Myelin & Axon",
+        "src": "/radiology/ortho-edx-peripheral-nerve-epineurium-myelin-axon-anatomy.webp"
+      },
+      {
+        "view": "Wallerian Degeneration Timeline (7–21 Days Distal to Axonal Lesion — Optimal Window to Perform EDX ~3 Weeks Post-Injury)",
+        "src": "/radiology/ortho-edx-wallerian-degeneration-7-21-days-diagram.webp"
+      },
+      {
+        "view": "Myotome Key Muscle Table (C5–T1 Upper Limb & L2–S1 Lower Limb Peripheral Nerve Mapping)",
+        "src": "/radiology/ortho-edx-myotome-key-muscle-table-c5-t1-l2-s1.webp"
+      },
+      {
+        "view": "Carpal Tunnel Syndrome (Median Neuropathy at Wrist) Provocative Tests — Phalen, Carpal Compression (Sens 87%) & Tinel (Spec 94–98%)",
+        "src": "/radiology/ortho-edx-carpal-tunnel-phalen-compression-tinel-tests.webp"
+      },
+      {
+        "view": "Motor NCS Waveforms — Neurapraxia (Focal Conduction Block Across Lesion, Normal Distal CMAP) vs Axonotmesis (Low Distal & Proximal CMAP)",
+        "src": "/radiology/ortho-edx-ncs-axonotmesis-vs-neurapraxia-conduction-block.webp"
+      },
+      {
+        "view": "Pre-Ganglionic (Radiculopathy: NORMAL SNAP Despite Numbness) vs Post-Ganglionic (Plexopathy/Peripheral Nerve: ABNORMAL SNAP)",
+        "src": "/radiology/ortho-edx-preganglionic-vs-postganglionic-snap-waveform.webp"
+      },
+      {
+        "view": "Needle EMG Abnormal Spontaneous Activity — Positive Sharp Waves (Axonal Denervation) & Complex Repetitive Discharges",
+        "src": "/radiology/ortho-edx-emg-positive-sharp-wave-crd-spontaneous-activity.webp"
+      },
+      {
+        "view": "Needle EMG Fibrillation Potentials — Hallmarks of Active Axonal Loss / Muscle Fiber Membrane Instability (Appear 2–3 Weeks)",
+        "src": "/radiology/ortho-edx-emg-fibrillation-potentials-axonal-denervation.webp"
+      }
+    ],
+    "findings": [
+      "Seddon / Sunderland nerve injury grading: Grade 1 (Neurapraxia) = focal demyelination/conduction block WITHOUT Wallerian degeneration (full recovery weeks–3 mo); Grades 2–4 (Axonotmesis) = axonal disruption with Wallerian degeneration (regrowth ~1 mm/day); Grade 5 (Neurotmesis) = complete nerve transection requiring surgical repair.",
+      "Timing of Electrodiagnosis (NCS/EMG): Wait ~3 weeks (14–21 days) after acute peripheral nerve injury for Wallerian degeneration & needle EMG denervation potentials (fibrillations & positive sharp waves) to appear fully.",
+      "Demyelination vs Axonopathy on NCS: Earliest sign of demyelination is PROLONGED latency / slowed conduction velocity or focal conduction block (preserved distal CMAP); axonal loss causes REDUCED CMAP/SNAP amplitude.",
+      "Localization gold rule (DRG intactness): Pre-ganglionic lesions (e.g., cervical/lumbar radiculopathy proximal to dorsal root ganglion) show NORMAL SNAP despite clinical sensory loss; Post-ganglionic lesions (plexopathy, mononeuropathy) show REDUCED/ABSENT SNAP.",
+      "Carpal Tunnel Syndrome (median neuropathy at wrist): Nocturnal paresthesia in radial 3.5 digits sparing palmar cutaneous branch (thenar eminence skin), Phalen's test, Carpal compression test (Sens 87%), Tinel's sign (Spec 94–98%); treat with neutral wrist night splint (EMEMO) or surgical release if thenar atrophy/severe axonal loss."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Basic Electrodiagnosis & Peripheral Nerve Injury.pdf (p.5, 10–11, 13, 22, 65, 68, 74–75)"
+  },
+  {
+    "id": "med-rehab-stroke-recovery-brunnstrom-barthel-dysphagia-aphasia",
+    "ward": "MED",
+    "modality": "Physical Medicine & Stroke Rehabilitation Clinical Reference Atlas",
+    "diagnosis": "Stroke Rehabilitation: 3–6 Month Golden Recovery Window, Acute Positioning (APSS), 40% Silent Aspiration Dysphagia Screen, Barthel Index, Brunnstrom Stages I–VI & Aphasia Tree",
+    "image": "/radiology/med-rehab-stroke-brunnstrom-motor-recovery-stages-i-vi.webp",
+    "images": [
+      {
+        "view": "Brunnstrom Motor Recovery Stages (Stage I Flaccidity -> Stage III Peak Spasticity/Synergy -> Stage VI Isolated Coordinated Control)",
+        "src": "/radiology/med-rehab-stroke-brunnstrom-motor-recovery-stages-i-vi.webp"
+      },
+      {
+        "view": "Neurologic Recovery Time Course After Stroke — Rapid First 3 Months & 3–6 Month Rehabilitation Golden Period",
+        "src": "/radiology/med-rehab-stroke-neurologic-recovery-3-6mo-golden-curve.webp"
+      },
+      {
+        "view": "Acute Phase Hemispheric Stroke Positioning Protocol (APSS) — Supine, Side-Lying & Sitting Joint Protection",
+        "src": "/radiology/med-rehab-stroke-acute-phase-apss-positioning-guide.webp"
+      },
+      {
+        "view": "Post-Stroke Dysphagia Screening — 40% Silent Aspiration Risk, NPO Until Alert & Bedside Water Swallow Test",
+        "src": "/radiology/med-rehab-stroke-dysphagia-40pct-silent-aspiration-screen.webp"
+      },
+      {
+        "view": "Barthel Index (10-Item Basic ADL Independence Scale, 0–100 Points — Functional Outcome Benchmark)",
+        "src": "/radiology/med-rehab-stroke-barthel-index-10-item-adl-scale.webp"
+      },
+      {
+        "view": "Types of Aphasia Bedside Classification Tree — Fluency, Auditory Comprehension & Repetition (Broca, Wernicke, Global, Conduction)",
+        "src": "/radiology/med-rehab-stroke-aphasia-types-fluency-comprehension-tree.webp"
+      }
+    ],
+    "findings": [
+      "Golden period of stroke rehabilitation is the first 3–6 months post-onset (most rapid neurologic recovery occurs in the first 3 months via reperfusion, edema resolution, and neuroplasticity); start acute positioning & passive/active ROM within 24–48 h once medically stable.",
+      "Brunnstrom 6 recovery stages: Stage I = flaccidity (no voluntary movement); Stage II = minimal synergy + emerging spasticity; Stage III = marked/peak spasticity with basic limb synergies; Stage IV = out-of-synergy movement, decreasing spasticity; Stage V = selective control; Stage VI = isolated coordinated movement.",
+      "Post-stroke dysphagia affects a major share of acute stroke patients, with ~40% experiencing SILENT aspiration (aspiration without cough): keep NPO and use NG tube if obtunded; screen alert patients with bedside small-water test watching for cough, wet/gurgly voice, or SpO₂ drop.",
+      "Barthel Index (10 basic ADL domains, score 0–100) quantifies functional disability and guides inpatient rehabilitation admission & caregiver training; walking independence generally requires hip flexors ≥ grade 4 and knee extensors ≥ grade 3.",
+      "Bedside Aphasia decision tree (Fluency -> Comprehension -> Repetition): Non-fluent + Intact comprehension + Poor repetition = Broca; Fluent + Poor comprehension + Poor repetition = Wernicke; Non-fluent + Poor comprehension + Poor repetition = Global; Fluent + Intact comprehension + Poor repetition = Conduction."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/-Stroke Rehab.pdf (p.9, 16, 18, 40, 51, 55)"
+  },
+  {
+    "id": "med-acidbase-winters-anion-gap-delta-toxic-alcohol-alkalosis",
+    "ward": "MED",
+    "modality": "Nephrology & Critical Care Acid-Base Interpretation & Toxicology Atlas",
+    "diagnosis": "Acid-Base Disorders Stepwise Atlas: Winter's Formula, Respiratory 1–4 / 2–5 Rules, Anion Gap Gamblegram, Delta-Delta Ratio, Toxic Alcohols Osmolar Gap & Metabolic Alkalosis (Vomiting)",
+    "image": "/radiology/med-acidbase-metabolic-winters-formula-compensation-table.webp",
+    "images": [
+      {
+        "view": "Metabolic Compensation Formulas — Winter's Formula pCO₂ = [1.5 × HCO₃] + 8 ± 2 (Acidosis) & pCO₂ = HCO₃ + 15 (Alkalosis)",
+        "src": "/radiology/med-acidbase-metabolic-winters-formula-compensation-table.webp"
+      },
+      {
+        "view": "Respiratory Acidosis & Alkalosis Acute vs Chronic Compensation Table (1–4 Acidosis / 2–5 Alkalosis Rules per 10 mmHg pCO₂)",
+        "src": "/radiology/med-acidbase-respiratory-acute-chronic-1-4-2-5-compensation.webp"
+      },
+      {
+        "view": "Acid-Base Compensatory Timeline — Instant ECF Buffering -> Hours Respiratory Compensation -> Days Renal HCO₃/H⁺ Excretion",
+        "src": "/radiology/med-acidbase-compensatory-mechanism-ecf-resp-renal-curve.webp"
+      },
+      {
+        "view": "Serum Anion Gap Gamblegram — Normal vs Normal-AG (Hyperchloremic Diarrhea/RTA) vs Wide-AG Metabolic Acidosis",
+        "src": "/radiology/med-acidbase-serum-anion-gap-gamblegram-nagma-vs-hagma.webp"
+      },
+      {
+        "view": "Delta-Delta Ratio (ΔAG / ΔHCO₃) Graph — <1 (HAGMA + NAGMA), 1–2 (Pure HAGMA), >2 (HAGMA + Metabolic Alkalosis)",
+        "src": "/radiology/med-acidbase-delta-delta-ratio-mixed-disorder-graph.webp"
+      },
+      {
+        "view": "Toxic Alcohols Comparison Table — Methanol, Ethylene Glycol, Propylene Glycol & Isopropanol (Osmolar Gap >10 mOsm/kg & Fomepizole/HD)",
+        "src": "/radiology/med-acidbase-toxic-alcohols-methanol-ethylene-glycol-og-table.webp"
+      },
+      {
+        "view": "Metabolic Alkalosis Urinary Electrolytes Table — Vomiting (Recent vs Remote: Low Urine Cl⁻), Diuretics, Bartter & Gitelman",
+        "src": "/radiology/med-acidbase-metabolic-alkalosis-vomiting-diuretic-urine-cl.webp"
+      }
+    ],
+    "findings": [
+      "Metabolic compensation cutoffs: Metabolic Acidosis Winter's formula expected PaCO₂ = (1.5 × HCO₃⁻) + 8 ± 2 mmHg; Metabolic Alkalosis expected PaCO₂ = HCO₃⁻ + 15 (or ΔPaCO₂ ≈ 0.7 × ΔHCO₃⁻).",
+      "Respiratory compensation rules (per 10 mmHg ΔPaCO₂): Respiratory Acidosis ΔHCO₃⁻ = +1 mEq/L (acute) vs +4 mEq/L (chronic); Respiratory Alkalosis ΔHCO₃⁻ = −2 mEq/L (acute) vs −5 mEq/L (chronic).",
+      "Always calculate Corrected Anion Gap for hypoalbuminemia: Corrected AG = [Na⁺ − (Cl⁻ + HCO₃⁻)] + 2.5 × (4 − Albumin g/dL); Normal AG = 10–12 mEq/L.",
+      "Delta-Delta Ratio (ΔAG / ΔHCO₃ = [AG − 12] / [24 − HCO₃]): <1 indicates coexisting HAGMA + NAGMA (or hyperchloremic acidosis); 1–2 = pure HAGMA; >2 = coexisting HAGMA + Metabolic Alkalosis (or chronic respiratory acidosis compensation).",
+      "High Osmolar Gap (>10–25 mOsm/kg; Calc Osm = 2Na + BUN/2.8 + Glucose/18) + HAGMA: Methanol (formic acid -> visual loss/blindness, treat fomepizole + folate ± HD) vs Ethylene glycol (oxalic acid -> AKI + Ca-oxalate crystals, treat fomepizole + thiamine/pyridoxine ± HD); Isopropanol causes high OG with NORMAL AG & ketosis.",
+      "Vomiting / Hyperemesis Gravidarum metabolic alkalosis: Gastric HCl loss generates hypokalemic hypochloremic metabolic alkalosis maintained by volume/chloride depletion -> Saline-responsive (low urine Cl⁻ <20 mEq/L; note recent active vomiting may have high urine Na⁺/K⁺ due to bicarbonaturia, so Urine Cl⁻ is the reliable marker!)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Acid Base.pdf (p.5, 21–22, 33, 38, 57, 72)"
+  },
+  {
+    "id": "obgyn-medical-complications-pregnancy-cardiac-who-thyroid-dm",
+    "ward": "OBGYN",
+    "modality": "Obstetrics Medical Complications in Pregnancy Reference Atlas",
+    "diagnosis": "Medical Complications in Pregnancy (Cardiac, Thyroid & Diabetes): Physiologic EKG Changes, Modified WHO Cardiac Risk, Maternal Thyroid/Iodine +50%, Overt DM Malformations & GDM OGTT Targets",
+    "image": "/radiology/obgyn-medcomp-who-cardiovascular-risk-classification-pregnancy.webp",
+    "images": [
+      {
+        "view": "Modified WHO Cardiovascular Risk Classification in Pregnancy (WHO Class I–II Low-Moderate Risk Conditions & Cardiology Follow-Up)",
+        "src": "/radiology/obgyn-medcomp-who-cardiovascular-risk-classification-pregnancy.webp"
+      },
+      {
+        "view": "Physiologic Cardiovascular, CXR & EKG Changes in Normal Pregnancy (Left Axis Deviation, Q in II/III/aVF, T-Inversion V1–V3)",
+        "src": "/radiology/obgyn-medcomp-cardiovascular-physiologic-ekg-changes-pregnancy.webp"
+      },
+      {
+        "view": "Maternal Thyroid Physiology (+50% Thyroxine Synthesis & Renal Clearance) & WHO Pregnancy Iodine Requirement (250 mcg/day)",
+        "src": "/radiology/obgyn-medcomp-thyroid-physiology-iodine-250mcg-pregnancy.webp"
+      },
+      {
+        "view": "Preconception Diabetes Glycemic Targets (Pre-Meal 80–110, 2h PP <155 mg/dL, Target A1C <6.5% ADA)",
+        "src": "/radiology/obgyn-medcomp-preconception-dm-glycemic-a1c-targets.webp"
+      },
+      {
+        "view": "Table 60-6 Congenital Malformations in Overt Pregestational DM (Sacral Agenesis OR 80.2, AVSD OR 10.5, NTD & Macrosomia/IUD)",
+        "src": "/radiology/obgyn-medcomp-overt-dm-congenital-malformations-sacral-agenesis.webp"
+      },
+      {
+        "view": "GDM Screening & Diagnosis Thresholds — 1-Step 75g OGTT (92 / 180 / 153 mg/dL) vs ACOG 2-Step (50g GCT + 100g OGTT at 24–28 wk)",
+        "src": "/radiology/obgyn-medcomp-gdm-1step-75g-vs-2step-100g-ogtt-thresholds.webp"
+      }
+    ],
+    "findings": [
+      "Normal physiologic cardiovascular changes in pregnancy: elevated diaphragm displaces heart upward/leftward (pseudo-cardiomegaly on CXR, benign pericardial effusion), slight left axis deviation on EKG, small Q waves in II/III/aVF, and flat/inverted T waves in III & V1–V3.",
+      "Maternal thyroid physiology: pregnancy increases thyroxine synthesis, TBG, and renal iodine clearance by ~50% (WHO iodine requirement = 250 mcg/day); high 1st-trimester hCG (especially in Hyperemesis Gravidarum / molar / twins) cross-reacts with TSH receptor causing transient gestational thyrotoxicosis (distinguish from Graves' by TRAb & lack of goiter/ophthalmopathy).",
+      "Pregestational overt diabetes preconception targets (ADA/ACOG): A1C <6.5% (dramatically reduces congenital anomalies such as CHD/AVSD OR 10.5, neural tube defects, and pathognomonic Caudal Regression / Sacral Agenesis OR 80.2!), pre-meal 80–110 mg/dL, 2-h PP <155 mg/dL.",
+      "GDM universal screening at 24–28 wk (ACOG 2-step: 50g GCT then 100g OGTT; IADPSG 1-step: 75g OGTT fasting ≥92, 1-h ≥180, or 2-h ≥153 mg/dL); pregnancy glycemic control targets = Fasting <95 mg/dL and 2-h postprandial <120 mg/dL (Insulin is 1st-line).",
+      "Postpartum GDM follow-up: Perform 75g OGTT at 4–12 weeks postpartum (and q1–2 yr) to screen for overt T2DM; GDM recurrence rate in future pregnancies is ~48%."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/-Medical complication in pregnancy.pdf (p.4, 9, 13, 25, 34, 53)"
+  },
+  {
+    "id": "obgyn-breech-presentation-minor-gyn-procedures-atlas",
+    "ward": "OBGYN",
+    "modality": "Obstetrics Breech Anatomy (Williams) & Minor Office GYN Procedures Atlas",
+    "diagnosis": "Breech Presentations (Frank / Complete / Footling) & Minor GYN Office Procedures (Cervical Punch Biopsy, Endocervical Curettage & Bartholin Marsupialization)",
+    "image": "/radiology/obgyn-breech-frank-and-complete-presentation-williams-diagram.webp",
+    "images": [
+      {
+        "view": "Frank Breech (Hips Flexed, Knees Extended — Most Common 50–70%) & Complete Breech (Hips & Knees Flexed) — Williams Obstetrics",
+        "src": "/radiology/obgyn-breech-frank-and-complete-presentation-williams-diagram.webp"
+      },
+      {
+        "view": "Incomplete / Footling Breech (One or Both Feet Extended Below Buttocks — Highest Umbilical Cord Prolapse Risk ~10%)",
+        "src": "/radiology/obgyn-breech-footling-presentation-williams-diagram.webp"
+      },
+      {
+        "view": "Cervical Punch Biopsy & Curettage Instrument Set (Tischler Biopsy Forceps, Speculum, Sponge Forceps, Monsel's Solution)",
+        "src": "/radiology/obgyn-minor-proc-cervical-punch-biopsy-curettage-tools.webp"
+      },
+      {
+        "view": "Colposcopy-Directed Cervical Punch Biopsy & Endocervical Curettage (ECC) Anatomical Sampling Sites Diagram",
+        "src": "/radiology/obgyn-minor-proc-endocervical-curettage-biopsy-sites-diagram.webp"
+      },
+      {
+        "view": "Bartholin Gland Cyst / Abscess Marsupialization — 4-Step Incision, Drainage & Delayed-Absorbable Eversion Suturing Diagram",
+        "src": "/radiology/obgyn-minor-proc-bartholin-cyst-marsupialization-steps.webp"
+      }
+    ],
+    "findings": [
+      "Three breech presentation types (Williams Obstetrics): Frank breech (50–70% at term: hips flexed, knees extended — lowest cord prolapse risk ~0.5%), Complete breech (5–10%: hips & knees flexed), and Incomplete/Footling breech (10–30%: one/both feet presenting — HIGHEST cord prolapse risk ~10%).",
+      "Vaginal breech assisting maneuvers (CTA 8): Hands-off until umbilicus delivers, Pinard maneuver if extended legs, Lovset/Müller for shoulders, Mauriceau-Smellie-Veit maneuver (index/middle fingers on maxilla + suprapubic pressure) or Piper forceps for aftercoming head (avoid fetal neck hyperextension!).",
+      "Cervical punch biopsy & Fractional Curettage (CTA 2): Contraindicated in pregnancy (especially ECC/endometrial curettage!); perform endocervical curettage FIRST before sounding/dilating and endometrial curettage so endocervical vs endometrial specimens stay strictly separate (use Monsel's solution/gauze packing for bleeding).",
+      "Bartholin cyst/abscess marsupialization: Incise vertically on mucosal vestibule (NOT skin), drain cavity, break loculations, and evert cyst wall edges to vestibular mucosa with interrupted 2-0/3-0 delayed-absorbable sutures (Vicryl/chromic catgut) to create a permanent drainage pouch."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Material/Obstetrics and Gynecology Board Review (p.97–98, Williams) & Lecture/GYNE/Manakin yr4 slide.pdf (p.2–3, 9)"
   }
 ]

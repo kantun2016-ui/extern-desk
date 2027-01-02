@@ -12552,5 +12552,518 @@
       "Hypertrophic Scar vs Keloid clinical differentiation: Hypertrophic scars stay strictly WITHIN original wound borders, appear within weeks, often form contractures across flexor surfaces, partially regress in 1–2 yr, and respond well to surgical release/silicone; Keloids grow BEYOND original wound margins, emerge months later, rarely regress, and have high recurrence after excision alone (require intralesional triamcinolone ± radiation/silicone)."
     ],
     "source_note": "GoodNotes/MDCU/Y4/SURGERY/Plastic/Wound Healing.pdf (Division of Plastic Surgery BAH p.2, 3, 7, 15)"
+  },
+  {
+    "id": "med-anaphylaxis-thai-cpg-2560-wao-2020-epinephrine-algorithm",
+    "ward": "MED",
+    "modality": "Thai National CPG 2560 Flowchart, WAO 2020 Mechanisms & Epinephrine Pharmacokinetics",
+    "diagnosis": "Anaphylaxis (Thai CPG 2560 & WAO 2020): Diagnostic Criteria, IM vs SC Epinephrine Pharmacokinetics, Initial Resuscitation Flowchart & Admission Criteria",
+    "image": "/radiology/med-anaphylaxis-thai-cpg-2560-initial-management-flowchart.webp",
+    "images": [
+      {
+        "view": "Thai National Anaphylaxis CPG 2560 — Initial Management Flowchart in Healthcare Facilities",
+        "src": "/radiology/med-anaphylaxis-thai-cpg-2560-initial-management-flowchart.webp"
+      },
+      {
+        "view": "WAO 2020 Anaphylaxis Mechanisms — IgE-Dependent, IgE-Independent & Direct Mast Cell Activation",
+        "src": "/radiology/med-anaphylaxis-wao-2020-immunologic-mechanisms.webp"
+      },
+      {
+        "view": "Frequency of Clinical Manifestations by Organ System (Cutaneous 90%, Respiratory 40–60%, CV 30–35%, GI 25–30%)",
+        "src": "/radiology/med-anaphylaxis-signs-symptoms-frequency-thai-cpg.webp"
+      },
+      {
+        "view": "First-Line Epinephrine (1:1,000) IM vs Refractory IV Infusion & Cardiac Arrest Dosing (Adult & Pediatric)",
+        "src": "/radiology/med-anaphylaxis-epinephrine-im-iv-dosing-thai-cpg.webp"
+      },
+      {
+        "view": "Epinephrine Pharmacokinetics — Time to Cmax: Intramuscular Anterolateral Thigh (8 ± 2 min) vs Subcutaneous (34 ± 14 min)",
+        "src": "/radiology/med-anaphylaxis-epinephrine-im-vs-sc-cmax-time-curve.webp"
+      },
+      {
+        "view": "Second-Line Corticosteroids & Adjunct Therapy (Not Life-Saving — Never Delay Epinephrine)",
+        "src": "/radiology/med-anaphylaxis-corticosteroids-admission-criteria-thai.webp"
+      }
+    ],
+    "findings": [
+      "First-line life-saving therapy (Thai CPG 2560 / WAO 2020): Epinephrine 1:1,000 (1 mg/mL) at 0.01 mg/kg IM into the mid-anterolateral thigh (max 0.3 mg in prepubertal children <35–40 kg; 0.2–0.5 mg in adults), repeatable every 5–15 min.",
+      "IM anterolateral thigh injection achieves peak plasma epinephrine (Cmax) in 8 ± 2 min vs 34 ± 14 min via subcutaneous route (p < 0.05) — NEVER use SC or deltoid IM as first-line.",
+      "Refractory anaphylaxis not responding to repeated IM epinephrine + IV crystalloid resuscitation requires continuous IV Epinephrine infusion (adults 1–4 mcg/min; pediatrics 0.1 mcg/kg/min) with continuous ECG/BP monitoring.",
+      "Cutaneous findings (urticaria/angioedema) occur in ~90% of cases, but up to 10% present WITHOUT skin signs — abrupt hypotension or acute bronchospasm/laryngeal edema after known allergen exposure still meets anaphylaxis criteria.",
+      "Antihistamines (Diphenhydramine/CPM) and corticosteroids (Methylprednisolone 1–2 mg/kg or Hydrocortisone 4–8 mg/kg) are strictly SECOND-LINE and NOT life-saving; never delay IM epinephrine or airway management to administer them.",
+      "Serum total tryptase peaks 60–90 min post-onset (obtain within 1–2 h, no later than 5 h); observe all patients ≥ 4–8 h and admit severe/protracted cases (>1 dose epinephrine, hypotension, asthma/beta-blocker use, prior biphasic reaction)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/-Anaphylaxis.pdf (Thai National Anaphylaxis CPG 2560 & WAO 2020 p.11–12, 17, 19, 22, 38)"
+  },
+  {
+    "id": "med-ada-dka-hhs-eudka-sglt2i-four-pillars-resolution-protocol",
+    "ward": "MED",
+    "modality": "ADA Hyperglycemic Crises Consensus Comparison Matrix, 4-Pillar Protocol & Pitfalls",
+    "diagnosis": "Hyperglycemic Crises (Latest ADA Consensus): DKA vs HHS vs SGLT2i Euglycemic DKA (euDKA), 4-Pillar Bedside Protocol, Never-Event Pitfalls & Resolution Criteria",
+    "image": "/radiology/med-ada-dka-hhs-eudka-three-way-comparison-matrix.webp",
+    "images": [
+      {
+        "view": "Three-Way Diagnostic & Clinical Comparison Matrix — Classic DKA vs Hyperosmolar HHS vs SGLT2i Euglycemic DKA",
+        "src": "/radiology/med-ada-dka-hhs-eudka-three-way-comparison-matrix.webp"
+      },
+      {
+        "view": "Major Paradigm Shifts in Latest ADA Consensus (Glucose ≥200 mg/dL, β-OHB ≥3.0 mmol/L, Balanced Crystalloids, 0.05 U/kg/h HHS)",
+        "src": "/radiology/med-ada-dka-hhs-eudka-paradigm-shifts-updates.webp"
+      },
+      {
+        "view": "Master Bedside Algorithm — The 4 Pillars of Crisis Care (IV Fluids, Potassium, Insulin, Dextrose Co-Infusion)",
+        "src": "/radiology/med-ada-dka-hhs-eudka-master-4-pillars-algorithm.webp"
+      },
+      {
+        "view": "Critical Pitfalls & Bedside 'Never Events' (Starting Insulin When K+ <3.5, Stopping Insulin Too Early, Rapid HHS Osmolality Drop)",
+        "src": "/radiology/med-ada-dka-hhs-eudka-critical-pitfalls-part1.webp"
+      },
+      {
+        "view": "Crisis Resolution Criteria (DKA/euDKA vs HHS), 1–2 Hour SubQ Basal Overlap & Perioperative SGLT2i Hold Rules",
+        "src": "/radiology/med-ada-dka-hhs-eudka-resolution-subq-transition.webp"
+      }
+    ],
+    "findings": [
+      "Latest ADA Consensus diagnostic updates: DKA glucose threshold lowered to ≥ 200 mg/dL (or any glucose with known DM/SGLT2i capturing euDKA); quantitative blood β-hydroxybutyrate ≥ 3.0 mmol/L replaces qualitative urine ketones; venous pH < 7.30 and/or HCO₃⁻ < 18 mmol/L replaces anion gap as primary criterion.",
+      "HHS diagnostic criteria: Blood glucose ≥ 600 mg/dL, effective osmolality ≥ 300 mOsm/kg (or total ≥ 320 mOsm/kg), venous pH ≥ 7.30, HCO₃⁻ ≥ 15–18 mmol/L, and minimal ketonemia (β-OHB < 3.0 mmol/L); coma is NOT required for diagnosis.",
+      "Potassium 'Never Event' safety rule: ALWAYS verify K+ ≥ 3.5 mmol/L before starting insulin; if K+ < 3.5 mmol/L, HOLD insulin and infuse KCl 10–20 mmol/h until K+ ≥ 3.5; if K+ 3.5–5.0, start insulin + add 10–20 mmol/L K+ targeting 4.0–5.0 mmol/L.",
+      "Insulin & dextrose co-infusion divergence: Classic DKA & euDKA use 0.1 U/kg/h fixed-rate IV regular insulin (add D5W/D10W at Hour 0 in euDKA or when BG < 250 mg/dL in DKA — NEVER turn off insulin while β-OHB ≥ 0.6 mmol/L); HHS uses 0.05 U/kg/h after fluid expansion with strict limits (osmolality drop ≤ 3–8 mOsm/kg/h, BG drop 90–120 mg/dL/h, Na change ≤ 10 mmol/L/24 h).",
+      "Resolution & transition rules: DKA resolves when BG < 200 mg/dL, blood β-OHB < 0.6 mmol/L, venous pH ≥ 7.30, and HCO₃⁻ ≥ 18 mmol/L; administer SubQ basal insulin 1–2 hours BEFORE stopping IV insulin drip to prevent rebound ketoacidosis.",
+      "Perioperative SGLT2i washout: hold canagliflozin/dapagliflozin/empagliflozin 3 days pre-op (ertugliflozin 4 days pre-op), and permanently discontinue after SGLT2i-induced euDKA."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/-ADA_DKA_HHS_euDKA_Cases_and_Pitfalls.pdf (ADA Hyperglycemic Crises Consensus p.2–3, 7–8, 10)"
+  },
+  {
+    "id": "med-psychiatric-emergency-agitation-violence-suicide-sad-persons",
+    "ward": "MED",
+    "modality": "Psychiatric Emergency 2026 Algorithms, OAS Violence Scale, SAD PERSONS & EPS Matrix",
+    "diagnosis": "Psychiatric Emergencies (2026): Organic vs Psychiatric Psychosis Red Flags, Acute Agitation/Violence Escalation Ladder, SAD PERSONS Suicide Risk & EPS Management",
+    "image": "/radiology/med-psych-emergency-antipsychotic-bzd-dosing-table.webp",
+    "images": [
+      {
+        "view": "Emergency Antipsychotic & Benzodiazepine Pharmacological Dosing Table for Acute Agitation & Psychosis",
+        "src": "/radiology/med-psych-emergency-antipsychotic-bzd-dosing-table.webp"
+      },
+      {
+        "view": "Acute Psychosis Red Flags for Organic / Medical & Suspected Autoimmune Encephalitis Causes",
+        "src": "/radiology/med-psych-emergency-organic-vs-autoimmune-psychosis-redflags.webp"
+      },
+      {
+        "view": "Violence Risk Assessment — Overt Aggression Scale (OAS) Urgency Levels & Response Times",
+        "src": "/radiology/med-psych-emergency-violence-oas-urgency-levels.webp"
+      },
+      {
+        "view": "Violence Management Escalation Ladder (Level I Non-Violent De-escalation vs Level II Standby Show of Force)",
+        "src": "/radiology/med-psych-emergency-violence-escalation-ladder-levels-1-2.webp"
+      },
+      {
+        "view": "Suicide Risk Stratification — SAD PERSONS & Modified Weighted SAD PERSONS Scale",
+        "src": "/radiology/med-psych-emergency-suicide-sad-persons-scale.webp"
+      },
+      {
+        "view": "Psychotropic Adverse Effects — Extrapyramidal Symptoms (EPS) Onset, Key Features & Acute Management Matrix",
+        "src": "/radiology/med-psych-emergency-extrapyramidal-symptoms-eps-matrix.webp"
+      }
+    ],
+    "findings": [
+      "Always rule out organic/medical causes FIRST before attributing acute agitation or psychosis to a psychiatric disorder: red flags include acute onset (hours/minutes), first episode at extreme age (>40–45 yr), non-auditory (visual/olfactory/tactile) hallucinations, abnormal vital signs, focal neurologic deficits, or fluctuating consciousness.",
+      "Suspected autoimmune encephalitis red flags: subacute psychosis + seizures (faciobrachial dystonic seizures), autonomic instability, catatonia, hyponatremia, suspected NMS, or CSF pleocytosis/oligoclonal bands.",
+      "Emergency rapid tranquilization dosing: Haloperidol 2.5–5 mg IM (watch EPS & QTc prolongation; avoid IV route when unmonitored) ± Lorazepam 0.5–3 mg PO/IM/IV (drug of choice for alcohol/sedative withdrawal agitation); Risperidone 0.5–1 mg or Olanzapine 5–10 mg for cooperative oral dosing.",
+      "Violence Escalation Ladder: Level I non-violent verbal de-escalation (safe distance, clear exit, remove hazards) → Level II show of force/medication offer when violence is imminent → Level III 5-point physical restraint strictly as last resort with continuous airway/vital-sign monitoring.",
+      "SAD PERSONS suicide risk scoring (Sex male, Age <19/>45, Depression, Previous attempt, Ethanol, Rational thinking loss, Social supports lacking, Organized plan, No spouse, Sickness): 0–2 discharge with follow-up, 3–4 close follow-up/consider admit, 5–6 strongly consider hospitalization, 7–10 hospitalize/commit (clinical judgment always supersedes score).",
+      "Acute dystonia (hours–days: oculogyric crisis, torticollis, life-threatening laryngospasm): treat emergently with Benztropine 1–2 mg IV/IM or Diphenhydramine 1–2 mg/kg IV/IM (max 100 mg) or Diazepam 5–10 mg IV; Akathisia responds to Propranolol 10 mg BID or BZD."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Psychiatric_Emergency_2026.pdf (p.15, 19, 23, 26, 30, 37)"
+  },
+  {
+    "id": "med-hyperthermic-toxidromes-serotonin-hunter-nms-lithium-toxicity",
+    "ward": "MED",
+    "modality": "Toxicology Differential Tables, Hunter Criteria Flowchart & Lithium Toxicity Cutoffs",
+    "diagnosis": "Hyperthermic Toxidromes & Lithium Intoxication (2026): Serotonin Syndrome (Hunter Criteria), NMS (DSM-5), Anticholinergic/MH Differentiation & Lithium Levels",
+    "image": "/radiology/med-toxidrome-hyperthermic-quick-comparison-table.webp",
+    "images": [
+      {
+        "view": "Quick Comparison of Hyperthermic Toxidromes — Anticholinergic vs Serotonin Syndrome vs NMS vs Malignant Hyperthermia",
+        "src": "/radiology/med-toxidrome-hyperthermic-quick-comparison-table.webp"
+      },
+      {
+        "view": "Serotonin Syndrome — Hunter Toxicity Criteria Decision Flowchart & Severity-Based Management (Cyproheptadine)",
+        "src": "/radiology/med-toxidrome-serotonin-syndrome-hunter-criteria-severity.webp"
+      },
+      {
+        "view": "Neuroleptic Malignant Syndrome (NMS) — DSM-5 Diagnostic Criteria & Management (Dantrolene / Bromocriptine)",
+        "src": "/radiology/med-toxidrome-nms-dsm5-criteria-dantrolene-bromocriptine.webp"
+      },
+      {
+        "view": "Head-to-Head Differentiation — Serotonin Syndrome (Clonus/Hyperreflexia, <24 h) vs NMS (Lead-Pipe Rigidity, Days–Weeks)",
+        "src": "/radiology/med-toxidrome-serotonin-syndrome-vs-nms-comparison.webp"
+      },
+      {
+        "view": "Lithium Intoxication Severity Cutoffs — Mild (<1.5), Moderate (1.5–2.5) & Severe (>2.5 mEq/L) Neuro/Renal Toxicity",
+        "src": "/radiology/med-toxidrome-lithium-intoxication-mild-moderate-severe.webp"
+      }
+    ],
+    "findings": [
+      "Bedside hyperthermic toxidrome clues (distinguishing from environmental heat stroke): Anticholinergic (dry hot flushed skin, dilated non-reactive pupils, urinary retention, absent bowel sounds), Serotonin Syndrome (sweaty, dilated pupils, CLONUS + hyperreflexia), NMS (sweaty, normal pupils, 'lead-pipe' rigidity + hyporeflexia + sky-high CK), Malignant Hyperthermia (>42 °C after volatile anesthetics/succinylcholine with rigor-mortis-like rigidity).",
+      "Hunter Serotonin Toxicity Criteria (84% sensitive, 97% specific — requires serotonergic drug exposure plus any ONE of): spontaneous clonus; inducible or ocular clonus + agitation/diaphoresis; tremor + hyperreflexia; or hypertonia + T > 38 °C + ocular/inducible clonus.",
+      "Serotonin Syndrome management: stop all serotonergic agents, aggressive IV fluids + benzodiazepines for agitation/tremor, active cooling (NO antipyretics — fever is muscular, not hypothalamic), and Cyproheptadine 12 mg PO then 2 mg q2h for moderate-to-severe cases (intubate + non-depolarizing paralytics if T > 41.1 °C).",
+      "NMS (10–20% mortality; slow onset 1–2 wk after dopamine antagonist or levodopa withdrawal): hyperthermia > 38.0 °C, severe lead-pipe rigidity, diaphoresis, autonomic instability, elevated CK (>4× ULN), leukocytosis, low serum iron; treat with immediate drug withdrawal, cooling/IVF, Dantrolene 0.8–2.5 mg/kg IV q6h, and Bromocriptine 20–30 mg/d PO.",
+      "Lithium intoxication thresholds (narrow therapeutic window 0.6–1.2 mEq/L): Mild (<1.5 mEq/L: fine tremor, GI upset), Moderate (1.5–2.5 mEq/L: coarse tremor, ataxia, dysarthria, hyperreflexia, confusion), Severe (>2.5 mEq/L: stupor/coma, clonus, seizures, QTc prolongation, renal failure — evaluate urgently for hemodialysis)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Psychiatric_Emergency_2026.pdf (p.44, 47–49, 52)"
+  },
+  {
+    "id": "med-acute-delirium-subtypes-ras-precipitants-workup-management",
+    "ward": "MED",
+    "modality": "Neurocognitive Disorder Reference: Delirium Subtypes, RAS Anatomy, Workup & Management",
+    "diagnosis": "Acute Delirium (DSM-5): Hyperactive/Hypoactive/Mixed Subtypes, Reticular Activating System & Acetylcholine Pathophysiology, Precipitating Factors & Treatment Goals",
+    "image": "/radiology/med-delirium-types-mixed-hypoactive-hyperactive.webp",
+    "images": [
+      {
+        "view": "Clinical Subtypes of Delirium — Mixed (Most Common), Hypoactive ('Quiet' — Elderly/Often Missed) & Hyperactive",
+        "src": "/radiology/med-delirium-types-mixed-hypoactive-hyperactive.webp"
+      },
+      {
+        "view": "Delirium Neurobiology — Reticular Activating System (Attention/Arousal) & Acetylcholine Deficiency Pathway",
+        "src": "/radiology/med-delirium-ras-acetylcholine-pathophysiology.webp"
+      },
+      {
+        "view": "Medical & Environmental Precipitating Factors (Hypoxia/Shock, Systemic Infection, Metabolic/Electrolyte, Surgery, Pain/Sleep)",
+        "src": "/radiology/med-delirium-precipitating-factors-drugs-conditions.webp"
+      },
+      {
+        "view": "Delirium Treatment Goals — Treat Underlying Cause, Environmental Reorientation & Low-Dose Pharmacotherapy",
+        "src": "/radiology/med-delirium-treatment-goals-nonpharm-haloperidol.webp"
+      },
+      {
+        "view": "Screening & Ancillary Laboratory/Neuroimaging Workup Table for Acute Delirium Etiology",
+        "src": "/radiology/med-delirium-screening-laboratory-workup-table.webp"
+      }
+    ],
+    "findings": [
+      "Delirium core DSM-5 hallmarks: acute onset (hours–days) with fluctuating course (often sundowning), impaired attention/awareness, and additional cognitive deficit (memory, disorientation, visual perception/hallucinations) — always a medical symptom, NOT a standalone diagnosis.",
+      "Motor subtypes: Mixed delirium (most common, fluctuates rapidly), Hypoactive 'quiet' delirium (most common in elderly, frequently misdiagnosed as depression and carries high mortality), and Hyperactive delirium (agitation/uncooperativeness — classic in alcohol/sedative withdrawal).",
+      "Primary neurobiology: central cholinergic deficiency (acetylcholine) + dopaminergic excess affecting the Reticular Activating System (RAS) governing arousal and attention — explains why anticholinergics, opioids, and benzodiazepines strongly precipitate delirium.",
+      "Systematic precipitant workup: rule out hypoxia/shock/anemia, infection/sepsis/UTI/pneumonia, hypoglycemia, hyponatremia/hypercalcemia, hepatic/renal failure, urinary retention/fecal impaction, pain, sleep deprivation, and drug toxicity/withdrawal (obtain CBC, BMP/Ca/PO₄, glucose, LFT, UA, ECG, CXR; CT brain/LP if focal deficit or fever/meningismus).",
+      "Management priority: (1) Treat reversible medical precipitant immediately, (2) Multicomponent non-pharmacologic care (reorientation clocks/calendars, eyeglasses/hearing aids, daylight, avoid physical restraints/Foley), (3) Reserve low-dose antipsychotics (e.g., Haloperidol 0.5 mg PO/IM or Quetiapine 25 mg HS) strictly for severe dangerous agitation/psychosis; avoid BZDs EXCEPT in alcohol/BZD withdrawal delirium."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Delirium.pdf (p.10, 12, 17, 19–20)"
+  },
+  {
+    "id": "med-psychopharmacology-dopamine-pathways-clozapine-canmat-2023-bipolar",
+    "ward": "MED",
+    "modality": "Psychopharmacology Diagrams, Clozapine CBC Protocol & CANMAT 2023 Bipolar Tables",
+    "diagnosis": "Psychopharmacology & Bipolar Disorder (CANMAT 2023): Brain Dopaminergic Pathways, Clozapine CBC Monitoring, Acute Mania/Depression Hierarchy & Lithium Trough Cutoffs",
+    "image": "/radiology/med-psychopharm-brain-dopaminergic-pathways-diagram.webp",
+    "images": [
+      {
+        "view": "Four Brain Dopaminergic Pathways — Mesolimbic, Mesocortical, Nigrostriatal & Tuberoinfundibular Mechanisms",
+        "src": "/radiology/med-psychopharm-brain-dopaminergic-pathways-diagram.webp"
+      },
+      {
+        "view": "Clozapine (Treatment-Resistant Schizophrenia) — Slow Titration & Mandatory Serial CBC/ANC Monitoring Schedule",
+        "src": "/radiology/med-psychopharm-clozapine-titration-cbc-monitoring.webp"
+      },
+      {
+        "view": "CANMAT 2023 Guidelines — First-, Second- & Third-Line Pharmacological Treatment of Acute Bipolar Mania",
+        "src": "/radiology/med-psychopharm-canmat-2023-bipolar-acute-mania.webp"
+      },
+      {
+        "view": "CANMAT 2023 Guidelines — Pharmacological Treatment of Acute Bipolar I Depression & Maintenance Therapy",
+        "src": "/radiology/med-psychopharm-canmat-2023-bipolar-depression-maint.webp"
+      },
+      {
+        "view": "Lithium Therapeutic Trough Levels (Day 5: Mania 1.0–1.5 vs Maintenance 0.6–1.0 mEq/L) & Renal/Thyroid Adverse Effects",
+        "src": "/radiology/med-psychopharm-lithium-trough-lamotrigine-titration.webp"
+      }
+    ],
+    "findings": [
+      "Four brain dopaminergic pathways explain antipsychotic efficacy vs side effects: (1) Mesolimbic D2 blockade reduces positive symptoms, (2) Mesocortical hypodopaminergia worsens negative/cognitive symptoms, (3) Nigrostriatal D2 blockade causes EPS/parkinsonism/tardive dyskinesia, (4) Tuberoinfundibular blockade causes hyperprolactinemia (galactorrhea/amenorrhea).",
+      "Clozapine (gold standard for treatment-resistant schizophrenia after failing ≥ 2 adequate antipsychotic trials): start 25 mg/day titrating by 25–50 mg/wk to avoid orthostasis/seizures/myocarditis; mandatory CBC monitoring for agranulocytosis every 1 week (first 6 mo) → every 2 weeks (next 6 mo) → every 4 weeks thereafter.",
+      "CANMAT 2023 First-line Acute Bipolar Mania monotherapy: Lithium, Quetiapine, Divalproex/Valproate, Asenapine, Aripiprazole, Paliperidone (>6 mg), Risperidone, or Cariprazine (or combination Lithium/Valproate + SGA for severe mania).",
+      "CANMAT 2023 First-line Acute Bipolar I Depression: Quetiapine, Lithium + Lamotrigine, Lurasidone (± Li/DVP), Lithium, or Lamotrigine — AVOID antidepressant monotherapy (especially SSRIs/SNRIs/TCAs) due to high risk of manic switch/rapid cycling.",
+      "Lithium monitoring: draw 12-hour trough level at Day 5 after initiation/dose change (Acute mania target 0.8–1.2 up to 1.5 mEq/L; Maintenance/Depression 0.6–1.0 mEq/L); monitor eGFR, TSH, Ca²⁺, and watch for nephrogenic diabetes insipidus and Ebstein anomaly teratogenicity in pregnancy."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-BAH psychopharmacology.pdf (Stahl's / Maudsley / CANMAT 2023 p.24, 32, 40–41, 44)"
+  },
+  {
+    "id": "med-palliative-care-2026-dyspnea-who-analgesic-ladder-death-rattle",
+    "ward": "MED",
+    "modality": "Palliative Medicine Visual Guides: Illness Trajectories, Dyspnea Opioids, WHO Ladder & Death Rattle",
+    "diagnosis": "Palliative Care & End-of-Life Symptom Control (2026): Trajectories of Dying, Refractory Dyspnea Opioid Protocol, Total Pain, WHO Analgesic Ladder & Death Rattle",
+    "image": "/radiology/med-palliative-who-analgesic-ladder-matrix.webp",
+    "images": [
+      {
+        "view": "WHO Analgesic Ladder Matrix — Step 1 Non-Opioids, Step 2 Weak Opioids & Step 3 Strong Opioids + Adjuvants",
+        "src": "/radiology/med-palliative-who-analgesic-ladder-matrix.webp"
+      },
+      {
+        "view": "Three Natural Trajectories of Dying — Rapid Decline (Cancer), Intermittent Decline (Organ Failure) & Gradual Frailty/Dementia",
+        "src": "/radiology/med-palliative-trajectories-of-dying-three-patterns.webp"
+      },
+      {
+        "view": "Del Fabbro Table — Specific Reversible Causes & Targeted Pharmacologic/Non-Pharmacologic Treatments of Palliative Dyspnea",
+        "src": "/radiology/med-palliative-dyspnea-specific-causes-treatments-table.webp"
+      },
+      {
+        "view": "Evidence-Based Opioid & Benzodiazepine Dosing for Refractory Palliative Dyspnea (Morphine Syrup/IV + Lorazepam SL)",
+        "src": "/radiology/med-palliative-dyspnea-opioid-morphine-lorazepam-dosing.webp"
+      },
+      {
+        "view": "Total Pain Concept — Four Interconnected Dimensions (Physical, Psychological, Social & Spiritual)",
+        "src": "/radiology/med-palliative-total-pain-four-dimensions-diagram.webp"
+      },
+      {
+        "view": "Death Rattle (Terminal Secretions) Management — Positioning, Gentle Suction, Negative I/O & Hyoscine/1% Atropine SL",
+        "src": "/radiology/med-palliative-death-rattle-hyoscine-atropine-sl.webp"
+      }
+    ],
+    "findings": [
+      "Three trajectories of natural dying guide early Advance Care Planning (ACP): (1) Rapid predictable decline (malignancy), (2) Intermittent acute-on-chronic exacerbations (CHF, COPD, cirrhosis, ESRD), and (3) Prolonged gradual decline (frailty, advanced dementia).",
+      "Palliative Dyspnea (most common cause of end-of-life readmission): treat reversible causes first (effusion, anemia, bronchospasm, pulmonary edema) + cool handheld fan across face (trigeminal stimulation) + upright posture.",
+      "Refractory Dyspnea pharmacotherapy (proven to reduce dyspnea intensity p = 0.003 and RR from 41.8 to 25.7/min WITHOUT opioid-induced respiratory depression or shortening survival): Morphine syrup (10 mg/5 mL) 1–2 mL PO PRN q2–4h in opioid-naive patients, or Morphine IV/SC drip starting 0.3–0.5 mg/h; add Lorazepam 0.5 mg SL/PO PRN for anxiety-driven dyspnea attacks.",
+      "WHO Analgesic Ladder + Total Pain assessment (Physical, Psychological, Social, Spiritual): Step 1 Paracetamol/NSAIDs ± adjuvants → Step 2 Codeine (30–60 mg q6h)/Tramadol → Step 3 Strong opioids (Morphine, Oxycodone, Fentanyl, Methadone; always co-prescribe stimulant + osmotic laxatives).",
+      "Death rattle (occurs in 12–90% of actively dying patients — distresses family more than patient): reassure family, elevate head & turn lateral, avoid aggressive deep suctioning/excess IV fluids (keep negative/minimal I/O), and administer anticholinergics: Hyoscine butylbromide (Buscopan) 20–80 mg/day SC/IV or 1% Atropine eye drops 1–2 drops sublingually q4–6h."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Chronic Medicine/Lecture/Pall care for Med Student Apr 26.pdf (p.15, 49, 51, 56, 60, 65)"
+  },
+  {
+    "id": "med-ckd-kdigo-2025-heatmap-dkd-4-pillars-thai-dm-2566-anemia",
+    "ward": "MED",
+    "modality": "KDIGO CKD 2025 Heatmap, DKD 4-Pillar Algorithm, Thai CPG DM 2566 & CKD Anemia",
+    "diagnosis": "Chronic Kidney Disease (KDIGO 2025 & Thai Pre-RRT 2565): GFR × Albuminuria Risk Heatmap, BP Targets, 4 Pillars of DKD Therapy, Thai DM 2566 & CKD Anemia/MBD",
+    "image": "/radiology/med-ckd-kdigo-2025-gfr-albuminuria-risk-heatmap.webp",
+    "images": [
+      {
+        "view": "KDIGO CKD 2025 Prognosis Heatmap — eGFR Categories (G1–G5) × Persistent Albuminuria (A1 <30, A2 30–300, A3 >300 mg/g)",
+        "src": "/radiology/med-ckd-kdigo-2025-gfr-albuminuria-risk-heatmap.webp"
+      },
+      {
+        "view": "KDIGO Blood Pressure Targets & First-Line RAS Blockade (ACEi/ARB) in Diabetic vs Non-Diabetic CKD",
+        "src": "/radiology/med-ckd-kdigo-bp-targets-diabetic-vs-nondiabetic.webp"
+      },
+      {
+        "view": "Diabetic Kidney Disease (DKD) 4-Pillar Disease-Modifying Therapy — RAS Blockers, SGLT2i, Finerenone (ns-MRA) & GLP-1 RA",
+        "src": "/radiology/med-ckd-dkd-four-pillars-rasi-sglt2i-finerenone-glp1.webp"
+      },
+      {
+        "view": "Thai National Diabetes CPG 2566 — Stepwise Initial Therapy by FPG / HbA1c & Cardiorenal Comorbidities",
+        "src": "/radiology/med-ckd-thai-cpg-diabetes-2566-stepwise-algorithm.webp"
+      },
+      {
+        "view": "KDIGO CKD Anemia Evaluation & Iron/ESA Algorithm (Iron Trial When TSAT ≤30% and Ferritin ≤500 ng/mL)",
+        "src": "/radiology/med-ckd-anemia-iron-tsat-ferritin-esa-algorithm.webp"
+      },
+      {
+        "view": "Comprehensive Pre-RRT CKD ABCDEFIO Care Checklist (Hb 10–11.5, BP, Ca/P/PTH, Protein 0.8 g/kg/d, HCO3 22–26, Vaccines)",
+        "src": "/radiology/med-ckd-comprehensive-care-checklist-mbd-electrolytes.webp"
+      }
+    ],
+    "findings": [
+      "KDIGO 2025 CKD staging requires persistent abnormality > 3 months combining eGFR (G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1.73 m²) and urine albumin-to-creatinine ratio (A1 <30, A2 30–300, A3 >300 mg/g).",
+      "Blood pressure & antiproteinuric targets: initiate ACEi or ARB (never combine both) as first-line when UACR > 30–300 mg/g targeting BP < 130/80 mmHg (or individualized <120 systolic per KDIGO if tolerated); monitor Cr/K+ within 2–4 wk (tolerate ≤30% Cr rise).",
+      "Four Pillars of DKD/CKD progression prevention: (1) Maximally tolerated RAS blocker (ACEi/ARB), (2) SGLT2 inhibitor (initiate eGFR ≥ 20 and continue until dialysis), (3) Non-steroidal MRA (Finerenone) for persistent albuminuria ≥ 30 mg/g with normal K+, and (4) GLP-1 RA (FLOW trial kidney & CV benefit).",
+      "CKD Anemia (KDIGO): evaluate iron stores before ESA — initiate iron therapy (PO or IV) if TSAT ≤ 30% AND Ferritin ≤ 500 ng/mL; start ESA when Hb < 10 g/dL targeting Hb 10–11.5 g/dL (avoid >13 g/dL due to stroke/thrombosis risk).",
+      "Comprehensive pre-RRT CKD checklist (Thai 2565): maintain serum HCO₃⁻ 22–26 mEq/L (oral NaHCO₃ slows CKD progression), K+ < 5.5 mEq/L, dietary protein 0.8 g/kg/d, sodium < 2 g/d, CKD-MBD phosphate control (avoid hypercalcemia / limit Ca-based binders), and annual influenza + pneumococcal/HBV vaccination."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Chronic Medicine/Lecture/-CKD Care.pdf (KDIGO CKD 2025, Thai CPG DM 2566 & Pre-RRT 2565 p.10, 28, 54, 56, 77, 84)"
+  },
+  {
+    "id": "surg-ocular-trauma-chemical-eye-injury-hyphema-ruptured-globe-ton",
+    "ward": "SURG",
+    "modality": "Ophthalmology Trauma Clinical Reference Tables & Emergency Protocols",
+    "diagnosis": "Ocular Trauma & Chemical Eye Injury Emergency: Immediate Irrigation & pH Target, Ruptured Globe (Seidel), Traumatic Hyphema, TON (RAPD) & Quick Drug Table",
+    "image": "/radiology/surg-eye-trauma-chemical-injury-irrigation-ph-protocol.webp",
+    "images": [
+      {
+        "view": "Chemical Eye Injury (True Ocular Emergency) — Alkali vs Acid, Immediate Copious Irrigation (≥30 min) & Conjunctival pH 7.0–7.4 Target",
+        "src": "/radiology/surg-eye-trauma-chemical-injury-irrigation-ph-protocol.webp"
+      },
+      {
+        "view": "At-a-Glance Summary of 8 Acute Ocular Trauma Entities — Key Red Flags, First Action & Disposition",
+        "src": "/radiology/surg-eye-trauma-eight-emergencies-at-a-glance-table.webp"
+      },
+      {
+        "view": "Traumatic Hyphema — Red Flags, Anterior Chamber Grading, Rebleeding Prevention & Elevated IOP Management",
+        "src": "/radiology/surg-eye-trauma-hyphema-grading-redflags-management.webp"
+      },
+      {
+        "view": "Ruptured Globe & Penetrating Ocular Injury — Seidel Test, Fox Eye Shield, NO Pressure/NO Drops & IV Antibiotics",
+        "src": "/radiology/surg-eye-trauma-ruptured-globe-seidel-test-shield.webp"
+      },
+      {
+        "view": "Traumatic Optic Neuropathy (TON) — Swinging Flashlight RAPD Exam & Thin-Cut Orbital CT Evaluation",
+        "src": "/radiology/surg-eye-trauma-traumatic-optic-neuropathy-rapd-ct.webp"
+      },
+      {
+        "view": "Ocular Trauma Quick Drug Reference Table — Antibiotics, Cycloplegics, Antiemetics & IOP-Lowering Regimens",
+        "src": "/radiology/surg-eye-trauma-quick-drug-reference-table.webp"
+      }
+    ],
+    "findings": [
+      "Chemical Eye Injury is the ONLY ocular emergency treated BEFORE checking visual acuity: irrigate immediately with ≥ 1–2 L NSS or Ringer's lactate continuously for ≥ 15–30 min, evert eyelids and sweep fornices to remove solid alkali particles, and recheck conjunctival pH 5–10 min post-irrigation until neutral (pH 7.0–7.4).",
+      "Alkali burns (lye, cement, ammonia, bleach) cause liquefactive necrosis and penetrate deeply into the anterior chamber — far more destructive than acid burns (coagulative necrosis); never attempt chemical neutralization.",
+      "Suspected Ruptured Globe / Open Globe (teardrop pupil, positive Seidel test, 360° hemorrhagic chemosis, flat AC, uveal prolapse): place a rigid Fox eye shield (NEVER pressure patch, NEVER measure IOP, NEVER instill drops/ointment), keep NPO, elevate head 30°, give IV anti-emetics + analgesia + systemic IV antibiotics (e.g., Cefazolin/Vancomycin + Ceftazidime/Ciprofloxacin) + tetanus prophylaxis, and consult ophthalmology stat.",
+      "Traumatic Hyphema: always exclude occult open globe first; manage with rigid shield, bed rest with head elevated 30–45°, cycloplegics + topical steroid, avoid aspirin/NSAIDs (rebleeding risk peaks days 3–5), and monitor serial IOP (avoid carbonic anhydrase inhibitors in sickle cell trait/disease).",
+      "Traumatic Optic Neuropathy (TON): check Relative Afferent Pupillary Defect (RAPD) via swinging flashlight test in every unconscious/head-trauma patient with unexplained vision loss; obtain thin-cut non-contrast orbital CT to exclude retrobulbar hematoma requiring emergent lateral canthotomy/cantholysis."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Acute eye trauma.pdf (Ocular Trauma Clinical Reference Report p.2, 11, 17, 23, 26–27)"
+  },
+  {
+    "id": "surg-infectious-keratitis-corneal-ulcer-scleritis-uveitis-slitlamp",
+    "ward": "SURG",
+    "modality": "Slit-Lamp Ophthalmology Atlas, Fluorescein Patterns & Differential Tables",
+    "diagnosis": "Infectious Keratitis (Corneal Ulcer), Scleritis & Uveitis: Bacterial/Hypopyon, Fungal Feathery/Satellite, HSV Dendritic, Acanthamoeba Ring & Phenylephrine Test",
+    "image": "/radiology/surg-eye-bacterial-keratitis-corneal-ulcer-hypopyon.webp",
+    "images": [
+      {
+        "view": "Bacterial Keratitis (Corneal Ulcer) — Rapid Progression, Dense Stromal Infiltrate, Ciliary Injection & Hypopyon (Pseudomonas)",
+        "src": "/radiology/surg-eye-bacterial-keratitis-corneal-ulcer-hypopyon.webp"
+      },
+      {
+        "view": "Fungal Keratitis — Plant/Soil Trauma History, Dry Elevated Ulcer with Feathery Margins & Satellite Lesions",
+        "src": "/radiology/surg-eye-fungal-keratitis-feathery-edge-satellite.webp"
+      },
+      {
+        "view": "HSV Type 1 Keratitis — Fluorescein-Positive Dendritic Ulcer with Terminal Bulbs & Stromal Wessely Immune Ring",
+        "src": "/radiology/surg-eye-hsv-dendritic-ulcer-stromal-wessely-ring.webp"
+      },
+      {
+        "view": "Acanthamoeba Keratitis — Contact Lens/Water Exposure, Severe Pain Out of Proportion & Ring Infiltrate",
+        "src": "/radiology/surg-eye-acanthamoeba-keratitis-ring-infiltrate.webp"
+      },
+      {
+        "view": "Differential Diagnosis Table — Conjunctivitis vs Episcleritis vs Scleritis (10% Phenylephrine Blanching Test)",
+        "src": "/radiology/surg-eye-conjunctivitis-vs-episcleritis-vs-scleritis-table.webp"
+      },
+      {
+        "view": "Anatomical Classification of Uveitis — Anterior, Intermediate, Posterior & Panuveitis (IUSG)",
+        "src": "/radiology/surg-eye-uveitis-anatomical-classification-diagram.webp"
+      }
+    ],
+    "findings": [
+      "Bacterial keratitis / corneal ulcer (most common in contact lens wearers: Pseudomonas aeruginosa; also S. pneumoniae, S. aureus): rapid onset pain, photophobia, mucopurulent discharge, dense corneal stromal infiltrate ± hypopyon; perform corneal scraping (Gram/KOH/culture) before starting hourly fortified topical antibiotics (fluoroquinolone or Cefazolin + Amikacin/Ceftazidime) + cycloplegic — NEVER patch a contact-lens corneal ulcer or give unmonitored topical steroids.",
+      "Fungal keratitis (organic/plant/soil trauma or prolonged topical steroid use): insidious onset with feathery/hyphal ulcer edges, satellite lesions, endothelial plaque, and poor response to antibacterials; treat with Natamycin 5% (filamentous) or Amphotericin B 0.15% / Voriconazole 1%.",
+      "HSV epithelial keratitis: classic branching dendritic ulcer with terminal bulbs staining brightly with fluorescein (and reduced corneal sensation); treat with topical/oral Acyclovir — topical steroids are CONTRAINDICATED in active epithelial dendrites (cause geographic ulcer/perforation).",
+      "Acanthamoeba keratitis (swimming/tap water + contact lenses): severe ocular pain out of proportion to early exam, radial keratoneuritis, and late stromal ring infiltrate.",
+      "10% Phenylephrine blanching test differentiates superficial vs deep injection: Conjunctivitis (blanches readily, painless discharge), Episcleritis (blanches moderately, mild discomfort, benign), Scleritis (NO blanching, violaceous/purplish hue, deep boring pain waking patient at night — screen for RA/GPA/systemic vasculitis)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Diseases of Cornea Sclera and Uvea.pdf (p.15, 18, 20, 23, 33, 46)"
+  },
+  {
+    "id": "surg-red-eye-ciliary-injection-gonococcal-ekc-vernal-conjunctivitis",
+    "ward": "SURG",
+    "modality": "Ophthalmology Slit-Lamp Signs & High-Risk Red Eye Differentiation Atlas",
+    "diagnosis": "Red Eye Approach & Conjunctivitis: Conjunctival vs High-Risk Ciliary Injection, Papillae vs Follicles, Membranes, Hyperacute Gonococcal & Vernal Keratoconjunctivitis",
+    "image": "/radiology/surg-eye-red-eye-conjunctival-vs-ciliary-injection.webp",
+    "images": [
+      {
+        "view": "Red Eye Triage — Diffuse Conjunctival Injection vs High-Risk Perilimbal Ciliary Injection (Glaucoma / Uveitis / Ulcer)",
+        "src": "/radiology/surg-eye-red-eye-conjunctival-vs-ciliary-injection.webp"
+      },
+      {
+        "view": "Tarsal Conjunctival Reaction — Cobblestone Papillary Reaction (Allergic/Bacterial/CL) vs Follicular Reaction (Viral/Chlamydia)",
+        "src": "/radiology/surg-eye-papillary-vs-follicular-conjunctival-reaction.webp"
+      },
+      {
+        "view": "True Membrane (Bleeds When Peeled — Diphtheria/SJS/Strep) vs Pseudomembrane (Adenovirus EKC)",
+        "src": "/radiology/surg-eye-true-membrane-vs-pseudomembrane-conjunctivitis.webp"
+      },
+      {
+        "view": "Hyperacute Bacterial (Gonococcal) Conjunctivitis — Copious Purulent Discharge, Chemosis & High Risk of Corneal Perforation",
+        "src": "/radiology/surg-eye-hyperacute-gonococcal-conjunctivitis-treatment.webp"
+      },
+      {
+        "view": "Vernal Keratoconjunctivitis (VKC) — Horner-Trantas Dots, Giant Cobblestone Papillae & Corneal Shield Ulcer",
+        "src": "/radiology/surg-eye-vernal-keratoconjunctivitis-trantas-shield-ulcer.webp"
+      }
+    ],
+    "findings": [
+      "High-risk red eye triage: perilimbal Ciliary Injection (deep, fine radiating vessels surrounding the corneal limbus), decreased visual acuity, severe pain/photophobia, hazy cornea, or abnormal pupil immediately flags Acute Angle-Closure Glaucoma, Anterior Uveitis, Corneal Ulcer, or Scleritis — refer urgently.",
+      "Conjunctival reaction clues: Papillae (flat-topped cobblestone elevations with central vascular tuft — allergic, bacterial, contact lens) vs Follicles (avascular 0.5–2 mm pale dome-shaped lymphoid nodules in inferior fornix — viral EKC, Chlamydia, topical drug toxicity).",
+      "True membrane vs Pseudomembrane: True membranes infiltrate epithelium and BLEED when peeled (β-hemolytic Strep, Corynebacterium diphtheriae, Neisseria gonorrhoeae, Stevens-Johnson syndrome); Pseudomembranes peel cleanly without bleeding (severe adenoviral EKC).",
+      "Hyperacute Gonococcal Conjunctivitis (ophthalmologic emergency!): Neisseria gonorrhoeae can invade INTACT corneal epithelium causing rapid corneal ulceration and perforation within 24–48 h; admit for Ceftriaxone 1 g IV/IM (single dose if no corneal involvement, 3–5 d if corneal involvement) + frequent saline lavage + topical fluoroquinolone + treat Chlamydia co-infection.",
+      "Vernal Keratoconjunctivitis (VKC — severe bilateral allergic eye disease in young boys/warm climates): intense itching, ropy mucoid discharge, limbal Horner-Trantas dots (eosinophil aggregates), giant upper-tarsal papillae, and risk of superior corneal shield ulcer."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Red Eye.pdf (p.10, 15, 18, 25, 41)"
+  },
+  {
+    "id": "ortho-sci-rehab-autonomic-dysreflexia-spinal-shock-asia-algorithm",
+    "ward": "ORTHO",
+    "modality": "SCI Rehabilitation Emergency Diagrams: Autonomic Dysreflexia, Spinal Shock & ASIA Tree",
+    "diagnosis": "Spinal Cord Injury Rehabilitation & Autonomic Dysreflexia Emergency (SCI ≥ T6): T6 Splanchnic Pathophysiology, BP Cutoffs, 4-Phase Spinal Shock & ASIA Decision Tree",
+    "image": "/radiology/ortho-sci-autonomic-dysreflexia-t6-pathophysiology.webp",
+    "images": [
+      {
+        "view": "Autonomic Dysreflexia Pathophysiology (SCI ≥ T6) — Unopposed Splanchnic Vasoconstriction Below & Baroreceptor Bradycardia Above",
+        "src": "/radiology/ortho-sci-autonomic-dysreflexia-t6-pathophysiology.webp"
+      },
+      {
+        "view": "Four Phases of Spinal Shock Timeline (0–24 h Areflexia → Day 1–3 Cutaneous → Day 4–30 DTR/Babinski → 1–12 mo Hyperreflexia)",
+        "src": "/radiology/ortho-sci-spinal-shock-four-phases-timeline.webp"
+      },
+      {
+        "view": "ASIA Impairment Scale (AIS A–E) Stepwise Classification Decision Tree (Motor Complete vs Motor Incomplete)",
+        "src": "/radiology/ortho-sci-asia-impairment-classification-decision-tree.webp"
+      },
+      {
+        "view": "Autonomic Dysreflexia Immediate Bedside Emergency Steps (Sit Upright → Loosen Clothes → BP q2–5 min → Unblock Foley/Bowel)",
+        "src": "/radiology/ortho-sci-autonomic-dysreflexia-acute-management-steps.webp"
+      },
+      {
+        "view": "Autonomic Dysreflexia Age-Specific Refractory SBP Thresholds (Adult >150 mmHg) & Rapid-Acting Antihypertensives",
+        "src": "/radiology/ortho-sci-autonomic-dysreflexia-bp-thresholds-drugs.webp"
+      }
+    ],
+    "findings": [
+      "Autonomic Dysreflexia (AD) is a life-threatening medical emergency in SCI at or above T6 (above T5–L2 splanchnic sympathetic outflow): noxious stimuli below the lesion trigger unopposed sympathetic vasoconstriction (sudden SBP surge ≥ 20–40 mmHg above baseline, risk of ICH/MI/seizure) paired with vagally mediated bradycardia, pounding headache, flushing/sweating ABOVE the lesion and pale cool skin/piloerection BELOW.",
+      "Top 2 AD triggers: (1) Bladder distension / kinked or obstructed Foley catheter (#1 most common) and (2) Fecal impaction (#2 most common), followed by pressure ulcers, tight clothing, UTI, or ingrown toenail.",
+      "Immediate bedside AD rescue sequence: (1) Sit patient UPRIGHT immediately (orthostatic BP drop), (2) Loosen all tight clothing/binders/shoes, (3) Check BP q2–5 min, (4) Inspect & flush/replace Foley catheter or perform gentle catheterization with 2% lidocaine jelly, (5) If SBP remains > 150 mmHg in adults (>140 adolescent, >130 child 6–12 yr) give rapid-acting antihypertensive (Nifedipine IR or Captopril or topical Nitroglycerin paste) before digital disimpaction.",
+      "Spinal Shock vs Neurogenic Shock: Spinal shock is transient loss of all motor/sensory/reflexes below SCI (4 phases: <24 h areflexia, d1–3 bulbocavernosus/cutaneous return, d4–30 DTR/Babinski, 1–12 mo hyperreflexia/spasticity); Neurogenic shock is hemodynamic hypotension + bradycardia from sympathetic loss (SCI ≥ T6).",
+      "ASIA Impairment Scale (AIS): A = complete (no S4–S5 sensory/motor), B = sensory incomplete only, C = motor incomplete (<50% of key muscles below NLI ≥ grade 3), D = motor incomplete (≥50% of key muscles below NLI ≥ grade 3), E = normal."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Rehab in Spinal Cord Injury.pdf (p.8, 25, 36, 48, 50)"
+  },
+  {
+    "id": "ortho-rehab-orthosis-prosthesis-safe-splint-afo-tlso-jewett",
+    "ward": "ORTHO",
+    "modality": "Rehabilitation Medicine Orthosis & Prosthesis Clinical Identification Atlas",
+    "diagnosis": "Rehabilitation Orthoses & Prostheses: Burn Hand SAFE Splint, Tennis Elbow/De Quervain Spica, AFO (Foot Drop), TLSO (Jewett vs Knight-Taylor) & Prosthesis Parts",
+    "image": "/radiology/ortho-rehab-hand-burn-safe-position-splint-mcp-70-90.webp",
+    "images": [
+      {
+        "view": "Dorsal Burn Hand SAFE Position Orthosis (Wrist Ext 20°, MCP Flex 70–90°, IP Full Extension 0°, Thumb Palmar Abduction)",
+        "src": "/radiology/ortho-rehab-hand-burn-safe-position-splint-mcp-70-90.webp"
+      },
+      {
+        "view": "Lateral Epicondylitis (Tennis Elbow) Counterforce Strap — Placed 2 Fingerbreadths Distal to Lateral Epicondyle",
+        "src": "/radiology/ortho-rehab-tennis-elbow-counterforce-dequervain-splint.webp"
+      },
+      {
+        "view": "De Quervain Tenosynovitis Thumb Spica Orthosis — Immobilizing 1st CMC & MCP Joints (Resting APL & EPB Tendons)",
+        "src": "/radiology/ortho-rehab-dequervain-thumb-spica-orthosis.webp"
+      },
+      {
+        "view": "Ankle-Foot Orthosis (AFO) — Indications: Peroneal Nerve Palsy / Foot Drop & Plantarflexion Spasticity Control",
+        "src": "/radiology/ortho-rehab-ankle-foot-orthosis-afo-foot-drop.webp"
+      },
+      {
+        "view": "Thoracolumbosacral Orthosis (TLSO) — Jewett Hyperextension Brace (3-Point Flexion Block) vs Knight-Taylor Brace",
+        "src": "/radiology/ortho-rehab-tlso-jewett-vs-knight-taylor-spinal-brace.webp"
+      },
+      {
+        "view": "Transfemoral (Above-Knee) Prosthesis Core Components — Socket, Knee Unit, Shank & Foot-Ankle Assembly",
+        "src": "/radiology/ortho-rehab-transtibial-transfemoral-prosthesis-parts.webp"
+      }
+    ],
+    "findings": [
+      "Dorsal Hand Burn SAFE (Intrinsic-Plus) Splint prevents claw-hand scar contracture: Wrist extended 20–30°, MCP joints flexed 70–90° (collateral ligaments taut), IP joints fully extended (0° — volar plates taut), and thumb in palmar abduction.",
+      "Lateral Epicondylitis (Tennis Elbow) counterforce brace is positioned 2 fingerbreadths (~2–3 cm) DISTAL to the lateral epicondyle over the ECRB muscle belly to alter the extensor lever arm and offload the tendon origin.",
+      "De Quervain tenosynovitis Thumb Spica splint spans the wrist, 1st CMC, and 1st MCP joint (leaving IP joint free) to rest the abductor pollicis longus (APL) and extensor pollicis brevis (EPB) in the 1st dorsal compartment.",
+      "Ankle-Foot Orthosis (AFO) holds the ankle at neutral (90°) to restore swing-phase toe clearance in foot drop (common peroneal palsy / L5 radiculopathy / stroke) and resist equinovarus plantarflexion spasticity.",
+      "Spinal TLSO selection for stable thoracolumbar compression fractures (T–L junction / upper lumbar): Jewett hyperextension brace provides 3-point pressure blocking spine FLEXION (sternal, suprapubic, posterior thoracolumbar pads); Knight-Taylor brace restricts flexion, extension, AND lateral bending.",
+      "Lower-limb prosthesis anatomy: Transtibial (below-knee) consists of Socket + Shank + Foot-Ankle assembly; Transfemoral (above-knee) adds a mechanical/microprocessor Knee Unit (higher energy expenditure for ambulation)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Orthosis and prosthesis for medical students.pdf (p.13, 15–16, 19, 24, 28)"
   }
 ]

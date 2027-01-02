@@ -12031,5 +12031,526 @@
       "Thai DDC 2566 Pediatric LTBI (TPT) Regimens: HIV-negative < 2 yr = 3HR (daily INH+RIF × 3 mo) or 6–9H (alt 4R); HIV-negative ≥ 2 yr = 3HR or 3HP (weekly INH+Rifapentine × 12 doses) or 6–9H (alt 4R); HIV-positive < 13 yr = 6–9H (alt 3HR/3HP if on EFV); HIV-positive ≥ 13 yr = 3HP (with TDF/EFV/DTG/RAL) or 6–9H."
     ],
     "source_note": "Y4/PED/LECTURE/PULMONOARY DISEASE/-Childhood Pulm TB for ปี 4_68.pdf (Thai DDC 2566 LTBI Guideline / NTP Thailand 2564)"
+  },
+  {
+    "id": "neonate-bp-map-incubator-nte-iv-drug-compatibility-rop",
+    "ward": "NEONATE",
+    "modality": "NICU Reference Charts: Blood Pressure/MAP, Incubator NTE, IV Compatibility & ROP Schedule",
+    "diagnosis": "Neonatal Hemodynamics (MAP/BP Norms by GA), Neutral Thermal Environment (Incubator NTE), NICU IV Drug Compatibility & ROP Screening",
+    "image": "/radiology/neonate-bp-map-norms-by-bw-ga-pedpmk.webp",
+    "images": [
+      {
+        "view": "Neonatal MAP & BP Norms (50th / 95th / 99th Percentile) by Birth Weight & Gestational Age 26–44 wk",
+        "src": "/radiology/neonate-bp-map-norms-by-bw-ga-pedpmk.webp"
+      },
+      {
+        "view": "Incubator Setting — Neutral Thermal Environment (NTE) Temperature by Age (0–72 h) & Weight",
+        "src": "/radiology/neonate-incubator-neutral-thermal-environment-nte.webp"
+      },
+      {
+        "view": "NICU Intravenous Drug Compatibility Matrix (Y-Site Compatible / Incompatible / Heparin Note)",
+        "src": "/radiology/neonate-nicu-iv-drug-compatibility-chart.webp"
+      },
+      {
+        "view": "ROP Screening Schedule (BW ≤1500 g / GA ≤32 wk) & Neonatal Weight/Length/HC Growth Targets",
+        "src": "/radiology/neonate-rop-screening-schedule-growth-targets.webp"
+      }
+    ],
+    "findings": [
+      "Neonatal MAP estimate: MAP ≈ [(5 × weight in kg) + 30] ± 10 mmHg; bedside lower limit of normal MAP roughly approximates gestational age in weeks on day 1 of life (hypertension defined as BP > 95th percentile for age).",
+      "At birth, normal MAP by weight: <1 kg 33±15, 1–1.5 kg 39±18, 1.5–2.5 kg 42±20, >2.5 kg 49±19 mmHg; term 38–40 wk 50th percentile SBP 77–80 / DBP 50–50 / MAP 59–60 mmHg.",
+      "Neutral Thermal Environment (NTE) incubator starting temperature (0–12 h): <1,200 g = 35.0 °C (range 34.0–35.4 °C), 1,200–1,500 g = 34.1 °C, 1,501–2,500 g = 33.3 °C, >2,000 g (>36 wk) = 32.8 °C; servo skin probe target ≈ 36.5 °C.",
+      "NICU Y-site IV compatibility pitfalls: Phenytoin, Sodium Bicarbonate, Amphotericin B, and Diazepam/Furosemide carry extensive incompatibilities — always flush or dedicate separate lumens when running TPN/lipid or vasoactive infusions.",
+      "ROP Screening criteria (AAP/Thai): all infants with BW ≤ 1,500 g OR GA ≤ 32 wk, plus selected infants 1,500–2,000 g or GA > 32 wk with unstable clinical course; examine at 31 wk PMA (for GA 23–27 wk) or 4 wk chronological age (for GA 28–32 wk).",
+      "Expected NICU growth targets: weight gain ≥ 15 g/kg/day (or 20–30 g/day once ≥ 2 kg), length +1 cm/wk, head circumference +0.5–1 cm/wk."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/Material/NB Survival Card.pdf (PedPMK p.4, 5, 15, 28)"
+  },
+  {
+    "id": "neonate-electrolytes-csf-neutrophil-manroe-vlbw-transfusion",
+    "ward": "NEONATE",
+    "modality": "NICU Reference Charts: Manroe Neutrophil Curve, CSF Norms, Electrolytes & VLBW Transfusion",
+    "diagnosis": "Neonatal Sepsis Lab Norms (Manroe ANC Curve & CSF), Dysnatremia/Hyperkalemia Protocols & VLBW PRBC/Platelet Transfusion Thresholds",
+    "image": "/radiology/neonate-manroe-neutrophil-curve-csf-normal-values.webp",
+    "images": [
+      {
+        "view": "Manroe Total Neutrophil Curve (0–60 h), CBC Cord Blood Norms, CSF Values & I:T Ratio Cutoff",
+        "src": "/radiology/neonate-manroe-neutrophil-curve-csf-normal-values.webp"
+      },
+      {
+        "view": "Neonatal Blood Chemistry Norms, Hypocalcemia, Hypernatremia & Hyponatremia Correction",
+        "src": "/radiology/neonate-blood-chemistry-hypocalcemia-dysnatremia.webp"
+      },
+      {
+        "view": "Neonatal Hyperkalemia (K ≥7), Hypokalemia, Hypomagnesemia, Hypermagnesemia & Metabolic Acidosis",
+        "src": "/radiology/neonate-hyperkalemia-hypokalemia-acidosis-protocols.webp"
+      },
+      {
+        "view": "VLBW Hb/Hct Norms (Weeks 1–6) & Neonatal PRBC / Platelet Transfusion Threshold Guidelines",
+        "src": "/radiology/neonate-vlbw-hb-hct-prbc-platelet-transfusion-thresholds.webp"
+      }
+    ],
+    "findings": [
+      "Neonatal sepsis hematologic thresholds: suspected sepsis total neutrophils <1,350 or >8,840/mm³ (4 d–4 wk) or outside Manroe curve (0–60 h); Immature-to-Total neutrophil ratio (I:T) > 0.16–0.20; always correct WBC for NRBC: Corrected WBC = (Uncorrected WBC × 100)/(NRBC + 100).",
+      "Normal neonatal CSF values: WBC 0–25/mm³ (PMN up to 60%), Glucose 24–128 mg/dL (44–128% of blood sugar), Protein 45–170 mg/dL, opening pressure 80–110 mmH₂O.",
+      "Neonatal hypocalcemia defined as total Ca < 8 mg/dL (term) or < 7 mg/dL (preterm); treat symptomatic cases with 10% Calcium gluconate 1–2 mL/kg IV slow drip with ECG monitoring.",
+      "Neonatal dysnatremia safety cap: correct serum Na by no more than 10–12 mEq/L per 24 h; symptomatic hyponatremia (Na < 120 mEq/L) receives 3% NaCl 2 mL/kg IV over 10 min targeting +5–6 mEq/L in the first 1–2 h.",
+      "Neonatal hyperkalemia (K ≥ 7 mEq/L): stop K intake, 10% Ca gluconate 0.5–1 mL/kg IV drip, Salbutamol 400 mcg nebulized, RI 0.15 U/kg/h in 25% D/W infusion, NaHCO₃ (if acidotic), and Kayexalate/Kalimate 1 g/kg rectal (caution in preterm/NEC risk).",
+      "Preterm PRBC transfusion Hb/Hct thresholds (on ventilator/O₂ vs room air): Week 1 <11.5 vs <10.0 g/dL, Week 2 <10.0 vs <8.5 g/dL, Week 3 <8.5 vs <7.5 g/dL; Platelets transfuse 10 mL/kg if <30×10⁹/L (or 30–49×10⁹/L if bleeding/VLBW/unstable/surgery)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/Material/NB Survival Card.pdf (PedPMK p.20–23)"
+  },
+  {
+    "id": "neonate-surfactant-hie-cooling-tpn-glucose-hfv-oi",
+    "ward": "NEONATE",
+    "modality": "NICU Protocols: Surfactant, HIE Body Cooling, TPN/Glucose Mixing, Ventilator/OI & Breastfeeding",
+    "diagnosis": "Neonatal Surfactant (Survanta vs Curosurf), HIE Therapeutic Hypothermia Protocol, TPN/IV Glucose Concentration Matrix & Ventilator Oxygenation Index",
+    "image": "/radiology/neonate-surfactant-survanta-curosurf-hie-cooling.webp",
+    "images": [
+      {
+        "view": "Exogenous Surfactant (Survanta vs Curosurf) Dosing & HIE Body Cooling Inclusion/Exclusion Protocol",
+        "src": "/radiology/neonate-surfactant-survanta-curosurf-hie-cooling.webp"
+      },
+      {
+        "view": "Neonatal Parenteral Nutrition (TPN) Goals & IV Dextrose Concentration (7.5%–40%) Mixing Chart",
+        "src": "/radiology/neonate-tpn-iv-glucose-concentration-mixing-chart.webp"
+      },
+      {
+        "view": "Conventional vs HFV Ventilator Adjustment Matrix & Oxygenation Index (OI ≥ 30–40 Severe RDS/PPHN)",
+        "src": "/radiology/neonate-conventional-hfv-ventilator-oxygenation-index.webp"
+      },
+      {
+        "view": "Contraindications to Breastfeeding (Infant Metabolic Disease, Maternal Infections & Maternal Drugs)",
+        "src": "/radiology/neonate-breastfeeding-contraindications-maternal-drugs.webp"
+      }
+    ],
+    "findings": [
+      "Exogenous surfactant dosing: Survanta (Beractant) 4 mL/kg (100 mg/kg phospholipid) vs Curosurf (Poractant alfa) initial 2.5 mL/kg (200 mg/kg PL) then 1.25 mL/kg (100 mg/kg PL); give 1st dose within 2–6 h of birth and repeat > 6 h later if needed.",
+      "HIE Therapeutic Hypothermia criteria: GA ≥ 35–36 wk, BW ≥ 1,800 g, initiate within 6 h of birth when cord/1-h blood gas pH < 7.0 or BE > −16 (or pH 7.01–7.15 / BE −10 to −15.9 + acute perinatal event + Apgar < 5 at 10 min or ventilation ≥ 10 min) PLUS moderate-to-severe encephalopathy or seizures.",
+      "Body cooling target: esophageal temperature 33.5 °C (32.5–34.5 °C) for 72 h, then rewarm slowly by 0.5 °C/h to 36.5 °C (~7 h).",
+      "Neonatal TPN goals: Protein 3 g/kg/d (term) or 3.5–4 g/kg/d (preterm), GIR 4–6 advancing 1–2 up to < 12 mg/kg/min, Lipid 0.5–3.5 g/kg/d; IV dextrose mixing factors (50% D/W fraction of total volume: 10% = 0.11, 12.5% = 0.16, 15% = 0.22, 20% = 0.33, remainder 5% D/W).",
+      "Oxygenation Index formula: OI = (FiO₂ × MAP × 100) / post-ductal PaO₂; OI ≥ 30–40 indicates severe hypoxic respiratory failure (ECMO/iNO evaluation); HFV CO₂ clearance depends primarily on Amplitude (ΔP) and Frequency (Hz).",
+      "Absolute infant breastfeeding contraindications: Galactosemia and PKU; maternal contraindications: HIV (per Thai PMTCT), untreated contagious TB (resume after 2 wk treatment), active HSV lesions on breast, antineoplastics/lithium/radioactive isotopes."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/Material/NB Survival Card.pdf (PedPMK p.16, 24, 32, 33)"
+  },
+  {
+    "id": "ped-acute-diarrhea-thai-cpg-2562-dehydration-ors-antibiotics",
+    "ward": "PED",
+    "modality": "Thai National CPG 2562 Flowchart, CDC Dehydration Scale, ORS & Antibiotic Tables",
+    "diagnosis": "Pediatric Acute Diarrhea / AGE (Thai CPG 2562 / PThaiGastro): Management Algorithm, CDC Dehydration Scale, Reduced-Osmolality ORS & Antibiotic Indications",
+    "image": "/radiology/ped-age-thai-cpg-2562-management-flowchart.webp",
+    "images": [
+      {
+        "view": "Thai National CPG 2562 Management Flowchart for Pediatric Acute Diarrhea & Admission Criteria",
+        "src": "/radiology/ped-age-thai-cpg-2562-management-flowchart.webp"
+      },
+      {
+        "view": "CDC Dehydration Severity Scale (None / Mild-Moderate / Severe Dehydration & % Weight Loss Cutoffs)",
+        "src": "/radiology/ped-age-cdc-dehydration-severity-scale-thai-cpg.webp"
+      },
+      {
+        "view": "Indications & First-Line Antibiotics for Bacterial Diarrhea (Shigella, Non-Typhoidal Salmonella, Campylobacter, ETEC)",
+        "src": "/radiology/ped-age-bacterial-antibiotic-indications-table1.webp"
+      },
+      {
+        "view": "Antibiotic Regimens for V. cholerae, C. difficile, Giardia lamblia & Entamoeba histolytica",
+        "src": "/radiology/ped-age-bacterial-parasitic-antibiotic-table2.webp"
+      },
+      {
+        "view": "Reduced-Osmolality WHO ORS (Na 75 / Glu 75 / Osm 245) vs Standard WHO ORS (Osm 311) Formulations in Thailand",
+        "src": "/radiology/ped-age-reduced-osmolality-ors-comparison-thai-cpg.webp"
+      },
+      {
+        "view": "Adjunct Therapy & Probiotics Dosing (Ondansetron, Racecadotril, Diosmectite, Zinc, LGG, S. boulardii)",
+        "src": "/radiology/ped-age-adjunct-ondansetron-zinc-probiotics-dosing.webp"
+      }
+    ],
+    "findings": [
+      "First-line rehydration for mild-to-moderate dehydration (PThaiGastro Thai CPG 2562): Reduced-osmolality WHO ORS (Na 75, K 20, Base 10, Glucose 75 mmol/L; total osmolality 245 mOsm/L — e.g., Oreda R.O., Orsa R.O., SEA ORS sodium-75).",
+      "CDC Dehydration % weight loss cutoffs: Infants (<1 yr) mild <5%, moderate 5–10%, severe >10–15%; Children >1 yr mild <3%, moderate 3–9%, severe >9%; severe dehydration/shock requires IV isotonic crystalloid resuscitation and inpatient admission.",
+      "High-risk inpatient admission criteria: suspected bacteremia/sepsis, infant age <3 months, severe dehydration/shock, intractable vomiting or ORT failure, CNS symptoms (lethargy/seizure), or immunocompromised host.",
+      "Routine antibiotics are NOT recommended for watery viral diarrhea; indicated specifically for dysentery/Shigella (Ciprofloxacin 20–40 mg/kg/d or Azithromycin/Ceftriaxone), invasive/high-risk non-typhoidal Salmonella (age <3 mo, immunocompromised, bacteremia — Ceftriaxone 50–100 mg/kg/d), cholera, severe C. difficile, Giardia, or E. histolytica.",
+      "Ondansetron single dose 0.1–0.2 mg/kg (max 8 mg; weight-based PO 2 mg for 7–15 kg, 4 mg for 15–30 kg, 6 mg for >30 kg) reduces vomiting and facilitates ORT in children ≥ 6 months; Zinc 20 mg/day × 10–14 d for >6 mo with malnutrition or suspected deficiency.",
+      "Avoid probiotics (L. rhamnosus GG, S. boulardii, L. reuteri) in immunocompromised children or patients with central venous catheters due to fungemia/bacteremia risk."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/GI/AGE.pdf (Thai CPG Acute Diarrhea in Children 2562, PThaiGastro p.7, 19, 39–40, 56–57)"
+  },
+  {
+    "id": "ped-fluid-prescription-dysnatremic-dehydration-free-water-deficit",
+    "ward": "PED",
+    "modality": "Pediatric Nephrology Fluid Tables, Compartment Diagrams & Dysnatremia Formulas",
+    "diagnosis": "Pediatric Fluid Prescription & Dysnatremic Dehydration: Holliday-Segar vs Isotonic Maintenance, % Deficit & Iso-/Hypo-/Hypernatremic Correction",
+    "image": "/radiology/ped-fluid-iso-hypo-hypernatremic-compartments.webp",
+    "images": [
+      {
+        "view": "Fluid Compartments in Isonatremic vs Hyponatremic vs Hypernatremic Dehydration",
+        "src": "/radiology/ped-fluid-iso-hypo-hypernatremic-compartments.webp"
+      },
+      {
+        "view": "Holliday-Segar Daily Caloric & Maintenance Water Requirement (100 / 50 / 20 mL/kg/day)",
+        "src": "/radiology/ped-fluid-holliday-segar-maintenance-table.webp"
+      },
+      {
+        "view": "Clinical Criteria for Classifying Dehydration Severity (Mild 3–5%, Moderate 6–9%, Severe >10%)",
+        "src": "/radiology/ped-fluid-clinical-dehydration-severity-criteria.webp"
+      },
+      {
+        "view": "Estimated Volume Deficit (% Weight Decrease) by Age Group (Infant / Child >1 yr / Teenage)",
+        "src": "/radiology/ped-fluid-volume-deficit-percent-weight-loss-age.webp"
+      },
+      {
+        "view": "Hypernatremic Dehydration Calculation: Free Water Deficit (FWD) & Solute Water Deficit Formula",
+        "src": "/radiology/ped-fluid-hypernatremic-free-water-deficit-formula.webp"
+      }
+    ],
+    "findings": [
+      "Holliday-Segar maintenance water calculation: 100 mL/kg/d for first 10 kg + 50 mL/kg/d for 10–20 kg + 20 mL/kg/d above 20 kg; in acutely ill or perioperative hospitalized children with non-osmotic ADH excess (SIADH risk), isotonic maintenance fluid is favored over hypotonic solutions to prevent hospital-acquired hyponatremia.",
+      "Estimated fluid deficit by % body weight loss: Infant mild ≤5%, moderate 10%, severe ≥15%; Child >1 yr mild ≤3%, moderate 6%, severe ≥9%; Adolescent mild ≤3%, moderate 5%, severe ≥7%.",
+      "Hypovolemic shock resuscitation precedes deficit calculation: bolus isotonic crystalloid (0.9% NSS, Acetar, or LR) 10–20 mL/kg IV over 15–20 min; add KCl ONLY after confirming adequate urine output.",
+      "Isonatremic dehydration sodium deficit: ~8–10 mEq per 100 mL of fluid deficit; typically replace half of fluid deficit + maintenance in the first 8 h and the remaining half over the next 16 h.",
+      "Hyponatremic dehydration sodium deficit: (Desired Na − Measured Na) × 0.6 × BW(kg) + isotonic deficit Na; for acute symptomatic hyponatremia or Na < 125 mEq/L consider 3% NaCl while capping total 24-h Na rise ≤ 8–10 mEq/L to avoid osmotic demyelination.",
+      "Hypernatremic dehydration Free Water Deficit (FWD) = K × BW(kg) × [(Measured Na / 140) − 1] (K ≈ 0.6–0.65); correct slowly over 48 h (≤ 0.5 mEq/L/h or ≤ 10–12 mEq/L/24 h) to prevent cerebral edema."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/KUB/-fluid prescription and dehydration.pdf (Pediatric Nephrology BAH p.8, 24, 25, 38, 50)"
+  },
+  {
+    "id": "ped-atopic-dermatitis-thai-cpg-2566-hanifin-rajka-scorad-ftu",
+    "ward": "PED",
+    "modality": "Thai National CPG 2566 Criteria, Stepwise Treatment, SCORAD Map & Steroid Potency/FTU",
+    "diagnosis": "Atopic Dermatitis (Thai CPG 2566): Hanifin-Rajka Criteria, Pediatric Stepwise Therapy, SCORAD Index & Topical Corticosteroid Potency/FTU Chart",
+    "image": "/radiology/ped-atopic-derm-pediatric-stepwise-management-2566.webp",
+    "images": [
+      {
+        "view": "Thai CPG 2566 Pediatric & Adolescent Stepwise Management Algorithm (Baseline, Mild, Moderate, Severe)",
+        "src": "/radiology/ped-atopic-derm-pediatric-stepwise-management-2566.webp"
+      },
+      {
+        "view": "Hanifin & Rajka Diagnostic Criteria (≥3 Major + ≥3 Minor Features) — Thai CPG 2566",
+        "src": "/radiology/ped-atopic-derm-hanifin-rajka-criteria-thai-2566.webp"
+      },
+      {
+        "view": "SCORAD Index Body Surface Map, Intensity Grading & Severity Formula (A/5 + 7B/2 + C)",
+        "src": "/radiology/ped-atopic-derm-scorad-index-body-map-formula.webp"
+      },
+      {
+        "view": "Topical Corticosteroid Potency Classification in Thailand (Super-Potent to Mild — Vasoconstriction Assay)",
+        "src": "/radiology/ped-atopic-derm-topical-steroid-potency-table-thai.webp"
+      },
+      {
+        "view": "Fingertip Unit (FTU ≈ 0.5 g) Topical Corticosteroid Dosing Guide by Body Region & Age (3 mo–Adult)",
+        "src": "/radiology/ped-atopic-derm-fingertip-unit-ftu-age-chart.webp"
+      }
+    ],
+    "findings": [
+      "Hanifin & Rajka diagnosis requires ≥ 3 Major criteria (pruritus, typical age-dependent morphology/distribution — facial/extensor in infants vs flexural lichenification in older children/adults, chronic/relapsing course, personal/family atopy) PLUS ≥ 3 of 23 Minor criteria.",
+      "SCORAD severity formula: A/5 + 7B/2 + C (max 103) where A = extent (% BSA), B = 6 clinical signs (0–3 each), C = pruritus + sleep loss VAS (0–20); Mild < 25, Moderate 25–50, Severe > 50.",
+      "Baseline care for all severities (1a, A): generous liberal emollients/moisturizers ≥ 2×/day, gentle soap-free cleanser, trigger avoidance, and patient education.",
+      "Stepwise therapy: Mild — low-to-moderate potency TCS or TCI (tacrolimus/pimecrolimus) or crisaborole; Moderate — proactive therapy (TCS or TCI 2×/wk on previously involved zones) + consider wet wrap therapy; Severe — systemic immunosuppressants (ciclosporin, MTX, azathioprine), NB-UVB, biologics (dupilumab ≥ 6 mo), or JAK inhibitors (abrocitinib/upadacitinib per age approval).",
+      "Topical steroid potency examples in Thailand: Super-potent (Clobetasol 0.05%), Potent (Betamethasone dipropionate 0.05% ointment, Desoximetasone 0.25%), Moderate (Triamcinolone acetonide 0.1%/0.02%, Mometasone 0.1%, Betamethasone valerate 0.1%), Mild (Hydrocortisone 1%, Prednisolone 0.5%).",
+      "1 Fingertip Unit (FTU = 5 mm nozzle strip from DIP crease to adult fingertip ≈ 0.5 g) covers ~2 adult palms; pediatric whole-face/neck needs 1 FTU (3–6 mo) to 2 FTU (6–10 yr), while an adult leg requires 6 FTU."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/Allergy/CPG Atopic Derm 2023.pdf (Thai Dermatology/Allergy/Pediatric CPG 2566 p.6, 21, 39, 47–48)"
+  },
+  {
+    "id": "ped-fever-with-rash-morphology-incomplete-kawasaki-tss-2568",
+    "ward": "PED",
+    "modality": "Pediatric Infectious Disease Differential Tables & Diagnostic Algorithms",
+    "diagnosis": "Pediatric Fever with Rash Approach (2568): Rash Morphology Classification, Vesicular Algorithm, Incomplete Kawasaki & Staph/Strep TSS Definitions",
+    "image": "/radiology/ped-fever-rash-morphology-etiology-classification.webp",
+    "images": [
+      {
+        "view": "Etiological Classification of Pediatric Fever with Rash by Morphology (MP, Vesicular, Purpuric, Nodular, Eschar)",
+        "src": "/radiology/ped-fever-rash-morphology-etiology-classification.webp"
+      },
+      {
+        "view": "Vesicular Rash Differentiation Algorithm (Localized HSV/VZV vs Generalized Centripetal Chickenpox vs Peripheral HFM)",
+        "src": "/radiology/ped-fever-rash-vesicular-algorithm-vzv-hfm.webp"
+      },
+      {
+        "view": "Evaluation Algorithm for Suspected Incomplete Kawasaki Disease (Fever ≥5 d + 2–3 Criteria, CRP/ESR & Echo)",
+        "src": "/radiology/ped-fever-rash-incomplete-kawasaki-evaluation-algorithm.webp"
+      },
+      {
+        "view": "Staphylococcal vs Streptococcal Toxic Shock Syndrome (TSS) Case Definitions & Multisystem Severity Criteria",
+        "src": "/radiology/ped-fever-rash-staph-strep-toxic-shock-definitions.webp"
+      }
+    ],
+    "findings": [
+      "Morphology-based first branch: Centrally distributed maculopapular rash (measles, rubella, dengue, roseola, EBV, drug, rickettsial) vs Peripherally distributed MP rash (RMSF, secondary syphilis, chikungunya, HFM, erythema multiforme) vs Petechial/Purpuric red flags (meningococcemia, DHF, vasculitis, endocarditis).",
+      "Vesicular rash differentiation: Localized (HSV, dermatomal VZV, enterovirus) vs Generalized centripetal trunk/head > extremities with multiple simultaneous stages (Varicella/Chickenpox) vs extremities/palms/soles/oral anterior vesicles (Hand-Foot-Mouth / Enterovirus).",
+      "Incomplete Kawasaki Disease workup: Fever ≥ 5 days with only 2–3 principal clinical criteria (or infants with ≥ 7 days unexplained fever) → obtain CRP and ESR; if CRP ≥ 3 mg/dL or ESR ≥ 40 mm/h, check ≥ 3 supplemental labs (anemia, WBC ≥ 15,000, Plt ≥ 450,000 after day 7, albumin ≤ 3.0, elevated ALT, sterile pyuria ≥ 10 WBC/HPF) and perform echocardiography.",
+      "Staphylococcal TSS criteria: Fever > 38.9 °C, diffuse macular erythroderma, hypotension, desquamation at 1–2 wk (palms/soles), ≥ 3 organ systems involved, and negative blood/CSF/throat cultures (except S. aureus).",
+      "Streptococcal TSS criteria: isolation of Group A Streptococcus from sterile site (definite) or non-sterile site (probable) PLUS hypotension AND ≥ 2 severity signs (renal impairment, coagulopathy, liver involvement, ARDS, erythematous macular rash, or soft-tissue necrosis/necrotizing fasciitis).",
+      "Eschar/ulcer with fever in Thailand mandates empiric coverage for Scrub Typhus (Orientia tsutsugamushi — Doxycycline) alongside rickettsial/tularemia/anthrax consideration."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/Infectious/fever with rash 2568.pdf (BAH Ped ID 2568, Feigin & Cherry / Red Book p.4, 15, 24, 32)"
+  },
+  {
+    "id": "ped-oxygen-therapy-devices-hfnc-flow-formula-optiflow-2568",
+    "ward": "PED",
+    "modality": "Pediatric Oxygen Delivery Equipment Reference, Flow/FiO2 Tables & HFNC Sizing Guide",
+    "diagnosis": "Pediatric Oxygen Therapy & HFNC (2568): Low- vs High-Flow Devices, FiO2 Matrix, Pediatric HFNC Weight Flow Formula & Optiflow Junior 2 Sizing",
+    "image": "/radiology/ped-o2-therapy-devices-flow-fio2-table-2568.webp",
+    "images": [
+      {
+        "view": "Pediatric Oxygen Delivery Devices — Recommended Flow Rates (LPM), Delivered FiO2 (%) & Humidification",
+        "src": "/radiology/ped-o2-therapy-devices-flow-fio2-table-2568.webp"
+      },
+      {
+        "view": "Oxygen Masks Visual Comparison: Simple Mask vs Partial Rebreathing Mask vs Non-Rebreathing Mask (Closed Valve)",
+        "src": "/radiology/ped-o2-therapy-simple-partial-nonrebreathing-masks.webp"
+      },
+      {
+        "view": "Comprehensive Low-Flow vs High-Flow (HFNC / Ventilator) Oxygen Device Comparison Chart",
+        "src": "/radiology/ped-o2-therapy-complete-device-comparison-chart.webp"
+      },
+      {
+        "view": "Pediatric HFNC Initial Flow Rate Formula: (First 10 kg × 2 LPM) + (Remaining kg × 0.5 LPM) & Flow Limits",
+        "src": "/radiology/ped-o2-hfnc-flow-formula-optiflow-junior-sizing.webp"
+      },
+      {
+        "view": "Optiflow Junior 2 Nasal Cannula Weight & Max Flow Guide (XS 0.5–8 / S 0.5–9 / M 0.5–10 / L 0.5–23 / XL 0.5–25 LPM)",
+        "src": "/radiology/ped-o2-hfnc-optiflow-junior2-weight-guide.webp"
+      }
+    ],
+    "findings": [
+      "Acute pediatric oxygen therapy indications: PaO₂ < 60 mmHg or SpO₂ < 90% on room air (or PaO₂ < 50 mmHg / SpO₂ < 88% for infants), suspected acute hypoxemia/respiratory distress, or pneumothorax washout.",
+      "Low-flow device flow rates & FiO₂: Nasal cannula (<2 LPM infants, <4–6 LPM older children → 24–40% FiO₂), Simple mask (5–10 LPM → 35–50%; never <5 LPM to avoid CO₂ rebreathing), Partial rebreather (6–10 LPM → 40–60%), Non-rebreather mask (≥10 LPM → 60–95%), Oxygen hood (≥7 LPM, or 3–5 LPM small newborn hood → 30–70%), Oxygen tent (10–15 LPM → 40–50%).",
+      "Pediatric HFNC principle: delivers heated humidified gas at flow > 3× minute ventilation to wash out nasopharyngeal dead space, reduce inspiratory resistance, and generate modest positive airway pressure (indications: bronchiolitis, pneumonia, asthma, mild HF, post-extubation).",
+      "Pediatric HFNC starting flow formula: Flow (LPM) = (First 10 kg × 2 LPM/kg) + (Weight > 10 kg × 0.5 LPM/kg) — e.g., 8 kg infant = 16 LPM; 20 kg child = 20 + 5 = 25 LPM.",
+      "Cannula sizing safety rule: nasal prongs must occlude ≤ 50% of internal nares diameter to allow leak and prevent barotrauma (Optiflow Junior 2: XS/S/M max 8–10 LPM, L max 23 LPM, XL max 25 LPM).",
+      "HFNC contraindications & failure monitoring: contraindicated in basal skull fracture, choanal atresia, or nasopharyngeal trauma; reassess clinical work of breathing, HR, RR, and SpO₂ within 1–2 h — do NOT delay endotracheal intubation if failing."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/Pulmo/O2 therapy 2568.pdf (Pediatric Pulmonology 2568 p.8, 10, 13, 20–21)"
+  },
+  {
+    "id": "ped-bacterial-tracheitis-croup-score-subglottic-stenosis-vascular-ring",
+    "ward": "PED",
+    "modality": "Lateral/AP Neck X-Ray, Rigid Bronchoscopy, Barium Esophagram & Thai Croup Algorithm",
+    "diagnosis": "Pediatric Airway Obstruction: Bacterial Tracheitis (Shaggy Mucosa), Thai Croup Score Algorithm, Subglottic Stenosis & Vascular Ring",
+    "image": "/radiology/ped-uao-bacterial-tracheitis-shaggy-mucosa-xray.webp",
+    "images": [
+      {
+        "view": "Bacterial Tracheitis Neck X-Ray (AP & Lateral) — Subglottic Narrowing & Irregular 'Shaggy' Tracheal Mucosa",
+        "src": "/radiology/ped-uao-bacterial-tracheitis-shaggy-mucosa-xray.webp"
+      },
+      {
+        "view": "Bacterial Tracheitis Bronchoscopy — Normal Epiglottis with Inflamed Larynx & Copious Purulent Subglottic Exudate",
+        "src": "/radiology/ped-uao-bacterial-tracheitis-purulent-bronchoscopy.webp"
+      },
+      {
+        "view": "Acute Infectious Stridor Differential Table — Viral Croup vs Acute Epiglottitis vs Bacterial Tracheitis",
+        "src": "/radiology/ped-uao-croup-epiglottitis-bacterial-tracheitis-ddx.webp"
+      },
+      {
+        "view": "Thai National Guideline for Viral Croup Management (Croup Score <4 OPD, 4–7 Nebulized Epinephrine + Dexa, >7 Intubate)",
+        "src": "/radiology/ped-uao-thai-national-croup-score-management-algorithm.webp"
+      },
+      {
+        "view": "Chronic/Recurrent Stridor Bronchoscopy — Congenital vs Post-Intubation Subglottic Stenosis vs Normal Glottis",
+        "src": "/radiology/ped-uao-subglottic-stenosis-laryngeal-papilloma-scope.webp"
+      },
+      {
+        "view": "Vascular Ring (Double Aortic Arch) — Posterior Esophageal Indentation on Barium Swallow & Aortic Arch Angiogram",
+        "src": "/radiology/ped-uao-tracheoesophageal-fistula-vascular-ring-barium.webp"
+      }
+    ],
+    "findings": [
+      "Bacterial tracheitis (most commonly S. aureus superinfection after viral croup): high fever, toxic appearance, poor response to nebulized epinephrine; neck X-ray shows subglottic narrowing with irregular, ragged 'shaggy' tracheal mucosa / intraluminal pseudomembranes.",
+      "Rigid bronchoscopy in bacterial tracheitis confirms a normal epiglottis with intensely inflamed subglottis and thick purulent mucopurulent exudate requiring airway protection/debridement and IV anti-staphylococcal + 3rd-gen cephalosporin therapy.",
+      "Thai National Viral Croup management algorithm by Croup Score: Mild (<4) OPD supportive care; Moderate (4–7) Nebulized Epinephrine 1:1,000 at 0.05–0.5 mL/kg (max 2.5 mL if <4 yr, max 5 mL if >4 yr) + Dexamethasone 0.6 mg/kg IV/IM (repeat epinephrine in 30 min if unimproved); Severe (>7) urgent intubation + Dexamethasone.",
+      "Subglottic stenosis (congenital or acquired post-prolonged intubation) causes persistent or recurrent biphasic stridor; bronchoscopy demonstrates concentric narrowing immediately below the vocal cords.",
+      "Vascular ring (e.g., double aortic arch encircling trachea and esophagus) presents with persistent noisy breathing/stridor and feeding dysphagia in infancy; barium esophagram demonstrates posterior extrinsic esophageal indentation confirmed by CTA/angiography.",
+      "Always differentiate extrathoracic airway obstruction (inspiratory stridor — croup, epiglottitis, laryngomalacia, subglottic stenosis) from intrathoracic obstruction (expiratory wheezing — bronchiolitis, vascular ring, bronchogenic cyst)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/Pulmo/Airway obstruction in children.pdf (KCMH Pediatric Pulmonology p.20, 32–33, 46, 61, 80)"
+  },
+  {
+    "id": "obgyn-gtd-cytogenetics-p57-ihc-postmolar-gtn-figo-who-score",
+    "ward": "OBGYN",
+    "modality": "Cytogenetics, H&E / p57 Immunohistochemistry, FIGO Post-Molar GTN Criteria & WHO Scoring",
+    "diagnosis": "Gestational Trophoblastic Disease (GTD / GTN): Complete vs Partial Mole Cytogenetics, p57 IHC Loss, Post-Molar GTN Criteria & FIGO/WHO Prognostic Score",
+    "image": "/radiology/obgyn-gtd-figo-staging-modified-who-prognostic-score.webp",
+    "images": [
+      {
+        "view": "FIGO Anatomical Staging (I–IV) & Modified WHO Prognostic Scoring System (≤6 Low Risk vs ≥7 High Risk)",
+        "src": "/radiology/obgyn-gtd-figo-staging-modified-who-prognostic-score.webp"
+      },
+      {
+        "view": "Complete Hydatidiform Mole Cytogenetics — 46,XX Monospermic Homozygous (80%) vs 46,XX/46,XY Dispermic (20%)",
+        "src": "/radiology/obgyn-gtd-complete-mole-cytogenetics-46xx-46xy.webp"
+      },
+      {
+        "view": "Pathological Comparison Table — Complete Mole (Diffuse Hydropic Villi) vs Partial Mole (Focal + Fetal Tissue)",
+        "src": "/radiology/obgyn-gtd-pathology-complete-vs-partial-mole-table.webp"
+      },
+      {
+        "view": "p57kip2 Immunohistochemistry in Complete Hydatidiform Mole — ABSENT (Negative) Nuclear Staining in Villous Stroma & Cytotrophoblast",
+        "src": "/radiology/obgyn-gtd-p57-ihc-loss-complete-vs-partial-mole.webp"
+      },
+      {
+        "view": "p57kip2 Immunohistochemistry in Partial Hydatidiform Mole — RETAINED (Positive) Nuclear Staining (Maternal Allele Present)",
+        "src": "/radiology/obgyn-gtd-p57-ihc-retained-partial-hydatidiform-mole.webp"
+      },
+      {
+        "view": "FIGO Diagnostic Criteria for Post-Molar GTN (hCG Plateau ≥3 wk / Rise ≥10% Over 2 wk / Choriocarcinoma)",
+        "src": "/radiology/obgyn-gtd-post-molar-gtn-diagnostic-criteria-figo.webp"
+      }
+    ],
+    "findings": [
+      "Complete hydatidiform mole (CHM) is diploid paternal-only (46,XX 80% monospermic duplication; 46,XX or 46,XY 20% dispermic) with diffuse hydropic villi, diffuse trophoblastic hyperplasia, absent fetal tissue, and high post-molar GTN risk (15–20%).",
+      "Partial hydatidiform mole (PHM) is triploid diandric (69,XXY / 69,XXX — 1 ovum + 2 sperm) showing focal hydropic villi, scalloping, trophoblastic inclusions, and present fetal/embryonic tissue.",
+      "p57kip2 immunohistochemistry (maternally expressed imprinted gene at 11p15.5) definitively distinguishes CHM (p57 NEGATIVE in villous stroma & cytotrophoblasts due to lack of maternal DNA) from PHM and hydropic abortus (p57 POSITIVE).",
+      "FIGO criteria for Post-Molar GTN after suction curettage: (1) β-hCG plateau (±10%) for ≥ 3 weeks (days 1, 7, 14, 21), (2) β-hCG rise ≥ 10% across 3 weekly values over ≥ 2 weeks (days 1, 7, 14), or (3) histologic diagnosis of choriocarcinoma.",
+      "FIGO/WHO Prognostic Scoring System combines Anatomical Stage (I–IV) + Risk Score (age, antecedent pregnancy, interval months, pre-treatment hCG, largest tumor size, metastasis site/count, prior failed chemo) reported as Stage:Score (e.g., Stage II:9).",
+      "GTN chemotherapy selection: Low-risk (Score ≤ 6) → single-agent Methotrexate or Actinomycin D; High-risk (Score ≥ 7) → multiagent EMA-CO; Ultra-high-risk (Score ≥ 12) → low-dose induction EP followed by EMA-CO/EP-EMA; maintain reliable contraception ≥ 12 months after hCG normalization."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/GTD.pdf (Williams OB / Berek & Novak / FIGO p.9, 16, 19–20, 50, 56)"
+  },
+  {
+    "id": "obgyn-htn-pregnancy-williams26e-acog2020-mgso4-antihypertensives",
+    "ward": "OBGYN",
+    "modality": "Williams Obstetrics 26e & ACOG Diagnostic Criteria, MgSO4 Toxicity Scale & Drug Regimens",
+    "diagnosis": "Hypertensive Disorders in Pregnancy (ACOG / Williams 26e 2025): Severe Features Criteria, MgSO4 Toxicity Scale, Urgent Antihypertensives & Delivery Timing",
+    "image": "/radiology/obgyn-htn-williams26e-diagnostic-criteria-table.webp",
+    "images": [
+      {
+        "view": "Williams Obstetrics 26e Table 40-1 — Classification & Diagnostic Criteria for Pregnancy-Associated Hypertension",
+        "src": "/radiology/obgyn-htn-williams26e-diagnostic-criteria-table.webp"
+      },
+      {
+        "view": "Williams Obstetrics 26e Table 40-2 — Indicators of Nonsevere vs Severe Gestational Hypertensive Disorders",
+        "src": "/radiology/obgyn-htn-williams26e-severe-features-table.webp"
+      },
+      {
+        "view": "Serum Magnesium Toxicity Scale (4–8 Therapeutic, 9–12 Loss of DTR, 15–17 Respiratory Arrest, 30–35 Cardiac Arrest) & Antidote",
+        "src": "/radiology/obgyn-htn-mgso4-serum-level-toxicity-antidote-scale.webp"
+      },
+      {
+        "view": "ACOG 2020 Table 3 — Urgent Acute Severe Hypertension Regimens (IV Labetalol, IV Hydralazine, PO Immediate-Release Nifedipine)",
+        "src": "/radiology/obgyn-htn-acog2020-urgent-antihypertensives-table.webp"
+      },
+      {
+        "view": "ACOG Timing of Delivery Matrix Across Chronic HTN, Gestational HTN & Preeclampsia (34 0/7 vs 37 0/7 vs 38–39 wk)",
+        "src": "/radiology/obgyn-htn-acog-oral-antihypertensives-delivery-timing.webp"
+      }
+    ],
+    "findings": [
+      "Preeclampsia diagnosis (Williams 26e / ACOG): BP ≥ 140/90 mmHg after 20 wk gestation PLUS proteinuria (≥ 300 mg/24 h, UPCR ≥ 0.3, or dipstick ≥ 2+) OR — even without proteinuria — any severe feature (Plt < 100,000/μL, Cr > 1.1 mg/dL or doubling, AST/ALT ≥ 2× ULN, pulmonary edema, new-onset refractory headache/visual symptoms).",
+      "Severe-range blood pressure (SBP ≥ 160 or DBP ≥ 110 mmHg persistent ≥ 15 min) requires urgent antihypertensive therapy within 30–60 min to prevent maternal stroke without precipitous hypotension.",
+      "ACOG first-line urgent antihypertensives: IV Labetalol (10–20 mg IV, then 20–80 mg q10–30 min, max 300 mg; onset 1–2 min; avoid in asthma/bradycardia), IV Hydralazine (5 mg IV/IM, then 5–10 mg q20–40 min, max 20 mg; onset 10–20 min), or PO immediate-release Nifedipine (10–20 mg PO, repeat in 20 min if needed, max 180 mg/d; onset 5–10 min).",
+      "Magnesium sulfate therapeutic serum target for seizure prophylaxis/eclampsia: 4–8 mg/dL (normal 1.5–2.5 mg/dL); clinical toxicity progression: loss of patellar DTR at 9–12 mg/dL, respiratory paralysis at 15–17 mg/dL, cardiac arrest at 30–35 mg/dL — antidote is 10% Calcium gluconate 1 g IV slow push.",
+      "ACOG recommended delivery timing: Preeclampsia with severe features or Gestational HTN with severe-range BP → deliver at 34 0/7 wk (or immediately upon diagnosis if ≥ 34 wk or unstable); Preeclampsia/Gestational HTN without severe features → deliver at 37 0/7 wk; uncomplicated Chronic HTN on meds → 37 0/7–39 6/7 wk."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/OB/HTN in pregnancy 2025.pdf (Williams Obstetrics 26e Ch.40 & ACOG 2020 p.10–11, 59, 62, 65)"
+  },
+  {
+    "id": "ortho-hip-fracture-fixation-implants-cannulated-bipolar-tha-dhs-pfna",
+    "ward": "ORTHO",
+    "modality": "Post-Operative Hip X-Ray (AP & Cross-Table Lateral) & Subtrochanteric Classification",
+    "diagnosis": "Proximal Femur Fragility Fracture Surgical Implants & Subtrochanteric Classification: Cannulated Screws, Bipolar Hemiarthroplasty, THA, DHS & Cephalomedullary Nail (PFNA)",
+    "image": "/radiology/ortho-hipfx-dynamic-hip-screw-dhs-intertroch-xray.webp",
+    "images": [
+      {
+        "view": "Dynamic Hip Screw (DHS) Sliding Side-Plate Fixation — Stable Intertrochanteric Fracture (AP & Cross-Table Lateral)",
+        "src": "/radiology/ortho-hipfx-dynamic-hip-screw-dhs-intertroch-xray.webp"
+      },
+      {
+        "view": "Multiple Parallel Cannulated Screw Fixation (Inverted Triangle) — Nondisplaced/Valgus-Impacted Garden I Femoral Neck Fracture",
+        "src": "/radiology/ortho-hipfx-cannulated-screws-garden1-postop-xray.webp"
+      },
+      {
+        "view": "Bipolar Hemiarthroplasty — Displaced Garden III/IV Femoral Neck Fracture in Lower-Demand Elderly (Native Acetabulum Preserved)",
+        "src": "/radiology/ortho-hipfx-bipolar-hemiarthroplasty-postop-xray.webp"
+      },
+      {
+        "view": "Total Hip Arthroplasty (THA) with Acetabular Cup & Screw — Displaced Femoral Neck Fracture in Active Healthy Patient",
+        "src": "/radiology/ortho-hipfx-total-hip-arthroplasty-tha-postop-xray.webp"
+      },
+      {
+        "view": "Proximal Femoral Cephalomedullary Nail (PFNA) — Unstable Comminuted Intertrochanteric / Subtrochanteric Fracture",
+        "src": "/radiology/ortho-hipfx-cephalomedullary-nail-pfna-russell-taylor.webp"
+      },
+      {
+        "view": "Russell-Taylor Subtrochanteric Fracture Classification (Type IA/IB Intact Piriformis Fossa vs IIA/IIB Involving Piriformis Fossa)",
+        "src": "/radiology/ortho-hipfx-russell-taylor-subtrochanteric-classification.webp"
+      }
+    ],
+    "findings": [
+      "Pre-op hip fracture radiographs require AP pelvis/both hips + cross-table lateral view (avoid frog-leg lateral in acute fracture to prevent further displacement and pain); definitive surgery within 48 h minimizes mortality, DVT/PE, pneumonia, and delirium.",
+      "Nondisplaced/valgus-impacted intracapsular femoral neck fractures (Garden I–II) or young patients (<60–65 yr) are treated with internal fixation using 3 parallel Cannulated Cancellous Screws (inverted triangle configuration) preserving the native femoral head.",
+      "Displaced femoral neck fractures (Garden III–IV) in elderly patients carry high AVN/nonunion risk: Bipolar Hemiarthroplasty (preserves native acetabulum, often cemented in osteoporotic bone) is chosen for lower-demand elderly, whereas Total Hip Arthroplasty (THA — acetabular cup + femoral stem) is preferred for healthy, active elderly or pre-existing hip OA.",
+      "Stable intertrochanteric fractures (intact lateral wall and medial calcar) can be fixed with a Dynamic Hip Screw (DHS) allowing controlled sliding compression across the fracture (verify Tip-Apex Distance TAD < 25 mm on AP + Lateral).",
+      "Unstable intertrochanteric fractures (reverse obliquity, lateral wall comminution, posteromedial calcar comminution, subtrochanteric extension) require an intramedullary Cephalomedullary Nail (PFNA / Gamma nail) for superior biomechanical load-sharing.",
+      "Russell-Taylor Subtrochanteric classification (below lesser trochanter up to 5 cm distal): Type I spares the piriformis fossa (IA intact lesser trochanter, IB comminuted medial calcar); Type II extends into the piriformis fossa / greater trochanter (IIA intact medial calcar, IIB comminuted)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Orthopedics CU/Osteoporosis & Fragility Hip Fracture.pdf (p.60, 62, 64, 70, 72, 75)"
+  },
+  {
+    "id": "ortho-hand-digit-dislocation-stener-lesion-seddon-nerve-injury",
+    "ward": "ORTHO",
+    "modality": "Hand X-Ray (PA/Oblique/Lateral) & Orthopedic Surgical Anatomy Diagrams",
+    "diagnosis": "Hand Digit Dislocations (MCPJ/PIPJ Complex Volar Plate & Sesamoid Entrapment), Thumb UCL Stener Lesion & Seddon Peripheral Nerve Injury Classification",
+    "image": "/radiology/ortho-hand-mcpj-pipj-finger-dislocation-xray.webp",
+    "images": [
+      {
+        "view": "MCPJ & PIPJ Finger Dislocation X-Rays — Dorsal Displacement & Intra-Articular Alignment Assessment",
+        "src": "/radiology/ortho-hand-mcpj-pipj-finger-dislocation-xray.webp"
+      },
+      {
+        "view": "Complex MCPJ Dislocation — Avulsed Volar Plate & Pathognomonic Sesamoid Entrapment Within Joint Space (Requires Open Volar Reduction)",
+        "src": "/radiology/ortho-hand-complex-mp-dislocation-sesamoid-entrapment.webp"
+      },
+      {
+        "view": "Thumb UCL Stener Lesion — Adductor Pollicis Aponeurosis Interposed Between Ruptured Ulnar Collateral Ligament & Insertion",
+        "src": "/radiology/ortho-hand-thumb-ucl-stener-lesion-diagram.webp"
+      },
+      {
+        "view": "Seddon Peripheral Nerve Injury Classification — Neurapraxia vs Axonotmesis vs Neurotmesis Microscopic Anatomy",
+        "src": "/radiology/ortho-peripheral-nerve-seddon-classification-diagram.webp"
+      }
+    ],
+    "findings": [
+      "Finger joint dislocations most commonly affect the PIPJ and MCPJ (dorsal displacement predominates); always obtain true lateral and PA/oblique radiographs pre- and post-reduction to detect avulsion fractures or joint incongruity.",
+      "Complex MCPJ dislocation (most often index finger): the proximally avulsed volar plate flips into the joint space preventing closed reduction; an interposed sesamoid bone trapped inside the widened MCPJ space on X-ray is PATHOGNOMONIC and mandates open reduction (volar or dorsal approach) — do NOT perform forceful longitudinal traction on simple hyperextension subluxations, which can convert them into complex irreducible dislocations.",
+      "Gamekeeper's / Skier's thumb (1st MCPJ Ulnar Collateral Ligament complete tear): when the torn distal UCL retracts proximal to the adductor pollicis aponeurosis (Stener lesion), the aponeurosis physically blocks ligament-to-bone contact, making spontaneous healing impossible and mandating surgical repair.",
+      "Seddon peripheral nerve injury grading: (1) Neurapraxia — focal demyelination/conduction block with intact axon (full recovery in days–weeks); (2) Axonotmesis — axonal disruption with intact endoneurial tube (Wallerian degeneration followed by axonal regrowth ~1 mm/day); (3) Neurotmesis — complete transection of nerve trunk/connective sheaths requiring microsurgical repair or nerve grafting (sural nerve).",
+      "Always immobilize injured hand/digits in the Intrinsic-Plus ('Safe' / Edinburgh) position: wrist extended 20–30°, MCPJs flexed 70–90°, and IPJs fully extended (0°) to keep collateral ligaments taut and prevent joint contractures."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Orthopedics CU/Upper Extremities I.pdf (Hand & Nerve Trauma p.64, 68, 72, 80)"
+  },
+  {
+    "id": "surg-wound-healing-phases-tensile-strength-keloid-hypertrophic-scar",
+    "ward": "SURG",
+    "modality": "Plastic Surgery Wound Biology Diagrams, Remodeling Strength Curve & Scar Table",
+    "diagnosis": "Wound Healing Physiology (Hemostasis / Inflammation / Proliferation / Remodeling 80% Strength Cap) & Hypertrophic Scar vs Keloid Differentiation",
+    "image": "/radiology/surg-wound-healing-phases-cellular-timeline-curve.webp",
+    "images": [
+      {
+        "view": "Phases of Normal Wound Healing — Overlapping Cellular Timeline (Platelets → Neutrophils → Macrophages → Fibroblasts)",
+        "src": "/radiology/surg-wound-healing-phases-cellular-timeline-curve.webp"
+      },
+      {
+        "view": "Hemostasis/Coagulation (5–10 min Vasoconstriction) & Early Inflammatory Cascade Diagrams",
+        "src": "/radiology/surg-wound-healing-hemostasis-inflammation-diagrams.webp"
+      },
+      {
+        "view": "Remodeling Phase (Day 8 to 2 Years) — Type III→I Collagen Replacement & Tensile Strength Curve (Max 80% of Normal Skin)",
+        "src": "/radiology/surg-wound-healing-remodeling-tensile-strength-80pct.webp"
+      },
+      {
+        "view": "Excessive Healing Comparison Table — Hypertrophic Scar (Within Borders, Regresses) vs Keloid (Beyond Borders, Refractory)",
+        "src": "/radiology/surg-wound-hypertrophic-scar-vs-keloid-comparison-table.webp"
+      }
+    ],
+    "findings": [
+      "Four overlapping wound healing phases: (1) Hemostasis (0–30 min: vasoconstriction 5–10 min, platelet plug, fibrin clot, PDGF/TGF-β release), (2) Inflammation (30 min–5 d: neutrophils peak 24–48 h; macrophages are essential orchestrators peaking 48–72 h), (3) Proliferation (days 3–21: angiogenesis, granulation tissue, Type III collagen deposition, myofibroblast contraction), and (4) Remodeling (day 8 to 2 yr).",
+      "Remodeling phase biomechanics: disorganized Type III collagen is progressively replaced by cross-linked Type I collagen (normal adult skin Type I:III ratio 4:1 vs hypertrophic scar 2:1); healed wound tensile strength plateaus at a MAXIMUM of ~80% of unwounded skin.",
+      "Tissue oxygen cutoff for wound healing: collagen synthesis and fibroblast cross-linking halt when tissue pO₂ falls < 40 mmHg; decreased tissue oxygenation is the single most common modifiable driver of surgical site infection and dehiscence.",
+      "Steroids arrest inflammation and wound contraction — Vitamin A (25,000 IU/day PO perioperatively) specifically reverses steroid-induced wound healing impairment, while Vitamin C is an essential cofactor for proline/lysine hydroxylation in collagen synthesis.",
+      "Hypertrophic Scar vs Keloid clinical differentiation: Hypertrophic scars stay strictly WITHIN original wound borders, appear within weeks, often form contractures across flexor surfaces, partially regress in 1–2 yr, and respond well to surgical release/silicone; Keloids grow BEYOND original wound margins, emerge months later, rarely regress, and have high recurrence after excision alone (require intralesional triamcinolone ± radiation/silicone)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Plastic/Wound Healing.pdf (Division of Plastic Surgery BAH p.2, 3, 7, 15)"
   }
 ]

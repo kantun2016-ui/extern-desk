@@ -639,6 +639,24 @@
     "contraindications_red_flags": [
       "ห้ามทำก่อน CT brain หากสงสัย Raised ICP / Mass lesion (Papilledema, Focal deficit, GCS ลดลง, ชักใหม่, Immunocompromised)",
       "ห้ามทำหาก Plt <50,000 / Coagulopathy หรือผิวหนังบริเวณแทงติดเชื้อ"
+    ],
+    "figures": [
+      {
+        "caption": "Step 1 — Safe Anatomical Level: Conus medullaris terminates at L1 (adult) / L3 (newborn); always puncture below at L3–L4 or L4–L5 (Tuffier's intercristal line = L4)",
+        "src": "/procedures/proc-lp-step1-conus-medullaris-safe-level-l3-l4-l4-l5.webp"
+      },
+      {
+        "caption": "Step 2 — Patient Positioning: Lateral decubitus (knees-to-chest, spine horizontal for accurate opening pressure) or seated flexion",
+        "src": "/procedures/proc-lp-step2-lateral-decubitus-sitting-positioning.webp"
+      },
+      {
+        "caption": "Step 3 — Midline Tissue Layers Traversed: Skin -> Subcutaneous -> Supraspinous -> Interspinous -> Ligamentum flavum ('Pop') -> Epidural -> Dura -> Subarachnoid space",
+        "src": "/procedures/proc-lp-step3-midline-ligament-layers-flavum-pop.webp"
+      },
+      {
+        "caption": "Step 4 — Spinal Needle Selection: Cutting-bevel (Quincke — align bevel parallel to dural fibers) vs atraumatic pencil-point (Whitacre/Sprotte — lower PDPH risk); always reinsert stylet before withdrawal",
+        "src": "/procedures/proc-lp-step4-spinal-needle-bevel-quincke-pencil-point.webp"
+      }
     ]
   },
   {

@@ -15250,5 +15250,619 @@
       "Per Thai Endocrine Society 2025: check FT4/FT3 at 4–6 wk (TSH remains suppressed for months), add TSH once euthyroid, and check TRAb at 12–18 months before stopping MMI; after stopping, monitor TFT at 1–3 mo then q3 mo for 1 yr, then annually."
     ],
     "source_note": "GoodNotes/MDCU/Y5/ER-Ambu-Fammed/AMBU/Grave Disease.pdf (Thai Endocrine Society 2025 & ATA Guidelines)"
+  },
+  {
+    "id": "med-geriatric-dementia-mta-fazekas-mri-moca-pseudodementia",
+    "ward": "MED",
+    "modality": "Geriatric Psychiatry & Neurocognitive Disorders MRI (MTA / Fazekas) & MoCA Atlas",
+    "diagnosis": "Geriatric Dementia & Neuroimaging: Thai MoCA, Reversible vs Irreversible Dementia, Alzheimer Coronal MRI MTA 0–4 Scale, Vascular Dementia MRI-FLAIR Fazekas 1–3 & Pseudodementia vs True Dementia",
+    "image": "/radiology/med-dementia-alzheimers-coronal-mri-mta-0-4-hippocampal-atrophy.webp",
+    "images": [
+      {
+        "view": "Thai Montreal Cognitive Assessment (MoCA) Bedside Screening Form (Visuospatial, Naming, Memory, Attention, Orientation)",
+        "src": "/radiology/med-dementia-thai-moca-montreal-cognitive-assessment-form.webp"
+      },
+      {
+        "view": "Reversible Dementia (Hypothyroid, B12/Thiamine, NPH, Tumor, Chronic Infection) vs Irreversible Dementia Table",
+        "src": "/radiology/med-dementia-reversible-vs-irreversible-causes-table.webp"
+      },
+      {
+        "view": "Alzheimer's Disease Molecular Pathophysiology: Extracellular Amyloid-Beta Plaques & Intracellular Tau Neurofibrillary Tangles",
+        "src": "/radiology/med-dementia-alzheimers-amyloid-plaque-tau-neurofibrillary.webp"
+      },
+      {
+        "view": "Alzheimer's Disease Coronal T1 MRI: Medial Temporal Lobe Atrophy (MTA 0–4) — Abnormal >=2 (<75 yr) or >=3 (>75 yr)",
+        "src": "/radiology/med-dementia-alzheimers-coronal-mri-mta-0-4-hippocampal-atrophy.webp"
+      },
+      {
+        "view": "MTA Score Coronal MRI Landmarks: Width of Choroid Fissure, Width of Temporal Horn & Hippocampal Height",
+        "src": "/radiology/med-dementia-mta-score-choroid-fissure-temporal-horn-landmarks.webp"
+      },
+      {
+        "view": "Vascular Dementia MRI-FLAIR Fazekas White Matter Hyperintensity Scale: Grade 1 Punctiform, 2 Early Confluent, 3 Confluent",
+        "src": "/radiology/med-dementia-vascular-mri-flair-fazekas-score-1-3-wmh.webp"
+      },
+      {
+        "view": "Summary of 5 Major Irreversible Dementias (AD, FTD, Vascular, DLB & Parkinson's Disease Dementia 1-Year Rule)",
+        "src": "/radiology/med-dementia-irreversible-types-ad-ftd-vad-dlb-pdd-summary.webp"
+      },
+      {
+        "view": "Pseudodementia (Geriatric Depression) vs True Dementia Bedside Comparison Table",
+        "src": "/radiology/med-dementia-pseudodementia-depression-vs-true-dementia-table.webp"
+      }
+    ],
+    "findings": [
+      "Always screen for reversible causes of cognitive decline first (TSH, Vitamin B12, electrolytes/CBC/LFT/BUN-Cr, HIV/VDRL as indicated, and brain MRI/CT to rule out NPH, subdural hematoma, or tumor).",
+      "Coronal T1 MRI Medial Temporal Atrophy (MTA) >=2 in age <75 yr or >=3 in age >75 yr supports Alzheimer's disease; MRI-FLAIR Fazekas Grade 2 (<70 yr) or Grade 3 (any age) supports subcortical vascular dementia.",
+      "Differentiate Depressive Pseudodementia (rapid onset, preserved insight, frequent 'I don't know' answers, improves with cueing & antidepressants) from true dementia, and apply 'Start slow, go slow, but go' in geriatric prescribing."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-BAH - geriatric psychi.pdf (Kaplan & Sadock 11e / Harrison's Neurology)"
+  },
+  {
+    "id": "med-psych-eating-disorders-anorexia-bulimia-bed-refeeding",
+    "ward": "MED",
+    "modality": "Psychiatry Feeding & Eating Disorders Clinical Signs & Refeeding Safety Atlas",
+    "diagnosis": "Eating Disorders (Anorexia Nervosa, Bulimia Nervosa & Binge Eating Disorder): DSM-5 Classification, Russell's Sign & Enamel Erosion, BMI Severity Cutoffs, Systemic Complications & Refeeding Syndrome",
+    "image": "/radiology/med-eating-anorexia-systemic-medical-complications-bradycardia-lanugo.webp",
+    "images": [
+      {
+        "view": "DSM-5 Feeding & Eating Disorders Classification: Anorexia, Bulimia, Binge-Eating Disorder (BED) vs Pediatric ARFID/Pica",
+        "src": "/radiology/med-eating-disorders-dsm5-classification-an-bn-bed-arfid.webp"
+      },
+      {
+        "view": "Binge Eating Disorder (BED) Diagnostic Criteria (>=1x/wk for 3 mo, >=3 Loss-of-Control Features, NO Purging)",
+        "src": "/radiology/med-eating-binge-eating-disorder-bed-criteria-no-purging.webp"
+      },
+      {
+        "view": "The Binge-Restrict-Guilt Psychological Cycle Targeted by Cognitive-Behavioral Therapy (CBT)",
+        "src": "/radiology/med-eating-binge-restrict-guilt-cbt-cycle-diagram.webp"
+      },
+      {
+        "view": "Bulimia Nervosa Classic Physical Stigmata: Russell's Sign (Dorsal Knuckle Calluses), Lingual Enamel Erosion & Parotid Swelling",
+        "src": "/radiology/med-eating-bulimia-nervosa-russell-sign-enamel-parotid-swelling.webp"
+      },
+      {
+        "view": "Anorexia Nervosa Subtypes (Restricting vs Binge-Purge) & DSM-5 BMI Severity Grades (Extreme BMI <15 kg/m²)",
+        "src": "/radiology/med-eating-anorexia-nervosa-bmi-severity-mild-extreme-less-15.webp"
+      },
+      {
+        "view": "Anorexia Nervosa Multisystem Medical Complications: Bradycardia/Hypotension, Osteopenia, Amenorrhea, Anemia & Lanugo",
+        "src": "/radiology/med-eating-anorexia-systemic-medical-complications-bradycardia-lanugo.webp"
+      },
+      {
+        "view": "Hierarchy of Treatment Steps: 1. Safe Nutritional Restoration (Watch Refeeding Syndrome) -> 2. CBT/FBT -> 3. Pharmacotherapy",
+        "src": "/radiology/med-eating-hierarchy-treatment-steps-refeeding-syndrome-cbt-fbt.webp"
+      }
+    ],
+    "findings": [
+      "Anorexia Nervosa carries one of the highest mortality rates in psychiatry (5–6%): assess medical instability (severe bradycardia, hypotension/orthostasis, hypothermia, hypoglycemia, hypokalemia/hypophosphatemia, BMI <15 kg/m²).",
+      "During nutritional rehabilitation, restore weight cautiously (0.5–1 kg/wk) while monitoring PO4, K, Mg, and Thiamine closely to prevent life-threatening Refeeding Syndrome.",
+      "Bulimia Nervosa typically presents with normal/elevated BMI plus compensatory purging stigmata (Russell's sign, lingual dental erosion, bilateral parotid hypertrophy, hypokalemic metabolic alkalosis); high-dose Fluoxetine + CBT is effective, whereas Bupropion is contraindicated (seizure risk)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Eating Disorders.pdf"
+  },
+  {
+    "id": "med-psoriasis-siriraj-2024-pasi-mtx-biologics-caspar-psa",
+    "ward": "MED",
+    "modality": "Dermatology Psoriasis Thai Handbook (Siriraj 2024) PASI, Systemic & Biologics Atlas",
+    "diagnosis": "Psoriasis & Psoriatic Arthritis (Siriraj Handbook 2024): Thai PASI Meter, Metabolic Comorbidities, Systemic Flowchart (MTX/Cyclosporine/Biologics PASI 75–100) & CASPAR Criteria",
+    "image": "/radiology/med-psoriasis-siriraj-2024-treatment-selection-flowchart.webp",
+    "images": [
+      {
+        "view": "PASI Meter (Thai Version): Bedside Erythema, Induration & Desquamation Visual Severity Reference (0–4)",
+        "src": "/radiology/med-psoriasis-pasi-meter-thai-version-severity-scoring.webp"
+      },
+      {
+        "view": "Psoriasis Systemic Comorbidities & Modified ATP III Metabolic Syndrome Screening Checklist",
+        "src": "/radiology/med-psoriasis-comorbidities-metabolic-syndrome-psa-screening.webp"
+      },
+      {
+        "view": "Siriraj 2024 Psoriasis Management Flowchart: Mild (PASI <10 / BSA <10%) Topical vs Moderate-Severe Systemic/Phototherapy/Biologics",
+        "src": "/radiology/med-psoriasis-siriraj-2024-treatment-selection-flowchart.webp"
+      },
+      {
+        "view": "Methotrexate (MTX) Systemic Protocol: Baseline Labs (CBC/LFT/Cr/HBsAg/Anti-HCV), Weekly Dosing + Folic Acid & Fibroscan",
+        "src": "/radiology/med-psoriasis-methotrexate-dosing-monitoring-flowchart.webp"
+      },
+      {
+        "view": "Cyclosporine Systemic Protocol: 2.5–5 mg/kg/day, BP & Serum Creatinine (>30% Rise -> Reduce Dose) Monitoring",
+        "src": "/radiology/med-psoriasis-cyclosporine-dosing-bp-renal-monitoring-flowchart.webp"
+      },
+      {
+        "view": "Biologic Pathways in Psoriasis (Anti-TNF, Anti-IL-12/23, Anti-IL-17 & Anti-IL-23) & Clinical PASI 75/90 Efficacy",
+        "src": "/radiology/med-psoriasis-biologics-tnf-il17-il23-mechanism-pasi90.webp"
+      },
+      {
+        "view": "Biologic Agents Available in Thailand (PASI 75/90/100 Comparison) & Mandatory Pre-Biologic TB (QuantiFERON/CXR) & HBV Screening",
+        "src": "/radiology/med-psoriasis-biologics-thailand-pasi-75-90-100-tb-hbv-screening.webp"
+      },
+      {
+        "view": "CASPAR Diagnostic Criteria for Psoriatic Arthritis (>=3 Points: Current/History Psoriasis, Nail Dystrophy, RF-, Dactylitis, X-Ray)",
+        "src": "/radiology/med-psoriasis-caspar-criteria-psoriatic-arthritis-diagnosis.webp"
+      }
+    ],
+    "findings": [
+      "Moderate-to-severe psoriasis (PASI >=10 or BSA >=10% or DLQI >=10 or high-impact nail/scalp/palmoplantar/genital sites) warrants phototherapy or systemic therapy (MTX, Cyclosporine, Acitretin, or Biologics).",
+      "Always screen for metabolic syndrome (BP, fasting glucose, lipids, waist circumference) and Psoriatic Arthritis (CASPAR >=3 points: sens 98.7%, spec 91.4%).",
+      "Before starting Methotrexate or Biologics, screen HBsAg/Anti-HBc/Anti-HCV and latent TB (CXR + IGRA/TST); never give live attenuated vaccines during biologic therapy."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER-Ambu-Fammed/AMBU/Psoriasis TH.pdf (Psoriasis Handbook 2024 by Siriraj)"
+  },
+  {
+    "id": "med-warfarin-opd-thailand-tablet-colors-inr-reversal-dosing",
+    "ward": "MED",
+    "modality": "OPD Anticoagulation Warfarin Thailand Color Chart & INR Management Atlas",
+    "diagnosis": "Warfarin OPD Administration (Thailand): Color-Coded Tablet Strengths (1/2/3/5 mg), VKOR & Early Protein C/S Dip, Supratherapeutic INR Reversal (PCC/Vit K) & Weekly Dose Adjustment",
+    "image": "/radiology/med-warfarin-thailand-tablet-colors-1mg-2mg-3mg-5mg.webp",
+    "images": [
+      {
+        "view": "Warfarin Mechanism of Action: Inhibition of Vitamin K Epoxide Reductase (VKOR) Blocking Factors II, VII, IX, X & Protein C/S",
+        "src": "/radiology/med-warfarin-mechanism-vkor-vitamin-k-clotting-factors.webp"
+      },
+      {
+        "view": "Early Prothrombotic Window: Rapid Drop in Short Half-Life Protein C/S Before Factor II/X Fall (Requires Heparin Bridging in Acute VTE)",
+        "src": "/radiology/med-warfarin-protein-c-s-early-prothrombotic-dip-graph.webp"
+      },
+      {
+        "view": "Thailand Warfarin Color-Coded Tablets: 1 mg (White/Light Green), 2 mg (Orange), 3 mg (Blue) & 5 mg (Pink)",
+        "src": "/radiology/med-warfarin-thailand-tablet-colors-1mg-2mg-3mg-5mg.webp"
+      },
+      {
+        "view": "Supratherapeutic INR WITH Major Bleeding: Immediate 4-Factor PCC (or FFP) + IV Vitamin K1 (5–10 mg)",
+        "src": "/radiology/med-warfarin-supratherapeutic-inr-with-bleeding-pcc-vitk.webp"
+      },
+      {
+        "view": "Supratherapeutic INR WITHOUT Bleeding: Hold 24 h (INR <5), Hold 24–48 h +/- Oral Vit K 1–2 mg (INR 5–9), Vit K 2–5 mg (INR >=9)",
+        "src": "/radiology/med-warfarin-supratherapeutic-inr-without-bleeding-algorithm.webp"
+      },
+      {
+        "view": "OPD Warfarin Titration: Total Weekly Dose Adjustment (+/- 5–10%), Practical Daily Pill Split Examples & 1–2 Week INR Follow-Up",
+        "src": "/radiology/med-warfarin-weekly-dose-adjustment-daily-split-tables.webp"
+      }
+    ],
+    "findings": [
+      "Verify patient's exact pill colors in Thailand at every OPD visit: 2 mg = Orange, 3 mg = Blue, 5 mg = Pink (1 mg = White/Pale Green) — color confusion is a top cause of accidental INR toxicity.",
+      "For acute VTE, always overlap therapeutic Heparin/LMWH for >=5 days and until INR >=2.0 for 24 h because Protein C/S fall faster than Factor II/X (risk of warfarin skin necrosis & clot extension).",
+      "For major bleeding on Warfarin, reverse immediately with 4-factor PCC + IV Vitamin K1; for asymptomatic elevated INR, avoid excessive Vitamin K that causes prolonged warfarin resistance."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER-Ambu-Fammed/AMBU/Warfarin.pdf"
+  },
+  {
+    "id": "med-derm-primary-secondary-lesions-koebner-bedside-tests",
+    "ward": "MED",
+    "modality": "Dermatology Morphology Nomenclature, Koebner Phenomenon & Bedside Diagnostic Atlas",
+    "diagnosis": "Dermatology Fundamentals: Primary Lesions (Macule/Patch/Papule/Plaque/Vesicle/Bulla/Pustule), Secondary Lesions (Crust/Scale/Fissure/Erosion/Ulcer), Koebner Phenomenon, KOH Prep & Skin Biopsy",
+    "image": "/radiology/med-derm-primary-lesions-macule-patch-histology-diagram.webp",
+    "images": [
+      {
+        "view": "Primary Flat Lesions (Histologic & Clinical): Macule (<1 cm Non-Palpable) vs Patch (>1 cm Non-Palpable)",
+        "src": "/radiology/med-derm-primary-lesions-macule-patch-histology-diagram.webp"
+      },
+      {
+        "view": "Primary Elevated Solid Lesions: Papule (<1 cm) vs Plaque (>1 cm Elevated Plateau)",
+        "src": "/radiology/med-derm-primary-lesions-papule-plaque-histology-diagram.webp"
+      },
+      {
+        "view": "Primary Fluid-Filled Lesions: Vesicle (<1 cm Clear), Bulla (>1 cm Blister) & Pustule (Purulent Exudate)",
+        "src": "/radiology/med-derm-primary-lesions-vesicle-bulla-pustule-histology.webp"
+      },
+      {
+        "view": "Secondary Surface Lesions: Crust (Dried Serum/Pus), Scale (Hyperkeratosis) & Fissure (Linear Cleft)",
+        "src": "/radiology/med-derm-secondary-lesions-crust-scale-fissure-diagram.webp"
+      },
+      {
+        "view": "Secondary Depressed Lesions: Excoriation, Erosion (Epidermis Only — No Scar) vs Ulcer (Full-Thickness Dermis — Scars)",
+        "src": "/radiology/med-derm-secondary-lesions-excoriation-erosion-ulcer-diagram.webp"
+      },
+      {
+        "view": "Koebner (Isomorphic) Phenomenon: Linear Lesions Along Trauma Line (Psoriasis, Lichen Planus, Vitiligo)",
+        "src": "/radiology/med-derm-koebner-isomorphic-phenomenon-linear-trauma.webp"
+      },
+      {
+        "view": "Bedside KOH Preparation Technique: No. 15 Blade Active-Border Scraping, 10–20% KOH Drop & Gentle Heating",
+        "src": "/radiology/med-derm-bedside-koh-preparation-scraping-microscopy-steps.webp"
+      },
+      {
+        "view": "Skin Biopsy Selection Guide: Shave (Superficial), Punch (Full-Thickness Dermis) & Elliptical Excision (Subcutis/Panniculitis)",
+        "src": "/radiology/med-derm-skin-biopsy-shave-punch-excisional-techniques.webp"
+      }
+    ],
+    "findings": [
+      "Accurate lesion description separates primary morphology (size cutoff 1 cm: macule vs patch, papule vs plaque, vesicle vs bulla) from secondary changes (erosion spares dermis -> heals without scar vs ulcer enters dermis -> heals with scar).",
+      "Koebner phenomenon (lesions appearing at sites of linear trauma/scratching) is classic in Psoriasis, Lichen planus, and Vitiligo.",
+      "Always scrape the active scaly advancing border for KOH microscopy; choose punch biopsy for inflammatory/dermal dermatoses and deep excisional biopsy for panniculitis (erythema nodosum) or suspected melanoma."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/-Common skin disease for medical student.pdf (Bolognia & Fitzpatrick's Dermatology)"
+  },
+  {
+    "id": "med-derm-superficial-fungal-koh-spaghetti-hyphae-candida",
+    "ward": "MED",
+    "modality": "Dermatology Superficial Mycoses & KOH Microscopy Visual Atlas",
+    "diagnosis": "Superficial Fungal Skin Infections: Tinea Versicolor ('Spaghetti & Meatballs' KOH), Dermatophytosis (Annular Active Border & Branching Septate Hyphae) & Cutaneous Candidiasis (Satellite Pustules)",
+    "image": "/radiology/med-derm-dermatophyte-koh-branching-septate-hyphae-microscopy.webp",
+    "images": [
+      {
+        "view": "Tinea (Pityriasis) Versicolor KOH Microscopy: Malassezia 'Spaghetti and Meatballs' (Short Hyphae & Yeast Clusters)",
+        "src": "/radiology/med-derm-tinea-versicolor-koh-spaghetti-and-meatballs-malassezia.webp"
+      },
+      {
+        "view": "Dermatophytosis (Tinea Corporis): Well-Defined Annular Erythematous Plaque with Scaly Advancing Border & Central Clearing",
+        "src": "/radiology/med-derm-dermatophytosis-tinea-corporis-annular-active-border.webp"
+      },
+      {
+        "view": "Dermatophytoses Anatomic Distribution Map: Tinea Capitis, Corporis, Cruris, Manuum, Pedis, Unguium & Tinea Incognito",
+        "src": "/radiology/med-derm-dermatophytoses-anatomic-distribution-capitis-cruris-pedis.webp"
+      },
+      {
+        "view": "Dermatophyte KOH Microscopy: Long Branching Septate Hyphae Crossing Keratinocyte Borders",
+        "src": "/radiology/med-derm-dermatophyte-koh-branching-septate-hyphae-microscopy.webp"
+      },
+      {
+        "view": "Cutaneous Candidiasis (Intertrigo): Beefy-Red Erythematous Patch with Classic Peripheral Satellite Papules & Pustules",
+        "src": "/radiology/med-derm-cutaneous-candidiasis-beefy-red-satellite-pustules.webp"
+      },
+      {
+        "view": "Intertriginous Candidiasis (Erosio Interdigitalis Blastomycetica): Macerated White Webspace Plaque & KOH Scraping",
+        "src": "/radiology/med-derm-candidiasis-erosio-interdigitalis-blastomycetica-webspace.webp"
+      }
+    ],
+    "findings": [
+      "Differentiate superficial mycoses on 10% KOH microscopy: Tinea versicolor (Malassezia) = short hyphae + budding yeast clusters ('spaghetti & meatballs'); Dermatophytes (T. rubrum) = long branching septate hyphae; Candida = pseudohyphae + budding yeasts.",
+      "Warning: applying topical steroids to unrecognized tinea causes 'Tinea Incognito' (loss of classic scaly annular border, deeper Majocchi granuloma); Tinea capitis and onychomycosis require systemic oral antifungals.",
+      "Cutaneous candidiasis favors moist intertriginous folds (inframammary, groin, webspaces) with characteristic beefy-red plaques and satellite pustules."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/-Common skin disease for medical student.pdf"
+  },
+  {
+    "id": "med-derm-autoimmune-cle-pemphigus-bullous-pemphigoid-vasculitis",
+    "ward": "MED",
+    "modality": "Autoimmune Dermatology: Cutaneous Lupus, Pemphigus vs Bullous Pemphigoid & LCV Atlas",
+    "diagnosis": "Autoimmune Blistering, Cutaneous Lupus & Vasculitis: ACLE/SCLE/DLE Distribution & SLE Risk, Pemphigus Vulgaris (Flaccid/Nikolsky+) vs Bullous Pemphigoid (Tense/Nikolsky-) & Leukocytoclastic Vasculitis",
+    "image": "/radiology/med-derm-pemphigus-vulgaris-vs-bullous-pemphigoid-nikolsky-table.webp",
+    "images": [
+      {
+        "view": "Cutaneous Lupus Erythematosus (CLE) Body Distribution Map: ACLE Malar, SCLE Photo-Distributed & DLE Scarring Scalp/Ears",
+        "src": "/radiology/med-derm-cutaneous-lupus-acle-scle-dle-body-distribution-map.webp"
+      },
+      {
+        "view": "CLE Subtypes: Systemic SLE Association Rates (ACLE 35–60%, SCLE 50%, Localized DLE 5%) & Histologic Infiltrate Depth",
+        "src": "/radiology/med-derm-cutaneous-lupus-subtypes-sle-association-histology.webp"
+      },
+      {
+        "view": "Pemphigus Vulgaris: Extensive Flaccid Intraepidermal Blisters, Painful Ruptured Erosions & Positive Nikolsky Sign",
+        "src": "/radiology/med-derm-pemphigus-vulgaris-flaccid-blisters-erosions-back.webp"
+      },
+      {
+        "view": "Bullous Pemphigoid: Classic Large Tense Subepidermal Bullae on Erythematous Base in Elderly Patient (Nikolsky Negative)",
+        "src": "/radiology/med-derm-bullous-pemphigoid-tense-bullae-erythematous-base.webp"
+      },
+      {
+        "view": "Pemphigus Vulgaris (Anti-Desmoglein 1/3, Oral Mucosal+, Younger, Fatal Untreated) vs Bullous Pemphigoid (Anti-BP180/230, >60 yr)",
+        "src": "/radiology/med-derm-pemphigus-vulgaris-vs-bullous-pemphigoid-nikolsky-table.webp"
+      },
+      {
+        "view": "Cutaneous Small Vessel Vasculitis: Non-Blanchable Palpable Purpura & Hemorrhagic Vesicles Favoring Dependent Lower Legs",
+        "src": "/radiology/med-derm-cutaneous-small-vessel-vasculitis-palpable-purpura-legs.webp"
+      },
+      {
+        "view": "Leukocytoclastic Vasculitis (LCV) Histopathology: Fibrinoid Necrosis of Postcapillary Venules, Neutrophil Karyorrhexis & RBC Extravasation",
+        "src": "/radiology/med-derm-leukocytoclastic-vasculitis-lcv-skin-biopsy-histology.webp"
+      }
+    ],
+    "findings": [
+      "Key bedside distinction: Pemphigus vulgaris (age ~40 yr, IgG anti-desmoglein 1/3) causes fragile flaccid bullae, severe oral mucosal erosions, and POSITIVE Nikolsky sign (life-threatening if untreated); Bullous pemphigoid (age >60 yr, IgG anti-BP180/230) causes tense blisters, spares mucosa, and has NEGATIVE Nikolsky sign.",
+      "Palpable purpura that does not blanch on diascopy favoring dependent lower extremities is the hallmark of Cutaneous Small Vessel (Leukocytoclastic) Vasculitis — always check UA/creatinine/stool occult blood to rule out systemic IgA vasculitis or ANCA vasculitis.",
+      "SCLE (annular/papulosquamous on sun-exposed trunk, anti-Ro/SSA+) and generalized ACLE have ~50% systemic SLE association, whereas localized DLE causes scarring alopecia/follicular plugging with ~5% SLE risk."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/-Common skin disease for medical student.pdf (Fitzpatrick's 9e & Bolognia 4e)"
+  },
+  {
+    "id": "med-derm-severe-drug-eruptions-dress-regiscar-sjs-ten-hla",
+    "ward": "MED",
+    "modality": "Severe Cutaneous Adverse Reactions (SCAR) DRESS, SJS/TEN & Thai HLA Pharmacogenomics Atlas",
+    "diagnosis": "Severe Drug Eruptions (SCAR): Maculopapular Eruption, DRESS RegiSCAR Scoring, SJS (<10%) / Overlap (10–30%) / TEN (>30% BSA) Spectrum, Latency & Mortality Table & HLA-B*1502 / B*5801 Screening",
+    "image": "/radiology/med-derm-sjs-overlap-ten-bsa-epidermal-detachment-10-30-diagram.webp",
+    "images": [
+      {
+        "view": "Maculopapular (Exanthematous) Drug Eruption: Most Common Drug Rash (Days 4–14) — Always Rule Out SCAR Danger Signs",
+        "src": "/radiology/med-derm-maculopapular-drug-eruption-exanthematous-trunk.webp"
+      },
+      {
+        "view": "DRESS Syndrome RegiSCAR Scoring System (Fever, Lymphadenopathy, Eosinophilia, Atypical Lymphocytes, >=50% BSA & Organ Injury)",
+        "src": "/radiology/med-derm-dress-syndrome-regiscar-scoring-system-criteria.webp"
+      },
+      {
+        "view": "SJS / Overlap / TEN Epidermal Detachment Spectrum: SJS (<10% BSA), SJS/TEN Overlap (10–30% BSA) & TEN (>30% BSA)",
+        "src": "/radiology/med-derm-sjs-overlap-ten-bsa-epidermal-detachment-10-30-diagram.webp"
+      },
+      {
+        "view": "Major Drug Eruptions Comparison: Drug-Induced %, Latency Window (AGEP <4d, SJS/TEN 7–30d, DRESS 15–40d) & Mortality",
+        "src": "/radiology/med-derm-major-drug-eruptions-onset-timeline-mortality-table.webp"
+      },
+      {
+        "view": "Pharmacogenomic HLA Screening in Asian/Thai Populations: HLA-B*1502 (Carbamazepine/Phenytoin), HLA-B*5801 (Allopurinol), HLA-B*5701 (Abacavir)",
+        "src": "/radiology/med-derm-specific-hla-alleles-b1502-b5801-b5701-scar-screening.webp"
+      },
+      {
+        "view": "Emergency Initial Management of SCAR (DRESS / SJS / TEN): Immediate Culprit Withdrawal, Airway/Eye/Fluid Care & Burn-Unit Referral",
+        "src": "/radiology/med-derm-severe-drug-eruption-sjs-ten-dress-initial-management.webp"
+      }
+    ],
+    "findings": [
+      "Immediate withdrawal of ALL suspected culprit drugs is the single most life-saving step in SJS/TEN (mortality 10–30%+) and DRESS (mortality 5–10%, liver involvement in ~80%).",
+      "Check SCAR danger signs on every drug rash: skin pain, dusky/atypical targets, Nikolsky+, >=2 mucosal sites (ocular/oral/genital -> SJS/TEN), or facial edema + high fever + eosinophilia + transaminitis (DRESS, latency 15–40 days).",
+      "Mandatory pharmacogenomic screening in Thailand before prescribing high-risk drugs: HLA-B*1502 (Carbamazepine -> SJS/TEN), HLA-B*5801 (Allopurinol -> SJS/TEN/DRESS), and HLA-B*5701 (Abacavir)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/-Common skin disease for medical student.pdf (Bolognia 4e / RegiSCAR)"
+  },
+  {
+    "id": "ped-respiratory-allergy-procedures-nasal-spray-pmdi-spacer-pefr",
+    "ward": "PED",
+    "modality": "Pediatric Respiratory & Allergy Inhalation Devices, Nasal Care & PEFR Atlas",
+    "diagnosis": "Pediatric Allergy & Asthma Device Technique: Nasal Irrigation, Intranasal Steroid Spray Aiming (Away From Septum), Continuous Nebulization, pMDI+Spacer, Accuhaler/Turbuhaler DPI & PEFR",
+    "image": "/radiology/ped-allergy-inhalers-pmdi-vs-dpi-comparison-table.webp",
+    "images": [
+      {
+        "view": "Nasal Saline Irrigation: Clinical Indications (Rhinosinusitis, Allergic Rhinitis, Before Nasal Spray, Infants)",
+        "src": "/radiology/ped-allergy-nasal-irrigation-indications-equipment-guide.webp"
+      },
+      {
+        "view": "Intranasal Corticosteroid & Antihistamine Spray Devices Overview (Thailand OPD Formulations)",
+        "src": "/radiology/ped-allergy-intranasal-steroid-spray-devices-overview.webp"
+      },
+      {
+        "view": "Proper Intranasal Spray Aiming Technique: Use Contralateral Hand & Aim Toward Lateral Outer Eye Wall (Avoid Nasal Septum Epistaxis)",
+        "src": "/radiology/ped-allergy-nasal-spray-aiming-technique-away-from-septum.webp"
+      },
+      {
+        "view": "Continuous Salbutamol Nebulization Setup (HEART / Large-Volume Nebulizer) for Severe Pediatric Status Asthmaticus",
+        "src": "/radiology/ped-allergy-continuous-nebulization-setup-salbutamol-flow.webp"
+      },
+      {
+        "view": "Inhaler Device Selection: Pressurized Metered-Dose Inhaler (pMDI + Spacer) vs Dry-Powder Inhaler (DPI >=30 L/min Inspiratory Flow)",
+        "src": "/radiology/ped-allergy-inhalers-pmdi-vs-dpi-comparison-table.webp"
+      },
+      {
+        "view": "pMDI with Valved Holding Chamber (Spacer): Step-by-Step Inhalation Technique & Anti-Static Mild-Detergent Air-Dry Cleaning",
+        "src": "/radiology/ped-allergy-pmdi-with-spacer-step-by-step-cleaning-guide.webp"
+      },
+      {
+        "view": "Dry-Powder Inhaler (DPI) Step-by-Step Technique: Accuhaler (Diskus) vs Turbuhaler (Requires Fast Deep Inhalation)",
+        "src": "/radiology/ped-allergy-dpi-accuhaler-vs-turbuhaler-inhalation-steps.webp"
+      },
+      {
+        "view": "Peak Expiratory Flow Rate (PEFR) Bedside Formula [Predicted = (5 x Height cm) - 400] & Obstructive Cutoff (<80% Predicted)",
+        "src": "/radiology/ped-allergy-peak-expiratory-flow-rate-pefr-formula-steps.webp"
+      }
+    ],
+    "findings": [
+      "Intranasal corticosteroid sprays MUST be aimed laterally toward the outer canthus using the contralateral hand (right hand -> left nostril) to prevent septal irritation, ulceration, and epistaxis.",
+      "Always pair pMDI with a spacer in children (improves lung deposition, eliminates hand-breath coordination error, reduces oral thrush); wash plastic spacers in mild dish soap and AIR-DRY without wiping (prevents electrostatic charge).",
+      "DPI devices (Accuhaler/Turbuhaler) require brisk inspiratory flow >=30 L/min (unsuitable for young children <6 yr or severe acute exacerbation); predicted pediatric PEFR ≈ (5 × Height in cm) − 400 L/min."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/Allergy/RespiAllergyProcedure.pdf"
+  },
+  {
+    "id": "ped-growth-assessment-bone-age-tanner-orchidometer-short-stature",
+    "ward": "PED",
+    "modality": "Pediatric Endocrinology Growth Anthropometry, Left Hand Bone Age X-Ray & Tanner Staging Atlas",
+    "diagnosis": "Pediatric Growth & Puberty Assessment: Frankfurt Plane, Upper:Lower Segment Ratios, Left Hand AP Bone Age X-Ray (Greulich & Pyle), MPH Formula, Female/Male Tanner Staging, Orchidometer & Short Stature",
+    "image": "/radiology/ped-growth-bone-age-left-hand-wrist-ap-xray-greulich-pyle.webp",
+    "images": [
+      {
+        "view": "Accurate Standing Height Measurement: Head Aligned in Frankfurt Horizontal Plane (Inferior Orbit to Upper External Auditory Meatus)",
+        "src": "/radiology/ped-growth-standing-height-frankfurt-plane-measurement-diagram.webp"
+      },
+      {
+        "view": "Body Proportion Assessment: Upper-to-Lower Segment (U/L) Ratio Norms by Age (Newborn 1.7 -> 10 yr 1.0 -> Puberty 0.9–1.0)",
+        "src": "/radiology/ped-growth-body-proportion-upper-lower-segment-ratio-by-age.webp"
+      },
+      {
+        "view": "Skeletal Maturation (Bone Age): Film Left Hand & Wrist AP X-Ray Evaluated Against Greulich & Pyle Atlas",
+        "src": "/radiology/ped-growth-bone-age-left-hand-wrist-ap-xray-greulich-pyle.webp"
+      },
+      {
+        "view": "Mid-Parental Height (MPH) & Target Genetic Height Formula (+/- 7 cm): Boys (F+M+13)/2, Girls (F+M-13)/2",
+        "src": "/radiology/ped-growth-mid-parental-height-mph-target-height-formula.webp"
+      },
+      {
+        "view": "Female Breast Tanner Staging (BT I–V): Breast Bud BT II -> Peak Height Velocity & Menarche at BT III–IV",
+        "src": "/radiology/ped-growth-female-breast-tanner-staging-bt1-bt5-menarche.webp"
+      },
+      {
+        "view": "Male Genital Tanner Staging (G I–V): Pubertal Onset Defined by Testicular Volume >=4 mL or Length >2.5 cm (G II)",
+        "src": "/radiology/ped-growth-male-genital-tanner-staging-testicular-volume-4ml.webp"
+      },
+      {
+        "view": "Prader Orchidometer Measurement: Prepubertal (1–3 mL) vs True Pubertal Enlargement (4–25 mL)",
+        "src": "/radiology/ped-growth-prader-orchidometer-prepubertal-1-3cc-pubertal-4cc.webp"
+      },
+      {
+        "view": "Diagnostic Decision Tree for Short Stature: Normal Variant (FSS/CDGP) vs Disproportionate vs Proportionate (Prenatal/Postnatal)",
+        "src": "/radiology/ped-growth-short-stature-proportionate-vs-disproportionate-tree.webp"
+      }
+    ],
+    "findings": [
+      "Measure recumbent length (<2 yr) or standing height (>2 yr) in the Frankfurt plane; suspect pathologic growth failure if height <3rd percentile (<-2 SD), crossing >2 major centile lines downward, or height velocity <5 cm/yr (age 4–9 yr).",
+      "Left hand & wrist AP X-ray (Greulich & Pyle bone age) distinguishes Familial Short Stature (Bone Age = Chronologic Age) from Constitutional Delay of Growth & Puberty or Endocrinopathy (Bone Age delayed < Chronologic Age).",
+      "First sign of central puberty: Girls = thelarche (Tanner BT II, normal >=8 yr); Boys = testicular volume >=4 mL on Prader orchidometer (Tanner G II, normal >=9 yr)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/G-D/L -1.Growth disorder 65.pdf (Thai Society for Pediatric Endocrinology 2022)"
+  },
+  {
+    "id": "ped-dka-cerebral-edema-paradoxical-acidosis-transition-protocol",
+    "ward": "PED",
+    "modality": "Pediatric Endocrinology DKA Pathophysiology, Cerebral Edema & Insulin Transition Atlas",
+    "diagnosis": "Pediatric Diabetic Ketoacidosis (DKA): Thai Endocrine Biochemical Criteria, DKA vs HHS Pathophysiology, Paradoxical Cerebral Acidosis (Avoid HCO3-), Cerebral Edema Signs & IV-to-SC Insulin Transition",
+    "image": "/radiology/ped-dka-paradoxical-cerebral-acidosis-bicarbonate-co2-bbb.webp",
+    "images": [
+      {
+        "view": "Pediatric DKA Biochemical Diagnostic Criteria (Thai Endocrine): Glucose >200 mg/dL, Venous pH <7.3 or HCO3 <18 mmol/L & Ketonemia/Ketonuria",
+        "src": "/radiology/ped-dka-biochemical-diagnostic-criteria-glucose-ph-hco3-ketone.webp"
+      },
+      {
+        "view": "DKA vs HHS Pathophysiology: Absolute vs Relative Insulin Deficiency, Ketogenesis & Hyperosmolarity",
+        "src": "/radiology/ped-dka-vs-hhs-pathophysiology-insulin-counterregulatory-diagram.webp"
+      },
+      {
+        "view": "Mechanism of Paradoxical Cerebral Acidosis from IV NaHCO3: CO2 Diffuses Freely Across BBB While HCO3- Crosses Slowly",
+        "src": "/radiology/ped-dka-paradoxical-cerebral-acidosis-bicarbonate-co2-bbb.webp"
+      },
+      {
+        "view": "Troubleshooting Persistent Acidosis (HCO3 <10 after 8–10 h): Hyperchloremic Acidosis vs Inadequate Insulin/Sepsis/I-O Imbalance",
+        "src": "/radiology/ped-dka-persistent-acidosis-causes-hyperchloremic-insulin-chart.webp"
+      },
+      {
+        "view": "Pediatric DKA Cerebral Edema Emergency Warning Signs: Sudden Headache, Decreased Sensorium, Cushing Bradycardia & Pupillary Change",
+        "src": "/radiology/ped-dka-cerebral-edema-warning-signs-symptoms-cushing-triad.webp"
+      },
+      {
+        "view": "DKA Resolution & IV-to-SC Insulin Transition Protocol: BS <200, pH >7.3 / HCO3 >15 -> Give SC RI 30–60 min BEFORE Stopping IV Drip",
+        "src": "/radiology/ped-dka-iv-to-sc-insulin-transition-criteria-30-60min-overlap.webp"
+      }
+    ],
+    "findings": [
+      "Avoid routine IV Sodium Bicarbonate in pediatric DKA (increases risk of paradoxical CNS acidosis, hypokalemia, and cerebral edema) — reserve ONLY for life-threatening hyperkalemia or severe refractory shock with pH <6.9.",
+      "Cerebral edema is the leading fatal complication of pediatric DKA (risk factors: age <5 yr, severe acidosis/low pCO2, high BUN, bicarbonate use, failure of corrected Na to rise) — treat immediately at bedside with 20% Mannitol 0.5–1 g/kg IV or 3% NaCl 5–10 mL/kg IV BEFORE CT.",
+      "Never stop IV regular insulin abruptly without subcutaneous overlap: once DKA resolves (venous pH >7.3 or HCO3 >15, patient eating), give SC insulin 30–60 minutes before discontinuing the IV insulin infusion."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/PED/LECTURE/ENDO/-DKA CAH.pdf (ISPAD & Thai Endocrine Society Guidelines)"
+  },
+  {
+    "id": "surg-anes-neuraxial-spinal-epidural-dermatomes-pdph-atlas",
+    "ward": "SURG",
+    "modality": "Anesthesiology Neuraxial Anatomy, Spinal/Epidural Blockade & PDPH Management Atlas",
+    "diagnosis": "Regional & Neuraxial Anesthesia: Vertebral Curvatures, Spine Ligaments, Epidural Space Width, Meninges, Differential Blockade, Absolute Contraindications, Surgical Dermatomes (T4/T6/T10) & PDPH",
+    "image": "/radiology/surg-anes-ra-sensory-dermatome-levels-t4-nipple-t6-t10-umbilicus.webp",
+    "images": [
+      {
+        "view": "Vertebral Column Curvatures (Supine High Points C5 & L5; Low Points T5 & S2 Governing Hyperbaric Spinal Spread)",
+        "src": "/radiology/surg-anes-ra-vertebral-column-curvatures-c5-l3-high-t5-s2-low.webp"
+      },
+      {
+        "view": "Lumbar Spine Ligaments Anatomy: Supraspinous, Interspinous & Thick Elastic Ligamentum Flavum",
+        "src": "/radiology/surg-anes-ra-spine-ligaments-supraspinous-interspinous-flavum.webp"
+      },
+      {
+        "view": "Epidural Space Cross-Sectional Anatomy: Widest at L2 (5–6 mm) & Narrowest at C5 (1–1.5 mm) with Venous Plexus",
+        "src": "/radiology/surg-anes-ra-epidural-space-anatomy-width-l2-c5-diagram.webp"
+      },
+      {
+        "view": "Spinal Meninges & Subarachnoid Space: Fibrous Dura Mater, Avascular Arachnoid & Vascular Pia Mater",
+        "src": "/radiology/surg-anes-ra-spinal-meninges-dura-arachnoid-pia-subarachnoid.webp"
+      },
+      {
+        "view": "Differential Neuraxial Blockade Order: Sympathetic (2–6 Levels Above Sensory) -> Temp -> Pain -> Touch -> Motor",
+        "src": "/radiology/surg-anes-ra-differential-blockade-autonomic-sensory-motor-levels.webp"
+      },
+      {
+        "view": "Absolute Contraindications (Refusal, Site Infection, Coagulopathy, Severe Hypovolemia, High ICP) vs Relative Contraindications",
+        "src": "/radiology/surg-anes-ra-neuraxial-absolute-relative-contraindications.webp"
+      },
+      {
+        "view": "Required Sensory Dermatome Levels for Surgery: T4 (Cesarean/Upper Abd), T6 (Xiphoid/GI), T10 (Umbilicus/TURP/Hip) & S2–S5",
+        "src": "/radiology/surg-anes-ra-sensory-dermatome-levels-t4-nipple-t6-t10-umbilicus.webp"
+      },
+      {
+        "view": "Post-Dural Puncture Headache (PDPH): Prevention (Small-Gauge Pencil-Point Needle) & Treatment (Fluids, Caffeine, Epidural Blood Patch)",
+        "src": "/radiology/surg-anes-ra-pdph-post-dural-puncture-headache-prevention-rx.webp"
+      }
+    ],
+    "findings": [
+      "Sympathetic blockade extends 2–6 dermatomes HIGHER than the sensory level — high spinal block reaching T1–T4 blocks cardioaccelerator fibers, causing profound hypotension + bradycardia (treat rapidly with IV fluid, Ephedrine/Norepinephrine & Atropine).",
+      "Absolute contraindications to spinal/epidural/LP: patient refusal, localized puncture-site infection, uncorrected coagulopathy/anticoagulation, severe uncorrected hypovolemia/shock, and elevated intracranial pressure (herniation risk).",
+      "Prevent PDPH with small-gauge (25–27G) atraumatic pencil-point needles; treat refractory orthostatic fronto-occipital PDPH with an autologous Epidural Blood Patch (10–20 mL, ~90% first-pass success)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/Anesthetic Drugs/-RA.pdf"
+  },
+  {
+    "id": "obgyn-menopause-straw10-hormone-profile-vms-gsm-2568",
+    "ward": "OBGYN",
+    "modality": "Gynecology Menopause STRAW+10 Staging, Endocrinology & GSM Visual Atlas (2568)",
+    "diagnosis": "Menopause & Perimenopause (2568 / Speroff 9e / Novak 16e): STRAW+10 Reproductive Aging Staging, Oocyte Depletion Curve, Postmenopausal Hormone Profile (FSH/E2), Estrogen Loss Risks, VMS & GSM",
+    "image": "/radiology/obgyn-menopause-straw-plus-10-staging-reproductive-aging-table.webp",
+    "images": [
+      {
+        "view": "STRAW +10 Staging System for Reproductive Aging in Women: Reproductive, Menopausal Transition (-2/-1) & Postmenopause (+1/+2)",
+        "src": "/radiology/obgyn-menopause-straw-plus-10-staging-reproductive-aging-table.webp"
+      },
+      {
+        "view": "Lifespan Oocyte Multiplication & Follicular Atresia Curve (Peak 6–7M at 20 wk Gestation -> 300K Puberty -> Depletion at Menopause)",
+        "src": "/radiology/obgyn-menopause-lifespan-oocyte-follicular-depletion-curve.webp"
+      },
+      {
+        "view": "Gonadotropin (FSH & LH) Secretion Profile Across Life: Marked Postmenopausal FSH > LH Elevation (Loss of Inhibin B)",
+        "src": "/radiology/obgyn-menopause-gonadotropin-fsh-lh-changes-through-life.webp"
+      },
+      {
+        "view": "Postmenopausal Hormone Profile Table: Estradiol Falls (10–20 pg/mL), Estrone Becomes Predominant, FSH Increases 10–20x",
+        "src": "/radiology/obgyn-menopause-hormone-profile-estradiol-estrone-fsh-lh-table.webp"
+      },
+      {
+        "view": "Timeline of Estrogen Loss Health Risks: Short-Term Hot Flushes -> Mid-Term GSM/Atrophy -> Long-Term Osteoporosis & CVD",
+        "src": "/radiology/obgyn-menopause-estrogen-loss-timeline-vms-gsm-cvd-osteoporosis.webp"
+      },
+      {
+        "view": "Pathophysiology of Vasomotor Symptoms (Hot Flashes): Estrogen Withdrawal & KNDy Neurons Narrowing the Hypothalamic Thermoneutral Zone",
+        "src": "/radiology/obgyn-menopause-vasomotor-symptoms-narrowed-thermoneutral-zone.webp"
+      },
+      {
+        "view": "Genitourinary Syndrome of Menopause (GSM): Thinning Vaginal Epithelium, Loss of Rugae, Stenosis & Alkaline Vaginal pH 6–7",
+        "src": "/radiology/obgyn-menopause-gsm-genitourinary-syndrome-vaginal-ph-6-7.webp"
+      }
+    ],
+    "findings": [
+      "Natural menopause is a clinical diagnosis (12 consecutive months of amenorrhea in women >45 yr without other cause; median age ~51 yr); amenorrhea before age 40 yr is Primary Ovarian Insufficiency (POI) requiring FSH/E2 workup and hormone replacement until ~51 yr.",
+      "Menopausal Hormone Therapy (MHT) is the most effective treatment for moderate-to-severe Vasomotor Symptoms (VMS) — women with an intact uterus MUST receive progestogen + estrogen (to prevent endometrial cancer), whereas hysterectomized women receive estrogen-only.",
+      "For isolated Genitourinary Syndrome of Menopause (GSM: vaginal dryness, dyspareunia, recurrent UTI, vaginal pH 6–7), low-dose local vaginal estrogen is safe and first-line; avoid Fluoxetine/Paroxetine in Tamoxifen users (CYP2D6 inhibition)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Menopause Student 18-08-2568.pdf (Speroff 9e / Berek & Novak 16e)"
+  },
+  {
+    "id": "obgyn-pelvic-organ-prolapse-delancey-popq-staging-pessaries",
+    "ward": "OBGYN",
+    "modality": "Urogynecology Pelvic Floor Support (DeLancey), POP-Q Staging & Pessary Atlas",
+    "diagnosis": "Pelvic Organ Prolapse (POP): Levator Ani & DeLancey Levels I–III Support, Cystocele/Rectocele/Enterocele/Vault Types, POP-Q 9-Point Grid & Stages 0–IV, Q-Tip Test (>30°) & Ring vs Gellhorn Pessaries",
+    "image": "/radiology/obgyn-pop-popq-9-points-grid-aa-ba-c-d-ap-bp-tvl-gh-pb.webp",
+    "images": [
+      {
+        "view": "Female Pelvic Floor Support Anatomy: Levator Ani Muscle Complex, Arcus Tendineus Fascia Pelvis & Endopelvic Fascia",
+        "src": "/radiology/obgyn-pop-female-pelvic-floor-levator-ani-endopelvic-fascia.webp"
+      },
+      {
+        "view": "DeLancey's Three Levels of Pelvic Support: Level I (Uterosacral-Cardinal -> Apical), Level II (ATFP -> Cystocele/Rectocele), Level III (Perineal Body)",
+        "src": "/radiology/obgyn-pop-delancey-levels-1-2-3-pelvic-support-anatomy.webp"
+      },
+      {
+        "view": "Anatomical Types of Pelvic Organ Prolapse: Anterior Cystocele, Posterior Rectocele, Enterocele, Uterine & Post-Hysterectomy Vault Prolapse",
+        "src": "/radiology/obgyn-pop-types-cystocele-rectocele-enterocele-uterine-vault.webp"
+      },
+      {
+        "view": "POP-Q Standardized 9-Point Examination & 3x3 Recording Grid (Aa, Ba, C, D, Ap, Bp Relative to Hymen + Gh, Pb, TVL)",
+        "src": "/radiology/obgyn-pop-popq-9-points-grid-aa-ba-c-d-ap-bp-tvl-gh-pb.webp"
+      },
+      {
+        "view": "POP-Q Clinical Staging Criteria (Stage 0 to Stage IV Complete Procidentia > +[TVL - 2] cm)",
+        "src": "/radiology/obgyn-pop-popq-stages-0-to-4-hymen-reference-table.webp"
+      },
+      {
+        "view": "Q-Tip Test for Urethral Hypermobility (Maximal Strain Angle >30° vs Rigid 'Stove-Pipe' Intrinsic Sphincter Deficiency)",
+        "src": "/radiology/obgyn-pop-q-tip-test-urethral-hypermobility-30-degrees.webp"
+      },
+      {
+        "view": "Mechanical Vaginal Pessaries: Support Type (Ring Pessary — Stages I–II) vs Space-Filling Type (Gellhorn Pessary — Stages III–IV)",
+        "src": "/radiology/obgyn-pop-mechanical-pessaries-support-ring-vs-space-filling-gellhorn.webp"
+      },
+      {
+        "view": "Pessary Anatomical Placement & Complications Requiring Routine q4–12 wk Follow-Up (Vaginal Erosion/Ulcer, Fistula, Incarceration)",
+        "src": "/radiology/obgyn-pop-pessary-placement-anatomy-and-complications-erosion.webp"
+      }
+    ],
+    "findings": [
+      "DeLancey's support levels explain surgical repair targets: Level I uterosacral-cardinal ligaments suspend the vaginal apex/cervix; Level II paravaginal attachments prevent cystocele/rectocele; Level III perineal membrane/body supports the distal vagina.",
+      "POP-Q measures all 6 vaginal points during maximal Valsalva relative to the hymen (0 cm): Stage I (>1 cm above hymen), Stage II (-1 to +1 cm), Stage III (>+1 cm below hymen, < TVL-2), Stage IV (complete eversion >= +[TVL-2] cm).",
+      "First-line non-surgical management includes Pelvic Floor Muscle Training (PFMT) and pessaries (Ring for Stage I–II; Gellhorn for Stage III–IV) with routine pelvic inspection q4–12 weeks + local vaginal estrogen to prevent erosion/ulceration."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/OB GYN/Lecture/GYNE/-Pelvic Organ Prolapse's kirana-3.pdf (Berek & Novak's Gynecology 16e)"
   }
 ]

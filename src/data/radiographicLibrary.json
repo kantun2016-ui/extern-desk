@@ -14063,5 +14063,581 @@
       "Bartholin cyst/abscess marsupialization: Incise vertically on mucosal vestibule (NOT skin), drain cavity, break loculations, and evert cyst wall edges to vestibular mucosa with interrupted 2-0/3-0 delayed-absorbable sutures (Vicryl/chromic catgut) to create a permanent drainage pouch."
     ],
     "source_note": "GoodNotes/MDCU/Y4/OB GYN/Material/Obstetrics and Gynecology Board Review (p.97–98, Williams) & Lecture/GYNE/Manakin yr4 slide.pdf (p.2–3, 9)"
+  },
+  {
+    "id": "med-anes-monitoring-capnography-spo2-cvp-tof-atlas",
+    "ward": "MED",
+    "modality": "Anesthesiology & ICU Physiological Monitoring Waveforms Atlas (Miller)",
+    "diagnosis": "Perioperative & ICU Monitoring: Pulse Oximetry (COHb/MetHb), Capnography ETCO₂ (Normal & Shark-Fin/Esophageal), NIBP Sizing, CVC Tip CXR, CVP a-c-v Waves & Train-of-Four (TOF)",
+    "image": "/radiology/med-anes-abnormal-capnogram-waveforms-sharkfin-esophageal.webp",
+    "images": [
+      {
+        "view": "Abnormal Capnogram Waveforms A–L (Shark-Fin Bronchospasm, Esophageal Intubation, Rebreathing, Curare Cleft, Cuff Leak)",
+        "src": "/radiology/med-anes-abnormal-capnogram-waveforms-sharkfin-esophageal.webp"
+      },
+      {
+        "view": "Normal Capnogram Four Phases (Phase 0 Inspiration, Phase I Dead Space, Phase II Mixture, Phase III Alveolar Plateau)",
+        "src": "/radiology/med-anes-normal-capnogram-etco2-four-phases.webp"
+      },
+      {
+        "view": "Pulse Oximetry Light Absorbance Spectrum (660 nm Red / 940 nm Infrared — OxyHb, DeoxyHb, MetHb & COHb)",
+        "src": "/radiology/med-anes-pulse-oximetry-absorbance-spectrum-cohb-methb.webp"
+      },
+      {
+        "view": "Oxyhemoglobin Dissociation Curve Clinical Anchors (SpO₂ 97% -> PaO₂ >97, SpO₂ 90% -> PaO₂ <60 mmHg, <75% Unreliable)",
+        "src": "/radiology/med-anes-oxyhemoglobin-dissociation-curve-spo2-pao2.webp"
+      },
+      {
+        "view": "Non-Invasive BP Cuff Sizing Rule (Bladder Width 120% Diameter / Length ≥50% Circumference — Small Cuff Overestimates)",
+        "src": "/radiology/med-anes-nibp-cuff-bladder-width-length-sizing.webp"
+      },
+      {
+        "view": "Central Venous Catheter (CVC) Tip Position on CXR — Just Above SVC–Right Atrium Junction (Level of Carina / Right Main Bronchus)",
+        "src": "/radiology/med-anes-cvc-catheter-tip-svc-ra-junction-cxr.webp"
+      },
+      {
+        "view": "CVP Waveform Components Correlated with ECG (a: Atrial Contraction, c: TV Bulge, x: Relaxation, v: RA Filling, y: Emptying)",
+        "src": "/radiology/med-anes-cvp-waveform-a-c-x-v-y-components.webp"
+      },
+      {
+        "view": "Neuromuscular Monitoring Train-of-Four (TOF) — Safe Extubation Cutoff TOF Ratio (T4/T1) ≥0.9",
+        "src": "/radiology/med-anes-neuromuscular-train-of-four-tof-ratio-09.webp"
+      }
+    ],
+    "findings": [
+      "Capnography (ETCO₂) is the gold standard to confirm endotracheal intubation: flat zero waveform = esophageal intubation or ventilator disconnect; upsloping 'shark-fin' Phase III = bronchospasm (asthma/COPD) or kinked ETT; elevated baseline (>0 mmHg) = CO₂ rebreathing / exhausted soda lime; abrupt drop in ETCO₂ = massive PE, cardiac arrest, or severe hypotension.",
+      "Pulse oximetry pitfalls: Carbon monoxide poisoning (COHb) reads falsely normal/high SpO₂ (cannot distinguish from OxyHb at 660 nm); Methemoglobinemia pulls SpO₂ toward ~85% regardless of true PaO₂.",
+      "Oxyhemoglobin dissociation curve critical inflection point: SpO₂ 90% corresponds to PaO₂ ~60 mmHg; below 90% SpO₂ drops precipitously.",
+      "CVC tip verification on CXR: Tip must sit in the lower SVC just above the SVC–RA junction (~carina / right main bronchus level) parallel to vessel wall — avoid intra-atrial placement (arrhythmia / cardiac perforation / tamponade risk).",
+      "Train-of-Four (TOF) neuromuscular blockade reversal: TOF ratio (T4/T1) ≥0.9 is required before safe extubation to prevent residual curarization and aspiration (TOF 0.7 still reflects ~70–75% receptor blockade)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/-monitoring.pdf (Miller's Anesthesia 8e & Chula Anesthesiology; p.10, 12, 16–17, 27, 38–39, 48)"
+  },
+  {
+    "id": "med-anes-mechanical-ventilation-modes-peep-fluid-421-frank-starling",
+    "ward": "MED",
+    "modality": "Critical Care Mechanical Ventilation & Perioperative Fluid Therapy Atlas",
+    "diagnosis": "Mechanical Ventilation & Perioperative Fluid Therapy: VCV vs PCV Waveforms, PEEP Recruitment, Initial Adult Settings, 4-2-1 Maintenance & Frank-Starling Goal-Directed Therapy",
+    "image": "/radiology/med-vent-initial-adult-ventilator-settings-vt-peep-rr.webp",
+    "images": [
+      {
+        "view": "Initial Adult Mechanical Ventilator Settings (Vt 6–10 mL/kg PBW, PEEP 3–5 cmH₂O, RR ≥8/min, Titrate FiO₂ to SpO₂ ≥94%)",
+        "src": "/radiology/med-vent-initial-adult-ventilator-settings-vt-peep-rr.webp"
+      },
+      {
+        "view": "Spontaneous Negative-Pressure Breathing Mechanics (Diaphragm Contraction & Intrathoracic Pressure Gradient)",
+        "src": "/radiology/med-vent-spontaneous-negative-pressure-breathing-diagram.webp"
+      },
+      {
+        "view": "Assist-Control Mechanical Ventilation (ACMV) — Volume-Control (VCV) vs Pressure-Control (PCV) Pressure/Flow/Volume Waveforms",
+        "src": "/radiology/med-vent-assist-control-vcv-vs-pcv-waveforms.webp"
+      },
+      {
+        "view": "Positive End-Expiratory Pressure (PEEP) — Transmural Pressure & Alveolar Recruitment Mechanics",
+        "src": "/radiology/med-vent-peep-alveolar-recruitment-transpulmonary-diagram.webp"
+      },
+      {
+        "view": "Volume-Control Ventilation (Constant Square Flow, Variable Pressure) vs Pressure-Support Decelerating Flow Cycling (25% Peak)",
+        "src": "/radiology/med-vent-volume-control-ventilation-pressure-flow-loops.webp"
+      },
+      {
+        "view": "Holiday-Segar 4-2-1 Hourly Maintenance Fluid Calculation Table (First 10 kg: 4, Next 10 kg: 2, >20 kg: 1 mL/kg/h)",
+        "src": "/radiology/med-fluid-4-2-1-hourly-maintenance-calculation-table.webp"
+      },
+      {
+        "view": "Goal-Directed Fluid Therapy (GDFT) & Frank-Starling Preload-Responsiveness Curve (250 mL Bolus -> SV Increase >10–15%)",
+        "src": "/radiology/med-fluid-goal-directed-therapy-frank-starling-curve.webp"
+      }
+    ],
+    "findings": [
+      "Initial adult ventilator settings (non-ARDS): Tidal volume (Vt) 6–8 mL/kg PREDICTED body weight (PBW; ARDS strict 4–6 mL/kg PBW, Plateau pressure ≤30 cmH₂O), PEEP ≥5 cmH₂O, RR 12–16/min targeting normocapnia (ETCO₂ 30–35 / PaCO₂ 35–45 mmHg), FiO₂ weaned to keep SpO₂ ≥94% (88–92% in COPD).",
+      "VCV vs PCV: VCV guarantees delivered tidal volume (constant square inspiratory flow; airway pressure varies with compliance/resistance — monitor Peak vs Plateau pressure gap); PCV limits peak airway pressure (decelerating flow; tidal volume varies with compliance/resistance).",
+      "PEEP recruits collapsed alveoli, increases FRC, and improves V/Q matching & oxygenation, but excessive PEEP lowers venous return/cardiac output and increases barotrauma risk.",
+      "Maintenance fluid 4-2-1 rule: 4 mL/kg/h for first 10 kg + 2 mL/kg/h for second 10 kg + 1 mL/kg/h for each kg >20 kg (e.g., 50 kg adult = 40 + 20 + 30 = 90 mL/h); third-space surgical loss = 2–4 (minimal), 4–6 (moderate), 6–10 mL/kg/h (major abdominal/thoracic).",
+      "Goal-Directed Fluid Therapy (Frank-Starling curve): Only patients on the steep ascending limb respond to a 250 mL fluid challenge with ≥10–15% rise in Stroke Volume; patients on the flat plateau develop pulmonary/tissue edema without hemodynamic gain."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/-Mechanical ventilator.pdf (p.6, 10, 15–17) & -Fluid management.pdf (p.64, 76)"
+  },
+  {
+    "id": "surg-anes-pacu-aldrete-laryngospasm-malignant-hyperthermia-ponv",
+    "ward": "SURG",
+    "modality": "Post-Anesthetic Care Unit (PACU) Scores & Perioperative Emergencies Atlas",
+    "diagnosis": "PACU & Anesthetic Emergencies: Modified Aldrete (≥9) & PADSS, Laryngospasm Escalation, Malignant Hyperthermia (Dantrolene 2.5 mg/kg) & Adult PONV Guidelines",
+    "image": "/radiology/surg-pacu-malignant-hyperthermia-dantrolene-25mgkg-protocol.webp",
+    "images": [
+      {
+        "view": "Malignant Hyperthermia Emergency Protocol — Dantrolene 2.5 mg/kg Rapid IV Bolus (Max 10 mg/kg), Stop Volatiles/SCh & Cooling",
+        "src": "/radiology/surg-pacu-malignant-hyperthermia-dantrolene-25mgkg-protocol.webp"
+      },
+      {
+        "view": "Malignant Hyperthermia Early (↑ETCO₂, Tachycardia, Masseter Spasm) vs Late (Hyperthermia, Cola Urine, HyperK, DIC) Table",
+        "src": "/radiology/surg-pacu-malignant-hyperthermia-early-late-clinical-table.webp"
+      },
+      {
+        "view": "Modified Aldrete's Score Table (Activity, Breathing, Circulation, Consciousness, SpO₂ — Score ≥9 Adequate for PACU Discharge)",
+        "src": "/radiology/surg-pacu-modified-aldrete-discharge-score-table.webp"
+      },
+      {
+        "view": "Post-Anesthetic Discharge Scoring System (PADSS — Score ≥9 Required for Ambulatory / Same-Day Surgery Home Discharge)",
+        "src": "/radiology/surg-pacu-padss-ambulatory-discharge-scoring-table.webp"
+      },
+      {
+        "view": "Laryngospasm Immediate Management — 100% O₂, Jaw Thrust + CPAP 10–20 cmH₂O, Propofol 1–2 mg/kg IV or Succinylcholine",
+        "src": "/radiology/surg-pacu-laryngospasm-cpap-propofol-succinylcholine.webp"
+      },
+      {
+        "view": "Laryngospasm Complete Clinical Escalation Algorithm (Partial vs Complete Obstruction, IV vs IM Succinylcholine & Atropine)",
+        "src": "/radiology/surg-pacu-laryngospasm-escalation-management-flowchart.webp"
+      },
+      {
+        "view": "Adult PONV Risk Stratification (Apfel Factors: Female, Non-Smoker, Hx PONV, Opioids), Prophylaxis & Rescue Antiemetics",
+        "src": "/radiology/surg-pacu-adult-ponv-risk-prophylaxis-rescue-chart.webp"
+      }
+    ],
+    "findings": [
+      "Modified Aldrete's Score (max 10; discharge cutoff ≥9) evaluates 5 PACU domains: Activity, Respiration, Circulation (±20% baseline BP), Consciousness, and SpO₂ (>92% on room air); PADSS (≥9) adds PONV, pain, and surgical bleeding for same-day ambulatory discharge.",
+      "Laryngospasm emergency ladder: Call for help & remove airway stimuli -> 100% O₂ with firm jaw thrust (Larson's point) + gentle CPAP 10–20 cmH₂O -> deepen anesthesia with Propofol 0.5–2 mg/kg IV -> if persistent complete laryngospasm/desaturation, give Succinylcholine 0.1–1.0 mg/kg IV (or 4 mg/kg IM if no IV) + Atropine 0.02 mg/kg IV if bradycardia.",
+      "Malignant Hyperthermia (RYR1 autosomal dominant; triggered by volatile anesthetics & succinylcholine): EARLIEST sensitive sign is unexplained steep rise in ETCO₂ + sinus tachycardia + masseter/generalized rigidity (hyperthermia is often a LATE sign!).",
+      "Immediate MH rescue: Stop ALL volatile agents/succinylcholine, hyperventilate with 100% O₂ at high fresh gas flow, give Dantrolene 2.5 mg/kg rapid IV push (repeat PRN up to 10 mg/kg until controlled; then 1 mg/kg q4–6h), active cooling, treat hyperkalemia/acidosis, monitor ICU ≥24–48 h.",
+      "Adult PONV prophylaxis: 1–2 risk factors -> 2 antiemetic classes (e.g., Dexamethasone 4 mg IV at induction + Ondansetron 4 mg IV at end); >2 risk factors -> 3–4 agents + TIVA; rescue treatment MUST use a DIFFERENT drug class than prophylaxis."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/-PACU anes complication.pdf (p.15–16, 22–23, 59–60, 64)"
+  },
+  {
+    "id": "med-er-triage-esi-v5-thai-moph-news-pews-pain-scales",
+    "ward": "MED",
+    "modality": "Emergency Medicine Triage (ESI v5 / Thai MOPH), Pain & Early Warning Scores Atlas",
+    "diagnosis": "Emergency Triage & Early Warning Scores: ESI v5 Algorithm (Levels 1–5), Lifesaving Interventions, Age-Specific Pain Scales (NRS/FPS-R/FLACC), NEWS & PEWS SBP Cutoffs",
+    "image": "/radiology/med-triage-esi-version5-conceptual-algorithm-a-d.webp",
+    "images": [
+      {
+        "view": "Emergency Severity Index (ESI v5) Conceptual Algorithm — Decision Points A (Lifesaving), B (High-Risk), C (Resources), D (Vitals)",
+        "src": "/radiology/med-triage-esi-version5-conceptual-algorithm-a-d.webp"
+      },
+      {
+        "view": "ESI 5-Level Triage Color & Clinical Description Table (Level 1 Red Resuscitation -> Level 5 White Non-Urgent)",
+        "src": "/radiology/med-triage-esi-5-levels-color-thai-criteria-table.webp"
+      },
+      {
+        "view": "ESI Level 1 Immediate Lifesaving Interventions Checklist (Intubation, Defib, Needle Decompression, Epinephrine/Naloxone)",
+        "src": "/radiology/med-triage-esi-level1-lifesaving-interventions-checklist.webp"
+      },
+      {
+        "view": "Age-Appropriate Pain Assessment Tools Comparison — NRS (Adults), FPS-R (≥3 yr), FLACC (<3 yr / Non-Verbal)",
+        "src": "/radiology/med-triage-pain-assessment-scales-by-age-nrs-fpsr-flacc.webp"
+      },
+      {
+        "view": "Faces Pain Scale-Revised (FPS-R, 0–2–4–6–8–10) Visual Self-Report Scale for Children ≥3 Years",
+        "src": "/radiology/med-triage-faces-pain-scale-revised-fpsr-0-10.webp"
+      },
+      {
+        "view": "FLACC Behavioral Pain Scale Table (Face, Legs, Activity, Cry, Consolability; 0–10 Points for Infants <3 yr)",
+        "src": "/radiology/med-triage-flacc-pediatric-behavioral-pain-scale-table.webp"
+      },
+      {
+        "view": "National Early Warning Score (NEWS2) Physiological Scoring Table (Scale 1 Normal vs Scale 2 Hypercapnic COPD)",
+        "src": "/radiology/med-triage-news-national-early-warning-score-table.webp"
+      },
+      {
+        "view": "Pediatric Early Warning Score (PEWS) & Age-Specific Pediatric Hypotension SBP Cutoffs (<60 to <90 mmHg)",
+        "src": "/radiology/med-triage-pews-pediatric-early-warning-sbp-thresholds.webp"
+      }
+    ],
+    "findings": [
+      "ESI v5 4-step triage algorithm: Decision A = requires immediate lifesaving intervention (ESI 1 Red); Decision B = high-risk condition, new confusion/lethargy, or severe pain/distress ≥7/10 (ESI 2 Pink/Yellow); Decision C = predicted resources (0 = ESI 5, 1 = ESI 4, ≥2 = check vitals); Decision D = danger-zone vital signs upgrade ESI 3 to ESI 2.",
+      "Age-specific pain assessment: Adults/older children -> Numeric Rating Scale (NRS 0–10); Children ≥3 yr -> Faces Pain Scale-Revised (FPS-R 0, 2, 4, 6, 8, 10); Infants <3 yr or non-verbal -> FLACC behavioral scale (Face, Legs, Activity, Cry, Consolability; 0–10).",
+      "NEWS2 adult physiological trigger: Uses SpO₂ Scale 2 (target 88–92%) specifically for confirmed hypercapnic respiratory failure (e.g., COPD) to avoid oxygen-induced hypercapnia; any single parameter scoring 3 or aggregate ≥5 triggers urgent clinical review.",
+      "Pediatric hypotension SBP cutoffs (PEWS / PALS): Term neonate (<1 mo) <60 mmHg; Infant (1–12 mo) <70 mmHg; Child (1–10 yr) <70 + (2 × age in years) mmHg (1–4 yr <75, 5–12 yr <80); Adolescent ≥12 yr <90 mmHg."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/-Triage.pdf (ESI v5 2023 & Thai MOPH TRIAGE v1; p.13, 15, 17, 65, 67–70)"
+  },
+  {
+    "id": "med-er-bites-stings-hymenoptera-spider-scorpion-envenomation",
+    "ward": "MED",
+    "modality": "Emergency Medicine Arthropod Envenomation & Bites Reference Atlas (2026)",
+    "diagnosis": "Bites & Stings (2026): Hymenoptera Anaphylaxis (IM Epinephrine), Bees vs Wasps, Loxosceles (Necrosis) vs Latrodectus (Widow) Spiders, Scorpion Autonomic Storm & Bite Patterns",
+    "image": "/radiology/med-bites-hymenoptera-anaphylaxis-im-epinephrine-dosing.webp",
+    "images": [
+      {
+        "view": "Hymenoptera Anaphylaxis Emergency Dosing — IM Epinephrine 1:1,000 Adults 0.3–0.5 mg vs Children 0.01 mg/kg (Max 0.3 mg)",
+        "src": "/radiology/med-bites-hymenoptera-anaphylaxis-im-epinephrine-dosing.webp"
+      },
+      {
+        "view": "Bees (Barbed Stinger Left in Skin with Venom Sac) vs Wasps & Hornets (Smooth Stinger, Repeated Stings)",
+        "src": "/radiology/med-bites-bees-vs-wasps-behavior-stinger-comparison.webp"
+      },
+      {
+        "view": "Hymenoptera Body Shape Visual Identification Guide (Honey Bee, Bumblebee, Wasp & Hornet)",
+        "src": "/radiology/med-bites-bees-vs-wasps-hornets-identification-guide.webp"
+      },
+      {
+        "view": "Brown Recluse / Violin Spider (Loxosceles) Identification — Dorsal Violin Marking & 6 Eyes in 3 Dyads",
+        "src": "/radiology/med-bites-loxosceles-brown-recluse-violin-spider-id.webp"
+      },
+      {
+        "view": "Widow Spider (Latrodectus) Identification & α-Latrotoxin Massive Presynaptic Acetylcholine/Norepinephrine Release",
+        "src": "/radiology/med-bites-latrodectus-widow-spider-alpha-latrotoxin.webp"
+      },
+      {
+        "view": "Clinically Important Spider Bites Comparison — Loxosceles ('Red, White & Blue' Necrosis/Hemolysis) vs Latrodectus vs Tarantula",
+        "src": "/radiology/med-bites-spider-clinical-patterns-loxosceles-latrodectus.webp"
+      },
+      {
+        "view": "Scorpion Envenomation Autonomic Storm Pathophysiology & Targeted Treatment Table (Prazosin, Benzodiazepines, Atropine)",
+        "src": "/radiology/med-bites-scorpion-envenomation-autonomic-storm-treatment.webp"
+      },
+      {
+        "view": "Common Cutaneous Bite Pattern Recognition — Bed Bugs (Linear Clusters), Fleas (Ankles/Lower Legs) & Mosquitoes",
+        "src": "/radiology/med-bites-skin-patterns-bedbug-flea-mosquito-guide.webp"
+      }
+    ],
+    "findings": [
+      "Hymenoptera stings (bees/wasps/hornets): Remove any retained honeybee stinger immediately; first-line for anaphylaxis is IM Epinephrine 1:1,000 (Adults 0.3–0.5 mg IM; Children 0.01 mg/kg IM, max 0.3 mg) into anterolateral thigh without delay; admit massive sting victims (>50–100 stings or hornet swarms) to monitor delayed rhabdomyolysis (CK up to >100,000 IU/L), AKI, and hemolysis.",
+      "Loxosceles (Brown Recluse / Violin spider, 6 eyes in 3 pairs): Initially painless bite evolving into 'Red, White & Blue' sign -> necrotic ulcer; children carry highest risk of systemic loxoscelism (intravascular hemolysis, thrombocytopenia, AKI within 24–72 h).",
+      "Latrodectus (Widow spider): α-Latrotoxin triggers massive presynaptic ACh & norepinephrine release -> severe progressive muscle cramps, board-like abdominal rigidity (mimicking acute abdomen), diaphoresis, hypertension & tachycardia -> treat with IV opioids + benzodiazepines ± antivenom.",
+      "Severe scorpion envenomation causes autonomic storm (catecholamine surge -> HTN, tachycardia, pulmonary edema/cardiomyopathy -> treat with prazosin/vasodilators; cholinergic excess -> atropine; neuromuscular agitation -> benzodiazepines).",
+      "Tarantula defensive urticating hairs cause intense pruritic dermatitis and ophthalmia nodosa/keratoconjunctivitis if in the eye -> urgent slit-lamp ophthalmic exam."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/-Bites and Stings 2026.pdf (p.5–6, 18, 28, 33, 38, 45, 54)"
+  },
+  {
+    "id": "med-er-drugs-of-abuse-anticholinergic-n2o-inverted-v-evali-ct",
+    "ward": "MED",
+    "modality": "Emergency Toxicology, Spinal Cord MRI & Vaping Lung Injury (EVALI) CT Atlas",
+    "diagnosis": "Drugs of Abuse & Substance Emergencies (2026): Nitrous Oxide B12 Spinal MRI ('Inverted V-Sign'), Anticholinergic Toxidrome (Datura/ลำโพง) & EVALI Vaping ARDS CT",
+    "image": "/radiology/med-abuse-nitrous-oxide-b12-spinal-mri-inverted-v-sign.webp",
+    "images": [
+      {
+        "view": "Chronic Nitrous Oxide (N₂O) B12 Inactivation — Cervical Spinal Cord T2 MRI Showing Dorsal Column 'Inverted V-Sign'",
+        "src": "/radiology/med-abuse-nitrous-oxide-b12-spinal-mri-inverted-v-sign.webp"
+      },
+      {
+        "view": "CDC EVALI (E-Cigarette / Vaping Acute Lung Injury) — Chest CT Bilateral Ground-Glass Opacities with Subpleural Sparing",
+        "src": "/radiology/med-abuse-evali-vaping-ards-ct-subpleural-sparing.webp"
+      },
+      {
+        "view": "Anticholinergic Toxidrome Muscarinic Receptor (M1–M3) Blockade Pathophysiology",
+        "src": "/radiology/med-abuse-anticholinergic-toxidrome-muscarinic-m1-m3.webp"
+      },
+      {
+        "view": "Classic Anticholinergic Toxidrome Clinical Mnemonic ('Hot, Fast, Dry, Red, Blind, Mad' & Urinary Retention/Ileus)",
+        "src": "/radiology/med-abuse-anticholinergic-mnemonic-hot-dry-red-blind-mad.webp"
+      },
+      {
+        "view": "Thai Anticholinergic Toxic Plants — Jimson Weed / Datura (ลำโพง / มะเขือบ้า) Scopolamine Toxicity & Physostigmine",
+        "src": "/radiology/med-abuse-datura-jimson-weed-scopolamine-physostigmine.webp"
+      }
+    ],
+    "findings": [
+      "Chronic Nitrous Oxide (N₂O / laughing gas) abuse irreversibly oxidizes Vitamin B12 -> Subacute Combined Degeneration (dorsal columns + lateral corticospinal tracts): Cervical T2 MRI demonstrates pathognomonic symmetric dorsal column hyperintensity — the 'Inverted V-Sign' -> treat with high-dose parenteral Vitamin B12 & strict cessation.",
+      "Anticholinergic toxidrome (M1–M3 blockade from Datura/ลำโพง scopolamine, antihistamines, TCAs, belladonna): 'Hot as a hare, Fast as a hare, Dry as a bone, Red as a beet, Blind as a bat (mydriasis), Mad as a hatter (agitated delirium)', plus absent bowel sounds & urinary retention (distinguishes from sympathomimetic diaphoresis/hyperactive bowel!).",
+      "Management of anticholinergic agitation: Supportive ABC, IV benzodiazepines first-line for agitation/seizures, active cooling, Foley for urinary retention, ECG to rule out QRS prolongation (TCA) before considering physostigmine.",
+      "EVALI (E-cigarette or Vaping product use-Associated Lung Injury, strongly linked to THC/Vitamin E acetate vapes): Acute hypoxemia/ARDS with Chest CT classically demonstrating diffuse bilateral ground-glass opacities/consolidation with SUBPLEURAL SPARING."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/-Drugs of abuse and acute poisoning5th year 26.pdf (p.75, 79–80, 83, 114)"
+  },
+  {
+    "id": "surg-ent-external-ear-auricle-tm-malignant-oe-osteoma-exostosis",
+    "ward": "SURG",
+    "modality": "ENT External Ear Anatomy, Otoscopy, Nuclear Scan & Temporal Bone CT Atlas",
+    "diagnosis": "External Ear Pathology (2026): 6 Hillocks of His, Auricle & Tympanic Membrane Landmarks, Malignant Otitis Externa (Tc-99m/Ga-67) & EAC Osteoma vs Exostosis CT",
+    "image": "/radiology/surg-ent-ear-normal-tympanic-membrane-otoscopy-landmarks.webp",
+    "images": [
+      {
+        "view": "Normal Tympanic Membrane Otoscopic Landmarks — Umbo, Malleus Handle, Anteroinferior Cone of Light, Pars Flaccida & Tensa",
+        "src": "/radiology/surg-ent-ear-normal-tympanic-membrane-otoscopy-landmarks.webp"
+      },
+      {
+        "view": "Auricle Surface Cartilage Landmarks — Helix, Antihelix, Tragus, Antitragus, Concha & Lobule (Cartilage-Free)",
+        "src": "/radiology/surg-ent-ear-auricle-surface-cartilage-landmarks.webp"
+      },
+      {
+        "view": "Auricle Embryology — Six Hillocks of His (1st Mandibular Arch: 1–3; 2nd Hyoid Arch: 4–6; Preauricular Sinus Origin)",
+        "src": "/radiology/surg-ent-ear-auricle-embryology-6-hillocks-of-his.webp"
+      },
+      {
+        "view": "Malignant (Necrotizing) Otitis Externa Workup — Skull Base Osteomyelitis (P. aeruginosa in Elderly DM), Tc-99m vs Ga-67 & ESR >100",
+        "src": "/radiology/surg-ent-ear-malignant-otitis-externa-tc99m-ga67-esr.webp"
+      },
+      {
+        "view": "EAC Osteoma Temporal Bone CT — Solitary, Unilateral, Pedunculated Bony Stalk (Tympanosquamous/Tympanomastoid Suture)",
+        "src": "/radiology/surg-ent-ear-eac-osteoma-solitary-pedunculated-ct.webp"
+      },
+      {
+        "view": "EAC Exostosis ('Surfer's Ear') Temporal Bone CT — Multiple, Bilateral, Broad-Based Periosteal Growths from Cold Water",
+        "src": "/radiology/surg-ent-ear-eac-exostosis-surfers-ear-multiple-ct.webp"
+      }
+    ],
+    "findings": [
+      "Normal tympanic membrane otoscopy: Pearly gray concave membrane centered at the Umbo, malleus handle pointing anteroinferiorly, Cone of Light in the ANTEROINFERIOR quadrant (5 o'clock right ear, 7 o'clock left ear); anterior/posterior malleolar folds divide Pars Flaccida (superior) from Pars Tensa.",
+      "Auricular perichondritis (Pseudomonas 75–90% > S. aureus) classically involves the cartilaginous pinna while SPARING the cartilage-free lobule (unlike erysipelas/cellulitis which involves the lobule).",
+      "Malignant (necrotizing) otitis externa / skull base osteomyelitis: Elderly diabetic or immunocompromised host with severe nocturnal otalgia, EAC floor granulation tissue, and cranial nerve palsy (CN VII first) -> Pseudomonas aeruginosa; ESR often >100 mm/h; Tc-99m bone scan detects early bone involvement (stays positive ~9 mo) while Ga-67 scan monitors treatment resolution during ≥6 wk systemic anti-pseudomonal therapy.",
+      "EAC benign bony masses on CT: Exostosis ('surfer's ear' from cold water exposure) = MULTIPLE, BILATERAL, BROAD-BASED growths; Osteoma = SOLITARY, UNILATERAL, PEDUNCULATED mass on a stalk."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/ExternalEar2026 -.pdf (p.4, 11, 21, 46, 71–72)"
+  },
+  {
+    "id": "surg-ent-laryngeal-anatomy-rln-reinke-papilloma-scc-endoscopy",
+    "ward": "SURG",
+    "modality": "ENT Laryngeal Anatomy & Flexible/Rigid Laryngoscopy Pathology Atlas",
+    "diagnosis": "Laryngeal Anatomy & Pathology: Cricothyroid Membrane, 5-Layer Vocal Fold (Reinke's Space), Intrinsic Muscles (PCA Abductor), RLN Course, Reinke's Edema, LPR, HPV Papilloma & Laryngeal CA",
+    "image": "/radiology/surg-ent-larynx-intrinsic-muscles-pca-abductor-diagram.webp",
+    "images": [
+      {
+        "view": "Intrinsic Laryngeal Muscles — Posterior Cricoarytenoid (PCA: SOLE Vocal Cord Abductor) & Complete Action/Innervation Table",
+        "src": "/radiology/surg-ent-larynx-intrinsic-muscles-pca-abductor-diagram.webp"
+      },
+      {
+        "view": "Cricothyroid Membrane (Emergency Surgical Airway Site), Conus Elasticus & Laryngeal Inlet Endoscopic Anatomy",
+        "src": "/radiology/surg-ent-larynx-cricothyroid-membrane-glottic-inlet.webp"
+      },
+      {
+        "view": "Five-Layer Vocal Fold Histology (Reinke's Space = Superficial Lamina Propria) & Subglottic/Paraglottic Spaces",
+        "src": "/radiology/surg-ent-larynx-vocal-fold-5-layers-reinke-space.webp"
+      },
+      {
+        "view": "Recurrent Laryngeal Nerve Anatomical Loops (Left Under Aortic Arch, Right Under Subclavian) & Glottic Phonation",
+        "src": "/radiology/surg-ent-larynx-recurrent-laryngeal-nerve-course-phonation.webp"
+      },
+      {
+        "view": "Reinke's Edema (Smoker's Polypoid Corditis) & Laryngopharyngeal Reflux (LPR) Posterior Commissure Endoscopy",
+        "src": "/radiology/surg-ent-larynx-reinke-edema-lpr-endoscopy-findings.webp"
+      },
+      {
+        "view": "Laryngeal Papillomatosis (HPV 6/11 — 2% Malignant Transformation) & Glottic Squamous Cell Carcinoma Endoscopy",
+        "src": "/radiology/surg-ent-larynx-papilloma-hpv-and-scc-malignancy-endoscopy.webp"
+      }
+    ],
+    "findings": [
+      "Posterior Cricoarytenoid (PCA) is the ONLY abductor of the vocal folds (opens the glottis for breathing); bilateral RLN palsy leaves both cords adducted in paramedian position causing life-threatening inspiratory stridor / UAO.",
+      "Laryngeal nerve innervation: Recurrent laryngeal nerve (CN X) supplies ALL intrinsic laryngeal muscles EXCEPT Cricothyroid (supplied by External Branch of Superior Laryngeal Nerve — pitch tension); Left RLN loops under the aortic arch (longer intrathoracic course -> more vulnerable to lung/mediastinal tumors), Right RLN loops under right subclavian artery.",
+      "Emergency surgical airway landmark: Median cricothyroid membrane lies superficially between the inferior border of thyroid cartilage and superior border of cricoid cartilage (ONLY complete cartilaginous ring in the airway).",
+      "Reinke's edema (fluid accumulation in superficial lamina propria / Reinke's space) causes low-pitched hoarseness in chronic smokers & hypothyroid/GERD patients; persistent hoarseness >2–4 weeks in any smoker mandates laryngoscopy to rule out glottic squamous cell carcinoma.",
+      "Recurrent respiratory papillomatosis (HPV 6 & 11) presents with hoarseness/stridor and high recurrence rate; glottic cancer presents early with hoarseness and has minimal nodal spread due to sparse glottic lymphatics."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/Laryngeal Disease.pdf (p.9, 11, 13, 16, 32, 34)"
+  },
+  {
+    "id": "med-rehab-cardiac-phases-acsm-contraindications-borg-arrhythmia",
+    "ward": "MED",
+    "modality": "Cardiac Rehabilitation (ACSM / 2026) Contraindications, Borg RPE & Telemetry EKG Atlas",
+    "diagnosis": "Cardiac Rehabilitation (2026): Phases 1–3, Phase 1 Safe Start (8 h Pain-Free), ACSM & HF Contraindications, Modified Borg RPE & Stop-Exercise Telemetry Arrhythmias",
+    "image": "/radiology/med-rehab-cardiac-stop-exercise-arrhythmia-pvc-vt-ekg.webp",
+    "images": [
+      {
+        "view": "Telemetry Exercise Termination Arrhythmias ('STOP EXERCISE!!!') — Multiform PVCs, Couplets/Triplets, Bigeminy & Short-Run VT",
+        "src": "/radiology/med-rehab-cardiac-stop-exercise-arrhythmia-pvc-vt-ekg.webp"
+      },
+      {
+        "view": "Cardiac Rehabilitation Three Phases Overview — Phase 1 In-Patient, Phase 2 Supervised Out-Patient & Phase 3 Maintenance",
+        "src": "/radiology/med-rehab-cardiac-three-phases-inpatient-outpatient.webp"
+      },
+      {
+        "view": "Phase 1 In-Patient Initiation Criteria — ≥8 h Free of Chest Pain, Stable/Declining Troponin & No Decompensated HF/New EKG",
+        "src": "/radiology/med-rehab-cardiac-phase1-safe-initiation-criteria-8h.webp"
+      },
+      {
+        "view": "ACSM Contraindications to Cardiac Rehabilitation Exercise (Unstable Angina, SBP >180/DBP >110, Severe AS <1.0 cm², 3° AVB)",
+        "src": "/radiology/med-rehab-cardiac-acsm-contraindications-table.webp"
+      },
+      {
+        "view": "Additional Heart Failure Contraindications — NYHA Class IV, Resting HR >100/min, Weight Gain ≥1.8 kg in 3 Days, Rest Dyspnea",
+        "src": "/radiology/med-rehab-cardiac-heart-failure-contraindications-nyha4.webp"
+      },
+      {
+        "view": "Modified Borg Rating of Perceived Exertion (RPE 0–10 Scale — Beginners Target 2–3 Slight to Moderate)",
+        "src": "/radiology/med-rehab-cardiac-modified-borg-rpe-scale-0-10.webp"
+      },
+      {
+        "view": "Mandatory Training Termination Criteria — Angina/Lightheadedness, SBP Drop >10 mmHg with Workload, DBP ≥110, 2°/3° AV Block",
+        "src": "/radiology/med-rehab-cardiac-exercise-termination-sbp-drop-avb.webp"
+      }
+    ],
+    "findings": [
+      "Phase 1 In-Patient Cardiac Rehab safe start criteria: No new/recurrent chest pain in prior 8 hours, stable or declining CK/Troponin, no signs of decompensated heart failure (bibasilar rales/rest dyspnea), and no new significant arrhythmia or ischemic EKG changes in prior 8 hours.",
+      "Absolute ACSM exercise contraindications: Unstable angina, resting SBP >180 or DBP >110 mmHg, orthostatic BP drop >20 mmHg with symptoms, severe aortic stenosis (AVA <1.0 cm²), uncontrolled arrhythmia/sinus tachycardia >120/min, uncompensated HF, 3° AV block without pacemaker, acute pericarditis/myocarditis, or recent PE/DVT.",
+      "Additional Heart Failure red-flag holds: NYHA Class IV, resting HR >100/min, rapid fluid weight gain ≥1.8 kg over 3 days, or recent rest dyspnea (3–5 days).",
+      "Immediate exercise termination criteria on telemetry: Chest pain/dizziness/marked dyspnea, SBP drop >10 mmHg despite rising workload (ominous ischemic/LV dysfunction sign!), DBP ≥110 mmHg, new 2°/3° AV block, or high-grade ventricular ectopy (multiform PVCs, couplets/triplets, bigeminy, short-run VT).",
+      "Prescription benchmarks: Use Modified Borg RPE 2–3 (light-moderate) & Talk Test (especially on beta-blockers/heart transplant where HR response is blunted); avoid heavy lifting >2 kg & driving for 6–8 wk post-CABG sternotomy; sexual activity safe once able to achieve ~6 METs (climb 2 flights of stairs) and ≥2 wk post-MI."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Cardiac rehab 2026.pdf (ACSM 9e; p.15, 22, 25–26, 36, 46–47)"
+  },
+  {
+    "id": "med-rehab-chest-physiotherapy-postural-drainage-acbt-pep-icu",
+    "ward": "MED",
+    "modality": "Pulmonary Rehabilitation & Chest Physiotherapy Airway Clearance Atlas",
+    "diagnosis": "Chest Physiotherapy & Pulmonary Rehab: Postural Drainage by Segment, Cupped Percussion, Cough/Huff, Pursed-Lip Breathing, ACBT, PEP Devices, Incentive Spirometry & ICU Early Mobilization",
+    "image": "/radiology/med-chestpt-postural-drainage-lung-segment-positions.webp",
+    "images": [
+      {
+        "view": "Postural Drainage Starting Positions Mapped by Specific Bronchopulmonary Lung Segments (Upper, Middle/Lingula & Lower Lobes)",
+        "src": "/radiology/med-chestpt-postural-drainage-lung-segment-positions.webp"
+      },
+      {
+        "view": "Chest Percussion Proper Cupped-Hand Technique (3–5 min per Segment — Avoid Spine, Sternum, Rib Fractures & Hemoptysis)",
+        "src": "/radiology/med-chestpt-percussion-cupped-hand-technique-diagram.webp"
+      },
+      {
+        "view": "Airway Clearance Cough vs Huff (Forced Expiration Technique — Open Glottis Prevents Airway Collapse in Obstructive Lung Disease)",
+        "src": "/radiology/med-chestpt-cough-and-huff-airway-clearance-diagram.webp"
+      },
+      {
+        "view": "Pursed-Lip Breathing Mechanics in COPD — Creates Positive Intraluminal Pressure Stenting Small Airways Open During Expiration",
+        "src": "/radiology/med-chestpt-pursed-lip-breathing-copd-airway-stent.webp"
+      },
+      {
+        "view": "Active Cycle of Breathing Technique (ACBT) Loop — Breathing Control (BC) -> Thoracic Expansion (TEE) -> Forced Expiration (Huff)",
+        "src": "/radiology/med-chestpt-acbt-active-cycle-breathing-technique.webp"
+      },
+      {
+        "view": "Positive Expiratory Pressure (PEP) & Oscillating PEP (Flutter / Acapella) Airway Clearance Devices Diagram",
+        "src": "/radiology/med-chestpt-positive-expiratory-pressure-pep-flutter.webp"
+      },
+      {
+        "view": "Incentive Spirometry Devices — Flow-Oriented (Triflo) vs Volume-Oriented (Voldyne — Preferred for Sustained Maximal Inspiration)",
+        "src": "/radiology/med-chestpt-incentive-spirometry-flow-vs-volume-devices.webp"
+      },
+      {
+        "view": "ICU Early Mobilization Optimal Timing Table — 24–72 h Window Minimizes ICU-Acquired Weakness (ICU-AW) & Delirium",
+        "src": "/radiology/med-chestpt-icu-early-mobilisation-24-72h-optimal-window.webp"
+      }
+    ],
+    "findings": [
+      "Postural drainage positions specific bronchopulmonary segments vertically to mobilize retained secretions by gravity (contraindicated in increased ICP / acute head injury, unstable hemodynamics, massive hemoptysis, or untreated pneumothorax).",
+      "Pursed-lip breathing in COPD prolongs expiration and maintains gentle positive intraluminal airway pressure, preventing premature small-airway collapse and reducing air trapping/dyspnea.",
+      "Active Cycle of Breathing Technique (ACBT) combines 3 phases without special equipment: Breathing Control (gentle diaphragmatic relaxation) -> Thoracic Expansion Exercises (3–4 deep breaths with 3-s hold) -> Forced Expiration Technique (1–2 open-glottis Huffs to mobilize sputum without airway collapse).",
+      "Volume-oriented Incentive Spirometry (Voldyne) promotes slow Sustained Maximal Inspiration (SMI) better than flow-oriented devices (Triflo), though AARC guidelines emphasize early ambulation + multimodal airway clearance rather than routine IS alone.",
+      "Optimal ICU early mobilization window is 24–72 hours post-admission (lowest incidence of ICU-acquired weakness, shorter mechanical ventilation & less delirium; delaying >72 h accelerates muscle atrophy)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Chest Physiotherapy.pdf (Gosselink, Bott, AARC & 2024–2026 updates; p.12, 14, 18, 24, 34, 38, 41, 58)"
+  },
+  {
+    "id": "med-vte-thrombosis-wells-dvt-pe-thrombophilia-anticoagulation-2024",
+    "ward": "MED",
+    "modality": "Hematology Venous Thromboembolism (VTE) & Thrombophilia Workup Atlas (2024)",
+    "diagnosis": "Thrombosis & Thrombophilia (2024): Virchow's Triad, Wells Scores (DVT & PE), Fibrinolysis/D-Dimer, Thrombophilia Lab Interference Table, Relative VTE Risks & Anticoagulation Duration",
+    "image": "/radiology/med-vte-thrombophilia-lab-interference-heparin-warfarin.webp",
+    "images": [
+      {
+        "view": "Thrombophilia Lab Testing Interference Table — Effects of Acute Thrombosis, Heparin, Warfarin & DOACs on AT/PC/PS/LA Assays",
+        "src": "/radiology/med-vte-thrombophilia-lab-interference-heparin-warfarin.webp"
+      },
+      {
+        "view": "Virchow's Triad of Thrombosis — Venous Stasis, Endothelial Injury & Hypercoagulability Clinical Risk Factors",
+        "src": "/radiology/med-vte-virchows-triad-stasis-endothelial-hypercoag.webp"
+      },
+      {
+        "view": "Wells Clinical Prediction Score for Deep Vein Thrombosis (DVT) — Probability Stratification & Unilateral Leg Swelling",
+        "src": "/radiology/med-vte-wells-score-dvt-diagnostic-probability-table.webp"
+      },
+      {
+        "view": "Wells Clinical Prediction Score for Pulmonary Embolism (PE) — PE Likely (>4) vs PE Unlikely (0–4)",
+        "src": "/radiology/med-vte-wells-score-pe-diagnostic-probability-table.webp"
+      },
+      {
+        "view": "Fibrinolysis Cascade — t-PA / Urokinase Converting Plasminogen -> Active Plasmin -> Fibrin Degradation Products (FDP / D-Dimer)",
+        "src": "/radiology/med-vte-fibrinolysis-tpa-plasmin-fdp-ddimer-cascade.webp"
+      },
+      {
+        "view": "Estimated Relative Risks for First VTE by Thrombophilic Defect — Lupus Anticoagulant (11x), AT/PS (8–10x), PC (7–10x), FVL (3–7x)",
+        "src": "/radiology/med-vte-thrombophilia-relative-risk-at-pc-ps-la-table.webp"
+      },
+      {
+        "view": "VTE Anticoagulation Duration Guidelines — 3 Months (Transient Provoked) vs 6–12 Months / Indefinite (Unprovoked / Cancer / Combined Defects)",
+        "src": "/radiology/med-vte-anticoagulation-duration-provoked-vs-indefinite.webp"
+      }
+    ],
+    "findings": [
+      "CRITICAL thrombophilia testing pitfalls (avoid false positives!): Acute thrombosis consumes Protein C, Protein S, and Antithrombin; Heparin lowers Antithrombin & causes false-positive Lupus Anticoagulant (LA); Warfarin invalidates Protein C/S (vitamin K-dependent) & LA; DOACs interfere with functional AT/PC/PS/LA assays -> Genetic PCR tests (Factor V Leiden, Prothrombin G20210A) and ELISA anticardiolipin/anti-β2GPI are NOT affected.",
+      "Wells Score cutoffs: DVT (≥2 = DVT likely -> venous Doppler US; <2 = DVT unlikely -> high-sensitivity D-dimer); PE (>4 = PE likely -> CTPA directly; ≤4 = PE unlikely -> D-dimer to rule out).",
+      "Highest relative risk of first VTE among thrombophilias: Lupus anticoagulant (11x), Antithrombin deficiency (8–10x), Protein S deficiency (8–10x), Protein C deficiency (7–10x), Factor V Leiden (3–7x), Prothrombin 20210 mutation (3x).",
+      "Anticoagulation phases & duration: Acute (5–7 d parenteral UFH/LMWH/fondaparinux or loading DOAC); Provoked VTE with major transient risk -> 3 months; Unprovoked VTE / active cancer (LMWH or DOAC) / recurrent VTE / high-risk APS or life-threatening unusual-site clot -> extended/indefinite anticoagulation with annual bleeding reassessment."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-thrombosis2024.pdf (p.4, 8, 11, 15, 26, 37–38)"
+  },
+  {
+    "id": "med-tropical-infections-thailand-2025-scrub-typhus-je-melioidosis",
+    "ward": "MED",
+    "modality": "Thai Tropical Medicine Clinical Identification, Brain MRI & Gram Stain Atlas (2025)",
+    "diagnosis": "Tropical Systemic Infections in Thailand (2025): Arthropod Vectors, Scrub Typhus Eschar, Dengue WHO Grading/Tourniquet Test, Japanese Encephalitis Thalamic MRI & Melioidosis Safety-Pin Gram",
+    "image": "/radiology/med-tropical-scrub-typhus-eschar-evolution-stages.webp",
+    "images": [
+      {
+        "view": "Rickettsial / Scrub Typhus (Orientia tsutsugamushi) Eschar Evolution — Early Vesicle -> Classic Black Crust with Red Halo -> Scar",
+        "src": "/radiology/med-tropical-scrub-typhus-eschar-evolution-stages.webp"
+      },
+      {
+        "view": "Japanese Encephalitis (JE) Brain MRI T2-FLAIR — Classic Symmetrical Bilateral Thalamic & Basal Ganglia Hyperintensity",
+        "src": "/radiology/med-tropical-japanese-encephalitis-bilateral-thalamus-mri.webp"
+      },
+      {
+        "view": "Melioidosis (Burkholderia pseudomallei) Gram Stain — Gram-Negative Rods with Bipolar 'Safety-Pin' Staining Pattern",
+        "src": "/radiology/med-tropical-melioidosis-b-pseudomallei-safety-pin-gram.webp"
+      },
+      {
+        "view": "Melioidosis Antibiotic Protocol — Intensive IV Ceftazidime (120 mg/kg/d) or Meropenem (14 d) Followed by Oral TMP-SMX Eradication",
+        "src": "/radiology/med-tropical-melioidosis-ceftazidime-meropenem-tmpsmx-rx.webp"
+      },
+      {
+        "view": "WHO 1997 DHF Grade 1–4 & WHO 2009 Dengue Warning Signs / Severe Dengue Classification Table",
+        "src": "/radiology/med-tropical-dengue-who-1997-dhf-2009-warning-signs.webp"
+      },
+      {
+        "view": "Dengue Diagnostic Tourniquet Test Technique — Midpoint (SBP+DBP)/2 for 5 min -> Positive ≥10 Petechiae per 1 sq inch",
+        "src": "/radiology/med-tropical-dengue-tourniquet-test-10-petechiae-cutoff.webp"
+      },
+      {
+        "view": "Medically Important Arthropod Vectors in Thailand (Chigger Mite, Flea, Louse, Tick & Aedes aegypti)",
+        "src": "/radiology/med-tropical-arthropod-vectors-chigger-flea-louse-tick-aedes.webp"
+      }
+    ],
+    "findings": [
+      "Scrub typhus (Orientia tsutsugamushi, transmitted by larval chigger mite): Search hidden skin folds (axilla, groin, inframammary) for painless black-crusted Eschar (0.5–3 cm with erythematous halo); drug of choice = Doxycycline 100 mg BID × 7 d (Azithromycin in pregnancy) — fever characteristically resolves within 48 h!",
+      "Melioidosis (Burkholderia pseudomallei, soil/paddy water in diabetics/CKD/alcohol): Gram-negative oxidase-positive rods with classic bipolar 'safety-pin' staining; causes necrotizing pneumonia, multi-organ liver/spleen/prostatic abscesses, & pediatric suppurative parotitis (40% in Thailand); NEVER treat with Ceftriaxone/Gentamicin (intrinsically resistant!) -> Intensive IV Ceftazidime (or Meropenem in severe/ICU) ≥14 days followed by oral TMP-SMX eradication ≥3 months.",
+      "Japanese Encephalitis (Culex mosquito, rural rice paddies/pig farms): T2/FLAIR Brain MRI characteristically shows symmetrical bilateral THALAMIC and basal ganglia hyperintensity (distinguishes from HSV-1 temporal lobe asymmetry).",
+      "Dengue classification & Tourniquet test: Inflate BP cuff midway between SBP & DBP for 5 min, wait 2 min -> positive if ≥10 petechiae per 1 sq inch below antecubital fossa; monitor critical defervescence phase (24–48 h) for warning signs (abdominal pain, persistent vomiting, mucosal bleeding, rising Hct + rapid Plt drop)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Tropical infection 4th edit 2025-1.pdf (p.2, 18, 28, 30, 44, 53, 61)"
+  },
+  {
+    "id": "ped-viral-exanthems-koplik-tzanck-parvovirus-ebv-anthrax-2025",
+    "ward": "PED",
+    "modality": "Infectious Disease Exanthems, Cytopathology, Serology & Zoonoses Atlas (2025)",
+    "diagnosis": "Viral Exanthems & Zoonoses (2025): Measles Koplik's Spots, HSV Latency, VZV/HSV Tzanck Smear Giant Cells, Parvovirus B19 Giant Pronormoblast, EBV VCA/EBNA Serology & Anthrax",
+    "image": "/radiology/ped-exanthem-measles-koplik-spots-buccal-mucosa.webp",
+    "images": [
+      {
+        "view": "Measles (Rubeola) Pathognomonic Koplik's Spots — Tiny Grayish-White 'Grains of Salt' on Erythematous Buccal Mucosa",
+        "src": "/radiology/ped-exanthem-measles-koplik-spots-buccal-mucosa.webp"
+      },
+      {
+        "view": "HSV / VZV Tzanck Smear Cytopathology — Multinucleated Giant Cells & Eosinophilic Intranuclear Inclusions",
+        "src": "/radiology/ped-exanthem-vzv-hsv-tzanck-smear-multinucleated-giant.webp"
+      },
+      {
+        "view": "HSV Primary Infection, Sensory Ganglion (Trigeminal/Sacral) Latency & Asymptomatic Shedding/Reactivation Diagram",
+        "src": "/radiology/ped-exanthem-hsv-latency-ganglia-reactivation-diagram.webp"
+      },
+      {
+        "view": "Parvovirus B19 Pathogenesis — Bone Marrow Giant Pronormoblast, P-Antigen Erythroid Tropism & Transient Aplastic Crisis",
+        "src": "/radiology/ped-exanthem-parvovirus-b19-giant-pronormoblast-marrow.webp"
+      },
+      {
+        "view": "EBV Infectious Mononucleosis Lab & Serology Cutoffs — >50% Lymphocytes, >10% Atypical Lymphs, Anti-VCA IgM/IgG vs EBNA-1",
+        "src": "/radiology/ped-exanthem-ebv-infectious-mono-vca-ebna-serology.webp"
+      },
+      {
+        "view": "Anthrax (Bacillus anthracis) — Large Gram-Positive Boxcar Rods & Painless Cutaneous Black Eschar / Mediastinal Widening",
+        "src": "/radiology/ped-exanthem-anthrax-bacillus-boxcar-gram-cutaneous-eschar.webp"
+      }
+    ],
+    "findings": [
+      "Measles (Airborne precaution): 3Cs prodrome (Cough, Coryza, Conjunctivitis) + pathognomonic Koplik's spots on buccal mucosa opposite upper molars 1–2 days before cephalocaudal maculopapular rash; give oral Vitamin A once daily × 2 days to all children with measles to reduce mortality & blindness.",
+      "Tzanck smear (scraping base of fresh HSV or VZV vesicle): Demonstrates multinucleated giant cells and eosinophilic intranuclear Cowdry A inclusions (cannot distinguish HSV from VZV — use PCR if needed); HSV-1 causes temporal encephalitis while HSV-2 causes benign recurrent lymphocytic (Mollaret) meningitis.",
+      "Parvovirus B19 targets erythroid progenitor P-antigen -> arrests erythropoiesis for 4–8 days with pathognomonic bone marrow giant pronormoblasts: causes Erythema Infectiosum ('slapped cheek' fifth disease) in healthy children, Transient Aplastic Crisis (TAC) in chronic hemolytic anemia (thalassemia/HS), PRCA in immunocompromised hosts, and fetal hydrops in pregnancy.",
+      "EBV Infectious Mononucleosis lab triad: >50% lymphocytes + >10% atypical lymphocytes (Downey cells) + positive heterophile (Monospot) or Anti-VCA IgM(+) with Anti-EBNA-1 IgG(−) (EBNA-1 turns positive only after 6–7 weeks); AVOID ampicillin/amoxicillin (90% develop morbilliform rash) and contact sports for 1 month (splenic rupture risk).",
+      "Anthrax (Bacillus anthracis): Large Gram-positive 'boxcar' bacilli in chains; cutaneous form causes painless black eschar with marked surrounding edema; inhalational anthrax produces hemorrhagic mediastinitis (widened mediastinum on CXR)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Tropical infection 4th edit 2025-2.pdf (p.7, 18, 38, 50, 78, 88)"
   }
 ]

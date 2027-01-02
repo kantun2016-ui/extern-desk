@@ -14639,5 +14639,616 @@
       "Anthrax (Bacillus anthracis): Large Gram-positive 'boxcar' bacilli in chains; cutaneous form causes painless black eschar with marked surrounding edema; inhalational anthrax produces hemorrhagic mediastinitis (widened mediastinum on CXR)."
     ],
     "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/-Tropical infection 4th edit 2025-2.pdf (p.7, 18, 38, 50, 78, 88)"
+  },
+  {
+    "id": "surg-er-phtls-xabcde-tourniquet-pelvic-binder-atls11-atlas",
+    "ward": "SURG",
+    "modality": "Prehospital Trauma Life Support (PHTLS) & ATLS 11th Ed Comparison Atlas",
+    "diagnosis": "Prehospital Trauma Resuscitation (PHTLS XABCDE): Exsanguinating Hemorrhage Packing, CAT Tourniquet, Junctional XStat, OPA/NPA, SGA/ETT, Tension/Open PTX, TXA/Pelvic Binder & ATLS 11th Comparison",
+    "image": "/radiology/surg-phtls-xabcde-primary-survey-march-atls11.webp",
+    "images": [
+      {
+        "view": "XABCDE Primary Survey (MARCH Origin & ATLS 11th Alignment — Exsanguinating Bleeding First)",
+        "src": "/radiology/surg-phtls-xabcde-primary-survey-march-atls11.webp"
+      },
+      {
+        "view": "Exsanguinating Hemorrhage Control: Direct Pressure, Hemostatic Gauze Wound Packing (>=3 min) & Pressure Dressing",
+        "src": "/radiology/surg-phtls-exsanguinating-hemorrhage-wound-packing-gauze.webp"
+      },
+      {
+        "view": "CAT Tourniquet Application: High & Tight Placement, Distal Pulse Check & 2-Hour Safe Limit",
+        "src": "/radiology/surg-phtls-cat-tourniquet-application-high-tight-2h.webp"
+      },
+      {
+        "view": "Junctional & Cavity Bleeding: Junctional Compressive Device, XStat & Permissive Hypotension",
+        "src": "/radiology/surg-phtls-junctional-compressive-device-xstat-cavity.webp"
+      },
+      {
+        "view": "Basic Airway Adjuncts: OPA vs NPA Sizing & ATLS 11th Cribriform Plate Fracture Precaution",
+        "src": "/radiology/surg-phtls-opa-vs-npa-airway-sizing-contraindications.webp"
+      },
+      {
+        "view": "Advanced Airway: SGA (LMA/i-gel), ETT, Video Laryngoscope & Surgical Cricothyroidotomy (>=10 yr)",
+        "src": "/radiology/surg-phtls-sga-ett-video-laryngoscope-surgical-cric.webp"
+      },
+      {
+        "view": "Thoracic Trauma: Tension Pneumothorax Needle Decompression (ICS 5 AAL / ICS 2 MCL) & Open PTX Vented Chest Seal",
+        "src": "/radiology/surg-phtls-tension-open-pneumothorax-needle-chest-seal.webp"
+      },
+      {
+        "view": "Tranexamic Acid (TXA 2 g IV/IO Push within 3 h) & Pelvic Binder Placement at Greater Trochanters",
+        "src": "/radiology/surg-phtls-txa-1g-3h-pelvic-binder-greater-trochanter.webp"
+      },
+      {
+        "view": "PHTLS Prehospital vs ATLS 11th Edition Hospital Protocol Comparison Table",
+        "src": "/radiology/surg-phtls-vs-atls-11th-prehospital-hospital-comparison.webp"
+      }
+    ],
+    "findings": [
+      "XABCDE puts life-threatening external exsanguination (X) first before Airway — control with direct pressure, hemostatic gauze wound packing (>=3 min), or CAT tourniquet placed high & tight with time documented (<2 h safe window).",
+      "Tension pneumothorax: immediate needle decompression with 10–14G (>=3.5 in / 8 cm) at ICS 5 anterior axillary line (preferred adult) or ICS 2 midclavicular line; open pneumothorax requires a vented 3-sided/commercial chest seal.",
+      "Pelvic binder must wrap over the greater trochanters (NOT the iliac crest) with knees bound together; give TXA within 3 hours of injury (note PHTLS/ATLS 11th updates vs local hospital 1 g bolus + 1 g infusion protocol)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER-Ambu-Fammed/ER/-PHTLS.pdf (cross-checked with ATLS 11th Edition)"
+  },
+  {
+    "id": "surg-eye-instruments-snellen-pinhole-schiotz-ophthalmoscopy",
+    "ward": "SURG",
+    "modality": "Ophthalmology Clinical Instruments & Bedside Fundoscopy Atlas",
+    "diagnosis": "Ophthalmic Instruments & Bedside Eye Exam: Snellen/ETDRS Visual Acuity, Pinhole Optics, Below-Chart Step-Down (FC/HM/PJ/PL/NLP), Schiotz Tonometry, Direct Ophthalmoscope & Fundus Landmarks",
+    "image": "/radiology/surg-eye-va-testing-distances-snellen-etdrs-near-charts.webp",
+    "images": [
+      {
+        "view": "Visual Acuity Testing Distances: Snellen/ETDRS 6 m (20 ft), Allen/Illiterate E & Near 33 cm Charts",
+        "src": "/radiology/surg-eye-va-testing-distances-snellen-etdrs-near-charts.webp"
+      },
+      {
+        "view": "Pinhole Test Optical Principle: Blocking Peripheral Aberrated Rays to Differentiate Refractive Error",
+        "src": "/radiology/surg-eye-va-pinhole-optics-refractive-error-test.webp"
+      },
+      {
+        "view": "Below-Chart Visual Acuity Algorithm: Walk Closer -> Finger Count (FC) -> Hand Motion (HM) -> PJ -> PL -> No PL",
+        "src": "/radiology/surg-eye-va-below-chart-algorithm-fc-hm-pj-pl-nlp.webp"
+      },
+      {
+        "view": "Intraocular Pressure (IOP) Reference 6–21 mmHg: Elevated IOP (Glaucoma) vs Low IOP / Hypotony (Ruptured Globe, RD)",
+        "src": "/radiology/surg-eye-iop-normal-6-21-mmhg-glaucoma-vs-hypotony.webp"
+      },
+      {
+        "view": "Schiotz Indentation Tonometry: Mechanism, Corneal Indentation & Contraindication in Open Globe",
+        "src": "/radiology/surg-eye-schiotz-tonometry-indentation-principle-diagram.webp"
+      },
+      {
+        "view": "Direct Ophthalmoscope Parts: Patient Side (Viewing Window, Filter, Aperture) vs Practitioner Side (Diopter Dial)",
+        "src": "/radiology/surg-eye-direct-ophthalmoscope-parts-patient-practitioner.webp"
+      },
+      {
+        "view": "Direct Ophthalmoscope Filters & Patterns: Red-Free (Vessels), Cobalt Blue (Fluorescein Abrasion/Ulcer) & Slit/Grid",
+        "src": "/radiology/surg-eye-direct-ophthalmoscope-redfree-blue-slit-filters.webp"
+      },
+      {
+        "view": "Systematic Fundoscopy Recording: 1. Optic Disc (CDR/Margin) -> 2. Retinal Vessels -> 3. Background -> 4. Macula",
+        "src": "/radiology/surg-eye-fundus-recording-4-landmarks-disc-vessels-macula.webp"
+      },
+      {
+        "view": "Abnormal Fundoscopic Findings to Recognize: Retinal Hemorrhage, AV Nicking (Hypertensive) & Retinopathy",
+        "src": "/radiology/surg-eye-abnormal-fundoscopy-hemorrhage-av-nicking-retinopathy.webp"
+      }
+    ],
+    "findings": [
+      "Always record Visual Acuity one eye at a time (uncorrected -> pinhole -> corrected); if pinhole improves VA, refractive error is present; if below top line, step down systematically: walk closer -> FC -> HM -> PJ -> PL -> NLP.",
+      "Normal IOP is 6–21 mmHg; NEVER perform contact tonometry (Schiotz or Goldmann) if open-globe rupture is suspected — low IOP/hypotony is a red flag for ruptured globe or retinal detachment.",
+      "Use Red-Free (green) light to enhance retinal hemorrhages/vessels and Cobalt Blue light with fluorescein dye to detect corneal abrasions or dendritic ulcers."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Opthalmic Instrument And Procedures.pdf"
+  },
+  {
+    "id": "surg-eye-basic-procedures-hordeolum-corneal-fb-lid-eversion",
+    "ward": "SURG",
+    "modality": "Ophthalmology Minor Office & ER Procedures Visual Atlas",
+    "diagnosis": "Basic Ophthalmic Procedures: External/Internal Hordeolum I&C, Chalazion Clamp & Curette, Corneal & Conjunctival Foreign Body Removal, Fluorescein Abrasion Stain & Upper Lid Eversion",
+    "image": "/radiology/surg-eye-hordeolum-external-vs-internal-chalazion-ic.webp",
+    "images": [
+      {
+        "view": "External vs Internal Hordeolum (Stye) & Chalazion — Indications for Incision & Curettage (I&C)",
+        "src": "/radiology/surg-eye-hordeolum-external-vs-internal-chalazion-ic.webp"
+      },
+      {
+        "view": "Hordeolum / Chalazion I&C Equipment Set: Chalazion Clamp, Curette, Topical Tetracaine & Xylocaine",
+        "src": "/radiology/surg-eye-hordeolum-chalazion-clamp-curette-equipment.webp"
+      },
+      {
+        "view": "Corneal Foreign Body Removal: Superficial Appearance, Equipment & Deeply Embedded / Open Globe Contraindication",
+        "src": "/radiology/surg-eye-corneal-foreign-body-removal-contraindications.webp"
+      },
+      {
+        "view": "Conjunctival Foreign Body Removal: Topical Anesthetic & Moistened Cotton-Tip / 27G Needle Technique",
+        "src": "/radiology/surg-eye-conjunctival-foreign-body-removal-technique.webp"
+      },
+      {
+        "view": "Corneal Abrasion Cobalt-Blue Fluorescein Stain & Pressure Patch Indications (Contraindicated in Ulcer / Open Globe)",
+        "src": "/radiology/surg-eye-corneal-abrasion-fluorescein-stain-pressure-patch.webp"
+      },
+      {
+        "view": "Upper Eyelid Eversion Technique: Inspecting Superior Tarsal Conjunctiva for Hidden Subtarsal Foreign Body",
+        "src": "/radiology/surg-eye-upper-eyelid-eversion-tarsal-conjunctiva-fb.webp"
+      }
+    ],
+    "findings": [
+      "Always rule out open-globe / penetrating eye injury BEFORE attempting upper eyelid eversion, corneal FB removal, or pressure patching.",
+      "Superficial corneal or conjunctival foreign bodies are removed after topical tetracaine using a moistened cotton bud or tangential 27G needle; deeply embedded or central-axis FBs require urgent ophthalmology referral.",
+      "Do NOT pressure-patch infectious corneal ulcers, contact-lens abrasions, or organic/vegetable matter injuries (high Pseudomonas/fungal risk); vertical linear corneal scratches on fluorescein stain strongly suggest a hidden subtarsal FB under the upper lid."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/EYE/Opthalmic Instrument And Procedures.pdf"
+  },
+  {
+    "id": "surg-ent-salivary-gland-anatomy-sialolithiasis-milan-fnab-2026",
+    "ward": "SURG",
+    "modality": "ENT Salivary Gland Anatomy, Sialography, Stone Retrieval & Cytopathology Atlas (2026)",
+    "diagnosis": "Salivary Gland Diseases (2026): Parotid/Stensen & Submandibular/Wharton Anatomy, Acute Suppurative Sialadenitis Drainage, Sialolithiasis Sialogram/Basket Removal & Milan System FNAB",
+    "image": "/radiology/surg-ent-salivary-parotid-gland-stensen-duct-cn7-anatomy.webp",
+    "images": [
+      {
+        "view": "Parotid Gland Anatomy: Stensen Duct Orifice (Opposite Upper 2nd Molar) & Facial Nerve (CN VII) Superficial/Deep Lobes",
+        "src": "/radiology/surg-ent-salivary-parotid-gland-stensen-duct-cn7-anatomy.webp"
+      },
+      {
+        "view": "Submandibular Gland Anatomy: Superficial/Deep Lobes Across Mylohyoid Muscle & Wharton Duct Floor of Mouth",
+        "src": "/radiology/surg-ent-salivary-submandibular-gland-whartons-duct-mylohyoid.webp"
+      },
+      {
+        "view": "Acute Suppurative Sialadenitis Pathogenesis: Dehydration/Stasis -> Ascending Oropharyngeal Bacterial Contamination",
+        "src": "/radiology/surg-ent-salivary-acute-suppurative-sialadenitis-cycle.webp"
+      },
+      {
+        "view": "Parotid Abscess Surgical Drainage: Anterior-Based Blair Flap & Radial Fascial Incisions Parallel to CN VII Branches",
+        "src": "/radiology/surg-ent-salivary-parotid-abscess-surgical-drainage-cn7.webp"
+      },
+      {
+        "view": "Parotid Duct Sialolithiasis: Sialogram Filling Defect, Wire Basket Retrieval & Lithotripsy Fragmentation",
+        "src": "/radiology/surg-ent-sialolithiasis-parotid-sialogram-basket-lithotripsy.webp"
+      },
+      {
+        "view": "Sialolithiasis Comparison: Submandibular (80–90%, 90% Radiopaque, Wharton Duct) vs Parotid (10–20%, 90% Radiolucent)",
+        "src": "/radiology/surg-ent-sialolithiasis-submandibular-vs-parotid-comparison.webp"
+      },
+      {
+        "view": "Submandibular Wharton Duct Calculus Localization & Transoral Ductal Incision Retrieval Diagram",
+        "src": "/radiology/surg-ent-sialolithiasis-submandibular-duct-retrieval-diagram.webp"
+      },
+      {
+        "view": "The Milan System for Reporting Salivary Gland Cytopathology (FNAB): Categories I–VI, Risk of Malignancy & Management",
+        "src": "/radiology/surg-ent-salivary-milan-system-fnab-malignancy-risk-table.webp"
+      }
+    ],
+    "findings": [
+      "80–90% of sialolithiasis occurs in the submandibular gland (Wharton duct — longer, wider, flows upward against gravity, viscous alkaline calcium-rich saliva; 90% radiopaque), whereas parotid stones are 90% radiolucent.",
+      "Acute suppurative sialadenitis (most commonly S. aureus + anaerobes in dehydrated elderly/post-op patients): start aggressive IV hydration, sialogogues, warm compress/massage, and IV Amoxicillin-Clavulanate; drain surgically via radial parotid fascia incisions parallel to CN VII if loculated abscess.",
+      "Salivary gland mass evaluation uses FNAB reported by The Milan System (Categories I–VI: Benign <5% ROM vs SUMP 35% vs Suspicious 60% vs Malignant 90%); facial nerve palsy or skin fixation is a red flag for malignancy."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Salivary med students. 2026 -.pdf"
+  },
+  {
+    "id": "med-psych-sleep-architecture-psg-mallampati-insomnia-narcolepsy-rsbd",
+    "ward": "MED",
+    "modality": "Sleep Medicine Physiology, Polysomnography & Clinical Disorders Visual Atlas",
+    "diagnosis": "Sleep Medicine & Disorders: Two-Process Model, NREM/REM Hypnogram, PSG & Modified Mallampati, Chronic Insomnia 3-3-3 & Hygiene, Narcolepsy Tetrad/MSLT, Circadian DSPS/ASPS & NREM vs RSBD",
+    "image": "/radiology/med-sleep-healthy-architecture-nrem-rem-hypnogram-cycles.webp",
+    "images": [
+      {
+        "view": "Two-Process Model of Sleep Regulation: Process S (Adenosine Homeostatic Drive) & Process C (SCN Circadian Clock)",
+        "src": "/radiology/med-sleep-two-process-model-adenosine-circadian-scn.webp"
+      },
+      {
+        "view": "Healthy Sleep Architecture: 90–120 min Cycles, NREM N1–N3 (Sleep Spindles, K-Complexes, Delta) & REM Sawtooth Waves",
+        "src": "/radiology/med-sleep-healthy-architecture-nrem-rem-hypnogram-cycles.webp"
+      },
+      {
+        "view": "Clinical Investigation: Polysomnography (PSG) Indications & Modified Mallampati Class 1–4 Airway Grading for OSA",
+        "src": "/radiology/med-sleep-polysomnography-psg-indications-modified-mallampati.webp"
+      },
+      {
+        "view": "Chronic Insomnia Disorder 3-3-3 Criteria (>=3 nights/wk for >=3 months + Daytime Impairment) & Medical/Drug Exclusions",
+        "src": "/radiology/med-sleep-insomnia-disorder-3-3-3-diagnostic-criteria.webp"
+      },
+      {
+        "view": "Sleep Hygiene & CBT-I Protocol: DO / IF AWAKE (Stimulus Control >20 min) / AVOID Checklist",
+        "src": "/radiology/med-sleep-hygiene-protocol-do-if-awake-avoid-guide.webp"
+      },
+      {
+        "view": "Narcolepsy (Hypocretin/Orexin Deficiency): Classic Tetrad (EDS, Cataplexy, Sleep Paralysis, Hypnagogic) & MSLT Criteria",
+        "src": "/radiology/med-sleep-narcolepsy-hypocretin-classic-tetrad-mslt-criteria.webp"
+      },
+      {
+        "view": "Circadian Rhythm Sleep-Wake Disorders: Delayed (DSPS — Adolescents) vs Advanced (ASPS — Elderly) Phase & Bright Light",
+        "src": "/radiology/med-sleep-circadian-rhythm-dsps-vs-asps-shift-work-chart.webp"
+      },
+      {
+        "view": "NREM Arousal Disorders (First 1/3 Night, Amnesia, Children) vs REM Sleep Behavior Disorder (Last 1/3, Dream Enactment, α-Synucleinopathy)",
+        "src": "/radiology/med-sleep-nrem-parasomnia-vs-rem-sleep-behavior-disorder-rsbd.webp"
+      },
+      {
+        "view": "5-Step Clinical Approach to Patients with Sleep Complaints, Red Flags & PSG Referral Workflow",
+        "src": "/radiology/med-sleep-5step-clinical-approach-red-flags-workflow.webp"
+      }
+    ],
+    "findings": [
+      "CBT-I and sleep hygiene/stimulus control are first-line for chronic insomnia (>=3 nights/wk x >=3 months); avoid long-term hypnotic/benzodiazepine monotherapy.",
+      "Modified Mallampati Class 3–4 + loud snoring/witnessed apnea warrants Polysomnography (PSG) for OSA; Narcolepsy diagnosis requires MSLT mean sleep latency <=8 min with >=2 SOREMPs.",
+      "Differentiate NREM parasomnias (first third of night, deep slow-wave sleep, poor recall, children) from REM Sleep Behavior Disorder (latter half of night, vivid dream enactment without atonia, strong prodromal marker of Parkinson's/Lewy body dementia; first-line Melatonin 3–12 mg HS)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Sleep Disorder.pdf"
+  },
+  {
+    "id": "med-psych-anxiety-panic-gad-ocd-cstc-circuit-erp",
+    "ward": "MED",
+    "modality": "Psychiatry Anxiety Disorders & OCD Neurocircuitry & Treatment Atlas",
+    "diagnosis": "Anxiety Disorders & OCD: Diagnostic Hierarchy Principle, HPA/Amygdala/CSTC Pathophysiology, Panic Disorder & GAD Pharmacotherapy, DSM-5 Duration Cutoffs, OCD High-Dose SSRIs & ERP Cycle",
+    "image": "/radiology/med-psych-diagnostic-hierarchy-principle-organic-psychosis-anxiety.webp",
+    "images": [
+      {
+        "view": "Psychiatric Diagnostic Hierarchy Principle: Rule Out Organic Medical & Psychotic Disorders Before Primary Anxiety",
+        "src": "/radiology/med-psych-diagnostic-hierarchy-principle-organic-psychosis-anxiety.webp"
+      },
+      {
+        "view": "Pathophysiology of Anxiety Disorders: HPA Axis Dysregulation, Amygdala Fear Circuit, CSTC Worry Circuit & GABA/5-HT/NE",
+        "src": "/radiology/med-psych-anxiety-pathophysiology-hpa-amygdala-cstc-gaba-5ht.webp"
+      },
+      {
+        "view": "Panic Disorder Treatment: SSRIs (Fluoxetine/Sertraline — 4-wk Steady State, >=6 mo Remission), Short-Term BZD & CBT",
+        "src": "/radiology/med-psych-panic-disorder-ssri-benzodiazepine-cbt-treatment.webp"
+      },
+      {
+        "view": "Generalized Anxiety Disorder (GAD) Management: First-Line SSRIs/SNRIs, Short-Term BZD Bridging & CBT",
+        "src": "/radiology/med-psych-gad-generalized-anxiety-ssri-snri-cbt-treatment.webp"
+      },
+      {
+        "view": "DSM-5 Anxiety Disorders Duration Cutoffs Summary: Panic Disorder (>=1 mo) vs Phobia/Social Anxiety/GAD (>=6 mo)",
+        "src": "/radiology/med-psych-anxiety-disorders-dsm5-duration-summary-table.webp"
+      },
+      {
+        "view": "OCD Neurobiology: Overactivation of the Cortico-Striatal-Thalamo-Cortical (CSTC) Circuit (5-HT/Glutamate/DA)",
+        "src": "/radiology/med-psych-ocd-cstc-cortico-striatal-thalamo-cortical-circuit.webp"
+      },
+      {
+        "view": "First-Line OCD Treatments: CBT with ERP, High-Dose SSRIs (Fluoxetine up to 80 mg, Sertraline 200 mg) & Clomipramine ECG",
+        "src": "/radiology/med-psych-ocd-first-line-ssri-high-dose-clomipramine-table.webp"
+      },
+      {
+        "view": "Exposure and Response Prevention (ERP) Mechanism: Breaking the Obsession -> Anxiety -> Compulsion Reinforcement Loop",
+        "src": "/radiology/med-psych-ocd-exposure-response-prevention-erp-cycle.webp"
+      }
+    ],
+    "findings": [
+      "Always apply the Psychiatric Diagnostic Hierarchy: exclude organic causes (hyperthyroidism, arrhythmia, pheochromocytoma, stimulant/withdrawal) and psychotic/mood disorders before diagnosing a primary anxiety disorder.",
+      "DSM-5 duration rules: Panic Disorder requires >=1 month of persistent worry/avoidance after recurrent unexpected panic attacks; Specific Phobia, Social Anxiety Disorder, and GAD require >=6 months.",
+      "OCD requires higher SSRI target doses (e.g., Fluoxetine 20–80 mg/d, Sertraline up to 200 mg/d) and longer maintenance (>=1 year after remission) combined with Exposure and Response Prevention (ERP); Clomipramine requires baseline/follow-up ECG for QTc prolongation."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-[handout] anxiety OCD.pdf"
+  },
+  {
+    "id": "med-psych-mood-mdd-pmdd-bipolar-mse-treatment-phases",
+    "ward": "MED",
+    "modality": "Psychiatry Mood Disorders MSE, Neurobiology & Bipolar Treatment Atlas",
+    "diagnosis": "Mood Disorders (MDD, PMS/PMDD & Bipolar I/II): MSE Mood & Affect Spectrum, Monoamine Symptom Domains (Stahl), TCA Overdose/Receptor Table, Menstrual Cycle PMDD & Bipolar Mood Stabilizers",
+    "image": "/radiology/med-psych-mse-mood-spectrum-depressed-euthymic-euphoric.webp",
+    "images": [
+      {
+        "view": "Mental Status Examination (MSE) Mood Spectrum: Depressed, Dysphoric, Euthymic, Elevated & Euphoric",
+        "src": "/radiology/med-psych-mse-mood-spectrum-depressed-euthymic-euphoric.webp"
+      },
+      {
+        "view": "MSE Affect Assessment: Range/Intensity (Broad, Restricted, Blunt, Flat), Appropriateness & Stability",
+        "src": "/radiology/med-psych-mse-affect-range-intensity-appropriateness-stability.webp"
+      },
+      {
+        "view": "Biological Monoamine Symptom Domains (DA, NE & 5-HT) in Major Depressive Disorder — Stahl's Psychopharmacology",
+        "src": "/radiology/med-psych-mdd-monoamine-da-ne-5ht-symptom-domains-stahl.webp"
+      },
+      {
+        "view": "Tricyclic Antidepressants (Amitriptyline vs Nortriptyline): Dosing, Anticholinergic/Sedation Profile & QRS Overdose Risk",
+        "src": "/radiology/med-psych-tca-amitriptyline-nortriptyline-anticholinergic-overdose.webp"
+      },
+      {
+        "view": "Menstrual Cycle Estrogen/Progesterone Fluctuations & Luteal-Phase Mechanism in PMS vs PMDD",
+        "src": "/radiology/med-psych-menstrual-hormone-estrogen-progesterone-pms-pmdd.webp"
+      },
+      {
+        "view": "Bipolar I Disorder (Manic Episode >=7 d +/- MDE) vs Bipolar II Disorder (Hypomanic >=4 d + MDE, Never Manic)",
+        "src": "/radiology/med-psych-bipolar-1-vs-bipolar-2-mania-hypomania-distinction.webp"
+      },
+      {
+        "view": "Bipolar Mania & Bipolar Depression Level 1–2 Acute and Maintenance Regimens (CANMAT/ISBD)",
+        "src": "/radiology/med-psych-bipolar-mania-depression-level1-2-acute-maintenance.webp"
+      },
+      {
+        "view": "Mood Stabilizer & Antipsychotic Recommended Dosing: Lithium 0.6–1.2 mEq/L, Lamotrigine Slow Titration & Carbamazepine HLA-B*1502",
+        "src": "/radiology/med-psych-bipolar-mood-stabilizer-dosing-lithium-hla-b1502.webp"
+      }
+    ],
+    "findings": [
+      "Distinguish Bipolar I (at least one manic episode >=7 days or requiring hospitalization/psychosis) from Bipolar II (hypomanic episode >=4 days without marked impairment/psychosis PLUS at least one major depressive episode); avoid antidepressant monotherapy in Bipolar I due to manic switch risk.",
+      "Lithium therapeutic serum trough level is 0.6–1.2 mEq/L; Carbamazepine mandates HLA-B*1502 screening in Thai/Asian patients to prevent SJS/TEN; Lamotrigine must start at 25 mg/d and double every 2 weeks to prevent SJS.",
+      "TCA overdose causes life-threatening Na-channel blockade (QRS >100 ms, terminal R in aVR, ventricular arrhythmia) plus severe anticholinergic toxicity — treat cardiotoxicity with IV Sodium Bicarbonate."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/- [handout] mood disorders.pdf (CANMAT/ISBD & Stahl's Psychopharmacology)"
+  },
+  {
+    "id": "med-psych-schizophrenia-dsm5tr-organic-red-flags-time-spectrum",
+    "ward": "MED",
+    "modality": "Psychiatry Schizophrenia Spectrum DSM-5-TR, Organic Workup & Antipsychotic Safety Atlas",
+    "diagnosis": "Schizophrenia Spectrum & Psychotic Disorders: Primary vs Secondary Organic Red Flags, Structural Brain Ventriculomegaly, Longitudinal Course, DSM-5-TR Time Spectrum & EPS/NMS/Clozapine Safety",
+    "image": "/radiology/med-psych-psychotic-disorders-dsm5tr-time-spectrum-duration.webp",
+    "images": [
+      {
+        "view": "Approach to Psychosis: Secondary Organic Psychosis (Medical Emergency) vs Primary Functional Psychosis",
+        "src": "/radiology/med-psych-primary-vs-secondary-organic-psychosis-approach.webp"
+      },
+      {
+        "view": "Red Flags for Secondary Organic Psychosis (Age >40, Visual/Olfactory Hallucinations, Clouded Sensorium) & Workup",
+        "src": "/radiology/med-psych-secondary-psychosis-red-flags-organic-workup.webp"
+      },
+      {
+        "view": "Structural Brain Abnormalities in Schizophrenia: Lateral Ventricle Enlargement & Reduced Cortical Grey Matter",
+        "src": "/radiology/med-psych-schizophrenia-structural-brain-ventricle-enlargement.webp"
+      },
+      {
+        "view": "Natural History & Longitudinal Course of Schizophrenia: Premorbid, Prodromal, Acute Psychotic & Stable Phases",
+        "src": "/radiology/med-psych-schizophrenia-natural-history-prodromal-psychotic-course.webp"
+      },
+      {
+        "view": "DSM-5-TR Time Spectrum of Psychotic Disorders: Brief (<1 mo), Schizophreniform (1–6 mo) & Schizophrenia (>=6 mo)",
+        "src": "/radiology/med-psych-psychotic-disorders-dsm5tr-time-spectrum-duration.webp"
+      },
+      {
+        "view": "Schizoaffective Disorder (>=2 wk Psychosis WITHOUT Mood Symptoms) vs Mood Disorder with Psychotic Features",
+        "src": "/radiology/med-psych-schizoaffective-vs-mood-disorder-with-psychosis.webp"
+      },
+      {
+        "view": "Antipsychotics Comparison: First-Generation Typical (FGA — High EPS/Prolactin) vs Second-Generation Atypical (SGA — Metabolic)",
+        "src": "/radiology/med-psych-antipsychotics-fga-typical-vs-sga-atypical-comparison.webp"
+      },
+      {
+        "view": "Must-Know Antipsychotic Adverse Effects: Acute Dystonia/Akathisia/EPS, Neuroleptic Malignant Syndrome (NMS), Metabolic & Clozapine",
+        "src": "/radiology/med-psych-antipsychotic-adverse-effects-eps-nms-metabolic-clozapine.webp"
+      }
+    ],
+    "findings": [
+      "Always rule out Secondary Organic Psychosis when red flags appear (onset >40 yr, visual/tactile/olfactory hallucinations, fluctuating consciousness/delirium, abnormal vital signs or focal neuro signs) — order CBC, BUN/Cr, LFT, TFT, UDS, and Brain CT/EEG as indicated.",
+      "DSM-5-TR duration cutoffs: Brief Psychotic Disorder (<1 month), Schizophreniform Disorder (1–6 months), Schizophrenia (>=6 months total including >=1 month Criterion A active symptoms); Schizoaffective requires >=2 weeks of delusions/hallucinations in the absence of a major mood episode.",
+      "Recognize Neuroleptic Malignant Syndrome (NMS: lead-pipe rigidity, hyperthermia, autonomic instability, high CK — STOP antipsychotic immediately + supportive cooling/dantrolene/bromocriptine) and monitor ANC/myocarditis on Clozapine."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/-Schizophrenia Spectrum and Other Psychotic Disorders.pdf"
+  },
+  {
+    "id": "ortho-rehab-amputee-klevel-prosthetics-stump-bandaging-2026",
+    "ward": "ORTHO",
+    "modality": "Rehabilitation Medicine Amputee Care, Prosthetics & Stump Bandaging Atlas (2026)",
+    "diagnosis": "Amputee Rehabilitation (2026): Amputation Levels, CMS K-Levels 0–4, SACH & Polycentric Prosthetics, Residual Limb Shaping, BK/AK Contracture Prevention, Phantom Pain & Figure-of-8 Stump Bandaging",
+    "image": "/radiology/ortho-amputee-bk-stump-figure-of-8-elastic-bandaging-steps.webp",
+    "images": [
+      {
+        "view": "Lower-Limb Amputation Levels Anatomy: Transtibial (Below-Knee / BK) as Most Common Level",
+        "src": "/radiology/ortho-amputee-lower-limb-amputation-levels-transtibial-bk.webp"
+      },
+      {
+        "view": "CMS Functional K-Levels (K0–K4) Classification for Prosthetic Ambulation Prescription",
+        "src": "/radiology/ortho-amputee-cms-k-levels-0-4-ambulation-classification.webp"
+      },
+      {
+        "view": "Prosthetic Component Selection by K-Level: SACH Foot (K1–K2), Dynamic Foot (K4), Single-Axis vs Polycentric Knee",
+        "src": "/radiology/ortho-amputee-prosthetic-feet-sach-polycentric-single-axis-knee.webp"
+      },
+      {
+        "view": "Ideal Residual Limb Shaping: Cylindrical Shape for Transtibial (BK), Conical Shape for Transfemoral (AK), Avoid Bulbous",
+        "src": "/radiology/ortho-amputee-ideal-residual-limb-shape-cylindrical-conical.webp"
+      },
+      {
+        "view": "Below-Knee (BK) Amputee Common Contractures (Knee & Hip Flexion) — DO NOT Positioning Errors",
+        "src": "/radiology/ortho-amputee-bk-common-contractures-do-not-positioning.webp"
+      },
+      {
+        "view": "Above-Knee (AK) Amputee Hip Flexion & Abduction Contracture Prevention (Loss of Adductor Insertion)",
+        "src": "/radiology/ortho-amputee-ak-hip-flexion-abduction-contracture-adductor.webp"
+      },
+      {
+        "view": "Phantom Limb Sensation (80–100%, Non-Painful, Fall Precaution) vs Phantom Limb Pain (Desensitization/TENS/Meds)",
+        "src": "/radiology/ortho-amputee-phantom-limb-sensation-vs-phantom-limb-pain.webp"
+      },
+      {
+        "view": "Below-Knee (BK) Stump Figure-of-8 Elastic Bandaging (4-Inch Bandage) Step-by-Step Practical Guide",
+        "src": "/radiology/ortho-amputee-bk-stump-figure-of-8-elastic-bandaging-steps.webp"
+      }
+    ],
+    "findings": [
+      "Prevent contractures immediately post-op: BK amputees develop knee & hip flexion contractures (never place pillow under knee or hang stump off bed); AK amputees develop hip flexion & abduction contractures (lie prone 10–15 min several times/day; never place pillow between thighs).",
+      "Proper figure-of-8 elastic stump bandaging (tighter distally, looser proximally, re-wrapped every 4–6 h) prevents distal edema/verrucous hyperplasia and shapes a cylindrical BK or conical AK stump for prosthetic fitting.",
+      "Match prosthetic components to CMS K-Level (K1–K2 household/limited ambulator -> SACH foot & stable knee; K3–K4 community/active ambulator -> energy-storing foot & polycentric/microprocessor knee) and protect the contralateral diabetic sound limb."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Rehabilitation in amputee 2026.pdf"
+  },
+  {
+    "id": "ortho-rehab-shoulder-rotator-cuff-impingement-mps-trigger-points",
+    "ward": "ORTHO",
+    "modality": "Musculoskeletal Rehab Shoulder Anatomy, Special Tests, Bigliani X-Ray & MPS Trigger Points Atlas",
+    "diagnosis": "Shoulder Pain & Myofascial Trigger Points: Joint Complex & Rotator Cuff Anatomy, Special Tests Summary, Painful Arc 60°–120°, MPS Referred Pain Maps & Bigliani Acromion / AHD <5 mm",
+    "image": "/radiology/ortho-shoulder-rotator-cuff-muscles-anterior-posterior-anatomy.webp",
+    "images": [
+      {
+        "view": "Shoulder Joint Complex Anatomy: 3 Synovial Joints (SC, AC, GH) & 2 Movement Interfaces (Scapulothoracic, Subacromial)",
+        "src": "/radiology/ortho-shoulder-joint-complex-anatomy-sc-ac-gh-scapulothoracic.webp"
+      },
+      {
+        "view": "Rotator Cuff Anterior & Posterior Muscle Anatomy: Subscapularis, Supraspinatus, Infraspinatus & Teres Minor",
+        "src": "/radiology/ortho-shoulder-rotator-cuff-muscles-anterior-posterior-anatomy.webp"
+      },
+      {
+        "view": "Shoulder Special Tests Quick Reference: Impingement (Neer/Hawkins), Biceps (Speed/Yergason), Cuff (Drop Arm), Instability & AC",
+        "src": "/radiology/ortho-shoulder-special-tests-summary-impingement-cuff-instability.webp"
+      },
+      {
+        "view": "Subacromial Painful Arc Sign (Pain Between 60°–120° Abduction — Sens 74%, Spec 81%)",
+        "src": "/radiology/ortho-shoulder-painful-arc-sign-60-120-degrees-diagram.webp"
+      },
+      {
+        "view": "Myofascial Pain Syndrome (MPS) Referred Pain Maps: Upper Thoracic — Scalene, Levator Scapulae, Trapezius & Supraspinatus",
+        "src": "/radiology/ortho-mps-upper-thoracic-scalene-levator-trapezius-trigger-points.webp"
+      },
+      {
+        "view": "Myofascial Pain Syndrome (MPS) Referred Pain Maps: Anterior Shoulder — Supraspinatus, Deltoid, Pectoralis & Scalene",
+        "src": "/radiology/ortho-mps-anterior-shoulder-deltoid-pectoralis-trigger-points.webp"
+      },
+      {
+        "view": "Rotator Cuff Tear X-Ray Findings: Acromiohumeral Distance (AHD) <5 mm, Subacromial Sclerosis & MRI Confirmation",
+        "src": "/radiology/ortho-shoulder-rotator-cuff-ahd-less-5mm-bigliani-acromion.webp"
+      },
+      {
+        "view": "Subacromial Impingement Syndrome: Bigliani Acromial Morphology (Type I Flat, II Curved, III Hooked) & Bursal Irritation",
+        "src": "/radiology/ortho-shoulder-impingement-syndrome-bigliani-type-i-iii-acromion.webp"
+      }
+    ],
+    "findings": [
+      "Painful arc between 60°–120° abduction with positive Neer and Hawkins-Kennedy tests indicates subacromial outlet impingement (strongly associated with Bigliani Type III hooked acromion).",
+      "On shoulder plain X-ray, an acromiohumeral distance (AHD) <5 mm with undersurface acromial sclerosis indicates full-thickness rotator cuff tear / superior humeral head migration; MRI is gold standard.",
+      "Always distinguish periarticular rotator cuff disease from Myofascial Pain Syndrome (palpable taut band + exquisite trigger-point nodule reproducing characteristic referred pain pattern)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Rehabilitation in musculoskeletal pain.pdf"
+  },
+  {
+    "id": "ortho-rehab-lbp-triage-faber-sciatica-dermatomes-claudication",
+    "ward": "ORTHO",
+    "modality": "Musculoskeletal Rehab Low Back Pain Triage, Radiculopathy & Ergonomics Atlas",
+    "diagnosis": "Low Back Pain Clinical Triage & Radiculopathy: FABER/Patrick Test, Cauda Equina Algorithm, Red Flags, L4–S1 Dermatomes/Myotomes/Reflexes, Vascular vs Neurogenic Claudication & Nachemson Disc Load",
+    "image": "/radiology/ortho-lbp-sciatica-l4-l5-s1-dermatome-disc-herniation-diagram.webp",
+    "images": [
+      {
+        "view": "FABER (Patrick) Test: Groin Pain (Hip Joint Pathology) vs Posterior Sacroiliac Pain (SI Joint Dysfunction)",
+        "src": "/radiology/ortho-lbp-faber-patrick-test-hip-vs-sacroiliac-pain-diagram.webp"
+      },
+      {
+        "view": "Diagnostic Triage of Low Back Pain: Emergency Cauda Equina Referral vs Serious Pathology vs Nerve Root vs Simple Backache",
+        "src": "/radiology/ortho-lbp-diagnostic-triage-cauda-equina-nerve-root-algorithm.webp"
+      },
+      {
+        "view": "Low Back Pain Red Flags Checklist: Malignancy (Age <18/>55, Night Pain, Weight Loss) & Fracture (Trauma, Steroids)",
+        "src": "/radiology/ortho-lbp-red-flags-malignancy-fracture-checklist.webp"
+      },
+      {
+        "view": "Sciatica Pain Distribution: L4, L5 & S1 Dermatomes and Posterolateral vs Far-Lateral Lumbar Disc Herniation",
+        "src": "/radiology/ortho-lbp-sciatica-l4-l5-s1-dermatome-disc-herniation-diagram.webp"
+      },
+      {
+        "view": "L4, L5 & S1 Lumbar Nerve Root Compromise: Motor Myotome, Screening Gait (Heel/Toe Walk) & Reflex Table",
+        "src": "/radiology/ortho-lbp-lumbar-nerve-root-l4-l5-s1-myotome-reflex-table.webp"
+      },
+      {
+        "view": "Vascular vs Neurogenic Claudication Comparison Table: Standing, Uphill/Downhill Walking, Bicycling & Peripheral Pulses",
+        "src": "/radiology/ortho-lbp-vascular-vs-neurogenic-claudication-comparison-table.webp"
+      },
+      {
+        "view": "Nachemson L3 Intradiscal Pressure Graph: Relative Disc Load in Supine (25%), Standing (100%), Sitting (140%) & Forward Slump (275%)",
+        "src": "/radiology/ortho-lbp-nachemson-intradiscal-pressure-posture-load-graph.webp"
+      },
+      {
+        "view": "Back School Spine Ergonomics: Correct vs Incorrect Standing, Sitting & Sleeping Postures",
+        "src": "/radiology/ortho-lbp-spine-ergonomics-correct-standing-sitting-sleeping.webp"
+      }
+    ],
+    "findings": [
+      "Triage every LBP patient first for Cauda Equina Syndrome (saddle anesthesia, urinary retention/incontinence, loss of anal tone, progressive bilateral weakness -> emergency spinal surgery) and malignancy/fracture/infection red flags.",
+      "Lumbar nerve root localization: L4 = quadriceps weakness + diminished patellar reflex (squat & rise); L5 = great toe/ankle dorsiflexion weakness (unable to heel walk, no reliable reflex); S1 = plantar flexion weakness + diminished Achilles reflex (unable to toe walk).",
+      "Neurogenic claudication (lumbar spinal stenosis) worsens with standing/walking downhill and is relieved by flexion/bicycling with normal pulses, whereas vascular claudication worsens uphill/bicycling, improves merely by standing still, and has diminished pulses."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Rehabilitation in musculoskeletal pain.pdf (Waddell & Nachemson)"
+  },
+  {
+    "id": "ortho-rehab-foot-ankle-dm-monofilament-anterior-drawer-plantar-fasciitis",
+    "ward": "ORTHO",
+    "modality": "Foot & Ankle Biomechanics, Diabetic Foot Screening & Plantar Fasciitis Atlas",
+    "diagnosis": "Foot & Ankle Clinical Assessment: Hindfoot/Midfoot/Forefoot Bones, Chopart/Lisfranc Joints, Lateral/Medial Ligaments, DM 10g Monofilament Screening, ATFL Anterior Drawer & Plantar Fasciitis",
+    "image": "/radiology/ortho-dm-foot-semmes-weinstein-10g-monofilament-screening-points.webp",
+    "images": [
+      {
+        "view": "Bones of the Foot: Hindfoot (Talus, Calcaneus), Midfoot (Navicular, Cuboid, Cuneiforms) & Forefoot Anatomy",
+        "src": "/radiology/ortho-foot-bones-hindfoot-midfoot-forefoot-anatomy.webp"
+      },
+      {
+        "view": "Joints of the Foot: Subtalar, Midtarsal (Chopart), Tarsometatarsal (Lisfranc), MTP & IP Joint Planes",
+        "src": "/radiology/ortho-foot-joints-subtalar-chopart-lisfranc-mtp-anatomy.webp"
+      },
+      {
+        "view": "Lateral Ankle Ligaments Anatomy: ATFL (Most Commonly Torn in Inversion Sprain), CFL & PTFL",
+        "src": "/radiology/ortho-ankle-lateral-ligaments-atfl-cfl-ptfl-anatomy.webp"
+      },
+      {
+        "view": "Medial Ankle Ligaments Anatomy: Deltoid Ligament Complex & Plantar Calcaneonavicular (Spring) Ligament",
+        "src": "/radiology/ortho-ankle-medial-deltoid-spring-ligament-anatomy.webp"
+      },
+      {
+        "view": "Diabetic Foot Screening: Semmes-Weinstein 10g Monofilament Protective Sensation Plantar Testing Sites",
+        "src": "/radiology/ortho-dm-foot-semmes-weinstein-10g-monofilament-screening-points.webp"
+      },
+      {
+        "view": "10g Monofilament Technique: Perpendicular Application with 1–1.5s C-Curve Buckle, Avoid Callus/Ulcer, 2 Real + 1 Sham",
+        "src": "/radiology/ortho-dm-foot-monofilament-c-curve-perpendicular-technique.webp"
+      },
+      {
+        "view": "Ankle Anterior Drawer Test for ATFL Integrity: Normal <4 mm Translation vs >8 mm (At Least ATFL Tear)",
+        "src": "/radiology/ortho-ankle-anterior-drawer-test-atfl-tear-8mm-cutoff.webp"
+      },
+      {
+        "view": "Plantar Fasciitis Pathophysiology: Repetitive Traction Microtear at Anteromedial Calcaneal Tubercle Insertion",
+        "src": "/radiology/ortho-foot-plantar-fasciitis-microtear-calcaneal-insertion-diagram.webp"
+      }
+    ],
+    "findings": [
+      "Diabetic foot loss of protective sensation (LOPS) screening with Semmes-Weinstein 10g monofilament: test perpendicular to intact skin (never over callus/ulcer/scar) until the filament buckles into a C-curve for 1–1.5 s (2 real + 1 sham per site; <=1/3 correct on repeat = loss of protective sensation).",
+      "Lateral ankle sprain primarily injures the ATFL first (Anterior Drawer >8 mm indicates ATFL tear), followed by CFL (Talar Tilt test).",
+      "Plantar fasciitis presents with sharp 'first-step morning pain' and pinpoint tenderness over the anteromedial calcaneal tuberosity; first-line treatment is stretching, heel cup/arch support, and PEACE & LOVE load management."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Rehab/Rehabilitation in musculoskeletal pain.pdf"
+  },
+  {
+    "id": "med-graves-disease-thyroid-doppler-tc99m-methimazole-thai-2025",
+    "ward": "MED",
+    "modality": "Endocrinology Thyroid Doppler US, Tc-99m Scintigraphy & Thai Endocrine Society 2025 Graves' Management Atlas",
+    "diagnosis": "Adult Graves' Disease OPD Management (Thai Endocrine Society 2025): Thyroid Doppler 'Inferno', Tc-99m Diffuse Uptake Scan, ATD vs RAI vs Surgery, Methimazole Dosing by FT4 & TRAb Stop Criteria",
+    "image": "/radiology/med-graves-thyroid-ultrasound-doppler-inferno-vascularity.webp",
+    "images": [
+      {
+        "view": "Thyroid Ultrasound with Color Doppler: Diffuse Heterogeneous Hypoechoic Enlargement & Marked Hypervascularity ('Thyroid Inferno')",
+        "src": "/radiology/med-graves-thyroid-ultrasound-doppler-inferno-vascularity.webp"
+      },
+      {
+        "view": "Tc-99m Pertechnetate Thyroid Scintigraphy: Enlarged Gland with Diffuse Homogeneous High Trapping & Suppressed Background",
+        "src": "/radiology/med-graves-tc99m-pertechnetate-diffuse-uptake-scan.webp"
+      },
+      {
+        "view": "Definitive Therapy Selection (Thai Endocrine Society 2025): Antithyroid Drug (ATD) vs Radioactive Iodine (I-131) vs Thyroidectomy",
+        "src": "/radiology/med-graves-atd-vs-rai-vs-surgery-selection-criteria.webp"
+      },
+      {
+        "view": "Methimazole (MMI) Starting Dose Stratified by Baseline FT4 Level (1–1.5x -> 5–10 mg, 1.5–2x -> 10–20 mg, 2–3x ULN -> 30–40 mg/d)",
+        "src": "/radiology/med-graves-methimazole-starting-dose-by-ft4-level.webp"
+      },
+      {
+        "view": "Pre-ATD Baseline Labs & Safety Counselling: Do Not Start if ANC <500/mm³ or Transaminases >5x ULN; Warn on Fever/Sore Throat & Jaundice",
+        "src": "/radiology/med-graves-atd-baseline-labs-agranulocytosis-hepatotoxicity.webp"
+      },
+      {
+        "view": "Thai Endocrine Society 2025 TFT Monitoring Schedule: FT4/FT3 at 4–6 wk -> q4–8 wk -> Add TSH Once Euthyroid -> Post-Stop Surveillance",
+        "src": "/radiology/med-graves-thai-2025-monitoring-schedule-tft.webp"
+      },
+      {
+        "view": "Long-Term Remission Plan (12–18 mo): Check TRAb + TFT — Stop MMI if TRAb Negative vs Continue/Definitive Therapy if TRAb Positive",
+        "src": "/radiology/med-graves-long-term-stop-methimazole-trab-criteria.webp"
+      }
+    ],
+    "findings": [
+      "Color Doppler thyroid US showing diffuse heterogeneous hypoechoic enlargement with markedly increased intraparenchymal vascularity ('thyroid inferno') and Tc-99m pertechnetate diffuse high trapping confirm Graves' disease.",
+      "Methimazole (MMI) is first-line ATD (except 1st-trimester pregnancy -> PTU): stratify starting dose by baseline FT4 (1–1.5x ULN: 5–10 mg/d; 1.5–2x: 10–20 mg/d; 2–3x: 30–40 mg/d); DO NOT start ATD if baseline ANC <500/mm³ or LFT >5x ULN, and counsel urgently to check same-day CBC if fever/sore throat develops.",
+      "Per Thai Endocrine Society 2025: check FT4/FT3 at 4–6 wk (TSH remains suppressed for months), add TSH once euthyroid, and check TRAb at 12–18 months before stopping MMI; after stopping, monitor TFT at 1–3 mo then q3 mo for 1 yr, then annually."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER-Ambu-Fammed/AMBU/Grave Disease.pdf (Thai Endocrine Society 2025 & ATA Guidelines)"
   }
 ]

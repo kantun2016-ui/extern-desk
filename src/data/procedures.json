@@ -531,6 +531,16 @@
     ],
     "review_highlights": [
       "เกณฑ์การให้ 20% Albumin ในผู้ใหญ่ (มักให้เมื่อ LVP >4–5 L) กับเด็ก (50–100 mL/kg -> 1 g/kg) แตกต่างกัน — ยืนยันสูตรกับทีม Med/Ped ก่อนสั่ง"
+    ],
+    "figures": [
+      {
+        "src": "/procedures/paracentesis-ascites-diuretic-albumin-overview.webp",
+        "caption": "ภาพรวมการประเมินและจัดการภาวะท้องมาน (Ascites): การจำกัดเกลือ ยาขับปัสสาวะ (Spironolactone 50–400 mg/วัน ± Furosemide 20–160 mg/วัน), ข้อบ่งชี้การเจาะระบายน้ำในช่องท้อง (Paracentesis) และการให้ 20% Albumin เพื่อป้องกัน Post-paracentesis circulatory dysfunction (Source: MDCU Y4 Surgery — Liver & Portal Hypertension)"
+      },
+      {
+        "src": "/procedures/paracentesis-llq-landmark-positioning-diagram.webp",
+        "caption": "ตำแหน่งเจาะและท่าผู้ป่วยสำหรับ Abdominal Paracentesis (LLQ Landmark): จัดท่านอนหงาย (Supine) หรือตะแคงซ้ายเล็กน้อย เจาะบริเวณ Left Lower Quadrant (1/3 นอกของเส้นเชื่อมสะดือ–ASIS หรือห่าง 4–5 ซม. medial & cephalad ต่อ ASIS) เพื่อหลีกเลี่ยง Rectus sheath, Inferior epigastric artery และตับ/Cecum (Source: MDCU Y4 Surgery — Liver & Portal Hypertension)"
+      }
     ]
   },
   {

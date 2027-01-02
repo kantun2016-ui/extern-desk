@@ -13065,5 +13065,479 @@
       "Lower-limb prosthesis anatomy: Transtibial (below-knee) consists of Socket + Shank + Foot-Ankle assembly; Transfemoral (above-knee) adds a mechanical/microprocessor Knee Unit (higher energy expenditure for ambulation)."
     ],
     "source_note": "GoodNotes/MDCU/Y5/Rehab/Orthosis and prosthesis for medical students.pdf (p.13, 15–16, 19, 24, 28)"
+  },
+  {
+    "id": "med-snakebite-thai-cpg-2568-antivenom-20wbct-algorithms",
+    "ward": "MED",
+    "modality": "Thai MOPH Snakebite CPG 2568 Clinical Identification, 20WBCT & Antivenom Protocol Atlas",
+    "diagnosis": "Venomous Snakebite (Thai CPG 2568): Hematotoxic vs Neurotoxic Identification, 20WBCT, Antivenom Vial Dosing & Unknown Snake Flowcharts",
+    "image": "/radiology/med-snakebite-thai-cpg-2568-antivenom-vial-dosing-table.webp",
+    "images": [
+      {
+        "view": "Thai MOPH Snakebite CPG 2568 — Monovalent & Polyvalent Antivenom Vial Dosing Table (Same Dose in Children & Adults)",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-antivenom-vial-dosing-table.webp"
+      },
+      {
+        "view": "20-Minute Whole Blood Clotting Test (20WBCT) — Visual Clot vs Unclotted Interpretation Criteria",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-20wbct-clot-vs-noclot.webp"
+      },
+      {
+        "view": "Hematotoxic Snakebite Management Flowchart — 20WBCT / VCT / INR >1.2 / Platelets <50,000 & Repeat Antivenom q6h",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-hematotoxic-flowchart.webp"
+      },
+      {
+        "view": "Neurotoxic Snakebite Management Flowchart — Ptosis / Ophthalmoplegia / Bulbar Palsy & Early Intubation",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-neurotoxic-flowchart.webp"
+      },
+      {
+        "view": "Unknown Venomous Snakebite Algorithm — Syndromic Triage & Polyvalent Antivenom Indications",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-unknown-snake-flowchart.webp"
+      },
+      {
+        "view": "Malayan Pit Viper (งูกะปะ) & Green Pit Viper (งูเขียวหางไหม้) Identification & Local/Systemic Envenoming",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-malayan-green-pit-viper-id.webp"
+      },
+      {
+        "view": "Banded/Malayan Krait (งูสามเหลี่ยม/งูทับสมิงคลา) & Russell's Viper (งูแมวเซา) Identification & Renal/Neuro Complications",
+        "src": "/radiology/med-snakebite-thai-cpg-2568-krait-russells-viper-id.webp"
+      }
+    ],
+    "findings": [
+      "Antivenom vial dosing (Thai MOPH CPG 2568 / QSMI): Children receive the EXACT SAME vial dose as adults — Hematotoxic (Malayan Pit Viper, Green Pit Viper, Russell's Viper, Hemato-Polyvalent) = 3–5 vials/dose IV over 30–60 min; Neurotoxic (Cobra, King Cobra, Banded Krait, Neuro-Polyvalent) = 10 vials/dose (Malayan Krait = 5–10 vials).",
+      "20-Minute Whole Blood Clotting Test (20WBCT): Draw 2 mL venous blood into a clean dry GLASS tube (no anticoagulant), leave undisturbed 20 min, tilt once gently — liquid unclotted blood = systemic coagulopathy (indication for hematotoxic antivenom; recheck q6h).",
+      "Hematotoxic antivenom indications: Systemic spontaneous bleeding, 20WBCT unclotted, VCT >20 min, INR >1.2, or platelets <50,000/mm³; repeat antivenom q6h if coagulopathy persists and observe ≥24–72 h.",
+      "Neurotoxic antivenom indications: Earliest sign of neuromuscular paralysis (bilateral ptosis, ophthalmoplegia, diplopia, dysphagia, weak neck flexion, declining peak flow/FVC) — secure airway early and administer 10 vials immediately.",
+      "Russell's viper (งูแมวเซา) uniquely causes combined coagulopathy, AKI/ATN, rhabdomyolysis, and capillary leak/pituitary necrosis; Malayan krait (งูทับสมิงคลา) often causes painless nocturnal bites with minimal local swelling but rapid respiratory paralysis.",
+      "Avoid tourniquets, wound incision/suction, or empiric fasciotomy; prepare IM epinephrine 0.5 mg (0.01 mg/kg in children) at bedside for antivenom anaphylaxis."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/CPG งูกัด 2568 (Thai MOPH Clinical Practice Guideline for Venomous Snakebite 2025, p.24–25, 44, 46–48, 61)"
+  },
+  {
+    "id": "med-drowning-aha-aap-chain-of-survival-cpr-first-algorithm",
+    "ward": "MED",
+    "modality": "AHA / AAP Drowning Resuscitation & Submersion Injury Reference Atlas",
+    "diagnosis": "Drowning & Submersion Injury (AHA/AAP): 5-Ring Chain of Survival, CPR-First (A-B-C) vs AED-First & Hypoxemia Resuscitation",
+    "image": "/radiology/med-drowning-chain-of-survival-five-rings.webp",
+    "images": [
+      {
+        "view": "Drowning Chain of Survival — Five Interlocking Rings (Prevention, Recognize Distress, Flotation, Safe Removal, Medical Care)",
+        "src": "/radiology/med-drowning-chain-of-survival-five-rings.webp"
+      },
+      {
+        "view": "AHA Top Take-Home Messages — In-Water Rescue Breathing, Severe Hypoxemia Oxygenation & A-B-C vs C-A-B CPR",
+        "src": "/radiology/med-drowning-top-take-home-messages-abc-hypoxemia.webp"
+      },
+      {
+        "view": "CPR with Rescue Breaths (Ventilation + Compressions) vs Compression-Only CPR in Drowning Cardiac Arrest",
+        "src": "/radiology/med-drowning-cpr-rescue-breaths-cardiac-arrest-table.webp"
+      },
+      {
+        "view": "AHA Recommendations — CPR-First with Rescue Breathing vs AED-First & Public-Access Defibrillation Timing",
+        "src": "/radiology/med-drowning-cpr-first-vs-aed-first-aha-recommendations.webp"
+      }
+    ],
+    "findings": [
+      "Drowning Chain of Survival consists of 5 rings: (1) Prevent drowning, (2) Recognize distress & ask for help, (3) Provide flotation to prevent submersion, (4) Remove from water only if safe, (5) Provide care/CPR as needed.",
+      "Cardiac arrest following drowning is primarily driven by severe HYPOXEMIA (not primary arrhythmia): immediate oxygenation and rescue breathing are critical, and trained rescuers should provide CPR WITH rescue breaths (A-B-C or C-A-B) rather than compression-only CPR.",
+      "CPR-First before AED: Initiate high-quality CPR with rescue breaths immediately upon removal from water; dry the chest and apply AED as soon as available without delaying initial ventilations/compressions.",
+      "Routine cervical spine immobilization is NOT recommended unless trauma mechanism (diving, watercraft crash, fall from height) is suspected; Heimlich maneuver / abdominal thrusts to expel water are harmful and contraindicated.",
+      "Asymptomatic patients with normal SpO₂ and clear lungs should still be observed 4–8 hours in the ED for delayed non-cardiogenic pulmonary edema/ARDS; symptomatic hypoxemic patients require high-flow O₂ or noninvasive/invasive PEEP ventilation."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/Drowning AHA-AAP Focused Update (p.5, 11–12, 16)"
+  },
+  {
+    "id": "med-electrical-injury-voltage-parkland-myoglobinuria-disposition",
+    "ward": "MED",
+    "modality": "Emergency Medicine Electrical & Lightning Injury Management Atlas",
+    "diagnosis": "Electrical & Lightning Injury: AC vs DC Current Effects (mA), Posterior Shoulder Dislocation X-ray, Parkland Formula, Myoglobinuria & Disposition",
+    "image": "/radiology/med-electrical-injury-low-vs-high-voltage-disposition.webp",
+    "images": [
+      {
+        "view": "Low-Voltage (<1,000 V) vs High-Voltage (≥1,000 V) Electrical Injury Admission & ECG Monitoring Disposition",
+        "src": "/radiology/med-electrical-injury-low-vs-high-voltage-disposition.webp"
+      },
+      {
+        "view": "AC (Tetany / 'Let-Go' Lock-On, Higher VF Risk) vs DC (Single Throw / Asystole) Current Pathophysiology",
+        "src": "/radiology/med-electrical-injury-ac-vs-dc-current-diagram.webp"
+      },
+      {
+        "view": "Physiologic Effects of 60-Hz Alternating Current by Amperage (1 mA Perception -> 10–20 mA Let-Go -> 60–100 mA VF)",
+        "src": "/radiology/med-electrical-injury-effects-of-current-ma-table.webp"
+      },
+      {
+        "view": "Electrical Injury-Induced Posterior Shoulder Dislocation X-ray (Lightbulb Sign from Intense Tetanic Contraction)",
+        "src": "/radiology/med-electrical-injury-posterior-shoulder-dislocation-xray.webp"
+      },
+      {
+        "view": "Parkland Burn Formula (4 mL/kg/%TBSA) & Rule of 9s — Pitfall of Underestimating Deep Thermal Muscle Injury",
+        "src": "/radiology/med-electrical-injury-parkland-formula-rule-of-9s.webp"
+      },
+      {
+        "view": "Rhabdomyolysis & Myoglobinuria Management — Target Urine Output 1–1.5 mL/kg/h (or 100 mL/h) & Compartment Vigilance",
+        "src": "/radiology/med-electrical-injury-myoglobinuria-rhabdomyolysis-uop.webp"
+      }
+    ],
+    "findings": [
+      "High-voltage threshold is ≥1,000 V (causes deep thermal myonecrosis, compartment syndrome, rhabdomyolysis, and occult internal injury far exceeding cutaneous burns); low-voltage (<1,000 V) household AC (220 V in Thailand) still carries VF risk via tetanic 'let-go' lock-on.",
+      "60-Hz AC amperage thresholds: 1–5 mA = perception/tingling; 10–20 mA = muscular tetany ('let-go' threshold); 20–50 mA = respiratory muscle paralysis; 60–100 mA = ventricular fibrillation (VF); >1,000 mA = sustained myocardial contraction & severe burns.",
+      "Violent tetanic muscle contraction from electrical shock or lightning can cause posterior shoulder dislocation (internal rotation 'lightbulb sign' on AP X-ray) and vertebral compression fractures.",
+      "Fluid resuscitation: Surface TBSA underestimates deep electrical injury — titrate isotonic crystalloid to high urine output target (1–1.5 mL/kg/h or 100 mL/h in adults; 1.5–2 mL/kg/h in children) if pigmenturia/myoglobinuria or elevated CK is present.",
+      "Admission & cardiac telemetry indications: High-voltage exposure (≥1,000 V), lightning strike, loss of consciousness, abnormal initial 12-lead ECG/arrhythmia, chest pain, pregnancy, significant cutaneous/deep burns, or elevated CK/troponin.",
+      "Asymptomatic low-voltage (<1,000 V) exposures with normal physical exam and normal initial 12-lead ECG (no LOC, no wet-skin/transthoracic pathway, no burns) can generally be safely discharged without prolonged telemetry."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/-Electrical injury.pdf (p.6–7, 12, 21–23)"
+  },
+  {
+    "id": "med-poisoning-paracetamol-rumack-matthew-2bag-nac-tca-ekg",
+    "ward": "MED",
+    "modality": "Clinical Toxicology Nomogram, Antidote & Toxidrome EKG Atlas",
+    "diagnosis": "Acute Poisoning (Paracetamol & TCA Overdose): Rumack-Matthew Nomogram, 4 Clinical Stages, 2-Bag IV NAC & TCA 12-Lead EKG (aVR R >3 mm / QRS >100 ms)",
+    "image": "/radiology/med-poisoning-paracetamol-rumack-matthew-nomogram.webp",
+    "images": [
+      {
+        "view": "Rumack-Matthew Nomogram — Single Acute Paracetamol Ingestion Treatment Line (150 mcg/mL at 4 h -> 37.5 mcg/mL at 12 h)",
+        "src": "/radiology/med-poisoning-paracetamol-rumack-matthew-nomogram.webp"
+      },
+      {
+        "view": "Paracetamol Overdose 4 Clinical Stages (Goldfrank) — Stage I (0–24 h) to Stage III Fulminant Hepatic Failure (AST/ALT >10,000)",
+        "src": "/radiology/med-poisoning-paracetamol-four-clinical-stages-goldfrank.webp"
+      },
+      {
+        "view": "IV N-Acetylcysteine (NAC) Regimens — Traditional 3-Bag (150/50/100 mg/kg) vs Modern 2-Bag (200 mg/kg over 4 h + 100 mg/kg over 16 h)",
+        "src": "/radiology/med-poisoning-paracetamol-iv-nac-3bag-vs-2bag-regimen.webp"
+      },
+      {
+        "view": "TCA Overdose 12-Lead EKG — Sinus Tachycardia, Wide QRS >100 ms, Right Axis Deviation & Terminal R Wave in aVR >3 mm",
+        "src": "/radiology/med-poisoning-tca-overdose-12lead-ekg-avr-r-wave.webp"
+      },
+      {
+        "view": "Sodium-Channel Blocker (TCA) EKG Prognostic Cutoffs — QRS >100 ms (Seizure Risk) & QRS >160 ms (Ventricular Arrhythmia)",
+        "src": "/radiology/med-poisoning-tca-sodium-channel-blocker-qrs-cutoffs.webp"
+      },
+      {
+        "view": "TCA Overdose Serum Alkalinization Protocol — IV Sodium Bicarbonate (NaHCO₃) 1–2 mEq/kg Bolus -> Target pH 7.45–7.55",
+        "src": "/radiology/med-poisoning-tca-nahco3-serum-alkalinization-protocol.webp"
+      }
+    ],
+    "findings": [
+      "Rumack-Matthew Nomogram applies ONLY to single acute immediate-release paracetamol ingestions with known time of ingestion: draw serum acetaminophen level at ≥4 hours post-ingestion; treatment line starts at 150 mcg/mL at 4 h (75 mcg/mL at 8 h, 37.5 mcg/mL at 12 h).",
+      "Paracetamol toxicity 4 stages (Goldfrank): Stage I (0–24 h: GI upset, normal LFT); Stage II (24–72 h: RUQ pain, AST/ALT >1,000 IU/L, INR rising); Stage III (72–96 h: fulminant hepatic failure, AST/ALT >10,000, coagulopathy, lactic acidosis, encephalopathy, peak mortality day 3–5); Stage IV (recovery by day 7–14).",
+      "IV N-Acetylcysteine (NAC) 2-Bag regimen (200 mg/kg over 4 h followed by 100 mg/kg over 16 h = total 300 mg/kg in 20 h) achieves identical efficacy to the classic 3-bag regimen with significantly fewer anaphylactoid reactions and medication errors; greatest hepatoprotection when started within 8 h.",
+      "Tricyclic antidepressant (TCA) cardiac sodium-channel blockade EKG triad: (1) QRS duration >100 ms (predicts seizures; >160 ms predicts VT/VF), (2) Terminal R wave in lead aVR >3 mm (or R/S ratio >0.7), (3) Rightward terminal 40-ms QRS axis deviation (130°–270°) plus sinus tachycardia.",
+      "Immediate TCA antidote for QRS >100 ms, ventricular arrhythmia, or hypotension: IV 7.5% or 8.4% NaHCO₃ 1–2 mEq/kg rapid IV push (repeat q3–5 min until QRS narrows), followed by continuous infusion targeting arterial pH 7.45–7.55 (avoid Class IA/IC antiarrhythmics and flumazenil)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ER/Topic/Common poisoning in Thailand.pdf (p.10, 17, 21, 55, 58, 66)"
+  },
+  {
+    "id": "med-alcohol-withdrawal-ciwa-diazepam-dts-wernicke-protocol",
+    "ward": "MED",
+    "modality": "Alcohol Intoxication, Withdrawal (AWS/DTs) & Wernicke Encephalopathy Atlas",
+    "diagnosis": "Alcohol Withdrawal Syndrome & Delirium Tremens (AWS/DTs): BAC Neurologic Effects, GABA/NMDA Timeline, AWS/CIWA-Ar Diazepam Regimens & Thiamine Before Glucose",
+    "image": "/radiology/med-alcohol-withdrawal-timeline-seizure-delirium-tremens.webp",
+    "images": [
+      {
+        "view": "Alcohol Withdrawal Clinical Timeline — Minor (6–24 h), Hallucinosis (12–48 h), Seizures (12–48 h) & Delirium Tremens (48–96 h)",
+        "src": "/radiology/med-alcohol-withdrawal-timeline-seizure-delirium-tremens.webp"
+      },
+      {
+        "view": "Blood Alcohol Concentration (BAC mg%) vs Progressive Neurologic & Respiratory Depression Table",
+        "src": "/radiology/med-alcohol-blood-concentration-bac-neurologic-table.webp"
+      },
+      {
+        "view": "Neurobiology of Abrupt Alcohol Cessation — Downregulated GABA-A Inhibition & Upregulated NMDA Glutamate Excitotoxicity",
+        "src": "/radiology/med-alcohol-gaba-nmda-abrupt-withdrawal-neurobiology.webp"
+      },
+      {
+        "view": "AWS / CIWA-Ar Severity Scoring & Oral/IV Diazepam Dosing Protocol (Symptom-Triggered Cutoffs)",
+        "src": "/radiology/med-alcohol-withdrawal-aws-ciwa-diazepam-dosing-protocol.webp"
+      },
+      {
+        "view": "Symptom-Triggered vs Fixed-Schedule vs Front-Loading Benzodiazepine Regimens (Lorazepam in Cirrhosis/Elderly)",
+        "src": "/radiology/med-alcohol-withdrawal-symptom-triggered-vs-fixed-diazepam.webp"
+      },
+      {
+        "view": "Wernicke-Korsakoff Syndrome Classic Triad (Ophthalmoplegia, Ataxia, Confusion) — IV Thiamine BEFORE Glucose Rule",
+        "src": "/radiology/med-alcohol-wernicke-korsakoff-thiamine-before-glucose.webp"
+      }
+    ],
+    "findings": [
+      "Alcohol withdrawal timeline after last drink: Minor autonomic tremor/anxiety/tachycardia (6–24 h), Alcoholic hallucinosis (12–48 h, intact sensorium), Generalized tonic-clonic withdrawal seizures (6–48 h, peak 12–24 h), Delirium Tremens / DTs (48–96 h, autonomic storm + global confusion; mortality 5–15% if untreated).",
+      "Pathophysiology: Chronic ethanol downregulates inhibitory GABA-A receptors and upregulates excitatory NMDA glutamate receptors; sudden cessation unmasks unopposed glutamate-driven CNS hyperexcitability.",
+      "First-line pharmacotherapy: Long-acting benzodiazepine (Diazepam 10–20 mg PO/IV q1–2h PRN or Front-Loading) guided by CIWA-Ar (treat when score ≥8–10; ICU if ≥15–20 or refractory); switch to Lorazepam/Oxazepam (LOT drugs — glucuronidation only) in severe cirrhosis/hepatic encephalopathy or elderly.",
+      "Blood Alcohol Concentration (BAC) reference: 50 mg% legal Thai driving limit (impaired judgment); 100–150 mg% ataxia/slurred speech; 200–300 mg% stupor/vomiting; >400 mg% coma and fatal respiratory depression (tolerant chronic drinkers may remain awake at >300 mg%).",
+      "Wernicke encephalopathy prevention & treatment: Always administer IV/IM Thiamine (100 mg prophylaxis; 500 mg IV TID × 3 days if suspected Wernicke triad: ophthalmoplegia/nystagmus, gait ataxia, encephalopathy) BEFORE or concurrently with dextrose infusion; correct hypomagnesemia and hypokalemia."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Psychiatry/Alcohol Use Disorder & Withdrawal Management.pdf (p.10, 18–19, 25–26, 28)"
+  },
+  {
+    "id": "med-hypoglycemia-ada-thai-cpg-2566-ekg-arrhythmia-protocol",
+    "ward": "MED",
+    "modality": "Endocrinology Hypoglycemia Classification, EKG & Thai DM CPG 2566 Atlas",
+    "diagnosis": "Acute Severe Hypoglycemia (ADA & Thai DM CPG 2566): Level 1–3 Classification, Physiologic Thresholds, QTc/AV-Block Arrhythmia EKG, Rule of 15 & IV 50% Glucose",
+    "image": "/radiology/med-hypoglycemia-ada-level-1-2-3-classification-table.webp",
+    "images": [
+      {
+        "view": "ADA Hypoglycemia Classification — Level 1 (<70 mg/dL Alert), Level 2 (<54 mg/dL Clinically Significant), Level 3 (Severe Altered Mental Status)",
+        "src": "/radiology/med-hypoglycemia-ada-level-1-2-3-classification-table.webp"
+      },
+      {
+        "view": "Physiologic Glycemic Thresholds — Insulin Suppression (80), Glucagon/Epinephrine (65–70), Autonomic Symptoms (55), Neuroglycopenia (<50 mg/dL)",
+        "src": "/radiology/med-hypoglycemia-physiologic-glycemic-thresholds-symptoms.webp"
+      },
+      {
+        "view": "Severe Hypoglycemia Cardiac Arrhythmia Cascade — QTc Prolongation, PAC/PVC, Progressive 1°/2°/3° AV Block & Sudden Death EKG",
+        "src": "/radiology/med-hypoglycemia-cardiac-arrhythmia-qtc-avblock-ekg.webp"
+      },
+      {
+        "view": "Thai DM CPG 2566 Outpatient/Conscious Management — Rule of 15 (15 g Fast-Acting Carb -> Recheck DTX at 15 min)",
+        "src": "/radiology/med-hypoglycemia-thai-cpg-2566-rule-of-15-management.webp"
+      },
+      {
+        "view": "Severe Hypoglycemia Emergency Protocol — IV 50% Glucose (20–50 mL = 10–25 g) or IM Glucagon 1 mg & Sulfonylurea Observation",
+        "src": "/radiology/med-hypoglycemia-severe-50pct-glucose-glucagon-protocol.webp"
+      }
+    ],
+    "findings": [
+      "ADA & Thai DM CPG 2566 3-tier classification: Level 1 (Alert value) = PG <70 mg/dL (3.9 mmol/L) and ≥54 mg/dL; Level 2 (Clinically significant) = PG <54 mg/dL (3.0 mmol/L); Level 3 (Severe) = altered mental/physical status requiring external assistance regardless of exact glucose number.",
+      "Physiologic glycemic hierarchy: ~80–85 mg/dL endogenous insulin drops; ~65–70 mg/dL glucagon & epinephrine surge; ~55 mg/dL autonomic symptoms (tremor, diaphoresis, palpitations); <50 mg/dL neuroglycopenia (confusion, seizure, coma).",
+      "Lethal cardiac risk ('dead-in-bed' syndrome): Severe hypoglycemia triggers sympathetic surge + hypokalemia -> marked QTc prolongation, ectopy (PAC/PVC), high-grade 2°/3° AV block, and fatal ventricular arrhythmias.",
+      "Conscious patient (Rule of 15): Give 15 g fast-acting oral carbohydrate (e.g., 15–30 mL syrup, 180 mL fruit juice, 3 glucose tablets), recheck capillary DTX in 15 min; repeat if still <70 mg/dL, then give complex carb/meal once ≥70 mg/dL.",
+      "Severe/Unconscious hypoglycemia: Give 50% Glucose 20–50 mL IV push (10–25 g; in children 10% Dextrose 2–5 mL/kg IV), OR IM/SC Glucagon 1 mg (0.5 mg if <25 kg) if no IV access; give IV Thiamine 100 mg before dextrose in malnourished/alcoholic patients and admit ≥24–48 h for sulfonylurea overdose (consider Octreotide 50 mcg SC q6h for refractory rebound)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/MED/Lecture/Endo DM & Hypoglycemia Thai CPG 2566 (p.47, 49, 52, 57–58)"
+  },
+  {
+    "id": "med-shock-hemodynamic-pathways-do2-septic-minutes-algorithm",
+    "ward": "MED",
+    "modality": "Critical Care & Anesthesiology Shock Hemodynamics & Resuscitation Atlas",
+    "diagnosis": "Shock Hemodynamic Classification & Septic Shock Resuscitation: DO₂ Equation, 4 Shock Pathways (Hypovolemic/Cardiogenic/Obstructive/Distributive), EGDT Vasopressors & MINUTES 0–30 Min",
+    "image": "/radiology/med-shock-septic-shock-egdt-vasopressor-lactate-algorithm.webp",
+    "images": [
+      {
+        "view": "Septic Shock Resuscitation Algorithm — Fluid Bolus, Norepinephrine First-Line (MAP ≥65 mmHg), Lactate Clearance & ScvO₂",
+        "src": "/radiology/med-shock-septic-shock-egdt-vasopressor-lactate-algorithm.webp"
+      },
+      {
+        "view": "Arterial Oxygen Delivery Equation — DO₂ = CO × [1.34 × Hb × SaO₂ + (0.003 × PaO₂)] & SV × HR Determinants",
+        "src": "/radiology/med-shock-arterial-oxygen-delivery-do2-formula.webp"
+      },
+      {
+        "view": "Hypovolemic Shock Hemodynamic Pathway — Low Preload/CVP, Low CO, Compensatory High SVR & Low SvO₂",
+        "src": "/radiology/med-shock-hypovolemic-hemodynamic-pathway-cvp-svo2.webp"
+      },
+      {
+        "view": "Cardiogenic Shock Hemodynamic Pathway — Pump Failure (Low EF/CO), High CVP/PCWP, High SVR & Pulmonary Edema",
+        "src": "/radiology/med-shock-cardiogenic-hemodynamic-pathway-ef-cvp.webp"
+      },
+      {
+        "view": "Obstructive Shock Hemodynamic Pathway — Tension PTX / Tamponade / Massive PE (High CVP, Low CO, Bedside Echo)",
+        "src": "/radiology/med-shock-obstructive-hemodynamic-pathway-echo.webp"
+      },
+      {
+        "view": "Distributive (Septic / Anaphylactic / Neurogenic) Shock Pathway — Vasoplegia (Low SVR), Normal/High Early CO & Capillary Leak",
+        "src": "/radiology/med-shock-distributive-septic-hemodynamic-pathway.webp"
+      },
+      {
+        "view": "MINUTES 0–30 Min Bedside Shock Stabilization Framework — Airway/O₂, IV Access, Fluid Responsiveness, Norepinephrine & Source Control",
+        "src": "/radiology/med-shock-minutes-0-30min-bedside-resuscitation-framework.webp"
+      }
+    ],
+    "findings": [
+      "Oxygen delivery physiology: DO₂ = CO × CaO₂ = (HR × SV) × [(1.34 × Hb × SaO₂) + (0.0031 × PaO₂)] — optimizing preload/SV, hemoglobin, and SaO₂ directly restores tissue oxygen delivery.",
+      "Hemodynamic profile differentiation (CVP / CO / SVR / SvO₂): Hypovolemic (↓CVP, ↓CO, ↑SVR, ↓SvO₂); Cardiogenic (↑CVP/PCWP, ↓CO, ↑SVR, ↓SvO₂); Obstructive (↑CVP, ↓CO, ↑SVR, ↓SvO₂ — rule out tension PTX, tamponade, massive PE via POCUS); Distributive/Septic (↓/N CVP, ↑/N early CO, ↓↓SVR, ↑/N early SvO₂).",
+      "Septic shock first-hour bundle: Balanced crystalloid resuscitation (adults 30 mL/kg; children 10–20 mL/kg aliquots with frequent reassessment for rales/hepatomegaly), blood cultures before broad-spectrum IV antibiotics within 1 hour, and serial lactate clearance.",
+      "First-line vasopressor: Norepinephrine titrated to MAP ≥65 mmHg (pediatric cold shock: epinephrine; warm shock: norepinephrine); add Vasopressin (0.03 units/min) or Hydrocortisone (200 mg/day IV) for catecholamine-refractory septic shock.",
+      "MINUTES 0–30 min bedside sequence prioritizes immediate O₂/airway protection, large-bore IV/IO access, dynamic fluid responsiveness check (PLR/IVC/echo), early peripheral norepinephrine if profoundly hypotensive, and definitive source control."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/Shock & Hemodynamic Management.pdf (p.4, 8–9, 11–12, 16, 19)"
+  },
+  {
+    "id": "med-blood-transfusion-mabl-mtp-1-1-1-ahtr-taco-trali",
+    "ward": "MED",
+    "modality": "Transfusion Medicine, Massive Transfusion Protocol (MTP) & Reaction Atlas",
+    "diagnosis": "Blood Transfusion & Massive Hemorrhage: EBV/MABL Formula, O₂ Dissociation Curve (2,3-DPG), MTP 1:1:1 + Calcium, Acute Hemolytic 8 Steps & CDC TACO vs TRALI",
+    "image": "/radiology/med-blood-massive-transfusion-protocol-1-1-1-calcium.webp",
+    "images": [
+      {
+        "view": "Massive Transfusion Protocol (MTP) — Balanced 1:1:1 (PRC:FFP:Platelets), Target Fibrinogen >150–200 mg/dL, Temp >35°C & Ionized Ca²⁺",
+        "src": "/radiology/med-blood-massive-transfusion-protocol-1-1-1-calcium.webp"
+      },
+      {
+        "view": "Estimated Blood Volume (EBV by Age/Sex) & Maximal Allowable Blood Loss (MABL = EBV × [Hct_i − Hct_f] / Hct_i)",
+        "src": "/radiology/med-blood-volume-ebv-maximal-allowable-blood-loss-mabl.webp"
+      },
+      {
+        "view": "Oxyhemoglobin Dissociation Curve — Left Shift from Depleted 2,3-DPG in Stored Banked RBCs (Increased O₂ Affinity)",
+        "src": "/radiology/med-blood-oxygen-dissociation-curve-23dpg-stored-rbc.webp"
+      },
+      {
+        "view": "Acute Hemolytic Transfusion Reaction (AHTR / ABO Incompatibility) — Immediate 8-Step Emergency Management Checklist",
+        "src": "/radiology/med-blood-acute-hemolytic-transfusion-reaction-8-steps.webp"
+      },
+      {
+        "view": "CDC Diagnostic Comparison Table — TACO (Volume Overload / High BNP / Responsive to Diuretics) vs TRALI (Non-Cardiogenic ARDS Within 6 h)",
+        "src": "/radiology/med-blood-taco-vs-trali-cdc-comparison-table.webp"
+      }
+    ],
+    "findings": [
+      "Estimated Blood Volume (EBV): Premature neonate 95–100 mL/kg, Term neonate 85–90 mL/kg, Infant 80 mL/kg, Adult male 70–75 mL/kg, Adult female 65 mL/kg; Maximal Allowable Blood Loss (MABL) = EBV × (Hct_initial − Hct_target) / Hct_initial.",
+      "Massive Transfusion Protocol (MTP, e.g., ≥10 units PRC in 24 h or ≥4 units in 1 h / ongoing shock): Transfuse balanced 1:1:1 ratio (PRC : FFP : Platelets), give TXA 1 g IV within 3 hours of trauma/PPH, prevent lethal triad/diamond (hypothermia <35°C, acidosis pH <7.2, coagulopathy, citrate-induced hypocalcemia -> replace IV Calcium gluconate/chloride).",
+      "Stored banked RBCs lose 2,3-DPG over time, shifting the O₂-Hb dissociation curve LEFT (tighter O₂ binding, reduced unloading at tissues) and accumulating extracellular K⁺ (risk of hyperkalemia in massive/neonatal transfusion).",
+      "Suspected Acute Hemolytic Transfusion Reaction (fever, chills, flank pain, hemoglobinuria, hypotension, oozing): (1) STOP transfusion immediately, (2) Keep IV line open with 0.9% NSS (new tubing), (3) Re-verify patient ID & blood bag labels, (4) Support BP & aggressive hydration (UOP ≥1–1.5 mL/kg/h), (5) Send post-transfusion blood/urine + bag to blood bank (DAT/Coombs, free Hb, LDH, haptoglobin, DIC panel).",
+      "TACO vs TRALI (both occur within 6 h of transfusion with acute hypoxemia & bilateral pulmonary infiltrates): TACO = hydrostatic pulmonary edema (↑BP, ↑JVP, ↑BNP, positive fluid balance -> treat with upright position + IV furosemide); TRALI = immune-mediated non-cardiogenic ALI/ARDS (often normal/low BP, fever, NO volume overload -> supportive O₂/ventilation, avoid diuretics)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/Anes/Blood Transfusion & Perioperative Blood Management.pdf (p.11, 27, 45, 49–50)"
+  },
+  {
+    "id": "surg-ent-epistaxis-vascular-anatomy-algorithms-packing",
+    "ward": "SURG",
+    "modality": "ENT Vascular Anatomy, AAO-HNS 2020 / Thai Algorithms & Nasal Packing Atlas",
+    "diagnosis": "Epistaxis (Anterior & Posterior): Kiesselbach vs Woodruff Plexus, Cummings & AAO-HNS 2020 Algorithms, Roll Gauze/PVA Anterior Packing & Double-Balloon Posterior Packing",
+    "image": "/radiology/surg-ent-epistaxis-vascular-supply-kiesselbach-woodruff.webp",
+    "images": [
+      {
+        "view": "Nasal Septal & Lateral Wall Blood Supply — Anterior Kiesselbach Plexus (Little's Area) vs Posterior Woodruff Plexus (Sphenopalatine)",
+        "src": "/radiology/surg-ent-epistaxis-vascular-supply-kiesselbach-woodruff.webp"
+      },
+      {
+        "view": "Cummings Otolaryngology Epistaxis Management Algorithm — Airway/Resuscitation -> Anterior/Posterior Packing -> Sphenopalatine Ligation/Embolization",
+        "src": "/radiology/surg-ent-epistaxis-cummings-management-algorithm.webp"
+      },
+      {
+        "view": "Thai ENT / AAO-HNS 2020 Clinical Practice Guideline Epistaxis Management Algorithm",
+        "src": "/radiology/surg-ent-epistaxis-thai-aao2020-management-algorithms.webp"
+      },
+      {
+        "view": "Anterior Nasal Packing Technique — Layered Vaseline Roll Gauze Accordian Placement Along Nasal Floor",
+        "src": "/radiology/surg-ent-epistaxis-anterior-roll-gauze-packing-technique.webp"
+      },
+      {
+        "view": "Expandable PVA Sponge (Merocel) Anterior Packing Insertion — Parallel to Nasal Floor (NOT Upward Toward Cribriform Plate)",
+        "src": "/radiology/surg-ent-epistaxis-pva-merocel-anterior-packing-diagram.webp"
+      },
+      {
+        "view": "Posterior Nasal Packing — Foley Catheter (12–14 Fr, 10–15 mL Water) or Commercial Double-Balloon Device & Alar Rim Protection",
+        "src": "/radiology/surg-ent-epistaxis-posterior-foley-double-balloon-packing.webp"
+      }
+    ],
+    "findings": [
+      "Anterior epistaxis (~90% of cases) arises from Kiesselbach's plexus (Little's area) on the anteroinferior nasal septum — anastomosis of anterior ethmoidal (ICA), sphenopalatine, greater palatine, and superior labial arteries (ECA).",
+      "Posterior epistaxis (~10%, older/hypertensive/anticoagulated patients) arises from sphenopalatine artery / Woodruff's plexus (posterior inferior meatus); presents with brisk bilateral or pharyngeal bleeding despite anterior compression.",
+      "First-aid & initial ED control (AAO-HNS 2020): Lean forward, firm continuous pinching of the soft cartilaginous nasal alae for 10–15 min, topical vasoconstrictor (0.05% oxymetazoline or 1% ephedrine) + topical anesthetic, inspect with headlight & nasal speculum -> chemical cautery (AgNO₃) if unilateral focal bleeding site seen (avoid bilateral simultaneous septal cautery to prevent septal perforation).",
+      "Anterior nasal packing (PVA Merocel or layered petrolatum gauze): Always advance strictly HORIZONTALLY along the nasal floor parallel to the hard palate (never superiorly toward the cribriform plate); remove after 48–72 hours; consider prophylactic anti-staphylococcal antibiotics in prolonged/bilateral packing or immunocompromised hosts.",
+      "Posterior packing (double-balloon Rapid Rhino / Epistat or 12–14 Fr Foley inflated with 10–15 mL saline pulled firmly against posterior choana + anterior packing + gauze bolster to prevent alar necrosis): ALWAYS ADMIT with continuous pulse oximetry (risk of nasopulmonary reflex, hypoxia, arrhythmia) and urgent ENT consult for endoscopic sphenopalatine artery ligation (ESPAL) or IR embolization."
+    ],
+    "source_note": "GoodNotes/MDCU/Y5/ENT/Lecture/Epistaxis.pdf (p.6, 18–19, 28, 30, 36)"
+  },
+  {
+    "id": "surg-inguinal-hernia-hesselbach-mpo-lichtenstein-incarcerated-xray",
+    "ward": "SURG",
+    "modality": "General Surgery Groin Anatomy, Plain Abdominal X-ray & Operative Repair Atlas",
+    "diagnosis": "Groin & Incarcerated/Strangulated Hernia: Hesselbach Triangle, Myopectineal Orifice of Fruchaud, Lichtenstein Mesh, Incarcerated SBO X-ray & Richter/Littre Variants",
+    "image": "/radiology/surg-hernia-incarcerated-diagram-obstructed-sbo-xray.webp",
+    "images": [
+      {
+        "view": "Incarcerated & Strangulated Groin Hernia Diagram with Erect Abdominal X-ray Showing Dilated SBO Loops & Air-Fluid Levels",
+        "src": "/radiology/surg-hernia-incarcerated-diagram-obstructed-sbo-xray.webp"
+      },
+      {
+        "view": "Hesselbach's Triangle Boundaries — Medial: Rectus Abdominis, Inferior: Inguinal Ligament, Lateral: Inferior Epigastric Vessels",
+        "src": "/radiology/surg-hernia-hesselbach-triangle-inguinal-anatomy.webp"
+      },
+      {
+        "view": "Myopectineal Orifice (MPO) of Fruchaud — Indirect (Lateral to Inf. Epigastric) vs Direct (Medial) vs Femoral (Below Inguinal Ligament)",
+        "src": "/radiology/surg-hernia-indirect-vs-direct-route-myopectineal-orifice.webp"
+      },
+      {
+        "view": "Lichtenstein Tension-Free Mesh Repair — Polypropylene Mesh Overlapping Pubic Tubercle (1–2 cm) & Creating New Internal Ring Slit",
+        "src": "/radiology/surg-hernia-lichtenstein-tension-free-mesh-repair.webp"
+      },
+      {
+        "view": "Special Hernia Variants — Richter Hernia (Antimesenteric Bowel Wall Strangulation Without Obstruction) & Littre Hernia (Meckel Diverticulum)",
+        "src": "/radiology/surg-hernia-richter-and-littre-hernia-diagrams.webp"
+      }
+    ],
+    "findings": [
+      "Hesselbach's triangle (site of DIRECT inguinal hernia): Bounded medially by lateral border of rectus abdominis, inferiorly by inguinal ligament (Poupart's), and superolaterally by inferior epigastric vessels (floor = transversalis fascia).",
+      "Anatomic classification across the Myopectineal Orifice (MPO) of Fruchaud: Indirect inguinal passes LATERAL to inferior epigastric vessels through deep ring (patent processus vaginalis); Direct passes MEDIAL through Hesselbach's triangle; Femoral passes INFERIOR to inguinal ligament via femoral canal (highest strangulation risk, especially in women).",
+      "Incarcerated vs Strangulated hernia emergency: Irreducible tender groin mass with erect abdominal X-ray showing central dilated small bowel loops (>3 cm) and multiple step-ladder air-fluid levels indicates SBO; signs of strangulation (fever, erythema/skin edema, severe constant pain, leukocytosis, lactate elevation, peritonitis) are ABSOLUTE CONTRAINDICATIONS to manual reduction (taxis) -> immediate NPO, IV fluid, broad-spectrum antibiotics, NG tube, and emergent surgery.",
+      "Richter hernia traps only the antimesenteric bowel wall -> rapidly progresses to ischemic gangrene/perforation WITHOUT complete luminal obstruction signs; Littre hernia contains a Meckel's diverticulum.",
+      "Lichtenstein tension-free repair is the standard open anterior technique for non-contaminated adult inguinal hernia (mesh anchored to Cooper's/inguinal ligament overlapping pubic tubercle by 1–2 cm); if bowel gangrene/gross contamination occurs during strangulation surgery, avoid synthetic mesh (perform tissue repair such as Bassini/McVay/Shouldice)."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Gen Sx/Inguinal Hernia.pdf (p.6, 13, 24, 27, 30)"
+  },
+  {
+    "id": "surg-liver-cirrhosis-couinaud-ctp-meld-portal-htn-varices",
+    "ward": "SURG",
+    "modality": "Hepatobiliary CT Anatomy, Cirrhosis Scoring (CTP/MELD) & Portal Hypertension Atlas",
+    "diagnosis": "Cirrhosis & Portal Hypertension (SBP/HE/Varices): Couinaud 8 Segments CT, Child-Turcotte-Pugh (CTP), MELD Mortality Cutoffs, HVPG >10–12 mmHg & Acute Variceal Banding/Sengstaken",
+    "image": "/radiology/surg-liver-portal-hypertension-pressure-cutoffs-collaterals.webp",
+    "images": [
+      {
+        "view": "Portal Hypertension Hemodynamic Cutoffs — Normal 5–10 mmHg, Portal HTN >10 mmHg, Variceal Hemorrhage Threshold >12 mmHg & Collateral Map",
+        "src": "/radiology/surg-liver-portal-hypertension-pressure-cutoffs-collaterals.webp"
+      },
+      {
+        "view": "Couinaud 8 Functional Hepatic Segments on Triple-Phase Contrast CT (Cantlie Line, Hepatic Veins & Portal Bifurcation)",
+        "src": "/radiology/surg-liver-couinaud-8-segments-triple-phase-ct-anatomy.webp"
+      },
+      {
+        "view": "Child-Turcotte-Pugh (CTP) Classification Table — Class A (5–6), Class B (7–9), Class C (10–15) & Perioperative Surgical Risk",
+        "src": "/radiology/surg-liver-child-turcotte-pugh-ctp-score-table.webp"
+      },
+      {
+        "view": "MELD Score Formula & Surgical Mortality Cutoffs (MELD <10 Safe, 10–15 Caution, >15 Avoid Elective Surgery, >20 Transplant) + Cirrhotic Nodular Liver CT",
+        "src": "/radiology/surg-liver-meld-score-surgical-mortality-cirrhosis-ct.webp"
+      },
+      {
+        "view": "Acute Variceal Hemorrhage Control — Endoscopic Variceal Ligation (EVL Banding), Sclerotherapy & Sengstaken-Blakemore Tube Rescue",
+        "src": "/radiology/surg-liver-acute-variceal-bleeding-banding-sengstaken-tube.webp"
+      }
+    ],
+    "findings": [
+      "Portal hypertension hemodynamic thresholds: Normal portal pressure 5–10 mmHg (HVPG 1–5 mmHg); clinically significant portal hypertension (CSPH) when HVPG ≥10 mmHg (varices/ascites develop); variceal hemorrhage occurs at HVPG ≥12 mmHg.",
+      "Child-Turcotte-Pugh (CTP) 5 parameters (Bilirubin, Albumin, INR, Ascites, Encephalopathy): Class A (5–6 pts, ~10% abdominal surgery mortality), Class B (7–9 pts, ~30% mortality), Class C (10–15 pts, ~75–80% mortality — elective surgery contraindicated).",
+      "MELD score = 9.57×ln(Cr) + 3.78×ln(Bili) + 11.2×ln(INR) + 6.43: MELD 0–10 acceptable elective surgical risk; 10–15 caution; >15 avoid elective procedures; >20 evaluate for liver transplantation (each point >20 adds ~2% mortality).",
+      "Couinaud hepatic segmentation: Middle hepatic vein (Cantlie line, gallbladder fossa to IVC) separates right (V–VIII) and left (II–IV) hemilivers; segment I (caudate lobe) drains directly into the IVC (spared/hypertrophied in Budd-Chiari syndrome).",
+      "Acute variceal bleeding bundle: Restrictive RBC transfusion (target Hb 7–8 g/dL to avoid portal pressure surge), IV vasoactive agent (Octreotide or Terlipressin) immediately, prophylactic IV Ceftriaxone 1 g q24h, urgent Endoscopic Variceal Ligation (EVL) within 12 h; use Sengstaken-Blakemore tube (gastric balloon 250–500 mL, esophageal 25–50 mmHg, max 24 h, intubate airway first) only as a bridge to TIPS."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Gen Sx/Liver & Portal Hypertension.pdf (p.6, 9–10, 13, 22)"
+  },
+  {
+    "id": "surg-complicated-uti-emphysematous-pyelo-abscess-staghorn-cauti",
+    "ward": "SURG",
+    "modality": "Urology Complicated UTI Imaging (KUB / US / Contrast CT) & CDC CAUTI Atlas",
+    "diagnosis": "Complicated UTI & Pyelonephritis: Emphysematous Pyelonephritis (CT/KUB Gas), Renal Abscess CT, Acute Lobar Nephronia, Staghorn Calculus & CDC CAUTI Criteria",
+    "image": "/radiology/surg-uti-emphysematous-pyelonephritis-kub-ct-gas.webp",
+    "images": [
+      {
+        "view": "Emphysematous Pyelonephritis (Urologic Emergency in Uncontrolled DM) — Plain KUB & Axial CT Showing Intraparenchymal / Perirenal Gas",
+        "src": "/radiology/surg-uti-emphysematous-pyelonephritis-kub-ct-gas.webp"
+      },
+      {
+        "view": "Renal Abscess on Coronal & Axial Contrast-Enhanced CT — Well-Circumscribed Low-Attenuation Collection with Enhancing Rim",
+        "src": "/radiology/surg-uti-renal-abscess-coronal-axial-contrast-ct.webp"
+      },
+      {
+        "view": "Acute Focal Bacterial Nephritis (Acute Lobar Nephronia) — Renal Ultrasound & Contrast CT Wedge-Shaped Hypodense Striated Defect",
+        "src": "/radiology/surg-uti-acute-lobar-nephronia-us-ct-wedge-defect.webp"
+      },
+      {
+        "view": "Recurrent UTI Bacterial Persistence — Urea-Splitting Proteus mirabilis & Bilateral Struvite Staghorn Calculi on Plain KUB",
+        "src": "/radiology/surg-uti-staghorn-calculus-proteus-kub-specimen.webp"
+      },
+      {
+        "view": "CDC Catheter-Associated UTI (CAUTI) Diagnostic Criteria — Indwelling Catheter >2 Days + Fever/CVA/Suprapubic Symptom + ≥10³ CFU/mL",
+        "src": "/radiology/surg-uti-cdc-cauti-diagnostic-criteria-duration.webp"
+      }
+    ],
+    "findings": [
+      "Emphysematous pyelonephritis is a life-threatening necrotizing renal infection predominantly in uncontrolled diabetes (>90%) or urinary obstruction (E. coli / Klebsiella): CT demonstrates gas within renal parenchyma, collecting system, or perinephric space -> emergent IV broad-spectrum antibiotics, fluid resuscitation, percutaneous drainage (PCD) or emergent nephrectomy if fulminant.",
+      "Renal abscess appears on contrast CT as a rounded hypoattenuating fluid collection with a thick enhancing rim/wall: <3 cm often responds to IV antibiotics alone; 3–5 cm consider percutaneous drainage; >5 cm requires percutaneous or surgical drainage.",
+      "Acute focal bacterial nephritis (acute lobar nephronia) represents an intermediate severe stage between uncomplicated pyelonephritis and renal abscess (wedge-shaped hypodense non-liquefied defect on contrast CT) -> requires prolonged IV antibiotics (typically ≥7 days IV then 7–14 days oral).",
+      "Staghorn (struvite / magnesium ammonium phosphate) calculi harbor urease-producing organisms (Proteus mirabilis, Klebsiella, Pseudomonas) causing persistent/recurrent UTI -> definitive surgical stone clearance (PCNL) is mandatory to eradicate infection.",
+      "CAUTI (CDC criteria): Indwelling urinary catheter >2 calendar days + ≥1 clinical sign/symptom (fever >38°C, suprapubic tenderness, CVA pain, dysuria after removal) + urine culture ≥10³ CFU/mL (≤2 organisms); NEVER treat asymptomatic bacteriuria in catheterized patients unless pregnant or undergoing mucosal-bleeding urologic surgery."
+    ],
+    "source_note": "GoodNotes/MDCU/Y4/SURGERY/Lecture/Uro Sx/Urinary Tract Infection.pdf (p.46, 62, 65, 67, 78)"
   }
 ]
